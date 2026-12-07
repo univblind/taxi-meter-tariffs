@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-11-30",
+ "lastRun": "2026-12-07",
  "sources": {
   "KR-SEOUL": {
    "url": "https://news.seoul.go.kr/traffic/archives/1659",
@@ -17,8 +17,8 @@
   "KR-BUSAN": {
    "url": "https://www.busan.go.kr/news/snsbusan04/view?dataNo=68131&gugun=Next",
    "version": 12,
-   "fails": 4,
-   "error": "UND_ERR_CONNECT_TIMEOUT"
+   "fails": 5,
+   "error": "ECONNRESET"
   },
   "KR-INCHEON": {
    "url": "https://www.incheon.go.kr/traffic/TR010201",
@@ -136,8 +136,8 @@
     100,
     128
    ],
-   "fails": 1,
-   "error": "EAI_AGAIN"
+   "fails": 2,
+   "error": "UND_ERR_CONNECT_TIMEOUT"
   },
   "KR-GN-YANGSAN": {
    "url": "https://v.daum.net/v/20260625202457752",
@@ -153,7 +153,7 @@
   "KR-GN-HAMAN": {
    "url": "https://www.idomin.com/news/articleView.html?idxno=2015711",
    "version": 12,
-   "fails": 4,
+   "fails": 5,
    "error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
   },
   "KR-GN-GOSEONG": {
@@ -624,7 +624,7 @@
    "version": 12,
    "kind": "text",
    "numbers": [],
-   "fails": 3,
+   "fails": 4,
    "error": "UND_ERR_CONNECT_TIMEOUT"
   },
   "KR-JN-YEONGGWANG": {
@@ -669,8 +669,7 @@
     160,
     130
    ],
-   "fails": 1,
-   "error": "ECONNRESET"
+   "fails": 0
   },
   "KR-JN-HWASUN": {
    "url": "https://www.yna.co.kr/view/AKR20231010092800054",
@@ -719,7 +718,7 @@
    "numbers": [
     5000
    ],
-   "fails": 3,
+   "fails": 4,
    "error": "HTTP 403"
   },
   "JP-TOKYO": {
@@ -867,8 +866,7 @@
    "version": 12,
    "kind": "text",
    "numbers": [],
-   "fails": 1,
-   "error": "ETIMEDOUT"
+   "fails": 0
   },
   "CN-GUANGZHOU": {
    "url": "https://www.gz.gov.cn/zwgk/sjfb/sjkd/content/post_10337021.html",
@@ -880,13 +878,13 @@
   "CN-SHENZHEN": {
    "url": "https://www.sz.gov.cn/ztfw/jtly/wyc_184756/ggjtcx/czccx/content/post_4888409.html",
    "version": 12,
-   "fails": 4,
+   "fails": 5,
    "error": "ERR_SSL_BAD_ECPOINT"
   },
   "CN-CHONGQING": {
    "url": "http://fzggw.cq.gov.cn/zwgk/zfxxgkml/jgxx/jgzc/202003/t20200304_5579226.html",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "ETIMEDOUT"
   },
   "CN-CHENGDU": {
@@ -897,15 +895,15 @@
     0.95,
     500
    ],
-   "fails": 0
+   "fails": 1,
+   "error": "응답 없음(시간 초과)"
   },
   "CN-WUHAN": {
    "url": "https://www.wuchang.gov.cn/zwgk_37/fdzdgknr/qtzdgknr/jgsf/202005/t20200501_1219545.html",
    "version": 12,
    "kind": "text",
    "numbers": [],
-   "fails": 1,
-   "error": "ETIMEDOUT"
+   "fails": 0
   },
   "CN-HANGZHOU": {
    "url": "https://m.thepaper.cn/baijiahao_4816219",
@@ -914,24 +912,25 @@
    "numbers": [
     3.75
    ],
-   "fails": 0
+   "fails": 1,
+   "error": "HTTP 404"
   },
   "CN-TIANJIN": {
    "url": "https://fzgg.tj.gov.cn/zwgk_47325/zcfg_47338/zcwjx/fgwj/202012/t20201219_5067912.html",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 403"
   },
   "CN-XIAN": {
    "url": "https://www.shaanxi.gov.cn/hd/wxszsjh/lyxd/202404/t20240426_2327434.html",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "ETIMEDOUT"
   },
   "CN-ZHENGZHOU": {
    "url": "https://www.henan.gov.cn/2024/08-12/3053640.html",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 403"
   },
   "CN-SUZHOU": {
@@ -939,8 +938,7 @@
    "version": 12,
    "kind": "text",
    "numbers": [],
-   "fails": 1,
-   "error": "ETIMEDOUT"
+   "fails": 0
   },
   "CN-CHANGSHA": {
    "url": "http://fgw.hunan.gov.cn/xxgk_70899/gzdtf/gzdt/201503/t20150319_2046654.html",
@@ -956,8 +954,7 @@
    "numbers": [
     500
    ],
-   "fails": 1,
-   "error": "ETIMEDOUT"
+   "fails": 0
   },
   "CN-NANJING": {
    "url": "http://jtyst.jiangsu.gov.cn/art/2017/12/19/art_41987_7017346.html",
@@ -1096,7 +1093,7 @@
   "TH-PHUKET": {
    "url": "https://www.thephuketnews.com/officials-clarify-phuket-metered-taxi-fares-87662.php",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 403"
   },
   "VN-HCMC": {
@@ -1164,7 +1161,7 @@
   "ID-BALI": {
    "url": "https://www.balivillahub.com/blog/how-much-is-a-ride-per-kilometer-in-bali",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 429"
   },
   "PH-MANILA": {
@@ -1186,7 +1183,7 @@
    "version": 12,
    "kind": "text",
    "numbers": [],
-   "fails": 1,
+   "fails": 2,
    "error": "HTTP 403"
   },
   "IN-KOLKATA": {
@@ -1347,7 +1344,7 @@
   "TR-KONYA": {
    "url": "https://www.konyaninsesi.com.tr/konya-da-taksi-ucretlerine-zam-geldi-iste-yeni-fiyatlar/184204",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 403"
   },
   "IL-TELAVIV": {
@@ -1413,13 +1410,13 @@
    "version": 12,
    "kind": "text",
    "numbers": [],
-   "fails": 3,
+   "fails": 4,
    "error": "HTTP 403"
   },
   "GB-MANCHESTER": {
    "url": "https://www.manchester.gov.uk/taxis-and-private-hire/taxi-and-private-hire-passenger-information/taxi-fares-and-charges/public-taxi-fares-and-charges",
    "version": 12,
-   "fails": 4,
+   "fails": 5,
    "error": "HTTP 403"
   },
   "GB-BIRMINGHAM": {
@@ -1522,7 +1519,7 @@
    "version": 12,
    "kind": "file",
    "hash": "4f9c53b775c2fc0b",
-   "fails": 3,
+   "fails": 4,
    "error": "UND_ERR_SOCKET"
   },
   "FR-MARSEILLE": {
@@ -1535,49 +1532,49 @@
   "FR-LILLE": {
    "url": "https://www.nord.gouv.fr/contenu/telechargement/105103/739093/file/2026-02-02%20AP%20tarifs%20taxis%20Nord%202026.pdf",
    "version": 12,
-   "fails": 2,
-   "error": "UND_ERR_SOCKET"
+   "fails": 3,
+   "error": "HTTP 404"
   },
   "FR-BORDEAUX": {
    "url": "https://www.gironde.gouv.fr/contenu/telechargement/78249/585652/file/AP%20TAXIS%202026-1.pdf",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 404"
   },
   "FR-NICE": {
    "url": "https://www.alpes-maritimes.gouv.fr/contenu/telechargement/58820/449527/file/Arr%C3%AAt%C3%A9%20taxi%202026.pdf",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "UND_ERR_SOCKET"
   },
   "FR-NANTES": {
    "url": "https://www.loire-atlantique.gouv.fr/contenu/telechargement/71077/512360/file/RAA%20n%C2%B0018%20du%2029%20janvier%202026.pdf",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "UND_ERR_SOCKET"
   },
   "FR-STRASBOURG": {
    "url": "https://www.bas-rhin.gouv.fr/contenu/telechargement/62216/443347/file/Arr%C3%AAt%C3%A9%20tarifs%20courses%20taxi%2026.01.26.pdf",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "UND_ERR_SOCKET"
   },
   "FR-MONTPELLIER": {
    "url": "https://www.herault.gouv.fr/contenu/telechargement/56292/412458/file/Tarifs%20Courses%20de%20TAXIS%202026.pdf",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "UND_ERR_SOCKET"
   },
   "FR-RENNES": {
    "url": "https://www.ille-et-vilaine.gouv.fr/contenu/telechargement/79964/628721/file/2026-01-20-arr%C3%AAt%C3%A9%20tarifs%20taxis%202026.pdf",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "UND_ERR_SOCKET"
   },
   "FR-GRENOBLE": {
    "url": "https://www.isere.gouv.fr/contenu/telechargement/81726/630990/file/AP%20tarifs%20des%20courses%20en%20taxis%20Isere%202026.pdf",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "UND_ERR_SOCKET"
   },
   "DE-BERLIN": {
@@ -1672,7 +1669,7 @@
   "DE-BREMEN": {
    "url": "https://gesetzblatt.bremen.de/fastmedia/218/2024_11_14_GBl_Nr_0116_signed.pdf",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 403"
   },
   "DE-DRESDEN": {
@@ -2110,31 +2107,31 @@
   "RU-MOSCOW": {
    "url": "https://taxi.yandex.ru/moscow/tariff",
    "version": 12,
-   "fails": 4,
+   "fails": 5,
    "error": "HTTP 403"
   },
   "RU-STPETERSBURG": {
    "url": "https://taxi.yandex.ru/spb/tariff",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 403"
   },
   "RU-YEKATERINBURG": {
    "url": "https://taxi.yandex.ru/ekb/tariff",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 403"
   },
   "RU-NOVOSIBIRSK": {
    "url": "https://taxi.yandex.ru/novosibirsk/tariff",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 403"
   },
   "RU-KAZAN": {
    "url": "https://taxi.yandex.ru/kazan/tariff",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 403"
   },
   "US-NYC": {
@@ -2158,7 +2155,7 @@
   "US-CHICAGO": {
    "url": "https://www.chicago.gov/content/dam/city/depts/bacp/publicvehicleinfo/ridesmartchicago/chicagotaxiplacard2026.pdf",
    "version": 12,
-   "fails": 4,
+   "fails": 5,
    "error": "HTTP 403"
   },
   "US-SF": {
@@ -2221,7 +2218,7 @@
    "version": 12,
    "kind": "file",
    "hash": "a8f92b64b4bbad69",
-   "fails": 1,
+   "fails": 2,
    "error": "HTTP 403"
   },
   "US-PHILADELPHIA": {
@@ -2234,8 +2231,7 @@
     37.6,
     1.35
    ],
-   "fails": 1,
-   "error": "HTTP 503"
+   "fails": 0
   },
   "US-PHOENIX": {
    "url": "https://skyharbor.com/ground-transportation/taxis-shuttles",
@@ -2275,7 +2271,7 @@
    "version": 12,
    "kind": "file",
    "hash": "0fef3691a5c133bc",
-   "fails": 1,
+   "fails": 2,
    "error": "HTTP 403"
   },
   "US-BALTIMORE": {
@@ -2288,14 +2284,14 @@
   "US-SANANTONIO": {
    "url": "https://www.sa.gov/Directory/Departments/SAPD/About/Divisions/Ground-Transportation",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 403"
   },
   "CA-TORONTO": {
    "url": "https://www.toronto.ca/legdocs/municode/toronto-code-546.pdf",
    "version": 12,
    "kind": "file",
-   "hash": "22f7deb1ac7c119c",
+   "hash": "3a1abcad9bb7a877",
    "fails": 0
   },
   "CA-VANCOUVER": {
@@ -2542,7 +2538,8 @@
    "version": 12,
    "kind": "text",
    "numbers": [],
-   "fails": 0
+   "fails": 1,
+   "error": "ECONNRESET"
   },
   "AR-CORDOBA": {
    "url": "https://www.cadena3.com/noticia/sociedad/rige-el-aumento-del-25-en-la-tarifa-de-taxis-en-cordoba-desde-este-sabado_539556",
@@ -2670,7 +2667,7 @@
   "AU-DARWIN": {
    "url": "https://nt.gov.au/__data/assets/pdf_file/0010/1620658/S53.pdf",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 403"
   },
   "NZ-AUCKLAND": {
@@ -2701,7 +2698,7 @@
     150,
     240
    ],
-   "fails": 1,
+   "fails": 2,
    "error": "HTTP 429"
   },
   "KE-NAIROBI": {
@@ -2734,37 +2731,37 @@
   "CD-KINSHASA": {
    "url": "https://yango.com/kinshasa/tariff",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 403"
   },
   "CG-BRAZZAVILLE": {
    "url": "https://fr.allafrica.com/stories/202407300189.html",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 403"
   },
   "AO-LUANDA": {
    "url": "https://yango.com/luanda/tariff",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 403"
   },
   "MZ-MAPUTO": {
    "url": "https://clubofmozambique.com/news/taxi-drivers-want-to-charge-50-meticais-more-per-kilometre-in-maputo-city-219237",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 403"
   },
   "MG-ANTANANARIVO": {
    "url": "https://yango.com/antananarivo/tariff",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 403"
   },
   "GA-LIBREVILLE": {
    "url": "https://yango.com/libreville/tariff",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 403"
   },
   "NA-WINDHOEK": {
@@ -2779,7 +2776,8 @@
    "version": 12,
    "kind": "text",
    "numbers": [],
-   "fails": 0
+   "fails": 1,
+   "error": "ECONNREFUSED"
   },
   "SC-MAHE": {
    "url": "https://nation.sc/articles/17706/cabinet-affairs",
@@ -2791,7 +2789,7 @@
   "MA-CASABLANCA": {
    "url": "https://www.lavieeco.com/influences/societe/la-wilaya-de-casablanca-veut-mettre-de-lordre-dans-le-transport-par-petits-taxis/",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 403"
   },
   "TN-TUNIS": {
@@ -2804,19 +2802,19 @@
   "NG-ABUJA": {
    "url": "https://techeconomy.ng/bolt-users-in-abuja-to-pay-more/",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 403"
   },
   "SN-DAKAR": {
    "url": "https://yango.com/dakar/tariff/",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 403"
   },
   "CM-DOUALA": {
    "url": "https://yango.com/douala/tariff/",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 403"
   },
   "BJ-COTONOU": {
@@ -2824,12 +2822,13 @@
    "version": 12,
    "kind": "text",
    "numbers": [],
-   "fails": 0
+   "fails": 1,
+   "error": "HTTP 403"
   },
   "MR-NOUAKCHOTT": {
    "url": "https://yango.com/nouakchott/tariff/",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 403"
   },
   "SL-FREETOWN": {
@@ -2839,7 +2838,7 @@
    "numbers": [
     100
    ],
-   "fails": 1,
+   "fails": 2,
    "error": "HTTP 403"
   },
   "MO-MACAU": {
@@ -2879,8 +2878,7 @@
     2.4,
     0.8
    ],
-   "fails": 1,
-   "error": "HTTP 403"
+   "fails": 0
   },
   "BN-BANDAR-SERI-BEGAWAN": {
    "url": "https://thewheat.github.io/brunei-taxi-fare-calculator/files/taxi-fare-draft.pdf",
@@ -2892,7 +2890,7 @@
   "LA-VIENTIANE": {
    "url": "https://asianews.network/new-mini-taxi-service-in-laos-to-provide-eco-friendly-transport-options-boost-employment/",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 403"
   },
   "BD-DHAKA": {
@@ -2900,7 +2898,8 @@
    "version": 12,
    "kind": "text",
    "numbers": [],
-   "fails": 0
+   "fails": 1,
+   "error": "HTTP 403"
   },
   "LK-COLOMBO": {
    "url": "https://newsfirst.lk/2026/03/23/first-kilometer-fare-for-three-wheelers-raised-to-rs-110",
@@ -2918,7 +2917,8 @@
    "numbers": [
     200
    ],
-   "fails": 0
+   "fails": 1,
+   "error": "응답 없음(시간 초과)"
   },
   "MV-MALE": {
    "url": "https://plus.mv/?p=86812",
@@ -2937,8 +2937,11 @@
   "KZ-ALMATY": {
    "url": "https://taxi.yandex.kz/almaty/tariff",
    "version": 12,
-   "fails": 2,
-   "error": "HTTP 403"
+   "kind": "text",
+   "numbers": [
+    400
+   ],
+   "fails": 0
   },
   "UZ-TASHKENT": {
    "url": "https://taxi.yandex.uz/tashkent/tariff",
@@ -2952,7 +2955,7 @@
   "KG-BISHKEK": {
    "url": "https://taxi.yandex.ru/bishkek/tariff",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 403"
   },
   "TJ-DUSHANBE": {
@@ -2990,8 +2993,8 @@
   "PR-SAN-JUAN": {
    "url": "https://ntsp.pr.gov/ServiciosProgramas/Secretaria/Reglamentos/Reglamentos/9358%20C%C3%B3digo%20de%20Reglamentos%20de%20la%20NTSP.pdf",
    "version": 12,
-   "fails": 2,
-   "error": "HTTP 502"
+   "fails": 3,
+   "error": "HTTP 403"
   },
   "RO-BUCHAREST": {
    "url": "https://www.antena3.ro/en/amp/taxi-fees-will-go-up-in-bucharest-491861.html",
@@ -3034,7 +3037,7 @@
   "SI-LJUBLJANA": {
    "url": "https://www.visitljubljana.com/en/visitors/travel-information/getting-around/taxis",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 403"
   },
   "BA-SARAJEVO": {
@@ -3052,13 +3055,13 @@
    "url": "https://docs.google.com/document/d/1moBITG4f6cHvcPMkisP-2Fm8lvHuCIQU/export?format=pdf",
    "version": 12,
    "kind": "file",
-   "hash": "9ffd982aa264c4fb",
+   "hash": "8b342f86c19272ea",
    "fails": 0
   },
   "MD-CHISINAU": {
    "url": "https://taxi.yandex.com/kishinev/tariff/econom",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 403"
   },
   "BY-MINSK": {
@@ -3071,7 +3074,7 @@
   "GE-TBILISI": {
    "url": "https://taxi.yandex.com/tbilisi/tariff/econom",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 403"
   },
   "AM-YEREVAN": {
@@ -3081,7 +3084,7 @@
    "numbers": [
     300
    ],
-   "fails": 1,
+   "fails": 2,
    "error": "HTTP 403"
   },
   "CO-BOGOTA": {
@@ -3154,7 +3157,7 @@
   "KW-KUWAIT": {
    "url": "https://gulfbusiness.com/?p=88454",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 403"
   },
   "CY-NICOSIA": {
@@ -3162,7 +3165,7 @@
    "version": 12,
    "kind": "file",
    "hash": "17e905becb38cae2",
-   "fails": 1,
+   "fails": 2,
    "error": "HTTP 403"
   },
   "MT-MALTA": {
@@ -3178,7 +3181,7 @@
     1,
     0.85
    ],
-   "fails": 1,
+   "fails": 2,
    "error": "HTTP 403"
   },
   "MC-MONACO": {
@@ -3214,13 +3217,13 @@
   "PE-LIMA": {
    "url": "https://yango.com/en_int/lima/tariff/",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 403"
   },
   "VE-CARACAS": {
    "url": "https://yango.com/en_int/caracas/tariff/",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 403"
   },
   "BO-LAPAZ": {
@@ -3262,7 +3265,7 @@
   "SR-PARAMARIBO": {
    "url": "https://www.numbeo.com/cost-of-living/in/Paramaribo?displayCurrency=SRD",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 503"
   },
   "PA-PANAMA": {
@@ -3274,8 +3277,7 @@
     100,
     1.8
    ],
-   "fails": 1,
-   "error": "HTTP 503"
+   "fails": 0
   },
   "GT-GUATEMALA": {
    "url": "https://www.numbeo.com/cost-of-living/in/Guatemala-City?displayCurrency=GTQ",
@@ -3287,30 +3289,31 @@
     5,
     60
    ],
-   "fails": 0
+   "fails": 1,
+   "error": "HTTP 503"
   },
   "HN-TEGUCIGALPA": {
    "url": "https://www.numbeo.com/cost-of-living/in/Tegucigalpa?displayCurrency=HNL",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 503"
   },
   "SV-SANSALVADOR": {
    "url": "https://www.numbeo.com/cost-of-living/in/San-Salvador?displayCurrency=USD",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 503"
   },
   "NI-MANAGUA": {
    "url": "https://www.numbeo.com/cost-of-living/in/Managua?displayCurrency=NIO",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 503"
   },
   "BZ-BELIZECITY": {
    "url": "https://www.numbeo.com/cost-of-living/in/Belize-City?displayCurrency=BZD",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 503"
   },
   "GF-CAYENNE": {
@@ -3323,25 +3326,25 @@
   "DO-SANTO-DOMINGO": {
    "url": "https://www.numbeo.com/cost-of-living/in/Santo-Domingo?displayCurrency=DOP",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 503"
   },
   "TT-PORT-OF-SPAIN": {
    "url": "https://www.numbeo.com/cost-of-living/in/Port-Of-Spain?displayCurrency=TTD",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 503"
   },
   "CU-HAVANA": {
    "url": "https://www.numbeo.com/taxi-fare/in/Havana?displayCurrency=CUP",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 503"
   },
   "HT-PORT-AU-PRINCE": {
    "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Haiti&displayCurrency=HTG",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 503"
   },
   "BS-NASSAU": {
@@ -3365,8 +3368,7 @@
    "numbers": [
     100
    ],
-   "fails": 1,
-   "error": "UND_ERR_CONNECT_TIMEOUT"
+   "fails": 0
   },
   "GD-ST-GEORGES": {
    "url": "https://www.puregrenada.com/grenada-airport-taxi-association",
@@ -3380,7 +3382,7 @@
    "version": 12,
    "kind": "file",
    "hash": "ec21c8b56de18cf3",
-   "fails": 1,
+   "fails": 2,
    "error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
   },
   "AG-ST-JOHNS": {
@@ -3414,13 +3416,13 @@
   "CW-WILLEMSTAD": {
    "url": "https://www.gobytaxi.com/north-america/curacao/willemstad",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 403"
   },
   "VI-CHARLOTTE-AMALIE": {
    "url": "https://www.vinow.com/stthomas/getting_around_stt/taxi_stt/",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 403"
   },
   "MQ-FORT-DE-FRANCE": {
@@ -3440,13 +3442,13 @@
   "PK-KARACHI": {
    "url": "https://www.numbeo.com/cost-of-living/in/Karachi?displayCurrency=PKR",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 503"
   },
   "AF-KABUL": {
    "url": "https://www.numbeo.com/cost-of-living/in/Kabul?displayCurrency=AFN",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 503"
   },
   "TM-ASHGABAT": {
@@ -3468,13 +3470,13 @@
   "IR-TEHRAN": {
    "url": "https://www.numbeo.com/cost-of-living/in/Tehran?displayCurrency=IRR",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 503"
   },
   "IQ-BAGHDAD": {
    "url": "https://www.numbeo.com/cost-of-living/in/Baghdad?displayCurrency=IQD",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 503"
   },
   "LB-BEIRUT": {
@@ -3487,19 +3489,19 @@
   "SY-DAMASCUS": {
    "url": "https://www.numbeo.com/cost-of-living/in/Damascus?displayCurrency=SYP",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 503"
   },
   "YE-SANAA": {
    "url": "https://www.combien-coute.net/cout-de-la-vie/yemen/sanaa/",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 403"
   },
   "PS-RAMALLAH": {
    "url": "https://www.numbeo.com/cost-of-living/in/Ramallah?displayCurrency=ILS",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 503"
   },
   "LU-LUXEMBOURG": {
@@ -3512,13 +3514,13 @@
   "LI-VADUZ": {
    "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Liechtenstein&displayCurrency=CHF",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 503"
   },
   "SM-SAN-MARINO": {
    "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=San+Marino&displayCurrency=EUR",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 503"
   },
   "UG-KAMPALA": {
@@ -3531,7 +3533,7 @@
     100,
     15000
    ],
-   "fails": 1,
+   "fails": 2,
    "error": "HTTP 429"
   },
   "ZM-LUSAKA": {
@@ -3541,7 +3543,7 @@
    "numbers": [
     100
    ],
-   "fails": 1,
+   "fails": 2,
    "error": "HTTP 429"
   },
   "ZW-HARARE": {
@@ -3551,12 +3553,13 @@
    "numbers": [
     100
    ],
-   "fails": 0
+   "fails": 1,
+   "error": "HTTP 429"
   },
   "MW-LILONGWE": {
    "url": "https://www.combien-coute.net/taxi/malawi/",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 403"
   },
   "MU-PORT-LOUIS": {
@@ -3569,7 +3572,7 @@
     150,
     1000.2
    ],
-   "fails": 1,
+   "fails": 2,
    "error": "HTTP 429"
   },
   "SD-KHARTOUM": {
@@ -3622,7 +3625,7 @@
   "GQ-MALABO": {
    "url": "https://www.gobytaxi.com/africa/equatorial-guinea/bioko-norte/malabo",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 403"
   },
   "TD-NDJAMENA": {
@@ -3662,7 +3665,7 @@
   "ST-SAO-TOME": {
    "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Sao+Tome+And+Principe&displayCurrency=STN",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 503"
   },
   "LS-MASERU": {
@@ -3706,7 +3709,7 @@
   "KH-PHNOM-PENH": {
    "url": "https://www.numbeo.com/taxi-fare/in/Phnom-Penh?displayCurrency=KHR",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 503"
   },
   "MM-YANGON": {
@@ -3723,7 +3726,7 @@
   "TL-DILI": {
    "url": "https://www.numbeo.com/cost-of-living/in/Dili?displayCurrency=USD",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 503"
   },
   "WS-APIA": {
@@ -3743,7 +3746,7 @@
   "VU-PORT-VILA": {
    "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Vanuatu&displayCurrency=VUV",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 503"
   },
   "SB-HONIARA": {
@@ -3758,8 +3761,8 @@
   "NC-NOUMEA": {
    "url": "https://juridoc.gouv.nc/JuriDoc/JdJonc.nsf/0/1FB8C2DCC4E9744C4B257B46007EA695/$File/8891.pdf",
    "version": 12,
-   "fails": 2,
-   "error": "응답 없음(시간 초과)"
+   "fails": 3,
+   "error": "UND_ERR_CONNECT_TIMEOUT"
   },
   "PF-PAPEETE": {
    "url": "https://www.service-public.pf/dtt/wp-content/uploads/sites/47/2023/12/affichette-maj-avec-tampon_2023_page-0001-scaled.jpg",
@@ -3778,7 +3781,7 @@
   "FM-KOLONIA": {
    "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Micronesia&displayCurrency=USD",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 503"
   },
   "MH-MAJURO": {
@@ -3812,7 +3815,7 @@
   "EE-TALLINN": {
    "url": "https://www.err.ee/1609536736/tavataksoga-tallinna-lennujaama-soitmine-kallineb",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 403"
   },
   "UA-KYIV": {
@@ -3848,7 +3851,7 @@
   "LT-VILNIUS": {
    "url": "https://e-seimas.lrs.lt/rs/legalact/TAD/dcc41e80d12e11e6a476d5908abd2210/",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 403"
   },
   "AZ-BAKU": {
@@ -3911,7 +3914,7 @@
   "LY-TRIPOLI": {
    "url": "https://www.combien-coute.net/taxi/libye/tripoli/",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 403"
   },
   "ML-BAMAKO": {
@@ -3934,13 +3937,13 @@
   "NE-NIAMEY": {
    "url": "https://www.combien-coute.net/taxi/niger/niamey/",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 403"
   },
   "GN-CONAKRY": {
    "url": "https://www.combien-coute.net/taxi/guinee/conakry/",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 403"
   },
   "LR-MONROVIA": {
@@ -3960,7 +3963,7 @@
     100,
     300
    ],
-   "fails": 1,
+   "fails": 2,
    "error": "HTTP 429"
   },
   "GW-BISSAU": {
@@ -3971,7 +3974,7 @@
     100,
     500
    ],
-   "fails": 1,
+   "fails": 2,
    "error": "HTTP 429"
   },
   "EH-LAAYOUNE": {
@@ -4015,8 +4018,7 @@
    "version": 12,
    "kind": "file",
    "hash": "720bac61842e85d3",
-   "fails": 1,
-   "error": "HTTP 403"
+   "fails": 0
   },
   "VA-VATICAN": {
    "url": "https://www.comune.roma.it/web-resources/cms/documents/TariffarioTaxi_giugno2026.pdf",
@@ -4056,7 +4058,7 @@
   "GL-NUUK": {
    "url": "https://www.combien-coute.net/taxi/groenland/nuuk/",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 403"
   },
   "TC-PROVIDENCIALES": {
@@ -4157,19 +4159,19 @@
   "SH-JAMESTOWN": {
    "url": "https://gobytaxi.com/africa/saint-helena/jamestown",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 403"
   },
   "SJ-LONGYEARBYEN": {
    "url": "https://www.gobytaxi.com/europe/norway/central-norway/longyearbyen",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 403"
   },
   "TV-FUNAFUTI": {
    "url": "https://www.milehacker.com/travel/tuvalu/getting-around-tuvalu-public-transport-taxis-car-r/",
    "version": 12,
-   "fails": 2,
+   "fails": 3,
    "error": "HTTP 403"
   },
   "WF-MATA-UTU": {
@@ -4202,31 +4204,34 @@
   }
  },
  "alerted": {
-  "fail:KR-BUSAN:https://www.busan.go.kr/news/snsbusan04/view?dataNo=68131&gugun=Next": "2026-11-30",
-  "fail:KR-GN-HAMAN:https://www.idomin.com/news/articleView.html?idxno=2015711": "2026-11-30",
-  "soon:KR-GN-GOSEONG:2026-12-01": "2026-11-21",
+  "done:KR-GN-GOSEONG:2026-12-01": "2026-12-07",
   "gone:KR-CB-CHEONGJU:100": "2026-11-30",
-  "fail:CN-SHENZHEN:https://www.sz.gov.cn/ztfw/jtly/wyc_184756/ggjtcx/czccx/content/post_4888409.html": "2026-11-30",
+  "fail:KR-JN-GANGJIN:https://www.gangjin.go.kr/www/government/notice/gosi?mode=view&idx=23929": "2026-12-07",
+  "fail:KR-JN-SINAN:https://www.news1.kr/local/gwangju-jeonnam/5220596": "2026-12-07",
+  "gone:VN-HANOI:20000": "2026-12-07",
   "unverified:VN-HAIPHONG": "2026-11-23",
   "unverified:VN-DANANG": "2026-11-23",
   "unverified:VN-CANTHO": "2026-11-23",
   "unverified:ID-BALI": "2026-11-23",
   "gone:TR-ANKARA:100": "2026-11-30",
+  "gone:EG-CAIRO:125": "2026-12-07",
+  "gone:ZA-JOBURG:14": "2026-12-07",
   "unverified:ZA-JOBURG": "2026-11-21",
   "unverified:ZA-CAPETOWN": "2026-11-23",
   "unverified:ZA-DURBAN": "2026-11-23",
   "unverified:ZA-PRETORIA": "2026-11-23",
-  "fail:GB-MANCHESTER:https://www.manchester.gov.uk/taxis-and-private-hire/taxi-and-private-hire-passenger-information/taxi-fares-and-charges/public-taxi-fares-and-charges": "2026-11-30",
+  "fail:GB-LONDON:https://tfl.gov.uk/modes/taxis-and-minicabs/taxi-fares/tariffs": "2026-12-07",
+  "fail:FR-LYON:https://www.rhone.gouv.fr/contenu/telechargement/67519/454692/file/Arr%C3%AAt%C3%A9%20reglementant%20les%20tarifs%20taxis%20dans%20le%20d%C3%A9partement%20du%20Rh%C3%B4ne%202026.pdf": "2026-12-07",
   "unverified:BE-ANTWERP": "2026-11-23",
+  "gone:BE-GHENT:2.6": "2026-12-07",
   "unverified:CH-BERN": "2026-11-23",
   "unverified:SE-GOTHENBURG": "2026-11-23",
-  "fail:RU-MOSCOW:https://taxi.yandex.ru/moscow/tariff": "2026-11-30",
   "unverified:RU-MOSCOW": "2026-11-21",
   "unverified:RU-STPETERSBURG": "2026-11-23",
   "unverified:RU-YEKATERINBURG": "2026-11-23",
   "unverified:RU-NOVOSIBIRSK": "2026-11-23",
   "unverified:RU-KAZAN": "2026-11-23",
-  "fail:US-CHICAGO:https://www.chicago.gov/content/dam/city/depts/bacp/publicvehicleinfo/ridesmartchicago/chicagotaxiplacard2026.pdf": "2026-11-30",
+  "hash:CA-TORONTO:3a1abcad9bb7a877": "2026-12-07",
   "unverified:NZ-WELLINGTON": "2026-11-23",
   "unverified:ET-ADDIS-ABABA": "2026-11-23",
   "unverified:KE-NAIROBI": "2026-11-23",
@@ -4247,6 +4252,7 @@
   "unverified:RO-BUCHAREST": "2026-11-23",
   "unverified:HR-ZAGREB": "2026-11-23",
   "unverified:BA-SARAJEVO": "2026-11-23",
+  "hash:MK-SKOPJE:8b342f86c19272ea": "2026-12-07",
   "unverified:MD-CHISINAU": "2026-11-23",
   "unverified:BY-MINSK": "2026-11-23",
   "unverified:GE-TBILISI": "2026-11-23",
@@ -4254,6 +4260,7 @@
   "unverified:IS-REYKJAVIK": "2026-11-23",
   "unverified:PE-LIMA": "2026-11-23",
   "unverified:VE-CARACAS": "2026-11-23",
+  "gone:BO-LAPAZ:12.5/60": "2026-12-07",
   "unverified:BO-LAPAZ": "2026-11-23",
   "unverified:PY-ASUNCION": "2026-11-23",
   "unverified:GY-GEORGETOWN": "2026-11-23",
@@ -4338,49 +4345,63 @@
   "unverified:NF-BURNT-PINE": "2026-11-23",
   "unverified:CC-WEST-ISLAND": "2026-11-23",
   "unverified:CX-FLYING-FISH-COVE": "2026-11-23",
-  "news:https://news.google.com/rss/articles/CBMif0FVX3lxTE9uUzZzbkh0b2JqWm94S0p3XzZPaFF2djEwOFc3LUlSamVSYUFrYmlNN1dvMjg0SHl4MUtvcGxBV3MyNUs2NzV4Zk1ObkNYSFI1blJGSWVhZlZ4cmV0SEh4eTBiaVg1YkV5YnlZUUdtWkRVQktLODNWT2QxSFQ3X0E?oc=5": "2026-11-30",
+  "news:https://news.google.com/rss/articles/CBMiaEFVX3lxTE10S3NYQUtUWlVNSkpQV1k5dXpnYmk5dXFJUzJ3aG44ZTg0X0llWWNrWUR1eVRSbDVmbW1VZWcyUTJmcDI0Y2ctRktkRjNUQm0weE9sM1Y1NG5GVk53VVJ4NVl0U01FZE95?oc=5": "2026-12-07",
+  "news:https://news.google.com/rss/articles/CBMibkFVX3lxTE5fV2oySk9ScWNfNWpDeGw1UC1JWHRBSWFaUlgtSFg5cVJlR292anVPbldCb2dzZ3Bsd2NwZFotTl9qQ0xYWXlXNDYxb0sweE0wSDJOUE9aWWNpNWdEUUgya2htd3NycUN4ZWlVQnhR0gFyQVVfeXFMT2RDdC1aMlFhTWc0MVpxRU1OeGQ1Nld4ZjgyMFJ1Mk5va19CNHJOYTZwN2d2WHhMTEIySWVLdlZ3TnZrVEdGQzAwOEJ4VXJyTWF5SXFPb3N3NEJhMGlZRmx5V2lzOGdlOGczMDRPSTdPSkFB?oc=5": "2026-12-07",
+  "news:https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA4SmJPY3Mtemx3dFdTWlpxOG9fdjJlY1ladFA0X0ZrampaWVhjYWdxUFp2LWRKRktzOXY5Z3ZReWdBQ2ZYRlNwOGQyWTVJa2w2bW9RTU90djctN1lWNWo1bGt1eGpyS0U?oc=5": "2026-12-07",
+  "news:https://news.google.com/rss/articles/CBMib0FVX3lxTE5USk9YVnJRcnRwU0JjXzJkN2VnUGRVNjc3ZnJKY0JMV1I5M05RZGgzSXlXQVBpUmhiNjV3SWs5WWxwdTlQZ25CMTctTjk2RkNuWFFWcm8xeG5YSThYdVAwUl9KSktGU0tScDFXSk4td9IBdEFVX3lxTFA0Y09JTWNZaFhsVDk0U2ZFa184YTg4SGVDem9JX2FHdV81YTViQ0FBNVc5Y0ZfWWRKTFRnbXpHQ3JyOVQwOTJHRkpYRThOVERHRUVpQXpOc0phLU5ablQ4bnJQSk5hSXBMT0Z5UlhBd1VVbDZn?oc=5": "2026-12-07",
+  "news:https://news.google.com/rss/articles/CBMiXEFVX3lxTE1uTUpDcW1OTFUtQU1reGt2ZTY1WkRsTlBNTG1DYmNwaDVFQkx2T1BrRUtLVkkwdjlMOGh1bGs1MkdPS3hWY0p0aUhmclM1YXNsZDhFOVJpdWpScFkw?oc=5": "2026-12-07",
   "news:https://news.google.com/rss/articles/CBMioAFBVV95cUxOSWZXUUhyQ0c5c0ZQamwxYXctcC1NaExBQ2N0TEFhalVRNEdnVFd0b202U3NTNUhMVEh3Y0xRRVYzZFhRVWxtWklNak9DRXRjdnhVS1B0X3ZKSEFFR3BxWjc3ODl5cVpXSzYwQktoS1dlN1dXSlN2RTcybWUySTk4bFhVdXl3SzlyMVJtc3lNOGljOXZMQTYtVnRqQ2d6c3pN?oc=5": "2026-11-30",
-  "news:https://news.google.com/rss/articles/CBMisAFBVV95cUxPdGU5NmVwU0R0aFo3Mm1CTHNNZTJ6YS1iMTVTdExzY011LUJjc05oSUFYTkZkMW1TZmxKMzU4QlRWcHY2RU91Z0UxajBZeGZEWTRkUHpzM3ZKX3Fqek5JOUtla2d2Q3pfNlhyX2ZOZUk4X0NqZjd1M3JjZXc1dnhOZ1NYR3AwWXVaVUpFNUV5Q0lfazVzdFNmUXh3czNPTTg2NWZlTFUtMTN3UWxZdm9zZw?oc=5": "2026-11-23",
-  "news:https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMEJ4dnZPbElBd0gtSVpZdTlGR09WVnkxNEhHcGZPMnJYcUJ0YURoaXRJMXotdUNRd3lRa1RIRE13T3FBbFhENnhFc0N0azJwenhEWmktTVNDU0xqY2U3WEthVFBIa0pvZUdCUVBHSTZCRHJ4QmxfOVFIdTNwMS05aW9QZDhUeDVndXJ6d3JhNmRYcWo1VnJ5Mnhua1ZPSS0wallySUhsaUJYTXcweUxFNjdDck92MHpyUkJlanUxZTA5LXFIcGN2Rkc1blNDMVBsUlFrV3dRUGc0MVV5WExv0gHkAUFVX3lxTE9kZExPX08xZTY2QUtDblNIOFROVHVOZ0RvbkdfZlpBeXZjNm9PQmUyNk1VWXhObmFnV1ZkQ19HZ0NMNUNJU2dqVVZINGZzbUpRVTNNSUFBOUlfbjY1VHBKazlhM05mMTdlOHp1VVRIa1BrYTZMdEZLOWFTYmZOcF9xLVlyYlVxQ0IwSHVQd0FiQkEzZ1ZuVFRtcTZnVWlwcHRVa2ZHX2l4ejRnVzBMbHdhTkt4N3hrOTFCcU9LdFZGT1MycDF0UklNVVAtTzFGTnJJWlR1NVAtRUJSNGd1YmpvMlFDbw?oc=5": "2026-11-23",
-  "news:https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRi1GaGRsanFkQzJJdUNEdkJ5QWFTN3M5TGVrMlJYRFlPWHpRZ3dia0x2cWx2ZV9OTWdzY09pNHZwb2xmUUdSNXItZXNDY3NXUHI5amZnc0xkX3JXcm01ZGtOR3J3bXI2bHpidGZ0U1Zxa0wyU09FRUpKZVAzS2Y1anpGaV9rMWVrY1dkdnlkSFQwbVpoandvbDRzZW44UlVkRXRiM3RWX0EyeVRmbTFXX2loalhhUXpSX2FzaVlTcUJRdDcxaGsxTXBsMlFfX2dEQ0pKQ1V5R0czeGJSVHl2RGR30gHnAUFVX3lxTE1VYTY1WVJsamRnVWVQdzctaXNrOWE1Vnk3X0RuZEpSVE84cDh3Y0NweUdUZUpjZGRzLUpOUFZCVEhXZDdsVmViYWxHbmtqaldzYm82cWsySkFZOUgxMjJyQWVibllod1NvelJ3X01OdU1NS1hlVGRjYzlvQTNEaDJQTzFBYTM2MUNuVnJYZUQ4S0xrSmc1aXVYX0NYeVhfZ2E4dnUwSHdRWUJwMno1WE9ZT2V4MVpMTXFza3E5bzBwUFZTS0JxNm5fNlpqMmhXb2ZhRFpXQ0luMHFhN0VOYVYxUHo4UWZYcw?oc=5": "2026-11-30",
-  "news:https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ2JYNHgxcFg0WkRHUEVUbFVEWGZXUkp3RWdUWWt3dVVmQ3dQUHhtR3VBVEp1LVJVZUtMSDVmWFBKcmxmWkt3VHM1QjFjUmZCZXI3RzBDc19RYjFvcWN0UUNpUzRuNEVjbTVDdFFYLUdPejh6SU1OeHIxajdzbVl1UFNrenRMbWlUTF91bHhBbGZ0NTQxMHMzR3prQlZJSm1MSTVqdmFKYlM?oc=5": "2026-11-23",
-  "news:https://news.google.com/rss/articles/CBMiwAFBVV95cUxOU18zSnVXWjd2RF9nRWJYWFBuQWItaDNtNVJ5QTZqdmUxOGlseFhpT01GX2ozZ3AxcFotUDZ6NDBtYTl5dGJfWXdJWVJPNDBrdG1uU2Q4ZlVLb3pRa2FZcEN5TXBTTS1UZ0c5a0Fub2hwOXdJZnZTY1I3Ylg4bDBiSW5wRXduRHRrWDdOdm9IVFluZi1Ra3VaTVR0akxqdzBTRTNYYzJUOC13S1pvVTgwLWVjbnlzWVR0N0Q3V3Q3UTM?oc=5": "2026-11-30",
-  "news:https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hdG5NMGxNUHhQWEJrT2dHc3d0cnl5cUdxSTFtam01aGs4M2w3akloSExXNDFmTkRRTmtOak9QckpjeXdSalplUjRDU2N4cHJhRDJOd3ZyazE4Ukc3Ulh1UGlmSDEwTXM?oc=5": "2026-11-30",
-  "news:https://news.google.com/rss/articles/CBMipgFBVV95cUxPMHJSeDRPQkE3LWc3UG94dW5vNHQ5clh3bzRUSzJvVlFOYXktZjNETTZyeVdfYkFBMHd4czVwTTVFVHVJUGs2ZXBlQnZMcDVnMVFsUDZ2QW4wWTFEY2RSbWx5bDc0Wk5IMHh2aUIxMDNaSTZlOWNLa3BUeVYtZHdGQmFaZGUzUS0zS1Rlb3EtQnJBYldDOFFnZWdEaVl4S1JnT2xaQ1Z3?oc=5": "2026-11-30",
-  "news:https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRjFBTnh1bWFDcFdFdllpSXpPckhUZ2NZM1JyVG9iamxCSUw1NHl6dVlSZy1LSUFsZm1Ld0ZPcGZfUElVUDVwQ01ZMEdOTWl6a3pvdjQxbWJSVjAzYWVMaEFMaHBKbTB1R1RoeUNsR3JRX296Uk91VUF4NTdXNXVRX3ltWXhLUkRPdVQ0?oc=5": "2026-11-30",
-  "news:https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWGs2ZUFlQkVHYU90eGw1Z0J3WlBSb0d1eEJ3MEhZSUpubWtEeHdzVGtSZ3dLRUotazJaRC1KNU5sTlRleVJCOHdhOF95NVdWMnF5OXNIaDVKWDdBU0VweXU1S1hOYjVDNlNGTjBwZVAzcDZDd3U3ekh5RlhVWTNLR284YkhnUGd1SEhkazRJRGxtUndCZHE3bGZieWljQzJFVTdzbjdGTmhXSm9SS2dNYUxqV1pZbVdYTkVwUy00QjRMd25Lc2ZQcndCb2pjaUdWa2c?oc=5": "2026-11-30",
-  "news:https://news.google.com/rss/articles/CBMiygFBVV95cUxNNkczdTlmZTVPazNOY1lCMEt3dDRHSFZxRVJmc25VbU1SSmlaLUNhaHQ4Qi1MTXBicDN6djlMbVBVT3R0T2ZGWWxLVWlwYzZmSlNLa0lRalVhektHeDEtVWY3dmNsMlVnQmRTNzdoMDlEVlVVY0xGNGUtVXo2S2ZFaGhDa2lYbHVsZ3Vua1FGeGN5M2lCSFFCQ0l3TXpjZ1ozOVhWV05TRVpIb0hNdnlmNVY4Si1ySU9ob05zcDRKYjk5U3NqVXVpV09B?oc=5": "2026-11-23",
+  "news:https://news.google.com/rss/articles/CBMijgFBVV95cUxOdG4xX1hrSjNIa3FfMkdWOW1BSFFjdTdhblRzQWFaMHhKQnBqeHhKSVNRN1pCOHRZNTVHY0twekdYajN2T2VSejdubXktWjBTSWRLRkxYdGg3NkdSUElFaFlwS05ZSU0tektWcTFUMlE4TFdfZnFYNi14bHB5VDFlaHpMbTJVV2Y1TjhLcE93?oc=5": "2026-12-07",
+  "news:https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSDd0b3ZURE5hdTV2X09VN3lOLUI0MmVQeGlCZENTRTFaLWROMjdwVFVOeTNCWkw5czJCcHdPWWY5M2M4bmEyQmpLNnR5TllDZW45Ri0yMG1NSWdCOTM3X0x2YlVIV0lqX2U2NktxMWtTVnptWW9OUXFDQTE1M1IyM043ODFJcWJRTGZVMHpPWjUtUGFjbnN6TXFFTlJ3enhGZTBueEF3bE9PQQ?oc=5": "2026-12-07",
+  "news:https://news.google.com/rss/articles/CBMisgFBVV95cUxOSG5JN1FtLVNDaUZvSERrbEIyaDNfc3BsYU9sNkVzTFU5clhVc2tsZG9yb3AyX1hrb3hmU0dCZVNieWI0SXVMczhyQXpCdkRSVUNzc01tdi1pWGVmaEhiTkkyMENqSk9PemhRUjZOMVVGc2kzUWVYQXc5N2w3eVRTZlRISlZla0VyUnRDRm52YmpqbTZ6NG9xZGhtSHJrdzY2ZVN3aEJReVZHN3djdjJJWkFn?oc=5": "2026-12-07",
+  "news:https://news.google.com/rss/articles/CBMieEFVX3lxTFB2VmJfYlh2RnpxbUk4QlFISlR5N1V2RHduN0p5a1ZvMGZVd2FYVlNmbzlFSWROSjg3UGxiSFJEeWxWeHJLZDlycUNPdFhNQUw0dDNYcnFJdGg2NXEtMDJlMGFMQWVhQkw1ZEhudG53SzV1MVFfd1RLNA?oc=5": "2026-12-07",
+  "news:https://news.google.com/rss/articles/CBMitwFBVV95cUxQWlZsU09EVjl1amdEYXpfUzdPUHdvS3VqSTRzR3EwbHZSM05TYUhPY3Y1M1kzdE9LZmR6MWd5clZWTFNHVUxGdFBLTTFQX1pGVEhWM1BYbmZnYm5LWmZ2RWxRMzIwY1Uta3lFZHQyRG00UDUzYXdISThKUVR0alR4Qi1Xcm5seF9Ga0lPNGtpNVVlTDltS0VOUTFlTFh2a1h3Y1Jzc0dodGFwdVVuQ3E4RDA1S0RNNms?oc=5": "2026-12-07",
   "news:https://news.google.com/rss/articles/CBMi2AFBVV95cUxOd2JmQUZMdVM1ZlRRSXR3akM0eTZKRWw4RHQ5UThjN3ZxMXZuT3ZUcEtDQW9rck81c1dCMVV2YXJSNlUxd0xCTlFSbFlZVkFaTkFmVVlYM1lfQ2dvZ1pjLUEyZW9Db2RGUzJWSWlfRnRyeGpxQjZ5QzhFN1RoTUlvZnc2MW9uR1lLdFNVZHN0Y0dsdmo2TVRxSVY4LXNaTkljd1dLMzhLdnZ1RmNTWHhEMy1UWjk5Yy0wakVDYy1pUHJwbTJUMUNZOW92ZHA3ZjFYR2lGdk1YR1HSAd4BQVVfeXFMTV81Tm9Wb0pMdjZwUGUtMlFCSUxKQ29pcHhxelVGVlF2WkNCR3o2WmhaS1hnQWdGQ1RCVFYzVWd5MXBrbEV5c0hHR054OUVYR0YzRGlsdTZqLUdjLUFsSDVzMnR5YjRrOWpYQWNtdUliM3pLb1JSWlBYbzE0SXkxd0IxTTQ0ZVI0U0YxTmtRS3VYMENMVjQ4TnhyaFFHbTJhYldlWDVRNmkzdWRqTkJxRGZwUFF5dlRrQzA3RXFpS1pUSHRHNXBTeWh0OTI4OUlKRGlnOWxvQWVNWnREMjN3?oc=5": "2026-11-30",
-  "news:https://news.google.com/rss/articles/CBMigAFBVV95cUxNWThQamlKaFZVdDdHc2luQzk1NXRabWp6TWs4RFBuaFNwTTU2WGNmcmw3TDVSLUN0M0NubHVMNW5VSU5NdU03cm45RVVNN3dMdUgxM0JDWGJFMllXRDBoSEVqQUxWeERlc192a19zMW5KZjU2TGY0dlpRdkpWcklkUQ?oc=5": "2026-11-23",
-  "news:https://news.google.com/rss/articles/CBMiY0FVX3lxTE9hZFRRMUJrSDV3Z1FlRDJzUXItSzk1YUZZY05STDNpa21HN3JqUUlUU3lYRzlweWE3UEhYWUg4RnFjWTUyRHVnd3VvZjRqekN4Q0Y5NnViSnpQcEQzdVNJV0liVQ?oc=5": "2026-11-30",
-  "news:https://news.google.com/rss/articles/CBMirAJBVV95cUxQQ3hGUXVzcWUxT2JONU1MNHdHN3JQUmRHN19BcG5ZOGphVXZLMk4zcWRnY1FZX3FZWXFxQkpwZU1QWElFY0ZXNUsxeUh2cTZfdjJhRXgzbzh1ajIwUW5MRV9JdWk1UWVGWEhCWm5mNHFyZzZVZ1BPVkF6WlFuSHVET1RUMFhySnNFNWVLX0FXNGY2Znk3TnI3Yjd4dzRZVDNFZlVzR2E4d3I1NVRkV3N0NS1aeGZZVGphMTA0c3QtNThYZDBoUlEyMUZaZHVqSG1EOVZRMmFDYUczMFNodGNaUERQYXI4VFYxSGwwRktsZHFvanE1WjBuOWhJNUZzSFhvOEpTSVVWekxDWU5EcmNSSm1LVGFjS2t6V0lhTEtpT08yaC1GSjNrWTViYmfSAcACQVVfeXFMTWVMLW5IOE5xTGh6Wkx0Q0toS0dlZExFU3ZUV0xjbWRTVXVuN2FpVmdhbG1hR1VDSUh6V2d0WFBQLVhKWmxxS1RWSTREall4T29EcUpBMkRITFhLdTNfTGNCYjFTTTdqRVd4RHJJV3Y0NGl4Z0h0ZU5LUHA0RDBZeWFERmJyVVNRN3dGa0dUX3pmU0gwOTlXR2F4X3FBNGQ0eGlnQkQzZkFnRVlrcHhaeU5pb3NXVVZQVWdfeV9qNFIwenhqaG1CTkVJQ3JlZG9rSmx3eUtERXRrV3E0and1N3FyT2luTk9YNTI1MmJPTHMwTzZpQjRxSlB0cnlJZWFna0JWNGlBTnZiRkI2TloxM1pDMjFqU3NjYmhsQzU3Wl9MSHZWYkVZSWRDRlpOUzQtMDhadGw0cVJDQ1JLVmJjY0o?oc=5": "2026-11-30",
-  "news:https://news.google.com/rss/articles/CBMisgFBVV95cUxOclpndGJpU0tmSjdiN1g5RDYyMlM5YWJvZ1puUFpYN2JHMmxUTW9VcUNpNDdwX2NQR2hjdnk2emRqTnFuelBVZE1wLXNiVDRaaThSV0pJdEJQb08xZ2tlUE9ZeDNMRktHeWtMbVFSSWZnTUZRUzFiSVRtb2V1a1dwM3ZjREQwSktMNGlMRFdvYjF0QVFBcExWWERkdllOeHZLUkp4TWFzYkNvZTU2bFFsTGxB?oc=5": "2026-11-30",
-  "news:https://news.google.com/rss/articles/CBMiigJBVV95cUxQQWRQNTZGX1ZKQlBxSGdWSlVselIzdDI5MlBZN25keC1uODFFVkMwWjdGRmU2SDI5d0JpM19OUmo0b1VGQmlIX3RFUG8wN3FieV9vMXFqMVExQzJQeUxnYXhySHRWUmdQdDBNZk5fcWg0R2Z2LTVmUlY1eDBBMk5fSHJSLVBWS0tJZm1zMWVxMkpzN21PWWVuY01vWDRuTl9vbU14Wlh5Y1BPX3oySWhEWE5jYmxUMGdKZW1BVWpWRmdabExVVXBqM1RaWE16aVdhOWFkSkVzNVZCVk8xQkppSjU5RU1oSEhpcjNrYmpHalZoMGoyNFVjbHJ3eDdHMld4WTZ0bG9iVEhoUdIBngJBVV95cUxPVXVoQThmUDFqWHQ0dGpFdzZUZmxyaUlSNVV1QU1icnR6SERINHdycVJOcERuM1Z6Mlpfekx6aXFzS1dpaXpGdWE0VzNHWnNBSmF5STVpbWNnb2VRZkhibGNfdEZqcGJxa0JwOUpxREJmQ0ZnRU01R1NHbVQ2M25GYU81R0VmLXhfNUEyYm5TOEROU1F0Y0FIaEdmeEh6ZjB6X0EtVWJZZkhYTk1JUy1BOUdtMVk0cm50WDNHZTlsSDZBQUk4RUZHUE9wbzZyaF9COG1tMndaSDJ1b2lyZEZVMTVqR1l0ZVN0T0IwRjBQVG01V3QzbF9sU2NNRlppS0xYeGhISHdPR2lqam45cHhUdzNsUGNwZHpyY2R3djJn?oc=5": "2026-11-30",
-  "news:https://news.google.com/rss/articles/CBMipAFBVV95cUxNbTh0Vk0yWE02dTlRalJROUJCTmJjcjMzUG5aN1RJRE1yVTdLazVhVm9OcDZ2M09KTHRHYTExSnRyRXFzdEwwZ3hVRE04aDAzV0N6aVd3RGpXaHFfU3RaYVY5WFZfeURfT3VFa1pnZnVDWUlpeWQwanBKNDVGTHl5SzhNNWlCX3lJSGE0TTA3RVQ2bmdKVG1oVjFuNEMwY253YWJwd9IBqgFBVV95cUxQRmVHRzNMSXh3dzJiRjN6c1k1ZHFKeUg0VVFEWXdRWlBYV2NWeTdzWkpfWXZaWWJiMkpscTk4SUpjSENfUkU1N2taUzhsOW9NYjJYdGNrWFlQRjVDdm12OFEwcTNhSlFYM2VHZm5JTS0yT1laMVNMT0JCdnlDRHZVeExRa0dfTzJlbGxZVTk3ZFY2WXprOUVvTTVZLWVSal9TcGUtN3RVWWxkdw?oc=5": "2026-11-23",
-  "news:https://news.google.com/rss/articles/CBMingFBVV95cUxOdEdhMUJNTXZmTll1SXQzam9TWnRUR3g3S183NUFKc25oTHROQ09IQ0d4bXE5Ym1kTHlCQXFsRl9kUXdYZnBWcFFYRzFQVk1tUjRZRHQtVzlKQzY5ZWhDN0E4YjFfeGh4MUgyRFZPcjUtMUl0dk9uUEZwSDFISS1xMDRnekgzNGgtdkRjeDc5d01sM2V6ci1TX3VUUzcyZw?oc=5": "2026-11-30",
-  "news:https://news.google.com/rss/articles/CBMiywFBVV95cUxQY3pZUDU2VnlEbFBUZnRfS0NtbTFQemJpcXZMaV9ZWWdGRnNBQ0NPdWZabk9aSUZYLS1IRFBoM1lZSzJQeGlULUhTazV5TmxxemZ4ZjI4SWZpZmxPN3NXbDNqZk1YZndBRHoxQUROdkFSUjlKSmVyNlJ1ZmItVG5ZMFJuVmdFRGw1MWYtbnJzeF94ZUJLLWVmWmhIM2ROYlVreVd4S3JOUFR5eDd5bG5FcEd4NnJ3YVNpUzA3cFlEUzhFeHF4aElxZkZ1aw?oc=5": "2026-11-30",
-  "news:https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaG5SbkhnQk1sc3pZM0pobFhYc1dRTjBBUFE5dnFxdkJPNVFuTWxucWpWQ1FPbEc3VkdJZ0paTS1XOVFlanlqNG9kZ1U0eXZfSXA2OXRneUNUUUVBYTlPOHM2VzZ1djRjaVNjcWxkTkYwaUUxSUxWNVhBRHVSZ1VZazAwU3ctZkl3SVdEVnIzV096TUppWXBYR2lhOG1rY3VEOXZQN2lzeG52eGlnUFZ2aGdmSUVEWjBKMXhIVzRna1JqRG1xVTlfQ3EzaDFmRmRIQ2FveGNkTQ?oc=5": "2026-11-30",
-  "news:https://news.google.com/rss/articles/CBMiywFBVV95cUxOX25CWWRpUGFfbmc1SWRDQ1ZKdGlPUlNTM3hicGkydXJyNnd4VHp6U2FHOTBlN2Z1TWZWZ3dUNkRSam9vUS1zQzBIZGljSzhVLThYZzJrNmZnTGp4ZVplZ1lsOUJtMURKTllwQlJyZXJSMENCTDc4eTFaQ0NRY2JLZUxNWmlQZTRlV253c0t2dE1ac2N3dE9xb0RNNEZLZ3NqYXk4blFlZXVPMnRYR2xKX3JsR2t0TUVnQ3hrTGdiVEJ4dnk3ZnRhMVRXVdIB0AFBVV95cUxONjY1cTZsTHg0YlI1SE82WTJJU1ktWW1UR2MyWGtDc083VHprLU0yMWhfU0g2TnN2SDhfZlZueUt6ems1TmlCMDlGS081X3MyYkRUZnNMT3ZhdVZ0MGJaSkJVWGU4eEJsTE80VE1ycHR1TUZSWEZnWnZyaWZWenJqVEUzSWxBSkQ4akpPWmhBcDFsLUtYYjJDVlRuY3BBMHVTRFJISUZiQjdSNDFJS3ZJSXB5ZWY1UHhZb2xVVVBHM0lkTkcyNmVvUnlPM01vckxU?oc=5": "2026-11-30",
-  "news:https://news.google.com/rss/articles/CBMickFVX3lxTE53amVXMm1acW5vbHFWQTk4Mlhzc3haamo4elJwbUtGaWVlSWV1NlAyZHRqd2VPNFZnd0dtcUV3N250MkVVbVNVU2RUeV9qT19hQ29BUkJUc1ZBQmhRWS1KRTNJQ1NDMHEyTzkwWGkyUXlNdw?oc=5": "2026-11-30",
-  "news:https://news.google.com/rss/articles/CBMiugFBVV95cUxNSlRGUTVpTmJPY1UwRm9IM21EbjFTRU5kZ2d5Y3BLZ1diN291cDVneVJUZmcxaENjUXdPZWdPVGVuXzdWNzJwZnFXei10RlBBaHhudldTaHFNb09PXzhnR1YxTHBtdTd1bnlFN0E2S0IxYnF2OTBid3dXNlI2X2NxWTk1QWNyUExWbXh5MzBWenhyTHNUcVNBUmtPLUdodW5hWElLWE5RbGdoOUxEMHFZX09EUGlHZm9BWnc?oc=5": "2026-11-30",
-  "news:https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTmltcG1wYjVKS3ExelU3d292aXhIc21icGwwTzdjSDJ3MWlzMmlfY1NwUTk3ZmJSdE1RdkxQS0p2NjJOYS15M1puMHpkLXhGS0E1ckVNSzk3TlI2bjctc3BReW1PaDNiWUU5Zm9xYXlESkpfNkF4MThwdWRUdWhsRzFSVEV1OEJFS2hCVy12SUNzY1dxX2NSTkdXTGhPeTJSa1hadVA2dmxrT3hXT1RrRkM5djRkQUNhOENUN0lqQTY?oc=5": "2026-11-30",
-  "news:https://news.google.com/rss/articles/CBMi-AFBVV95cUxONzJlanN4Z21rUVZ3RDhrellTdHdiRHFkc0ZUZ1JVTVdEeFJUNGRMVmdUZjV5NURQOElzNXMyY251ai1ORjYyU1R5WlRlZWFWNno5NjM2N2pWSEhSTGRlXzVMcEtnT1EtUktEdEtkQkI1V1VvcG1mTWtFdVB1SnNsMjJwci1ZQ28yVUdYQVFOTkxKM3lfOS0tSUVxWGxwb3l2M21JckdfUlNnTUQ2VzM5V1RhVExhNFJfTHMwal9Ra0Q3Tnp0bjNrVE1abF9aYkhnaXBzcmt4c0NYZXJvYzZpY2kwXzcyWU5UZWxPMEN1d1dQeHVoZzFwTNIB-AFBVV95cUxONzJlanN4Z21rUVZ3RDhrellTdHdiRHFkc0ZUZ1JVTVdEeFJUNGRMVmdUZjV5NURQOElzNXMyY251ai1ORjYyU1R5WlRlZWFWNno5NjM2N2pWSEhSTGRlXzVMcEtnT1EtUktEdEtkQkI1V1VvcG1mTWtFdVB1SnNsMjJwci1ZQ28yVUdYQVFOTkxKM3lfOS0tSUVxWGxwb3l2M21JckdfUlNnTUQ2VzM5V1RhVExhNFJfTHMwal9Ra0Q3Tnp0bjNrVE1abF9aYkhnaXBzcmt4c0NYZXJvYzZpY2kwXzcyWU5UZWxPMEN1d1dQeHVoZzFwTA?oc=5": "2026-11-30",
-  "news:https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdmdqR1o2aGlGQXpVN1JSSjMyOFBnMXRQZGtCWGRMNnFsQjJRUmVocHl5bjVYRVNnaFQzdXR4Rk1LSlMxOGxDcWVfcG9QNjlSODVuSGRwbFRiU1NQSi1ibElJVlhyYXZZQ0hQd2lRVkpGUUhweG15MVZwRnBEYWxPU0VRNHVtU29RVFJseEJxemd1cXJfUDRDdDBlX2s4Ukg4XzQtdks4Q29teEs3eU1fZENOYWFpMHFmRjlrSVN5QldEcWtnQnY5MFN1ejJOWFZ6LUg00gHYAUFVX3lxTE05TWVVdHpZZ2RqR0t2QkV0SHRnQVV0TEg3cVVBM1pIQ3phemFpYU9pSXNYOEJSVFFPOXZ3ZEFEUHpoVG5IZ2NSNDZsTzhRLUlINGpwdHM4R084dHdRcTJPUTlMbS1QWnhkbmRscVBmR0dPUDBCMlRURTA1N1R6WTJDMEZKRUNWMTNuWVVSS2kzUW41bEY1V3V0c1IzdDZXV0tBUC1GN0tqSFVlRE05bzVoTEVzQUw1eDkwMk9JMWRubzdsT09PWElrVTZXejJFLVRZb3A2blV2eg?oc=5": "2026-11-30",
-  "news:https://news.google.com/rss/articles/CBMiygFBVV95cUxOREU0UHFVZ1Y3NDVaSDIyRzZaZ3VmQlVXclZDbXRsYkJqUWIwOXNGbjE4TFFaa3BoUHZBX2c2QjdnaFN5b3EzM1dwRzRiWHZDRGFBZHNCSDNrRkdQRXd0SEVEZTE0Z3hEakc3WXB4SUVpanBEckRDT1B2OEl3X2FzYU9yM3htbjBoOXRyRXhqT1hGUE9IcTZGRWpCVDN3c3NVMU02V240QUoybHA4QzI2VE1JTWRGRjdqemhnc2M4RlgxbmlSV000NWZB0gHPAUFVX3lxTE50X0tTR19Lckp0VVpxMmh5ZlZFeklPUTluVGlpS29USThYNEJnUU80NmhrbkFOLUE4VlRBS0ZHX3VhLW9XQTRLdUlMZUk0dHd4MWV4MllzTlFYdG1MZGRIQzZvZ3V3eUpLb19naUlyd1RiMXNobkc1R2tHd2pDSkpWWTJ2NXJob3M0NXlOa2tMT0dnZmhrdFF6UXlGZHlRLUh4bVRoWUh2VVhQVDRoYTBKMllkX3V6NEZpb21iMzNQUGZQdHZzSDB6VW9Ic0ZtNA?oc=5": "2026-11-30",
-  "news:https://news.google.com/rss/articles/CBMivwFBVV95cUxQUWhwTS1uWk05Qk55N3hvTzZvbE40U0stdFhOSkxwQ0YtdWRETG5VcGpNR1RlOWg3R2MwVUNING9VLW13QU5xUW1LWU45NF9pbmgzTEIySUdWWTBhNjdVakR3cFZSRUtNZnlhSWZlR0xrR3F3SzdfYU5mNWNEcHNQR2gtd3JTenhyTW1BelRkam5nUnBFNVBVZS12cGpURWV3V0EycWRlMDRKWUYzeWJmaUtSY1VCNWt1dGNrb0RFaw?oc=5": "2026-11-30",
-  "news:https://news.google.com/rss/articles/CBMingFBVV95cUxQcGVLc2FCZHJJWDF0QUowZHNHLW5xYTM4RmttNGk2bmlUQVAwenU2ckRxTk42SnlWSzRWbVp4bXgxM3BvVWxJS215WjRhcGRpRS0tek15S0JXRTgyQjhHSm9ZV2JJVklEQUJNMVpoVTZmNGRpam9idGl4MFJmRTlZdDdtTXZxMkk3c19NZkVyZ0JRQjA5SVViX18xYzhOZw?oc=5": "2026-11-30",
-  "news:https://news.google.com/rss/articles/CBMipgFBVV95cUxOdFkwc2tkNTlKc0NCSG5TdVYteTFPN0FYY0Z5eG12enRMc0ZoYUJ0aTIwS2x4dExjbXhoRVFqbHlhWFpYOS14dFczMy1oMkx2VTZTeTVXWk5Sb2FReFdDUjRKMnNXZGFmaVZ5bThZVHZBY1pHVE9PcTZNYWxURG94ZUpvd2ZDMUs4ZFZyNmo5cTJxcUlkbE04UjhQc2haVHFRdkltYzdR?oc=5": "2026-11-30",
-  "news:https://news.google.com/rss/articles/CBMimwFBVV95cUxOVGtST3pNQ0FURGhTeVF0NUJGQ3VKSXdKZ1ZtZEtzY2xhek85YlUzQkVrSUtfb1lQaUNOOWk4Z1pZLVdnN05DMVZNb20wUDI3YW5iQ0lPcklENWc4QUdSQU0xR0VybkVZOWZnZDFyeTE5cUwyWG5NWGVrREtndGpLZFFKYUs5Q3A1bDUyVkRZMzhWemV2RkVpcmc0WQ?oc=5": "2026-11-30",
-  "rotate:IN-MUMBAI:2026-11-30": "2026-11-30",
-  "rotate:CN-GUANGZHOU:2026-11-30": "2026-11-30",
-  "rotate:JP-TOKYO:2026-11-30": "2026-11-30",
-  "rotate:KR-GG-STD:2026-11-30": "2026-11-30",
-  "rotate:KR-GG-A:2026-11-30": "2026-11-30",
-  "rotate:KR-GG-B:2026-11-30": "2026-11-30",
-  "rotate:KR-GG-GWANGMYEONG:2026-11-30": "2026-11-30",
-  "rotate:BR-RIO:2026-11-30": "2026-11-30",
-  "rotate:US-LA:2026-11-30": "2026-11-30",
-  "rotate:FR-PARIS:2026-11-30": "2026-11-30"
+  "news:https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUHpqX3dIVnVWRGxFU004YmdBQjExQ05aNmRQQzU5TTNZVjR4MjdyZDZkWFF2eXNkTy1sYVB2b0xPdTROSjNiLTgwY2pXTWxkaUlxcFhtZjdNOE9oUXlnRGdIczR3YV9vM0F2NlF0akZHbDBkOWZIcVR3aExUYXhXQjluT251ZnBSR1QyUm1rOXJHY2RzOGpzd0J2T0hCRl9mdUpZUWRTaXFhbHUxVE4yb3VvLUFrWWU5OWZ4cGpwem0xajFueDBBQkIwS3JaM3NhWFHSAdcBQVVfeXFMTnJ2dWtlNTRubzRqOVBwQ1NpLXVnbkJlRXdsSDU4R19KYzZ0MkN2X3JHS0J0MmE5U21pVmVsbkFXVjJkNDBNX05iX3A1anhuc09QQ0hIX253Ym10QjgyYnQtRzNFYTdRdWZ0a2RlSVRXdWtfV3pUZ2dhMDdocHdMRkdrU3pIY2hXSkpWbjRMSmlzbmFLSDZWdkY5b2xfcnpRRTUtVFNUSDk3X3BVcFZhaVBBVXFVamlFdWMyeXBKX0pVc3pDVnBXajlud0RINzJjRUZGTHJMcWs?oc=5": "2026-12-07",
+  "news:https://news.google.com/rss/articles/CBMic0FVX3lxTFBBMkkzZWd0U2FPN250M3NaQ3U2SWt3U1ZKUXY3Vi1uUEp0ZzZLZExZdklwbDBtaTc4ZDRoQzF1a1JHOVd5T2w4YTUzLXlXMzVqaUtaNVM4c2dtbVdjZjE1SmJncjdHZjdHYlhWT3Z1YmVSd1E?oc=5": "2026-12-07",
+  "news:https://news.google.com/rss/articles/CBMizwFBVV95cUxORWRaZ1l0WElTYVR5N1pxMkFIcmY5NXEwdklfMURxaFJtOHdjVjNVcm1yZms4X0hFdXB3VzJJamZzNHlELVZKRGJXRWZvalFrNGRQMFJTQ2FtNGNyajF0ZEpJcktTVE1fTU5DQzVWSTh6bjVrZl9hSW5qN0doT2ZOOE1HODlpdjV1MzFJUkhZV0R2R1l3Z1VDMzAxSHNBMXZfVW5CTEYxZGNib1dKYnVMZkNKNTFiem1ZTUVkbHFZYUxMTmtFSmpfa3l5WU9JRUE?oc=5": "2026-12-07",
+  "inflation:TR-ISTANBUL:2026-12": "2026-12-07",
+  "inflation:TR-ANKARA:2026-12": "2026-12-07",
+  "inflation:TR-IZMIR:2026-12": "2026-12-07",
+  "inflation:TR-BURSA:2026-12": "2026-12-07",
+  "inflation:TR-ANTALYA:2026-12": "2026-12-07",
+  "inflation:TR-ADANA:2026-12": "2026-12-07",
+  "inflation:TR-KONYA:2026-12": "2026-12-07",
+  "inflation:EG-CAIRO:2026-12": "2026-12-07",
+  "inflation:AR-BUENOSAIRES:2026-12": "2026-12-07",
+  "inflation:AR-CORDOBA:2026-12": "2026-12-07",
+  "inflation:AR-ROSARIO:2026-12": "2026-12-07",
+  "inflation:AR-MENDOZA:2026-12": "2026-12-07",
+  "inflation:AR-LAPLATA:2026-12": "2026-12-07",
+  "inflation:ET-ADDIS-ABABA:2026-12": "2026-12-07",
+  "inflation:AO-LUANDA:2026-12": "2026-12-07",
+  "inflation:NG-ABUJA:2026-12": "2026-12-07",
+  "inflation:SL-FREETOWN:2026-12": "2026-12-07",
+  "inflation:VE-CARACAS:2026-12": "2026-12-07",
+  "inflation:CU-HAVANA:2026-12": "2026-12-07",
+  "inflation:HT-PORT-AU-PRINCE:2026-12": "2026-12-07",
+  "inflation:PK-KARACHI:2026-12": "2026-12-07",
+  "inflation:IR-TEHRAN:2026-12": "2026-12-07",
+  "inflation:LB-BEIRUT:2026-12": "2026-12-07",
+  "inflation:SY-DAMASCUS:2026-12": "2026-12-07",
+  "inflation:YE-SANAA:2026-12": "2026-12-07",
+  "inflation:ZW-HARARE:2026-12": "2026-12-07",
+  "inflation:MW-LILONGWE:2026-12": "2026-12-07",
+  "inflation:SD-KHARTOUM:2026-12": "2026-12-07",
+  "inflation:SS-JUBA:2026-12": "2026-12-07",
+  "inflation:BI-BUJUMBURA:2026-12": "2026-12-07",
+  "inflation:MM-YANGON:2026-12": "2026-12-07",
+  "inflation:GH-ACCRA:2026-12": "2026-12-07",
+  "rotate:IN-DELHI:2026-12-07": "2026-12-07",
+  "rotate:US-NYC:2026-12-07": "2026-12-07",
+  "rotate:CN-SHENZHEN:2026-12-07": "2026-12-07",
+  "rotate:VN-HCMC:2026-12-07": "2026-12-07",
+  "rotate:US-CHICAGO:2026-12-07": "2026-12-07",
+  "rotate:CA-MONTREAL:2026-12-07": "2026-12-07",
+  "rotate:JP-OSAKA:2026-12-07": "2026-12-07",
+  "rotate:JP-NAGOYA:2026-12-07": "2026-12-07",
+  "rotate:TW-TAIPEI:2026-12-07": "2026-12-07",
+  "rotate:US-DC:2026-12-07": "2026-12-07"
  },
  "rotated": {
   "KR-SEOUL": "2026-11-23",
@@ -4402,6 +4423,16 @@
   "KR-GG-GWANGMYEONG": "2026-11-30",
   "BR-RIO": "2026-11-30",
   "US-LA": "2026-11-30",
-  "FR-PARIS": "2026-11-30"
+  "FR-PARIS": "2026-11-30",
+  "IN-DELHI": "2026-12-07",
+  "US-NYC": "2026-12-07",
+  "CN-SHENZHEN": "2026-12-07",
+  "VN-HCMC": "2026-12-07",
+  "US-CHICAGO": "2026-12-07",
+  "CA-MONTREAL": "2026-12-07",
+  "JP-OSAKA": "2026-12-07",
+  "JP-NAGOYA": "2026-12-07",
+  "TW-TAIPEI": "2026-12-07",
+  "US-DC": "2026-12-07"
  }
 }
