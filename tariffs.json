@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 14,
+  "version": 15,
   "updated": "2026-12-11",
   "countries": [
     {
@@ -33029,25 +33029,26 @@
       "symbol": "€",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 2.45,
+      "baseFare": 2.6,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 9.52,
+          "unitM": 8.7,
           "fare": 0.01
         }
       ],
-      "timeUnitSec": 1.79,
+      "timeUnitSec": 1.58,
       "timeFare": 0.01,
-      "slowSpeedKmh": 19.15,
+      "slowSpeedKmh": 19.87,
+      "minFare": 5,
       "surcharges": [
         {
           "name": "TARIFA NOCTURNA",
           "startHour": 22,
           "endHour": 7,
-          "percent": 24.76,
-          "baseFare": 3.05
+          "percent": 26.09,
+          "baseFare": 3.6
         },
         {
           "name": "TARIFA FINES DE SEMANA Y FESTIVOS",
@@ -33057,14 +33058,15 @@
             0,
             6
           ],
-          "percent": 24.76,
-          "baseFare": 3.05
+          "percent": 21.74,
+          "baseFare": 3.4
         }
       ],
-      "note": "무르시아시 택시 요금으로, 2022년 말 무르시아 주 가격자문위원회가 승인한 뒤 바뀌지 않은 것으로 보입니다(2025년 비교 조사도 같은 금액). 낮 요금은 07~22시(기본 2.45유로, km당 1.05유로, 시간당 20.09유로), 밤(22~07시)·주말·공휴일 요금은 기본 3.05유로, km당 1.31유로, 시간당 25.34유로입니다. 코르베라 공항↔시내 정액 29유로, 역·항구 출발 1.30유로, 공항 3.60유로, 짐 0.60유로, 성탄 전야·섣달그믐 밤 4.00유로 추가금은 반영하지 않았습니다.",
-      "source": "https://transparencia.carm.es/wres/transparencia/doc/Organos-colegiados/Consejo_Asesor_Regional_de_Precios/2022-11-18/Acta.pdf",
-      "verified": "2026-11-22b",
-      "confidence": "medium",
+      "note": "무르시아시 택시 요금으로, 무르시아 주 정부가 2026-04-27 명령으로 승인했습니다(관보 BORM 2026-05-05). 낮 요금은 07~22시(기본 2.60유로, km당 1.15유로, 시간당 22.85유로, 최저 5.00유로), 밤(22~07시) 요금은 기본 3.60유로, km당 1.45유로, 시간당 28.80유로(최저 7.00유로), 주말·공휴일 낮 요금은 기본 3.40유로, km당 1.40유로, 시간당 26.90유로(최저 6.00유로)입니다. 금액은 관보 원문에서 읽었고 시간대는 이전 요금표의 것을 그대로 두었습니다. 밤·주말의 더 높은 최저 요금, 공항 정액 37유로, 역 1.50유로, 항구·공항 4.00유로, 짐 0.70유로, 성탄 전야·섣달그믐·봄 축제 밤 5.00유로 추가금은 반영하지 않았습니다.",
+      "source": "https://www.borm.es/services/anuncio/842632/pdf",
+      "effective": "2026-05",
+      "verified": "2026-12-11",
+      "confidence": "high",
       "match": {
         "regions": [
           "Region of Murcia",
@@ -35023,6 +35025,1368 @@
           "Garray",
           "Los Rábanos"
         ]
+      }
+    },
+    {
+      "id": "ES-CORDOBA",
+      "country": "ES",
+      "region": "코르도바",
+      "regionEn": "CORDOBA",
+      "population": 360000,
+      "lat": 37.8882,
+      "lng": -4.7794,
+      "radiusKm": 10,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.86,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 10,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.41,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 25.56,
+      "minFare": 4.85,
+      "surcharges": [
+        {
+          "name": "TARIFA 3 (madrugada del viernes)",
+          "startHour": 1,
+          "endHour": 6,
+          "days": [
+            5
+          ],
+          "percent": 57.5,
+          "baseFare": 2.84
+        },
+        {
+          "name": "TARIFA 3 (madrugada de sábados, domingos y festivos)",
+          "startHour": 1,
+          "endHour": 7,
+          "days": [
+            6,
+            0
+          ],
+          "percent": 57.5,
+          "baseFare": 2.84
+        },
+        {
+          "name": "TARIFA 2 (noche)",
+          "startHour": 21,
+          "endHour": 6,
+          "percent": 26,
+          "baseFare": 2.27
+        },
+        {
+          "name": "TARIFA 2 (sábados, domingos y festivos)",
+          "startHour": 6,
+          "endHour": 21,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 26,
+          "baseFare": 2.27
+        }
+      ],
+      "note": "코르도바시 택시의 2026년 시내 요금입니다. 요금 1은 평일 06~21시(기본 1.86유로, km당 1.00유로, 대기 시간당 25.56유로, 최저 4.85유로), 요금 2는 평일 밤 21~06시와 토·일·공휴일 종일(기본 2.27유로, km당 1.26유로, 시간당 32.23유로, 최저 6.06유로), 요금 3은 금요일 01~06시와 토·일·공휴일 01~07시에 요금 2 금액에 25%를 더합니다. 2025년 요금(안달루시아 주정부 2025-03-18 승인, 1.81유로·km당 0.97유로)에서 전 항목 2.7% 오른 금액으로, 시의회가 2025-12-29에 의결했습니다. 역 출발 0.68유로, 큰 짐 0.66유로, 반려동물 1.36유로, 5번째 좌석부터 1.20유로, 시 외곽 동네·공항 정액 요금, 5월 축제·성주간·12월 24·31일 특별 시간대는 반영하지 않았습니다.",
+      "source": "https://cordopolis.eldiario.es/cordoba-hoy/local/tarifas-taxi-subiran-2026-seran-precios-trayecto-cordoba_1_12871362.html",
+      "verified": "2026-12-11",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Andalusia",
+          "Andalucía"
+        ],
+        "cities": [
+          "Córdoba",
+          "Cordoba"
+        ],
+        "exclude": [
+          "Lucena",
+          "Puente Genil",
+          "Montilla",
+          "Priego de Córdoba",
+          "Cabra",
+          "Baena",
+          "Palma del Río",
+          "Pozoblanco",
+          "La Carlota",
+          "Almodóvar del Río",
+          "Villafranca de Córdoba",
+          "Fernán-Núñez"
+        ]
+      }
+    },
+    {
+      "id": "ES-GRANADA",
+      "country": "ES",
+      "region": "그라나다",
+      "regionEn": "GRANADA",
+      "population": 530000,
+      "lat": 37.1773,
+      "lng": -3.5986,
+      "radiusKm": 9,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 10.1,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.65,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 22.06,
+      "minFare": 4.25,
+      "surcharges": [
+        {
+          "name": "TARIFA ESPECIAL NOCTURNA (sábados y festivos 01-06 h)",
+          "startHour": 1,
+          "endHour": 6,
+          "days": [
+            6,
+            0
+          ],
+          "percent": 34.34,
+          "baseFare": 2.47
+        },
+        {
+          "name": "TARIFA 2 (noche)",
+          "startHour": 22,
+          "endHour": 7,
+          "percent": 19.19,
+          "baseFare": 2.02
+        },
+        {
+          "name": "TARIFA 2 (viernes desde las 21 h)",
+          "startHour": 21,
+          "endHour": 22,
+          "days": [
+            5
+          ],
+          "percent": 19.19,
+          "baseFare": 2.02
+        },
+        {
+          "name": "TARIFA 2 (sábados y festivos)",
+          "startHour": 7,
+          "endHour": 22,
+          "days": [
+            6,
+            0
+          ],
+          "percent": 19.19,
+          "baseFare": 2.02
+        }
+      ],
+      "note": "그라나다 택시 공동 영업 구역(그라나다, 세네스 데 라 베가, 풀리아나스, 펠리그로스, 마라세나, 베가스 델 헤닐, 오히하레스, 추리아나 데 라 베가)의 시내 요금으로, 안달루시아 주정부가 2023-08-16 승인한 뒤 바뀌지 않았습니다. 요금 1은 평일 낮 07~22시(금요일은 21시까지, 기본 1.60유로, km당 0.99유로, 대기 시간당 21.84유로, 최저 4.25유로), 요금 2는 밤 22~07시(금요일은 21시부터)와 토요일·공휴일 종일(기본 2.02유로, km당 1.18유로, 최저 5.28유로), 특별 야간 요금은 토요일·공휴일 01~06시(기본 2.47유로, km당 1.33유로, 최저 6.50유로)입니다. 짐 0.53유로, 역 출발 0.53유로, 5번째 좌석부터 1.03유로, 성주간·코르푸스 축제·성탄 기간(12월 24일~1월 1일)의 요금 2 적용은 반영하지 않았습니다. 공항은 정액이 아니라 미터 요금입니다.",
+      "source": "https://www.juntadeandalucia.es/boja/2023/170/15",
+      "effective": "2023-08-16",
+      "verified": "2026-12-11",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Andalusia",
+          "Andalucía"
+        ],
+        "cities": [
+          "Granada",
+          "Cenes de la Vega",
+          "Pulianas",
+          "Peligros",
+          "Maracena",
+          "Vegas del Genil",
+          "Ogíjares",
+          "Ogijares",
+          "Churriana de la Vega"
+        ],
+        "exclude": [
+          "Armilla",
+          "Albolote",
+          "Atarfe",
+          "La Zubia",
+          "Huétor Vega",
+          "Santa Fe",
+          "Las Gabias",
+          "Monachil",
+          "Alhendín",
+          "Cúllar Vega",
+          "Motril",
+          "Almuñécar",
+          "Loja",
+          "Guadix",
+          "Baza"
+        ]
+      }
+    },
+    {
+      "id": "ES-JEREZ",
+      "country": "ES",
+      "region": "헤레스데라프론테라",
+      "regionEn": "JEREZ DE LA FRONTERA",
+      "population": 213000,
+      "lat": 36.6866,
+      "lng": -6.1372,
+      "radiusKm": 10,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.52,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 11.36,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.68,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 24.39,
+      "minFare": 4.26,
+      "surcharges": [
+        {
+          "name": "TARIFA 2 + 12,5% (sábados y festivos 00-07 h)",
+          "startHour": 0,
+          "endHour": 7,
+          "days": [
+            6,
+            0
+          ],
+          "percent": 41.9,
+          "baseFare": 2.13
+        },
+        {
+          "name": "TARIFA 2 (noche)",
+          "startHour": 21,
+          "endHour": 7,
+          "percent": 26.14,
+          "baseFare": 1.89
+        },
+        {
+          "name": "TARIFA 2 (sábados y festivos)",
+          "startHour": 7,
+          "endHour": 21,
+          "days": [
+            6,
+            0
+          ],
+          "percent": 26.14,
+          "baseFare": 1.89
+        }
+      ],
+      "note": "헤레스 데 라 프론테라 택시의 2026년 시내 요금(안달루시아 주정부 2026-02-04 승인)입니다. 요금 1은 평일 07~21시(기본 1.52유로, km당 0.88유로, 시간당 21.46유로, 최저 4.26유로), 요금 2는 평일 밤 21~07시와 토요일·공휴일(기본 1.89유로, km당 1.11유로, 시간당 26.83유로, 최저 5.35유로)이며, 토요일·공휴일 00~07시에는 요금 2에 12.5%가 더 붙습니다. 공항 출발·도착 최저 요금(16.72유로/21.13유로), 시 외곽 마을 약 30곳의 정액 요금(8.16~39.75유로), 큰 짐 0.58유로, 5번째 승객부터 1.50유로, 말 축제·성주간·12월 삼봄바 기간 특별 시간대, 그랑프리 추가금 7.65유로는 반영하지 않았습니다.",
+      "source": "https://www.juntadeandalucia.es/boja/2026/32/41",
+      "effective": "2026-02-04",
+      "verified": "2026-12-11",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Andalusia",
+          "Andalucía"
+        ],
+        "cities": [
+          "Jerez de la Frontera",
+          "Jerez"
+        ],
+        "exclude": [
+          "El Puerto de Santa María",
+          "Sanlúcar de Barrameda",
+          "Puerto Real",
+          "Arcos de la Frontera",
+          "Trebujena",
+          "San José del Valle",
+          "Rota",
+          "Chipiona",
+          "San Fernando",
+          "Chiclana de la Frontera"
+        ]
+      }
+    },
+    {
+      "id": "ES-ALMERIA",
+      "country": "ES",
+      "region": "알메리아",
+      "regionEn": "ALMERIA",
+      "population": 201000,
+      "lat": 36.834,
+      "lng": -2.4637,
+      "radiusKm": 10,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.72,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 10.53,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.59,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 23.84,
+      "minFare": 4.51,
+      "surcharges": [
+        {
+          "name": "TARIFA 2 (noche)",
+          "startHour": 21,
+          "endHour": 6,
+          "percent": 23.16,
+          "baseFare": 2.1
+        },
+        {
+          "name": "TARIFA 2 (sábados, domingos y festivos)",
+          "startHour": 6,
+          "endHour": 21,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 23.16,
+          "baseFare": 2.1
+        }
+      ],
+      "note": "알메리아시 택시의 2026년 시내 요금(안달루시아 주정부 2026-02-20 승인)입니다. 요금 1은 평일 06~21시(기본 1.72유로, km당 0.95유로, 대기 시간당 22.65유로, 최저 4.51유로), 요금 2는 평일 밤 21~06시, 금요일 21시부터 월요일 06시까지, 공휴일 종일(기본 2.10유로, km당 1.17유로, 시간당 29.03유로, 최저 5.56유로)입니다. 요금 3(기본 2.60유로, km당 1.45유로)은 성주간 밤, 8월 축제 기간, 12월 24·31일과 1월 5일 밤에만 적용되어 반영하지 않았습니다. 시 외곽 구역(엘 알키안, 레타마르·엘 토요, 카보 데 가타, 라 카냐다 등)의 km당 1.46유로 요금, 공항 최저 15.39유로와 공항 추가금 5.51유로, 짐 0.71유로, 5번째 승객부터 1.05유로, 반려동물 2.09유로도 반영하지 않았습니다.",
+      "source": "https://www.juntadeandalucia.es/boja/2026/102/20",
+      "effective": "2026-02-20",
+      "verified": "2026-12-11",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Andalusia",
+          "Andalucía"
+        ],
+        "cities": [
+          "Almería",
+          "Almeria"
+        ],
+        "exclude": [
+          "Roquetas de Mar",
+          "Aguadulce",
+          "Huércal de Almería",
+          "Viator",
+          "Níjar",
+          "El Ejido",
+          "Vícar",
+          "Benahadux",
+          "Pechina",
+          "Gádor",
+          "Adra"
+        ]
+      }
+    },
+    {
+      "id": "ES-MARBELLA",
+      "country": "ES",
+      "region": "마르베야",
+      "regionEn": "MARBELLA",
+      "population": 160000,
+      "lat": 36.5101,
+      "lng": -4.8825,
+      "radiusKm": 12,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.79,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 44.64,
+          "fare": 0.05
+        }
+      ],
+      "timeUnitSec": 7.84,
+      "timeFare": 0.05,
+      "slowSpeedKmh": 20.49,
+      "minFare": 5.45,
+      "surcharges": [
+        {
+          "name": "TARIFA 2 (noche)",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 25.89,
+          "baseFare": 4.64
+        },
+        {
+          "name": "TARIFA 2 (sábados, domingos y festivos)",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 25.89,
+          "baseFare": 4.64
+        }
+      ],
+      "note": "마르베야시(산 페드로 데 알칸타라, 누에바 안달루시아 포함) 택시의 2026년 시내 미터 요금(안달루시아 주정부 2026-02-05 승인, 시청 게시)입니다. 요금 1은 평일 06~22시(기본 3.79유로, km당 1.12유로, 대기 시간당 22.95유로, 최저 5.45유로), 요금 2는 평일 밤 22~06시와 토·일·공휴일 종일(기본 4.64유로, km당 1.41유로, 시간당 28.68유로, 최저 6.81유로)이며, 미터는 0.05유로씩 올라갑니다. 요금 3(기본 5.81유로, km당 1.76유로)은 12월 24일과 31일 밤 22~06시에만 적용되어 반영하지 않았습니다. 손님 태우러 가는 추가금 1.00유로, 5인 초과 3.00유로와 다른 시로 가는 시외 요금은 반영하지 않았습니다.",
+      "source": "https://ayuntamiento.marbella.es/gestion-municipal/delegaciones/movilidad/transportes/autotaxis/529-tarifas-del-servicio-urbano-de-taxi-con-taximetro.html",
+      "effective": "2026-02-05",
+      "verified": "2026-12-11",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Andalusia",
+          "Andalucía"
+        ],
+        "cities": [
+          "Marbella",
+          "San Pedro de Alcántara",
+          "San Pedro Alcántara",
+          "Nueva Andalucía",
+          "Puerto Banús",
+          "Las Chapas"
+        ],
+        "exclude": [
+          "Estepona",
+          "Mijas",
+          "Ojén",
+          "Benahavís",
+          "Istán",
+          "Fuengirola",
+          "Benalmádena",
+          "Torremolinos"
+        ]
+      }
+    },
+    {
+      "id": "ES-HUELVA",
+      "country": "ES",
+      "region": "우엘바",
+      "regionEn": "HUELVA",
+      "population": 143000,
+      "lat": 37.2614,
+      "lng": -6.9447,
+      "radiusKm": 8,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.67,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 11.63,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.6,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 26.2,
+      "minFare": 3.94,
+      "surcharges": [
+        {
+          "name": "TARIFA 2 (noche)",
+          "startHour": 21,
+          "endHour": 6,
+          "percent": 25.58,
+          "baseFare": 1.92
+        },
+        {
+          "name": "TARIFA 2 (sábados, domingos y festivos)",
+          "startHour": 6,
+          "endHour": 21,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 25.58,
+          "baseFare": 1.92
+        },
+        {
+          "name": "Suplemento nocturno (noches de viernes y sábado, 00-06 h)",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            6,
+            0
+          ],
+          "flat": 1.33
+        }
+      ],
+      "note": "우엘바시 택시의 2026년 시내 요금(안달루시아 주정부 2026-06-12 승인, 6.5% 인상)입니다. 요금 1은 평일 06~21시(기본 1.67유로, km당 0.86유로, 대기 시간당 22.53유로, 최저 3.94유로), 요금 2는 평일 밤 21~06시와 토·일·공휴일 종일(기본 1.92유로, km당 1.08유로, 시간당 26.79유로, 최저 4.75유로)이며, 금·토요일과 공휴일 전날 밤 00~06시에는 야간 추가금 1.33유로가 붙습니다. 전화 호출 0.50유로, 큰 짐 0.53유로, 공단·외곽 회차 추가금(0.95~2.20유로), 콜롬비나스 축제와 12월 24·31일 밤의 요금 2 + 25%, 성주간·신타 축제 특별 시간대는 반영하지 않았습니다.",
+      "source": "https://www.juntadeandalucia.es/boja/2026/117/16.html",
+      "effective": "2026-06-12",
+      "verified": "2026-12-11",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Andalusia",
+          "Andalucía"
+        ],
+        "cities": [
+          "Huelva"
+        ],
+        "exclude": [
+          "Aljaraque",
+          "Punta Umbría",
+          "San Juan del Puerto",
+          "Palos de la Frontera",
+          "Moguer",
+          "Gibraleón",
+          "Lepe",
+          "Almonte",
+          "Isla Cristina",
+          "Ayamonte",
+          "Cartaya"
+        ]
+      }
+    },
+    {
+      "id": "ES-CADIZ",
+      "country": "ES",
+      "region": "카디스",
+      "regionEn": "CADIZ",
+      "population": 111000,
+      "lat": 36.5271,
+      "lng": -6.2886,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.62,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 12.2,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.63,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 26.95,
+      "minFare": 4.15,
+      "surcharges": [
+        {
+          "name": "TARIFA 3 (sábados, domingos y festivos 00-07 h)",
+          "startHour": 0,
+          "endHour": 7,
+          "days": [
+            6,
+            0
+          ],
+          "percent": 53.66,
+          "baseFare": 2.42
+        },
+        {
+          "name": "TARIFA 2 (noche)",
+          "startHour": 21,
+          "endHour": 7,
+          "percent": 28.05,
+          "baseFare": 2.02
+        },
+        {
+          "name": "TARIFA 2 (sábados, domingos y festivos)",
+          "startHour": 7,
+          "endHour": 24,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 28.05,
+          "baseFare": 2.02
+        }
+      ],
+      "note": "카디스시 택시의 시내 요금으로, 안달루시아 주정부가 2026-11-10 승인해 그날부터 적용됩니다(2026-12-10 관보 게재). 요금 1은 평일 07~21시(기본 1.62유로, km당 0.82유로, 대기 시간당 22.10유로, 최저 4.15유로), 요금 2는 평일 밤 21~07시와 토·일·공휴일 07~24시(기본 2.02유로, km당 1.05유로, 최저 5.17유로), 요금 3은 토·일·공휴일 00~07시(요금 2 + 20%, 기본 2.42유로, km당 1.26유로, 최저 6.20유로)입니다. 역 승차 0.96유로, 큰 짐 0.59유로, 항만·조선소 진입 1.24유로, 코르타두라~토레고르다 구간 5.24유로, 5번째 좌석부터 1.06유로, 카니발·성주간·성탄 특별 시간대는 반영하지 않았습니다.",
+      "source": "https://www.juntadeandalucia.es/boja/2026/237/39.html",
+      "effective": "2026-11-10",
+      "verified": "2026-12-11",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Andalusia",
+          "Andalucía"
+        ],
+        "cities": [
+          "Cádiz",
+          "Cadiz"
+        ],
+        "exclude": [
+          "San Fernando",
+          "Puerto Real",
+          "El Puerto de Santa María",
+          "Chiclana de la Frontera",
+          "Jerez de la Frontera",
+          "Rota",
+          "Sanlúcar de Barrameda",
+          "Algeciras",
+          "La Línea de la Concepción",
+          "Conil de la Frontera",
+          "Arcos de la Frontera"
+        ]
+      }
+    },
+    {
+      "id": "ES-DOSHERMANAS",
+      "country": "ES",
+      "region": "도스에르마나스",
+      "regionEn": "DOS HERMANAS",
+      "population": 140000,
+      "lat": 37.2829,
+      "lng": -5.9209,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.69,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 8.77,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.38,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 22.96,
+      "minFare": 4.57,
+      "surcharges": [
+        {
+          "name": "TARIFA 3 (noches de viernes y sábado)",
+          "startHour": 22,
+          "endHour": 6,
+          "days": [
+            5,
+            6
+          ],
+          "percent": 50,
+          "baseFare": 2.53
+        },
+        {
+          "name": "TARIFA 3 (domingo noche)",
+          "startHour": 22,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 2.53
+        },
+        {
+          "name": "TARIFA 2 (noche)",
+          "startHour": 21,
+          "endHour": 7,
+          "percent": 23.68,
+          "baseFare": 2.01
+        },
+        {
+          "name": "TARIFA 2 (sábados, domingos y festivos)",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 23.68,
+          "baseFare": 2.01
+        }
+      ],
+      "note": "세비야 옆 도스 에르마나스시 택시의 2026년 시내 요금(안달루시아 주정부 2026-05-08 승인)입니다. 요금 1은 평일 07~21시(기본 1.69유로, km당 1.14유로, 대기 시간당 26.17유로, 최저 4.57유로), 요금 2는 평일 밤과 토·일·공휴일 06~22시(기본 2.01유로, km당 1.41유로, 최저 5.64유로), 요금 3은 금·토·일요일과 공휴일 22시 이후 및 주말 새벽 00~06시(기본 2.53유로, km당 1.71유로, 최저 7.02유로)입니다. 큰 짐 0.83유로, 반려동물 2.15유로, 4번째 좌석 초과 1.08유로, 비포장 도로 2.15유로, 시 축제·성주간 특별 시간대와 축제·성탄 추가금 2.53유로는 반영하지 않았습니다.",
+      "source": "https://www.juntadeandalucia.es/boja/2026/231/40.html",
+      "effective": "2026-05-08",
+      "verified": "2026-12-11",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Andalusia",
+          "Andalucía"
+        ],
+        "cities": [
+          "Dos Hermanas",
+          "Montequinto"
+        ],
+        "exclude": [
+          "Alcalá de Guadaíra",
+          "Los Palacios y Villafranca",
+          "Utrera",
+          "Coria del Río",
+          "La Puebla del Río"
+        ]
+      }
+    },
+    {
+      "id": "ES-ALGECIRAS",
+      "country": "ES",
+      "region": "알헤시라스",
+      "regionEn": "ALGECIRAS",
+      "population": 123000,
+      "lat": 36.1408,
+      "lng": -5.4562,
+      "radiusKm": 8,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.51,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 11.24,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.71,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 23.64,
+      "minFare": 4.31,
+      "surcharges": [
+        {
+          "name": "TARIFA 3 (sábados, domingos y festivos 00-06 h)",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            6,
+            0
+          ],
+          "percent": 55.06,
+          "baseFare": 2.31
+        },
+        {
+          "name": "TARIFA 2 (noche)",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 29.21,
+          "baseFare": 1.93
+        },
+        {
+          "name": "TARIFA 2 (sábados, domingos y festivos)",
+          "startHour": 6,
+          "endHour": 24,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 29.21,
+          "baseFare": 1.93
+        },
+        {
+          "name": "Suplemento madrugada (sábados, domingos y festivos 02-07 h)",
+          "startHour": 2,
+          "endHour": 7,
+          "days": [
+            6,
+            0
+          ],
+          "flat": 1.17
+        }
+      ],
+      "note": "알헤시라스시 택시의 2026년 시내 요금(안달루시아 주정부 2026-04-14 승인)입니다. 요금 1은 평일 06~22시(기본 1.51유로, km당 0.89유로, 대기 시간당 21.04유로, 최저 4.31유로), 요금 2는 평일 밤 22~06시와 토·일·공휴일 06~24시(기본 1.93유로, km당 1.15유로, 최저 5.40유로), 요금 3은 토·일·공휴일 00~06시(기본 2.31유로, km당 1.38유로, 최저 6.48유로)이며, 토·일·공휴일 02~07시에는 1.17유로가 더 붙습니다. 여객 터미널·버스 터미널·기차역 출발 1.10유로, 항만 구역·펠라요·엘 파로 2.27유로, 큰 짐 0.54유로, 반려동물 1.33유로, 4번째 좌석부터 2.00유로, 6월 축제 특별 시간대는 반영하지 않았습니다.",
+      "source": "https://www.juntadeandalucia.es/boja/2026/165/11",
+      "effective": "2026-04-14",
+      "verified": "2026-12-11",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Andalusia",
+          "Andalucía"
+        ],
+        "cities": [
+          "Algeciras"
+        ],
+        "exclude": [
+          "Los Barrios",
+          "La Línea de la Concepción",
+          "San Roque",
+          "Tarifa",
+          "Castellar de la Frontera",
+          "Jimena de la Frontera"
+        ]
+      }
+    },
+    {
+      "id": "ES-JAEN",
+      "country": "ES",
+      "region": "하엔",
+      "regionEn": "JAEN",
+      "population": 112000,
+      "lat": 37.7796,
+      "lng": -3.7849,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.64,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 10.99,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.6,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 24.67,
+      "minFare": 4.16,
+      "surcharges": [
+        {
+          "name": "TARIFA 4 (sábados, domingos y festivos 00-07 h)",
+          "startHour": 0,
+          "endHour": 7,
+          "days": [
+            6,
+            0
+          ],
+          "percent": 54.95,
+          "baseFare": 2.49
+        },
+        {
+          "name": "TARIFA 2 (noche)",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 24.18,
+          "baseFare": 1.99
+        },
+        {
+          "name": "TARIFA 2 (sábados, domingos y festivos)",
+          "startHour": 7,
+          "endHour": 24,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 24.18,
+          "baseFare": 1.99
+        }
+      ],
+      "note": "하엔시 택시의 시내 요금으로, 안달루시아 주정부가 2024-07-10 승인한 뒤 2026년에도 그대로입니다. 요금 1은 평일 06~22시(기본 1.64유로, km당 0.91유로, 대기 시간당 22.45유로, 최저 4.16유로), 요금 2는 평일 밤 22~06시와 토·일·공휴일 07~24시(기본 1.99유로, km당 1.13유로, 최저 5.17유로), 요금 4는 토·일·공휴일 00~07시(기본 2.49유로, km당 1.41유로, 최저 6.46유로)입니다. 시가지 경계 표지판을 넘으면 km당 1.83유로(요금 3)로 바뀌는 것, 큰 짐 0.55유로, 4번째 좌석 초과 1.00유로, 12월 24·31일 밤 3.09유로, 축제·성주간·성탄 기간의 요금 2 종일 적용은 반영하지 않았습니다.",
+      "source": "https://www.juntadeandalucia.es/boja/2025/26/BOJA25-026-00002-48217-01_00305165.pdf",
+      "effective": "2024-07-10",
+      "verified": "2026-12-11",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Andalusia",
+          "Andalucía"
+        ],
+        "cities": [
+          "Jaén",
+          "Jaen"
+        ],
+        "exclude": [
+          "Torredelcampo",
+          "Mancha Real",
+          "Martos",
+          "La Guardia de Jaén",
+          "Los Villares",
+          "Mengíbar",
+          "Linares",
+          "Úbeda",
+          "Andújar",
+          "Alcalá la Real",
+          "Baeza",
+          "Bailén"
+        ]
+      }
+    },
+    {
+      "id": "ES-CARTAGENA",
+      "country": "ES",
+      "region": "카르타헤나",
+      "regionEn": "CARTAGENA",
+      "population": 220000,
+      "lat": 37.6257,
+      "lng": -0.9966,
+      "radiusKm": 12,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.45,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 9.52,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.79,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 19.13,
+      "surcharges": [
+        {
+          "name": "TARIFA NOCTURNA",
+          "startHour": 22,
+          "endHour": 7,
+          "percent": 24.76,
+          "baseFare": 3.05
+        },
+        {
+          "name": "TARIFA FINES DE SEMANA Y FESTIVOS",
+          "startHour": 7,
+          "endHour": 22,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 24.76,
+          "baseFare": 3.05
+        }
+      ],
+      "note": "카르타헤나시 택시의 현행 시내 요금으로, 2022년 말 시가 의결해 무르시아 주 가격자문위원회 승인을 거친 뒤 바뀌지 않았습니다. 낮 요금은 07~22시(기본 2.45유로, km당 1.05유로, 정차 시간당 20.09유로), 밤 22~07시와 주말·공휴일은 기본 3.05유로, km당 1.31유로, 시간당 25.34유로입니다. 역·버스 터미널 승차 1.30유로, 공항·항구 3.60유로, 짐 0.60유로, 반려동물 1.30유로, 성탄 전야·섣달그믐 밤 4.00유로는 반영하지 않았습니다. 시 정부가 2026-11-19 평균 12.52% 인상안(낮 2.60유로·km당 1.15유로, 밤 3.60유로·km당 1.45유로, 주말·공휴일 낮 3.40유로·km당 1.40유로)을 의결했고, 주정부 승인 뒤 2027년에 시행될 예정입니다.",
+      "source": "https://www.cartagenaactualidad.com/actualidad/subir-taxi-cartagena-nuevas-tarifas-encareceran-trayectos-1252-media/20261119114943232022.html",
+      "verified": "2026-12-11",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Region of Murcia",
+          "Región de Murcia",
+          "Murcia"
+        ],
+        "cities": [
+          "Cartagena"
+        ],
+        "exclude": [
+          "La Unión",
+          "Fuente Álamo de Murcia",
+          "Torre-Pacheco",
+          "Torre Pacheco",
+          "Los Alcázares",
+          "San Javier",
+          "Mazarrón",
+          "San Pedro del Pinatar"
+        ]
+      }
+    },
+    {
+      "id": "ES-LORCA",
+      "country": "ES",
+      "region": "로르카",
+      "regionEn": "LORCA",
+      "population": 98000,
+      "lat": 37.6712,
+      "lng": -1.7017,
+      "radiusKm": 12,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 10.31,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.81,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 20.51,
+      "surcharges": [
+        {
+          "name": "TARIFA NOCTURNA",
+          "startHour": 22,
+          "endHour": 7,
+          "percent": 25.77,
+          "baseFare": 2.99
+        },
+        {
+          "name": "TARIFA FINES DE SEMANA Y FESTIVOS",
+          "startHour": 7,
+          "endHour": 22,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 25.77,
+          "baseFare": 2.99
+        }
+      ],
+      "note": "로르카시 택시 요금으로, 무르시아 주정부의 2019-12-03 명령(관보 2019-12-16)에 실린 금액입니다. 낮 요금은 07~22시(기본 2.40유로, km당 0.97유로, 정차 시간당 19.89유로), 밤 22~07시와 주말·공휴일은 기본 2.99유로, km당 1.22유로, 시간당 25.09유로입니다. 2020년 이후 인상 여부는 확인하지 못해 실제 요금이 더 높을 수 있습니다. 역·버스 터미널 승차 1.30유로, 공항 3.60유로, 짐 0.60유로, 반려동물 1.30유로, 성탄 전야·섣달그믐 밤 3.50유로는 반영하지 않았습니다.",
+      "source": "https://www.carm.es/web/descarga?ARCHIVO=BORM+TAXIS.pdf&ALIAS=ARCH&IDCONTENIDO=160126&IDTIPO=60&RASTRO=c227$m4951",
+      "effective": "2019-12-16",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Region of Murcia",
+          "Región de Murcia",
+          "Murcia"
+        ],
+        "cities": [
+          "Lorca"
+        ],
+        "exclude": [
+          "Puerto Lumbreras",
+          "Águilas",
+          "Totana",
+          "Aledo",
+          "Alhama de Murcia"
+        ]
+      }
+    },
+    {
+      "id": "ES-BADAJOZ",
+      "country": "ES",
+      "region": "바다호스",
+      "regionEn": "BADAJOZ",
+      "population": 150000,
+      "lat": 38.8794,
+      "lng": -6.9707,
+      "radiusKm": 10,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.75,
+      "baseDistanceM": 1700,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 9.52,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.92,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 17.89,
+      "surcharges": [
+        {
+          "name": "TARIFA 2 (noche)",
+          "startHour": 22,
+          "endHour": 7,
+          "percent": 0,
+          "baseFare": 5.75
+        },
+        {
+          "name": "TARIFA 3 (domingos y festivos)",
+          "startHour": 7,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 0,
+          "baseFare": 4.79
+        },
+        {
+          "name": "TARIFA 3 (sábados desde las 15 h)",
+          "startHour": 15,
+          "endHour": 22,
+          "days": [
+            6
+          ],
+          "percent": 0,
+          "baseFare": 4.79
+        }
+      ],
+      "note": "바다호스시 택시 요금으로, 에스트레마두라 가격위원회의 2026-06-17 결정에 따라 2026-07-01부터 적용됩니다. 요금 1은 평일 07~22시(기본 3.75유로에 처음 1,700m 포함, 이후 km당 1.05유로, 대기 시간당 18.78유로), 요금 2는 매일 22~07시(기본 5.75유로에 처음 1,100m 포함), 요금 3은 일요일·공휴일과 토요일·12월 24·31일·카니발·축제일 15~22시(기본 4.79유로)이며, km·시간 요금은 세 요금이 같습니다. 반려동물 0.93유로, 역 출발 0.48유로, 트렁크 짐 0.66유로, 공항 최저 22.09유로는 반영하지 않았습니다.",
+      "source": "https://doe.juntaex.es/otrosFormatos/html.php?xml=2026AC0040&anio=2026&doe=1240o",
+      "effective": "2026-07-01",
+      "verified": "2026-12-11",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Extremadura"
+        ],
+        "cities": [
+          "Badajoz"
+        ],
+        "exclude": [
+          "Mérida",
+          "Merida",
+          "Don Benito",
+          "Villanueva de la Serena",
+          "Almendralejo",
+          "Zafra",
+          "Montijo",
+          "Olivenza",
+          "Talavera la Real",
+          "La Albuera",
+          "Villafranca de los Barros",
+          "Jerez de los Caballeros"
+        ]
+      }
+    },
+    {
+      "id": "ES-CACERES",
+      "country": "ES",
+      "region": "카세레스",
+      "regionEn": "CACERES",
+      "population": 96000,
+      "lat": 39.4753,
+      "lng": -6.3724,
+      "radiusKm": 8,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.92,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 9.9,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 2.01,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 17.75,
+      "minFare": 3.81,
+      "surcharges": [
+        {
+          "name": "SERVICIO NOCTURNO",
+          "startHour": 23,
+          "endHour": 7,
+          "flat": 1.69
+        },
+        {
+          "name": "DOMINGOS Y FESTIVOS",
+          "startHour": 7,
+          "endHour": 23,
+          "days": [
+            0
+          ],
+          "flat": 1.25
+        },
+        {
+          "name": "SÁBADOS DESDE LAS 15 H",
+          "startHour": 15,
+          "endHour": 23,
+          "days": [
+            6
+          ],
+          "flat": 1.25
+        }
+      ],
+      "note": "카세레스시 택시 요금으로, 에스트레마두라 가격위원회의 2023-05-10 결정에 따라 2023-07-01부터 적용되며 현지 라디오택시 조합도 같은 표를 게시하고 있습니다. 기본 1.92유로, km당 1.01유로, 정차 시간당 17.93유로, 최저 3.81유로이고, 야간 추가금 1.69유로, 일요일·공휴일 1.25유로, 토요일 15시 이후 1.25유로가 붙습니다. 야간 시간대(23~07시)는 관보에 없어 소비자단체의 비교 자료를 따랐습니다. 역·버스 터미널 출발 0.45유로, 짐 0.45유로, 반려동물 0.84유로, 12월 24·31일과 축제일 15시 이후 1.25유로는 반영하지 않았습니다.",
+      "source": "https://doe.juntaex.es/otrosFormatos/html.php?xml=2023AC0023&anio=2023&doe=980o",
+      "effective": "2023-07-01",
+      "verified": "2026-12-11",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Extremadura"
+        ],
+        "cities": [
+          "Cáceres",
+          "Caceres"
+        ],
+        "exclude": [
+          "Malpartida de Cáceres",
+          "Casar de Cáceres",
+          "Sierra de Fuentes",
+          "Arroyo de la Luz",
+          "Plasencia",
+          "Navalmoral de la Mata",
+          "Coria",
+          "Trujillo",
+          "Miajadas",
+          "Moraleja"
+        ]
+      }
+    },
+    {
+      "id": "ES-MERIDA",
+      "country": "ES",
+      "region": "메리다",
+      "regionEn": "MERIDA",
+      "population": 60000,
+      "lat": 38.9161,
+      "lng": -6.3437,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 9.52,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 2.09,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 16.38,
+      "minFare": 3.85,
+      "surcharges": [
+        {
+          "name": "SERVICIOS NOCTURNOS",
+          "startHour": 23,
+          "endHour": 7,
+          "flat": 1.75
+        },
+        {
+          "name": "DOMINGOS Y FESTIVOS",
+          "startHour": 7,
+          "endHour": 23,
+          "days": [
+            0
+          ],
+          "flat": 1.3
+        }
+      ],
+      "note": "메리다시 택시 요금으로, 에스트레마두라 가격위원회의 2025-05-28 결정에 따라 2025-07-01부터 적용됩니다. 기본 1.90유로, km당 1.05유로, 대기 시간당 17.20유로, 최저 3.85유로이고, 야간 추가금 1.75유로와 일요일·공휴일 추가금 1.30유로가 있으며 둘이 겹치면 더 비싼 쪽만 받습니다. 야간 시간대는 관보에 없어 23~07시로 가정했습니다. 역 출발 0.50유로, 짐 0.50유로, 반려동물 0.90유로, 추가 좌석 1.60유로, 축제일과 12월 24·31일 15시 이후 1.30유로는 반영하지 않았습니다.",
+      "source": "https://doe.juntaex.es/otrosFormatos/html.php?xml=2025AC0046&anio=2025&doe=1120o",
+      "effective": "2025-07-01",
+      "verified": "2026-12-11",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Extremadura"
+        ],
+        "cities": [
+          "Mérida",
+          "Merida"
+        ],
+        "exclude": [
+          "Calamonte",
+          "Don Álvaro",
+          "Arroyo de San Serván",
+          "Mirandilla",
+          "Almendralejo",
+          "Montijo",
+          "Alange",
+          "Villagonzalo"
+        ]
+      }
+    },
+    {
+      "id": "ES-CEUTA",
+      "country": "ES",
+      "region": "세우타",
+      "regionEn": "CEUTA",
+      "population": 83000,
+      "lat": 35.8894,
+      "lng": -5.3213,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.25,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 55.56,
+          "fare": 0.05
+        }
+      ],
+      "timeUnitSec": 7.56,
+      "timeFare": 0.05,
+      "slowSpeedKmh": 26.44,
+      "minFare": 3.8,
+      "surcharges": [
+        {
+          "name": "SERVICIO NOCTURNO",
+          "startHour": 21,
+          "endHour": 7,
+          "flat": 1.4
+        },
+        {
+          "name": "SÁBADOS, DOMINGOS Y FESTIVOS",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0,
+            6
+          ],
+          "flat": 1.4
+        }
+      ],
+      "note": "세우타 자치시 택시 요금으로, 시의회가 2025-10-31 의결하고 관보에 실린 다음 날인 2025-11-15부터 적용됩니다. 기본 1.25유로, km당 0.90유로, 정차 시간당 23.80유로, 최저 3.80유로(처음 약 2.9km까지)이며 미터는 0.05유로씩 올라갑니다. 야간(21~07시) 추가금 1.40유로와 토·일요일·공휴일·축제일 추가금 1.40유로가 있고 둘은 함께 붙을 수 있습니다. 짐 0.45유로, 반려동물 1.40유로, 헬기장·여객 터미널 출발·도착 1.50유로, 벤수·가르시아 알다베·몬테 아초 1.70유로는 반영하지 않았습니다.",
+      "source": "https://elfarodeceuta.es/esto-va-costar-taxi-ceuta-consulte-todas-tarifas/",
+      "effective": "2025-11-15",
+      "verified": "2026-12-11",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Ceuta"
+        ],
+        "wholeRegion": true,
+        "cities": [
+          "Ceuta"
+        ],
+        "exclude": []
+      }
+    },
+    {
+      "id": "ES-MELILLA",
+      "country": "ES",
+      "region": "멜리야",
+      "regionEn": "MELILLA",
+      "population": 86000,
+      "lat": 35.2923,
+      "lng": -2.9381,
+      "radiusKm": 5,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 11.76,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.89,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 22.35,
+      "minFare": 3.4,
+      "surcharges": [
+        {
+          "name": "NOCTURNIDAD",
+          "startHour": 22,
+          "endHour": 7,
+          "flat": 1
+        },
+        {
+          "name": "SÁBADOS, DOMINGOS Y FESTIVOS",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0,
+            6
+          ],
+          "flat": 1
+        }
+      ],
+      "note": "멜리야 자치시 택시 요금으로, 시의회가 2018-10-03 의결(관보 2018-10-26)한 뒤 지금까지 바뀌지 않았습니다. 기본 1.40유로, km당 0.85유로, 정차 시간당 19.00유로, 평일 최저 3.40유로이고, 야간(22~07시) 추가금 1.00유로와 토·일요일·공휴일·축제일 추가금 1.00유로가 있으며 둘은 함께 붙을 수 있습니다. 주말·야간 최저 4.40유로, 항구 최저 4.40유로와 항구 추가금 1.20유로, 공항 최저 5.00유로와 공항 추가금 1.60유로, 짐 0.40유로, 항구·공항~베니엔사르 국경 정액 7~8유로는 반영하지 않았습니다. 택시 업계가 인상을 요구하고 있어 2027년에 바뀔 수 있습니다.",
+      "source": "https://www.melilla.es/melillaportal/RecursosWeb/DOCUMENTOS/1/1_8433_1.pdf",
+      "effective": "2018-10-27",
+      "verified": "2026-12-11",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Melilla"
+        ],
+        "wholeRegion": true,
+        "cities": [
+          "Melilla"
+        ],
+        "exclude": []
       }
     },
     {
