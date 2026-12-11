@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": 12,
-  "updated": "2026-11-23",
+  "version": 13,
+  "updated": "2026-12-11",
   "countries": [
     {
       "code": "KR",
@@ -33082,6 +33082,84 @@
           "Beniel",
           "Orihuela",
           "Cartagena"
+        ]
+      }
+    },
+    {
+      "id": "ES-OURENSE",
+      "country": "ES",
+      "region": "오렌세",
+      "regionEn": "OURENSE",
+      "population": 104000,
+      "lat": 42.336,
+      "lng": -7.864,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.25,
+      "baseDistanceM": 1500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 8.7,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.45,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 21.65,
+      "surcharges": [
+        {
+          "name": "Tarifa 3 (noche)",
+          "startHour": 21,
+          "endHour": 7,
+          "percent": 8.7,
+          "baseFare": 4.99
+        },
+        {
+          "name": "Tarifa 2 (sábados, domingos y festivos)",
+          "startHour": 7,
+          "endHour": 21,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 2.61,
+          "baseFare": 4.7
+        }
+      ],
+      "note": "오렌세시 택시 요금입니다. 요금 1은 평일 07~21시(4.25유로, km당 1.15유로, 대기 시간당 24.90유로), 요금 2는 토·일·공휴일 07~21시(4.70유로, km당 1.18유로, 시간당 26.10유로), 요금 3은 매일 21~07시(4.99유로, km당 1.25유로, 시간당 27.70유로)입니다. 숫자는 현지 택시 조합(Teletaxi Ourense)이 \"오렌세 시청 현행 요금, 2024년\"으로 올린 표에서 가져왔고, 시청·갈리시아 물가위원회의 공식 문서는 찾지 못했습니다. 처음 금액에 1,500m가 포함된다는 것은 2022년 9월 인상안 보도(La Región)에 따른 것으로, 현행 요금표에서 직접 확인하지는 못했습니다. 2025·2026년 인상 여부도 확인하지 못했습니다. 평일 공휴일의 요금 2, 성탄절·새해·주현절 25% 할증, 짐 추가금(개당 0.35유로, 2개까지)은 반영하지 않았습니다.",
+      "source": "https://www.teletaxiourense.com/tarifas.html",
+      "effective": "2024-01-01",
+      "verified": "2026-12-11",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-01-15",
+        "why": "오렌세 요금은 2024년 표까지만 확인했습니다. 2025~2027년 인상 여부와 처음 1,500m 포함 여부를 시청·BOP 오렌세 공고로 확인하세요."
+      },
+      "match": {
+        "regions": [
+          "Galicia",
+          "Galiza"
+        ],
+        "cities": [
+          "Ourense",
+          "Orense"
+        ],
+        "exclude": [
+          "Barbadás",
+          "San Cibrao das Viñas",
+          "O Pereiro de Aguiar",
+          "Pereiro de Aguiar",
+          "Coles",
+          "Toén",
+          "Amoeiro",
+          "Paderne de Allariz",
+          "Nogueira de Ramuín",
+          "Punxín",
+          "San Amaro"
         ]
       }
     },
