@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 15,
+  "version": 16,
   "updated": "2026-12-11",
   "countries": [
     {
@@ -36387,6 +36387,1209 @@
           "Melilla"
         ],
         "exclude": []
+      }
+    },
+    {
+      "id": "ES-LASPALMAS",
+      "country": "ES",
+      "region": "라스팔마스 데 그란카나리아",
+      "regionEn": "LAS PALMAS DE GRAN CANARIA",
+      "population": 380000,
+      "lat": 28.1235,
+      "lng": -15.4363,
+      "radiusKm": 8,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.05,
+      "baseDistanceM": 500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 58.82,
+          "fare": 0.05
+        }
+      ],
+      "timeUnitSec": 10.59,
+      "timeFare": 0.05,
+      "slowSpeedKmh": 20,
+      "surcharges": [
+        {
+          "name": "Diurna sábados",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            6
+          ],
+          "percent": 5.88,
+          "baseFare": 3.25
+        },
+        {
+          "name": "Diurna domingos y festivos",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 17.65,
+          "baseFare": 4
+        },
+        {
+          "name": "Nocturna",
+          "startHour": 22,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "percent": 5.88,
+          "baseFare": 3.8
+        },
+        {
+          "name": "Nocturna viernes y vísperas de festivo",
+          "startHour": 22,
+          "endHour": 6,
+          "days": [
+            5
+          ],
+          "percent": 5.88,
+          "baseFare": 4.3
+        },
+        {
+          "name": "Nocturna sábados",
+          "startHour": 22,
+          "endHour": 6,
+          "days": [
+            6
+          ],
+          "percent": 17.65,
+          "baseFare": 4.3
+        },
+        {
+          "name": "Nocturna domingos y festivos",
+          "startHour": 22,
+          "endHour": 6,
+          "days": [
+            0
+          ],
+          "percent": 17.65,
+          "baseFare": 4.75
+        }
+      ],
+      "note": "라스팔마스 데 그란카나리아 시내 택시 요금입니다(카나리아 정부 2025-08-14 결의, BOC 174호 2025-09-03, 다음 날 시행). 기본요금에 처음 500m가 포함된다고 관보에 적혀 있습니다. 평일 06~22시는 기본 3.05유로, km당 0.85유로, 대기 시간당 17유로입니다. 토요일 낮은 3.25유로·km당 0.90유로, 일요일·공휴일 낮은 4.00유로·km당 1.00유로, 밤(22~06시)은 3.80유로·km당 0.90유로, 금·토요일과 공휴일 전날 밤은 4.30유로, 일요일·공휴일 밤은 4.75유로입니다. 미터는 0.05유로씩 올라가고 최저 요금은 따로 없습니다. 큰 짐 0.35유로, 전화 호출 0.60유로, 부두 출입 0.70유로와 성탄절·새해·주현절 전야 특별 기본요금(4.00~6.95유로)은 반영하지 않았습니다. 시 밖으로 나가면 더 비싼 시외 요금(T3)이 적용됩니다.",
+      "source": "https://www.gobiernodecanarias.org/boc/2025/174/3151.html",
+      "effective": "2025-09-04",
+      "verified": "2026-12-11",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Canary Islands",
+          "Canarias",
+          "Islas Canarias"
+        ],
+        "cities": [
+          "Las Palmas de Gran Canaria",
+          "Las Palmas"
+        ],
+        "exclude": [
+          "Telde",
+          "Arucas",
+          "Santa Brígida",
+          "Teror",
+          "Valsequillo de Gran Canaria",
+          "Firgas",
+          "San Bartolomé de Tirajana",
+          "Ingenio"
+        ]
+      }
+    },
+    {
+      "id": "ES-TENERIFE",
+      "country": "ES",
+      "region": "산타크루스 데 테네리페",
+      "regionEn": "SANTA CRUZ DE TENERIFE",
+      "population": 210000,
+      "lat": 28.4636,
+      "lng": -16.2518,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.85,
+      "baseDistanceM": 1500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 37.04,
+          "fare": 0.05
+        }
+      ],
+      "timeUnitSec": 9.73,
+      "timeFare": 0.05,
+      "slowSpeedKmh": 13.7,
+      "surcharges": [
+        {
+          "name": "Nocturna",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 14.81,
+          "baseFare": 4.25
+        },
+        {
+          "name": "Domingos y festivos",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 14.81,
+          "baseFare": 4.25
+        }
+      ],
+      "note": "산타크루스 데 테네리페는 시 자체 요금이 없고 카나리아 제도 공통 시외 요금(T3)을 시내에서도 씁니다(카나리아 정부 2023-03-14 명령, BOC 59호, 2023-03-25 시행). 평일·토요일 06~22시는 최저 요금 3.85유로에 처음 1,500m가 포함되고(명령에 적힌 값), 이후 km당 1.35유로, 대기 시간당 18.50유로입니다. 밤 22~06시와 일요일·공휴일 종일은 최저 4.25유로(1,500m 포함), km당 1.55유로입니다. 미터는 0.05유로씩 올라갑니다. 전화 호출 0.60유로, 공항·항구 2.10유로, 12월 24·31일과 1월 5일 밤의 최저 요금 6.54유로는 반영하지 않았습니다.",
+      "source": "https://www.gobiernodecanarias.org/boc/2023/059/001.html",
+      "effective": "2023-03-25",
+      "verified": "2026-12-11",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-01",
+        "why": "카나리아 시외 요금(T3)이 2023년 3월 이후 올랐는지, 라라구나·아로나·아데헤·텔데가 같은 요금을 쓰는지 카나리아 관보(BOC)로 확인하세요."
+      },
+      "match": {
+        "regions": [
+          "Canary Islands",
+          "Canarias",
+          "Islas Canarias"
+        ],
+        "cities": [
+          "Santa Cruz de Tenerife"
+        ],
+        "exclude": [
+          "San Cristóbal de La Laguna",
+          "La Laguna",
+          "El Rosario",
+          "Candelaria",
+          "Tegueste",
+          "Tacoronte"
+        ]
+      }
+    },
+    {
+      "id": "ES-ALCALADEHENARES",
+      "country": "ES",
+      "region": "알칼라 데 에나레스",
+      "regionEn": "ALCALÁ DE HENARES",
+      "population": 200000,
+      "lat": 40.4818,
+      "lng": -3.3643,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.55,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 7.41,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.38,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 19.26,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 (noche)",
+          "startHour": 21,
+          "endHour": 7,
+          "percent": 11.11,
+          "baseFare": 3.2
+        },
+        {
+          "name": "Tarifa 2 (sábados, domingos y festivos)",
+          "startHour": 7,
+          "endHour": 21,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 11.11,
+          "baseFare": 3.2
+        }
+      ],
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "baseFare": 2.6,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 7.14,
+                "fare": 0.01
+              }
+            ],
+            "timeUnitSec": 1.36,
+            "slowSpeedKmh": 18.93,
+            "surcharges": [
+              {
+                "name": "Tarifa 2 (noche)",
+                "startHour": 21,
+                "endHour": 7,
+                "percent": 14.29,
+                "baseFare": 3.2
+              },
+              {
+                "name": "Tarifa 2 (sábados, domingos y festivos)",
+                "startHour": 7,
+                "endHour": 21,
+                "days": [
+                  0,
+                  6
+                ],
+                "percent": 14.29,
+                "baseFare": 3.2
+              }
+            ],
+            "note": "알칼라 데 에나레스 시내 택시의 2027년 요금입니다(마드리드주 물가위원회 2026-11-27 승인, 2027-01-01 시행). 요금 1은 평일 07~21시(기본 2.60유로, km당 1.40유로, 대기 시간당 26.50유로), 요금 2는 매일 21~07시와 토·일·공휴일 07~21시(기본 3.20유로, km당 1.60유로, 시간당 28.50유로)입니다. 12월 24·31일 밤 추가금 7.00유로와 예약 호출 시 도착 전 요금(최대 5.00유로)은 반영하지 않았습니다.",
+            "source": "https://www.comunidad.madrid/docs/2026-12/certificado-taxi-alcala-de-henares_36462151_anonimizado.pdf"
+          }
+        }
+      ],
+      "note": "알칼라 데 에나레스 시내 택시의 2026년 요금입니다(마드리드주 물가위원회 2025-12-19 승인, 2026-01-01 시행). 마드리드 공동 요금 구역(APC)에 들어가지 않아 요금이 따로 있습니다. 요금 1은 평일 07~21시(기본 2.55유로, km당 1.35유로, 대기 시간당 26.00유로), 요금 2는 매일 21~07시와 토·일·공휴일 07~21시(기본 3.20유로, km당 1.50유로, 시간당 28.00유로)입니다. 12월 24·31일 밤 추가금 6.70유로와 예약 호출 시 도착 전 요금(최대 5.00유로)은 반영하지 않았습니다. 2027-01-01부터 요금 1이 2.60유로·km당 1.40유로로 오릅니다.",
+      "source": "https://www.comunidad.madrid/docs/assets/2025/12/23/certificado_taxi_alcala_de_henares_56769157_anonimizado.pdf",
+      "effective": "2026-01-01",
+      "verified": "2026-12-11",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Community of Madrid",
+          "Comunidad de Madrid",
+          "Madrid"
+        ],
+        "cities": [
+          "Alcalá de Henares"
+        ],
+        "exclude": [
+          "Torrejón de Ardoz",
+          "Meco",
+          "Camarma de Esteruelas",
+          "Villalbilla",
+          "Anchuelo",
+          "Los Santos de la Humosa",
+          "Daganzo de Arriba",
+          "San Fernando de Henares",
+          "Azuqueca de Henares",
+          "Madrid"
+        ]
+      }
+    },
+    {
+      "id": "ES-TORREJONDEARDOZ",
+      "country": "ES",
+      "region": "토레혼 데 아르도스",
+      "regionEn": "TORREJÓN DE ARDOZ",
+      "population": 135000,
+      "lat": 40.4596,
+      "lng": -3.479,
+      "radiusKm": 4,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.55,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 7.14,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.33,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 19.29,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 (noche)",
+          "startHour": 21,
+          "endHour": 7,
+          "percent": 14.29,
+          "baseFare": 3.2
+        },
+        {
+          "name": "Tarifa 2 (sábados, domingos y festivos)",
+          "startHour": 7,
+          "endHour": 21,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 14.29,
+          "baseFare": 3.2
+        }
+      ],
+      "note": "토레혼 데 아르도스 시내 택시 요금입니다(마드리드주 물가위원회 2026-03-12 승인, 다음 날 시행). 마드리드 공동 요금 구역(APC)에 들어가지 않아 요금이 따로 있습니다. 요금 1은 평일 07~21시(기본 2.55유로, km당 1.40유로, 대기 시간당 27.00유로), 요금 2는 매일 21~07시와 토·일·공휴일 07~21시(기본 3.20유로, km당 1.60유로, 시간당 29.00유로)입니다. 병원을 오가는 정액 요금(구역별 6.75·8.85·9.85유로, 08~17시), 12월 24·31일 밤 추가금 5.00유로, 예약 호출 시 도착 전 요금(최대 5.00유로)은 반영하지 않았습니다.",
+      "source": "https://www.comunidad.madrid/docs/assets/2026/03/16/certificado_taxi_torrejon_de_ardoz_58589092_anonimizado.pdf",
+      "effective": "2026-03-13",
+      "verified": "2026-12-11",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-01-15",
+        "why": "토레혼 데 아르도스의 2027년 요금 인증서가 마드리드주 물가위원회 페이지에 올라왔는지 확인하세요."
+      },
+      "match": {
+        "regions": [
+          "Community of Madrid",
+          "Comunidad de Madrid",
+          "Madrid"
+        ],
+        "cities": [
+          "Torrejón de Ardoz"
+        ],
+        "exclude": [
+          "Alcalá de Henares",
+          "San Fernando de Henares",
+          "Coslada",
+          "Paracuellos de Jarama",
+          "Ajalvir",
+          "Daganzo de Arriba",
+          "Loeches",
+          "Madrid"
+        ]
+      }
+    },
+    {
+      "id": "ES-CASTELLON",
+      "country": "ES",
+      "region": "카스테욘 데 라 플라나",
+      "regionEn": "CASTELLÓ DE LA PLANA",
+      "population": 330000,
+      "lat": 39.9864,
+      "lng": -0.0513,
+      "radiusKm": 12,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.55,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 7.09,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.42,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 17.94,
+      "minFare": 5.35,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 (noche)",
+          "startHour": 21,
+          "endHour": 7,
+          "percent": 17.73,
+          "baseFare": 1.6
+        },
+        {
+          "name": "Tarifa 2 (sábados, domingos y festivos)",
+          "startHour": 7,
+          "endHour": 21,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 17.73,
+          "baseFare": 1.6
+        }
+      ],
+      "note": "카스테욘 공동 요금 구역(카스테욘 데 라 플라나, 비야레알, 부리아나, 알마소라, 베니카심 등)의 시내 택시 요금입니다(발렌시아 주정부 2025-12-18 결의, DOGV 2025-12-30). 요금 1은 평일 07~21시(기본 1.55유로, km당 1.41유로, 대기 시간당 25.30유로, 최저 요금 5.35유로), 요금 2는 평일 21~07시와 토요일·공휴일 종일(기본 1.60유로, km당 1.66유로, 시간당 28.60유로, 최저 요금 6.50유로)입니다. 호출 시 도착 전 요금(최대 5.75유로)과 12월 24·31일 밤 특별 추가금은 반영하지 않았습니다.",
+      "source": "https://dogv.gva.es/datos/2025/12/30/pdf/2025_52515_es.pdf",
+      "effective": "2025-12-30",
+      "verified": "2026-12-11",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Valencian Community",
+          "Comunidad Valenciana",
+          "Comunitat Valenciana"
+        ],
+        "cities": [
+          "Castelló de la Plana",
+          "Castellón de la Plana",
+          "Castellón",
+          "Castelló",
+          "Almassora",
+          "Almazora",
+          "Benicàssim",
+          "Benicasim",
+          "Benlloc",
+          "Benlloch",
+          "Borriol",
+          "Borriana",
+          "Burriana",
+          "les Alqueries",
+          "Alquerías del Niño Perdido",
+          "Vilanova d'Alcolea",
+          "Villanueva de Alcolea",
+          "Vila-real",
+          "Villarreal"
+        ],
+        "exclude": [
+          "Onda",
+          "Nules",
+          "Betxí",
+          "Orpesa",
+          "Oropesa del Mar",
+          "l'Alcora",
+          "Alcora",
+          "Sant Joan de Moró",
+          "la Vall d'Uixó",
+          "Vall de Uxó",
+          "la Pobla Tornesa",
+          "Cabanes"
+        ]
+      }
+    },
+    {
+      "id": "ES-LASAFOR",
+      "country": "ES",
+      "region": "라 사포르(간디아 주변)",
+      "regionEn": "LA SAFOR",
+      "population": 75000,
+      "lat": 38.885,
+      "lng": -0.208,
+      "radiusKm": 14,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 7.46,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.72,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 15.66,
+      "minFare": 5,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 (noche)",
+          "startHour": 21,
+          "endHour": 7,
+          "percent": 12.69,
+          "baseFare": 3.85
+        },
+        {
+          "name": "Tarifa 2 (sábados, domingos y festivos)",
+          "startHour": 7,
+          "endHour": 21,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 12.69,
+          "baseFare": 3.85
+        }
+      ],
+      "note": "라 사포르 공동 요금 구역(간디아 주변의 28개 작은 시)의 시내 택시 요금입니다(발렌시아 주정부 2025-12-18 결의, DOGV 2025-12-30). 간디아·올리바·타베르네스 데 라 발디그나는 이 구역에 들어 있지 않아 이 요금이 적용되지 않습니다. 요금 1은 평일 07~21시(기본 3.40유로, km당 1.34유로, 대기 시간당 20.98유로, 최저 요금 5.00유로), 요금 2는 평일 21~07시와 토요일·공휴일 종일(기본 3.85유로, km당 1.51유로, 시간당 23.08유로, 최저 요금 6.25유로)입니다. 호출 시 도착 전 요금(시내 최대 4.00유로, 공단·주택단지 4.90유로)과 12월 24·31일 밤 특별 추가금은 반영하지 않았습니다.",
+      "source": "https://dogv.gva.es/datos/2025/12/30/pdf/2025_52516_es.pdf",
+      "effective": "2025-12-30",
+      "verified": "2026-12-11",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Valencian Community",
+          "Comunidad Valenciana",
+          "Comunitat Valenciana"
+        ],
+        "cities": [
+          "Ador",
+          "Alfauir",
+          "Alfahuir",
+          "Almiserà",
+          "Almoines",
+          "Barx",
+          "Bellreguard",
+          "Beniarjó",
+          "Benifairó de la Valldigna",
+          "Beniflà",
+          "Benirredrà",
+          "Castellonet de la Conquesta",
+          "Daimús",
+          "Guardamar de la Safor",
+          "la Font d'en Carròs",
+          "Fuente Encarroz",
+          "l'Alqueria de la Comtessa",
+          "Alquería de la Condesa",
+          "Llocnou de Sant Jeroni",
+          "Lugar Nuevo de San Jerónimo",
+          "Miramar",
+          "Palma de Gandia",
+          "Palma de Gandía",
+          "Palmera",
+          "Piles",
+          "Potries",
+          "Rafelcofer",
+          "el Real de Gandia",
+          "Real de Gandía",
+          "Ròtova",
+          "Rótova",
+          "Simat de la Valldigna",
+          "Vilallonga",
+          "Villalonga",
+          "Xeraco",
+          "Jaraco",
+          "Xeresa",
+          "Jeresa"
+        ],
+        "exclude": [
+          "Gandia",
+          "Gandía",
+          "Oliva",
+          "Tavernes de la Valldigna",
+          "Cullera",
+          "Pego",
+          "Dénia",
+          "Denia",
+          "Guardamar del Segura"
+        ]
+      }
+    },
+    {
+      "id": "ES-MARINABAIXA",
+      "country": "ES",
+      "region": "마리나 바이샤(비야호요사·알테아)",
+      "regionEn": "MARINA BAIXA",
+      "population": 110000,
+      "lat": 38.507,
+      "lng": -0.233,
+      "radiusKm": 16,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 9.71,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.63,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 21.41,
+      "minFare": 4,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 (noche)",
+          "startHour": 21,
+          "endHour": 7,
+          "percent": 13.59,
+          "baseFare": 4.1
+        },
+        {
+          "name": "Tarifa 2 (sábados, domingos y festivos)",
+          "startHour": 7,
+          "endHour": 21,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 13.59,
+          "baseFare": 4.1
+        }
+      ],
+      "note": "마리나 바이샤 공동 요금 구역(비야호요사, 알테아, 라 누시아, 피네스트라트, 카요사 등 16개 시)의 시내 택시 요금입니다(발렌시아 주정부 2025-12-18 결의, DOGV 2025-12-30). 베니도름과 알파스 델 피는 이 구역이 아니며 요금이 따로 있습니다. 요금 1은 평일 07~21시(기본 3.50유로, km당 1.03유로, 대기 시간당 22.05유로, 최저 요금 4.00유로), 요금 2는 평일 21~07시와 토요일·공휴일 종일(기본 4.10유로, km당 1.17유로, 시간당 26.13유로, 최저 요금 6.30유로)입니다. 호출 시 도착 전 요금(최대 3.90유로)과 12월 24·31일·1월 5일 밤 특별 추가금은 반영하지 않았습니다.",
+      "source": "https://dogv.gva.es/datos/2025/12/30/pdf/2025_52517_es.pdf",
+      "effective": "2025-12-30",
+      "verified": "2026-12-11",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Valencian Community",
+          "Comunidad Valenciana",
+          "Comunitat Valenciana"
+        ],
+        "cities": [
+          "Altea",
+          "Beniardá",
+          "Beniardà",
+          "Benifato",
+          "Benimantell",
+          "Bolulla",
+          "Callosa d'en Sarrià",
+          "Callosa de Ensarriá",
+          "Confrides",
+          "Finestrat",
+          "el Castell de Guadalest",
+          "Guadalest",
+          "la Nucia",
+          "La Nucía",
+          "Orxeta",
+          "Orcheta",
+          "Polop",
+          "Relleu",
+          "Sella",
+          "Tàrbena",
+          "Tárbena",
+          "la Vila Joiosa",
+          "Villajoyosa",
+          "La Vila Joiosa"
+        ],
+        "exclude": [
+          "Benidorm",
+          "l'Alfàs del Pi",
+          "Alfaz del Pi",
+          "El Campello",
+          "Calp",
+          "Calpe",
+          "Aigües",
+          "Busot",
+          "Alicante",
+          "Alacant"
+        ]
+      }
+    },
+    {
+      "id": "ES-ELCHE",
+      "country": "ES",
+      "region": "엘체",
+      "regionEn": "ELCHE",
+      "population": 235000,
+      "lat": 38.2669,
+      "lng": -0.6983,
+      "radiusKm": 10,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.77,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 9.9,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.74,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 20.44,
+      "minFare": 4.39,
+      "surcharges": [
+        {
+          "name": "Tarifa especial (noche)",
+          "startHour": 21,
+          "endHour": 7,
+          "percent": 20.79,
+          "baseFare": 2.03
+        },
+        {
+          "name": "Tarifa especial (sábados, domingos y festivos)",
+          "startHour": 7,
+          "endHour": 21,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 20.79,
+          "baseFare": 2.03
+        }
+      ],
+      "note": "엘체 시내 택시의 2026년 요금입니다(시 정부위원회 2026년 4월 말 승인, 지역 언론 보도). 일반 요금은 평일 07~21시(기본 1.77유로, km당 1.01유로, 대기 시간당 20.64유로, 최저 요금 4.39유로), 특별 요금은 매일 21~07시와 토·일·공휴일(기본 2.03유로, km당 1.22유로, 시간당 23.80유로, 최저 요금 5.03유로)입니다. 알리칸테-엘체 공항 출발·도착 추가금 4.55유로와 특별한 날 밤 추가금 3.21유로는 반영하지 않았습니다. 공식 문서는 찾지 못했고 언론 보도 한 곳의 숫자입니다.",
+      "source": "https://alicanteplaza.es/alicanteplaza/elcheplaza/nuevas-subida-de-las-tarifas-del-taxi-para-2026-en-elche-asi-quedan",
+      "effective": "2026-05",
+      "verified": "2026-12-11",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-01-15",
+        "why": "엘체 2026년 요금은 언론 보도로만 확인했습니다. 시청·알리칸테 BOP 공고로 시행일과 금액을 확인하세요."
+      },
+      "match": {
+        "regions": [
+          "Valencian Community",
+          "Comunidad Valenciana",
+          "Comunitat Valenciana"
+        ],
+        "cities": [
+          "Elche",
+          "Elx",
+          "Elche/Elx"
+        ],
+        "exclude": [
+          "Alicante",
+          "Alacant",
+          "Santa Pola",
+          "Crevillent",
+          "Crevillente",
+          "Aspe",
+          "Guardamar del Segura",
+          "San Fulgencio",
+          "Dolores",
+          "Catral",
+          "Monforte del Cid"
+        ]
+      }
+    },
+    {
+      "id": "ES-TORREVIEJA",
+      "country": "ES",
+      "region": "토레비에하",
+      "regionEn": "TORREVIEJA",
+      "population": 90000,
+      "lat": 37.9787,
+      "lng": -0.6822,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 45.45,
+          "fare": 0.05
+        }
+      ],
+      "timeUnitSec": 10.29,
+      "timeFare": 0.05,
+      "slowSpeedKmh": 15.91,
+      "minFare": 5,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 (noche)",
+          "startHour": 21,
+          "endHour": 7,
+          "percent": 18.18,
+          "baseFare": 4.5
+        },
+        {
+          "name": "Tarifa 2 (sábados, domingos y festivos)",
+          "startHour": 7,
+          "endHour": 21,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 18.18,
+          "baseFare": 4.5
+        }
+      ],
+      "note": "토레비에하 시내 택시의 참고 요금입니다. 시청이 2024년 5월에 공개한 요금 조례 초안의 숫자이며, 최종 승인과 시행 여부는 확인하지 못했습니다. 요금 1은 평일 07~21시(기본 4.50유로, km당 1.10유로, 대기 시간당 17.50유로, 최저 요금 5.00유로), 요금 2는 21~07시와 토·일·공휴일(기본 4.50유로, km당 1.30유로, 시간당 20.50유로, 최저 요금 6.00유로)입니다. 미터는 0.05유로씩 올라갑니다. 초안에는 알리칸테-엘체 공항 55유로, 알리칸테 AVE역 65유로, 베니도름 150유로 정액 요금도 있습니다. 실제 요금은 다를 수 있습니다.",
+      "source": "https://torrevieja.es/sites/default/files/repositorio-archivos/Borrador%20de%20Ordenanza%20de%20las%20tarifas%20urbanas%20de%20taxi.pdf",
+      "effective": "2024-05",
+      "confidence": "low",
+      "review": {
+        "on": "2027-01-15",
+        "why": "토레비에하 요금은 2024년 조례 초안의 숫자입니다. 최종 승인된 조례(알리칸테 BOP)로 금액을 확인하세요."
+      },
+      "match": {
+        "regions": [
+          "Valencian Community",
+          "Comunidad Valenciana",
+          "Comunitat Valenciana"
+        ],
+        "cities": [
+          "Torrevieja"
+        ],
+        "exclude": [
+          "Orihuela",
+          "Guardamar del Segura",
+          "San Miguel de Salinas",
+          "Los Montesinos",
+          "Rojales",
+          "Pilar de la Horadada"
+        ]
+      }
+    },
+    {
+      "id": "ES-GIRONA",
+      "country": "ES",
+      "region": "지로나",
+      "regionEn": "GIRONA",
+      "population": 106000,
+      "lat": 41.9794,
+      "lng": 2.8214,
+      "radiusKm": 5,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.8,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 8.4,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.53,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 19.82,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 (nit)",
+          "startHour": 20,
+          "endHour": 8,
+          "baseFare": 5.4
+        },
+        {
+          "name": "Tarifa 2 (dissabtes, diumenges i festius)",
+          "startHour": 8,
+          "endHour": 20,
+          "days": [
+            0,
+            6
+          ],
+          "baseFare": 5.4
+        }
+      ],
+      "note": "지로나 시내 택시의 2026년 요금입니다(시의회 2026-01-26 의결). 요금 1은 평일 08~20시(기본 2.80유로), 요금 2는 평일 20~08시와 토·일·공휴일(기본 5.40유로)이며, km당 1.19유로와 대기 시간당 23.59유로는 두 요금이 같습니다. 역·버스터미널 출발 1.00유로, 큰 짐 0.70유로, 동물 0.70유로, 전화 호출 2.25유로, 4인 초과 2.25유로, 성탄 전야·섣달그믐 밤 2.25유로 추가금은 반영하지 않았습니다.",
+      "source": "https://web.girona.cat/documents/20147/271997/tarifes-taxis-Girona-2026.pdf",
+      "effective": "2026-02",
+      "verified": "2026-12-11",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Catalonia",
+          "Catalunya",
+          "Cataluña"
+        ],
+        "cities": [
+          "Girona",
+          "Gerona"
+        ],
+        "exclude": [
+          "Salt",
+          "Sarrià de Ter",
+          "Sant Gregori",
+          "Vilablareix",
+          "Quart",
+          "Fornells de la Selva",
+          "Celrà",
+          "Sant Julià de Ramis",
+          "Aiguaviva",
+          "Vilobí d'Onyar"
+        ]
+      }
+    },
+    {
+      "id": "ES-TOLEDO",
+      "country": "ES",
+      "region": "톨레도",
+      "regionEn": "TOLEDO",
+      "population": 86000,
+      "lat": 39.8628,
+      "lng": -4.0273,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.2,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 8,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 2,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 14.4,
+      "minFare": 4.6,
+      "surcharges": [
+        {
+          "name": "Tarifa especial (noche)",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 20,
+          "baseFare": 2.6
+        },
+        {
+          "name": "Tarifa especial (sábados, domingos y festivos)",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 20,
+          "baseFare": 2.6
+        }
+      ],
+      "note": "톨레도 시내 택시의 2026년 요금입니다(시 정부위원회 2026-02-25 승인, 톨레도 BOP 45호 2026-03-09). 일반 요금은 평일 06~22시(기본 2.20유로, km당 1.25유로, 대기 시간당 18.00유로, 최저 요금 4.60유로), 특별 요금은 매일 22~06시, 금요일 22시부터 월요일 06시까지, 공휴일(기본 2.60유로, km당 1.50유로, 시간당 22.00유로, 최저 요금 5.60유로)입니다. 짐 0.80유로, AVE역·버스터미널·소코도베르 정류장 출발 0.80유로, 성탄 추가금 2.00유로는 반영하지 않았습니다.",
+      "source": "https://www.toledo.es/wp-content/uploads/2026/03/publicacion-bop_09-03-2026.pdf",
+      "effective": "2026-03",
+      "verified": "2026-12-11",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Castilla-La Mancha",
+          "Castile-La Mancha",
+          "Castilla–La Mancha",
+          "Castile–La Mancha"
+        ],
+        "cities": [
+          "Toledo"
+        ],
+        "exclude": [
+          "Olías del Rey",
+          "Bargas",
+          "Argés",
+          "Cobisa",
+          "Nambroca",
+          "Burguillos de Toledo",
+          "Guadamur",
+          "Mocejón",
+          "Polán",
+          "Illescas",
+          "Talavera de la Reina"
+        ]
+      }
+    },
+    {
+      "id": "ES-TALAVERA",
+      "country": "ES",
+      "region": "탈라베라 데 라 레이나",
+      "regionEn": "TALAVERA DE LA REINA",
+      "population": 84000,
+      "lat": 39.9635,
+      "lng": -4.8308,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.2,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 8.33,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 2.25,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 13.33,
+      "minFare": 4.6,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 (noche)",
+          "startHour": 21,
+          "endHour": 7,
+          "percent": 20,
+          "baseFare": 2.64
+        },
+        {
+          "name": "Tarifa 2 (sábados, domingos y festivos)",
+          "startHour": 7,
+          "endHour": 21,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 20,
+          "baseFare": 2.64
+        }
+      ],
+      "note": "탈라베라 데 라 레이나 시내 택시의 2026년 요금입니다(시의회 본회의 2026-01-30 의결, 4.16% 인상). 요금 1은 평일 07~21시(기본 2.20유로, km당 1.20유로, 대기 시간당 16.00유로, 최저 요금 4.60유로), 요금 2는 매일 21~07시, 금요일 21시부터 월요일 07시까지, 공휴일(기본 2.64유로, km당 1.44유로, 시간당 19.20유로, 최저 요금 5.52유로)입니다. 추가금 0.60유로(요금 2에서는 0.72유로)와 성탄 추가금 2.00유로는 반영하지 않았습니다.",
+      "source": "https://talavera.es/wp-content/uploads/1.-Acta-Pleno-30_01_2026.pdf",
+      "effective": "2026-02",
+      "verified": "2026-12-11",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-01-15",
+        "why": "탈라베라 2026년 요금은 본회의 의결까지만 확인했습니다. 톨레도 BOP 게재와 시행일을 확인하세요."
+      },
+      "match": {
+        "regions": [
+          "Castilla-La Mancha",
+          "Castile-La Mancha",
+          "Castilla–La Mancha",
+          "Castile–La Mancha"
+        ],
+        "cities": [
+          "Talavera de la Reina",
+          "Talavera"
+        ],
+        "exclude": [
+          "Pepino",
+          "Cazalegas",
+          "Calera y Chozas",
+          "Las Herencias",
+          "Mejorada",
+          "Segurilla",
+          "Toledo"
+        ]
+      }
+    },
+    {
+      "id": "ES-CIUDADREAL",
+      "country": "ES",
+      "region": "시우다드레알",
+      "regionEn": "CIUDAD REAL",
+      "population": 75000,
+      "lat": 38.9848,
+      "lng": -3.9274,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 8.7,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 2.54,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 12.35,
+      "minFare": 4.06,
+      "surcharges": [
+        {
+          "name": "Suplemento nocturno",
+          "startHour": 22,
+          "endHour": 6,
+          "flat": 1
+        },
+        {
+          "name": "Suplemento festivos (domingos)",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "flat": 1
+        }
+      ],
+      "note": "시우다드레알 시내 택시 요금입니다(시의회 본회의 2025-07-25 최종 승인, 시우다드레알 BOP 147호 2025-08-01). 기본 2.40유로, km당 1.15유로, 대기 시간당 14.20유로, 평일 최저 요금 4.06유로입니다. 야간·공휴일에는 추가금 1.00유로가 붙고 최저 요금이 5.00유로(12월 24·25·31일, 1월 1·6일은 6.00유로)로 오르지만, 공고문에 야간·공휴일 시간대가 적혀 있지 않아 스페인에서 흔한 22~06시와 일요일에 추가금 1.00유로만 넣었습니다(시각은 가정입니다). 집으로 부르면 0.90유로, 역·AVE·병원 정류장 0.60유로, 짐 0.40유로, 외곽 2.00유로 추가금과 라스 카사스(11유로)·발베르데(14유로) 정액 요금도 반영하지 않았습니다.",
+      "source": "https://www.ciudadreal.es/documentos/movilidad/tarifas_taxi.pdf",
+      "effective": "2025-08",
+      "verified": "2026-12-11",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-01-15",
+        "why": "시우다드레알의 야간·공휴일 추가금(1.00유로)이 적용되는 시간대와 2026~2027년 요금 변경 여부를 시청에 확인하세요."
+      },
+      "match": {
+        "regions": [
+          "Castilla-La Mancha",
+          "Castile-La Mancha",
+          "Castilla–La Mancha",
+          "Castile–La Mancha"
+        ],
+        "cities": [
+          "Ciudad Real"
+        ],
+        "exclude": [
+          "Miguelturra",
+          "Poblete",
+          "Carrión de Calatrava",
+          "Fernán Caballero",
+          "Torralba de Calatrava",
+          "Puertollano"
+        ]
+      }
+    },
+    {
+      "id": "ES-IBIZA",
+      "country": "ES",
+      "region": "이비사",
+      "regionEn": "EIVISSA",
+      "population": 160000,
+      "lat": 38.98,
+      "lng": 1.43,
+      "radiusKm": 25,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.35,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 7.58,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.53,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 17.87,
+      "surcharges": [
+        {
+          "name": "Tarifa nocturna",
+          "startHour": 21,
+          "endHour": 7,
+          "percent": 21.21
+        },
+        {
+          "name": "Tarifa festivos (domingos)",
+          "startHour": 7,
+          "endHour": 21,
+          "days": [
+            0
+          ],
+          "percent": 21.21
+        }
+      ],
+      "note": "이비사섬 전체(5개 시)가 함께 쓰는 택시 단일 요금입니다(이비사 섬의회 2026-09-25 최종 승인, BOIB 2026-09-29 게재 — 현지 언론 2곳 보도). 낮에는 기본 4.35유로, km당 1.32유로, 대기 시간당 23.59유로입니다. 밤과 공휴일에는 km당 1.60유로, 대기 시간당 28.88유로로 오르지만, 밤 요금 시간대는 공식 자료에서 확인하지 못해 관광 안내 사이트에 적힌 21~07시와 일요일로 넣었습니다(시각이 실제와 다를 수 있습니다). 항구·공항 2.15유로, 전화·GPS 호출 1.60유로 추가금도 반영하지 않았습니다. 새 요금은 각 택시의 미터를 검사·봉인한 뒤에 적용되므로, 아직 옛 요금(기본 4.00유로, km당 1.21유로)을 받는 차가 있을 수 있습니다.",
+      "source": "https://www.noudiari.es/local-ibiza/el-taxi-de-ibiza-encarece-sus-tarifas-hasta-un-9-y-podra-exigir-hasta-595-euros-al-reservar/",
+      "effective": "2026-09-29",
+      "confidence": "low",
+      "review": {
+        "on": "2027-01-15",
+        "why": "이비사 택시의 밤·공휴일 요금(km당 1.60유로)이 적용되는 시간대를 BOIB 2026-09-29 결의문이나 섬의회 자료로 확인해 할증을 추가하세요."
+      },
+      "match": {
+        "regions": [
+          "Balearic Islands",
+          "Illes Balears",
+          "Islas Baleares"
+        ],
+        "cities": [
+          "Eivissa",
+          "Ibiza",
+          "Sant Antoni de Portmany",
+          "San Antonio Abad",
+          "Sant Josep de sa Talaia",
+          "San José",
+          "Santa Eulària des Riu",
+          "Santa Eulalia del Río",
+          "Sant Joan de Labritja",
+          "San Juan Bautista"
+        ],
+        "exclude": [
+          "Formentera",
+          "Palma",
+          "Calvià"
+        ]
       }
     },
     {
