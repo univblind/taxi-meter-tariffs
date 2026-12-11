@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 13,
+  "version": 14,
   "updated": "2026-12-11",
   "countries": [
     {
@@ -32546,24 +32546,6 @@
       "minFare": 4.62,
       "surcharges": [
         {
-          "name": "TARIFA 2 (noche)",
-          "startHour": 21,
-          "endHour": 7,
-          "percent": 23.28,
-          "baseFare": 2.02
-        },
-        {
-          "name": "TARIFA 2 (sábados, domingos y festivos)",
-          "startHour": 7,
-          "endHour": 22,
-          "days": [
-            0,
-            6
-          ],
-          "percent": 23.28,
-          "baseFare": 2.02
-        },
-        {
           "name": "TARIFA 3 (noches de viernes y sábado)",
           "startHour": 22,
           "endHour": 7,
@@ -32583,6 +32565,24 @@
           ],
           "percent": 53.45,
           "baseFare": 2.53
+        },
+        {
+          "name": "TARIFA 2 (noche)",
+          "startHour": 21,
+          "endHour": 7,
+          "percent": 23.28,
+          "baseFare": 2.02
+        },
+        {
+          "name": "TARIFA 2 (sábados, domingos y festivos)",
+          "startHour": 7,
+          "endHour": 22,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 23.28,
+          "baseFare": 2.02
         }
       ],
       "note": "세비야시 택시의 2026년 시내 요금(안달루시아 주정부 2026-01-27 승인)입니다. 요금 1은 평일 07~21시(기본 1.70유로, km당 1.16유로, 시간당 26.47유로, 최저 4.62유로), 요금 2는 평일 밤과 주말 낮(기본 2.02유로, km당 1.43유로), 요금 3은 금·토요일과 공휴일 전날 22시 이후 및 주말 새벽(기본 2.53유로, km당 1.78유로)입니다. 공항 정액 요금(평일 낮 26유로, 그 외 29유로), 산타 후스타역 출발 3.70유로, 짐 0.57유로, 성주간·4월 축제 특별 시간대는 반영하지 않았습니다.",
@@ -32639,24 +32639,6 @@
       "minFare": 4.61,
       "surcharges": [
         {
-          "name": "TARIFA 2 (noche)",
-          "startHour": 22,
-          "endHour": 6,
-          "percent": 19.05,
-          "baseFare": 2.27
-        },
-        {
-          "name": "TARIFA 2 (sábados, domingos y festivos)",
-          "startHour": 6,
-          "endHour": 22,
-          "days": [
-            0,
-            6
-          ],
-          "percent": 19.05,
-          "baseFare": 2.27
-        },
-        {
           "name": "TARIFA 3 (noches de viernes y sábado)",
           "startHour": 22,
           "endHour": 6,
@@ -32676,6 +32658,24 @@
           ],
           "percent": 36.19,
           "baseFare": 2.59
+        },
+        {
+          "name": "TARIFA 2 (noche)",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 19.05,
+          "baseFare": 2.27
+        },
+        {
+          "name": "TARIFA 2 (sábados, domingos y festivos)",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 19.05,
+          "baseFare": 2.27
         },
         {
           "name": "Suplemento nocturno",
@@ -32737,6 +32737,17 @@
       "slowSpeedKmh": 23.69,
       "surcharges": [
         {
+          "name": "Tarifa 5 (noches de viernes y sábado)",
+          "startHour": 22,
+          "endHour": 7,
+          "days": [
+            5,
+            6
+          ],
+          "percent": 24.21,
+          "baseFare": 6.3
+        },
+        {
           "name": "Tarifa 2 (noche)",
           "startHour": 22,
           "endHour": 7,
@@ -32753,17 +32764,6 @@
           ],
           "percent": 21.05,
           "baseFare": 5.75
-        },
-        {
-          "name": "Tarifa 5 (noches de viernes y sábado)",
-          "startHour": 22,
-          "endHour": 7,
-          "days": [
-            5,
-            6
-          ],
-          "percent": 24.21,
-          "baseFare": 6.3
         }
       ],
       "note": "빌바오시 택시의 2026년 요금(바스크 물가위원회 승인, 2026-01-01 시행)입니다. 요금 1은 평일 07~22시(최저 요금 5.00유로에 처음 1,550m 포함, 이후 km당 0.95유로, 시간당 22.50유로), 요금 2는 평일 밤과 토·일·공휴일 종일(5.75유로, km당 1.15유로), 요금 5는 금·토요일과 공휴일·축제 전날 22~07시(6.30유로, km당 1.18유로)입니다. 로이우 공항 등 시 밖으로 가는 요금과 각종 추가금은 반영하지 않았습니다.",
@@ -33160,6 +33160,1868 @@
           "Nogueira de Ramuín",
           "Punxín",
           "San Amaro"
+        ]
+      }
+    },
+    {
+      "id": "ES-VIGO",
+      "country": "ES",
+      "region": "비고",
+      "regionEn": "VIGO",
+      "population": 480000,
+      "lat": 42.2406,
+      "lng": -8.7207,
+      "radiusKm": 8,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.25,
+      "baseDistanceM": 1700,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 8.77,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.51,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 20.91,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 (noche)",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 14.04,
+          "baseFare": 4.51
+        },
+        {
+          "name": "Tarifa 2 (sábados, domingos y festivos)",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 14.04,
+          "baseFare": 4.51
+        }
+      ],
+      "note": "비고시 택시의 2026년 최고 요금입니다(갈리시아 물가위원회 2025-12-22 승인, 갈리시아 정부 상업·소비국 결의). 요금 1은 평일 06~22시(최저 요금 4.25유로에 처음 1,700m 포함, 이후 km당 1.14유로, 대기 시간당 23.91유로), 요금 2는 밤 22~06시와 토요일 06시 이후·일요일·공휴일·12월 24일과 31일(최저 요금 4.51유로에 처음 1,100m 포함, km당 1.30유로, 시간당 26.04유로)입니다. 처음 포함 거리는 공식 문서에 적힌 값입니다. 공항 5.31유로, IFEVI 전시장 3.71유로, 둘째 가방부터 0.68유로, 6번째 승객부터 1인 0.62유로, 성탄절·새해 00~10시 2.65유로 추가금은 반영하지 않았습니다.",
+      "source": "https://hoxe.vigo.org/pdf/transportes/TARIFAS_TAXIS_VIGO_26.pdf",
+      "effective": "2026-01",
+      "verified": "2026-12-11",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Galicia",
+          "Galiza"
+        ],
+        "cities": [
+          "Vigo"
+        ],
+        "exclude": [
+          "Mos",
+          "Redondela",
+          "Nigrán",
+          "Gondomar",
+          "O Porriño",
+          "Porriño",
+          "Baiona",
+          "Cangas",
+          "Moaña"
+        ]
+      }
+    },
+    {
+      "id": "ES-ACORUNA",
+      "country": "ES",
+      "region": "아코루냐",
+      "regionEn": "A CORUNA",
+      "population": 420000,
+      "lat": 43.3623,
+      "lng": -8.4115,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.3,
+      "baseDistanceM": 2200,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 9.35,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.6,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 21.04,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 (noche)",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 20.56,
+          "baseFare": 4.8
+        },
+        {
+          "name": "Tarifa 2 (sábados, domingos y festivos)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 20.56,
+          "baseFare": 4.8
+        }
+      ],
+      "note": "아코루냐시 택시 요금입니다(아코루냐 주 관보 BOP 2024-12-26 제248호, 다음 날 시행). 요금 1은 평일 06~22시(기본요금 4.30유로에 처음 2,200m 포함, 이후 km당 1.07유로, 대기 시간당 22.55유로), 요금 2는 평일 22~06시, 금요일 22시부터, 토·일·공휴일, 12월 24일과 31일(기본요금 4.80유로에 처음 1,900m 포함, km당 1.29유로, 시간당 26.65유로)입니다. 처음 포함 거리는 관보에 적힌 값입니다. 시청이 2026년 3월에 낸 택시 기사 시험 안내문에도 같은 금액이 실려 있어 2026년에도 그대로입니다. 트렁크 사용 0.85유로, 개·고양이 0.85유로, 산후안 전야·성탄 전야·섣달그믐 밤 2.35유로 추가금은 반영하지 않았습니다.",
+      "source": "https://www.coruna.gal/descarga/1453902061633/TARIFAS-TAXI-2025.pdf",
+      "effective": "2024-12-27",
+      "verified": "2026-12-11",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Galicia",
+          "Galiza"
+        ],
+        "cities": [
+          "A Coruña",
+          "La Coruña",
+          "Coruña",
+          "A Coruna",
+          "La Coruna"
+        ],
+        "exclude": [
+          "Arteixo",
+          "Culleredo",
+          "Oleiros",
+          "Cambre",
+          "Sada",
+          "Bergondo",
+          "Betanzos",
+          "Carral"
+        ]
+      }
+    },
+    {
+      "id": "ES-SANTIAGO",
+      "country": "ES",
+      "region": "산티아고데콤포스텔라",
+      "regionEn": "SANTIAGO DE COMPOSTELA",
+      "population": 180000,
+      "lat": 42.8782,
+      "lng": -8.5448,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.3,
+      "baseDistanceM": 1700,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 8.33,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.71,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 17.54,
+      "surcharges": [
+        {
+          "name": "Tarifa nocturna",
+          "startHour": 23,
+          "endHour": 7,
+          "percent": 20,
+          "baseFare": 5
+        },
+        {
+          "name": "Tarifa festivos",
+          "startHour": 7,
+          "endHour": 23,
+          "days": [
+            0
+          ],
+          "percent": 8.33,
+          "baseFare": 4.75
+        }
+      ],
+      "note": "산티아고데콤포스텔라시 택시 요금입니다. 현지 택시 조합 두 곳(Radio Taxi Compostela, Asociación Compostelana de Auto-taxi)이 \"갈리시아 정부가 승인한 2025년 최고 요금\"으로 올린 표입니다. 낮 요금은 최저 4.30유로(처음 1,700m 또는 대기 5분 포함), km당 1.20유로, 대기 시간당 21.00유로이고, 밤 23~07시는 5.00유로·km당 1.44유로·시간당 29.37유로, 공휴일과 토요일 반나절은 4.75유로·km당 1.30유로·시간당 24.30유로입니다. 가방 0.60유로, 자전거 3.20유로, 예약 3.20유로 추가금과 공항 정액 요금(처음 15km 23유로)은 반영하지 않았습니다.",
+      "source": "https://radiotaxicompostela.com/tarifas/",
+      "verified": "2026-12-11",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Galicia",
+          "Galiza"
+        ],
+        "cities": [
+          "Santiago de Compostela",
+          "Santiago"
+        ],
+        "exclude": [
+          "Ames",
+          "Milladoiro",
+          "Bertamiráns",
+          "Teo",
+          "Oroso",
+          "Sigüeiro",
+          "O Pino",
+          "Boqueixón",
+          "Vedra",
+          "Val do Dubra"
+        ]
+      }
+    },
+    {
+      "id": "ES-LUGO",
+      "country": "ES",
+      "region": "루고",
+      "regionEn": "LUGO",
+      "population": 100000,
+      "lat": 43.0097,
+      "lng": -7.556,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.15,
+      "baseDistanceM": 1700,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 8.93,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.78,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 18.06,
+      "surcharges": [
+        {
+          "name": "Tarifa 3 (noche)",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 32.14,
+          "baseFare": 5.08
+        },
+        {
+          "name": "Tarifa 2 (sábados, domingos y festivos)",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 9.82,
+          "baseFare": 4.51
+        }
+      ],
+      "note": "루고시 택시 요금입니다. 현지 조합 Radio Taxi Lugo가 \"갈리시아 정부 2025-12-30 결의\"로 올린 표입니다. 요금 1은 평일 06~22시(기본요금 4.15유로에 처음 1,700m 또는 그만큼의 시간 포함, 이후 km당 1.12유로, 대기 시간당 20.24유로), 요금 2는 토·일·공휴일 06~22시(4.51유로, km당 1.23유로, 시간당 20.48유로), 요금 3은 밤 22~06시(5.08유로, km당 1.48유로, 시간당 25.67유로)입니다. 산프로일란 축제 기간의 요금 2·3 확대, 성탄절·새해 종일 요금 3, 12월 24일과 31일 15시 이후 요금 3, 둘째 가방부터 0.61유로는 반영하지 않았습니다.",
+      "source": "https://radiotaxilugo.com/tarifas/",
+      "effective": "2026-01",
+      "verified": "2026-12-11",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Galicia",
+          "Galiza"
+        ],
+        "cities": [
+          "Lugo"
+        ],
+        "exclude": [
+          "Outeiro de Rei",
+          "O Corgo",
+          "Castroverde",
+          "Guntín",
+          "Friol",
+          "Rábade"
+        ]
+      }
+    },
+    {
+      "id": "ES-GIJON",
+      "country": "ES",
+      "region": "히혼",
+      "regionEn": "GIJON",
+      "population": 270000,
+      "lat": 43.5322,
+      "lng": -5.6611,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.32,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 39.68,
+          "fare": 0.05
+        }
+      ],
+      "timeUnitSec": 5.83,
+      "timeFare": 0.05,
+      "slowSpeedKmh": 24.5,
+      "minFare": 5.43,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 (noche)",
+          "startHour": 22,
+          "endHour": 7,
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "percent": 24.6,
+          "baseFare": 2.9
+        },
+        {
+          "name": "Tarifa 2 (viernes noche)",
+          "startHour": 22,
+          "endHour": 9,
+          "days": [
+            5
+          ],
+          "percent": 24.6,
+          "baseFare": 2.9
+        },
+        {
+          "name": "Tarifa 2 (sábado tarde)",
+          "startHour": 14,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "percent": 24.6,
+          "baseFare": 2.9
+        },
+        {
+          "name": "Tarifa 2 (domingo)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 24.6,
+          "baseFare": 2.9
+        }
+      ],
+      "note": "히혼시 택시의 2026년 요금입니다(아스투리아스 정부 승인, 히혼은 2026-03-20 시행). 요금 1(낮)은 기본요금 2.32유로, km당 1.26유로, 대기 시간당 30.90유로이고 얼마를 가든 최저 5.43유로입니다. 요금 2(요금 1의 25% 할증: 기본요금 2.90유로, km당 1.57유로, 시간당 38.63유로, 최저 6.79유로)는 월~목 22~07시, 금요일 22시~토요일 09시, 토요일 14시~월요일 07시, 공휴일, 축제 주간(Semana Grande)에 적용됩니다. 미터기는 0.05유로씩 올라갑니다. 성탄 전야·섣달그믐 밤의 요금 3(50% 할증: 3.47유로, km당 1.89유로, 최저 8.15유로)과 항만·아르셀로르 공장 진입 3유로는 반영하지 않았습니다.",
+      "source": "https://radiotaxigijon.com/tarifas/",
+      "effective": "2026-03-20",
+      "verified": "2026-12-11",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Asturias",
+          "Principality of Asturias",
+          "Principado de Asturias",
+          "Principáu d'Asturies"
+        ],
+        "cities": [
+          "Gijón",
+          "Xixón",
+          "Gijon",
+          "Gijón/Xixón"
+        ],
+        "exclude": [
+          "Carreño",
+          "Candás",
+          "Villaviciosa",
+          "Siero",
+          "Pola de Siero",
+          "Llanera",
+          "Oviedo",
+          "Avilés"
+        ]
+      }
+    },
+    {
+      "id": "ES-OVIEDO",
+      "country": "ES",
+      "region": "오비에도",
+      "regionEn": "OVIEDO",
+      "population": 220000,
+      "lat": 43.3614,
+      "lng": -5.8494,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.32,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 39.68,
+          "fare": 0.05
+        }
+      ],
+      "timeUnitSec": 5.83,
+      "timeFare": 0.05,
+      "slowSpeedKmh": 24.5,
+      "minFare": 5.43,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 (noche)",
+          "startHour": 22,
+          "endHour": 7,
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "percent": 24.6,
+          "baseFare": 2.9
+        },
+        {
+          "name": "Tarifa 2 (viernes noche)",
+          "startHour": 22,
+          "endHour": 9,
+          "days": [
+            5
+          ],
+          "percent": 24.6,
+          "baseFare": 2.9
+        },
+        {
+          "name": "Tarifa 2 (sábado tarde)",
+          "startHour": 14,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "percent": 24.6,
+          "baseFare": 2.9
+        },
+        {
+          "name": "Tarifa 2 (domingo)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 24.6,
+          "baseFare": 2.9
+        }
+      ],
+      "note": "오비에도시 택시의 2026년 요금입니다(아스투리아스 정부 승인, 2026-03-04 시행). 요금 1(낮)은 기본요금 2.32유로, km당 1.26유로, 대기 시간당 30.90유로이고 얼마를 가든 최저 5.43유로입니다. 요금 2(요금 1의 25% 할증: 기본요금 2.90유로, km당 1.57유로, 시간당 38.63유로, 최저 6.79유로)는 월~목 22~07시, 금요일 22시~토요일 09시, 토요일 14시~월요일 07시, 공휴일, 축제 주간(Semana Grande)에 적용됩니다. 미터기는 0.05유로씩 올라갑니다. 성탄 전야·섣달그믐 밤의 요금 3(50% 할증: 3.47유로, km당 1.89유로, 최저 8.15유로)과 항만·아르셀로르 공장 진입 3유로는 반영하지 않았습니다.",
+      "source": "https://radiotaxigijon.com/tarifas/",
+      "effective": "2026-03-04",
+      "verified": "2026-12-11",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Asturias",
+          "Principality of Asturias",
+          "Principado de Asturias",
+          "Principáu d'Asturies"
+        ],
+        "cities": [
+          "Oviedo",
+          "Uviéu",
+          "Oviedo/Uviéu"
+        ],
+        "exclude": [
+          "Siero",
+          "Pola de Siero",
+          "Lugones",
+          "Llanera",
+          "Las Regueras",
+          "Ribera de Arriba",
+          "Mieres",
+          "Langreo",
+          "Gijón",
+          "Avilés"
+        ]
+      }
+    },
+    {
+      "id": "ES-AVILES",
+      "country": "ES",
+      "region": "아빌레스",
+      "regionEn": "AVILES",
+      "population": 76000,
+      "lat": 43.5547,
+      "lng": -5.9248,
+      "radiusKm": 5,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.32,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 39.68,
+          "fare": 0.05
+        }
+      ],
+      "timeUnitSec": 5.83,
+      "timeFare": 0.05,
+      "slowSpeedKmh": 24.5,
+      "minFare": 5.43,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 (noche)",
+          "startHour": 22,
+          "endHour": 7,
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "percent": 24.6,
+          "baseFare": 2.9
+        },
+        {
+          "name": "Tarifa 2 (viernes noche)",
+          "startHour": 22,
+          "endHour": 9,
+          "days": [
+            5
+          ],
+          "percent": 24.6,
+          "baseFare": 2.9
+        },
+        {
+          "name": "Tarifa 2 (sábado tarde)",
+          "startHour": 14,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "percent": 24.6,
+          "baseFare": 2.9
+        },
+        {
+          "name": "Tarifa 2 (domingo)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 24.6,
+          "baseFare": 2.9
+        }
+      ],
+      "note": "아빌레스시 택시의 2026년 요금입니다(아스투리아스 정부 승인, 2026-03-04 시행). 오비에도·히혼과 같은 금액입니다. 요금 1(낮)은 기본요금 2.32유로, km당 1.26유로, 대기 시간당 30.90유로이고 얼마를 가든 최저 5.43유로입니다. 요금 2(요금 1의 25% 할증: 기본요금 2.90유로, km당 1.57유로, 시간당 38.63유로, 최저 6.79유로)는 월~목 22~07시, 금요일 22시~토요일 09시, 토요일 14시~월요일 07시, 공휴일, 축제 주간(Semana Grande)에 적용됩니다. 미터기는 0.05유로씩 올라갑니다. 성탄 전야·섣달그믐 밤의 요금 3(50% 할증: 3.47유로, km당 1.89유로, 최저 8.15유로)과 항만·아르셀로르 공장 진입 3유로는 반영하지 않았습니다.",
+      "source": "https://radiotaxigijon.com/tarifas/",
+      "effective": "2026-03-04",
+      "verified": "2026-12-11",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Asturias",
+          "Principality of Asturias",
+          "Principado de Asturias",
+          "Principáu d'Asturies"
+        ],
+        "cities": [
+          "Avilés",
+          "Aviles"
+        ],
+        "exclude": [
+          "Castrillón",
+          "Piedras Blancas",
+          "Salinas",
+          "Corvera de Asturias",
+          "Gozón",
+          "Luanco",
+          "Illas",
+          "Gijón",
+          "Oviedo"
+        ]
+      }
+    },
+    {
+      "id": "ES-SANTANDER",
+      "country": "ES",
+      "region": "산탄데르",
+      "regionEn": "SANTANDER",
+      "population": 172000,
+      "lat": 43.4623,
+      "lng": -3.81,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.68,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 8.7,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.6,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 19.57,
+      "minFare": 4.9,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 (noche)",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 29.57,
+          "baseFare": 2.18
+        },
+        {
+          "name": "Tarifa 2 (sábados desde las 13 h)",
+          "startHour": 13,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "percent": 29.57,
+          "baseFare": 2.18
+        },
+        {
+          "name": "Tarifa 2 (domingos y festivos)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 29.57,
+          "baseFare": 2.18
+        }
+      ],
+      "note": "산탄데르시 택시의 2026년 요금입니다(시 정부위원회 2025년 12월 승인, 3.60% 인상). 낮 요금은 기본요금 1.68유로, km당 1.15유로, 정차 시간당 22.53유로, 최저 4.90유로이고, 밤·공휴일 요금은 기본요금 2.18유로, km당 1.49유로, 시간당 29.94유로, 최저 6.20유로입니다. 2026년부터 토요일 13시 이후에도 밤·공휴일 요금이 적용됩니다. 6인 이상 탑승 추가금(낮 2.45유로, 밤 3.10유로)과 성탄 전야·섣달그믐 추가금, 축제 주간(Semana Grande)의 밤 요금 연장(08시까지)은 반영하지 않았습니다.",
+      "source": "https://www.santander.es/contenido/noticia/santander-aprueba-revision-tarifas-taxi-2026",
+      "effective": "2026-01",
+      "verified": "2026-12-11",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Cantabria"
+        ],
+        "cities": [
+          "Santander"
+        ],
+        "exclude": [
+          "Camargo",
+          "Maliaño",
+          "El Astillero",
+          "Astillero",
+          "Santa Cruz de Bezana",
+          "Piélagos",
+          "Torrelavega"
+        ]
+      }
+    },
+    {
+      "id": "ES-VITORIA",
+      "country": "ES",
+      "region": "비토리아가스테이스",
+      "regionEn": "VITORIA-GASTEIZ",
+      "population": 255000,
+      "lat": 42.8467,
+      "lng": -2.6727,
+      "radiusKm": 8,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.71,
+      "baseDistanceM": 1200,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 9.51,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.3,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 26.34,
+      "surcharges": [
+        {
+          "name": "Tarifa 5 (noches de viernes y sábado)",
+          "startHour": 22,
+          "endHour": 7,
+          "days": [
+            5,
+            6
+          ],
+          "percent": 42.88,
+          "baseFare": 6.18
+        },
+        {
+          "name": "Tarifa 2 (noche)",
+          "startHour": 22,
+          "endHour": 7,
+          "percent": 42.88,
+          "baseFare": 5.76
+        },
+        {
+          "name": "Tarifa 2 (sábados, domingos y festivos)",
+          "startHour": 7,
+          "endHour": 22,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 42.88,
+          "baseFare": 5.76
+        }
+      ],
+      "note": "비토리아가스테이스시 택시의 2026년 요금입니다(바스크 물가위원회 2025-12-03 승인, 2025-12-30 정정, 2026-01-01 시행). 요금 1은 평일 07~22시(기본요금 4.71유로에 처음 1.2km 포함, 이후 km당 약 1.05유로, 정차 시간당 27.72유로), 요금 2는 평일 22~07시와 토·일·공휴일 07~22시(5.76유로, km당 약 1.50유로, 시간당 31.08유로), 요금 5는 금·토요일과 공휴일 전날 22~07시(6.18유로, km당 약 1.50유로)입니다. 처음 1.2km 포함은 관보에 적힌 내용입니다. 라블랑카 축제(8월 4~9일), 12월 24일과 31일, 올라리수 축제일의 요금 2는 반영하지 않았습니다.",
+      "source": "https://www.euskadi.eus/bopv2/datos/2026/01/2600210a.pdf",
+      "effective": "2026-01-01",
+      "verified": "2026-12-11",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Basque Country",
+          "País Vasco",
+          "Euskadi"
+        ],
+        "cities": [
+          "Vitoria-Gasteiz",
+          "Vitoria",
+          "Gasteiz"
+        ],
+        "exclude": [
+          "Arratzua-Ubarrundia",
+          "Zigoitia",
+          "Iruña de Oca",
+          "Nanclares de la Oca",
+          "Alegría-Dulantzi",
+          "Legutio",
+          "Elburgo",
+          "Miranda de Ebro"
+        ]
+      }
+    },
+    {
+      "id": "ES-DONOSTIA",
+      "country": "ES",
+      "region": "산세바스티안",
+      "regionEn": "DONOSTIA-SAN SEBASTIAN",
+      "population": 330000,
+      "lat": 43.3183,
+      "lng": -1.9812,
+      "radiusKm": 10,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 6.41,
+      "baseDistanceM": 1500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 11.1,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.38,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 28.96,
+      "surcharges": [
+        {
+          "name": "Tarifa 5 (noches de viernes y sábado)",
+          "startHour": 22,
+          "endHour": 7,
+          "days": [
+            5,
+            6
+          ],
+          "percent": 60.58,
+          "baseFare": 7.45
+        },
+        {
+          "name": "Tarifa 2 (noche)",
+          "startHour": 22,
+          "endHour": 7,
+          "percent": 55.15,
+          "baseFare": 7.43
+        },
+        {
+          "name": "Tarifa 2 (sábados, domingos y festivos)",
+          "startHour": 7,
+          "endHour": 22,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 55.15,
+          "baseFare": 7.43
+        }
+      ],
+      "note": "산세바스티안(도노스티아)과 도노스티알데아 지역 11개 시(안도아인, 아스티가라가, 에르나니, 라사르테오리아, 우르니에타, 우수르빌, 에렌테리아, 레소, 오이아르춘, 파사이아)의 2026년 택시 요금입니다(바스크 물가위원회 승인, 2026-01-01 시행). 요금 1은 평일 07~22시(최저 요금 6.41유로에 처음 1.5km 또는 대기 5분 포함, 이후 km당 0.90유로, 대기 시간당 26.15유로), 요금 2는 밤 22~07시와 토·일·공휴일 07~22시(7.43유로, km당 1.40유로, 시간당 34.87유로), 요금 5는 금·토요일과 공휴일 전날 22시부터 다음 날 07시까지(7.45유로, km당 1.45유로, 시간당 36.09유로)입니다. 처음 1.5km 포함은 관보에 적힌 내용입니다. 축제 주간(Semana Grande) 평일, 12월 21일 산토 토마스, 12월 24일과 31일의 요금 2는 반영하지 않았습니다.",
+      "source": "https://www.euskadi.eus/bopv2/datos/2026/01/2600210a.pdf",
+      "effective": "2026-01-01",
+      "verified": "2026-12-11",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Basque Country",
+          "País Vasco",
+          "Euskadi"
+        ],
+        "cities": [
+          "Donostia",
+          "San Sebastián",
+          "San Sebastian",
+          "Donostia-San Sebastian",
+          "Donostia-San Sebastián",
+          "Donostia / San Sebastián",
+          "Andoain",
+          "Astigarraga",
+          "Hernani",
+          "Lasarte-Oria",
+          "Urnieta",
+          "Usurbil",
+          "Errenteria",
+          "Rentería",
+          "Lezo",
+          "Oiartzun",
+          "Pasaia",
+          "Pasajes"
+        ],
+        "exclude": [
+          "Irun",
+          "Hondarribia",
+          "Zarautz",
+          "Orio",
+          "Aia",
+          "Tolosa",
+          "Villabona",
+          "Zizurkil"
+        ]
+      }
+    },
+    {
+      "id": "ES-PAMPLONA",
+      "country": "ES",
+      "region": "팜플로나",
+      "regionEn": "PAMPLONA",
+      "population": 370000,
+      "lat": 42.8125,
+      "lng": -1.6458,
+      "radiusKm": 9,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 8.33,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.32,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 22.72,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 (noche laborables)",
+          "startHour": 22,
+          "endHour": 7,
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "percent": 16.67,
+          "baseFare": 3.9
+        },
+        {
+          "name": "Tarifa 2 (viernes noche)",
+          "startHour": 22,
+          "endHour": 24,
+          "days": [
+            5
+          ],
+          "percent": 16.67,
+          "baseFare": 3.9
+        },
+        {
+          "name": "Tarifa 2 (madrugada de sábados, domingos y festivos)",
+          "startHour": 0,
+          "endHour": 8,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 16.67,
+          "baseFare": 5.45
+        },
+        {
+          "name": "Tarifa 2 (sábados, domingos y festivos)",
+          "startHour": 8,
+          "endHour": 24,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 16.67,
+          "baseFare": 3.9
+        }
+      ],
+      "note": "팜플로나 지역(Mancomunidad de la Comarca de Pamplona)이 정한 2026년 택시 요금, A구역 기준입니다(나바라 관보 BON 2025-12-12 제247호, 2026-01-01 시행). 요금 1은 평일 07~22시(기본요금 2.70유로, km당 1.20유로, 대기 시간당 27.20유로), 요금 2는 주말·공휴일과 평일 22~07시(km당 1.40유로, 시간당 30.20유로)입니다. 요금 2의 기본요금은 평일 밤과 주말·공휴일 08~24시에 3.90유로, 주말·공휴일 00~08시에 5.45유로입니다. 산페르민 축제(7월 6~14일)와 성탄절·1월 1일·1월 6일 종일, 12월 24일·31일·1월 5일 18시 이후의 5.45유로, 공항 3.10유로·기차역 2.00유로·버스터미널 1.60유로·전화 호출 1.90유로(요금 2는 2.45유로) 추가금은 반영하지 않았습니다.",
+      "source": "https://bon.navarra.es/es/anuncio/-/texto/2025/247/29",
+      "effective": "2026-01-01",
+      "verified": "2026-12-11",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Navarre",
+          "Navarra",
+          "Nafarroa",
+          "Comunidad Foral de Navarra",
+          "Chartered Community of Navarre"
+        ],
+        "cities": [
+          "Pamplona",
+          "Iruña",
+          "Iruñea",
+          "Pamplona/Iruña",
+          "Ansoáin",
+          "Antsoain",
+          "Aranguren",
+          "Barañáin",
+          "Barañain",
+          "Beriáin",
+          "Beriain",
+          "Berrioplano",
+          "Berriobeiti",
+          "Berriozar",
+          "Burlada",
+          "Burlata",
+          "Cizur",
+          "Egüés",
+          "Eguesibar",
+          "Esteríbar",
+          "Esteribar",
+          "Ezcabarte",
+          "Ezkabarte",
+          "Galar",
+          "Huarte",
+          "Uharte",
+          "Noáin",
+          "Noain",
+          "Noáin (Valle de Elorz)",
+          "Olza",
+          "Oltza Zendea",
+          "Orcoyen",
+          "Orkoien",
+          "Villava",
+          "Atarrabia",
+          "Zizur Mayor",
+          "Zizur Nagusia"
+        ],
+        "exclude": [
+          "Puente la Reina",
+          "Gares",
+          "Tafalla",
+          "Estella",
+          "Estella-Lizarra",
+          "Aoiz",
+          "Agoitz",
+          "Irurtzun",
+          "Alsasua",
+          "Altsasu"
+        ]
+      }
+    },
+    {
+      "id": "ES-LOGRONO",
+      "country": "ES",
+      "region": "로그로뇨",
+      "regionEn": "LOGRONO",
+      "population": 151000,
+      "lat": 42.4627,
+      "lng": -2.445,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.05,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 10.1,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.55,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 23.46,
+      "minFare": 4.69,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 (noche)",
+          "startHour": 23,
+          "endHour": 7,
+          "percent": 50.51,
+          "baseFare": 3.08
+        },
+        {
+          "name": "Tarifa 2 (sábados, domingos y festivos)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 50.51,
+          "baseFare": 3.08
+        }
+      ],
+      "note": "로그로뇨시 택시의 새 요금입니다(라리오하 관보 BOR 2026-11-27 게재, 2026-11-28 시행, 2022년 이후 첫 인상). 요금 1은 평일 07~23시(기본요금 3.05유로, km당 0.99유로, 대기 시간당 23.21유로, 최저 4.69유로), 요금 2는 매일 23~07시와 토·일·공휴일·12월 24일과 31일 종일(기본요금 3.08유로, km당 1.49유로, 시간당 34.77유로, 최저 5.52유로)입니다. 산마테오 축제 기간 평일 15~23시의 요금 2, 짐 0.67유로, 기차역 승차 0.67유로 추가금은 반영하지 않았습니다.",
+      "source": "https://www.eldiario.es/la-rioja/logrono/taxi-logrono-sube-tarifas-sabado-servicio-minimo-diurno-llega-4-69-euros_1_13698234.html",
+      "effective": "2026-11-28",
+      "verified": "2026-12-11",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "La Rioja",
+          "Rioja"
+        ],
+        "cities": [
+          "Logroño",
+          "Logrono"
+        ],
+        "exclude": [
+          "Lardero",
+          "Villamediana de Iregua",
+          "Navarrete",
+          "Fuenmayor",
+          "Alberite",
+          "Oyón",
+          "Oyón-Oion",
+          "Viana"
+        ]
+      }
+    },
+    {
+      "id": "ES-VALLADOLID",
+      "country": "ES",
+      "region": "바야돌리드",
+      "regionEn": "VALLADOLID",
+      "population": 410000,
+      "lat": 41.6523,
+      "lng": -4.7245,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 8.26,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.67,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 17.81,
+      "minFare": 4.1,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 (noche)",
+          "startHour": 23,
+          "endHour": 7,
+          "percent": 27.27,
+          "baseFare": 2.75
+        },
+        {
+          "name": "Tarifa 2 (domingos y festivos)",
+          "startHour": 7,
+          "endHour": 23,
+          "days": [
+            0
+          ],
+          "percent": 27.27,
+          "baseFare": 2.75
+        },
+        {
+          "name": "Tarifa 2 (sábados tarde)",
+          "startHour": 16,
+          "endHour": 23,
+          "days": [
+            6
+          ],
+          "percent": 27.27,
+          "baseFare": 2.75
+        }
+      ],
+      "note": "바야돌리드시 택시의 2026년 요금입니다(카스티야 이 레온 물가위원회 2025-12-18 결정, 관보 BOCYL 2025-12-30 게재, 2026-01-01 시행). 요금 1은 매일 07~23시(기본요금 2.00유로, km당 1.21유로, 대기 시간당 21.50유로, 최저 4.10유로 = 처음 1,735.54m까지), 요금 2는 밤 23~07시, 일요일·공휴일 07~23시, 토요일과 12월 24일·31일 16~23시, 지역 축제 기간 15~23시(기본요금 2.75유로, km당 1.54유로, 시간당 29.50유로, 최저 5.10유로 = 처음 1,525.97m까지)입니다. 큰 짐·가방 0.70유로 추가금은 반영하지 않았습니다.",
+      "source": "https://bocyl.jcyl.es/boletines/2025/12/30/pdf/BOCYL-D-30122025-22.pdf",
+      "effective": "2026-01-01",
+      "verified": "2026-12-11",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Castile and León",
+          "Castile and Leon",
+          "Castilla y León"
+        ],
+        "cities": [
+          "Valladolid"
+        ],
+        "exclude": [
+          "Laguna de Duero",
+          "Arroyo de la Encomienda",
+          "La Cistérniga",
+          "Zaratán",
+          "Simancas",
+          "Santovenia de Pisuerga",
+          "Boecillo",
+          "Tudela de Duero"
+        ]
+      }
+    },
+    {
+      "id": "ES-BURGOS",
+      "country": "ES",
+      "region": "부르고스",
+      "regionEn": "BURGOS",
+      "population": 175000,
+      "lat": 42.3439,
+      "lng": -3.6969,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 8.26,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.67,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 17.81,
+      "minFare": 4.1,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 (noche)",
+          "startHour": 23,
+          "endHour": 7,
+          "percent": 27.27,
+          "baseFare": 2.75
+        },
+        {
+          "name": "Tarifa 2 (domingos y festivos)",
+          "startHour": 7,
+          "endHour": 23,
+          "days": [
+            0
+          ],
+          "percent": 27.27,
+          "baseFare": 2.75
+        },
+        {
+          "name": "Tarifa 2 (sábados tarde)",
+          "startHour": 16,
+          "endHour": 23,
+          "days": [
+            6
+          ],
+          "percent": 27.27,
+          "baseFare": 2.75
+        }
+      ],
+      "note": "부르고스시 택시의 2026년 요금입니다(카스티야 이 레온 물가위원회 2025-12-18 결정, 관보 BOCYL 2025-12-30 게재, 2026-01-01 시행). 요금 1은 매일 07~23시(기본요금 2.00유로, km당 1.21유로, 대기 시간당 21.50유로, 최저 4.10유로 = 처음 1,735.54m까지), 요금 2는 밤 23~07시, 일요일·공휴일 07~23시, 토요일과 12월 24일·31일 16~23시, 지역 축제 기간 15~23시(기본요금 2.75유로, km당 1.54유로, 시간당 29.50유로, 최저 5.10유로 = 처음 1,525.97m까지)입니다. 큰 짐·가방 0.70유로 추가금은 반영하지 않았습니다. 시 경계 안이지만 일반 요금 구역(회색 표지판 \"fin zona taxi\") 밖으로 나가는 구간의 요금 5(km당 1.65유로, 대기 시간당 19.80유로)도 반영하지 않았습니다.",
+      "source": "https://bocyl.jcyl.es/boletines/2025/12/30/pdf/BOCYL-D-30122025-22.pdf",
+      "effective": "2026-01-01",
+      "verified": "2026-12-11",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Castile and León",
+          "Castile and Leon",
+          "Castilla y León"
+        ],
+        "cities": [
+          "Burgos"
+        ],
+        "exclude": [
+          "Villagonzalo Pedernales",
+          "Cardeñadijo",
+          "Alfoz de Quintanadueñas",
+          "Villariezo",
+          "Villalbilla de Burgos",
+          "Cardeñajimeno"
+        ]
+      }
+    },
+    {
+      "id": "ES-SALAMANCA",
+      "country": "ES",
+      "region": "살라망카",
+      "regionEn": "SALAMANCA",
+      "population": 200000,
+      "lat": 40.9701,
+      "lng": -5.6635,
+      "radiusKm": 8,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 8.26,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.67,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 17.81,
+      "minFare": 4.1,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 (noche)",
+          "startHour": 23,
+          "endHour": 7,
+          "percent": 27.27,
+          "baseFare": 2.75
+        },
+        {
+          "name": "Tarifa 2 (domingos y festivos)",
+          "startHour": 7,
+          "endHour": 23,
+          "days": [
+            0
+          ],
+          "percent": 27.27,
+          "baseFare": 2.75
+        },
+        {
+          "name": "Tarifa 2 (sábados tarde)",
+          "startHour": 16,
+          "endHour": 23,
+          "days": [
+            6
+          ],
+          "percent": 27.27,
+          "baseFare": 2.75
+        }
+      ],
+      "note": "살라망카시 택시의 2026년 요금입니다(카스티야 이 레온 물가위원회 2025-12-18 결정, 관보 BOCYL 2025-12-30 게재, 2026-01-01 시행). 요금 1은 매일 07~23시(기본요금 2.00유로, km당 1.21유로, 대기 시간당 21.50유로, 최저 4.10유로 = 처음 1,735.54m까지), 요금 2는 밤 23~07시, 일요일·공휴일 07~23시, 토요일과 12월 24일·31일 16~23시, 지역 축제 기간 15~23시(기본요금 2.75유로, km당 1.54유로, 시간당 29.50유로, 최저 5.10유로 = 처음 1,525.97m까지)입니다. 큰 짐·가방 0.70유로 추가금은 반영하지 않았습니다. 같은 관보가 살라망카 둘레의 카르바호사 데 라 사그라다, 카브레리소스, 카스테야노스 데 모리스코스, 몬테루비오 데 아르무냐, 비야마요르, 비야레스 데 라 레이나에도 같은 금액을 승인했고(2026-01-01), 산타 마르타 데 토르메스는 2026-03-30부터 같은 금액입니다.",
+      "source": "https://bocyl.jcyl.es/boletines/2025/12/30/pdf/BOCYL-D-30122025-22.pdf",
+      "effective": "2026-01-01",
+      "verified": "2026-12-11",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Castile and León",
+          "Castile and Leon",
+          "Castilla y León"
+        ],
+        "cities": [
+          "Salamanca",
+          "Carbajosa de la Sagrada",
+          "Santa Marta de Tormes",
+          "Cabrerizos",
+          "Castellanos de Moriscos",
+          "Monterrubio de Armuña",
+          "Villamayor",
+          "Villamayor de Armuña",
+          "Villares de la Reina"
+        ],
+        "exclude": [
+          "Aldeatejada",
+          "Doñinos de Salamanca",
+          "Carrascal de Barregas",
+          "Pelabravo",
+          "Arapiles",
+          "Alba de Tormes"
+        ]
+      }
+    },
+    {
+      "id": "ES-LEON",
+      "country": "ES",
+      "region": "레온",
+      "regionEn": "LEON",
+      "population": 200000,
+      "lat": 42.5987,
+      "lng": -5.5671,
+      "radiusKm": 5,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 8.26,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.67,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 17.81,
+      "minFare": 4.1,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 (noche)",
+          "startHour": 23,
+          "endHour": 7,
+          "percent": 27.27,
+          "baseFare": 2.75
+        },
+        {
+          "name": "Tarifa 2 (domingos y festivos)",
+          "startHour": 7,
+          "endHour": 23,
+          "days": [
+            0
+          ],
+          "percent": 27.27,
+          "baseFare": 2.75
+        },
+        {
+          "name": "Tarifa 2 (sábados tarde)",
+          "startHour": 16,
+          "endHour": 23,
+          "days": [
+            6
+          ],
+          "percent": 27.27,
+          "baseFare": 2.75
+        }
+      ],
+      "note": "레온시 택시의 2026년 요금입니다(카스티야 이 레온 물가위원회 2025-12-18 결정, 관보 BOCYL 2025-12-30 게재, 2026-01-01 시행). 요금 1은 매일 07~23시(기본요금 2.00유로, km당 1.21유로, 대기 시간당 21.50유로, 최저 4.10유로 = 처음 1,735.54m까지), 요금 2는 밤 23~07시, 일요일·공휴일 07~23시, 토요일과 12월 24일·31일 16~23시, 지역 축제 기간 15~23시(기본요금 2.75유로, km당 1.54유로, 시간당 29.50유로, 최저 5.10유로 = 처음 1,525.97m까지)입니다. 큰 짐·가방 0.70유로 추가금은 반영하지 않았습니다.",
+      "source": "https://bocyl.jcyl.es/boletines/2025/12/30/pdf/BOCYL-D-30122025-22.pdf",
+      "effective": "2026-01-01",
+      "verified": "2026-12-11",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Castile and León",
+          "Castile and Leon",
+          "Castilla y León"
+        ],
+        "cities": [
+          "León",
+          "Leon"
+        ],
+        "exclude": [
+          "San Andrés del Rabanedo",
+          "Trobajo del Camino",
+          "Villaquilambre",
+          "Navatejera",
+          "Valverde de la Virgen",
+          "La Virgen del Camino",
+          "Santovenia de la Valdoncina",
+          "Onzonilla",
+          "Sariegos"
+        ]
+      }
+    },
+    {
+      "id": "ES-ZAMORA",
+      "country": "ES",
+      "region": "사모라",
+      "regionEn": "ZAMORA",
+      "population": 60000,
+      "lat": 41.5035,
+      "lng": -5.7446,
+      "radiusKm": 5,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 8.26,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.67,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 17.81,
+      "minFare": 4.1,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 (noche)",
+          "startHour": 23,
+          "endHour": 7,
+          "percent": 27.27,
+          "baseFare": 2.75
+        },
+        {
+          "name": "Tarifa 2 (domingos y festivos)",
+          "startHour": 7,
+          "endHour": 23,
+          "days": [
+            0
+          ],
+          "percent": 27.27,
+          "baseFare": 2.75
+        },
+        {
+          "name": "Tarifa 2 (sábados tarde)",
+          "startHour": 16,
+          "endHour": 23,
+          "days": [
+            6
+          ],
+          "percent": 27.27,
+          "baseFare": 2.75
+        }
+      ],
+      "note": "사모라시 택시의 2026년 요금입니다(카스티야 이 레온 물가위원회 2025-12-18 결정, 관보 BOCYL 2025-12-30 게재, 2026-01-01 시행). 요금 1은 매일 07~23시(기본요금 2.00유로, km당 1.21유로, 대기 시간당 21.50유로, 최저 4.10유로 = 처음 1,735.54m까지), 요금 2는 밤 23~07시, 일요일·공휴일 07~23시, 토요일과 12월 24일·31일 16~23시, 지역 축제 기간 15~23시(기본요금 2.75유로, km당 1.54유로, 시간당 29.50유로, 최저 5.10유로 = 처음 1,525.97m까지)입니다. 큰 짐·가방 0.70유로 추가금은 반영하지 않았습니다.",
+      "source": "https://bocyl.jcyl.es/boletines/2025/12/30/pdf/BOCYL-D-30122025-22.pdf",
+      "effective": "2026-01-01",
+      "verified": "2026-12-11",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Castile and León",
+          "Castile and Leon",
+          "Castilla y León"
+        ],
+        "cities": [
+          "Zamora"
+        ],
+        "exclude": [
+          "Morales del Vino",
+          "Villaralbo",
+          "Roales del Pan",
+          "Coreses",
+          "Moraleja del Vino"
+        ]
+      }
+    },
+    {
+      "id": "ES-PONFERRADA",
+      "country": "ES",
+      "region": "폰페라다",
+      "regionEn": "PONFERRADA",
+      "population": 63000,
+      "lat": 42.5466,
+      "lng": -6.5962,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 8.26,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.67,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 17.81,
+      "minFare": 4.1,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 (noche)",
+          "startHour": 23,
+          "endHour": 7,
+          "percent": 27.27,
+          "baseFare": 2.75
+        },
+        {
+          "name": "Tarifa 2 (domingos y festivos)",
+          "startHour": 7,
+          "endHour": 23,
+          "days": [
+            0
+          ],
+          "percent": 27.27,
+          "baseFare": 2.75
+        },
+        {
+          "name": "Tarifa 2 (sábados tarde)",
+          "startHour": 16,
+          "endHour": 23,
+          "days": [
+            6
+          ],
+          "percent": 27.27,
+          "baseFare": 2.75
+        }
+      ],
+      "note": "폰페라다시 택시의 2026년 요금입니다(카스티야 이 레온 물가위원회 2025-12-18 결정, 관보 BOCYL 2025-12-30 게재, 2026-01-01 시행). 요금 1은 매일 07~23시(기본요금 2.00유로, km당 1.21유로, 대기 시간당 21.50유로, 최저 4.10유로 = 처음 1,735.54m까지), 요금 2는 밤 23~07시, 일요일·공휴일 07~23시, 토요일과 12월 24일·31일 16~23시, 지역 축제 기간 15~23시(기본요금 2.75유로, km당 1.54유로, 시간당 29.50유로, 최저 5.10유로 = 처음 1,525.97m까지)입니다. 큰 짐·가방 0.70유로 추가금은 반영하지 않았습니다.",
+      "source": "https://bocyl.jcyl.es/boletines/2025/12/30/pdf/BOCYL-D-30122025-22.pdf",
+      "effective": "2026-01-01",
+      "verified": "2026-12-11",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Castile and León",
+          "Castile and Leon",
+          "Castilla y León"
+        ],
+        "cities": [
+          "Ponferrada"
+        ],
+        "exclude": [
+          "Camponaraya",
+          "Cacabelos",
+          "Bembibre",
+          "Molinaseca",
+          "Carracedelo",
+          "Cubillos del Sil"
+        ]
+      }
+    },
+    {
+      "id": "ES-PALENCIA",
+      "country": "ES",
+      "region": "팔렌시아",
+      "regionEn": "PALENCIA",
+      "population": 76000,
+      "lat": 42.0097,
+      "lng": -4.5288,
+      "radiusKm": 5,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 8.26,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.67,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 17.81,
+      "minFare": 4.1,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 (noche)",
+          "startHour": 23,
+          "endHour": 7,
+          "percent": 27.27,
+          "baseFare": 2.75
+        },
+        {
+          "name": "Tarifa 2 (domingos y festivos)",
+          "startHour": 7,
+          "endHour": 23,
+          "days": [
+            0
+          ],
+          "percent": 27.27,
+          "baseFare": 2.75
+        },
+        {
+          "name": "Tarifa 2 (sábados tarde)",
+          "startHour": 16,
+          "endHour": 23,
+          "days": [
+            6
+          ],
+          "percent": 27.27,
+          "baseFare": 2.75
+        }
+      ],
+      "note": "팔렌시아시 택시의 2026년 요금입니다(카스티야 이 레온 물가위원회 2026-03-20 결의, 관보 BOCYL 2026-03-30 게재와 함께 시행). 요금 1은 매일 07~23시(기본요금 2.00유로, km당 1.21유로, 대기 시간당 21.50유로, 최저 4.10유로 = 처음 1,735.54m까지), 요금 2는 밤 23~07시, 일요일·공휴일 07~23시, 토요일과 12월 24일·31일 16~23시, 지역 축제 기간 15~23시(기본요금 2.75유로, km당 1.54유로, 시간당 29.50유로, 최저 5.10유로 = 처음 1,525.97m까지)입니다. 큰 짐·가방 0.70유로 추가금은 반영하지 않았습니다.",
+      "source": "https://bocyl.jcyl.es/html/2026/03/30/html/BOCYL-D-30032026-61-20.do",
+      "effective": "2026-03-30",
+      "verified": "2026-12-11",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Castile and León",
+          "Castile and Leon",
+          "Castilla y León"
+        ],
+        "cities": [
+          "Palencia"
+        ],
+        "exclude": [
+          "Villamuriel de Cerrato",
+          "Grijota",
+          "Venta de Baños",
+          "Villalobón",
+          "Magaz de Pisuerga"
+        ]
+      }
+    },
+    {
+      "id": "ES-AVILA",
+      "country": "ES",
+      "region": "아빌라",
+      "regionEn": "AVILA",
+      "population": 58000,
+      "lat": 40.6565,
+      "lng": -4.6818,
+      "radiusKm": 5,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 8.26,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.67,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 17.81,
+      "minFare": 4.1,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 (noche)",
+          "startHour": 23,
+          "endHour": 7,
+          "percent": 27.27,
+          "baseFare": 2.75
+        },
+        {
+          "name": "Tarifa 2 (domingos y festivos)",
+          "startHour": 7,
+          "endHour": 23,
+          "days": [
+            0
+          ],
+          "percent": 27.27,
+          "baseFare": 2.75
+        },
+        {
+          "name": "Tarifa 2 (sábados tarde)",
+          "startHour": 16,
+          "endHour": 23,
+          "days": [
+            6
+          ],
+          "percent": 27.27,
+          "baseFare": 2.75
+        }
+      ],
+      "note": "아빌라시 택시의 2026년 요금입니다(카스티야 이 레온 물가위원회 2026-03-20 결의, 관보 BOCYL 2026-03-30 게재와 함께 시행). 요금 1은 매일 07~23시(기본요금 2.00유로, km당 1.21유로, 대기 시간당 21.50유로, 최저 4.10유로 = 처음 1,735.54m까지), 요금 2는 밤 23~07시, 일요일·공휴일 07~23시, 토요일과 12월 24일·31일 16~23시, 지역 축제 기간 15~23시(기본요금 2.75유로, km당 1.54유로, 시간당 29.50유로, 최저 5.10유로 = 처음 1,525.97m까지)입니다. 큰 짐·가방 0.70유로 추가금은 반영하지 않았습니다.",
+      "source": "https://bocyl.jcyl.es/html/2026/03/30/html/BOCYL-D-30032026-61-20.do",
+      "effective": "2026-03-30",
+      "verified": "2026-12-11",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Castile and León",
+          "Castile and Leon",
+          "Castilla y León"
+        ],
+        "cities": [
+          "Ávila",
+          "Avila"
+        ],
+        "exclude": [
+          "El Fresno",
+          "La Colilla",
+          "Tornadizos de Ávila",
+          "Mingorría"
+        ]
+      }
+    },
+    {
+      "id": "ES-SEGOVIA",
+      "country": "ES",
+      "region": "세고비아",
+      "regionEn": "SEGOVIA",
+      "population": 51000,
+      "lat": 40.9429,
+      "lng": -4.1088,
+      "radiusKm": 5,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 8.26,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.67,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 17.81,
+      "minFare": 4.1,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 (noche)",
+          "startHour": 23,
+          "endHour": 7,
+          "percent": 27.27,
+          "baseFare": 2.75
+        },
+        {
+          "name": "Tarifa 2 (domingos y festivos)",
+          "startHour": 7,
+          "endHour": 23,
+          "days": [
+            0
+          ],
+          "percent": 27.27,
+          "baseFare": 2.75
+        },
+        {
+          "name": "Tarifa 2 (sábados tarde)",
+          "startHour": 16,
+          "endHour": 23,
+          "days": [
+            6
+          ],
+          "percent": 27.27,
+          "baseFare": 2.75
+        }
+      ],
+      "note": "세고비아시 택시의 2026년 요금입니다(카스티야 이 레온 물가위원회 2026-03-20 결의, 관보 BOCYL 2026-03-30 게재와 함께 시행). 요금 1은 매일 07~23시(기본요금 2.00유로, km당 1.21유로, 대기 시간당 21.50유로, 최저 4.10유로 = 처음 1,735.54m까지), 요금 2는 밤 23~07시, 일요일·공휴일 07~23시, 토요일과 12월 24일·31일 16~23시, 지역 축제 기간 15~23시(기본요금 2.75유로, km당 1.54유로, 시간당 29.50유로, 최저 5.10유로 = 처음 1,525.97m까지)입니다. 큰 짐·가방 0.70유로 추가금은 반영하지 않았습니다.",
+      "source": "https://bocyl.jcyl.es/html/2026/03/30/html/BOCYL-D-30032026-61-20.do",
+      "effective": "2026-03-30",
+      "verified": "2026-12-11",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Castile and León",
+          "Castile and Leon",
+          "Castilla y León"
+        ],
+        "cities": [
+          "Segovia"
+        ],
+        "exclude": [
+          "La Lastrilla",
+          "San Cristóbal de Segovia",
+          "Palazuelos de Eresma",
+          "Real Sitio de San Ildefonso",
+          "La Granja de San Ildefonso",
+          "San Ildefonso",
+          "Valverde del Majano",
+          "Hontanares de Eresma"
+        ]
+      }
+    },
+    {
+      "id": "ES-SORIA",
+      "country": "ES",
+      "region": "소리아",
+      "regionEn": "SORIA",
+      "population": 40000,
+      "lat": 41.764,
+      "lng": -2.4688,
+      "radiusKm": 5,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.38,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 8.26,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.67,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 17.81,
+      "minFare": 4.1,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 (noche)",
+          "startHour": 23,
+          "endHour": 7,
+          "percent": 27.27,
+          "baseFare": 3.58
+        },
+        {
+          "name": "Tarifa 2 (domingos y festivos)",
+          "startHour": 7,
+          "endHour": 23,
+          "days": [
+            0
+          ],
+          "percent": 27.27,
+          "baseFare": 3.58
+        },
+        {
+          "name": "Tarifa 2 (sábados tarde)",
+          "startHour": 16,
+          "endHour": 23,
+          "days": [
+            6
+          ],
+          "percent": 27.27,
+          "baseFare": 3.58
+        }
+      ],
+      "note": "소리아시 택시의 2026년 요금입니다(카스티야 이 레온 물가위원회 2026-03-20 결의, 관보 BOCYL 2026-03-30 게재와 함께 시행). 요금 1은 매일 07~23시(기본요금 2.38유로, km당 1.21유로, 대기 시간당 21.50유로, 최저 4.10유로 = 처음 1,421.49m까지), 요금 2는 밤 23~07시, 일요일·공휴일 07~23시, 토요일과 12월 24일·31일 16~23시, 지역 축제 기간 15~23시(기본요금 3.58유로, km당 1.54유로, 시간당 29.50유로, 최저 5.10유로 = 처음 987.01m까지)입니다. 큰 짐·가방 0.70유로 추가금은 반영하지 않았습니다.",
+      "source": "https://bocyl.jcyl.es/html/2026/03/30/html/BOCYL-D-30032026-61-20.do",
+      "effective": "2026-03-30",
+      "verified": "2026-12-11",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Castile and León",
+          "Castile and Leon",
+          "Castilla y León"
+        ],
+        "cities": [
+          "Soria"
+        ],
+        "exclude": [
+          "Golmayo",
+          "Garray",
+          "Los Rábanos"
         ]
       }
     },
