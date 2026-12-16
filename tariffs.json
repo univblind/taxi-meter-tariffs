@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 36,
+  "version": 37,
   "updated": "2026-12-17",
   "countries": [
     {
@@ -82818,6 +82818,292 @@
         ],
         "rural": true,
         "manual": true
+      }
+    },
+    {
+      "id": "ES-SABADELL",
+      "country": "ES",
+      "region": "사바델",
+      "regionEn": "SABADELL",
+      "population": 211734,
+      "lat": 41.5433,
+      "lng": 2.1094,
+      "radiusKm": 10,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 37.04,
+          "fare": 0.05
+        }
+      ],
+      "timeUnitSec": 7.54,
+      "timeFare": 0.05,
+      "slowSpeedKmh": 17.68,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 (noche)",
+          "startHour": 21,
+          "endHour": 7,
+          "percent": 8.89,
+          "baseFare": 3.7
+        },
+        {
+          "name": "Tarifa 2 (sábados, domingos y festivos)",
+          "startHour": 7,
+          "endHour": 21,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 8.89,
+          "baseFare": 3.7
+        }
+      ],
+      "note": "사바델 택시 요금입니다(2026-03-24 기준). 기본 3.60유로, km당 1.35유로, 대기 시간당 23.86유로입니다. 21~7시 기본 3.70유로, km당 1.47유로 / 일·토요일 7~21시 기본 3.70유로, km당 1.47유로. 공휴일에도 밤 요금을 받습니다. 주말 밤 2.50유로, 특별한 축제 밤 4.10유로, 5명 이상 4.60유로가 더 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.diaridesabadell.com/sabadell/taxis-de-sabadell-apujaran-les-tarifes-2026.html",
+      "effective": "2026-03-24",
+      "verified": "2026-12-17",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Catalonia",
+          "Catalunya",
+          "Cataluña"
+        ],
+        "cities": [
+          "Sabadell"
+        ]
+      }
+    },
+    {
+      "id": "ES-MATARO",
+      "country": "ES",
+      "region": "마타로",
+      "regionEn": "MATARO",
+      "population": 126988,
+      "lat": 41.5421,
+      "lng": 2.4445,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.75,
+      "baseDistanceM": 1600,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 36.5,
+          "fare": 0.05
+        }
+      ],
+      "timeUnitSec": 7.24,
+      "timeFare": 0.05,
+      "slowSpeedKmh": 18.15,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 (noche)",
+          "startHour": 20,
+          "endHour": 8,
+          "percent": 4.38,
+          "baseFare": 5.75
+        },
+        {
+          "name": "Tarifa 2 (sábados, domingos y festivos)",
+          "startHour": 8,
+          "endHour": 20,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 4.38,
+          "baseFare": 5.75
+        }
+      ],
+      "note": "마타로 택시 요금입니다(2026 기준). 기본 4.75유로(1600m 포함), km당 1.37유로, 대기 시간당 24.85유로입니다. 20~8시 기본 5.75유로, km당 1.43유로 / 일·토요일 8~20시 기본 5.75유로, km당 1.43유로. 공휴일에도 밤 요금을 받고, 성탄 전야·섣달그믐·산후안·레스산테스 축제 밤에는 기본 8.65유로입니다. 5명 이상은 3.65유로가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.mataro.cat/es/temas/movilidad-y-transportes/transporte-publico/taxis/taxis/tarifes2026.pdf",
+      "effective": "2026",
+      "verified": "2026-12-17",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Catalonia",
+          "Catalunya",
+          "Cataluña"
+        ],
+        "cities": [
+          "Mataró"
+        ]
+      }
+    },
+    {
+      "id": "ES-ALBACETE",
+      "country": "ES",
+      "region": "알바세테",
+      "regionEn": "ALBACETE",
+      "population": 173050,
+      "lat": 38.9942,
+      "lng": -1.8564,
+      "radiusKm": 10,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 47.62,
+          "fare": 0.05
+        }
+      ],
+      "timeUnitSec": 10,
+      "timeFare": 0.05,
+      "slowSpeedKmh": 17.14,
+      "minFare": 3.7,
+      "surcharges": [
+        {
+          "name": "Nocturno",
+          "startHour": 22,
+          "endHour": 6,
+          "flat": 1.2
+        },
+        {
+          "name": "Domingos y festivos",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "flat": 1.2
+        }
+      ],
+      "note": "알바세테 택시 요금입니다(2022-10-19 기준). 기본 1.60유로, km당 1.05유로, 대기 시간당 18유로, 최저 3.70유로입니다. 22~6시 1.20유로 추가 / 일요일 6~22시 1.20유로 추가. 공휴일에도 1.20유로가 더 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.albacete.es/es/ciudad/movilidad-transporte/servicio-taxi",
+      "effective": "2022-10-19",
+      "verified": "2026-12-17",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Castilla-La Mancha",
+          "Castile-La Mancha",
+          "Castille-La Mancha",
+          "Castilla–La Mancha",
+          "Castile–La Mancha"
+        ],
+        "cities": [
+          "Albacete"
+        ]
+      }
+    },
+    {
+      "id": "ES-LLEIDA",
+      "country": "ES",
+      "region": "예이다",
+      "regionEn": "LLEIDA",
+      "population": 140797,
+      "lat": 41.6167,
+      "lng": 0.6222,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 5.33,
+      "baseDistanceM": 2140,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 44.25,
+          "fare": 0.05
+        }
+      ],
+      "timeUnitSec": 7.46,
+      "timeFare": 0.05,
+      "slowSpeedKmh": 21.35,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 (noche)",
+          "startHour": 21,
+          "endHour": 7,
+          "percent": 23.89,
+          "baseFare": 6.2
+        },
+        {
+          "name": "Tarifa 2 (sábados, domingos y festivos)",
+          "startHour": 7,
+          "endHour": 21,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 23.89,
+          "baseFare": 6.2
+        }
+      ],
+      "note": "예이다 택시 요금입니다(2025 기준). 기본 5.33유로(2140m 포함), km당 1.13유로, 대기 시간당 24.12유로입니다. 21~7시 기본 6.20유로, km당 1.40유로 / 일·토요일 7~21시 기본 6.20유로, km당 1.40유로. 2025년 요금이며 공휴일에도 밤 요금을 받습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.segre.com/es/lleida/260115/los-taxis-de-lleida-son-los-segundos-mas-caros-del-estado-segun-facua_1077673.html",
+      "effective": "2025",
+      "verified": "2026-12-17",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Catalonia",
+          "Catalunya",
+          "Cataluña"
+        ],
+        "cities": [
+          "Lérida",
+          "Lleida"
+        ]
+      }
+    },
+    {
+      "id": "ES-TARRAGONA",
+      "country": "ES",
+      "region": "타라고나",
+      "regionEn": "TARRAGONA",
+      "population": 141542,
+      "lat": 41.1191,
+      "lng": 1.2454,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 39.06,
+          "fare": 0.05
+        }
+      ],
+      "timeUnitSec": 8.57,
+      "timeFare": 0.05,
+      "slowSpeedKmh": 16.41,
+      "surcharges": [],
+      "note": "타라고나 택시 요금(참고용)입니다(2024 기준). 기본 4.70유로, km당 1.28유로, 대기 시간당 21유로입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 평일 20~8시와 주말·공휴일에는 더 비싼데 값을 확인하지 못해 자동으로 더하지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.taxi-calculador.es/precio-de-taxi-lleida/733",
+      "effective": "2024",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Catalonia",
+          "Catalunya",
+          "Cataluña"
+        ],
+        "cities": [
+          "Tarragona"
+        ]
       }
     },
     {
