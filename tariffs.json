@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 19,
+  "version": 20,
   "updated": "2026-12-16",
   "countries": [
     {
@@ -36024,6 +36024,2329 @@
           "Cannobio",
           "Gravellona Toce",
           "Laveno-Mombello"
+        ]
+      }
+    },
+    {
+      "id": "IT-PALERMO",
+      "country": "IT",
+      "region": "팔레르모",
+      "regionEn": "PALERMO",
+      "population": 628000,
+      "lat": 38.1157,
+      "lng": 13.3615,
+      "radiusKm": 10,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.35,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 154,
+          "fare": 0.16
+        }
+      ],
+      "timeUnitSec": 27.7,
+      "timeFare": 0.16,
+      "slowSpeedKmh": 20,
+      "minFare": 5.03,
+      "surcharges": [
+        {
+          "name": "NOTTURNO",
+          "startHour": 22,
+          "endHour": 6,
+          "flat": 2.51
+        },
+        {
+          "name": "FESTIVO",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "flat": 2.08
+        }
+      ],
+      "beyond": [
+        {
+          "name": "Tariffa extraurbana",
+          "where": {
+            "regions": [
+              "Piedmont",
+              "Piemonte",
+              "Aosta Valley",
+              "Valle d'Aosta",
+              "Lombardy",
+              "Lombardia",
+              "Trentino",
+              "South Tyrol",
+              "Alto Adige",
+              "Veneto",
+              "Friuli-Venezia Giulia",
+              "Liguria",
+              "Emilia-Romagna",
+              "Tuscany",
+              "Toscana",
+              "Umbria",
+              "Marche",
+              "Lazio",
+              "Latium",
+              "Abruzzo",
+              "Molise",
+              "Campania",
+              "Apulia",
+              "Puglia",
+              "Basilicata",
+              "Calabria",
+              "Sardinia",
+              "Sardegna"
+            ],
+            "subregions": [
+              "Trapani",
+              "Messina",
+              "Agrigento",
+              "Caltanissetta",
+              "Enna",
+              "Catania",
+              "Ragusa",
+              "Syracuse",
+              "Siracusa"
+            ],
+            "cities": [
+              "Alia",
+              "Alimena",
+              "Aliminusa",
+              "Altavilla Milicia",
+              "Altofonte",
+              "Bagheria",
+              "Balestrate",
+              "Baucina",
+              "Belmonte Mezzagno",
+              "Bisacquino",
+              "Bolognetta",
+              "Bompietro",
+              "Borgetto",
+              "Caccamo",
+              "Caltavuturo",
+              "Campofelice di Fitalia",
+              "Campofelice di Roccella",
+              "Campofiorito",
+              "Camporeale",
+              "Capaci",
+              "Carini",
+              "Castelbuono",
+              "Casteldaccia",
+              "Castellana Sicula",
+              "Castronovo di Sicilia",
+              "Cefalà Diana",
+              "Cefalù",
+              "Cerda",
+              "Chiusa Sclafani",
+              "Ciminna",
+              "Cinisi",
+              "Collesano",
+              "Contessa Entellina",
+              "Corleone",
+              "Ficarazzi",
+              "Gangi",
+              "Geraci Siculo",
+              "Giardinello",
+              "Giuliana",
+              "Godrano",
+              "Gratteri",
+              "Isnello",
+              "Isola delle Femmine",
+              "Lascari",
+              "Lercara Friddi",
+              "Marineo",
+              "Mezzojuso",
+              "Misilmeri",
+              "Monreale",
+              "Montelepre",
+              "Montemaggiore Belsito",
+              "Palazzo Adriano",
+              "Partinico",
+              "Petralia Soprana",
+              "Petralia Sottana",
+              "Piana degli Albanesi",
+              "Polizzi Generosa",
+              "Pollina",
+              "Prizzi",
+              "Roccamena",
+              "Roccapalumba",
+              "San Cipirello",
+              "San Giuseppe Jato",
+              "San Mauro Castelverde",
+              "Santa Cristina Gela",
+              "Santa Flavia",
+              "Sciara",
+              "Sclafani Bagni",
+              "Termini Imerese",
+              "Terrasini",
+              "Torretta",
+              "Trabia",
+              "Trappeto",
+              "Ustica",
+              "Valledolmo",
+              "Ventimiglia di Sicilia",
+              "Vicari",
+              "Villabate",
+              "Villafrati",
+              "Scillato",
+              "Blufi"
+            ]
+          },
+          "percent": 88.5,
+          "distanceOnly": true
+        }
+      ],
+      "note": "팔레르모시 택시의 새 미터 요금입니다(시 집행부 결의 제141호, 2026-04-30). 기본 3.35유로, 그 뒤 한 번에 0.16유로씩 올라가고(약 154m 또는 정차 27.7초마다), 최저 5.03유로입니다. 밤 22~06시에는 2.51유로, 일요일·공휴일 낮에는 2.08유로가 더해집니다. 호출 0.83유로, 짐 0.42유로, 몬델로·바이다·몬테펠레그리노·스페라카발로 1.68유로, 공항 12.57유로와 공항 정액 42.74~54.80유로는 반영하지 않았습니다. 시 밖 구간은 시외 요율로 계산합니다.",
+      "source": "https://turismo.comune.palermo.it/js/server/uploads/app/_16092026160632.pdf",
+      "effective": "2026-04-30",
+      "verified": "2026-12-16s",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Sicily",
+          "Sicilia"
+        ],
+        "cities": [
+          "Palermo"
+        ],
+        "exclude": [
+          "Monreale",
+          "Bagheria",
+          "Villabate",
+          "Carini",
+          "Cinisi",
+          "Ficarazzi",
+          "Misilmeri",
+          "Termini Imerese"
+        ]
+      }
+    },
+    {
+      "id": "IT-FLORENCE",
+      "country": "IT",
+      "region": "피렌체",
+      "regionEn": "FIRENZE",
+      "population": 362000,
+      "lat": 43.7696,
+      "lng": 11.2558,
+      "radiusKm": 9,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.8,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 4080,
+          "unitM": 102,
+          "fare": 0.12
+        },
+        {
+          "uptoM": null,
+          "unitM": 55.5,
+          "fare": 0.12
+        }
+      ],
+      "timeUnitSec": 13.8,
+      "timeFare": 0.12,
+      "slowSpeedKmh": 26.61,
+      "minFare": 5.8,
+      "surcharges": [
+        {
+          "name": "NOTTURNO",
+          "startHour": 22,
+          "endHour": 6,
+          "baseFare": 7.7
+        },
+        {
+          "name": "FESTIVO",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "baseFare": 6.1
+        }
+      ],
+      "note": "피렌체시 택시의 새 미터 요금입니다(2024-05-01부터 2단계 요금). 기본 3.80유로, 미터가 8.60유로가 될 때까지 km당 1.10유로, 그 뒤에는 2.10유로이며 정차·서행 시간당 30.10유로, 최저 5.80유로입니다. 밤 22~06시에는 기본 7.70유로, 일요일·공휴일 낮에는 6.10유로입니다. 짐 1.20유로, 네 번째 승객부터 1.20유로, 호출 2.50유로, 공항 출발 3.10유로, 공항↔중심가 정액 28유로(휴일 30·밤 32유로)는 반영하지 않았습니다.",
+      "source": "https://servizi.comune.fi.it/sites/www.comune.fi.it/files/all._3_tariffe_fase_2-16052023_df.pdf",
+      "effective": "2024-05-01",
+      "verified": "2026-12-16s",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Tuscany",
+          "Toscana"
+        ],
+        "cities": [
+          "Florence",
+          "Firenze"
+        ],
+        "exclude": [
+          "Scandicci",
+          "Sesto Fiorentino",
+          "Campi Bisenzio",
+          "Bagno a Ripoli",
+          "Fiesole",
+          "Impruneta",
+          "Lastra a Signa",
+          "Signa",
+          "Calenzano",
+          "Pontassieve",
+          "Empoli",
+          "Prato"
+        ]
+      }
+    },
+    {
+      "id": "IT-BARI",
+      "country": "IT",
+      "region": "바리",
+      "regionEn": "BARI",
+      "population": 316000,
+      "lat": 41.1171,
+      "lng": 16.8719,
+      "radiusKm": 10,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 10000,
+          "unitM": 111.11,
+          "fare": 0.1
+        },
+        {
+          "uptoM": 17500,
+          "unitM": 83.33,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 62.5,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 16.3,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 24.4,
+      "minFare": 7,
+      "surcharges": [
+        {
+          "name": "NOTTURNO",
+          "startHour": 22,
+          "endHour": 6,
+          "baseFare": 5.8
+        },
+        {
+          "name": "FESTIVO",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "baseFare": 5.8
+        }
+      ],
+      "note": "바리시 택시의 새 미터 요금입니다(시 집행부 결의 제50호, 2024-03-01 시행). 기본 3.50유로, 10km까지 km당 0.90유로, 17.5km까지 1.20유로, 그 뒤 1.60유로이며 정차 시간당 약 22유로, 최저 7유로입니다. 밤 22~06시와 일요일·공휴일에는 기본이 5.80유로입니다. 호출 1유로, 둘째 짐부터 1유로, 공항 출발 최저 15유로, 공항 정액 20~40유로, 역↔항구 정액 12유로는 반영하지 않았습니다.",
+      "source": "https://www.taxibari.it/wp-content/uploads/2024/04/Tariffe_Taxi_Bari.pdf",
+      "effective": "2024-03-01",
+      "verified": "2026-12-16s",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Apulia",
+          "Puglia"
+        ],
+        "cities": [
+          "Bari"
+        ],
+        "exclude": [
+          "Modugno",
+          "Bitonto",
+          "Triggiano",
+          "Capurso",
+          "Valenzano",
+          "Giovinazzo",
+          "Molfetta",
+          "Mola di Bari",
+          "Noicattaro"
+        ]
+      }
+    },
+    {
+      "id": "IT-PRATO",
+      "country": "IT",
+      "region": "프라토",
+      "regionEn": "PRATO",
+      "population": 197000,
+      "lat": 43.8777,
+      "lng": 11.1022,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 30,
+      "minFare": 6,
+      "surcharges": [
+        {
+          "name": "NOTTURNO",
+          "startHour": 22,
+          "endHour": 6,
+          "baseFare": 5.9
+        },
+        {
+          "name": "FESTIVO",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "baseFare": 5.9
+        }
+      ],
+      "beyond": [
+        {
+          "name": "Tariffa extraurbana",
+          "where": {
+            "regions": [
+              "Piedmont",
+              "Piemonte",
+              "Aosta Valley",
+              "Valle d'Aosta",
+              "Lombardy",
+              "Lombardia",
+              "Trentino",
+              "South Tyrol",
+              "Alto Adige",
+              "Veneto",
+              "Friuli-Venezia Giulia",
+              "Liguria",
+              "Emilia-Romagna",
+              "Umbria",
+              "Marche",
+              "Lazio",
+              "Latium",
+              "Abruzzo",
+              "Molise",
+              "Campania",
+              "Apulia",
+              "Puglia",
+              "Basilicata",
+              "Calabria",
+              "Sicily",
+              "Sicilia",
+              "Sardinia",
+              "Sardegna"
+            ],
+            "subregions": [
+              "Massa-Carrara",
+              "Lucca",
+              "Pistoia",
+              "Florence",
+              "Firenze",
+              "Livorno",
+              "Livorno",
+              "Pisa",
+              "Arezzo",
+              "Siena",
+              "Grosseto"
+            ],
+            "cities": [
+              "Cantagallo",
+              "Carmignano",
+              "Montemurlo",
+              "Poggio a Caiano",
+              "Vaiano",
+              "Vernio"
+            ]
+          },
+          "percent": 80,
+          "distanceOnly": true
+        }
+      ],
+      "note": "프라토시 택시의 새 미터 요금입니다(시 집행부 결의 제299호, 2022-08-30). 기본 3.90유로, km당 1.00유로, 정차 시간당 30유로, 최저 6유로이며 밤 22~06시와 일요일·공휴일에는 기본이 5.90유로입니다. 호출 2유로, 짐 1유로, 네 번째 승객 1유로, 피렌체 공항 출발 2.70유로와 정액 요금(피렌체 공항 32유로 등)은 반영하지 않았습니다. 시 밖 구간은 시외 요율로 계산합니다.",
+      "source": "https://www.comune.prato.it/moduli/downloadFile.php?file=oggetto_allegati/222781443190O__Olistino-nuove-tariffe-taxi-2022.pdf",
+      "effective": "2022-08-30",
+      "verified": "2026-12-16s",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Tuscany",
+          "Toscana"
+        ],
+        "cities": [
+          "Prato"
+        ],
+        "exclude": [
+          "Calenzano",
+          "Campi Bisenzio",
+          "Montemurlo",
+          "Poggio a Caiano",
+          "Carmignano",
+          "Pistoia",
+          "Firenze"
+        ]
+      }
+    },
+    {
+      "id": "IT-TARANTO",
+      "country": "IT",
+      "region": "타란토",
+      "regionEn": "TARANTO",
+      "population": 186000,
+      "lat": 40.4644,
+      "lng": 17.247,
+      "radiusKm": 8,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.15
+        }
+      ],
+      "timeUnitSec": 20,
+      "timeFare": 0.15,
+      "slowSpeedKmh": 18,
+      "surcharges": [
+        {
+          "name": "NOTTURNO",
+          "startHour": 22,
+          "endHour": 6,
+          "flat": 3
+        },
+        {
+          "name": "FESTIVO",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "flat": 3
+        }
+      ],
+      "beyond": [
+        {
+          "name": "Tariffa extraurbana",
+          "where": {
+            "regions": [
+              "Piedmont",
+              "Piemonte",
+              "Aosta Valley",
+              "Valle d'Aosta",
+              "Lombardy",
+              "Lombardia",
+              "Trentino",
+              "South Tyrol",
+              "Alto Adige",
+              "Veneto",
+              "Friuli-Venezia Giulia",
+              "Liguria",
+              "Emilia-Romagna",
+              "Tuscany",
+              "Toscana",
+              "Umbria",
+              "Marche",
+              "Lazio",
+              "Latium",
+              "Abruzzo",
+              "Molise",
+              "Campania",
+              "Basilicata",
+              "Calabria",
+              "Sicily",
+              "Sicilia",
+              "Sardinia",
+              "Sardegna"
+            ],
+            "subregions": [
+              "Foggia",
+              "Bari",
+              "Brindisi",
+              "Lecce",
+              "Barletta-Andria-Trani"
+            ],
+            "cities": [
+              "Avetrana",
+              "Carosino",
+              "Castellaneta",
+              "Crispiano",
+              "Faggiano",
+              "Fragagnano",
+              "Ginosa",
+              "Grottaglie",
+              "Laterza",
+              "Leporano",
+              "Lizzano",
+              "Manduria",
+              "Martina Franca",
+              "Maruggio",
+              "Massafra",
+              "Monteiasi",
+              "Montemesola",
+              "Monteparano",
+              "Mottola",
+              "Palagianello",
+              "Palagiano",
+              "Pulsano",
+              "Roccaforzata",
+              "San Giorgio Ionico",
+              "San Marzano di San Giuseppe",
+              "Sava",
+              "Torricella",
+              "Statte"
+            ]
+          },
+          "percent": 33.3,
+          "distanceOnly": true
+        }
+      ],
+      "note": "타란토시 택시의 미터 요금입니다(2018년 시 규정, 지역 신문 보도 기준). 기본 4유로, km당 1.50유로, 정차 시간당 27유로이며 밤 22~06시와 일요일·공휴일에는 3유로가 더해집니다. 짐 1유로와 2026년에 생긴 일부 노선의 정액 요금은 반영하지 않았습니다. 시 밖 구간은 시외 요율로 계산합니다. 이탈리아 교통규제청의 표준 가격은 이 계산보다 높아 실제 요금이 더 비쌀 수 있으니 참고용으로 봐 주세요. 시 밖 구간은 시외 요율로 계산합니다.",
+      "source": "https://www.corriereditaranto.it/2023/11/07/taxi-a-taranto-e-piu-caro-che-altrove-1/",
+      "effective": "2018-07-26",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Apulia",
+          "Puglia"
+        ],
+        "cities": [
+          "Taranto"
+        ],
+        "exclude": [
+          "Statte",
+          "Massafra",
+          "San Giorgio Ionico",
+          "Leporano",
+          "Pulsano",
+          "Grottaglie",
+          "Montemesola"
+        ]
+      }
+    },
+    {
+      "id": "IT-REGGIOCALABRIA",
+      "country": "IT",
+      "region": "레조칼라브리아",
+      "regionEn": "REGGIO CALABRIA",
+      "population": 169000,
+      "lat": 38.1113,
+      "lng": 15.6473,
+      "radiusKm": 8,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 83.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 20,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 15,
+      "surcharges": [
+        {
+          "name": "NOTTURNO",
+          "startHour": 22,
+          "endHour": 6,
+          "flat": 3
+        },
+        {
+          "name": "FESTIVO",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "flat": 3
+        }
+      ],
+      "beyond": [
+        {
+          "name": "Tariffa extraurbana",
+          "where": {
+            "regions": [
+              "Piedmont",
+              "Piemonte",
+              "Aosta Valley",
+              "Valle d'Aosta",
+              "Lombardy",
+              "Lombardia",
+              "Trentino",
+              "South Tyrol",
+              "Alto Adige",
+              "Veneto",
+              "Friuli-Venezia Giulia",
+              "Liguria",
+              "Emilia-Romagna",
+              "Tuscany",
+              "Toscana",
+              "Umbria",
+              "Marche",
+              "Lazio",
+              "Latium",
+              "Abruzzo",
+              "Molise",
+              "Campania",
+              "Apulia",
+              "Puglia",
+              "Basilicata",
+              "Sicily",
+              "Sicilia",
+              "Sardinia",
+              "Sardegna"
+            ],
+            "subregions": [
+              "Cosenza",
+              "Catanzaro",
+              "Crotone",
+              "Vibo Valentia"
+            ],
+            "cities": [
+              "Africo",
+              "Agnana Calabra",
+              "Anoia",
+              "Antonimina",
+              "Ardore",
+              "Bagaladi",
+              "Bagnara Calabra",
+              "Benestare",
+              "Bianco",
+              "Bivongi",
+              "Bova",
+              "Bovalino",
+              "Bova Marina",
+              "Brancaleone",
+              "Bruzzano Zeffirio",
+              "Calanna",
+              "Camini",
+              "Campo Calabro",
+              "Candidoni",
+              "Canolo",
+              "Caraffa del Bianco",
+              "Cardeto",
+              "Careri",
+              "Casignana",
+              "Caulonia",
+              "Ciminà",
+              "Cinquefrondi",
+              "Cittanova",
+              "Condofuri",
+              "Cosoleto",
+              "Delianuova",
+              "Feroleto della Chiesa",
+              "Ferruzzano",
+              "Fiumara",
+              "Galatro",
+              "Gerace",
+              "Giffone",
+              "Gioia Tauro",
+              "Gioiosa Ionica",
+              "Grotteria",
+              "Laganadi",
+              "Laureana di Borrello",
+              "Locri",
+              "Mammola",
+              "Marina di Gioiosa Ionica",
+              "Maropati",
+              "Martone",
+              "Melicuccà",
+              "Melicucco",
+              "Melito di Porto Salvo",
+              "Molochio",
+              "Monasterace",
+              "Montebello Jonico",
+              "Motta San Giovanni",
+              "Oppido Mamertina",
+              "Palizzi",
+              "Palmi",
+              "Pazzano",
+              "Placanica",
+              "Platì",
+              "Polistena",
+              "Portigliola",
+              "Riace",
+              "Rizziconi",
+              "Roccaforte del Greco",
+              "Roccella Ionica",
+              "Roghudi",
+              "Rosarno",
+              "Samo",
+              "San Giorgio Morgeto",
+              "San Giovanni di Gerace",
+              "San Lorenzo",
+              "San Luca",
+              "San Pietro di Caridà",
+              "San Procopio",
+              "San Roberto",
+              "Santa Cristina d'Aspromonte",
+              "Sant'Agata del Bianco",
+              "Sant'Alessio in Aspromonte",
+              "Sant'Eufemia d'Aspromonte",
+              "Sant'Ilario dello Ionio",
+              "Santo Stefano in Aspromonte",
+              "Scido",
+              "Scilla",
+              "Seminara",
+              "Serrata",
+              "Siderno",
+              "Sinopoli",
+              "Staiti",
+              "Stignano",
+              "Stilo",
+              "Taurianova",
+              "Terranova Sappo Minulio",
+              "Varapodio",
+              "Villa San Giovanni",
+              "San Ferdinando"
+            ]
+          },
+          "percent": 25,
+          "distanceOnly": true,
+          "negotiated": true
+        }
+      ],
+      "note": "레조칼라브리아시 택시의 미터 요금입니다(시 집행부 결의 제83호, 2015-06-19). 기본 3.50유로, 시내 km당 1.20유로, 정차 분당 0.30유로이며 밤 22~06시와 일요일·공휴일에는 3유로가 더해집니다. 공항 출발 2.50유로, 항구 출발 1.50유로, 짐 1유로와 공항 정액(중앙역 12·국립박물관 16·항구 18·빌라산조반니 항구 35유로)은 반영하지 않았습니다. 시 밖 구간은 시외 요율로 계산합니다.",
+      "source": "https://www.comune.reggio-calabria.it/Allegati/7457-Sistema_Tariffario_vigente_Tariffe_Servizio_TAXI-35f04320-94f9-453b-8c90-68275f3555c0.pdf",
+      "effective": "2015-06-19",
+      "verified": "2026-12-16s",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Calabria"
+        ],
+        "cities": [
+          "Reggio Calabria",
+          "Reggio di Calabria"
+        ],
+        "exclude": [
+          "Villa San Giovanni",
+          "Campo Calabro",
+          "Motta San Giovanni",
+          "Scilla",
+          "Melito di Porto Salvo",
+          "Messina"
+        ]
+      }
+    },
+    {
+      "id": "IT-PERUGIA",
+      "country": "IT",
+      "region": "페루자",
+      "regionEn": "PERUGIA",
+      "population": 162000,
+      "lat": 43.1107,
+      "lng": 12.3908,
+      "radiusKm": 9,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 76.92,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 0.21,
+      "slowSpeedKmh": 30,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "NOTTURNO",
+          "startHour": 0,
+          "endHour": 6,
+          "flat": 3
+        },
+        {
+          "name": "SERALE",
+          "startHour": 21,
+          "endHour": 24,
+          "flat": 2
+        },
+        {
+          "name": "FESTIVO",
+          "startHour": 6,
+          "endHour": 21,
+          "days": [
+            0
+          ],
+          "flat": 0.9
+        }
+      ],
+      "beyond": [
+        {
+          "name": "Tariffa extraurbana",
+          "where": {
+            "regions": [
+              "Piedmont",
+              "Piemonte",
+              "Aosta Valley",
+              "Valle d'Aosta",
+              "Lombardy",
+              "Lombardia",
+              "Trentino",
+              "South Tyrol",
+              "Alto Adige",
+              "Veneto",
+              "Friuli-Venezia Giulia",
+              "Liguria",
+              "Emilia-Romagna",
+              "Tuscany",
+              "Toscana",
+              "Marche",
+              "Lazio",
+              "Latium",
+              "Abruzzo",
+              "Molise",
+              "Campania",
+              "Apulia",
+              "Puglia",
+              "Basilicata",
+              "Calabria",
+              "Sicily",
+              "Sicilia",
+              "Sardinia",
+              "Sardegna"
+            ],
+            "subregions": [
+              "Terni"
+            ],
+            "cities": [
+              "Assisi",
+              "Bastia Umbra",
+              "Bettona",
+              "Bevagna",
+              "Campello sul Clitunno",
+              "Cannara",
+              "Cascia",
+              "Castel Ritaldi",
+              "Castiglione del Lago",
+              "Cerreto di Spoleto",
+              "Citerna",
+              "Città della Pieve",
+              "Città di Castello",
+              "Collazzone",
+              "Corciano",
+              "Costacciaro",
+              "Deruta",
+              "Foligno",
+              "Fossato di Vico",
+              "Fratta Todina",
+              "Giano dell'Umbria",
+              "Gualdo Cattaneo",
+              "Gualdo Tadino",
+              "Gubbio",
+              "Lisciano Niccone",
+              "Magione",
+              "Marsciano",
+              "Massa Martana",
+              "Monte Castello di Vibio",
+              "Montefalco",
+              "Monteleone di Spoleto",
+              "Monte Santa Maria Tiberina",
+              "Montone",
+              "Nocera Umbra",
+              "Norcia",
+              "Paciano",
+              "Panicale",
+              "Passignano sul Trasimeno",
+              "Piegaro",
+              "Pietralunga",
+              "Poggiodomo",
+              "Preci",
+              "San Giustino",
+              "Sant'Anatolia di Narco",
+              "Scheggia e Pascelupo",
+              "Scheggino",
+              "Sellano",
+              "Sigillo",
+              "Spello",
+              "Spoleto",
+              "Todi",
+              "Torgiano",
+              "Trevi",
+              "Tuoro sul Trasimeno",
+              "Umbertide",
+              "Valfabbrica",
+              "Vallo di Nera",
+              "Valtopina"
+            ]
+          },
+          "percent": 53.8,
+          "distanceOnly": true
+        }
+      ],
+      "note": "페루자시 택시의 새 미터 요금입니다(시 집행부 결의 제77호, 2024-03-22 시행). 기본 3.40유로, km당 1.30유로, 정차하거나 시속 30km 아래로 달리면 30초마다 0.21유로, 최저 8유로입니다. 저녁 21~24시 2유로, 밤 00~06시 3유로, 일요일·공휴일 0.90유로가 더해집니다. 짐 0.90유로, 동물 1.30유로, 다섯 번째 승객부터 20%, 눈·안개 20%, 공항 정액 35유로와 역·병원 정액 10~20유로는 반영하지 않았습니다. 시 밖 구간은 시외 요율로 계산합니다.",
+      "source": "https://www.perugiataxi.it/corse-e-tariffe/",
+      "effective": "2024-03-22",
+      "verified": "2026-12-16s",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Umbria"
+        ],
+        "cities": [
+          "Perugia"
+        ],
+        "exclude": [
+          "Assisi",
+          "Corciano",
+          "Bastia Umbra",
+          "Torgiano",
+          "Deruta",
+          "Magione",
+          "Marsciano",
+          "Umbertide"
+        ]
+      }
+    },
+    {
+      "id": "IT-LIVORNO",
+      "country": "IT",
+      "region": "리보르노",
+      "regionEn": "LIVORNO",
+      "population": 153000,
+      "lat": 43.5519,
+      "lng": 10.308,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 76.92,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 16.67,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 16.6,
+      "minFare": 7,
+      "surcharges": [
+        {
+          "name": "NOTTURNO",
+          "startHour": 22,
+          "endHour": 6,
+          "flat": 2.5
+        },
+        {
+          "name": "FESTIVO",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "flat": 2.5
+        }
+      ],
+      "note": "리보르노시 택시의 미터 요금입니다(교통규제청 자료와 지역 보도 기준). 기본 3.60유로, km당 1.30유로, 정차 시간당 약 21.6유로, 최저 7유로이며 밤 22~06시와 일요일·공휴일에는 2.50유로가 더해집니다. 호출 2유로와 시내 노선 정액 요금(역↔중심가 8유로, 역↔몬테네로 20유로 등)은 반영하지 않았습니다. 근거가 약하니 참고용으로 봐 주세요.",
+      "source": "https://bdt.autorita-trasporti.it/wp-content/uploads/dcat/D33-Importi-fissi-tariffario-TAXI-2025.csv",
+      "effective": "2022",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Tuscany",
+          "Toscana"
+        ],
+        "cities": [
+          "Livorno",
+          "Leghorn"
+        ],
+        "exclude": [
+          "Collesalvetti",
+          "Rosignano Marittimo",
+          "Cecina",
+          "Pisa",
+          "Cascina"
+        ]
+      }
+    },
+    {
+      "id": "IT-RIMINI",
+      "country": "IT",
+      "region": "리미니",
+      "regionEn": "RIMINI",
+      "population": 150000,
+      "lat": 44.0594,
+      "lng": 12.5683,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 5.3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 57.8,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 16.36,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 12.72,
+      "surcharges": [],
+      "note": "리미니시 택시의 새 미터 요금입니다(2026년 3월 말 시 결정, 지역 신문 보도 기준). 기본 5.30유로, km당 1.73유로이고 정차 시간당 약 22유로는 예전 요금으로 어림한 값입니다. 밤·휴일 추가금은 금액을 확인하지 못해 넣지 않았으니 그 시간에는 실제 요금이 더 나올 수 있습니다. 호출 2.50유로, 짐 0.65유로, 역↔인페르미 병원 정액 10유로, 밤에 여성 승객 15% 할인은 반영하지 않았습니다.",
+      "source": "https://www.ilrestodelcarlino.it/rimini/cronaca/i-taxi-diventano-piu-cari-3e37c4f6",
+      "effective": "2026-03",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Emilia-Romagna"
+        ],
+        "cities": [
+          "Rimini"
+        ],
+        "exclude": [
+          "Riccione",
+          "Santarcangelo di Romagna",
+          "Bellaria-Igea Marina",
+          "Misano Adriatico",
+          "Cattolica",
+          "Coriano",
+          "Verucchio",
+          "Cesenatico",
+          "San Marino"
+        ]
+      }
+    },
+    {
+      "id": "IT-CAGLIARI",
+      "country": "IT",
+      "region": "칼리아리",
+      "regionEn": "CAGLIARI",
+      "population": 147000,
+      "lat": 39.2238,
+      "lng": 9.1217,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 90.91,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 13.85,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 23.64,
+      "minFare": 6,
+      "surcharges": [
+        {
+          "name": "NOTTURNO",
+          "startHour": 22,
+          "endHour": 7,
+          "flat": 3
+        },
+        {
+          "name": "FESTIVO",
+          "startHour": 7,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "flat": 3
+        }
+      ],
+      "beyond": [
+        {
+          "name": "Tariffa extraurbana",
+          "where": {
+            "regions": [
+              "Piedmont",
+              "Piemonte",
+              "Aosta Valley",
+              "Valle d'Aosta",
+              "Lombardy",
+              "Lombardia",
+              "Trentino",
+              "South Tyrol",
+              "Alto Adige",
+              "Veneto",
+              "Friuli-Venezia Giulia",
+              "Liguria",
+              "Emilia-Romagna",
+              "Tuscany",
+              "Toscana",
+              "Umbria",
+              "Marche",
+              "Lazio",
+              "Latium",
+              "Abruzzo",
+              "Molise",
+              "Campania",
+              "Apulia",
+              "Puglia",
+              "Basilicata",
+              "Calabria",
+              "Sicily",
+              "Sicilia"
+            ],
+            "subregions": [
+              "Sassari",
+              "Nuoro",
+              "Oristano",
+              "Sud Sardegna"
+            ],
+            "cities": [
+              "Assemini",
+              "Capoterra",
+              "Decimomannu",
+              "Maracalagonis",
+              "Pula",
+              "Quartu Sant'Elena",
+              "Sarroch",
+              "Selargius",
+              "Sestu",
+              "Settimo San Pietro",
+              "Sinnai",
+              "Uta",
+              "Villa San Pietro",
+              "Quartucciu",
+              "Elmas",
+              "Monserrato"
+            ]
+          },
+          "percent": 36.4,
+          "distanceOnly": true
+        }
+      ],
+      "note": "칼리아리시 택시의 미터 요금입니다(2017년 요금, 2025년 안내와 교통규제청 자료 기준). 기본 3유로, km당 1.10유로, 정차 시간당 26유로, 최저 6유로이며 밤 22~07시와 일요일·공휴일에는 3유로가 더해집니다. 무전 호출 추가금, 10kg 넘는 짐 0.50유로, 네 번째 승객부터 2유로, 공항 최저 17유로는 반영하지 않았습니다. 시 밖 구간은 시외 요율로 계산합니다.",
+      "source": "https://www.rabbittranspoland.com/post/what-are-taxis-like-in-sardinia",
+      "effective": "2017",
+      "verified": "2026-12-16s",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Sardinia",
+          "Sardegna"
+        ],
+        "cities": [
+          "Cagliari"
+        ],
+        "exclude": [
+          "Quartu Sant'Elena",
+          "Selargius",
+          "Monserrato",
+          "Quartucciu",
+          "Elmas",
+          "Assemini",
+          "Capoterra",
+          "Sestu"
+        ]
+      }
+    },
+    {
+      "id": "IT-PESCARA",
+      "country": "IT",
+      "region": "페스카라",
+      "regionEn": "PESCARA",
+      "population": 118000,
+      "lat": 42.4618,
+      "lng": 14.2161,
+      "radiusKm": 5,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 3571,
+          "unitM": 71.43,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 57.14,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 15,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 17.14,
+      "minFare": 10,
+      "surcharges": [
+        {
+          "name": "NOTTURNO",
+          "startHour": 21,
+          "endHour": 6,
+          "flat": 3
+        },
+        {
+          "name": "FESTIVO",
+          "startHour": 6,
+          "endHour": 21,
+          "days": [
+            0
+          ],
+          "flat": 2
+        }
+      ],
+      "note": "페스카라시 택시의 새 미터 요금입니다(시 집행부 결의 제32호, 2023-01-26). 기본 4유로, 미터가 9유로가 될 때까지 km당 1.40유로, 그 뒤 1.75유로이며 정차 시간당 24유로, 최저 10유로입니다. 밤 21~06시에는 3유로, 일요일·공휴일 낮에는 2유로가 더해집니다. 셋째 짐부터 1유로, 다섯 명 이상·성탄절·부활절·새해·눈길 50%, 공항 정액 20·25유로는 반영하지 않았습니다.",
+      "source": "https://www.comune.pescara.it/app/uploads/2025/07/dlg_00032_26-01-2023.pdf",
+      "effective": "2023-01-26",
+      "verified": "2026-12-16s",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Abruzzo"
+        ],
+        "cities": [
+          "Pescara"
+        ],
+        "exclude": [
+          "Montesilvano",
+          "Spoltore",
+          "San Giovanni Teatino",
+          "Francavilla al Mare",
+          "Chieti",
+          "Città Sant'Angelo"
+        ]
+      }
+    },
+    {
+      "id": "IT-TERNI",
+      "country": "IT",
+      "region": "테르니",
+      "regionEn": "TERNI",
+      "population": 106000,
+      "lat": 42.5636,
+      "lng": 12.6427,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.26,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 53.19,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 15.99,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 11.98,
+      "minFare": 6.25,
+      "surcharges": [
+        {
+          "name": "FESTIVO",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "flat": 1.24
+        }
+      ],
+      "note": "테르니시 택시의 새 미터 요금입니다(2024년 3월 보도 기준). 기본 3.26유로, km당 1.88유로, 정차 시간당 22.52유로, 최저 6.25유로이며 일요일·공휴일에는 1.24유로가 더해집니다. 밤 추가금은 금액을 확인하지 못해 넣지 않았습니다. 구간별 정액 요금(8.75~30유로)은 반영하지 않았습니다.",
+      "source": "https://www.umbriaon.it/taxi-terni-salgono-le-tariffe-novita-dal-centro-a-san-valentino-con-13-euro-18-per-collescipoli-e-30-carsulae-istat/",
+      "effective": "2024-03",
+      "verified": "2026-12-16s",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Umbria"
+        ],
+        "cities": [
+          "Terni"
+        ],
+        "exclude": [
+          "Narni",
+          "San Gemini",
+          "Arrone",
+          "Stroncone",
+          "Acquasparta",
+          "Amelia",
+          "Spoleto",
+          "Rieti"
+        ]
+      }
+    },
+    {
+      "id": "IT-LUCCA",
+      "country": "IT",
+      "region": "루카",
+      "regionEn": "LUCCA",
+      "population": 89000,
+      "lat": 43.843,
+      "lng": 10.5027,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.17
+        }
+      ],
+      "timeUnitSec": 11.61,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 18.24,
+      "minFare": 9,
+      "surcharges": [
+        {
+          "name": "NOTTURNO",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 20
+        },
+        {
+          "name": "FESTIVO",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 20
+        }
+      ],
+      "beyond": [
+        {
+          "name": "Tariffa extraurbana",
+          "where": {
+            "regions": [
+              "Piedmont",
+              "Piemonte",
+              "Aosta Valley",
+              "Valle d'Aosta",
+              "Lombardy",
+              "Lombardia",
+              "Trentino",
+              "South Tyrol",
+              "Alto Adige",
+              "Veneto",
+              "Friuli-Venezia Giulia",
+              "Liguria",
+              "Emilia-Romagna",
+              "Umbria",
+              "Marche",
+              "Lazio",
+              "Latium",
+              "Abruzzo",
+              "Molise",
+              "Campania",
+              "Apulia",
+              "Puglia",
+              "Basilicata",
+              "Calabria",
+              "Sicily",
+              "Sicilia",
+              "Sardinia",
+              "Sardegna"
+            ],
+            "subregions": [
+              "Massa-Carrara",
+              "Pistoia",
+              "Florence",
+              "Firenze",
+              "Livorno",
+              "Livorno",
+              "Pisa",
+              "Arezzo",
+              "Siena",
+              "Grosseto",
+              "Prato"
+            ],
+            "cities": [
+              "Altopascio",
+              "Barga",
+              "Borgo a Mozzano",
+              "Camaiore",
+              "Camporgiano",
+              "Capannori",
+              "Careggine",
+              "Castelnuovo di Garfagnana",
+              "Castiglione di Garfagnana",
+              "Coreglia Antelminelli",
+              "Forte dei Marmi",
+              "Fosciandora",
+              "Gallicano",
+              "Massarosa",
+              "Minucciano",
+              "Molazzana",
+              "Montecarlo",
+              "Pescaglia",
+              "Piazza al Serchio",
+              "Pietrasanta",
+              "Pieve Fosciana",
+              "Porcari",
+              "San Romano in Garfagnana",
+              "Seravezza",
+              "Stazzema",
+              "Vagli Sotto",
+              "Viareggio",
+              "Villa Basilica",
+              "Villa Collemandina",
+              "Fabbriche di Vergemoli",
+              "Sillano Giuncugnano"
+            ]
+          },
+          "percent": 35.3,
+          "percentWhenSurcharged": 62.4,
+          "distanceOnly": true
+        }
+      ],
+      "note": "루카시 택시의 새 미터 요금입니다(시 결정 제1517호, 2024-07-03). 기본 4.30유로, km당 1.70유로, 정차 시간당 31유로, 최저 9유로이며 밤 22~06시와 일요일·공휴일에는 20%가 더해집니다(겹치지 않음). 호출 1.80유로와 짐 1.20유로는 반영하지 않았습니다. 시 밖 구간은 시외 요율로 계산합니다.",
+      "source": "https://www.comune.lucca.it/progetti/servizio-taxi-citta-di-lucca-taxi-service-in-lucca/",
+      "effective": "2024-07-03",
+      "verified": "2026-12-16s",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Tuscany",
+          "Toscana"
+        ],
+        "cities": [
+          "Lucca"
+        ],
+        "exclude": [
+          "Capannori",
+          "Porcari",
+          "Altopascio",
+          "San Giuliano Terme",
+          "Massarosa",
+          "Camaiore",
+          "Viareggio",
+          "Borgo a Mozzano",
+          "Pisa"
+        ]
+      }
+    },
+    {
+      "id": "IT-PISA",
+      "country": "IT",
+      "region": "피사",
+      "regionEn": "PISA",
+      "population": 89000,
+      "lat": 43.716,
+      "lng": 10.4018,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 76.92,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12.29,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 22.54,
+      "minFare": 7.8,
+      "surcharges": [
+        {
+          "name": "NOTTURNO",
+          "startHour": 22,
+          "endHour": 6,
+          "flat": 3.1
+        },
+        {
+          "name": "FESTIVO",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "flat": 3.1
+        }
+      ],
+      "beyond": [
+        {
+          "name": "Tariffa extraurbana",
+          "where": {
+            "regions": [
+              "Piedmont",
+              "Piemonte",
+              "Aosta Valley",
+              "Valle d'Aosta",
+              "Lombardy",
+              "Lombardia",
+              "Trentino",
+              "South Tyrol",
+              "Alto Adige",
+              "Veneto",
+              "Friuli-Venezia Giulia",
+              "Liguria",
+              "Emilia-Romagna",
+              "Umbria",
+              "Marche",
+              "Lazio",
+              "Latium",
+              "Abruzzo",
+              "Molise",
+              "Campania",
+              "Apulia",
+              "Puglia",
+              "Basilicata",
+              "Calabria",
+              "Sicily",
+              "Sicilia",
+              "Sardinia",
+              "Sardegna"
+            ],
+            "subregions": [
+              "Massa-Carrara",
+              "Lucca",
+              "Pistoia",
+              "Florence",
+              "Firenze",
+              "Livorno",
+              "Livorno",
+              "Arezzo",
+              "Siena",
+              "Grosseto",
+              "Prato"
+            ],
+            "cities": [
+              "Bientina",
+              "Buti",
+              "Calci",
+              "Calcinaia",
+              "Capannoli",
+              "Casale Marittimo",
+              "Cascina",
+              "Castelfranco di Sotto",
+              "Castellina Marittima",
+              "Castelnuovo di Val di Cecina",
+              "Chianni",
+              "Fauglia",
+              "Guardistallo",
+              "Lajatico",
+              "Montecatini Val di Cecina",
+              "Montescudaio",
+              "Monteverdi Marittimo",
+              "Montopoli in Val d'Arno",
+              "Palaia",
+              "Peccioli",
+              "Pomarance",
+              "Ponsacco",
+              "Pontedera",
+              "Riparbella",
+              "San Giuliano Terme",
+              "San Miniato",
+              "Santa Croce sull'Arno",
+              "Santa Luce",
+              "Santa Maria a Monte",
+              "Terricciola",
+              "Vecchiano",
+              "Volterra",
+              "Casciana Terme Lari",
+              "Crespina Lorenzana"
+            ]
+          },
+          "percent": 76.9,
+          "distanceOnly": true
+        }
+      ],
+      "note": "피사시 택시의 새 미터 요금입니다(시 결정 제1329호, 2024-09-03). 기본 3.90유로, km당 1.30유로, 정차 시간당 29.30유로, 최저 7.80유로이며 밤과 일요일·공휴일에는 3.10유로가 더해집니다. 호출(최대 7.70유로), 예약 1.90유로, 짐 0.80~1.50유로, 네 번째 승객부터 1.20유로, 역↔두오모 10.80유로 등의 정액 요금은 반영하지 않았습니다. 시 밖 구간은 시외 요율로 계산합니다.",
+      "source": "https://www.cotapi.it/i-nostri-servizi/tariffa-urbana",
+      "effective": "2024-09-03",
+      "verified": "2026-12-16s",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Tuscany",
+          "Toscana"
+        ],
+        "cities": [
+          "Pisa"
+        ],
+        "exclude": [
+          "San Giuliano Terme",
+          "Cascina",
+          "Vecchiano",
+          "Pontedera",
+          "Livorno",
+          "Lucca",
+          "Viareggio"
+        ]
+      }
+    },
+    {
+      "id": "IT-RAGUSA",
+      "country": "IT",
+      "region": "라구사",
+      "regionEn": "RAGUSA",
+      "population": 73000,
+      "lat": 36.9269,
+      "lng": 14.7255,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 58.82,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 24,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 8.82,
+      "surcharges": [
+        {
+          "name": "NOTTURNO",
+          "startHour": 22,
+          "endHour": 7,
+          "percent": 25
+        },
+        {
+          "name": "FESTIVO",
+          "startHour": 7,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 25
+        }
+      ],
+      "note": "라구사시 택시의 새 미터 요금입니다(시 집행부 결의 제45호, 2024-03-04 시행). 기본 3유로, 시내 km당 1.70유로, 정차 시간당 15유로이며 밤 22~07시와 일요일·공휴일에는 25%가 더해집니다. 다섯 명 이상 10%와 정액 요금(이블라 15·마리나디라구사 35·코미소 공항 45·카타니아 공항 150유로)은 반영하지 않았습니다. 시 밖은 km당 1.60유로로 시내보다 조금 싸지만 반영하지 않았습니다.",
+      "source": "https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/5639/allegati/turismo/tariffe-taxi_4marzo2024.pdf",
+      "effective": "2024-03-04",
+      "verified": "2026-12-16s",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Sicily",
+          "Sicilia"
+        ],
+        "cities": [
+          "Ragusa"
+        ],
+        "exclude": [
+          "Modica",
+          "Comiso",
+          "Vittoria",
+          "Santa Croce Camerina",
+          "Scicli",
+          "Chiaramonte Gulfi"
+        ]
+      }
+    },
+    {
+      "id": "IT-COSENZA",
+      "country": "IT",
+      "region": "코센차",
+      "regionEn": "COSENZA",
+      "population": 63000,
+      "lat": 39.2989,
+      "lng": 16.253,
+      "radiusKm": 4,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 100,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 20,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 20,
+      "surcharges": [
+        {
+          "name": "NOTTURNO",
+          "startHour": 22,
+          "endHour": 6,
+          "flat": 2
+        },
+        {
+          "name": "FESTIVO",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "flat": 1
+        }
+      ],
+      "note": "코센차시 택시의 미터 요금입니다(시 집행부 결정, 2002-04-23). 기본 3유로(처음 100m 포함), km당 1.00유로, 정차하거나 시속 20km 아래로 달리면 시간당 18유로입니다. 밤 22~06시에는 2유로, 일요일·공휴일 낮에는 1유로가 더해집니다. 큰 짐 0.50유로와 개 1유로는 반영하지 않았습니다.",
+      "source": "https://www.comune.cosenza.it/it/novita/page/stabilito-il-tariffario-per-il-servizio-pubblico-di-taxi",
+      "effective": "2002-04-23",
+      "verified": "2026-12-16s",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Calabria"
+        ],
+        "cities": [
+          "Cosenza"
+        ],
+        "exclude": [
+          "Rende",
+          "Castrolibero",
+          "Mendicino",
+          "Montalto Uffugo",
+          "Casali del Manco"
+        ]
+      }
+    },
+    {
+      "id": "IT-OLBIA",
+      "country": "IT",
+      "region": "올비아",
+      "regionEn": "OLBIA",
+      "population": 61000,
+      "lat": 40.9236,
+      "lng": 9.4964,
+      "radiusKm": 8,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 5000,
+          "unitM": 38.46,
+          "fare": 0.1
+        },
+        {
+          "uptoM": 45000,
+          "unitM": 41.67,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 83.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 23.08,
+      "surcharges": [
+        {
+          "name": "NOTTURNO",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 20
+        },
+        {
+          "name": "FESTIVO",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 20
+        }
+      ],
+      "note": "올비아시 택시의 미터 요금입니다(2020년 시 교통위원회가 승인한 요금안 기준). 기본 3.50유로, 5km까지 km당 2.60유로, 45km까지 2.40유로, 그 뒤 1.20유로이며 정차 시간당 60유로입니다. 밤 22~06시와 일요일·공휴일에는 20%가 더해집니다. 호출 3유로, 짐 개당 1유로, 다섯 명 이상 20%, 포르토로톤도 안 최저 15유로(밤 20유로)는 반영하지 않았습니다. 최종 확정 여부를 확인하지 못했으니 참고용으로 봐 주세요.",
+      "source": "https://www.comune.olbia.ot.it/s3prod/uploads/ckeditor/attachments/1/0/9/4/0/5/VERBALE-01-2020.pdf",
+      "effective": "2020",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Sardinia",
+          "Sardegna"
+        ],
+        "cities": [
+          "Olbia"
+        ],
+        "exclude": [
+          "Arzachena",
+          "Golfo Aranci",
+          "Loiri Porto San Paolo",
+          "Telti",
+          "Monti",
+          "Palau",
+          "Sant'Antonio di Gallura",
+          "San Teodoro"
+        ]
+      }
+    },
+    {
+      "id": "IT-SIENA",
+      "country": "IT",
+      "region": "시에나",
+      "regionEn": "SIENA",
+      "population": 53000,
+      "lat": 43.3188,
+      "lng": 11.3308,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 1000,
+          "unitM": 35.71,
+          "fare": 0.1
+        },
+        {
+          "uptoM": 5000,
+          "unitM": 76.92,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 55.56,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 11.36,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 24.38,
+      "surcharges": [
+        {
+          "name": "NOTTURNO",
+          "startHour": 22,
+          "endHour": 6,
+          "baseFare": 6
+        },
+        {
+          "name": "FESTIVO",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "baseFare": 6
+        }
+      ],
+      "note": "시에나시 택시의 새 미터 요금입니다(시 집행부 결의 제229호, 2026-06-23). 기본 3.70유로, 첫 1km는 km당 2.80유로, 5km까지 1.30유로, 그 뒤 1.80유로이며 정차 시간당 31.70유로입니다. 밤 22~06시와 일요일·공휴일에는 기본이 6유로입니다. 전화로 부르면 기본이 6.20유로(밤·휴일 8.50유로)이고, 짐 1.10유로, 팔리오·눈 오는 날 2.30유로, 역↔스코테 병원 7.90유로 등의 정액 요금은 반영하지 않았습니다.",
+      "source": "https://www.taxisiena.it/wp-content/uploads/2026/11/TARIFFARIO-2026-IT.pdf",
+      "effective": "2026-06-23",
+      "verified": "2026-12-16s",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Tuscany",
+          "Toscana"
+        ],
+        "cities": [
+          "Siena"
+        ],
+        "exclude": [
+          "Monteriggioni",
+          "Sovicille",
+          "Asciano",
+          "Castelnuovo Berardenga",
+          "Monteroni d'Arbia",
+          "Poggibonsi",
+          "Colle di Val d'Elsa"
+        ]
+      }
+    },
+    {
+      "id": "IT-SORRENTO",
+      "country": "IT",
+      "region": "소렌토",
+      "regionEn": "SORRENTO",
+      "population": 15000,
+      "lat": 40.6263,
+      "lng": 14.3758,
+      "radiusKm": 3,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.8,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 1000,
+          "unitM": 50,
+          "fare": 0.24
+        },
+        {
+          "uptoM": 25000,
+          "unitM": 50,
+          "fare": 0.16
+        },
+        {
+          "uptoM": null,
+          "unitM": 50,
+          "fare": 0.12
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 0.4,
+      "slowSpeedKmh": 20,
+      "minFare": 9.6,
+      "surcharges": [
+        {
+          "name": "NOTTURNO",
+          "startHour": 22,
+          "endHour": 7,
+          "flat": 2.4
+        },
+        {
+          "name": "FESTIVO",
+          "startHour": 7,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "flat": 1.6
+        }
+      ],
+      "beyond": [
+        {
+          "name": "Tariffa extraurbana",
+          "where": {
+            "regions": [
+              "Piedmont",
+              "Piemonte",
+              "Aosta Valley",
+              "Valle d'Aosta",
+              "Lombardy",
+              "Lombardia",
+              "Trentino",
+              "South Tyrol",
+              "Alto Adige",
+              "Veneto",
+              "Friuli-Venezia Giulia",
+              "Liguria",
+              "Emilia-Romagna",
+              "Tuscany",
+              "Toscana",
+              "Umbria",
+              "Marche",
+              "Lazio",
+              "Latium",
+              "Abruzzo",
+              "Molise",
+              "Apulia",
+              "Puglia",
+              "Basilicata",
+              "Calabria",
+              "Sicily",
+              "Sicilia",
+              "Sardinia",
+              "Sardegna"
+            ],
+            "subregions": [
+              "Caserta",
+              "Benevento",
+              "Avellino",
+              "Salerno"
+            ],
+            "cities": [
+              "Acerra",
+              "Afragola",
+              "Agerola",
+              "Anacapri",
+              "Arzano",
+              "Bacoli",
+              "Barano d'Ischia",
+              "Boscoreale",
+              "Boscotrecase",
+              "Brusciano",
+              "Caivano",
+              "Calvizzano",
+              "Camposano",
+              "Capri",
+              "Carbonara di Nola",
+              "Cardito",
+              "Casalnuovo di Napoli",
+              "Casamarciano",
+              "Casamicciola Terme",
+              "Casandrino",
+              "Casavatore",
+              "Casola di Napoli",
+              "Casoria",
+              "Castellammare di Stabia",
+              "Castello di Cisterna",
+              "Cercola",
+              "Cicciano",
+              "Cimitile",
+              "Comiziano",
+              "Crispano",
+              "Forio",
+              "Frattamaggiore",
+              "Frattaminore",
+              "Giugliano in Campania",
+              "Gragnano",
+              "Grumo Nevano",
+              "Ischia",
+              "Lacco Ameno",
+              "Lettere",
+              "Liveri",
+              "Marano di Napoli",
+              "Mariglianella",
+              "Marigliano",
+              "Massa Lubrense",
+              "Melito di Napoli",
+              "Meta",
+              "Monte di Procida",
+              "Mugnano di Napoli",
+              "Napoli",
+              "Nola",
+              "Ottaviano",
+              "Palma Campania",
+              "Pimonte",
+              "Poggiomarino",
+              "Pollena Trocchia",
+              "Pomigliano d'Arco",
+              "Pompei",
+              "Portici",
+              "Pozzuoli",
+              "Procida",
+              "Qualiano",
+              "Quarto",
+              "Ercolano",
+              "Roccarainola",
+              "San Gennaro Vesuviano",
+              "San Giorgio a Cremano",
+              "San Giuseppe Vesuviano",
+              "San Paolo Bel Sito",
+              "San Sebastiano al Vesuvio",
+              "Sant'Agnello",
+              "Sant'Anastasia",
+              "Sant'Antimo",
+              "Sant'Antonio Abate",
+              "San Vitaliano",
+              "Saviano",
+              "Scisciano",
+              "Serrara Fontana",
+              "Somma Vesuviana",
+              "Striano",
+              "Terzigno",
+              "Torre Annunziata",
+              "Torre del Greco",
+              "Tufino",
+              "Vico Equense",
+              "Villaricca",
+              "Visciano",
+              "Volla",
+              "Santa Maria la Carità",
+              "Trecase",
+              "Massa di Somma"
+            ]
+          },
+          "percent": 20,
+          "distanceOnly": true
+        }
+      ],
+      "upcoming": [
+        {
+          "effective": "2027-03-16",
+          "set": {
+            "baseFare": 6,
+            "distanceTiers": [
+              {
+                "uptoM": 1000,
+                "unitM": 50,
+                "fare": 0.3
+              },
+              {
+                "uptoM": 25000,
+                "unitM": 50,
+                "fare": 0.2
+              },
+              {
+                "uptoM": null,
+                "unitM": 50,
+                "fare": 0.15
+              }
+            ],
+            "timeFare": 0.5,
+            "timeUnitSec": 60,
+            "minFare": 12,
+            "surcharges": [
+              {
+                "name": "NOTTURNO",
+                "startHour": 22,
+                "endHour": 7,
+                "flat": 3
+              },
+              {
+                "name": "FESTIVO",
+                "startHour": 7,
+                "endHour": 22,
+                "days": [
+                  0
+                ],
+                "flat": 2
+              }
+            ]
+          }
+        },
+        {
+          "effective": "2027-11-15",
+          "set": {
+            "baseFare": 4.8,
+            "distanceTiers": [
+              {
+                "uptoM": 1000,
+                "unitM": 50,
+                "fare": 0.24
+              },
+              {
+                "uptoM": 25000,
+                "unitM": 50,
+                "fare": 0.16
+              },
+              {
+                "uptoM": null,
+                "unitM": 50,
+                "fare": 0.12
+              }
+            ],
+            "timeFare": 0.4,
+            "timeUnitSec": 60,
+            "minFare": 9.6,
+            "surcharges": [
+              {
+                "name": "NOTTURNO",
+                "startHour": 22,
+                "endHour": 7,
+                "flat": 2.4
+              },
+              {
+                "name": "FESTIVO",
+                "startHour": 7,
+                "endHour": 22,
+                "days": [
+                  0
+                ],
+                "flat": 1.6
+              }
+            ]
+          }
+        },
+        {
+          "effective": "2028-03-16",
+          "set": {
+            "baseFare": 6,
+            "distanceTiers": [
+              {
+                "uptoM": 1000,
+                "unitM": 50,
+                "fare": 0.3
+              },
+              {
+                "uptoM": 25000,
+                "unitM": 50,
+                "fare": 0.2
+              },
+              {
+                "uptoM": null,
+                "unitM": 50,
+                "fare": 0.15
+              }
+            ],
+            "timeFare": 0.5,
+            "timeUnitSec": 60,
+            "minFare": 12,
+            "surcharges": [
+              {
+                "name": "NOTTURNO",
+                "startHour": 22,
+                "endHour": 7,
+                "flat": 3
+              },
+              {
+                "name": "FESTIVO",
+                "startHour": 7,
+                "endHour": 22,
+                "days": [
+                  0
+                ],
+                "flat": 2
+              }
+            ]
+          }
+        }
+      ],
+      "note": "소렌토시 택시의 미터 요금입니다(시 2021년 요금표). 기본 6유로, 첫 1km는 km당 6유로, 25km까지 4유로, 그 뒤 3유로이며 정차하거나 시속 20km 아래로 달리면 분당 0.50유로, 최저 12유로입니다. 밤 22~07시에는 3유로, 일요일·공휴일에는 2유로가 더해집니다. 11월 15일~3월 15일에는 겨울 요금으로 20% 싸며, 앱은 이 기간에 모든 금액을 20% 낮춰 계산합니다. 짐 개당 1유로도 반영하지 않았습니다. 시 밖 구간은 시외 요율로 계산합니다.",
+      "source": "https://www.comune.sorrento.na.it/it/sezione/canali-tematici/page/tariffe-taxi",
+      "effective": "2021",
+      "verified": "2026-12-16s",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Campania"
+        ],
+        "cities": [
+          "Sorrento"
+        ],
+        "exclude": [
+          "Piano di Sorrento",
+          "Meta",
+          "Vico Equense",
+          "Massa Lubrense",
+          "Positano",
+          "Castellammare di Stabia"
         ]
       }
     },
