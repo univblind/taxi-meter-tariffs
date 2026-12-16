@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 32,
+  "version": 33,
   "updated": "2026-12-16",
   "countries": [
     {
@@ -86731,6 +86731,322 @@
       "radiusKm": 30
     },
     {
+      "id": "MX-SANLUISPOTOSI",
+      "country": "MX",
+      "region": "산루이스포토시",
+      "regionEn": "SAN LUIS POTOSI",
+      "population": 722772,
+      "lat": 22.1523,
+      "lng": -100.9714,
+      "radiusKm": 14,
+      "currency": "MXN",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 16.8,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 250,
+          "fare": 1.9
+        }
+      ],
+      "timeUnitSec": 39,
+      "timeFare": 1.9,
+      "slowSpeedKmh": 23.08,
+      "surcharges": [
+        {
+          "name": "NOCTURNA",
+          "startHour": 21,
+          "endHour": 6,
+          "baseFare": 21.8
+        }
+      ],
+      "note": "산루이스포토시 택시 요금입니다(2026-01-16 기준). 기본 16.80멕시코 페소, km당 7.60멕시코 페소, 대기 시간당 175.38멕시코 페소입니다. 21~6시 기본 21.80멕시코 페소, km당 7.60멕시코 페소. 전화나 앱으로 부르면 기본요금이 더 높습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://sanluis.eluniversal.com.mx/estado/entra-en-vigor-aumento-a-tarifas-de-taxi-en-san-luis-potosi-asi-quedaron-los-nuevos-precios/",
+      "effective": "2026-01-16",
+      "verified": "2026-12-16",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "San Luis Potosí",
+          "San Luis Potosi"
+        ],
+        "cities": [
+          "San Luis Potosí",
+          "Soledad de Graciano Sánchez"
+        ],
+        "exclude": [
+          "Sánchez"
+        ]
+      }
+    },
+    {
+      "id": "MX-AGUASCALIENTES",
+      "country": "MX",
+      "region": "아과스칼리엔테스",
+      "regionEn": "AGUASCALIENTES",
+      "population": 722250,
+      "lat": 21.8826,
+      "lng": -102.2843,
+      "radiusKm": 14,
+      "currency": "MXN",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 18,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 250,
+          "fare": 1.37
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 1.37,
+      "slowSpeedKmh": 15,
+      "surcharges": [
+        {
+          "name": "NOCTURNA",
+          "startHour": 23,
+          "endHour": 4,
+          "percent": 9.49,
+          "baseFare": 19.5
+        }
+      ],
+      "note": "아과스칼리엔테스 택시 요금입니다(2026-04-01 기준). 기본 18멕시코 페소, km당 5.48멕시코 페소, 대기 시간당 82.20멕시코 페소입니다. 23~4시 기본 19.50멕시코 페소, km당 6멕시코 페소. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.aztecaaguascalientes.com/noticias/aumento-en-transporte-publico-en-aguascalientes-2026-esto-costara-el-nuevo-banderazo-en-taxis-y-combis-en-aguascalientes",
+      "effective": "2026-04-01",
+      "verified": "2026-12-16",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Aguascalientes"
+        ],
+        "cities": [
+          "Aguascalientes"
+        ],
+        "exclude": [
+          "Bimbaletes Aguascalientes (El Álamo)",
+          "Valle de Aguascalientes"
+        ]
+      }
+    },
+    {
+      "id": "MX-DURANGO",
+      "country": "MX",
+      "region": "두랑고",
+      "regionEn": "VICTORIA DE DURANGO",
+      "population": 518709,
+      "lat": 24.0203,
+      "lng": -104.6576,
+      "radiusKm": 14,
+      "currency": "MXN",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 8,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 111.11,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "두랑고 택시 요금입니다(2026-04-13 기준). 기본 8멕시코 페소, km당 9멕시코 페소입니다. 밤에는 기본 8.56페소, km당 9.61페소이지만 시작 시간을 확인하지 못해 넣지 않았습니다. 대기 요금도 빠져 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.noticierosgrem.com.mx/se-implementan-nuevos-cobros-en-transporte-publico-de-durango/",
+      "effective": "2026-04-13",
+      "verified": "2026-12-16",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Durango"
+        ],
+        "cities": [
+          "Victoria de Durango",
+          "Durango"
+        ]
+      }
+    },
+    {
+      "id": "MX-GOMEZPALACIO",
+      "country": "MX",
+      "region": "고메스팔라시오",
+      "regionEn": "GOMEZ PALACIO",
+      "population": 257352,
+      "lat": 25.5687,
+      "lng": -103.4996,
+      "radiusKm": 10,
+      "currency": "MXN",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 8,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 111.11,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "고메스팔라시오 택시 요금입니다(2026-04-13 기준). 기본 8멕시코 페소, km당 9멕시코 페소입니다. 밤에는 기본 8.56페소, km당 9.61페소이지만 시작 시간을 확인하지 못해 넣지 않았습니다. 대기 요금도 빠져 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.noticierosgrem.com.mx/se-implementan-nuevos-cobros-en-transporte-publico-de-durango/",
+      "effective": "2026-04-13",
+      "verified": "2026-12-16",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Durango"
+        ],
+        "cities": [
+          "Gómez Palacio",
+          "Ciudad Lerdo",
+          "Lerdo"
+        ],
+        "exclude": [
+          "Sebastián Lerdo de Tejada"
+        ]
+      }
+    },
+    {
+      "id": "MX-TORREON",
+      "country": "MX",
+      "region": "토레온",
+      "regionEn": "TORREON",
+      "population": 735340,
+      "lat": 25.5439,
+      "lng": -103.419,
+      "radiusKm": 14,
+      "currency": "MXN",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 10,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 200,
+          "fare": 1.6
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "토레온 택시 요금입니다(2025-12-15 기준). 기본 10멕시코 페소, km당 8멕시코 페소입니다. 대기 요금도 받지만 금액이 공개되지 않아 빠져 있습니다. 2026년 인상안은 통과 여부를 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.telediario.mx/comunidad/torreon-taximetro-obligatorio-piden-denunciar-irregularidades",
+      "effective": "2025-12-15",
+      "verified": "2026-12-16",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Coahuila"
+        ],
+        "cities": [
+          "Torreón"
+        ]
+      }
+    },
+    {
+      "id": "MX-SALTILLO",
+      "country": "MX",
+      "region": "살티요",
+      "regionEn": "SALTILLO",
+      "population": 709671,
+      "lat": 25.426,
+      "lng": -100.9796,
+      "radiusKm": 14,
+      "currency": "MXN",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 14.83,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 140.25,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "minFare": 39.2,
+      "surcharges": [],
+      "note": "살티요 택시 요금(참고용)입니다(2026-02 기준). 기본 14.83멕시코 페소, km당 7.13멕시코 페소, 최저 39.20멕시코 페소입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 2026년 2월에 승인된 요금이며 관보 게재는 확인하지 못했습니다. 밤에는 기본 20.77페소, km당 8.54페소이지만 시간대를 몰라 넣지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.telediario.mx/comunidad/tarifas-para-taxis-saltillo-2026-cuanto-cuestan-tras-aumento",
+      "effective": "2026-02",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Coahuila"
+        ],
+        "cities": [
+          "Saltillo"
+        ]
+      }
+    },
+    {
+      "id": "MX-PACHUCA",
+      "country": "MX",
+      "region": "파추카",
+      "regionEn": "PACHUCA DE SOTO",
+      "population": 256584,
+      "lat": 20.117,
+      "lng": -98.7333,
+      "radiusKm": 10,
+      "currency": "MXN",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 45,
+      "baseDistanceM": 4000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 250,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 1,
+      "slowSpeedKmh": 15,
+      "surcharges": [
+        {
+          "name": "NOCTURNA",
+          "startHour": 0,
+          "endHour": 5,
+          "percent": 20
+        }
+      ],
+      "note": "파추카 택시 요금입니다(2026-09-23 기준). 기본 45멕시코 페소(4000m 포함), km당 4멕시코 페소, 대기 시간당 60멕시코 페소입니다. 0~5시 20% 추가. 미터기를 설치하는 중이라 당분간 요금표를 보고 받는 택시가 많습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://hidalgo.quadratin.com.mx/principal/ya-subio-taxis-cobran-desde-hoy-minimo-45-pesos-en-pachuca/",
+      "effective": "2026-09-23",
+      "verified": "2026-12-16",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Hidalgo"
+        ],
+        "cities": [
+          "Pachuca de Soto",
+          "Pachuca",
+          "Mineral de la Reforma"
+        ],
+        "exclude": [
+          "La Reforma",
+          "Forjadores de Pachuca"
+        ]
+      }
+    },
+    {
       "id": "BR-SAOPAULO",
       "country": "BR",
       "region": "상파울루",
@@ -88300,24 +88616,24 @@
       "symbol": "$",
       "symbolAfter": false,
       "decimals": 0,
-      "baseFare": 450,
+      "baseFare": 500,
       "baseDistanceM": 200,
       "distanceTiers": [
         {
           "uptoM": null,
           "unitM": 200,
-          "fare": 200
+          "fare": 220
         }
       ],
       "timeUnitSec": 60,
-      "timeFare": 200,
+      "timeFare": 220,
       "slowSpeedKmh": 12,
       "surcharges": [],
-      "note": "산티아고 일반 택시(taxi básico) 공식 요금입니다. 수도권 교통청(Seremi de Transportes RM)이 6개월마다 결의로 기본요금(처음 200m)과 200m·대기 60초당 요금의 범위를 정합니다. 2026년 1월 결의(41/2026): 기본 450페소, 200m·60초당 150~200페소 — 상한 200페소를 썼습니다. 2026년 8월 기본요금 500페소 인상 보도가 있으나 결의 원문을 확인하지 못해 반영하지 않았습니다. 택시마다 범위 안에서 다를 수 있으니 앞유리 요금표가 우선합니다.",
-      "source": "https://web.archive.org/web/20260213175517/https://mtt.gob.cl/wp-content/uploads/2026/01/Rex-41-2026_-Reajuste-tarifario_firmado_SSO.pdf",
-      "effective": "2026-01-12",
-      "verified": "2026-11-22",
-      "confidence": "high",
+      "note": "산티아고 일반 택시(taxi básico) 공식 요금입니다. 수도권 교통청(Seremi de Transportes RM)이 6개월마다 결의로 기본요금(처음 200m)과 200m·대기 60초당 요금의 범위를 정합니다. 2026년 7월 결의(4076/2026, 8월 10일부터 의무): 기본 500페소, 200m·60초당 170~220페소 — 상한 220페소를 썼습니다. 택시마다 범위 안에서 다를 수 있으니 앞유리 요금표가 우선합니다.",
+      "source": "https://mtt.gob.cl/wp-content/uploads/2026/07/132026Resex_4076.pdf",
+      "effective": "2026-08-10",
+      "verified": "2026-12-16",
+      "confidence": "medium",
       "region": "산티아고",
       "regionEn": "SANTIAGO",
       "match": {
@@ -93495,30 +93811,32 @@
       "symbol": "lei",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 4.38,
+      "baseFare": 4.78,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 2.47,
+          "unitM": 2.09,
           "fare": 0.01
         }
       ],
-      "timeUnitSec": 0.89,
+      "timeUnitSec": 0.75,
       "timeFare": 0.01,
-      "slowSpeedKmh": 9.99,
+      "slowSpeedKmh": 10.03,
       "surcharges": [
         {
           "name": "Noapte",
           "startHour": 22,
           "endHour": 6,
-          "percent": 17.28
+          "percent": 17.57,
+          "baseFare": 5.62
         }
       ],
-      "note": "클루지나포카 택시 요금(참고용)입니다(2022-12-27 기준). 기본 4.38레우, km당 4.05레우, 대기 시간당 40.50레우입니다. 22~6시 km당 4.75레우. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. km당 요금은 시의회가 정한 상한이고 시작·대기 요금은 참고값입니다. 2026년 11월 인상안(4.78/5.62레이)의 통과 여부는 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://actualdecluj.ro/taximetristii-din-cluj-cer-tarife-mai-mari-cat-ar-putea-costa-un-kilometru-de-cursa-daca-propunerea-ajunge-sa-fie-aprobata/",
-      "effective": "2022-12-27",
-      "confidence": "low",
+      "note": "클루지나포카 택시 요금입니다(2026-11-06 기준). 기본 4.78레우, km당 4.78레우, 대기 시간당 47.80레우입니다. 22~6시 기본 5.62레우, km당 5.62레우. 시의회가 정한 최고 요금입니다. 회사에 따라 더 쌀 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://viacluj.tv/scumpiri-la-taxi-in-cluj-napoca-consiliul-local-a-aprobat-noile-tarife-maxime-pe-kilometru/",
+      "effective": "2026-11-06",
+      "verified": "2026-12-16",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Cluj County"
@@ -93527,6 +93845,330 @@
           "Cluj-Napoca",
           "Florești",
           "Cluj"
+        ]
+      }
+    },
+    {
+      "id": "RO-BRASOV",
+      "country": "RO",
+      "region": "브라쇼브",
+      "regionEn": "BRASOV",
+      "population": 253200,
+      "lat": 45.6486,
+      "lng": 25.6061,
+      "radiusKm": 10,
+      "currency": "RON",
+      "symbol": "lei",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.99,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 3.34,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.2,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 10.02,
+      "surcharges": [
+        {
+          "name": "Noapte",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 17.06,
+          "baseFare": 3.5
+        }
+      ],
+      "note": "브라쇼브 택시 요금입니다(2026-04 기준). 기본 2.99레우, km당 2.99레우, 대기 시간당 29.90레우입니다. 22~6시 기본 3.50레우, km당 3.50레우. 시가 정한 최고 요금입니다. 시작·대기 요금은 루마니아 택시법의 계산법을 따랐습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.consiliulconcurentei.ro/wp-content/uploads/2026/04/STUDIU-final-taxi-si-alternativ-raport-neconfidential-final.pdf",
+      "effective": "2026-04",
+      "verified": "2026-12-16",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Brașov County",
+          "Brasov County"
+        ],
+        "cities": [
+          "Braşov",
+          "Brașov",
+          "Brasov"
+        ]
+      }
+    },
+    {
+      "id": "RO-CONSTANTA",
+      "country": "RO",
+      "region": "콘스탄차",
+      "regionEn": "CONSTANTA",
+      "population": 317832,
+      "lat": 44.1807,
+      "lng": 28.6343,
+      "radiusKm": 10,
+      "currency": "RON",
+      "symbol": "lei",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 2.86,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.03,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 10,
+      "surcharges": [],
+      "note": "콘스탄차 택시 요금입니다(2021 기준). 기본 3.50레우, km당 3.50레우, 대기 시간당 35레우입니다. 시의회가 정한 최고 요금입니다. 7.48레우로 올리는 안이 2026년 7월에 나왔지만 통과는 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://primaria-constanta.ro/wp-content/uploads/2025/06/139.-binder14a3097718a6065e984ccff0000670d49.pdf",
+      "effective": "2021",
+      "verified": "2026-12-16",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Constanța County",
+          "Constanta County"
+        ],
+        "cities": [
+          "Constanţa",
+          "Constanța",
+          "Constanta",
+          "Mamaia"
+        ],
+        "exclude": [
+          "Mamaia-Sat"
+        ]
+      }
+    },
+    {
+      "id": "RO-IASI",
+      "country": "RO",
+      "region": "이아시",
+      "regionEn": "IASI",
+      "population": 378954,
+      "lat": 47.1667,
+      "lng": 27.6,
+      "radiusKm": 10,
+      "currency": "RON",
+      "symbol": "lei",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 2,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 0.72,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 10,
+      "surcharges": [],
+      "note": "이아시 택시 요금(참고용)입니다(2022 기준). 기본 5레우, km당 5레우, 대기 시간당 50레우입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 시가 정한 최고 요금입니다. 더 싸게 받는 회사도 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://municipiulbacau.ro/wp-content/uploads/2025/09/Proiect-de-hotarare-modificare-HCL-27-DIN-2008.pdf",
+      "effective": "2022",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Iași County",
+          "Iasi County"
+        ],
+        "cities": [
+          "Iaşi",
+          "Iași",
+          "Iasi"
+        ]
+      }
+    },
+    {
+      "id": "RO-BUZAU",
+      "country": "RO",
+      "region": "부저우",
+      "regionEn": "BUZAU",
+      "population": 103481,
+      "lat": 45.15,
+      "lng": 26.8333,
+      "radiusKm": 7,
+      "currency": "RON",
+      "symbol": "lei",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 6.3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 1.59,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 0.57,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 10.04,
+      "surcharges": [
+        {
+          "name": "Noapte",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 9.45
+        }
+      ],
+      "note": "부저우 택시 요금(참고용)입니다(2024 기준). 기본 6.30레우, km당 6.30레우, 대기 시간당 63레우입니다. 22~6시 기본 9.45레우, km당 9.45레우. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 시가 정한 최고 요금이며 다른 시의 공식 문서에 인용된 값입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://municipiulbacau.ro/wp-content/uploads/2025/09/Proiect-de-hotarare-modificare-HCL-27-DIN-2008.pdf",
+      "effective": "2024",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Buzău County",
+          "Buzau County"
+        ],
+        "cities": [
+          "Buzău",
+          "Buzau"
+        ]
+      }
+    },
+    {
+      "id": "RO-TIMISOARA",
+      "country": "RO",
+      "region": "티미쇼아라",
+      "regionEn": "TIMISOARA",
+      "population": 250849,
+      "lat": 45.7537,
+      "lng": 21.2257,
+      "radiusKm": 10,
+      "currency": "RON",
+      "symbol": "lei",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.84,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 2.56,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.13,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 8.16,
+      "surcharges": [],
+      "note": "티미쇼아라 택시 요금(참고용)입니다(2025-01-01 기준). 기본 3.84레우, km당 3.90레우, 대기 시간당 32레우입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 시의 최고 요금은 km당 5.07레우이고 실제로는 3.37~4.99레우를 받습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.taxi-calculator.com/taxi-fare-timi%C8%99oara/1051",
+      "effective": "2025-01-01",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Timiș County",
+          "Timis County"
+        ],
+        "cities": [
+          "Timişoara",
+          "Timișoara",
+          "Timisoara"
+        ]
+      }
+    },
+    {
+      "id": "RO-ORADEA",
+      "country": "RO",
+      "region": "오라데아",
+      "regionEn": "ORADEA",
+      "population": 183105,
+      "lat": 47.0458,
+      "lng": 21.9183,
+      "radiusKm": 10,
+      "currency": "RON",
+      "symbol": "lei",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.99,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 2.51,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 0.9,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 10.04,
+      "surcharges": [],
+      "note": "오라데아 택시 요금(참고용)입니다(2026-04 기준). 기본 3.99레우, km당 3.99레우, 대기 시간당 39.90레우입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 회사들이 받는 3.86~3.99레우 가운데 높은 값입니다. 시작·대기 요금은 택시법의 계산법을 따랐습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.consiliulconcurentei.ro/wp-content/uploads/2026/04/STUDIU-final-taxi-si-alternativ-raport-neconfidential-final.pdf",
+      "effective": "2026-04",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Bihor County"
+        ],
+        "cities": [
+          "Oradea"
+        ]
+      }
+    },
+    {
+      "id": "RO-MANGALIA",
+      "country": "RO",
+      "region": "망갈리아",
+      "regionEn": "MANGALIA",
+      "population": 39619,
+      "lat": 43.8162,
+      "lng": 28.5766,
+      "radiusKm": 5,
+      "currency": "RON",
+      "symbol": "lei",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 2.22,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 0.8,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 9.99,
+      "surcharges": [
+        {
+          "name": "Noapte",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 6.75
+        }
+      ],
+      "note": "망갈리아 택시 요금입니다(2026-02-16 기준). 기본 4.50레우, km당 4.50레우, 대기 시간당 45레우입니다. 22~6시 기본 6.75레우, km당 6.75레우. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://mangaliataxi.ro/",
+      "effective": "2026-02-16",
+      "verified": "2026-12-16",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Constanța County",
+          "Constanta County"
+        ],
+        "cities": [
+          "Mangalia",
+          "Neptun",
+          "Olimp",
+          "Saturn",
+          "Venus",
+          "Jupiter"
         ]
       }
     },
@@ -93587,6 +94229,148 @@
       "lat": 42.6977,
       "lng": 23.3219,
       "radiusKm": 25
+    },
+    {
+      "id": "BG-PLOVDIV",
+      "country": "BG",
+      "region": "플로브디프",
+      "regionEn": "PLOVDIV",
+      "population": 329489,
+      "lat": 42.1539,
+      "lng": 24.75,
+      "radiusKm": 10,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 12.5,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "НОЩНА",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 12.5
+        }
+      ],
+      "note": "플로브디프 택시 요금입니다(2026-11-30 기준). 기본 1.60유로, km당 0.80유로입니다. 22~6시 km당 0.90유로. 택시 회사가 공개한 요금입니다. 회사마다 조금 다르고 대기 요금은 빠져 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://vsichkitaxita.com/taksi/plovdiv/",
+      "effective": "2026-11-30",
+      "verified": "2026-12-16",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Plovdiv"
+        ],
+        "cities": [
+          "Plovdiv"
+        ]
+      }
+    },
+    {
+      "id": "BG-BURGAS",
+      "country": "BG",
+      "region": "부르가스",
+      "regionEn": "BURGAS",
+      "population": 210646,
+      "lat": 42.5065,
+      "lng": 27.4689,
+      "radiusKm": 10,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.53,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 12.99,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "НОЩНА",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 12.99
+        }
+      ],
+      "note": "부르가스 택시 요금입니다(2026-11-30 기준). 기본 1.53유로, km당 0.77유로입니다. 22~6시 km당 0.87유로. 택시 회사가 공개한 요금입니다. 회사마다 조금 다르고 대기 요금은 빠져 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://vsichkitaxita.com/firma/eko-taksi-burgas/",
+      "effective": "2026-11-30",
+      "verified": "2026-12-16",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Burgas"
+        ],
+        "cities": [
+          "Burgas"
+        ]
+      }
+    },
+    {
+      "id": "BG-VARNA",
+      "country": "BG",
+      "region": "바르나",
+      "regionEn": "VARNA",
+      "population": 318737,
+      "lat": 43.2191,
+      "lng": 27.9102,
+      "radiusKm": 10,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.58,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 12.66,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "НОЩНА",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 12.66,
+          "baseFare": 1.78
+        }
+      ],
+      "note": "바르나 택시 요금입니다(2026-05-01 기준). 기본 1.58유로, km당 0.79유로입니다. 22~6시 기본 1.78유로, km당 0.89유로. 시의회가 정한 최저 요금이며 회사에 따라 더 높을 수 있습니다. 대기 요금은 빠져 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://varnae.bg/obshtestvo-pari/okonchatelno-taksitata-vuv-varna-poskupvat-ot-1-mai-7595",
+      "effective": "2026-05-01",
+      "verified": "2026-12-16",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Varna"
+        ],
+        "cities": [
+          "Varna"
+        ]
+      }
     },
     {
       "id": "RS-BELGRADE",
