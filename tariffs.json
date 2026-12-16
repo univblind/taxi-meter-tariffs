@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": 16,
-  "updated": "2026-12-11",
+  "version": 17,
+  "updated": "2026-12-16",
   "countries": [
     {
       "code": "KR",
@@ -38796,6 +38796,80 @@
           "Czernica",
           "Oborniki Śląskie",
           "Oława"
+        ]
+      }
+    },
+    {
+      "id": "PL-SZCZECIN",
+      "country": "PL",
+      "region": "슈체친",
+      "regionEn": "SZCZECIN",
+      "population": 390000,
+      "lat": 53.4285,
+      "lng": 14.5528,
+      "radiusKm": 12,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 10,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 10,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 (noc)",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 10
+        },
+        {
+          "name": "Taryfa 2 (niedziele i święta)",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 10
+        }
+      ],
+      "note": "슈체친시가 정한 택시 최고 요금입니다(시의회 결의 XLII/1163/22, 2022-09-06, 서포모제주 관보 2022년 3881호). 기본 10.00즈워티, 요금 1은 평일(토요일 포함) 06~22시 km당 4.00즈워티, 요금 2는 밤 22~06시와 일요일·공휴일 종일 km당 6.00즈워티이고, 대기는 시간당 40.00즈워티입니다. 최고 요금이라 실제 택시는 이보다 싸게 받을 수 있습니다. 평일에 낀 공휴일과 12월 24·31일 17시 이후의 요금 2는 반영하지 않았습니다.",
+      "source": "https://e-dziennik.szczecin.uw.gov.pl/eli/POL_WOJ_ZP/2022/3881/ogl/pol/pdf",
+      "effective": "2022-09-29",
+      "verified": "2026-12-16",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "West Pomeranian Voivodeship",
+          "West Pomerania",
+          "Zachodniopomorskie",
+          "Województwo zachodniopomorskie"
+        ],
+        "cities": [
+          "Szczecin",
+          "Stettin"
+        ],
+        "exclude": [
+          "Szczecinek",
+          "Police",
+          "Stargard",
+          "Goleniów",
+          "Gryfino",
+          "Dobra",
+          "Kołbaskowo",
+          "Świnoujście",
+          "Koszalin",
+          "Kołobrzeg"
         ]
       }
     },
