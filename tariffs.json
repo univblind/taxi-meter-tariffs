@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 34,
+  "version": 35,
   "updated": "2026-12-17",
   "countries": [
     {
@@ -86621,6 +86621,1023 @@
       }
     },
     {
+      "id": "CA-VICTORIA",
+      "country": "CA",
+      "region": "빅토리아",
+      "regionEn": "VICTORIA",
+      "population": 289625,
+      "lat": 48.4359,
+      "lng": -123.3516,
+      "radiusKm": 10,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 42.88,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 42.92,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 7.17,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 21.55,
+      "surcharges": [],
+      "note": "빅토리아 택시 요금입니다(2026-08-01 기준). 기본 4캐나다 달러(42.88m 포함), km당 2.33캐나다 달러, 대기 시간당 50.23캐나다 달러입니다. GST 5% 포함 요금입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.ptboard.bc.ca/sites/default/files/2026-08/Rates_Rules_Manual_v11.pdf",
+      "effective": "2026-08-01",
+      "verified": "2026-12-17",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "British Columbia"
+        ],
+        "cities": [
+          "Victoria",
+          "Saanich",
+          "Langford",
+          "Esquimalt",
+          "Oak Bay",
+          "Sidney",
+          "Colwood",
+          "Central Saanich",
+          "North Saanich",
+          "View Royal",
+          "Sooke"
+        ],
+        "exclude": [
+          "East Sooke",
+          "Saanichton",
+          "Victoria-Fraserview"
+        ]
+      }
+    },
+    {
+      "id": "CA-ABBOTSFORD",
+      "country": "CA",
+      "region": "애버츠퍼드",
+      "regionEn": "ABBOTSFORD",
+      "population": 141397,
+      "lat": 49.058,
+      "lng": -122.2526,
+      "radiusKm": 7,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4.15,
+      "baseDistanceM": 42.89,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 42.92,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 8.63,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 17.9,
+      "surcharges": [],
+      "note": "애버츠퍼드 택시 요금입니다(2026-08-01 기준). 기본 4.15캐나다 달러(42.89m 포함), km당 2.33캐나다 달러, 대기 시간당 41.72캐나다 달러입니다. GST 5% 포함 요금입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.ptboard.bc.ca/sites/default/files/2026-08/Rates_Rules_Manual_v11.pdf",
+      "effective": "2026-08-01",
+      "verified": "2026-12-17",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "British Columbia"
+        ],
+        "cities": [
+          "Abbotsford",
+          "Mission"
+        ],
+        "exclude": [
+          "Sion"
+        ]
+      }
+    },
+    {
+      "id": "CA-CHILLIWACK",
+      "country": "CA",
+      "region": "칠리왁",
+      "regionEn": "CHILLIWACK",
+      "population": 101491,
+      "lat": 49.1664,
+      "lng": -121.9526,
+      "radiusKm": 7,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4.15,
+      "baseDistanceM": 42.89,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 42.92,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 8.63,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 17.9,
+      "surcharges": [],
+      "note": "칠리왁 택시 요금입니다(2026-08-01 기준). 기본 4.15캐나다 달러(42.89m 포함), km당 2.33캐나다 달러, 대기 시간당 41.72캐나다 달러입니다. GST 5% 포함 요금입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.ptboard.bc.ca/sites/default/files/2026-08/Rates_Rules_Manual_v11.pdf",
+      "effective": "2026-08-01",
+      "verified": "2026-12-17",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "British Columbia"
+        ],
+        "cities": [
+          "Chilliwack",
+          "Hope",
+          "Agassiz"
+        ],
+        "exclude": [
+          "Hudson's Hope"
+        ]
+      }
+    },
+    {
+      "id": "CA-KELOWNA",
+      "country": "CA",
+      "region": "켈로나",
+      "regionEn": "KELOWNA",
+      "population": 144576,
+      "lat": 49.8831,
+      "lng": -119.4857,
+      "radiusKm": 7,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4.24,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 36.76,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 7.17,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 18.46,
+      "surcharges": [],
+      "note": "켈로나 택시 요금입니다(2026-04-01 기준). 기본 4.24캐나다 달러, km당 2.72캐나다 달러, 대기 시간당 50.22캐나다 달러입니다. GST 5% 포함 요금입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.ptboard.bc.ca/sites/default/files/2026-08/Rates_Rules_Manual_v11.pdf",
+      "effective": "2026-04-01",
+      "verified": "2026-12-17",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "British Columbia"
+        ],
+        "cities": [
+          "Kelowna",
+          "West Kelowna"
+        ]
+      }
+    },
+    {
+      "id": "CA-PRINCEGEORGE",
+      "country": "CA",
+      "region": "프린스조지",
+      "regionEn": "PRINCE GEORGE",
+      "population": 78943,
+      "lat": 53.9166,
+      "lng": -122.753,
+      "radiusKm": 7,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4.02,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 41.49,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 7.7,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 19.4,
+      "surcharges": [],
+      "note": "프린스조지 택시 요금입니다(2026 기준). 기본 4.02캐나다 달러, km당 2.41캐나다 달러, 대기 시간당 46.76캐나다 달러입니다. GST 5% 포함 요금입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.ptboard.bc.ca/sites/default/files/2026-08/Rates_Rules_Manual_v11.pdf",
+      "effective": "2026",
+      "verified": "2026-12-17",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "British Columbia"
+        ],
+        "cities": [
+          "Prince George"
+        ]
+      }
+    },
+    {
+      "id": "CA-PENTICTON",
+      "country": "CA",
+      "region": "펜틱턴",
+      "regionEn": "PENTICTON",
+      "population": 33761,
+      "lat": 49.4806,
+      "lng": -119.5858,
+      "radiusKm": 5,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.44,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 38.17,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6.54,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 21.01,
+      "surcharges": [],
+      "note": "펜틱턴 택시 요금입니다(2026 기준). 기본 3.44캐나다 달러, km당 2.62캐나다 달러, 대기 시간당 55.02캐나다 달러입니다. GST 5% 포함 요금입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.ptboard.bc.ca/sites/default/files/2026-08/Rates_Rules_Manual_v11.pdf",
+      "effective": "2026",
+      "verified": "2026-12-17",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "British Columbia"
+        ],
+        "cities": [
+          "Penticton"
+        ]
+      }
+    },
+    {
+      "id": "CA-PORTALBERNI",
+      "country": "CA",
+      "region": "포트앨버니",
+      "regionEn": "PORT ALBERNI",
+      "population": 20712,
+      "lat": 49.2413,
+      "lng": -124.8028,
+      "radiusKm": 5,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4.69,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 45.25,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 7.6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 21.43,
+      "surcharges": [],
+      "note": "포트앨버니 택시 요금입니다(2026 기준). 기본 4.69캐나다 달러, km당 2.21캐나다 달러, 대기 시간당 47.35캐나다 달러입니다. GST 5% 포함 요금입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.ptboard.bc.ca/sites/default/files/2026-08/Rates_Rules_Manual_v11.pdf",
+      "effective": "2026",
+      "verified": "2026-12-17",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "British Columbia"
+        ],
+        "cities": [
+          "Port Alberni"
+        ]
+      }
+    },
+    {
+      "id": "CA-NANAIMO",
+      "country": "CA",
+      "region": "나나이모",
+      "regionEn": "NANAIMO",
+      "population": 90504,
+      "lat": 49.1664,
+      "lng": -123.94,
+      "radiusKm": 7,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 35.84,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 7.28,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 17.72,
+      "surcharges": [],
+      "note": "나나이모 택시 요금입니다(2026-08-01 기준). 기본 4캐나다 달러, km당 2.79캐나다 달러, 대기 시간당 49.45캐나다 달러입니다. GST 5% 포함 요금입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.ptboard.bc.ca/sites/default/files/2026-08/Rates_Rules_Manual_v11.pdf",
+      "effective": "2026-08-01",
+      "verified": "2026-12-17",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "British Columbia"
+        ],
+        "cities": [
+          "Nanaimo"
+        ]
+      }
+    },
+    {
+      "id": "CA-KAMLOOPS",
+      "country": "CA",
+      "region": "캠루프스",
+      "regionEn": "KAMLOOPS",
+      "population": 104460,
+      "lat": 50.6665,
+      "lng": -120.3192,
+      "radiusKm": 7,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.35,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 43.48,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 7.78,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 20.12,
+      "surcharges": [],
+      "note": "캠루프스 택시 요금입니다(2025-12 기준). 기본 3.35캐나다 달러, km당 2.30캐나다 달러, 대기 시간당 46.30캐나다 달러입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.ptboard.bc.ca/taxi-rates-list",
+      "effective": "2025-12",
+      "verified": "2026-12-17",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "British Columbia"
+        ],
+        "cities": [
+          "Kamloops"
+        ]
+      }
+    },
+    {
+      "id": "CA-VERNON",
+      "country": "CA",
+      "region": "버넌",
+      "regionEn": "VERNON",
+      "population": 40116,
+      "lat": 50.2673,
+      "lng": -119.2734,
+      "radiusKm": 5,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4.2,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 39.68,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6.53,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 21.88,
+      "surcharges": [],
+      "note": "버넌 택시 요금입니다(2025-12 기준). 기본 4.20캐나다 달러, km당 2.52캐나다 달러, 대기 시간당 55.12캐나다 달러입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.ptboard.bc.ca/taxi-rates-list",
+      "effective": "2025-12",
+      "verified": "2026-12-17",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "British Columbia"
+        ],
+        "cities": [
+          "Vernon"
+        ]
+      }
+    },
+    {
+      "id": "CA-WHISTLER",
+      "country": "CA",
+      "region": "휘슬러",
+      "regionEn": "WHISTLER",
+      "population": 8713,
+      "lat": 50.1182,
+      "lng": -122.954,
+      "radiusKm": 5,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.95,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 44.25,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 8.62,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 18.48,
+      "surcharges": [],
+      "note": "휘슬러 택시 요금입니다(2025-12 기준). 기본 3.95캐나다 달러, km당 2.26캐나다 달러, 대기 시간당 41.75캐나다 달러입니다. 회사(Resort Cabs)별 승인 요금이며 Whistler Taxi는 기본 3.80, km당 2.22캐나다 달러입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.ptboard.bc.ca/taxi-rates-list",
+      "effective": "2025-12",
+      "verified": "2026-12-17",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "British Columbia"
+        ],
+        "cities": [
+          "Whistler"
+        ]
+      }
+    },
+    {
+      "id": "CA-FORTSTJOHN",
+      "country": "CA",
+      "region": "포트세인트존",
+      "regionEn": "FORT ST  JOHN",
+      "population": 21465,
+      "lat": 56.2499,
+      "lng": -120.8529,
+      "radiusKm": 5,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 31.65,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6.03,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 18.9,
+      "surcharges": [],
+      "note": "포트세인트존 택시 요금입니다(2025-12 기준). 기본 5.50캐나다 달러, km당 3.16캐나다 달러, 대기 시간당 59.75캐나다 달러입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.ptboard.bc.ca/taxi-rates-list",
+      "effective": "2025-12",
+      "verified": "2026-12-17",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "British Columbia"
+        ],
+        "cities": [
+          "Fort St. John"
+        ]
+      }
+    },
+    {
+      "id": "CA-SASKATOON",
+      "country": "CA",
+      "region": "새스커툰",
+      "regionEn": "SASKATOON",
+      "population": 266141,
+      "lat": 52.1324,
+      "lng": -106.6689,
+      "radiusKm": 10,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4.75,
+      "baseDistanceM": 125,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 110,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 35.01,
+      "timeFare": 0.25,
+      "slowSpeedKmh": 11.31,
+      "surcharges": [],
+      "note": "새스커툰 택시 요금입니다. 기본 4.75캐나다 달러(125m 포함), km당 2.27캐나다 달러, 대기 시간당 25.71캐나다 달러입니다. 공항에서 타면 2캐나다 달러가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.saskatoon.ca/business-development/business-licenses/business-licence-categories/taxis-transportation-network-companies",
+      "verified": "2026-12-17",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Saskatchewan"
+        ],
+        "cities": [
+          "Saskatoon"
+        ]
+      }
+    },
+    {
+      "id": "CA-REGINA",
+      "country": "CA",
+      "region": "리자이나",
+      "regionEn": "REGINA",
+      "population": 226404,
+      "lat": 50.4501,
+      "lng": -104.6178,
+      "radiusKm": 10,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4.5,
+      "baseDistanceM": 120,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 123,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 25,
+      "timeFare": 0.25,
+      "slowSpeedKmh": 17.71,
+      "surcharges": [],
+      "note": "리자이나 택시 요금입니다. 기본 4.50캐나다 달러(120m 포함), km당 2.03캐나다 달러, 대기 시간당 36캐나다 달러입니다. 대기 요금은 처음 5분 뒤부터 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://taxirates.ca/regina.html",
+      "verified": "2026-12-17",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Saskatchewan"
+        ],
+        "cities": [
+          "Regina"
+        ],
+        "exclude": [
+          "Regina Beach"
+        ]
+      }
+    },
+    {
+      "id": "CA-STJOHNS",
+      "country": "CA",
+      "region": "세인트존스",
+      "regionEn": "ST  JOHN S",
+      "population": 110525,
+      "lat": 47.5649,
+      "lng": -52.7093,
+      "radiusKm": 7,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.92,
+      "baseDistanceM": 100,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 45.87,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 10.22,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 16.16,
+      "surcharges": [],
+      "note": "세인트존스 택시 요금입니다. 기본 3.92캐나다 달러(100m 포함), km당 2.18캐나다 달러, 대기 시간당 35.22캐나다 달러입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://taxirates.ca/st-johns.html",
+      "verified": "2026-12-17",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Newfoundland and Labrador"
+        ],
+        "cities": [
+          "St. John's",
+          "Mount Pearl",
+          "Paradise"
+        ]
+      }
+    },
+    {
+      "id": "CA-SUDBURY",
+      "country": "CA",
+      "region": "그레이터서드베리",
+      "regionEn": "GREATER SUDBURY",
+      "population": 166004,
+      "lat": 46.49,
+      "lng": -80.99,
+      "radiusKm": 10,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4.5,
+      "baseDistanceM": 100,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 28.82,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6.96,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 14.91,
+      "surcharges": [],
+      "note": "그레이터서드베리 택시 요금입니다. 기본 4.50캐나다 달러(100m 포함), km당 3.47캐나다 달러, 대기 시간당 51.75캐나다 달러입니다. 회사마다 요금이 조금씩 다르며, 시청에 등록된 Aaron Taxi 요금입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greatersudbury.ca/city-hall/bylaws/taxi-by-law/fares-rates/",
+      "verified": "2026-12-17",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Ontario"
+        ],
+        "cities": [
+          "Greater Sudbury",
+          "Sudbury"
+        ]
+      }
+    },
+    {
+      "id": "CA-OAKVILLE",
+      "country": "CA",
+      "region": "오크빌",
+      "regionEn": "OAKVILLE",
+      "population": 213759,
+      "lat": 43.4501,
+      "lng": -79.6829,
+      "radiusKm": 10,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4.5,
+      "baseDistanceM": 130,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 130,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 0.25,
+      "slowSpeedKmh": 15.6,
+      "surcharges": [],
+      "note": "오크빌 택시 요금입니다. 기본 4.50캐나다 달러(130m 포함), km당 1.92캐나다 달러, 대기 시간당 30캐나다 달러입니다. 일부 회사는 기본 5.50캐나다 달러, 123m마다 0.25캐나다 달러입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.oakville.ca/transportation-roads/taxis-limos/",
+      "verified": "2026-12-17",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Ontario"
+        ],
+        "cities": [
+          "Oakville"
+        ]
+      }
+    },
+    {
+      "id": "CA-BARRIE",
+      "country": "CA",
+      "region": "배리",
+      "regionEn": "BARRIE",
+      "population": 147829,
+      "lat": 44.4001,
+      "lng": -79.6663,
+      "radiusKm": 7,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4.75,
+      "baseDistanceM": 100,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 27,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 13.33,
+      "surcharges": [],
+      "note": "배리 택시 요금입니다. 기본 4.75캐나다 달러(100m 포함), km당 3캐나다 달러, 대기 시간당 40캐나다 달러입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://barrietaxi.com/",
+      "verified": "2026-12-17",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Ontario"
+        ],
+        "cities": [
+          "Barrie"
+        ]
+      }
+    },
+    {
+      "id": "CA-GUELPH",
+      "country": "CA",
+      "region": "궬프",
+      "regionEn": "GUELPH",
+      "population": 143740,
+      "lat": 43.5459,
+      "lng": -80.256,
+      "radiusKm": 7,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.41,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 36.1,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 9.92,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 13.1,
+      "surcharges": [],
+      "note": "궬프 택시 요금입니다(2026-04 기준). 기본 3.41캐나다 달러, km당 2.77캐나다 달러, 대기 시간당 36.28캐나다 달러입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.seekyoursounds.com/news/kitchener/taxi-fares-in-guelph-set-to-increase-by-6-7",
+      "effective": "2026-04",
+      "verified": "2026-12-17",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Ontario"
+        ],
+        "cities": [
+          "Guelph"
+        ]
+      }
+    },
+    {
+      "id": "CA-STCATHARINES",
+      "country": "CA",
+      "region": "세인트캐서린스(나이아가라)",
+      "regionEn": "ST  CATHARINES",
+      "population": 136803,
+      "lat": 43.1713,
+      "lng": -79.2427,
+      "radiusKm": 20,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.8,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.32
+        }
+      ],
+      "timeUnitSec": 37.16,
+      "timeFare": 0.32,
+      "slowSpeedKmh": 9.69,
+      "surcharges": [],
+      "note": "세인트캐서린스(나이아가라) 택시 요금입니다. 기본 3.80캐나다 달러, km당 3.20캐나다 달러, 대기 시간당 31캐나다 달러입니다. 나이아가라 지역이 정한 상한 요금입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.niagararegion.ca/business-and-development/business-licences/",
+      "verified": "2026-12-17",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Ontario"
+        ],
+        "cities": [
+          "St. Catharines",
+          "Niagara Falls",
+          "Welland",
+          "Fort Erie",
+          "Grimsby",
+          "Thorold",
+          "Port Colborne",
+          "Niagara-on-the-Lake",
+          "Pelham"
+        ]
+      }
+    },
+    {
+      "id": "CA-WINDSOR",
+      "country": "CA",
+      "region": "윈저",
+      "regionEn": "WINDSOR",
+      "population": 229660,
+      "lat": 42.3001,
+      "lng": -83.0165,
+      "radiusKm": 10,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4.25,
+      "baseDistanceM": 105,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 142,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 0.25,
+      "slowSpeedKmh": 17.04,
+      "surcharges": [],
+      "note": "윈저 택시 요금입니다(2023-06-12 기준). 기본 4.25캐나다 달러(105m 포함), km당 1.76캐나다 달러, 대기 시간당 30캐나다 달러입니다. 미국 디트로이트로 넘어가면 12캐나다 달러와 통행료가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.citywindsor.ca/documents/city-hall/by-laws-online/177-2024-replaces%20entire%20By-law%20137-2007.pdf",
+      "effective": "2023-06-12",
+      "verified": "2026-12-17",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Ontario"
+        ],
+        "cities": [
+          "Windsor"
+        ]
+      }
+    },
+    {
+      "id": "CA-THUNDERBAY",
+      "country": "CA",
+      "region": "선더베이",
+      "regionEn": "THUNDER BAY",
+      "population": 108843,
+      "lat": 48.382,
+      "lng": -89.2502,
+      "radiusKm": 7,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5.1,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 23.81,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 4.8,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 17.86,
+      "surcharges": [
+        {
+          "name": "Night surcharge",
+          "startHour": 0,
+          "endHour": 6,
+          "percent": 50
+        }
+      ],
+      "note": "선더베이 택시 요금입니다. 기본 5.10캐나다 달러, km당 4.20캐나다 달러, 대기 시간당 75캐나다 달러입니다. 0~6시 50% 추가. 시내 택시회사(Diamond Taxi)가 공개한 요금입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.diamondtaxithunderbay.ca/",
+      "verified": "2026-12-17",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Ontario"
+        ],
+        "cities": [
+          "Thunder Bay"
+        ]
+      }
+    },
+    {
+      "id": "CA-SYDNEY",
+      "country": "CA",
+      "region": "시드니(노바스코샤)",
+      "regionEn": "SYDNEY",
+      "population": 105968,
+      "lat": 46.1351,
+      "lng": -60.1831,
+      "radiusKm": 7,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5.2,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 66.67,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 9.23,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 26,
+      "surcharges": [],
+      "note": "시드니(노바스코샤) 택시 요금입니다(2022-03 기준). 기본 5.20캐나다 달러, km당 1.50캐나다 달러, 대기 시간당 39캐나다 달러입니다. 미터 요금은 시드니 시내에서만 쓰고, 글레이스베이·노스시드니 같은 주변 지역은 9.10캐나다 달러부터 정액입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://cbrm.ns.ca/wp-content/uploads/2026/01/P-500-Passenger-Vehicle-for-Hire-By-law-with-Amendments-to-April-23-2024.pdf",
+      "effective": "2022-03",
+      "verified": "2026-12-17",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Nova Scotia"
+        ],
+        "cities": [
+          "Sydney"
+        ],
+        "exclude": [
+          "North Sydney",
+          "Sydney Mines",
+          "Glace Bay",
+          "New Waterford",
+          "Sydney Forks"
+        ]
+      }
+    },
+    {
+      "id": "CA-LETHBRIDGE",
+      "country": "CA",
+      "region": "레스브리지",
+      "regionEn": "LETHBRIDGE",
+      "population": 103197,
+      "lat": 49.7,
+      "lng": -112.8186,
+      "radiusKm": 7,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.8,
+      "baseDistanceM": 125,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 125,
+          "fare": 0.31
+        }
+      ],
+      "timeUnitSec": 24.8,
+      "timeFare": 0.31,
+      "slowSpeedKmh": 18.15,
+      "surcharges": [],
+      "note": "레스브리지 택시 요금(참고용)입니다(2017-02-13 기준). 기본 3.80캐나다 달러(125m 포함), km당 2.48캐나다 달러, 대기 시간당 45캐나다 달러입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.lethbridge.ca/media/hapfptjo/business-license-bylaw.pdf",
+      "effective": "2017-02-13",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Alberta"
+        ],
+        "cities": [
+          "Lethbridge"
+        ]
+      }
+    },
+    {
+      "id": "CA-REDDEER",
+      "country": "CA",
+      "region": "레드디어",
+      "regionEn": "RED DEER",
+      "population": 100844,
+      "lat": 52.2668,
+      "lng": -113.802,
+      "radiusKm": 7,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.2,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 45.45,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 8,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 20.45,
+      "surcharges": [],
+      "note": "레드디어 택시 요금(참고용)입니다. 기본 3.20캐나다 달러, km당 2.20캐나다 달러, 대기 시간당 45캐나다 달러입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.94cabsreddeer.com/",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Alberta"
+        ],
+        "cities": [
+          "Red Deer"
+        ]
+      }
+    },
+    {
       "id": "MX-CDMX",
       "country": "MX",
       "region": "멕시코시티",
@@ -94937,6 +95954,207 @@
       }
     },
     {
+      "id": "NZ-CHRISTCHURCH",
+      "country": "NZ",
+      "region": "크라이스트처치",
+      "regionEn": "CHRISTCHURCH",
+      "population": 419200,
+      "lat": -43.5333,
+      "lng": 172.6333,
+      "radiusKm": 14,
+      "currency": "NZD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 27.4,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 7.5,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 13.15,
+      "surcharges": [],
+      "note": "크라이스트처치 택시 요금입니다. 기본 3.50뉴질랜드 달러, km당 3.65뉴질랜드 달러, 대기 시간당 48뉴질랜드 달러입니다. 회사마다 요금이 다르며 Gold Band Taxis 요금입니다(Blue Star는 km당 3.90, First Direct는 3.50뉴질랜드 달러). 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.ecan.govt.nz/your-region/living-here/transport/public-transport-services/total-mobility/total-mobility-transport-providers-and-fares-in-canterbury",
+      "verified": "2026-12-17",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Canterbury"
+        ],
+        "cities": [
+          "Christchurch",
+          "Rolleston",
+          "Kaiapoi",
+          "Rangiora",
+          "Lincoln",
+          "Lyttelton"
+        ]
+      }
+    },
+    {
+      "id": "NZ-TAURANGA",
+      "country": "NZ",
+      "region": "타우랑가",
+      "regionEn": "TAURANGA",
+      "population": 161000,
+      "lat": -37.6861,
+      "lng": 176.1667,
+      "radiusKm": 10,
+      "currency": "NZD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 22.22,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "타우랑가 택시 요금입니다. 기본 3뉴질랜드 달러, km당 4.50뉴질랜드 달러입니다. 회사마다 요금이 다르며 Tauranga Taxis 요금입니다(다른 회사는 기본 5.00, km당 4.00뉴질랜드 달러). 대기 요금은 확인하지 못해 넣지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.boprc.govt.nz/living-in-the-bay/getting-around/accessible-transport/",
+      "verified": "2026-12-17",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Bay of Plenty"
+        ],
+        "cities": [
+          "Tauranga",
+          "Mount Maunganui",
+          "Papamoa"
+        ]
+      }
+    },
+    {
+      "id": "NZ-DUNEDIN",
+      "country": "NZ",
+      "region": "더니든",
+      "regionEn": "DUNEDIN",
+      "population": 132800,
+      "lat": -45.8742,
+      "lng": 170.5036,
+      "radiusKm": 7,
+      "currency": "NZD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 27.03,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 4,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 24.33,
+      "surcharges": [],
+      "note": "더니든 택시 요금입니다(2020 기준). 기본 3.50뉴질랜드 달러, km당 3.70뉴질랜드 달러, 대기 시간당 90뉴질랜드 달러입니다. 회사마다 요금이 다르며 Urban Link Dunedin 요금입니다. 공항은 4.50뉴질랜드 달러가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.urbanlink.co.nz/dunedin/fares/",
+      "effective": "2020",
+      "verified": "2026-12-17",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Otago"
+        ],
+        "cities": [
+          "Dunedin",
+          "Mosgiel"
+        ]
+      }
+    },
+    {
+      "id": "NZ-TAUPO",
+      "country": "NZ",
+      "region": "타우포",
+      "regionEn": "TAUPO",
+      "population": 27000,
+      "lat": -38.6833,
+      "lng": 176.0833,
+      "radiusKm": 5,
+      "currency": "NZD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 26.32,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 15.79,
+      "minFare": 10,
+      "surcharges": [],
+      "note": "타우포 택시 요금입니다. 기본 3뉴질랜드 달러, km당 3.80뉴질랜드 달러, 대기 시간당 60뉴질랜드 달러, 최저 10뉴질랜드 달러입니다. Taupo Taxis 요금입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://taupotaxi.co.nz/taxi-rate.html",
+      "verified": "2026-12-17",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Waikato Region"
+        ],
+        "cities": [
+          "Taupo"
+        ]
+      }
+    },
+    {
+      "id": "NZ-HAWKESBAY",
+      "country": "NZ",
+      "region": "네이피어·헤이스팅스",
+      "regionEn": "NAPIER",
+      "population": 66400,
+      "lat": -39.4926,
+      "lng": 176.9123,
+      "radiusKm": 18,
+      "currency": "NZD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25.64,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "네이피어·헤이스팅스 택시 요금(참고용)입니다. 기본 3.30뉴질랜드 달러, km당 3.90뉴질랜드 달러입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. Baywide Taxis 요금이며 대기 요금은 확인하지 못해 넣지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.hbrc.govt.nz/services/transport/total-mobility/",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Hawke's Bay Region"
+        ],
+        "cities": [
+          "Napier",
+          "Hastings",
+          "Havelock North"
+        ]
+      }
+    },
+    {
       "id": "ET-ADDIS-ABABA",
       "country": "ET",
       "currency": "ETB",
@@ -97836,6 +99054,343 @@
       }
     },
     {
+      "id": "CO-NEIVA",
+      "country": "CO",
+      "region": "네이바",
+      "regionEn": "NEIVA",
+      "population": 357392,
+      "lat": 2.93,
+      "lng": -75.2797,
+      "radiusKm": 10,
+      "currency": "COP",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 0,
+      "baseFare": 2000,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 57,
+          "fare": 137
+        }
+      ],
+      "timeUnitSec": 35,
+      "timeFare": 137,
+      "slowSpeedKmh": 5.86,
+      "minFare": 6300,
+      "surcharges": [
+        {
+          "name": "Recargo nocturno",
+          "startHour": 20,
+          "endHour": 5,
+          "flat": 1300
+        },
+        {
+          "name": "Recargo dominical/festivo",
+          "startHour": 5,
+          "endHour": 20,
+          "days": [
+            0
+          ],
+          "flat": 1300
+        }
+      ],
+      "note": "네이바 택시 요금입니다(2026-03 기준). 기본 2,000콜롬비아 페소, km당 2,403.51콜롬비아 페소, 대기 시간당 14,091.43콜롬비아 페소, 최저 6,300콜롬비아 페소입니다. 20~5시 1,300콜롬비아 페소 추가 / 일요일 5~20시 1,300콜롬비아 페소 추가. 공휴일에도 일요일처럼 추가금이 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://diariodelhuila.com/carrera-minima-de-taxi-en-neiva-sube-a-6-300-en-2026/",
+      "effective": "2026-03",
+      "verified": "2026-12-17",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Huila Department"
+        ],
+        "cities": [
+          "Neiva"
+        ]
+      }
+    },
+    {
+      "id": "CO-PEREIRA",
+      "country": "CO",
+      "region": "페레이라",
+      "regionEn": "PEREIRA",
+      "population": 467269,
+      "lat": 4.8143,
+      "lng": -75.6949,
+      "radiusKm": 14,
+      "currency": "COP",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 0,
+      "baseFare": 1800,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 80,
+          "fare": 175
+        }
+      ],
+      "timeUnitSec": 70,
+      "timeFare": 175,
+      "slowSpeedKmh": 4.11,
+      "minFare": 7300,
+      "surcharges": [
+        {
+          "name": "Recargo nocturno",
+          "startHour": 19,
+          "endHour": 5,
+          "flat": 1300
+        }
+      ],
+      "note": "페레이라 택시 요금입니다(2026-02-09 기준). 기본 1,800콜롬비아 페소, km당 2,187.5콜롬비아 페소, 대기 시간당 9,000콜롬비아 페소, 최저 7,300콜롬비아 페소입니다. 19~5시 1,300콜롬비아 페소 추가. 공항에서 나갈 때 5,000페소가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://telecafe.gov.co/ajustan-la-tarifa-minima-del-taxi-en-pereira-y-el-area-metropolitana-ahora-cuesta-7-300/",
+      "effective": "2026-02-09",
+      "verified": "2026-12-17",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Risaralda Department"
+        ],
+        "cities": [
+          "Pereira",
+          "Dosquebradas",
+          "La Virginia"
+        ]
+      }
+    },
+    {
+      "id": "CO-VILLAVICENCIO",
+      "country": "CO",
+      "region": "비야비센시오",
+      "regionEn": "VILLAVICENCIO",
+      "population": 321717,
+      "lat": 4.1324,
+      "lng": -73.6256,
+      "radiusKm": 10,
+      "currency": "COP",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 0,
+      "baseFare": 3100,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 80,
+          "fare": 120
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 120,
+      "slowSpeedKmh": 9.6,
+      "minFare": 6700,
+      "surcharges": [
+        {
+          "name": "Recargo nocturno",
+          "startHour": 19,
+          "endHour": 6,
+          "flat": 1100
+        },
+        {
+          "name": "Recargo dominical/festivo",
+          "startHour": 6,
+          "endHour": 19,
+          "days": [
+            0
+          ],
+          "flat": 1100
+        }
+      ],
+      "note": "비야비센시오 택시 요금입니다(2026-01-26 기준). 기본 3,100콜롬비아 페소, km당 1,500콜롬비아 페소, 대기 시간당 14,400콜롬비아 페소, 최저 6,700콜롬비아 페소입니다. 19~6시 1,100콜롬비아 페소 추가 / 일요일 6~19시 1,100콜롬비아 페소 추가. 전화·앱 호출은 1,000페소, 공항과 시외는 3,000페소가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://villavicencio.gov.co/alcaldia-de-villavicencio-establece-nuevas-tarifas-del-servicio-de-taxi-para-2026/",
+      "effective": "2026-01-26",
+      "verified": "2026-12-17",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Meta Department"
+        ],
+        "cities": [
+          "Villavicencio"
+        ]
+      }
+    },
+    {
+      "id": "CO-POPAYAN",
+      "country": "CO",
+      "region": "포파얀",
+      "regionEn": "POPAYAN",
+      "population": 318059,
+      "lat": 2.4382,
+      "lng": -76.6132,
+      "radiusKm": 10,
+      "currency": "COP",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 0,
+      "baseFare": 3025,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 80,
+          "fare": 121
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 121,
+      "slowSpeedKmh": 4.8,
+      "minFare": 6900,
+      "surcharges": [
+        {
+          "name": "Recargo nocturno",
+          "startHour": 19,
+          "endHour": 6,
+          "flat": 800
+        },
+        {
+          "name": "Recargo dominical/festivo",
+          "startHour": 6,
+          "endHour": 19,
+          "days": [
+            0
+          ],
+          "flat": 900
+        }
+      ],
+      "note": "포파얀 택시 요금입니다(2026-03-20 기준). 기본 3,025콜롬비아 페소, km당 1,512.5콜롬비아 페소, 대기 시간당 7,260콜롬비아 페소, 최저 6,900콜롬비아 페소입니다. 19~6시 800콜롬비아 페소 추가 / 일요일 6~19시 900콜롬비아 페소 추가. 공휴일에도 일요일처럼 추가금이 붙고, 공항은 1,500페소가 더 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://occidente.co/regionales/cauca/movilidad-transporte-nuevas-tarifas-de-taxi-en-popayan-2026/",
+      "effective": "2026-03-20",
+      "verified": "2026-12-17",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Cauca Department"
+        ],
+        "cities": [
+          "Popayán"
+        ]
+      }
+    },
+    {
+      "id": "CO-CUCUTA",
+      "country": "CO",
+      "region": "쿠쿠타",
+      "regionEn": "CUCUTA",
+      "population": 777106,
+      "lat": 7.9074,
+      "lng": -72.5049,
+      "radiusKm": 14,
+      "currency": "COP",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 0,
+      "baseFare": 4500,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 50,
+          "fare": 83
+        }
+      ],
+      "timeUnitSec": 25,
+      "timeFare": 83,
+      "slowSpeedKmh": 7.2,
+      "minFare": 8000,
+      "surcharges": [
+        {
+          "name": "Recargo nocturno",
+          "startHour": 19,
+          "endHour": 5,
+          "flat": 2000
+        },
+        {
+          "name": "Recargo dominical/festivo",
+          "startHour": 5,
+          "endHour": 19,
+          "days": [
+            0
+          ],
+          "flat": 2000
+        }
+      ],
+      "note": "쿠쿠타 택시 요금입니다(2026-03-20 기준). 기본 4,500콜롬비아 페소, km당 1,660콜롬비아 페소, 대기 시간당 11,952콜롬비아 페소, 최저 8,000콜롬비아 페소입니다. 19~5시 2,000콜롬비아 페소 추가 / 일요일 5~19시 2,000콜롬비아 페소 추가. 공휴일에도 일요일처럼 추가금이 붙고, 공항은 5,000페소가 더 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.periodicolaverdad.com/aumentan-tarifas-de-busetas-y-taxis-desde-el-20-de-marzo-en-el-area-metropolitana/",
+      "effective": "2026-03-20",
+      "verified": "2026-12-17",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Norte de Santander Department"
+        ],
+        "cities": [
+          "Cúcuta",
+          "Villa del Rosario",
+          "Los Patios"
+        ]
+      }
+    },
+    {
+      "id": "CO-SANTAMARTA",
+      "country": "CO",
+      "region": "산타마르타",
+      "regionEn": "SANTA MARTA",
+      "population": 499192,
+      "lat": 11.2386,
+      "lng": -74.1943,
+      "radiusKm": 14,
+      "currency": "COP",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 0,
+      "baseFare": 6260,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 120,
+          "fare": 121
+        }
+      ],
+      "timeUnitSec": 40,
+      "timeFare": 121,
+      "slowSpeedKmh": 10.8,
+      "minFare": 8600,
+      "surcharges": [
+        {
+          "name": "Recargo nocturno",
+          "startHour": 20,
+          "endHour": 5,
+          "flat": 1341
+        },
+        {
+          "name": "Recargo dominical/festivo",
+          "startHour": 5,
+          "endHour": 20,
+          "days": [
+            0
+          ],
+          "flat": 1341
+        }
+      ],
+      "note": "산타마르타 택시 요금입니다(2026-01-23 기준). 기본 6,260콜롬비아 페소, km당 1,008.33콜롬비아 페소, 대기 시간당 10,890콜롬비아 페소, 최저 8,600콜롬비아 페소입니다. 20~5시 1,341콜롬비아 페소 추가 / 일요일 5~20시 1,341콜롬비아 페소 추가. 공항~시내는 40,136페소, 로다데로~공항은 32,533페소 정액입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.opinioncaribe.com/2026/01/26/santa-marta-actualiza-tarifas-de-taxi-carrera-minima-sera-de-8-600/",
+      "effective": "2026-01-23",
+      "verified": "2026-12-17",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Magdalena Department"
+        ],
+        "cities": [
+          "Santa Marta"
+        ]
+      }
+    },
+    {
       "id": "CR-NATIONAL",
       "country": "CR",
       "region": "코스타리카 전국",
@@ -97985,6 +99540,494 @@
       "lat": -0.1807,
       "lng": -78.4678,
       "radiusKm": 30
+    },
+    {
+      "id": "EC-CUENCA",
+      "country": "EC",
+      "region": "쿠엥카",
+      "regionEn": "CUENCA",
+      "population": 636996,
+      "lat": -2.8953,
+      "lng": -78.9963,
+      "radiusKm": 14,
+      "currency": "USD",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 2,
+      "baseFare": 0.55,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 34.48,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 10,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 12.41,
+      "minFare": 1.39,
+      "surcharges": [
+        {
+          "name": "Nocturna",
+          "startHour": 22,
+          "endHour": 5,
+          "percent": 34.48,
+          "baseFare": 0.55
+        }
+      ],
+      "note": "쿠엥카 택시 요금입니다(2014-09-23 기준). 기본 0.55달러, km당 0.29달러, 대기 시간당 3.60달러, 최저 1.39달러입니다. 22~5시 km당 0.39달러. 밤 최저요금은 1.67달러입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://elmercurio.com.ec/actualidad/2025/11/21/revisio-tarifa-taxis-cuenca/",
+      "effective": "2014-09-23",
+      "verified": "2026-12-17",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Azuay"
+        ],
+        "cities": [
+          "Cuenca"
+        ]
+      }
+    },
+    {
+      "id": "EC-GUAYAQUIL",
+      "country": "EC",
+      "region": "과야킬",
+      "regionEn": "GUAYAQUIL",
+      "population": 2723665,
+      "lat": -2.1962,
+      "lng": -79.8862,
+      "radiusKm": 20,
+      "currency": "USD",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 2,
+      "baseFare": 0.35,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 38.46,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 10,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 13.85,
+      "minFare": 1.1,
+      "surcharges": [
+        {
+          "name": "Nocturna",
+          "startHour": 22,
+          "endHour": 5,
+          "percent": 15.38,
+          "baseFare": 0.4
+        }
+      ],
+      "note": "과야킬 택시 요금(참고용)입니다. 기본 0.35달러, km당 0.26달러, 대기 시간당 3.60달러, 최저 1.10달러입니다. 22~5시 기본 0.40달러, km당 0.30달러. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 미터기를 쓰지 않고 흥정하는 택시가 많습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.eltelegrafo.com.ec/noticias/guayaquil/1/la-distancia-es-el-factor-mas-importante-en-tarifas-de-taximetro",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Guayas"
+        ],
+        "cities": [
+          "Guayaquil"
+        ]
+      }
+    },
+    {
+      "id": "EC-AMBATO",
+      "country": "EC",
+      "region": "암바토",
+      "regionEn": "AMBATO",
+      "population": 387309,
+      "lat": -1.2491,
+      "lng": -78.6167,
+      "radiusKm": 10,
+      "currency": "USD",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 2,
+      "baseFare": 0.42,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 32.26,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 8.57,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 13.55,
+      "minFare": 1.2,
+      "surcharges": [],
+      "note": "암바토 택시 요금(참고용)입니다. 기본 0.42달러, km당 0.31달러, 대기 시간당 4.20달러, 최저 1.20달러입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 밤에는 기본 0.46달러, 최저 1.35달러인데 시간을 확인하지 못해 자동으로 더하지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://ecuador221.com.ec/taximetro-obligatorio-en-ambato/",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Tungurahua Province"
+        ],
+        "cities": [
+          "Ambato"
+        ]
+      }
+    },
+    {
+      "id": "EC-LOJA",
+      "country": "EC",
+      "region": "로하",
+      "regionEn": "LOJA",
+      "population": 274112,
+      "lat": -3.9931,
+      "lng": -79.2042,
+      "radiusKm": 10,
+      "currency": "USD",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 2,
+      "baseFare": 0.4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 30.3,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 8.57,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 12.73,
+      "minFare": 1.25,
+      "surcharges": [
+        {
+          "name": "Nocturna",
+          "startHour": 19,
+          "endHour": 6,
+          "percent": 6.06,
+          "baseFare": 0.5
+        }
+      ],
+      "note": "로하 택시 요금(참고용)입니다(2015-08 기준). 기본 0.40달러, km당 0.33달러, 대기 시간당 4.20달러, 최저 1.25달러입니다. 19~6시 기본 0.50달러, km당 0.35달러. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 밤 최저요금은 1.40달러입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.loja.gob.ec/files/documentos/2015-08/ref_ord_homolog_tarifas_de_taxis_i.pdf",
+      "effective": "2015-08",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Loja"
+        ],
+        "cities": [
+          "Loja"
+        ]
+      }
+    },
+    {
+      "id": "EC-SANTAROSA",
+      "country": "EC",
+      "region": "산타로사(엘오로)",
+      "regionEn": "SANTA ROSA",
+      "population": 41816,
+      "lat": -3.4557,
+      "lng": -79.9637,
+      "radiusKm": 5,
+      "currency": "USD",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 2,
+      "baseFare": 0.6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 22.22,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 7.5,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 10.67,
+      "minFare": 1.5,
+      "surcharges": [],
+      "note": "산타로사(엘오로) 택시 요금입니다(2022 기준). 기본 0.60달러, km당 0.45달러, 대기 시간당 4.80달러, 최저 1.50달러입니다. 밤에는 기본 0.72달러, km당 0.54달러, 최저 1.80달러인데 시간을 확인하지 못해 자동으로 더하지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://santarosa.gob.ec/phocadownload/Ordenanzas/2022/ORDENANZA%20TARIFA%20TAXIS%202022.pdf",
+      "effective": "2022",
+      "verified": "2026-12-17",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "El Oro"
+        ],
+        "cities": [
+          "Santa Rosa"
+        ]
+      }
+    },
+    {
+      "id": "EC-MACHALA",
+      "country": "EC",
+      "region": "마찰라",
+      "regionEn": "MACHALA",
+      "population": 289141,
+      "lat": -3.2589,
+      "lng": -79.9588,
+      "radiusKm": 10,
+      "currency": "USD",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 2,
+      "baseFare": 0.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 28.57,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 7.5,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 13.71,
+      "minFare": 1.4,
+      "surcharges": [
+        {
+          "name": "Nocturna",
+          "startHour": 20,
+          "endHour": 6,
+          "percent": 14.29,
+          "baseFare": 0.5
+        }
+      ],
+      "note": "마찰라 택시 요금입니다(2021-05-06 기준). 기본 0.50달러, km당 0.35달러, 대기 시간당 4.80달러, 최저 1.40달러입니다. 20~6시 km당 0.40달러. 밤 최저요금은 1.60달러입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.eluniverso.com/noticias/ecuador/en-machala-se-motiva-la-utilizacion-del-taximetro-y-se-pide-a-los-usuarios-denunciar-el-mal-uso-de-dispositivos-nota/",
+      "effective": "2021-05-06",
+      "verified": "2026-12-17",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "El Oro"
+        ],
+        "cities": [
+          "Machala"
+        ]
+      }
+    },
+    {
+      "id": "EC-SANTODOMINGO",
+      "country": "EC",
+      "region": "산토도밍고",
+      "regionEn": "SANTO DOMINGO DE LOS COLORADOS",
+      "population": 458580,
+      "lat": -0.2537,
+      "lng": -79.1763,
+      "radiusKm": 14,
+      "currency": "USD",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 2,
+      "baseFare": 0.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 27.03,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 5,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 19.46,
+      "minFare": 1.25,
+      "surcharges": [
+        {
+          "name": "Nocturna",
+          "startHour": 19,
+          "endHour": 6,
+          "percent": 24.32,
+          "baseFare": 0.62
+        }
+      ],
+      "note": "산토도밍고 택시 요금(참고용)입니다(2014-12 기준). 기본 0.50달러, km당 0.37달러, 대기 시간당 7.20달러, 최저 1.25달러입니다. 19~6시 기본 0.62달러, km당 0.46달러. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 밤 최저요금은 1.50달러입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.eluniverso.com/noticias/2014/12/21/nota/4364056/nueva-tarifa-taxis-rige-santo-domingo/",
+      "effective": "2014-12",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Santo Domingo de los Tsáchilas",
+          "Santo Domingo de los Tsachilas"
+        ],
+        "cities": [
+          "Santo Domingo",
+          "Santo Domingo de los Colorados"
+        ]
+      }
+    },
+    {
+      "id": "EC-PORTOVIEJO",
+      "country": "EC",
+      "region": "포르토비에호",
+      "regionEn": "PORTOVIEJO",
+      "population": 321800,
+      "lat": -1.0576,
+      "lng": -80.4514,
+      "radiusKm": 10,
+      "currency": "USD",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 2,
+      "baseFare": 0.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 29.41,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 17.65,
+      "minFare": 1.25,
+      "surcharges": [],
+      "note": "포르토비에호 택시 요금입니다(2015-09 기준). 기본 0.50달러, km당 0.34달러, 대기 시간당 6달러, 최저 1.25달러입니다. 밤에는 기본 0.63달러, 최저 1.50달러인데 시간을 확인하지 못해 자동으로 더하지 않았습니다. 실제로는 최저 1.50~2달러를 받는 일이 많다고 합니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.eluniverso.com/noticias/2015/09/15/nota/5126771/alza-tarifa-taxis-portoviejo/",
+      "effective": "2015-09",
+      "verified": "2026-12-17",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Manabí",
+          "Manabi"
+        ],
+        "cities": [
+          "Portoviejo"
+        ]
+      }
+    },
+    {
+      "id": "EC-ESMERALDAS",
+      "country": "EC",
+      "region": "에스메랄다스",
+      "regionEn": "ESMERALDAS",
+      "population": 218727,
+      "lat": 0.9592,
+      "lng": -79.654,
+      "radiusKm": 10,
+      "currency": "USD",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 2,
+      "baseFare": 0.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 15,
+      "minFare": 1.25,
+      "surcharges": [],
+      "note": "에스메랄다스 택시 요금(참고용)입니다(2015-12-11 기준). 기본 0.50달러, km당 0.40달러, 대기 시간당 6달러, 최저 1.25달러입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 밤에는 25% 비싼데 시간을 확인하지 못해 자동으로 더하지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://esmeraldas.gob.ec/images/Gaceta/ORDENANZAS/Otras%20Disposiciones_/Parte%20pertinente%20del%20acta%20de%20la%20sesi%C3%B3n%20extraordinaria%20del%20concejo%20del%20GADMCE,%20celebrada%20el%20viernes%2011%20de%20diciembre%20del%202015.pdf",
+      "effective": "2015-12-11",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Esmeraldas"
+        ],
+        "cities": [
+          "Esmeraldas"
+        ],
+        "exclude": [
+          "San Lorenzo de Esmeraldas"
+        ]
+      }
+    },
+    {
+      "id": "EC-IBARRA",
+      "country": "EC",
+      "region": "이바라",
+      "regionEn": "IBARRA",
+      "population": 221149,
+      "lat": 0.3488,
+      "lng": -78.1246,
+      "radiusKm": 10,
+      "currency": "USD",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 2,
+      "baseFare": 0.4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 7.5,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 12,
+      "minFare": 1.25,
+      "surcharges": [],
+      "note": "이바라 택시 요금(참고용)입니다(2015-06-08 기준). 기본 0.40달러, km당 0.40달러, 대기 시간당 4.80달러, 최저 1.25달러입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 밤과 주말·공휴일에는 기본과 km당 0.44달러, 최저 1.50달러인데 시간을 확인하지 못해 자동으로 더하지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://hoyenimbabura.com/tarifataxisop/",
+      "effective": "2015-06-08",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Imbabura"
+        ],
+        "cities": [
+          "Ibarra"
+        ]
+      }
+    },
+    {
+      "id": "EC-RIOBAMBA",
+      "country": "EC",
+      "region": "리오밤바",
+      "regionEn": "RIOBAMBA",
+      "population": 264048,
+      "lat": -1.6651,
+      "lng": -78.6589,
+      "radiusKm": 10,
+      "currency": "USD",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 2,
+      "baseFare": 0.4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 31.25,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "minFare": 1.2,
+      "surcharges": [],
+      "note": "리오밤바 택시 요금(참고용)입니다(2016 기준). 기본 0.40달러, km당 0.32달러, 최저 1.20달러입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 대기 요금은 확인하지 못해 넣지 않았고, 밤에는 km당 0.35달러입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.elcomercio.com/actualidad/ecuador/tarifa-minima-taxi-riobamba-transporte/",
+      "effective": "2016",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Chimborazo Province"
+        ],
+        "cities": [
+          "Riobamba"
+        ]
+      }
     },
     {
       "id": "JO-AMMAN",
