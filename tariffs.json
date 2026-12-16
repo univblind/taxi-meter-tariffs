@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 30,
+  "version": 31,
   "updated": "2026-12-16",
   "countries": [
     {
@@ -60663,6 +60663,682 @@
       }
     },
     {
+      "id": "DE-TRIER",
+      "country": "DE",
+      "region": "트리어",
+      "regionEn": "TRIER",
+      "population": 100129,
+      "lat": 49.7557,
+      "lng": 6.6394,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 4000,
+          "unitM": 32.26,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 37.74,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 8.57,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 13.55,
+      "surcharges": [
+        {
+          "name": "Nacht 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 7,
+          "baseFare": 4.9
+        },
+        {
+          "name": "Samstag, Sonntag und Feiertage (holidays) ganztägig",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 7,
+          "baseFare": 4.9
+        }
+      ],
+      "note": "트리어 택시 요금입니다(2026-08-01 기준). 기본 4.70유로, 4km까지 km당 3.10유로, 그 뒤 km당 2.65유로, 대기 시간당 42유로입니다. 22~6시 기본 4.90유로, 4km까지 km당 3.30유로, 그 뒤 km당 2.85유로 / 일·토요일 하루 종일 기본 4.90유로, 4km까지 km당 3.30유로, 그 뒤 km당 2.85유로. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.trier.de/media/www.trier.de/org/med_3407/8142_taxiverordnung.pdf",
+      "effective": "2026-08-01",
+      "verified": "2026-12-16",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Rheinland-Pfalz",
+          "Rhineland-Palatinate"
+        ],
+        "cities": [
+          "Trier",
+          "Landkreis Trier-Saarburg"
+        ],
+        "exclude": [
+          "Trierweiler",
+          "Trierscheid",
+          "Saarburg",
+          "Burg"
+        ]
+      }
+    },
+    {
+      "id": "DE-OLDENBURG",
+      "country": "DE",
+      "region": "올덴부르크",
+      "regionEn": "OLDENBURG",
+      "population": 159218,
+      "lat": 53.1404,
+      "lng": 8.2148,
+      "radiusKm": 10,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 5.5,
+      "baseDistanceM": 32.26,
+      "distanceTiers": [
+        {
+          "uptoM": 5000,
+          "unitM": 32.26,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 37.04,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 12.9,
+      "surcharges": [
+        {
+          "name": "Nacht 23-6",
+          "startHour": 23,
+          "endHour": 6,
+          "percent": 5.56,
+          "baseFare": 5.6
+        },
+        {
+          "name": "Sonn- und Feiertage (holidays)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 5.56,
+          "baseFare": 5.6
+        }
+      ],
+      "note": "올덴부르크 택시 요금입니다(2026-01-01 기준). 기본 5.50유로(32.26m 포함), 5km까지 km당 3.10유로, 그 뒤 km당 2.70유로, 대기 시간당 40유로입니다. 23~6시 기본 5.60유로, 5km까지 km당 3.10유로, 그 뒤 km당 3유로 / 일요일 하루 종일 기본 5.60유로, 5km까지 km당 3.10유로, 그 뒤 km당 3유로. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "http://www.derinnenspiegel.de/taxitarife/oldenburg/taxitarif2026.php",
+      "effective": "2026-01-01",
+      "verified": "2026-12-16",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Lower Saxony",
+          "Niedersachsen"
+        ],
+        "cities": [
+          "Oldenburg",
+          "Bad Zwischenahn",
+          "Edewecht",
+          "Rastede",
+          "Wiefelstede",
+          "Hatten",
+          "Hude",
+          "Wardenburg",
+          "Elsfleth"
+        ],
+        "exclude": [
+          "Ritterhude",
+          "Buxtehude",
+          "Burg",
+          "Lohne (Oldenburg)",
+          "Bukstekhude"
+        ]
+      }
+    },
+    {
+      "id": "DE-OSNABRUECK",
+      "country": "DE",
+      "region": "오스나브뤼크",
+      "regionEn": "OSNABRUCK",
+      "population": 166462,
+      "lat": 52.2741,
+      "lng": 8.0506,
+      "radiusKm": 10,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 86.96,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 22.5,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 13.91,
+      "surcharges": [
+        {
+          "name": "Nacht 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 8.7
+        },
+        {
+          "name": "Sonn- und Feiertage (holidays)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 8.7
+        }
+      ],
+      "note": "오스나브뤼크 택시 요금입니다(2024-11-01 기준). 기본 4.90유로, km당 2.30유로, 대기 시간당 32유로입니다. 22~6시 km당 2.50유로 / 일요일 하루 종일 km당 2.50유로. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "http://www.derinnenspiegel.de/taxitarife/uebersicht/niedersachsen.php",
+      "effective": "2024-11-01",
+      "verified": "2026-12-16",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Lower Saxony",
+          "Niedersachsen"
+        ],
+        "cities": [
+          "Osnabrück"
+        ]
+      }
+    },
+    {
+      "id": "DE-BREMERHAVEN",
+      "country": "DE",
+      "region": "브레머하펜",
+      "regionEn": "BREMERHAVEN",
+      "population": 118610,
+      "lat": 53.5536,
+      "lng": 8.5755,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 10000,
+          "unitM": 83.33,
+          "fare": 0.2
+        },
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 20.57,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 14.58,
+      "surcharges": [
+        {
+          "name": "Nacht 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 9.17
+        },
+        {
+          "name": "Sonn- und Feiertage (holidays)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 9.17
+        }
+      ],
+      "note": "브레머하펜 택시 요금입니다(2025-07-01 기준). 기본 5유로, 10km까지 km당 2.40유로, 그 뒤 km당 2유로, 대기 시간당 35유로입니다. 22~6시 10km까지 km당 2.60유로, 그 뒤 km당 2.20유로 / 일요일 하루 종일 10km까지 km당 2.60유로, 그 뒤 km당 2.20유로. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "http://www.derinnenspiegel.de/taxitarife/uebersicht/taxitarife1.php",
+      "effective": "2025-07-01",
+      "verified": "2026-12-16",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Bremen"
+        ],
+        "cities": [
+          "Bremerhaven"
+        ],
+        "exclude": [
+          "Breme",
+          "Brême"
+        ]
+      }
+    },
+    {
+      "id": "DE-KOBLENZ",
+      "country": "DE",
+      "region": "코블렌츠",
+      "regionEn": "KOBLENZ",
+      "population": 107319,
+      "lat": 50.3536,
+      "lng": 7.5788,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 1000,
+          "unitM": 43.48,
+          "fare": 0.2
+        },
+        {
+          "uptoM": null,
+          "unitM": 74.07,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 18.95,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 8.26,
+      "surcharges": [],
+      "note": "코블렌츠 택시 요금입니다(2026-02-01 기준). 기본 4.60유로, 1km까지 km당 4.60유로, 그 뒤 km당 2.70유로, 대기 시간당 38유로입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "http://www.derinnenspiegel.de/taxitarife/uebersicht/rheinland-pfalz.php",
+      "effective": "2026-02-01",
+      "verified": "2026-12-16",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Rheinland-Pfalz",
+          "Rhineland-Palatinate"
+        ],
+        "cities": [
+          "Koblenz"
+        ]
+      }
+    },
+    {
+      "id": "DE-GERA",
+      "country": "DE",
+      "region": "게라",
+      "regionEn": "GERA",
+      "population": 104659,
+      "lat": 50.8803,
+      "lng": 12.0819,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 57.14,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 17.14,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 12,
+      "surcharges": [
+        {
+          "name": "Nacht 21-6",
+          "startHour": 21,
+          "endHour": 6,
+          "percent": 5.71
+        },
+        {
+          "name": "Feiertage (holidays) / Sonntag",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 5.71
+        }
+      ],
+      "note": "게라 택시 요금입니다(2025-11-01 기준). 기본 7유로, km당 3.50유로, 대기 시간당 42유로입니다. 21~6시 km당 3.70유로 / 일요일 하루 종일 km당 3.70유로. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.taxi-gera.de/preise",
+      "effective": "2025-11-01",
+      "verified": "2026-12-16",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Thuringia",
+          "Thüringen"
+        ],
+        "cities": [
+          "Gera"
+        ],
+        "exclude": [
+          "Geraberg"
+        ]
+      }
+    },
+    {
+      "id": "DE-JENA",
+      "country": "DE",
+      "region": "예나",
+      "regionEn": "JENA",
+      "population": 104712,
+      "lat": 50.9288,
+      "lng": 11.5899,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 5.7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 1000,
+          "unitM": 57.14,
+          "fare": 0.2
+        },
+        {
+          "uptoM": null,
+          "unitM": 74.07,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 20.57,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 10,
+      "surcharges": [
+        {
+          "name": "Nacht/Sonn- und Feiertage",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 4.71
+        },
+        {
+          "name": "Sonn- und Feiertage (holidays)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 4.71
+        }
+      ],
+      "note": "예나 택시 요금(참고용)입니다(2023-04-01 기준). 기본 5.70유로, 1km까지 km당 3.50유로, 그 뒤 km당 2.70유로, 대기 시간당 35유로입니다. 22~6시 1km까지 km당 3.70유로, 그 뒤 km당 2.80유로 / 일요일 하루 종일 1km까지 km당 3.70유로, 그 뒤 km당 2.80유로. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "http://www.derinnenspiegel.de/taxitarife/uebersicht/thueringen.php",
+      "effective": "2023-04-01",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Thuringia",
+          "Thüringen"
+        ],
+        "cities": [
+          "Jena"
+        ],
+        "exclude": [
+          "Jenalöbnitz",
+          "aijenaheu"
+        ]
+      }
+    },
+    {
+      "id": "DE-REUTLINGEN",
+      "country": "DE",
+      "region": "로이틀링겐",
+      "regionEn": "REUTLINGEN",
+      "population": 112627,
+      "lat": 48.4914,
+      "lng": 9.2043,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 2000,
+          "unitM": 76.92,
+          "fare": 0.2
+        },
+        {
+          "uptoM": null,
+          "unitM": 80,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 20,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 13.85,
+      "surcharges": [
+        {
+          "name": "Nacht 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 7.85,
+          "baseFare": 5.5
+        },
+        {
+          "name": "Sonn- und Feiertage (holidays)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 7.85,
+          "baseFare": 5.5
+        }
+      ],
+      "note": "로이틀링겐 택시 요금(참고용)입니다(2023-02-01 기준). 기본 4.40유로, 2km까지 km당 2.60유로, 그 뒤 km당 2.50유로, 대기 시간당 36유로입니다. 22~6시 기본 5.50유로, 2km까지 km당 2.80유로, 그 뒤 km당 2.70유로 / 일요일 하루 종일 기본 5.50유로, 2km까지 km당 2.80유로, 그 뒤 km당 2.70유로. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "http://www.derinnenspiegel.de/taxitarife/uebersicht/baden-wuerttemberg.php",
+      "effective": "2023-02-01",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Baden-Wurttemberg",
+          "Baden-Württemberg"
+        ],
+        "cities": [
+          "Reutlingen",
+          "Landkreis Reutlingen"
+        ]
+      }
+    },
+    {
+      "id": "DE-LUDWIGSHAFEN",
+      "country": "DE",
+      "region": "루트비히스하펜",
+      "regionEn": "LUDWIGSHAFEN AM RHEIN",
+      "population": 163196,
+      "lat": 49.4812,
+      "lng": 8.4464,
+      "radiusKm": 10,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 3000,
+          "unitM": 68.97,
+          "fare": 0.2
+        },
+        {
+          "uptoM": null,
+          "unitM": 90.91,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 21.18,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 11.72,
+      "surcharges": [],
+      "note": "루트비히스하펜 택시 요금(참고용)입니다(2022-12-01 기준). 기본 3.60유로, 3km까지 km당 2.90유로, 그 뒤 km당 2.20유로, 대기 시간당 34유로입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "http://www.derinnenspiegel.de/taxitarife/uebersicht/rheinland-pfalz.php",
+      "effective": "2022-12-01",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Rheinland-Pfalz",
+          "Rhineland-Palatinate"
+        ],
+        "cities": [
+          "Ludwigshafen am Rhein"
+        ]
+      }
+    },
+    {
+      "id": "DE-OFFENBACH",
+      "country": "DE",
+      "region": "오펜바흐",
+      "regionEn": "OFFENBACH AM MAIN",
+      "population": 119192,
+      "lat": 50.1006,
+      "lng": 8.7665,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 90.91,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 18.46,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 17.73,
+      "surcharges": [
+        {
+          "name": "Nacht/Sonn- und Feiertage",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 4.55
+        },
+        {
+          "name": "Sonn- und Feiertage (holidays)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 4.55
+        }
+      ],
+      "note": "오펜바흐 택시 요금(참고용)입니다(2022-11-01 기준). 기본 5유로, km당 2.20유로, 대기 시간당 39유로입니다. 22~6시 km당 2.30유로 / 일요일 하루 종일 km당 2.30유로. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "http://www.derinnenspiegel.de/taxitarife/uebersicht/hessen.php",
+      "effective": "2022-11-01",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Hesse",
+          "Hessen"
+        ],
+        "cities": [
+          "Offenbach am Main",
+          "Offenbach"
+        ]
+      }
+    },
+    {
+      "id": "DE-WOLFSBURG",
+      "country": "DE",
+      "region": "볼프스부르크",
+      "regionEn": "WOLFSBURG",
+      "population": 123064,
+      "lat": 52.4236,
+      "lng": 10.776,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 3000,
+          "unitM": 66.67,
+          "fare": 0.2
+        },
+        {
+          "uptoM": null,
+          "unitM": 80,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 8,
+      "surcharges": [
+        {
+          "name": "Nacht 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 1.67,
+          "baseFare": 5
+        },
+        {
+          "name": "Sonn- und Feiertage (holidays)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 1.67,
+          "baseFare": 5
+        }
+      ],
+      "note": "볼프스부르크 택시 요금(참고용)입니다(2022-11-01 기준). 기본 4.60유로, 3km까지 km당 3유로, 그 뒤 km당 2.50유로, 대기 시간당 24유로입니다. 22~6시 기본 5유로, 3km까지 km당 3.10유로, 그 뒤 km당 2.50유로 / 일요일 하루 종일 기본 5유로, 3km까지 km당 3.10유로, 그 뒤 km당 2.50유로. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "http://www.derinnenspiegel.de/taxitarife/uebersicht/niedersachsen.php",
+      "effective": "2022-11-01",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Lower Saxony",
+          "Niedersachsen"
+        ],
+        "cities": [
+          "Wolfsburg"
+        ],
+        "exclude": [
+          "Burg"
+        ]
+      }
+    },
+    {
       "id": "NL-AMSTERDAM",
       "country": "NL",
       "region": "암스테르담",
@@ -61692,6 +62368,62 @@
           "Telfs",
           "Seefeld in Tirol"
         ]
+      }
+    },
+    {
+      "id": "AT-BREGENZ",
+      "country": "AT",
+      "region": "브레겐츠",
+      "regionEn": "BREGENZ",
+      "population": 28907,
+      "lat": 47.5031,
+      "lng": 9.7471,
+      "radiusKm": 5,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.9,
+      "baseDistanceM": 84.5,
+      "distanceTiers": [
+        {
+          "uptoM": 7500,
+          "unitM": 84.5,
+          "fare": 0.25
+        },
+        {
+          "uptoM": 15000,
+          "unitM": 116.7,
+          "fare": 0.25
+        },
+        {
+          "uptoM": null,
+          "unitM": 126.1,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 15,
+      "timeFare": 0.25,
+      "slowSpeedKmh": 20.28,
+      "surcharges": [
+        {
+          "name": "Nacht 21-6",
+          "startHour": 21,
+          "endHour": 6,
+          "percent": 25.14,
+          "baseFare": 4.65
+        }
+      ],
+      "note": "브레겐츠 전체 택시 요금입니다(2024-09-01 기준). 기본 3.90유로(84.5m 포함), 7.5km까지 km당 2.96유로, 15km까지 km당 2.14유로, 그 뒤 km당 1.98유로, 대기 시간당 60유로입니다. 21~6시 기본 4.65유로, 7.5km까지 km당 3.70유로, 15km까지 km당 2.68유로, 그 뒤 km당 2.48유로. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://ogd.ris.bka.gv.at/Dokumente/Landesnormen/LVB40044404/LVB40044404.html",
+      "effective": "2024-09-01",
+      "verified": "2026-12-16",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Vorarlberg"
+        ],
+        "wholeRegion": true
       }
     },
     {
