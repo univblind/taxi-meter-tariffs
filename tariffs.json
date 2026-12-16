@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 21,
+  "version": 22,
   "updated": "2026-12-16",
   "countries": [
     {
@@ -29107,17 +29107,15 @@
       "confidence": "high",
       "match": {
         "regions": [
-          "Auvergne-Rhône-Alpes"
+          "Auvergne-Rhône-Alpes",
+          "Auvergne-Rhone-Alpes"
         ],
-        "exclude": [
-          "Vienne",
-          "Bourgoin-Jallieu",
-          "Villefontaine",
-          "Saint-Étienne",
-          "Miribel",
-          "Montluel",
-          "Trévoux",
-          "Bourg-en-Bresse"
+        "subregions": [
+          "Rhône",
+          "Rhone",
+          "Métropole de Lyon",
+          "Lyon Metropolis",
+          "Metropolitan Lyon"
         ]
       },
       "population": 2300000
@@ -29304,7 +29302,8 @@
       "confidence": "medium",
       "match": {
         "regions": [
-          "Nouvelle-Aquitaine"
+          "Nouvelle-Aquitaine",
+          "New Aquitaine"
         ],
         "subregions": [
           "Gironde"
@@ -29690,6 +29689,5341 @@
           "Chambéry",
           "Lyon",
           "Valence"
+        ]
+      }
+    },
+    {
+      "id": "FR-AIN",
+      "country": "FR",
+      "region": "앵(부르캉브레스)",
+      "regionEn": "AIN",
+      "population": 670000,
+      "lat": 46.2052,
+      "lng": 5.2255,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.28,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 85.47,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 11.67,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 26.37,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 49.57,
+          "baseFare": 2.28
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 49.57,
+          "baseFare": 2.28
+        }
+      ],
+      "note": "앵 주 전체(부르캉브레스 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-30). 기본 2.28유로, 낮 km당 1.17유로, 밤(19~7시)·일요일·공휴일 km당 1.75유로, 대기 시간당 30.84유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.34유로(밤·일요일 3.50유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-30",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Auvergne-Rhône-Alpes",
+          "Auvergne-Rhone-Alpes"
+        ],
+        "subregions": [
+          "Ain"
+        ]
+      }
+    },
+    {
+      "id": "FR-AISNE",
+      "country": "FR",
+      "region": "엔(랑)",
+      "regionEn": "AISNE",
+      "population": 525000,
+      "lat": 49.5641,
+      "lng": 3.6199,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.22,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 80.65,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 14.81,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 19.6,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 20.97,
+          "baseFare": 2.22
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 20.97,
+          "baseFare": 2.22
+        }
+      ],
+      "note": "엔 주 전체(랑 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-28). 기본 2.22유로, 낮 km당 1.24유로, 밤(19~7시)·일요일·공휴일 km당 1.50유로, 대기 시간당 24.30유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.48유로(밤·일요일 3.00유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-28",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Hauts-de-France"
+        ],
+        "subregions": [
+          "Aisne"
+        ]
+      }
+    },
+    {
+      "id": "FR-ALPES-DE-HAUTE-PROVENCE",
+      "country": "FR",
+      "region": "알프드오트프로방스(디뉴레뱅)",
+      "regionEn": "ALPES-DE-HAUTE-PROVENCE",
+      "population": 166000,
+      "lat": 44.0925,
+      "lng": 6.2356,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.49,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 84.03,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 13.36,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 22.64,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 50.42,
+          "baseFare": 2.49
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 50.42,
+          "baseFare": 2.49
+        }
+      ],
+      "note": "알프드오트프로방스 주 전체(디뉴레뱅 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-26). 기본 2.49유로, 낮 km당 1.19유로, 밤(19~7시)·일요일·공휴일 km당 1.79유로, 대기 시간당 26.94유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.38유로(밤·일요일 3.58유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-26",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Provence-Alpes-Côte d'Azur",
+          "Provence-Alpes-Cote d'Azur"
+        ],
+        "subregions": [
+          "Alpes-de-Haute-Provence"
+        ]
+      }
+    },
+    {
+      "id": "FR-HAUTES-ALPES",
+      "country": "FR",
+      "region": "오트잘프(가프)",
+      "regionEn": "HAUTES-ALPES",
+      "population": 141000,
+      "lat": 44.5597,
+      "lng": 6.0798,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.73,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 81.97,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 16.95,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 17.41,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 48.36,
+          "baseFare": 2.73
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 48.36,
+          "baseFare": 2.73
+        }
+      ],
+      "note": "오트잘프 주 전체(가프 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-27). 기본 2.73유로, 낮 km당 1.22유로, 밤(19~7시)·일요일·공휴일 km당 1.81유로, 대기 시간당 21.24유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.44유로(밤·일요일 3.63유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-27",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Provence-Alpes-Côte d'Azur",
+          "Provence-Alpes-Cote d'Azur"
+        ],
+        "subregions": [
+          "Hautes-Alpes"
+        ]
+      }
+    },
+    {
+      "id": "FR-ARDECHE",
+      "country": "FR",
+      "region": "아르데슈(프리바)",
+      "regionEn": "ARDECHE",
+      "population": 332000,
+      "lat": 44.7353,
+      "lng": 4.5992,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.15,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 81.97,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 11.57,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 25.5,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-8h)",
+          "startHour": 19,
+          "endHour": 8,
+          "percent": 50,
+          "baseFare": 2.15
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 2.15
+        }
+      ],
+      "note": "아르데슈 주 전체(프리바 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-14). 기본 2.15유로, 낮 km당 1.22유로, 밤(19~8시)·일요일·공휴일 km당 1.83유로, 대기 시간당 31.11유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.44유로(밤·일요일 3.66유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-14",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Auvergne-Rhône-Alpes",
+          "Auvergne-Rhone-Alpes"
+        ],
+        "subregions": [
+          "Ardèche",
+          "Ardeche"
+        ]
+      }
+    },
+    {
+      "id": "FR-ARDENNES",
+      "country": "FR",
+      "region": "아르덴(샤를빌메지에르)",
+      "regionEn": "ARDENNES",
+      "population": 268000,
+      "lat": 49.7685,
+      "lng": 4.7246,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.85,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 81.97,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 17.02,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 17.34,
+      "minFare": 7.3,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 50,
+          "baseFare": 2.85
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 2.85
+        }
+      ],
+      "note": "아르덴 주 전체(샤를빌메지에르 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-19). 기본 2.85유로, 낮 km당 1.22유로, 밤(19~7시)·일요일·공휴일 km당 1.83유로, 대기 시간당 21.15유로, 최저 7.30유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.44유로(밤·일요일 3.66유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-19",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Grand Est"
+        ],
+        "subregions": [
+          "Ardennes"
+        ]
+      }
+    },
+    {
+      "id": "FR-ARIEGE",
+      "country": "FR",
+      "region": "아리에주(푸아)",
+      "regionEn": "ARIEGE",
+      "population": 155000,
+      "lat": 42.9653,
+      "lng": 1.6057,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.42,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 83.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 13.68,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 21.93,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 50,
+          "baseFare": 2.42
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 2.42
+        }
+      ],
+      "note": "아리에주 주 전체(푸아 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-20). 기본 2.42유로, 낮 km당 1.20유로, 밤(19~7시)·일요일·공휴일 km당 1.80유로, 대기 시간당 26.31유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.40유로(밤·일요일 3.60유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-20",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Occitanie",
+          "Occitania"
+        ],
+        "subregions": [
+          "Ariège",
+          "Ariege"
+        ]
+      }
+    },
+    {
+      "id": "FR-AUBE",
+      "country": "FR",
+      "region": "오브(트루아)",
+      "regionEn": "AUBE",
+      "population": 311000,
+      "lat": 48.3007,
+      "lng": 4.0852,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.95,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 86.21,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 14.49,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 21.42,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 50,
+          "baseFare": 2.95
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 2.95
+        }
+      ],
+      "note": "오브 주 전체(트루아 포함)의 택시 최고 요금입니다(도지사 고시, 2026-02-10). 기본 2.95유로, 낮 km당 1.16유로, 밤(19~7시)·일요일·공휴일 km당 1.74유로, 대기 시간당 24.85유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.32유로(밤·일요일 3.47유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-02-10",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Grand Est"
+        ],
+        "subregions": [
+          "Aube"
+        ]
+      }
+    },
+    {
+      "id": "FR-AUDE",
+      "country": "FR",
+      "region": "오드(카르카손)",
+      "regionEn": "AUDE",
+      "population": 378000,
+      "lat": 43.213,
+      "lng": 2.3491,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.04,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 88.5,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 13.22,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 24.1,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-8h)",
+          "startHour": 19,
+          "endHour": 8,
+          "percent": 50.44,
+          "baseFare": 3.04
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 50.44,
+          "baseFare": 3.04
+        }
+      ],
+      "note": "오드 주 전체(카르카손 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-23). 기본 3.04유로, 낮 km당 1.13유로, 밤(19~8시)·일요일·공휴일 km당 1.70유로, 대기 시간당 27.24유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.26유로(밤·일요일 3.39유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-23",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Occitanie",
+          "Occitania"
+        ],
+        "subregions": [
+          "Aude"
+        ]
+      }
+    },
+    {
+      "id": "FR-AVEYRON",
+      "country": "FR",
+      "region": "아베롱(로데즈)",
+      "regionEn": "AVEYRON",
+      "population": 280000,
+      "lat": 44.3525,
+      "lng": 2.5734,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.14,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 83.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12.37,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 24.25,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 50,
+          "baseFare": 2.14
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 2.14
+        }
+      ],
+      "note": "아베롱 주 전체(로데즈 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-23). 기본 2.14유로, 낮 km당 1.20유로, 밤(19~7시)·일요일·공휴일 km당 1.80유로, 대기 시간당 29.10유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.40유로(밤·일요일 3.60유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-23",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Occitanie",
+          "Occitania"
+        ],
+        "subregions": [
+          "Aveyron"
+        ]
+      }
+    },
+    {
+      "id": "FR-CALVADOS",
+      "country": "FR",
+      "region": "칼바도스(캉)",
+      "regionEn": "CALVADOS",
+      "population": 700000,
+      "lat": 49.1859,
+      "lng": -0.3591,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 98.04,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12.31,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 28.67,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 50,
+          "baseFare": 3.4
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 3.4
+        }
+      ],
+      "note": "칼바도스 주 전체(캉 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-16). 기본 3.40유로, 낮 km당 1.02유로, 밤(19~7시)·일요일·공휴일 km당 1.53유로, 대기 시간당 29.24유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.04유로(밤·일요일 3.06유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-16",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Normandy",
+          "Normandie"
+        ],
+        "subregions": [
+          "Calvados"
+        ]
+      }
+    },
+    {
+      "id": "FR-CANTAL",
+      "country": "FR",
+      "region": "캉탈(오리야크)",
+      "regionEn": "CANTAL",
+      "population": 144000,
+      "lat": 44.926,
+      "lng": 2.4404,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.45,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 84.75,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 13.56,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 22.5,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-8h)",
+          "startHour": 19,
+          "endHour": 8,
+          "percent": 26.27,
+          "baseFare": 2.45
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 26.27,
+          "baseFare": 2.45
+        }
+      ],
+      "note": "캉탈 주 전체(오리야크 포함)의 택시 최고 요금입니다(도지사 고시, 2026-02-06). 기본 2.45유로, 낮 km당 1.18유로, 밤(19~8시)·일요일·공휴일 km당 1.49유로, 대기 시간당 26.54유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.36유로(밤·일요일 2.97유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-02-06",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Auvergne-Rhône-Alpes",
+          "Auvergne-Rhone-Alpes"
+        ],
+        "subregions": [
+          "Cantal"
+        ]
+      }
+    },
+    {
+      "id": "FR-CHARENTE",
+      "country": "FR",
+      "region": "샤랑트(앙굴렘)",
+      "regionEn": "CHARENTE",
+      "population": 352000,
+      "lat": 45.6484,
+      "lng": 0.1562,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.25,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 86.96,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 16.04,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 19.52,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 40.87,
+          "baseFare": 3.25
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 40.87,
+          "baseFare": 3.25
+        }
+      ],
+      "note": "샤랑트 주 전체(앙굴렘 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-26). 기본 3.25유로, 낮 km당 1.15유로, 밤(19~7시)·일요일·공휴일 km당 1.62유로, 대기 시간당 22.44유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.30유로(밤·일요일 3.24유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-26",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Nouvelle-Aquitaine",
+          "New Aquitaine"
+        ],
+        "subregions": [
+          "Charente"
+        ],
+        "exclude": [
+          "Charente-Maritime"
+        ]
+      }
+    },
+    {
+      "id": "FR-CHARENTE-MARITIME",
+      "country": "FR",
+      "region": "샤랑트마리팀(라로셸)",
+      "regionEn": "CHARENTE-MARITIME",
+      "population": 665000,
+      "lat": 46.1603,
+      "lng": -1.1511,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 87.72,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12.79,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 24.69,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 41.23,
+          "baseFare": 2.7
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 41.23,
+          "baseFare": 2.7
+        }
+      ],
+      "note": "샤랑트마리팀 주 전체(라로셸 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-12). 기본 2.70유로, 낮 km당 1.14유로, 밤(19~7시)·일요일·공휴일 km당 1.61유로, 대기 시간당 28.14유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.28유로(밤·일요일 3.22유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-12",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Nouvelle-Aquitaine",
+          "New Aquitaine"
+        ],
+        "subregions": [
+          "Charente-Maritime"
+        ],
+        "exclude": [
+          "Charente"
+        ]
+      }
+    },
+    {
+      "id": "FR-CHER",
+      "country": "FR",
+      "region": "셰르(부르주)",
+      "regionEn": "CHER",
+      "population": 299000,
+      "lat": 47.0833,
+      "lng": 2.4,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.13,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 76.92,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 15.63,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 17.72,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 50,
+          "baseFare": 2.13
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 2.13
+        }
+      ],
+      "note": "셰르 주 전체(부르주 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-27). 기본 2.13유로, 낮 km당 1.30유로, 밤(19~7시)·일요일·공휴일 km당 1.95유로, 대기 시간당 23.04유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.60유로(밤·일요일 3.90유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-27",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Centre-Val de Loire",
+          "Centre"
+        ],
+        "subregions": [
+          "Cher"
+        ],
+        "exclude": [
+          "Loir-et-Cher",
+          "Loire-et-Cher"
+        ]
+      }
+    },
+    {
+      "id": "FR-CORREZE",
+      "country": "FR",
+      "region": "코레즈(튈)",
+      "regionEn": "CORREZE",
+      "population": 239000,
+      "lat": 45.2676,
+      "lng": 1.7706,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 83.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12.63,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 23.75,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-8h)",
+          "startHour": 19,
+          "endHour": 8,
+          "percent": 48.33,
+          "baseFare": 2.7
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 48.33,
+          "baseFare": 2.7
+        }
+      ],
+      "note": "코레즈 주 전체(튈 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-15). 기본 2.70유로, 낮 km당 1.20유로, 밤(19~8시)·일요일·공휴일 km당 1.78유로, 대기 시간당 28.50유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.40유로(밤·일요일 3.56유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-15",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Nouvelle-Aquitaine",
+          "New Aquitaine"
+        ],
+        "subregions": [
+          "Corrèze",
+          "Correze"
+        ]
+      }
+    },
+    {
+      "id": "FR-COTE-D-OR",
+      "country": "FR",
+      "region": "코트도르(디종)",
+      "regionEn": "COTE-D OR",
+      "population": 537000,
+      "lat": 47.322,
+      "lng": 5.0415,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 87.72,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12.61,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 25.04,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 50,
+          "baseFare": 2.9
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 2.9
+        }
+      ],
+      "note": "코트도르 주 전체(디종 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-12). 기본 2.90유로, 낮 km당 1.14유로, 밤(19~7시)·일요일·공휴일 km당 1.71유로, 대기 시간당 28.54유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.28유로(밤·일요일 3.42유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-12",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Bourgogne-Franche-Comté",
+          "Bourgogne-Franche-Comte",
+          "Burgundy-Franche-Comté"
+        ],
+        "subregions": [
+          "Côte-d'Or",
+          "Cote-d'Or"
+        ]
+      }
+    },
+    {
+      "id": "FR-COTES-D-ARMOR",
+      "country": "FR",
+      "region": "코트다르모르(생브리외)",
+      "regionEn": "COTES-D ARMOR",
+      "population": 606000,
+      "lat": 48.5136,
+      "lng": -2.7603,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.32,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 84.75,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12.57,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 24.27,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 50,
+          "baseFare": 2.32
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 2.32
+        }
+      ],
+      "note": "코트다르모르 주 전체(생브리외 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-15). 기본 2.32유로, 낮 km당 1.18유로, 밤(19~7시)·일요일·공휴일 km당 1.77유로, 대기 시간당 28.64유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.36유로(밤·일요일 3.54유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-15",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Brittany",
+          "Bretagne"
+        ],
+        "subregions": [
+          "Côtes-d'Armor",
+          "Cotes-d'Armor"
+        ]
+      }
+    },
+    {
+      "id": "FR-CREUSE",
+      "country": "FR",
+      "region": "크뢰즈(게레)",
+      "regionEn": "CREUSE",
+      "population": 115000,
+      "lat": 46.1707,
+      "lng": 1.8715,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.92,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 81.97,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 11.96,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 24.67,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-8h)",
+          "startHour": 19,
+          "endHour": 8,
+          "percent": 50,
+          "baseFare": 1.92
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 1.92
+        }
+      ],
+      "note": "크뢰즈 주 전체(게레 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-27). 기본 1.92유로, 낮 km당 1.22유로, 밤(19~8시)·일요일·공휴일 km당 1.83유로, 대기 시간당 30.10유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.44유로(밤·일요일 3.66유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-27",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Nouvelle-Aquitaine",
+          "New Aquitaine"
+        ],
+        "subregions": [
+          "Creuse"
+        ]
+      }
+    },
+    {
+      "id": "FR-DORDOGNE",
+      "country": "FR",
+      "region": "도르도뉴(페리괴)",
+      "regionEn": "DORDOGNE",
+      "population": 416000,
+      "lat": 45.184,
+      "lng": 0.7212,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.06,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 86.96,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 15.96,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 19.62,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 49.57,
+          "baseFare": 3.06
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 49.57,
+          "baseFare": 3.06
+        }
+      ],
+      "note": "도르도뉴 주 전체(페리괴 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-26). 기본 3.06유로, 낮 km당 1.15유로, 밤(19~7시)·일요일·공휴일 km당 1.72유로, 대기 시간당 22.55유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.30유로(밤·일요일 3.44유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-26",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Nouvelle-Aquitaine",
+          "New Aquitaine"
+        ],
+        "subregions": [
+          "Dordogne"
+        ]
+      }
+    },
+    {
+      "id": "FR-DOUBS",
+      "country": "FR",
+      "region": "두(브장송)",
+      "regionEn": "DOUBS",
+      "population": 550000,
+      "lat": 47.2488,
+      "lng": 6.0182,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 88.5,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 13.47,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 23.65,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 30.97,
+          "baseFare": 2.5
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 30.97,
+          "baseFare": 2.5
+        }
+      ],
+      "note": "두 주 전체(브장송 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-28). 기본 2.50유로, 낮 km당 1.13유로, 밤(19~7시)·일요일·공휴일 km당 1.48유로, 대기 시간당 26.73유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.26유로(밤·일요일 2.96유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-28",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Bourgogne-Franche-Comté",
+          "Bourgogne-Franche-Comte",
+          "Burgundy-Franche-Comté"
+        ],
+        "subregions": [
+          "Doubs"
+        ]
+      }
+    },
+    {
+      "id": "FR-DROME",
+      "country": "FR",
+      "region": "드롬(발랑스)",
+      "regionEn": "DROME",
+      "population": 522000,
+      "lat": 44.9334,
+      "lng": 4.8924,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.35,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 83.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12.3,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 24.39,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-8h)",
+          "startHour": 19,
+          "endHour": 8,
+          "percent": 50,
+          "baseFare": 2.35
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 2.35
+        }
+      ],
+      "note": "드롬 주 전체(발랑스 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-14). 기본 2.35유로, 낮 km당 1.20유로, 밤(19~8시)·일요일·공휴일 km당 1.80유로, 대기 시간당 29.26유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.40유로(밤·일요일 3.60유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-14",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Auvergne-Rhône-Alpes",
+          "Auvergne-Rhone-Alpes"
+        ],
+        "subregions": [
+          "Drôme",
+          "Drome"
+        ]
+      }
+    },
+    {
+      "id": "FR-EURE",
+      "country": "FR",
+      "region": "외르(에브뢰)",
+      "regionEn": "EURE",
+      "population": 600000,
+      "lat": 49.0241,
+      "lng": 1.1508,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.12,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 79.37,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 13.48,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 21.2,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 27.38,
+          "baseFare": 2.12
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 27.38,
+          "baseFare": 2.12
+        }
+      ],
+      "note": "외르 주 전체(에브뢰 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-26). 기본 2.12유로, 낮 km당 1.26유로, 밤(19~7시)·일요일·공휴일 km당 1.60유로, 대기 시간당 26.70유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.52유로(밤·일요일 3.21유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-26",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Normandy",
+          "Normandie"
+        ],
+        "subregions": [
+          "Eure"
+        ]
+      }
+    },
+    {
+      "id": "FR-EURE-ET-LOIR",
+      "country": "FR",
+      "region": "외르에루아르(샤르트르)",
+      "regionEn": "EURE-ET-LOIR",
+      "population": 431000,
+      "lat": 48.4469,
+      "lng": 1.4892,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.24,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 80.65,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 13.51,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 21.49,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 50,
+          "baseFare": 2.24
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 2.24
+        }
+      ],
+      "note": "외르에루아르 주 전체(샤르트르 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-23). 기본 2.24유로, 낮 km당 1.24유로, 밤(19~7시)·일요일·공휴일 km당 1.86유로, 대기 시간당 26.64유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.48유로(밤·일요일 3.72유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-23",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Centre-Val de Loire",
+          "Centre"
+        ],
+        "subregions": [
+          "Eure-et-Loir"
+        ]
+      }
+    },
+    {
+      "id": "FR-FINISTERE",
+      "country": "FR",
+      "region": "피니스테르(브레스트)",
+      "regionEn": "FINISTERE",
+      "population": 925000,
+      "lat": 48.3903,
+      "lng": -4.486,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 94.34,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 11.73,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 28.95,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 49.06,
+          "baseFare": 2.9
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 49.06,
+          "baseFare": 2.9
+        }
+      ],
+      "note": "피니스테르 주 전체(브레스트 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-15). 기본 2.90유로, 낮 km당 1.06유로, 밤(19~7시)·일요일·공휴일 km당 1.58유로, 대기 시간당 30.70유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.12유로(밤·일요일 3.17유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-15",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Brittany",
+          "Bretagne"
+        ],
+        "subregions": [
+          "Finistère",
+          "Finistere"
+        ]
+      }
+    },
+    {
+      "id": "FR-CORSE-DU-SUD",
+      "country": "FR",
+      "region": "코르스뒤쉬드(아작시오)",
+      "regionEn": "CORSE-DU-SUD",
+      "population": 164000,
+      "lat": 41.9268,
+      "lng": 8.7369,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.17,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 77.52,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 8.55,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 32.64,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 49.61,
+          "baseFare": 2.17
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 49.61,
+          "baseFare": 2.17
+        }
+      ],
+      "note": "코르스뒤쉬드 주 전체(아작시오 포함)의 택시 최고 요금입니다(도지사 고시, 2026-02-05). 기본 2.17유로, 낮 km당 1.29유로, 밤(19~7시)·일요일·공휴일 km당 1.93유로, 대기 시간당 42.10유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.58유로(밤·일요일 3.87유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-02-05",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Corsica",
+          "Corse"
+        ],
+        "subregions": [
+          "Corse-du-Sud",
+          "South Corsica",
+          "Southern Corsica"
+        ]
+      }
+    },
+    {
+      "id": "FR-HAUTE-CORSE",
+      "country": "FR",
+      "region": "오트코르스(바스티아)",
+      "regionEn": "HAUTE-CORSE",
+      "population": 187000,
+      "lat": 42.7028,
+      "lng": 9.45,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 76.92,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 9.81,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 28.23,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 40,
+          "baseFare": 3
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 40,
+          "baseFare": 3
+        }
+      ],
+      "note": "오트코르스 주 전체(바스티아 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-28). 기본 3.00유로, 낮 km당 1.30유로, 밤(19~7시)·일요일·공휴일 km당 1.82유로, 대기 시간당 36.70유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.60유로(밤·일요일 3.64유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-28",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Corsica",
+          "Corse"
+        ],
+        "subregions": [
+          "Haute-Corse",
+          "Upper Corsica"
+        ]
+      }
+    },
+    {
+      "id": "FR-GARD",
+      "country": "FR",
+      "region": "가르(님)",
+      "regionEn": "GARD",
+      "population": 762000,
+      "lat": 43.8366,
+      "lng": 4.36,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 90.09,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 27.03,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 41.44,
+          "baseFare": 2.9
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 41.44,
+          "baseFare": 2.9
+        }
+      ],
+      "note": "가르 주 전체(님 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-26). 기본 2.90유로, 낮 km당 1.11유로, 밤(19~7시)·일요일·공휴일 km당 1.57유로, 대기 시간당 30.00유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.22유로(밤·일요일 3.14유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-26",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Occitanie",
+          "Occitania"
+        ],
+        "subregions": [
+          "Gard"
+        ]
+      }
+    },
+    {
+      "id": "FR-HAUTE-GARONNE",
+      "country": "FR",
+      "region": "오트가론(툴루즈)",
+      "regionEn": "HAUTE-GARONNE",
+      "population": 1450000,
+      "lat": 43.6045,
+      "lng": 1.444,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 86.96,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 10.23,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 30.6,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-8h)",
+          "startHour": 19,
+          "endHour": 8,
+          "percent": 37.39,
+          "baseFare": 2.5
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 37.39,
+          "baseFare": 2.5
+        }
+      ],
+      "note": "오트가론 주 전체(툴루즈 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-27). 기본 2.50유로, 낮 km당 1.15유로, 밤(19~8시)·일요일·공휴일 km당 1.58유로, 대기 시간당 35.20유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.30유로(밤·일요일 3.16유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-27",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Occitanie",
+          "Occitania"
+        ],
+        "subregions": [
+          "Haute-Garonne",
+          "Upper Garonne"
+        ]
+      }
+    },
+    {
+      "id": "FR-GERS",
+      "country": "FR",
+      "region": "제르(오슈)",
+      "regionEn": "GERS",
+      "population": 192000,
+      "lat": 43.6465,
+      "lng": 0.5855,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.44,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 80.65,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 14.81,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 19.6,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 8.87,
+          "baseFare": 2.44
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 8.87,
+          "baseFare": 2.44
+        }
+      ],
+      "note": "제르 주 전체(오슈 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-15). 기본 2.44유로, 낮 km당 1.24유로, 밤(19~7시)·일요일·공휴일 km당 1.35유로, 대기 시간당 24.31유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.48유로(밤·일요일 2.70유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-15",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Occitanie",
+          "Occitania"
+        ],
+        "subregions": [
+          "Gers"
+        ]
+      }
+    },
+    {
+      "id": "FR-INDRE",
+      "country": "FR",
+      "region": "앵드르(샤토루)",
+      "regionEn": "INDRE",
+      "population": 216000,
+      "lat": 46.8103,
+      "lng": 1.6904,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.15,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 77.52,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 14.91,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 18.72,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 50.39,
+          "baseFare": 2.15
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 50.39,
+          "baseFare": 2.15
+        }
+      ],
+      "note": "앵드르 주 전체(샤토루 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-21). 기본 2.15유로, 낮 km당 1.29유로, 밤(19~7시)·일요일·공휴일 km당 1.94유로, 대기 시간당 24.14유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.58유로(밤·일요일 3.88유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-21",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Centre-Val de Loire",
+          "Centre"
+        ],
+        "subregions": [
+          "Indre"
+        ],
+        "exclude": [
+          "Indre-et-Loire"
+        ]
+      }
+    },
+    {
+      "id": "FR-INDRE-ET-LOIRE",
+      "country": "FR",
+      "region": "앵드르에루아르(투르)",
+      "regionEn": "INDRE-ET-LOIRE",
+      "population": 616000,
+      "lat": 47.3948,
+      "lng": 0.704,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 82.64,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 13.22,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 22.5,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 50.41,
+          "baseFare": 2.4
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 50.41,
+          "baseFare": 2.4
+        }
+      ],
+      "note": "앵드르에루아르 주 전체(투르 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-26). 기본 2.40유로, 낮 km당 1.21유로, 밤(19~7시)·일요일·공휴일 km당 1.82유로, 대기 시간당 27.24유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.42유로(밤·일요일 3.63유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-26",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Centre-Val de Loire",
+          "Centre"
+        ],
+        "subregions": [
+          "Indre-et-Loire"
+        ],
+        "exclude": [
+          "Indre"
+        ]
+      }
+    },
+    {
+      "id": "FR-LANDES",
+      "country": "FR",
+      "region": "랑드(몽드마르상)",
+      "regionEn": "LANDES",
+      "population": 424000,
+      "lat": 43.894,
+      "lng": -0.4997,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.55,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 85.47,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12.66,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 24.3,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 44.44,
+          "baseFare": 2.55
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 44.44,
+          "baseFare": 2.55
+        }
+      ],
+      "note": "랑드 주 전체(몽드마르상 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-28). 기본 2.55유로, 낮 km당 1.17유로, 밤(19~7시)·일요일·공휴일 km당 1.69유로, 대기 시간당 28.44유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.34유로(밤·일요일 3.38유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-28",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Nouvelle-Aquitaine",
+          "New Aquitaine"
+        ],
+        "subregions": [
+          "Landes"
+        ]
+      }
+    },
+    {
+      "id": "FR-LOIR-ET-CHER",
+      "country": "FR",
+      "region": "루아르에셰르(블루아)",
+      "regionEn": "LOIR-ET-CHER",
+      "population": 328000,
+      "lat": 47.5943,
+      "lng": 1.3291,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.35,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 86.96,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 10.9,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 28.72,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 50.43,
+          "baseFare": 2.35
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 50.43,
+          "baseFare": 2.35
+        }
+      ],
+      "note": "루아르에셰르 주 전체(블루아 포함)의 택시 최고 요금입니다(도지사 고시, 2026-02-03). 기본 2.35유로, 낮 km당 1.15유로, 밤(19~7시)·일요일·공휴일 km당 1.73유로, 대기 시간당 33.04유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.30유로(밤·일요일 3.45유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-02-03",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Centre-Val de Loire",
+          "Centre"
+        ],
+        "subregions": [
+          "Loir-et-Cher",
+          "Loire-et-Cher"
+        ],
+        "exclude": [
+          "Cher",
+          "Loiret"
+        ]
+      }
+    },
+    {
+      "id": "FR-LOIRE",
+      "country": "FR",
+      "region": "루아르(생테티엔)",
+      "regionEn": "LOIRE",
+      "population": 772000,
+      "lat": 45.4347,
+      "lng": 4.3903,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.2,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 90.91,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12.7,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 25.77,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 50,
+          "baseFare": 3.2
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 3.2
+        }
+      ],
+      "note": "루아르 주 전체(생테티엔 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-20). 기본 3.20유로, 낮 km당 1.10유로, 밤(19~7시)·일요일·공휴일 km당 1.65유로, 대기 시간당 28.34유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.20유로(밤·일요일 3.30유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-20",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Auvergne-Rhône-Alpes",
+          "Auvergne-Rhone-Alpes"
+        ],
+        "subregions": [
+          "Loire"
+        ],
+        "exclude": [
+          "Haute-Loire"
+        ]
+      }
+    },
+    {
+      "id": "FR-HAUTE-LOIRE",
+      "country": "FR",
+      "region": "오트루아르(르퓌앙블레)",
+      "regionEn": "HAUTE-LOIRE",
+      "population": 227000,
+      "lat": 45.0428,
+      "lng": 3.8829,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.2,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 77.52,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 16.26,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 17.16,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 49.61,
+          "baseFare": 2.2
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 49.61,
+          "baseFare": 2.2
+        }
+      ],
+      "note": "오트루아르 주 전체(르퓌앙블레 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-20). 기본 2.20유로, 낮 km당 1.29유로, 밤(19~7시)·일요일·공휴일 km당 1.93유로, 대기 시간당 22.14유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.58유로(밤·일요일 3.87유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-20",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Auvergne-Rhône-Alpes",
+          "Auvergne-Rhone-Alpes"
+        ],
+        "subregions": [
+          "Haute-Loire"
+        ],
+        "exclude": [
+          "Loire"
+        ]
+      }
+    },
+    {
+      "id": "FR-LOIRET",
+      "country": "FR",
+      "region": "루아레(오를레앙)",
+      "regionEn": "LOIRET",
+      "population": 685000,
+      "lat": 47.9029,
+      "lng": 1.9039,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 97.09,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 11.31,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 30.9,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 50.49,
+          "baseFare": 3
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 50.49,
+          "baseFare": 3
+        }
+      ],
+      "note": "루아레 주 전체(오를레앙 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-19). 기본 3.00유로, 낮 km당 1.03유로, 밤(19~7시)·일요일·공휴일 km당 1.55유로, 대기 시간당 31.84유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.06유로(밤·일요일 3.10유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-19",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Centre-Val de Loire",
+          "Centre"
+        ],
+        "subregions": [
+          "Loiret"
+        ],
+        "exclude": [
+          "Loir-et-Cher",
+          "Loire-et-Cher"
+        ]
+      }
+    },
+    {
+      "id": "FR-LOT",
+      "country": "FR",
+      "region": "로트(카오르)",
+      "regionEn": "LOT",
+      "population": 175000,
+      "lat": 44.4475,
+      "lng": 1.4414,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.29,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 85.47,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 18.52,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 16.61,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 20h-8h)",
+          "startHour": 20,
+          "endHour": 8,
+          "percent": 50.43,
+          "baseFare": 3.29
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 50.43,
+          "baseFare": 3.29
+        }
+      ],
+      "note": "로트 주 전체(카오르 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-26). 기본 3.29유로, 낮 km당 1.17유로, 밤(20~8시)·일요일·공휴일 km당 1.76유로, 대기 시간당 19.44유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.34유로(밤·일요일 3.52유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-26",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Occitanie",
+          "Occitania"
+        ],
+        "subregions": [
+          "Lot"
+        ]
+      }
+    },
+    {
+      "id": "FR-LOT-ET-GARONNE",
+      "country": "FR",
+      "region": "로트에가론(아쟁)",
+      "regionEn": "LOT-ET-GARONNE",
+      "population": 331000,
+      "lat": 44.2033,
+      "lng": 0.6163,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 86.96,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 11.88,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 26.35,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 49.57,
+          "baseFare": 2.5
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 49.57,
+          "baseFare": 2.5
+        }
+      ],
+      "note": "로트에가론 주 전체(아쟁 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-22). 기본 2.50유로, 낮 km당 1.15유로, 밤(19~7시)·일요일·공휴일 km당 1.72유로, 대기 시간당 30.30유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.30유로(밤·일요일 3.45유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-22",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Nouvelle-Aquitaine",
+          "New Aquitaine"
+        ],
+        "subregions": [
+          "Lot-et-Garonne"
+        ]
+      }
+    },
+    {
+      "id": "FR-LOZERE",
+      "country": "FR",
+      "region": "로제르(망드)",
+      "regionEn": "LOZERE",
+      "population": 77000,
+      "lat": 44.518,
+      "lng": 3.501,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.2,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 79.37,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 15.89,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 17.98,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 50,
+          "baseFare": 2.2
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 2.2
+        }
+      ],
+      "note": "로제르 주 전체(망드 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-30). 기본 2.20유로, 낮 km당 1.26유로, 밤(19~7시)·일요일·공휴일 km당 1.89유로, 대기 시간당 22.65유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.52유로(밤·일요일 3.78유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-30",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Occitanie",
+          "Occitania"
+        ],
+        "subregions": [
+          "Lozère",
+          "Lozere"
+        ]
+      }
+    },
+    {
+      "id": "FR-MAINE-ET-LOIRE",
+      "country": "FR",
+      "region": "멘에루아르(앙제)",
+      "regionEn": "MAINE-ET-LOIRE",
+      "population": 822000,
+      "lat": 47.4736,
+      "lng": -0.5542,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.2,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 90.09,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12.41,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 26.13,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 50.45,
+          "baseFare": 3.2
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 50.45,
+          "baseFare": 3.2
+        }
+      ],
+      "note": "멘에루아르 주 전체(앙제 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-27). 기본 3.20유로, 낮 km당 1.11유로, 밤(19~7시)·일요일·공휴일 km당 1.67유로, 대기 시간당 29.00유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.22유로(밤·일요일 3.33유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-27",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Pays de la Loire"
+        ],
+        "subregions": [
+          "Maine-et-Loire"
+        ]
+      }
+    },
+    {
+      "id": "FR-MANCHE",
+      "country": "FR",
+      "region": "망슈(생로)",
+      "regionEn": "MANCHE",
+      "population": 495000,
+      "lat": 49.1157,
+      "lng": -1.0906,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.05,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 83.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12.12,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 24.75,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 50,
+          "baseFare": 2.05
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 2.05
+        }
+      ],
+      "note": "망슈 주 전체(생로 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-23). 기본 2.05유로, 낮 km당 1.20유로, 밤(19~7시)·일요일·공휴일 km당 1.80유로, 대기 시간당 29.70유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.40유로(밤·일요일 3.60유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-23",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Normandy",
+          "Normandie"
+        ],
+        "subregions": [
+          "Manche"
+        ]
+      }
+    },
+    {
+      "id": "FR-MARNE",
+      "country": "FR",
+      "region": "마른(랭스)",
+      "regionEn": "MARNE",
+      "population": 566000,
+      "lat": 49.2583,
+      "lng": 4.0317,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 86.21,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 13.31,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 23.32,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 43.1,
+          "baseFare": 3
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 43.1,
+          "baseFare": 3
+        }
+      ],
+      "note": "마른 주 전체(랭스 포함)의 택시 최고 요금입니다(도지사 고시, 2026-02-09). 기본 3.00유로, 낮 km당 1.16유로, 밤(19~7시)·일요일·공휴일 km당 1.66유로, 대기 시간당 27.04유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.32유로(밤·일요일 3.33유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-02-09",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Grand Est"
+        ],
+        "subregions": [
+          "Marne"
+        ],
+        "exclude": [
+          "Haute-Marne"
+        ]
+      }
+    },
+    {
+      "id": "FR-HAUTE-MARNE",
+      "country": "FR",
+      "region": "오트마른(쇼몽)",
+      "regionEn": "HAUTE-MARNE",
+      "population": 170000,
+      "lat": 48.1112,
+      "lng": 5.1392,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.07,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 76.92,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12.95,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 21.38,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 50,
+          "baseFare": 2.07
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 2.07
+        }
+      ],
+      "note": "오트마른 주 전체(쇼몽 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-28). 기본 2.07유로, 낮 km당 1.30유로, 밤(19~7시)·일요일·공휴일 km당 1.95유로, 대기 시간당 27.80유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.60유로(밤·일요일 3.90유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-28",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Grand Est"
+        ],
+        "subregions": [
+          "Haute-Marne"
+        ],
+        "exclude": [
+          "Marne"
+        ]
+      }
+    },
+    {
+      "id": "FR-MAYENNE",
+      "country": "FR",
+      "region": "마옌(라발)",
+      "regionEn": "MAYENNE",
+      "population": 306000,
+      "lat": 48.0706,
+      "lng": -0.7734,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.05,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 90.91,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 11.44,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 28.61,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 50,
+          "baseFare": 3.05
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 3.05
+        }
+      ],
+      "note": "마옌 주 전체(라발 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-27). 기본 3.05유로, 낮 km당 1.10유로, 밤(19~7시)·일요일·공휴일 km당 1.65유로, 대기 시간당 31.46유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.20유로(밤·일요일 3.30유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-27",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Pays de la Loire"
+        ],
+        "subregions": [
+          "Mayenne"
+        ]
+      }
+    },
+    {
+      "id": "FR-MEURTHE-ET-MOSELLE",
+      "country": "FR",
+      "region": "뫼르트에모젤(낭시)",
+      "regionEn": "MEURTHE-ET-MOSELLE",
+      "population": 733000,
+      "lat": 48.6844,
+      "lng": 6.185,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.18,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 88.5,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 13.64,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 23.36,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 27.43,
+          "baseFare": 3.18
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 27.43,
+          "baseFare": 3.18
+        }
+      ],
+      "note": "뫼르트에모젤 주 전체(낭시 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-22). 기본 3.18유로, 낮 km당 1.13유로, 밤(19~7시)·일요일·공휴일 km당 1.44유로, 대기 시간당 26.40유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.26유로(밤·일요일 2.88유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-22",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Grand Est"
+        ],
+        "subregions": [
+          "Meurthe-et-Moselle"
+        ],
+        "exclude": [
+          "Moselle"
+        ]
+      }
+    },
+    {
+      "id": "FR-MEUSE",
+      "country": "FR",
+      "region": "뫼즈(바르르뒤크)",
+      "regionEn": "MEUSE",
+      "population": 181000,
+      "lat": 48.773,
+      "lng": 5.16,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 85.47,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 17.22,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 17.87,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 50.43,
+          "baseFare": 3
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 50.43,
+          "baseFare": 3
+        }
+      ],
+      "note": "뫼즈 주 전체(바르르뒤크 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-13). 기본 3.00유로, 낮 km당 1.17유로, 밤(19~7시)·일요일·공휴일 km당 1.76유로, 대기 시간당 20.90유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.34유로(밤·일요일 3.51유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-13",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Grand Est"
+        ],
+        "subregions": [
+          "Meuse"
+        ]
+      }
+    },
+    {
+      "id": "FR-MORBIHAN",
+      "country": "FR",
+      "region": "모르비앙(반)",
+      "regionEn": "MORBIHAN",
+      "population": 777000,
+      "lat": 47.6559,
+      "lng": -2.7603,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.08,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 96.15,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12.07,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 28.68,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 50,
+          "baseFare": 3.08
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 3.08
+        }
+      ],
+      "note": "모르비앙 주 전체(반 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-09). 기본 3.08유로, 낮 km당 1.04유로, 밤(19~7시)·일요일·공휴일 km당 1.56유로, 대기 시간당 29.82유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.08유로(밤·일요일 3.12유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-09",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Brittany",
+          "Bretagne"
+        ],
+        "subregions": [
+          "Morbihan"
+        ]
+      }
+    },
+    {
+      "id": "FR-MOSELLE",
+      "country": "FR",
+      "region": "모젤(메스)",
+      "regionEn": "MOSELLE",
+      "population": 1050000,
+      "lat": 49.1193,
+      "lng": 6.1727,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 85.47,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 17.8,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 17.29,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 31.62,
+          "baseFare": 3.3
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 31.62,
+          "baseFare": 3.3
+        }
+      ],
+      "note": "모젤 주 전체(메스 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-26). 기본 3.30유로, 낮 km당 1.17유로, 밤(19~7시)·일요일·공휴일 km당 1.54유로, 대기 시간당 20.22유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.34유로(밤·일요일 3.08유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-26",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Grand Est"
+        ],
+        "subregions": [
+          "Moselle"
+        ],
+        "exclude": [
+          "Meurthe-et-Moselle"
+        ]
+      }
+    },
+    {
+      "id": "FR-NIEVRE",
+      "country": "FR",
+      "region": "니에브르(느베르)",
+      "regionEn": "NIEVRE",
+      "population": 202000,
+      "lat": 46.9896,
+      "lng": 3.159,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.1,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 76.92,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 14.79,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 18.72,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 50,
+          "baseFare": 2.1
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 2.1
+        }
+      ],
+      "note": "니에브르 주 전체(느베르 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-22). 기본 2.10유로, 낮 km당 1.30유로, 밤(19~7시)·일요일·공휴일 km당 1.95유로, 대기 시간당 24.34유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.60유로(밤·일요일 3.91유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-22",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Bourgogne-Franche-Comté",
+          "Bourgogne-Franche-Comte",
+          "Burgundy-Franche-Comté"
+        ],
+        "subregions": [
+          "Nièvre",
+          "Nievre"
+        ]
+      }
+    },
+    {
+      "id": "FR-OISE",
+      "country": "FR",
+      "region": "우아즈(보베)",
+      "regionEn": "OISE",
+      "population": 830000,
+      "lat": 49.4333,
+      "lng": 2.0833,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.25,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 81.3,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12.44,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 23.53,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 26.02,
+          "baseFare": 2.25
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 26.02,
+          "baseFare": 2.25
+        }
+      ],
+      "note": "우아즈 주 전체(보베 포함)의 택시 최고 요금입니다(도지사 고시, 2026-02-03). 기본 2.25유로, 낮 km당 1.23유로, 밤(19~7시)·일요일·공휴일 km당 1.55유로, 대기 시간당 28.94유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.46유로(밤·일요일 3.10유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-02-03",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Hauts-de-France"
+        ],
+        "subregions": [
+          "Oise"
+        ]
+      }
+    },
+    {
+      "id": "FR-ORNE",
+      "country": "FR",
+      "region": "오른(알랑송)",
+      "regionEn": "ORNE",
+      "population": 277000,
+      "lat": 48.4306,
+      "lng": 0.091,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 82.64,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12.2,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 24.39,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 49.59,
+          "baseFare": 2
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 49.59,
+          "baseFare": 2
+        }
+      ],
+      "note": "오른 주 전체(알랑송 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-13). 기본 2.00유로, 낮 km당 1.21유로, 밤(19~7시)·일요일·공휴일 km당 1.81유로, 대기 시간당 29.52유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.42유로(밤·일요일 3.62유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-13",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Normandy",
+          "Normandie"
+        ],
+        "subregions": [
+          "Orne"
+        ]
+      }
+    },
+    {
+      "id": "FR-PAS-DE-CALAIS",
+      "country": "FR",
+      "region": "파드칼레(아라스)",
+      "regionEn": "PAS-DE-CALAIS",
+      "population": 1460000,
+      "lat": 50.291,
+      "lng": 2.7775,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.8,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 81.97,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 13.74,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 21.48,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 27.87,
+          "baseFare": 2.8
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 27.87,
+          "baseFare": 2.8
+        }
+      ],
+      "note": "파드칼레 주 전체(아라스 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-30). 기본 2.80유로, 낮 km당 1.22유로, 밤(19~7시)·일요일·공휴일 km당 1.56유로, 대기 시간당 26.20유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.44유로(밤·일요일 3.12유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-30",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Hauts-de-France"
+        ],
+        "subregions": [
+          "Pas-de-Calais"
+        ]
+      }
+    },
+    {
+      "id": "FR-PUY-DE-DOME",
+      "country": "FR",
+      "region": "퓌드돔(클레르몽페랑)",
+      "regionEn": "PUY-DE-DOME",
+      "population": 665000,
+      "lat": 45.7772,
+      "lng": 3.087,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 89.29,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 10.85,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 29.63,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 50,
+          "baseFare": 2.7
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 2.7
+        }
+      ],
+      "note": "퓌드돔 주 전체(클레르몽페랑 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-28). 기본 2.70유로, 낮 km당 1.12유로, 밤(19~7시)·일요일·공휴일 km당 1.68유로, 대기 시간당 33.18유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.24유로(밤·일요일 3.36유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-28",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Auvergne-Rhône-Alpes",
+          "Auvergne-Rhone-Alpes"
+        ],
+        "subregions": [
+          "Puy-de-Dôme",
+          "Puy-de-Dome"
+        ]
+      }
+    },
+    {
+      "id": "FR-PYRENEES-ATLANTIQUES",
+      "country": "FR",
+      "region": "피레네자틀랑티크(포)",
+      "regionEn": "PYRENEES-ATLANTIQUES",
+      "population": 692000,
+      "lat": 43.2951,
+      "lng": -0.3708,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 85.47,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 13.14,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 23.42,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 28.21,
+          "baseFare": 2.7
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 28.21,
+          "baseFare": 2.7
+        }
+      ],
+      "note": "피레네자틀랑티크 주 전체(포 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-21). 기본 2.70유로, 낮 km당 1.17유로, 밤(19~7시)·일요일·공휴일 km당 1.50유로, 대기 시간당 27.39유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.34유로(밤·일요일 3.00유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-21",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Nouvelle-Aquitaine",
+          "New Aquitaine"
+        ],
+        "subregions": [
+          "Pyrénées-Atlantiques",
+          "Pyrenees-Atlantiques"
+        ]
+      }
+    },
+    {
+      "id": "FR-HAUTES-PYRENEES",
+      "country": "FR",
+      "region": "오트피레네(타르브)",
+      "regionEn": "HAUTES-PYRENEES",
+      "population": 230000,
+      "lat": 43.2329,
+      "lng": 0.0781,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.63,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 96.15,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 14.61,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 23.69,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 50.96,
+          "baseFare": 3.63
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 50.96,
+          "baseFare": 3.63
+        }
+      ],
+      "note": "오트피레네 주 전체(타르브 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-28). 기본 3.63유로, 낮 km당 1.04유로, 밤(19~7시)·일요일·공휴일 km당 1.57유로, 대기 시간당 24.64유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.08유로(밤·일요일 3.12유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-28",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Occitanie",
+          "Occitania"
+        ],
+        "subregions": [
+          "Hautes-Pyrénées",
+          "Hautes-Pyrenees"
+        ]
+      }
+    },
+    {
+      "id": "FR-PYRENEES-ORIENTALES",
+      "country": "FR",
+      "region": "피레네조리앙탈(페르피냥)",
+      "regionEn": "PYRENEES-ORIENTALES",
+      "population": 487000,
+      "lat": 42.6887,
+      "lng": 2.8948,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.99,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 81.97,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 15.38,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 19.19,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 50,
+          "baseFare": 2.99
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 2.99
+        }
+      ],
+      "note": "피레네조리앙탈 주 전체(페르피냥 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-26). 기본 2.99유로, 낮 km당 1.22유로, 밤(19~7시)·일요일·공휴일 km당 1.83유로, 대기 시간당 23.40유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.44유로(밤·일요일 3.66유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-26",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Occitanie",
+          "Occitania"
+        ],
+        "subregions": [
+          "Pyrénées-Orientales",
+          "Pyrenees-Orientales"
+        ]
+      }
+    },
+    {
+      "id": "FR-HAUT-RHIN",
+      "country": "FR",
+      "region": "오랭(콜마르)",
+      "regionEn": "HAUT-RHIN",
+      "population": 770000,
+      "lat": 48.0778,
+      "lng": 7.358,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.8,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 90.91,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 10.86,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 30.14,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 40,
+          "baseFare": 2.8
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 40,
+          "baseFare": 2.8
+        }
+      ],
+      "note": "오랭 주 전체(콜마르 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-23). 기본 2.80유로, 낮 km당 1.10유로, 밤(19~7시)·일요일·공휴일 km당 1.54유로, 대기 시간당 33.14유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.20유로(밤·일요일 3.08유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-23",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Grand Est"
+        ],
+        "subregions": [
+          "Haut-Rhin"
+        ]
+      }
+    },
+    {
+      "id": "FR-HAUTE-SAONE",
+      "country": "FR",
+      "region": "오트손(브줄)",
+      "regionEn": "HAUTE-SAONE",
+      "population": 234000,
+      "lat": 47.6198,
+      "lng": 6.1543,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 88.5,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12.5,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 25.49,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 30.97,
+          "baseFare": 2.5
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 30.97,
+          "baseFare": 2.5
+        }
+      ],
+      "note": "오트손 주 전체(브줄 포함)의 택시 최고 요금입니다(도지사 고시, 2026-02-02). 기본 2.50유로, 낮 km당 1.13유로, 밤(19~7시)·일요일·공휴일 km당 1.48유로, 대기 시간당 28.80유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.26유로(밤·일요일 2.96유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-02-02",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Bourgogne-Franche-Comté",
+          "Bourgogne-Franche-Comte",
+          "Burgundy-Franche-Comté"
+        ],
+        "subregions": [
+          "Haute-Saône",
+          "Haute-Saone"
+        ]
+      }
+    },
+    {
+      "id": "FR-SAONE-ET-LOIRE",
+      "country": "FR",
+      "region": "손에루아르(마콩)",
+      "regionEn": "SAONE-ET-LOIRE",
+      "population": 550000,
+      "lat": 46.3069,
+      "lng": 4.8287,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 88.5,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 17.14,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 18.59,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 50.44,
+          "baseFare": 3
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 50.44,
+          "baseFare": 3
+        }
+      ],
+      "note": "손에루아르 주 전체(마콩 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-30). 기본 3.00유로, 낮 km당 1.13유로, 밤(19~7시)·일요일·공휴일 km당 1.70유로, 대기 시간당 21.00유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.26유로(밤·일요일 3.39유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-30",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Bourgogne-Franche-Comté",
+          "Bourgogne-Franche-Comte",
+          "Burgundy-Franche-Comté"
+        ],
+        "subregions": [
+          "Saône-et-Loire",
+          "Saone-et-Loire"
+        ]
+      }
+    },
+    {
+      "id": "FR-SARTHE",
+      "country": "FR",
+      "region": "사르트(르망)",
+      "regionEn": "SARTHE",
+      "population": 567000,
+      "lat": 48.0061,
+      "lng": 0.1996,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.94,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 90.91,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12.2,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 26.83,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 50,
+          "baseFare": 2.94
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 2.94
+        }
+      ],
+      "note": "사르트 주 전체(르망 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-23). 기본 2.94유로, 낮 km당 1.10유로, 밤(19~7시)·일요일·공휴일 km당 1.65유로, 대기 시간당 29.50유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.20유로(밤·일요일 3.30유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-23",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Pays de la Loire"
+        ],
+        "subregions": [
+          "Sarthe"
+        ]
+      }
+    },
+    {
+      "id": "FR-SAVOIE",
+      "country": "FR",
+      "region": "사부아(샹베리)",
+      "regionEn": "SAVOIE",
+      "population": 443000,
+      "lat": 45.5646,
+      "lng": 5.9178,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 85.47,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 11.08,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 27.77,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 47.86,
+          "baseFare": 3.3
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 47.86,
+          "baseFare": 3.3
+        }
+      ],
+      "note": "사부아 주 전체(샹베리 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-19). 기본 3.30유로, 낮 km당 1.17유로, 밤(19~7시)·일요일·공휴일 km당 1.73유로, 대기 시간당 32.50유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.34유로(밤·일요일 3.45유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-19",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Auvergne-Rhône-Alpes",
+          "Auvergne-Rhone-Alpes"
+        ],
+        "subregions": [
+          "Savoie"
+        ],
+        "exclude": [
+          "Haute-Savoie"
+        ]
+      }
+    },
+    {
+      "id": "FR-HAUTE-SAVOIE",
+      "country": "FR",
+      "region": "오트사부아(안시)",
+      "regionEn": "HAUTE-SAVOIE",
+      "population": 850000,
+      "lat": 45.8992,
+      "lng": 6.1294,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.55,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 80,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12.63,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 22.8,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-8h)",
+          "startHour": 19,
+          "endHour": 8,
+          "percent": 48.8,
+          "baseFare": 3.55
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 48.8,
+          "baseFare": 3.55
+        }
+      ],
+      "note": "오트사부아 주 전체(안시 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-28). 기본 3.55유로, 낮 km당 1.25유로, 밤(19~8시)·일요일·공휴일 km당 1.86유로, 대기 시간당 28.50유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.50유로(밤·일요일 3.72유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-28",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Auvergne-Rhône-Alpes",
+          "Auvergne-Rhone-Alpes"
+        ],
+        "subregions": [
+          "Haute-Savoie"
+        ],
+        "exclude": [
+          "Savoie"
+        ]
+      }
+    },
+    {
+      "id": "FR-SEINE-MARITIME",
+      "country": "FR",
+      "region": "센마리팀(루앙)",
+      "regionEn": "SEINE-MARITIME",
+      "population": 1260000,
+      "lat": 49.4432,
+      "lng": 1.0999,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.33,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 83.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 14.72,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 20.38,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 27.5,
+          "baseFare": 2.33
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 27.5,
+          "baseFare": 2.33
+        }
+      ],
+      "note": "센마리팀 주 전체(루앙 포함)의 택시 최고 요금입니다(도지사 고시, 2026-02-01). 기본 2.33유로, 낮 km당 1.20유로, 밤(19~7시)·일요일·공휴일 km당 1.53유로, 대기 시간당 24.45유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.40유로(밤·일요일 3.06유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-02-01",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Normandy",
+          "Normandie"
+        ],
+        "subregions": [
+          "Seine-Maritime"
+        ]
+      }
+    },
+    {
+      "id": "FR-SEINE-ET-MARNE",
+      "country": "FR",
+      "region": "센에마른(믈룅)",
+      "regionEn": "SEINE-ET-MARNE",
+      "population": 1450000,
+      "lat": 48.5421,
+      "lng": 2.6554,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.25,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 102.04,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 9.66,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 38.03,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-8h)",
+          "startHour": 19,
+          "endHour": 8,
+          "percent": 35.71,
+          "baseFare": 3.25
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 35.71,
+          "baseFare": 3.25
+        }
+      ],
+      "note": "센에마른 주 전체(믈룅 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-23). 기본 3.25유로, 낮 km당 0.98유로, 밤(19~8시)·일요일·공휴일 km당 1.33유로, 대기 시간당 37.27유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 1.96유로(밤·일요일 2.66유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-23",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Île-de-France",
+          "Ile-de-France"
+        ],
+        "subregions": [
+          "Seine-et-Marne"
+        ]
+      }
+    },
+    {
+      "id": "FR-YVELINES",
+      "country": "FR",
+      "region": "이블린(베르사유)",
+      "regionEn": "YVELINES",
+      "population": 1460000,
+      "lat": 48.8014,
+      "lng": 2.1301,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 8.66,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 41.57,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-8h)",
+          "startHour": 19,
+          "endHour": 8,
+          "percent": 50,
+          "baseFare": 3
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 3
+        }
+      ],
+      "note": "이블린 주 전체(베르사유 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-14). 기본 3.00유로, 낮 km당 1.00유로, 밤(19~8시)·일요일·공휴일 km당 1.50유로, 대기 시간당 41.56유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.00유로(밤·일요일 3.00유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-14",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Île-de-France",
+          "Ile-de-France"
+        ],
+        "subregions": [
+          "Yvelines"
+        ]
+      }
+    },
+    {
+      "id": "FR-DEUX-SEVRES",
+      "country": "FR",
+      "region": "되세브르(니오르)",
+      "regionEn": "DEUX-SEVRES",
+      "population": 375000,
+      "lat": 46.3239,
+      "lng": -0.4646,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 88.5,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 11.8,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 27,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 46.9,
+          "baseFare": 2.7
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 46.9,
+          "baseFare": 2.7
+        }
+      ],
+      "note": "되세브르 주 전체(니오르 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-20). 기본 2.70유로, 낮 km당 1.13유로, 밤(19~7시)·일요일·공휴일 km당 1.66유로, 대기 시간당 30.50유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.26유로(밤·일요일 3.32유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-20",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Nouvelle-Aquitaine",
+          "New Aquitaine"
+        ],
+        "subregions": [
+          "Deux-Sèvres",
+          "Deux-Sevres"
+        ]
+      }
+    },
+    {
+      "id": "FR-SOMME",
+      "country": "FR",
+      "region": "솜(아미앵)",
+      "regionEn": "SOMME",
+      "population": 566000,
+      "lat": 49.8941,
+      "lng": 2.2958,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.59,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 84.75,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12.48,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 24.45,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 29.66,
+          "baseFare": 2.59
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 29.66,
+          "baseFare": 2.59
+        }
+      ],
+      "note": "솜 주 전체(아미앵 포함)의 택시 최고 요금입니다(도지사 고시, 2026-02-24). 기본 2.59유로, 낮 km당 1.18유로, 밤(19~7시)·일요일·공휴일 km당 1.53유로, 대기 시간당 28.84유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.36유로(밤·일요일 3.06유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-02-24",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Hauts-de-France"
+        ],
+        "subregions": [
+          "Somme"
+        ]
+      }
+    },
+    {
+      "id": "FR-TARN",
+      "country": "FR",
+      "region": "타른(알비)",
+      "regionEn": "TARN",
+      "population": 393000,
+      "lat": 43.9298,
+      "lng": 2.148,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.92,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 90.91,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12.4,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 26.39,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 50,
+          "baseFare": 2.92
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 2.92
+        }
+      ],
+      "note": "타른 주 전체(알비 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-30). 기본 2.92유로, 낮 km당 1.10유로, 밤(19~7시)·일요일·공휴일 km당 1.65유로, 대기 시간당 29.04유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.20유로(밤·일요일 3.30유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-30",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Occitanie",
+          "Occitania"
+        ],
+        "subregions": [
+          "Tarn"
+        ],
+        "exclude": [
+          "Tarn-et-Garonne"
+        ]
+      }
+    },
+    {
+      "id": "FR-TARN-ET-GARONNE",
+      "country": "FR",
+      "region": "타른에가론(몽토방)",
+      "regionEn": "TARN-ET-GARONNE",
+      "population": 264000,
+      "lat": 44.0176,
+      "lng": 1.355,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.05,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 95.24,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12.41,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 27.63,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 50.48,
+          "baseFare": 3.05
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 50.48,
+          "baseFare": 3.05
+        }
+      ],
+      "note": "타른에가론 주 전체(몽토방 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-23). 기본 3.05유로, 낮 km당 1.05유로, 밤(19~7시)·일요일·공휴일 km당 1.58유로, 대기 시간당 29.01유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.10유로(밤·일요일 3.16유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-23",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Occitanie",
+          "Occitania"
+        ],
+        "subregions": [
+          "Tarn-et-Garonne"
+        ],
+        "exclude": [
+          "Tarn"
+        ]
+      }
+    },
+    {
+      "id": "FR-VAR",
+      "country": "FR",
+      "region": "바르(툴롱)",
+      "regionEn": "VAR",
+      "population": 1100000,
+      "lat": 43.1242,
+      "lng": 5.928,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.88,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 83.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12.09,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 24.81,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 27.5,
+          "baseFare": 3.88
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 27.5,
+          "baseFare": 3.88
+        }
+      ],
+      "note": "바르 주 전체(툴롱 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-16). 기본 3.88유로, 낮 km당 1.20유로, 밤(19~7시)·일요일·공휴일 km당 1.53유로, 대기 시간당 29.77유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.40유로(밤·일요일 3.06유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-16",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Provence-Alpes-Côte d'Azur",
+          "Provence-Alpes-Cote d'Azur"
+        ],
+        "subregions": [
+          "Var"
+        ]
+      }
+    },
+    {
+      "id": "FR-VAUCLUSE",
+      "country": "FR",
+      "region": "보클뤼즈(아비뇽)",
+      "regionEn": "VAUCLUSE",
+      "population": 562000,
+      "lat": 43.9493,
+      "lng": 4.8055,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.42,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 80,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 13.14,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 21.92,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 40,
+          "baseFare": 2.42
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 40,
+          "baseFare": 2.42
+        }
+      ],
+      "note": "보클뤼즈 주 전체(아비뇽 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-15). 기본 2.42유로, 낮 km당 1.25유로, 밤(19~7시)·일요일·공휴일 km당 1.75유로, 대기 시간당 27.40유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.50유로(밤·일요일 3.50유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-15",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Provence-Alpes-Côte d'Azur",
+          "Provence-Alpes-Cote d'Azur"
+        ],
+        "subregions": [
+          "Vaucluse"
+        ]
+      }
+    },
+    {
+      "id": "FR-VENDEE",
+      "country": "FR",
+      "region": "방데(라로슈쉬르용)",
+      "regionEn": "VENDEE",
+      "population": 703000,
+      "lat": 46.6705,
+      "lng": -1.426,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.96,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 90.91,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12.15,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 26.94,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 50,
+          "baseFare": 2.96
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 2.96
+        }
+      ],
+      "note": "방데 주 전체(라로슈쉬르용 포함)의 택시 최고 요금입니다(도지사 고시, 2026). 기본 2.96유로, 낮 km당 1.10유로, 밤(19~7시)·일요일·공휴일 km당 1.65유로, 대기 시간당 29.64유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.20유로(밤·일요일 3.30유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Pays de la Loire"
+        ],
+        "subregions": [
+          "Vendée",
+          "Vendee"
+        ]
+      }
+    },
+    {
+      "id": "FR-VIENNE",
+      "country": "FR",
+      "region": "비엔(푸아티에)",
+      "regionEn": "VIENNE",
+      "population": 440000,
+      "lat": 46.5802,
+      "lng": 0.3404,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 88.5,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 13.48,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 23.64,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 43.36,
+          "baseFare": 2.9
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 43.36,
+          "baseFare": 2.9
+        }
+      ],
+      "note": "비엔 주 전체(푸아티에 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-23). 기본 2.90유로, 낮 km당 1.13유로, 밤(19~7시)·일요일·공휴일 km당 1.62유로, 대기 시간당 26.70유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.26유로(밤·일요일 3.24유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-23",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Nouvelle-Aquitaine",
+          "New Aquitaine"
+        ],
+        "subregions": [
+          "Vienne"
+        ],
+        "exclude": [
+          "Haute-Vienne"
+        ]
+      }
+    },
+    {
+      "id": "FR-HAUTE-VIENNE",
+      "country": "FR",
+      "region": "오트비엔(리모주)",
+      "regionEn": "HAUTE-VIENNE",
+      "population": 371000,
+      "lat": 45.8336,
+      "lng": 1.2611,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.66,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 87.72,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 13.02,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 24.25,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-8h)",
+          "startHour": 19,
+          "endHour": 8,
+          "percent": 50,
+          "baseFare": 2.66
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 2.66
+        }
+      ],
+      "note": "오트비엔 주 전체(리모주 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-28). 기본 2.66유로, 낮 km당 1.14유로, 밤(19~8시)·일요일·공휴일 km당 1.71유로, 대기 시간당 27.64유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.28유로(밤·일요일 3.42유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-28",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Nouvelle-Aquitaine",
+          "New Aquitaine"
+        ],
+        "subregions": [
+          "Haute-Vienne"
+        ],
+        "exclude": [
+          "Vienne"
+        ]
+      }
+    },
+    {
+      "id": "FR-VOSGES",
+      "country": "FR",
+      "region": "보주(에피날)",
+      "regionEn": "VOSGES",
+      "population": 360000,
+      "lat": 48.1724,
+      "lng": 6.4496,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.08,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 87.72,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 14.26,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 22.15,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 50,
+          "baseFare": 3.08
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 3.08
+        }
+      ],
+      "note": "보주 주 전체(에피날 포함)의 택시 최고 요금입니다(도지사 고시, 2026-02-13). 기본 3.08유로, 낮 km당 1.14유로, 밤(19~7시)·일요일·공휴일 km당 1.71유로, 대기 시간당 25.25유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.28유로(밤·일요일 3.42유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-02-13",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Grand Est"
+        ],
+        "subregions": [
+          "Vosges"
+        ]
+      }
+    },
+    {
+      "id": "FR-YONNE",
+      "country": "FR",
+      "region": "욘(오세르)",
+      "regionEn": "YONNE",
+      "population": 333000,
+      "lat": 47.7979,
+      "lng": 3.5714,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 86.96,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 13.2,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 23.72,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 50.43,
+          "baseFare": 2.6
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 50.43,
+          "baseFare": 2.6
+        }
+      ],
+      "note": "욘 주 전체(오세르 포함)의 택시 최고 요금입니다(도지사 고시, 2026-03-03). 기본 2.60유로, 낮 km당 1.15유로, 밤(19~7시)·일요일·공휴일 km당 1.73유로, 대기 시간당 27.28유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.30유로(밤·일요일 3.46유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-03-03",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Bourgogne-Franche-Comté",
+          "Bourgogne-Franche-Comte",
+          "Burgundy-Franche-Comté"
+        ],
+        "subregions": [
+          "Yonne"
+        ]
+      }
+    },
+    {
+      "id": "FR-TERRITOIRE-DE-BELFORT",
+      "country": "FR",
+      "region": "테리투아르드벨포르(벨포르)",
+      "regionEn": "TERRITOIRE DE BELFORT",
+      "population": 139000,
+      "lat": 47.6379,
+      "lng": 6.8629,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 88.5,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12.5,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 25.49,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 30.97,
+          "baseFare": 2.5
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 30.97,
+          "baseFare": 2.5
+        }
+      ],
+      "note": "테리투아르드벨포르 주 전체(벨포르 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-20). 기본 2.50유로, 낮 km당 1.13유로, 밤(19~7시)·일요일·공휴일 km당 1.48유로, 대기 시간당 28.80유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.26유로(밤·일요일 2.96유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-20",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Bourgogne-Franche-Comté",
+          "Bourgogne-Franche-Comte",
+          "Burgundy-Franche-Comté"
+        ],
+        "subregions": [
+          "Territoire de Belfort"
+        ]
+      }
+    },
+    {
+      "id": "FR-ESSONNE",
+      "country": "FR",
+      "region": "에손(에브리쿠르쿠론)",
+      "regionEn": "ESSONNE",
+      "population": 1320000,
+      "lat": 48.6243,
+      "lng": 2.4297,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 99.01,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 8.7,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 40.97,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-8h)",
+          "startHour": 19,
+          "endHour": 8,
+          "percent": 49.5,
+          "baseFare": 2.7
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 49.5,
+          "baseFare": 2.7
+        }
+      ],
+      "note": "에손 주 전체(에브리쿠르쿠론 포함)의 택시 최고 요금입니다(도지사 고시, 2026-01-30). 기본 2.70유로, 낮 km당 1.01유로, 밤(19~8시)·일요일·공휴일 km당 1.51유로, 대기 시간당 41.40유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.02유로(밤·일요일 3.03유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-30",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Île-de-France",
+          "Ile-de-France"
+        ],
+        "subregions": [
+          "Essonne"
+        ]
+      }
+    },
+    {
+      "id": "FR-HAUTS-DE-SEINE",
+      "country": "FR",
+      "region": "오드센(생클루)",
+      "regionEn": "HAUTS-DE-SEINE",
+      "population": 320000,
+      "lat": 48.8465,
+      "lng": 2.2188,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.15,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 108.7,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 8.55,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 45.77,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 18.48,
+          "baseFare": 3.15
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 18.48,
+          "baseFare": 3.15
+        }
+      ],
+      "note": "오드센(생클루 등 파리 택시 구역이 아닌 시·읍 9곳)의 택시 최고 요금입니다(도지사 고시, 2026-01-29). 기본 3.15유로, 낮 km당 0.92유로, 밤(19~7시)·일요일·공휴일 km당 1.09유로, 대기 시간당 42.10유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 1.84유로(밤·일요일 2.18유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-01-29",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Île-de-France",
+          "Ile-de-France"
+        ],
+        "cities": [
+          "Chaville",
+          "Garches",
+          "Marnes-la-Coquette",
+          "Meudon",
+          "Rueil-Malmaison",
+          "Saint-Cloud",
+          "Sèvres",
+          "Vaucresson",
+          "Ville-d'Avray"
+        ]
+      }
+    },
+    {
+      "id": "FR-VAL-DE-MARNE",
+      "country": "FR",
+      "region": "발드마른 남동부(빌뇌브생조르주)",
+      "regionEn": "VAL-DE-MARNE",
+      "population": 330000,
+      "lat": 48.7326,
+      "lng": 2.4497,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.87,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 102.04,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 8.67,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 42.37,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-7h)",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 29.59,
+          "baseFare": 2.87
+        }
+      ],
+      "note": "발드마른 남동부(빌뇌브생조르주 등 파리 택시 구역이 아닌 시·읍 18곳)의 택시 최고 요금입니다(도지사 고시, 2026-02-16). 기본 2.87유로, 낮 km당 0.98유로, 밤(19~7시)·일요일·공휴일 km당 1.27유로, 대기 시간당 41.50유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 1.96유로(밤·일요일 2.54유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-02-16",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Île-de-France",
+          "Ile-de-France"
+        ],
+        "cities": [
+          "Ablon-sur-Seine",
+          "Boissy-Saint-Léger",
+          "Chennevières-sur-Marne",
+          "La Queue-en-Brie",
+          "Le Plessis-Trévise",
+          "Limeil-Brévannes",
+          "Mandres-les-Roses",
+          "Marolles-en-Brie",
+          "Noiseau",
+          "Ormesson-sur-Marne",
+          "Périgny",
+          "Santeny",
+          "Sucy-en-Brie",
+          "Valenton",
+          "Villecresnes",
+          "Villeneuve-le-Roi",
+          "Villeneuve-Saint-Georges",
+          "Villiers-sur-Marne"
+        ]
+      }
+    },
+    {
+      "id": "FR-VAL-D-OISE",
+      "country": "FR",
+      "region": "발두아즈(세르지)",
+      "regionEn": "VAL-D OISE",
+      "population": 1270000,
+      "lat": 49.0364,
+      "lng": 2.0761,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.72,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 97.09,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 10.06,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 34.74,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Tarif B (nuit 19h-8h)",
+          "startHour": 19,
+          "endHour": 8,
+          "percent": 42.72,
+          "baseFare": 3.72
+        },
+        {
+          "name": "Tarif B (dimanche/férié)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 42.72,
+          "baseFare": 3.72
+        }
+      ],
+      "note": "발두아즈 주 전체(세르지 포함)의 택시 최고 요금입니다(도지사 고시, 2026-02-18). 기본 3.72유로, 낮 km당 1.03유로, 밤(19~8시)·일요일·공휴일 km당 1.47유로, 대기 시간당 35.80유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 1.96유로(밤·일요일 2.94유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.centraledetaxi.com/donnees-ouvertes",
+      "effective": "2026-02-18",
+      "verified": "2026-12-16f",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      },
+      "match": {
+        "regions": [
+          "Île-de-France",
+          "Ile-de-France"
+        ],
+        "subregions": [
+          "Val-d'Oise"
         ]
       }
     },
