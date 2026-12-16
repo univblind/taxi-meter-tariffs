@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 23,
+  "version": 24,
   "updated": "2026-12-16",
   "countries": [
     {
@@ -28543,6 +28543,691 @@
       }
     },
     {
+      "id": "CN-HARBIN",
+      "country": "CN",
+      "region": "하얼빈",
+      "regionEn": "HARBIN",
+      "population": 10009854,
+      "lat": 45.75,
+      "lng": 126.65,
+      "radiusKm": 20,
+      "currency": "CNY",
+      "symbol": "¥",
+      "decimals": 1,
+      "baseFare": 9,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": 12000,
+          "unitM": 52.63,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 35.09,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 15.79,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 12,
+      "surcharges": [
+        {
+          "name": "Night 22:30-06:00 (+20% per-km beyond base; empty-return +50% on top, additive)",
+          "startHour": 22.5,
+          "endHour": 6,
+          "percent": 16.67
+        }
+      ],
+      "note": "하얼빈 택시 요금입니다(2025-01-01 기준). 기본 9위안(3000m 포함), 12km까지 km당 1.9위안, 그 뒤 km당 2.85위안, 대기 시간당 22.8위안입니다. 22.5~6시 12km까지 km당 2.28위안, 그 뒤 km당 3.23위안. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.hlj.gov.cn/hlj/c107858/202412/c00_31796670.shtml",
+      "effective": "2025-01-01",
+      "verified": "2026-12-16h",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Heilongjiang",
+          "黑龙江省",
+          "Hei Long Jiang Sheng"
+        ],
+        "cities": [
+          "Harbin",
+          "哈尔滨市",
+          "Ha Er Bin Shi"
+        ]
+      }
+    },
+    {
+      "id": "CN-HEFEI",
+      "country": "CN",
+      "region": "허페이",
+      "regionEn": "HEFEI",
+      "population": 9465881,
+      "lat": 31.8639,
+      "lng": 117.2808,
+      "radiusKm": 20,
+      "currency": "CNY",
+      "symbol": "¥",
+      "decimals": 1,
+      "baseFare": 10,
+      "baseDistanceM": 2500,
+      "distanceTiers": [
+        {
+          "uptoM": 12000,
+          "unitM": 50,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Night 23:00-05:00 (+20% base and per-km)",
+          "startHour": 23,
+          "endHour": 5,
+          "percent": 20,
+          "baseFare": 12
+        }
+      ],
+      "note": "허페이 택시 요금입니다(2021-09-16 기준). 기본 10위안(2500m 포함), 12km까지 km당 2위안, 그 뒤 km당 3위안입니다. 23~5시 기본 12위안, 12km까지 km당 2.4위안, 그 뒤 km당 3.6위안. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://hf.bendibao.com/traffic/2021914/74575.shtm",
+      "effective": "2021-09-16",
+      "verified": "2026-12-16h",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Anhui",
+          "安徽省",
+          "An Hui Sheng"
+        ],
+        "cities": [
+          "Hefei",
+          "合肥市",
+          "He Fei Shi"
+        ]
+      }
+    },
+    {
+      "id": "CN-JINAN",
+      "country": "CN",
+      "region": "지난",
+      "regionEn": "JINAN",
+      "population": 8352574,
+      "lat": 36.6683,
+      "lng": 116.9972,
+      "radiusKm": 20,
+      "currency": "CNY",
+      "symbol": "¥",
+      "decimals": 1,
+      "baseFare": 9,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": 6000,
+          "unitM": 66.67,
+          "fare": 0.1
+        },
+        {
+          "uptoM": 20000,
+          "unitM": 44.44,
+          "fare": 0.1
+        },
+        {
+          "uptoM": 35000,
+          "unitM": 33.33,
+          "fare": 0.1
+        },
+        {
+          "uptoM": 100000,
+          "unitM": 26.67,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 24.24,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 20,
+      "surcharges": [
+        {
+          "name": "Night +15% of per-km (Q1/Q4 21:00-06:00, Q2/Q3 22:00-05:00; band uses overlap 22-05)",
+          "startHour": 22,
+          "endHour": 5,
+          "percent": 14.95
+        }
+      ],
+      "note": "지난 택시 요금입니다(2026-05-19 기준). 기본 9위안(3000m 포함), 6km까지 km당 1.5위안, 20km까지 km당 2.25위안, 35km까지 km당 3위안, 100km까지 km당 3.75위안, 그 뒤 km당 4.13위안, 대기 시간당 30위안입니다. 22~5시 6km까지 km당 1.73위안, 20km까지 km당 2.59위안, 35km까지 km당 3.45위안, 100km까지 km당 4.31위안, 그 뒤 km당 4.74위안. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://jndpc.jinan.gov.cn/col/col30263/art/2026/art_ebe08b8540a34c86a020caec4d412f46.html",
+      "effective": "2026-05-19",
+      "verified": "2026-12-16h",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Shandong",
+          "山东省",
+          "Shan Dong Sheng"
+        ],
+        "cities": [
+          "Jinan",
+          "济南市",
+          "Ji Nan Shi"
+        ],
+        "exclude": [
+          "I-nan"
+        ]
+      }
+    },
+    {
+      "id": "CN-FOSHAN",
+      "country": "CN",
+      "region": "포산",
+      "regionEn": "FOSHAN",
+      "population": 9042509,
+      "lat": 23.0268,
+      "lng": 113.1315,
+      "radiusKm": 20,
+      "currency": "CNY",
+      "symbol": "¥",
+      "decimals": 1,
+      "baseFare": 10,
+      "baseDistanceM": 2500,
+      "distanceTiers": [
+        {
+          "uptoM": 12000,
+          "unitM": 35.71,
+          "fare": 0.1
+        },
+        {
+          "uptoM": 25000,
+          "unitM": 29.76,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 23.81,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 10,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 12.86,
+      "surcharges": [
+        {
+          "name": "Night 23:00-05:00 (+15% of base and per-km)",
+          "startHour": 23,
+          "endHour": 5,
+          "percent": 15
+        }
+      ],
+      "note": "포산 택시 요금입니다(2019-11-01 기준). 기본 10위안(2500m 포함), 12km까지 km당 2.8위안, 25km까지 km당 3.36위안, 그 뒤 km당 4.2위안, 대기 시간당 36위안입니다. 23~5시 15% 추가. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "http://fsdr.foshan.gov.cn/fsfgj/fhj/zwgk/zcwj/gfxwj/content/post_6174476.html",
+      "effective": "2019-11-01",
+      "verified": "2026-12-16h",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Guangdong",
+          "广东省",
+          "Guang Dong Sheng",
+          "Guangdong Province"
+        ],
+        "cities": [
+          "Foshan",
+          "佛山市",
+          "Fo Shan Shi"
+        ]
+      }
+    },
+    {
+      "id": "CN-XIAMEN",
+      "country": "CN",
+      "region": "샤먼",
+      "regionEn": "XIAMEN",
+      "population": 4617251,
+      "lat": 24.4798,
+      "lng": 118.0819,
+      "radiusKm": 20,
+      "currency": "CNY",
+      "symbol": "¥",
+      "decimals": 1,
+      "baseFare": 10,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": 8000,
+          "unitM": 50,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 15,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 12,
+      "surcharges": [
+        {
+          "name": "Night 23:00-05:00 (+20% base and per-km)",
+          "startHour": 23,
+          "endHour": 5,
+          "percent": 20
+        }
+      ],
+      "note": "샤먼 택시 요금입니다(2026-02-01 기준). 기본 10위안(3000m 포함), 8km까지 km당 2위안, 그 뒤 km당 3위안, 대기 시간당 24위안입니다. 23~5시 20% 추가. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://dpc.xm.gov.cn/xxgk/xxgkml/jggl/202602/t20260206_2980632.htm",
+      "effective": "2026-02-01",
+      "verified": "2026-12-16h",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Fujian",
+          "福建省",
+          "Fu Jian Sheng"
+        ],
+        "cities": [
+          "Xiamen",
+          "厦门市",
+          "Xia Men Shi"
+        ]
+      }
+    },
+    {
+      "id": "CN-FUZHOU",
+      "country": "CN",
+      "region": "푸저우",
+      "regionEn": "FUZHOU",
+      "population": 4094491,
+      "lat": 26.0614,
+      "lng": 119.3061,
+      "radiusKm": 20,
+      "currency": "CNY",
+      "symbol": "¥",
+      "decimals": 1,
+      "baseFare": 10,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": 8000,
+          "unitM": 50,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 7.5,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 24,
+      "surcharges": [
+        {
+          "name": "Night 23:00-05:00 (+0.4 per km)",
+          "startHour": 23,
+          "endHour": 5,
+          "percent": 16.67
+        }
+      ],
+      "note": "푸저우 택시 요금(참고용)입니다(2017-09-15 기준). 기본 10위안(3000m 포함), 8km까지 km당 2위안, 그 뒤 km당 3위안, 대기 시간당 48위안입니다. 23~5시 8km까지 km당 2.4위안, 그 뒤 km당 3.4위안. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://news.fznews.com.cn/shehui/20170721/59713713d54ff.shtml",
+      "effective": "2017-09-15",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Fujian",
+          "福建省",
+          "Fu Jian Sheng"
+        ],
+        "cities": [
+          "Fuzhou",
+          "福州市",
+          "Fu Zhou Shi"
+        ]
+      }
+    },
+    {
+      "id": "CN-NANCHANG",
+      "country": "CN",
+      "region": "난창",
+      "regionEn": "NANCHANG",
+      "population": 2357839,
+      "lat": 28.684,
+      "lng": 115.8531,
+      "radiusKm": 20,
+      "currency": "CNY",
+      "symbol": "¥",
+      "decimals": 1,
+      "baseFare": 8,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": 8000,
+          "unitM": 47.62,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 31.75,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 14.29,
+      "surcharges": [],
+      "note": "난창 택시 요금입니다(2023-01-01 기준). 기본 8위안(2000m 포함), 8km까지 km당 2.1위안, 그 뒤 km당 3.15위안, 대기 시간당 30위안입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://wenz.jxnews.com.cn/ms/viewpage/202510/view_489874.html",
+      "effective": "2023-01-01",
+      "verified": "2026-12-16h",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Jiangxi",
+          "江西省",
+          "Jiang Xi Sheng"
+        ],
+        "cities": [
+          "Nanchang",
+          "南昌市",
+          "Nan Chang Shi"
+        ]
+      }
+    },
+    {
+      "id": "CN-CHANGCHUN",
+      "country": "CN",
+      "region": "창춘",
+      "regionEn": "CHANGCHUN",
+      "population": 5691024,
+      "lat": 43.88,
+      "lng": 125.3228,
+      "radiusKm": 20,
+      "currency": "CNY",
+      "symbol": "¥",
+      "decimals": 1,
+      "baseFare": 8,
+      "baseDistanceM": 2500,
+      "distanceTiers": [
+        {
+          "uptoM": 15000,
+          "unitM": 45.45,
+          "fare": 0.1
+        },
+        {
+          "uptoM": 30000,
+          "unitM": 30.3,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 25.97,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 15,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 10.91,
+      "surcharges": [
+        {
+          "name": "Night 22:00-04:00 (base 9)",
+          "startHour": 22,
+          "endHour": 4,
+          "baseFare": 9
+        }
+      ],
+      "note": "창춘 택시 요금(참고용)입니다(2020-01-01 기준). 기본 8위안(2500m 포함), 15km까지 km당 2.2위안, 30km까지 km당 3.3위안, 그 뒤 km당 3.85위안, 대기 시간당 24위안입니다. 22~4시 기본 9위안. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "http://www.changchun.gov.cn/zw_33994/xxgk/zdjcygk_43168/201912/t20191213_2055863.html",
+      "effective": "2020-01-01",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Jilin",
+          "吉林省",
+          "Ji Lin Sheng"
+        ],
+        "cities": [
+          "Changchun",
+          "长春市",
+          "Chang Chun Shi"
+        ]
+      }
+    },
+    {
+      "id": "CN-WENZHOU",
+      "country": "CN",
+      "region": "원저우",
+      "regionEn": "WENZHOU",
+      "population": 2650000,
+      "lat": 27.9994,
+      "lng": 120.6668,
+      "radiusKm": 20,
+      "currency": "CNY",
+      "symbol": "¥",
+      "decimals": 1,
+      "baseFare": 11,
+      "baseDistanceM": 3500,
+      "distanceTiers": [
+        {
+          "uptoM": 8000,
+          "unitM": 40,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 26.67,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 12,
+      "surcharges": [
+        {
+          "name": "Night 00:00-05:00 (+20% driving fee)",
+          "startHour": 0,
+          "endHour": 5,
+          "percent": 20
+        }
+      ],
+      "note": "원저우 택시 요금입니다(2022-11-14 기준). 기본 11위안(3500m 포함), 8km까지 km당 2.5위안, 그 뒤 km당 3.75위안, 대기 시간당 30위안입니다. 0~5시 20% 추가. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://wzfgw.wenzhou.gov.cn/art/2022/11/14/art_1229691595_58916862.html",
+      "effective": "2022-11-14",
+      "verified": "2026-12-16h",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Zhejiang",
+          "浙江省",
+          "Zhe Jiang Sheng"
+        ],
+        "cities": [
+          "Wenzhou",
+          "温州市",
+          "Wen Zhou Shi"
+        ]
+      }
+    },
+    {
+      "id": "CN-GUIYANG",
+      "country": "CN",
+      "region": "구이양",
+      "regionEn": "GUIYANG",
+      "population": 4506134,
+      "lat": 26.5833,
+      "lng": 106.7167,
+      "radiusKm": 20,
+      "currency": "CNY",
+      "symbol": "¥",
+      "decimals": 1,
+      "baseFare": 10,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": 10000,
+          "unitM": 55.56,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 37.04,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 13.33,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 15,
+      "surcharges": [
+        {
+          "name": "Night 22:00-06:30 (shown to 06:00)",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 20,
+          "baseFare": 12
+        }
+      ],
+      "note": "구이양 택시 요금입니다(2018-05-01 기준). 기본 10위안(3000m 포함), 10km까지 km당 1.8위안, 그 뒤 km당 2.7위안, 대기 시간당 27위안입니다. 22~6시 기본 12위안, 10km까지 km당 2.16위안, 그 뒤 km당 3.24위안. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.guiyang.gov.cn/zmhdzsk/sfzggw_5793270/202201/t20220117_72328102.html",
+      "effective": "2018-05-01",
+      "verified": "2026-12-16h",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Guizhou",
+          "贵州省",
+          "Gui Zhou Sheng"
+        ],
+        "cities": [
+          "Guiyang",
+          "贵阳市",
+          "Gui Yang Shi"
+        ]
+      }
+    },
+    {
+      "id": "CN-NINGBO",
+      "country": "CN",
+      "region": "닝보",
+      "regionEn": "NINGBO",
+      "population": 3731203,
+      "lat": 29.8782,
+      "lng": 121.5494,
+      "radiusKm": 20,
+      "currency": "CNY",
+      "symbol": "¥",
+      "decimals": 1,
+      "baseFare": 11,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": 10000,
+          "unitM": 41.67,
+          "fare": 0.1
+        },
+        {
+          "uptoM": 20000,
+          "unitM": 29.76,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 29.76,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 10,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 15,
+      "surcharges": [
+        {
+          "name": "Night 22:00-05:00 (+0.6 per km beyond base)",
+          "startHour": 22,
+          "endHour": 5,
+          "percent": 21.43
+        }
+      ],
+      "note": "닝보 택시 요금(참고용)입니다(2016-03-01 기준). 기본 11위안(3000m 포함), 10km까지 km당 2.4위안, 20km까지 km당 3.36위안, 그 뒤 km당 3.36위안, 대기 시간당 36위안입니다. 22~5시 10km까지 km당 3위안, 20km까지 km당 3.96위안, 그 뒤 km당 3.96위안. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://fgw.ningbo.gov.cn/art/2016/2/29/art_1229020363_280923.html",
+      "effective": "2016-03-01",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Zhejiang",
+          "浙江省",
+          "Zhe Jiang Sheng"
+        ],
+        "cities": [
+          "Ningbo",
+          "宁波市",
+          "Ning Bo Shi"
+        ]
+      }
+    },
+    {
+      "id": "CN-HAIKOU",
+      "country": "CN",
+      "region": "하이커우",
+      "regionEn": "HAIKOU",
+      "population": 3001600,
+      "lat": 20.0342,
+      "lng": 110.3465,
+      "radiusKm": 20,
+      "currency": "CNY",
+      "symbol": "¥",
+      "decimals": 1,
+      "baseFare": 10,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": 15000,
+          "unitM": 47.62,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 31.75,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 14.29,
+      "surcharges": [
+        {
+          "name": "Night 00:00-05:00 (+1 yuan base)",
+          "startHour": 0,
+          "endHour": 5,
+          "baseFare": 11
+        }
+      ],
+      "note": "하이커우 택시 요금(참고용)입니다(2016-04-20 기준). 기본 10위안(3000m 포함), 15km까지 km당 2.1위안, 그 뒤 km당 3.15위안, 대기 시간당 30위안입니다. 0~5시 기본 11위안. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.hainan.gov.cn/hainan/wjjg/201604/d10ae222e2354fd2bda93fc35f8853a3.shtml",
+      "effective": "2016-04-20",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Hainan",
+          "海南省",
+          "Hai Nan Sheng"
+        ],
+        "cities": [
+          "Haikou",
+          "海口市",
+          "Hai Kou Shi"
+        ]
+      }
+    },
+    {
       "id": "HK-HONGKONG",
       "country": "HK",
       "region": "홍콩 (시내)",
@@ -32174,6 +32859,1124 @@
           "Northern Ireland"
         ],
         "wholeRegion": true
+      }
+    },
+    {
+      "id": "GB-CAMBRIDGE",
+      "country": "GB",
+      "region": "케임브리지",
+      "regionEn": "CAMBRIDGE",
+      "population": 145674,
+      "lat": 52.2,
+      "lng": 0.1167,
+      "radiusKm": 7,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.9,
+      "baseDistanceM": 90,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 129,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 28,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 20,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 19:00-07:00",
+          "startHour": 19,
+          "endHour": 7,
+          "baseFare": 5.2
+        },
+        {
+          "name": "Tariff 2 Sunday and bank holidays",
+          "startHour": 7,
+          "endHour": 19,
+          "days": [
+            0
+          ],
+          "baseFare": 5.2
+        }
+      ],
+      "note": "케임브리지 택시 요금입니다(2026-04-01 기준). 기본 3.90파운드(90m 포함), km당 1.55파운드, 대기 시간당 25.71파운드입니다. 19~7시 기본 5.20파운드 / 일요일 7~19시 기본 5.20파운드. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://cambridge.gov.uk/media/hyaksl2x/taxi-fares-2026-27.pdf",
+      "effective": "2026-04-01",
+      "verified": "2026-12-16h",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Cambridge"
+        ],
+        "exclude": [
+          "Ridge",
+          "Bridge",
+          "March i Cambridgeshire"
+        ]
+      }
+    },
+    {
+      "id": "GB-WALSALL",
+      "country": "GB",
+      "region": "월솔",
+      "regionEn": "WALSALL",
+      "population": 172141,
+      "lat": 52.5853,
+      "lng": -1.984,
+      "radiusKm": 10,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 306.32,
+      "distanceTiers": [
+        {
+          "uptoM": 1727,
+          "unitM": 118.42,
+          "fare": 0.15
+        },
+        {
+          "uptoM": null,
+          "unitM": 107.26,
+          "fare": 0.15
+        }
+      ],
+      "timeUnitSec": 36,
+      "timeFare": 0.15,
+      "slowSpeedKmh": 20,
+      "surcharges": [],
+      "note": "월솔 택시 요금입니다(2023-12-21 기준). 기본 3파운드(306.32m 포함), 1.7273km까지 km당 1.27파운드, 그 뒤 km당 1.40파운드, 대기 시간당 15파운드입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://go.walsall.gov.uk/sites/default/files/2023-12/Hackney%20Carriage%20Fare%20Card%20-%20December%202023.pdf",
+      "effective": "2023-12-21",
+      "verified": "2026-12-16h",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Walsall",
+          "Aldridge",
+          "Brownhills",
+          "Bloxwich",
+          "Willenhall",
+          "Darlaston"
+        ],
+        "exclude": [
+          "Ridge",
+          "Hill",
+          "Aston"
+        ]
+      }
+    },
+    {
+      "id": "GB-PLYMOUTH",
+      "country": "GB",
+      "region": "플리머스",
+      "regionEn": "PLYMOUTH",
+      "population": 260203,
+      "lat": 50.3715,
+      "lng": -4.143,
+      "radiusKm": 10,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 201.17,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 201.17,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 90,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 20,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night Mon-Sat 19:00-06:00",
+          "startHour": 19,
+          "endHour": 6,
+          "percent": 12.51,
+          "baseFare": 4.6
+        },
+        {
+          "name": "Tariff 2 Sunday and bank holidays",
+          "startHour": 6,
+          "endHour": 19,
+          "days": [
+            0
+          ],
+          "percent": 12.51,
+          "baseFare": 4.6
+        }
+      ],
+      "note": "플리머스 택시 요금입니다. 기본 4파운드(201.17m 포함), km당 1.49파운드, 대기 시간당 12파운드입니다. 19~6시 기본 4.60파운드, km당 1.68파운드 / 일요일 6~19시 기본 4.60파운드, km당 1.68파운드. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.plymouth.gov.uk/parkingandtravel/publictransport/taxiranksandfares",
+      "verified": "2026-12-16h",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Plymouth"
+        ]
+      }
+    },
+    {
+      "id": "GB-BRIGHTON",
+      "country": "GB",
+      "region": "브라이턴",
+      "regionEn": "BRIGHTON",
+      "population": 283870,
+      "lat": 50.8284,
+      "lng": -0.1395,
+      "radiusKm": 10,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 160.89999999999998,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.94,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 54,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 20,
+      "surcharges": [
+        {
+          "name": "Tariff 3 late night 00:00-06:00",
+          "startHour": 0,
+          "endHour": 6,
+          "baseFare": 5
+        },
+        {
+          "name": "Tariff 2 night Mon-Sat 21:00-24:00",
+          "startHour": 21,
+          "endHour": 24,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "baseFare": 4
+        },
+        {
+          "name": "Tariff 2 Sunday and bank holidays 06:00-24:00",
+          "startHour": 6,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "baseFare": 4
+        }
+      ],
+      "note": "브라이턴 택시 요금입니다(2024-03-01 기준). 기본 3파운드(160.89999999999998m 포함), km당 1.86파운드, 대기 시간당 20파운드입니다. 월·화·수·목·금·토요일 21~24시 기본 4파운드 / 일요일 6~24시 기본 4파운드 / 0~6시 기본 5파운드. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.brighton-hove.gov.uk/travel-and-road-safety/travel-transport-and-road-safety/brighton-hove-city-council-maximum-hackney-carriage-fares",
+      "effective": "2024-03-01",
+      "verified": "2026-12-16h",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Brighton",
+          "Hove",
+          "Portslade"
+        ],
+        "exclude": [
+          "Ashover",
+          "Albrighton",
+          "Hoveton"
+        ]
+      }
+    },
+    {
+      "id": "GB-HULL",
+      "country": "GB",
+      "region": "헐",
+      "regionEn": "HULL",
+      "population": 314018,
+      "lat": 53.7446,
+      "lng": -0.3352,
+      "radiusKm": 10,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 85.95,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 24,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 20,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night Mon-Thu 23:30-06:00",
+          "startHour": 23.5,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "percent": 22.08,
+          "baseFare": 3.6
+        },
+        {
+          "name": "Tariff 2 night Fri-Sun 18:00-06:00",
+          "startHour": 18,
+          "endHour": 6,
+          "days": [
+            5,
+            6,
+            0
+          ],
+          "percent": 22.08,
+          "baseFare": 3.6
+        }
+      ],
+      "note": "헐 택시 요금입니다. 기본 3.60파운드, 0.1189km까지 km당 0파운드, 그 뒤 km당 1.16파운드, 대기 시간당 15파운드입니다. 월·화·수·목요일 23.5~6시 0.0914km까지 km당 0파운드, 그 뒤 km당 1.42파운드 / 금·토·일요일 18~6시 0.0914km까지 km당 0파운드, 그 뒤 km당 1.42파운드. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.hull.gov.uk/licences-permits-registrations/hackney-carriage-fares",
+      "verified": "2026-12-16h",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Hull",
+          "Kingston upon Hull"
+        ],
+        "exclude": [
+          "Tintinhull",
+          "Solihull",
+          "Marnhull",
+          "Maghull",
+          "Hullavington"
+        ]
+      }
+    },
+    {
+      "id": "GB-READING",
+      "country": "GB",
+      "region": "레딩",
+      "regionEn": "READING",
+      "population": 318014,
+      "lat": 51.4562,
+      "lng": -0.9711,
+      "radiusKm": 10,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.6,
+      "baseDistanceM": 254.2,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 112.47,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 42.01,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 20,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 22:00-06:00",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": -6.69,
+          "baseFare": 4.6
+        }
+      ],
+      "note": "레딩 택시 요금입니다. 기본 3.60파운드(254.2m 포함), km당 1.78파운드, 대기 시간당 17.14파운드입니다. 22~6시 기본 4.60파운드, 3.475588km까지 km당 1.54파운드, 7.498948km까지 km당 1.70파운드, 그 뒤 km당 1.78파운드. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.reading.gov.uk/business/licences/taxi-and-private-hire-licensing/taxi-hackney-carriage/hackney-carriages-table-of-fares",
+      "verified": "2026-12-16h",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Reading"
+        ]
+      }
+    },
+    {
+      "id": "GB-NORTHAMPTON",
+      "country": "GB",
+      "region": "노샘프턴",
+      "regionEn": "NORTHAMPTON",
+      "population": 245899,
+      "lat": 52.25,
+      "lng": -0.8833,
+      "radiusKm": 10,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 2.4,
+      "baseDistanceM": 144.5,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.24
+        }
+      ],
+      "timeUnitSec": 36,
+      "timeFare": 0.24,
+      "slowSpeedKmh": 20,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 23:00-05:00, Sundays and bank holidays",
+          "startHour": 23,
+          "endHour": 5,
+          "percent": 25,
+          "baseFare": 3.6
+        },
+        {
+          "name": "Tariff 2 Sunday and bank holidays",
+          "startHour": 5,
+          "endHour": 23,
+          "days": [
+            0
+          ],
+          "percent": 25,
+          "baseFare": 3.6
+        }
+      ],
+      "note": "노샘프턴 택시 요금입니다(2022-10-17 기준). 기본 2.40파운드(144.5m 포함), km당 1.49파운드, 대기 시간당 24파운드입니다. 23~5시 기본 3.60파운드, km당 1.86파운드 / 일요일 5~23시 기본 3.60파운드, km당 1.86파운드. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.westnorthants.gov.uk/taxi-and-private-hire-licensing/hackney-carriage-taxi-tariff",
+      "effective": "2022-10-17",
+      "verified": "2026-12-16h",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Northampton",
+          "Daventry",
+          "Brackley",
+          "Towcester",
+          "Moulton"
+        ],
+        "exclude": [
+          "Northam",
+          "Moulton Chapel",
+          "Hampton"
+        ]
+      }
+    },
+    {
+      "id": "GB-BOURNEMOUTH",
+      "country": "GB",
+      "region": "본머스",
+      "regionEn": "BOURNEMOUTH",
+      "population": 163600,
+      "lat": 50.7205,
+      "lng": -1.8795,
+      "radiusKm": 10,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 1609,
+          "unitM": 121.01,
+          "fare": 0.2
+        },
+        {
+          "uptoM": null,
+          "unitM": 112.54,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 37.99,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 20,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 22:00-06:00",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 18.52,
+          "baseFare": 5.5
+        }
+      ],
+      "note": "본머스 택시 요금입니다. 기본 4파운드, 1.609344km까지 km당 1.65파운드, 그 뒤 km당 1.78파운드, 대기 시간당 18.95파운드입니다. 22~6시 기본 5.50파운드, 1.609344km까지 km당 1.90파운드, 그 뒤 km당 2.17파운드. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.bcpcouncil.gov.uk/roads-and-transport/travel-and-transport/taxis/taxi-fares",
+      "verified": "2026-12-16h",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Bournemouth",
+          "Poole",
+          "Christchurch",
+          "Broadstone",
+          "Highcliffe"
+        ],
+        "exclude": [
+          "Stone",
+          "Pool",
+          "Cliffe",
+          "Church",
+          "Bourne",
+          "Bourn"
+        ]
+      }
+    },
+    {
+      "id": "GB-DUNDEE",
+      "country": "GB",
+      "region": "던디",
+      "regionEn": "DUNDEE",
+      "population": 148210,
+      "lat": 56.4691,
+      "lng": -2.9749,
+      "radiusKm": 7,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4.4,
+      "baseDistanceM": 643.7,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.23
+        }
+      ],
+      "timeUnitSec": 42.01,
+      "timeFare": 0.23,
+      "slowSpeedKmh": 20,
+      "surcharges": [
+        {
+          "name": "Tariff 3 night Fri-Sun 22:00-06:00",
+          "startHour": 22,
+          "endHour": 6,
+          "days": [
+            5,
+            6,
+            0
+          ],
+          "percent": 17.39,
+          "baseFare": 5.28
+        },
+        {
+          "name": "Tariff 2 night Mon-Thu 22:00-06:00",
+          "startHour": 22,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "percent": 8.69,
+          "baseFare": 4.84
+        }
+      ],
+      "note": "던디 택시 요금입니다(2026-04-01 기준). 기본 4.40파운드(643.7m 포함), km당 1.43파운드, 대기 시간당 19.71파운드입니다. 월·화·수·목요일 22~6시 기본 4.84파운드, km당 1.55파운드 / 금·토·일요일 22~6시 기본 5.28파운드, km당 1.68파운드. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.dundeecity.gov.uk/sites/default/files/Fare%20Card%201st%20April%202026_0.doc",
+      "effective": "2026-04-01",
+      "verified": "2026-12-16h",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Scotland"
+        ],
+        "cities": [
+          "Dundee",
+          "Broughty Ferry"
+        ]
+      }
+    },
+    {
+      "id": "GB-WARRINGTON",
+      "country": "GB",
+      "region": "워링턴",
+      "regionEn": "WARRINGTON",
+      "population": 172330,
+      "lat": 53.3925,
+      "lng": -2.5802,
+      "radiusKm": 10,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.45,
+      "baseDistanceM": 687.8,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 81.64,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 23:00-07:00",
+          "startHour": 23,
+          "endHour": 7,
+          "percent": 46.94,
+          "baseFare": 3.95
+        }
+      ],
+      "note": "워링턴 택시 요금입니다(2026-06-18 기준). 기본 3.45파운드(687.8m 포함), km당 1.22파운드입니다. 23~7시 기본 3.95파운드, km당 1.80파운드. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://publicnoticeportal.uk/notice/planning/6a26ad412f1262f34fc319ba",
+      "effective": "2026-06-18",
+      "verified": "2026-12-16h",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Warrington",
+          "Lymm",
+          "Culcheth",
+          "Birchwood",
+          "Great Sankey"
+        ],
+        "exclude": [
+          "Aberplymm"
+        ]
+      }
+    },
+    {
+      "id": "GB-IPSWICH",
+      "country": "GB",
+      "region": "입스위치",
+      "regionEn": "IPSWICH",
+      "population": 178835,
+      "lat": 52.0592,
+      "lng": 1.1555,
+      "radiusKm": 10,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 138.33,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 30.93,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 20,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 22:00-05:29 and public holidays",
+          "startHour": 22,
+          "endHour": 5.5,
+          "percent": 18.25,
+          "baseFare": 4.7
+        }
+      ],
+      "note": "입스위치 택시 요금입니다(2025-11-05 기준). 기본 3.70파운드, 0.30402km까지 km당 0파운드, 그 뒤 km당 1.45파운드, 대기 시간당 23.28파운드입니다. 22~5.5시 기본 4.70파운드, 0.183586km까지 km당 0파운드, 그 뒤 km당 1.71파운드. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.ipswich.gov.uk/sites/ipswich/files/2025-12/Hackney%20Carriage%20Fare%20Chart%202025.pdf",
+      "effective": "2025-11-05",
+      "verified": "2026-12-16h",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Ipswich"
+        ]
+      }
+    },
+    {
+      "id": "GB-STHELENS",
+      "country": "GB",
+      "region": "세인트헬렌스",
+      "regionEn": "ST HELENS",
+      "population": 183200,
+      "lat": 53.45,
+      "lng": -2.7333,
+      "radiusKm": 10,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 2.6,
+      "baseDistanceM": 300,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 150,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 40,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 20,
+      "surcharges": [
+        {
+          "name": "Rate 2 night 21:00-08:00 and bank holidays",
+          "startHour": 21,
+          "endHour": 8,
+          "percent": 36.37,
+          "baseFare": 3.2
+        }
+      ],
+      "note": "세인트헬렌스 택시 요금입니다(2023-12-22 기준). 기본 2.60파운드(300m 포함), km당 1.33파운드, 대기 시간당 18파운드입니다. 21~8시 기본 3.20파운드, km당 1.82파운드. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.sthelens.gov.uk/media/2480/Hackney-Carriage-Tariff-Card/pdf/Hackney_Carriage_Tariff_December_2023.pdf?m=1705059823700",
+      "effective": "2023-12-22",
+      "verified": "2026-12-16h",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "St Helens",
+          "Newton-le-Willows",
+          "Haydock",
+          "Rainford",
+          "Earlestown"
+        ],
+        "exclude": [
+          "Ford"
+        ]
+      }
+    },
+    {
+      "id": "GB-YORK",
+      "country": "GB",
+      "region": "요크",
+      "regionEn": "YORK",
+      "population": 156135,
+      "lat": 53.9576,
+      "lng": -1.0827,
+      "radiusKm": 10,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 132.4,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 37.89,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 20,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 22:00-07:00",
+          "startHour": 22,
+          "endHour": 7,
+          "baseFare": 4.4
+        }
+      ],
+      "note": "요크 택시 요금입니다. 기본 3.40파운드, 0.1973km까지 km당 0파운드, 그 뒤 km당 1.51파운드, 대기 시간당 19파운드입니다. 22~7시 기본 4.40파운드, 0.1134km까지 km당 0파운드, 그 뒤 km당 1.51파운드. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.york.gov.uk/HackneyCarriageFares",
+      "verified": "2026-12-16h",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "York",
+          "Haxby",
+          "Huntington"
+        ],
+        "exclude": [
+          "Yeadon i West Yorkshire",
+          "Shipley i West Yorkshire",
+          "Morley i West Yorkshire",
+          "Huntingtonia"
+        ]
+      }
+    },
+    {
+      "id": "GB-TELFORD",
+      "country": "GB",
+      "region": "텔퍼드",
+      "regionEn": "TELFORD",
+      "population": 155570,
+      "lat": 52.6766,
+      "lng": -2.4493,
+      "radiusKm": 10,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 188.88,
+      "distanceTiers": [
+        {
+          "uptoM": 1609,
+          "unitM": 97.41,
+          "fare": 0.1
+        },
+        {
+          "uptoM": 8047,
+          "unitM": 107.26,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 80.47,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 20,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 20,
+      "surcharges": [
+        {
+          "name": "Rate 2 night 23:00-07:00",
+          "startHour": 23,
+          "endHour": 7,
+          "percent": 59.36,
+          "baseFare": 4.5
+        },
+        {
+          "name": "Sundays and bank holidays 07:00-23:00",
+          "startHour": 7,
+          "endHour": 23,
+          "days": [
+            0
+          ],
+          "percent": 18.73,
+          "baseFare": 4
+        }
+      ],
+      "note": "텔퍼드 택시 요금입니다(2022-10-26 기준). 기본 3파운드(188.88m 포함), 1.609344km까지 km당 1.03파운드, 8.04672km까지 km당 0.93파운드, 그 뒤 km당 1.24파운드, 대기 시간당 18파운드입니다. 23~7시 기본 4.50파운드, 1.609344km까지 km당 2.12파운드, 그 뒤 km당 1.40파운드 / 일요일 7~23시 기본 4파운드, 1.609344km까지 km당 1.41파운드, 8.04672km까지 km당 0.93파운드, 그 뒤 km당 1.24파운드. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.telford.gov.uk/media/iynfnhgz/hackney_carriage_fare_card_26_10_22.pdf",
+      "effective": "2022-10-26",
+      "verified": "2026-12-16h",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Telford",
+          "Wellington",
+          "Oakengates",
+          "Madeley",
+          "Dawley"
+        ],
+        "exclude": [
+          "Welling",
+          "Ford",
+          "Ellington",
+          "Elford"
+        ]
+      }
+    },
+    {
+      "id": "GB-PORTSMOUTH",
+      "country": "GB",
+      "region": "포츠머스",
+      "regionEn": "PORTSMOUTH",
+      "population": 208100,
+      "lat": 50.799,
+      "lng": -1.0913,
+      "radiusKm": 10,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 8883,
+          "unitM": 169.16,
+          "fare": 0.2
+        },
+        {
+          "uptoM": null,
+          "unitM": 132.59,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 48,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 20,
+      "surcharges": [],
+      "note": "포츠머스 택시 요금(참고용)입니다(2022-07-18 기준). 기본 4파운드, 0.5944km까지 km당 0파운드, 8.8834km까지 km당 1.18파운드, 그 뒤 km당 1.51파운드, 대기 시간당 15파운드입니다. 22~6시 0.352km까지 km당 0파운드, 9.0571km까지 km당 1.29파운드, 그 뒤 km당 1.51파운드 / 일요일 6~22시 0.352km까지 km당 0파운드, 9.0571km까지 km당 1.29파운드, 그 뒤 km당 1.51파운드. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.portsmouth.gov.uk/wp-content/uploads/2022/07/136.57-Taxi-fare-chart-2022-Accessible.pdf",
+      "effective": "2022-07-18",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Portsmouth",
+          "Cosham",
+          "Drayton",
+          "Farlington"
+        ],
+        "exclude": [
+          "West Drayton",
+          "Market Drayton",
+          "Dry Drayton",
+          "Arlington",
+          "Drayton Parslow"
+        ]
+      }
+    },
+    {
+      "id": "GB-CARDIFF",
+      "country": "GB",
+      "region": "카디프",
+      "regionEn": "CARDIFF",
+      "population": 372089,
+      "lat": 51.48,
+      "lng": -3.18,
+      "radiusKm": 10,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 228.6,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 155.45,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 26.67,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 20,
+      "surcharges": [
+        {
+          "name": "Tariff 3 night 22:00-05:00 and bank holidays (inferred)",
+          "startHour": 22,
+          "endHour": 5,
+          "percent": 30.77,
+          "baseFare": 3.5
+        },
+        {
+          "name": "Tariff 2 weekday evenings 20:00-22:00",
+          "startHour": 20,
+          "endHour": 22,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "percent": 13.34,
+          "baseFare": 3.5
+        },
+        {
+          "name": "Tariff 2 Saturday and Sunday 05:00-22:00 (and bank holidays)",
+          "startHour": 5,
+          "endHour": 22,
+          "days": [
+            6,
+            0
+          ],
+          "percent": 13.34,
+          "baseFare": 3.5
+        }
+      ],
+      "note": "카디프 택시 요금(참고용)입니다(2022-09-01 기준). 기본 3.50파운드(228.6m 포함), km당 1.29파운드, 대기 시간당 27파운드입니다. 월·화·수·목·금요일 20~22시 km당 1.46파운드 / 토·일요일 5~22시 km당 1.46파운드 / 22~5시 km당 1.68파운드. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.cardiff.gov.uk/article/4821/Hackney-carriages",
+      "effective": "2022-09-01",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Wales"
+        ],
+        "cities": [
+          "Cardiff"
+        ]
+      }
+    },
+    {
+      "id": "GB-ABERDEEN",
+      "country": "GB",
+      "region": "애버딘",
+      "regionEn": "ABERDEEN",
+      "population": 198590,
+      "lat": 57.1437,
+      "lng": -2.0981,
+      "radiusKm": 10,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 749.8000000000001,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 127.11,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "애버딘 택시 요금(참고용)입니다(2025-01-31 기준). 기본 3파운드(749.8000000000001m 포함), km당 1.57파운드입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.aberdeencity.gov.uk/services/business-and-licensing/licences-and-permits/taxi-fares",
+      "effective": "2025-01-31",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Scotland"
+        ],
+        "cities": [
+          "Aberdeen"
+        ]
+      }
+    },
+    {
+      "id": "GB-NEWPORT",
+      "country": "GB",
+      "region": "뉴포트",
+      "regionEn": "NEWPORT",
+      "population": 161506,
+      "lat": 51.5877,
+      "lng": -2.9983,
+      "radiusKm": 10,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 91.39999999999999,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 155.45,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "뉴포트 택시 요금(참고용)입니다(2022-09-01 기준). 기본 4파운드(91.39999999999999m 포함), km당 1.29파운드입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://newport.gov.uk/business/licences-and-permits/road-transport-and-street-works/taxi-licensing",
+      "effective": "2022-09-01",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Wales"
+        ],
+        "cities": [
+          "Newport"
+        ]
+      }
+    },
+    {
+      "id": "GB-BRADFORD",
+      "country": "GB",
+      "region": "브래드퍼드",
+      "regionEn": "BRADFORD",
+      "population": 366187,
+      "lat": 53.7939,
+      "lng": -1.7521,
+      "radiusKm": 10,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 88,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 88,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 20,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 22:00-07:00 Mon-Sat",
+          "startHour": 22,
+          "endHour": 7,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "percent": 10,
+          "baseFare": 3
+        },
+        {
+          "name": "Tariff 2 Sundays and holidays 07:00-22:00",
+          "startHour": 7,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 10,
+          "baseFare": 3
+        }
+      ],
+      "note": "브래드퍼드 택시 요금입니다(2026-06-19 기준). 기본 3파운드(88m 포함), km당 1.14파운드, 대기 시간당 6파운드입니다. 월·화·수·목·금·토요일 22~7시 km당 1.25파운드 / 일요일 7~22시 km당 1.25파운드. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://publicnoticeportal.uk/notice/statutory/6a3a800d5c144d7ec9d04c06",
+      "effective": "2026-06-19",
+      "verified": "2026-12-16h",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Bradford",
+          "Keighley",
+          "Ilkley",
+          "Bingley",
+          "Shipley"
+        ],
+        "exclude": [
+          "Ford",
+          "Bradford on Avon",
+          "Bradford Abbas"
+        ]
       }
     },
     {
@@ -43911,6 +45714,1588 @@
         ],
         "cities": [
           "Saarbrücken"
+        ]
+      }
+    },
+    {
+      "id": "DE-WUERZBURG",
+      "country": "DE",
+      "region": "뷔르츠부르크",
+      "regionEn": "WURZBURG",
+      "population": 133731,
+      "lat": 49.7939,
+      "lng": 9.9512,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 5.3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 5000,
+          "unitM": 111.11,
+          "fare": 0.3
+        },
+        {
+          "uptoM": 8000,
+          "unitM": 125,
+          "fare": 0.3
+        },
+        {
+          "uptoM": null,
+          "unitM": 142.86,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 27,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 14.81,
+      "minFare": 5.6,
+      "surcharges": [],
+      "note": "뷔르츠부르크 택시 요금입니다(2026-01-24 기준). 기본 5.30유로, 5km까지 km당 2.70유로, 8km까지 km당 2.40유로, 그 뒤 km당 2.10유로, 대기 시간당 40유로, 최저 5.60유로입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.lmg.bayern.de/mam/informationen/würzburg.pdf",
+      "effective": "2026-01-24",
+      "verified": "2026-12-16h",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Bavaria",
+          "Bayern"
+        ],
+        "cities": [
+          "Würzburg"
+        ]
+      }
+    },
+    {
+      "id": "DE-ERLANGEN",
+      "country": "DE",
+      "region": "에를랑겐",
+      "regionEn": "ERLANGEN",
+      "population": 102675,
+      "lat": 49.591,
+      "lng": 11.0078,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 1000,
+          "unitM": 40.82,
+          "fare": 0.2
+        },
+        {
+          "uptoM": 5000,
+          "unitM": 76.92,
+          "fare": 0.2
+        },
+        {
+          "uptoM": null,
+          "unitM": 95.24,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 21.82,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 6.73,
+      "minFare": 4.7,
+      "surcharges": [],
+      "note": "에를랑겐 택시 요금입니다(2025-10-20 기준). 기본 4.50유로, 1km까지 km당 4.90유로, 5km까지 km당 2.60유로, 그 뒤 km당 2.10유로, 대기 시간당 33유로, 최저 4.70유로입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.lmg.bayern.de/mam/informationen/erlangen-stadt.pdf",
+      "effective": "2025-10-20",
+      "verified": "2026-12-16h",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Bavaria",
+          "Bayern"
+        ],
+        "cities": [
+          "Erlangen"
+        ]
+      }
+    },
+    {
+      "id": "DE-FUERTH",
+      "country": "DE",
+      "region": "퓌르트",
+      "regionEn": "FURTH",
+      "population": 132036,
+      "lat": 49.4759,
+      "lng": 10.9886,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 1000,
+          "unitM": 58.82,
+          "fare": 0.3
+        },
+        {
+          "uptoM": 5000,
+          "unitM": 111.11,
+          "fare": 0.3
+        },
+        {
+          "uptoM": null,
+          "unitM": 136.36,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 27,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 7.84,
+      "minFare": 4.9,
+      "surcharges": [],
+      "note": "퓌르트 택시 요금입니다(2026-06-01 기준). 기본 4.60유로, 1km까지 km당 5.10유로, 5km까지 km당 2.70유로, 그 뒤 km당 2.20유로, 대기 시간당 40유로, 최저 4.90유로입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.lmg.bayern.de/mam/informationen/f%C3%BCrth_stadt.pdf",
+      "effective": "2026-06-01",
+      "verified": "2026-12-16h",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Bavaria",
+          "Bayern"
+        ],
+        "cities": [
+          "Fürth"
+        ],
+        "exclude": [
+          "Langfurth",
+          "Furth im Wald"
+        ]
+      }
+    },
+    {
+      "id": "DE-INGOLSTADT",
+      "country": "DE",
+      "region": "잉골슈타트",
+      "regionEn": "INGOLSTADT",
+      "population": 120658,
+      "lat": 48.7651,
+      "lng": 11.4237,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 5000,
+          "unitM": 71.43,
+          "fare": 0.2
+        },
+        {
+          "uptoM": 10000,
+          "unitM": 76.92,
+          "fare": 0.2
+        },
+        {
+          "uptoM": null,
+          "unitM": 83.33,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 20,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 12.86,
+      "minFare": 4.7,
+      "surcharges": [
+        {
+          "name": "Nacht (22-6)",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 2.08,
+          "baseFare": 5.4
+        },
+        {
+          "name": "Sonn- und Feiertage ganztägig (holidays)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 2.08,
+          "baseFare": 5.4
+        }
+      ],
+      "note": "잉골슈타트 택시 요금입니다(2024-01-01 기준). 기본 4.50유로, 5km까지 km당 2.80유로, 10km까지 km당 2.60유로, 그 뒤 km당 2.40유로, 대기 시간당 36유로, 최저 4.70유로입니다. 22~6시 기본 5.40유로, 5km까지 km당 2.80유로, 10km까지 km당 2.60유로, 그 뒤 km당 2.50유로 / 일요일 하루 종일 기본 5.40유로, 5km까지 km당 2.80유로, 10km까지 km당 2.60유로, 그 뒤 km당 2.50유로. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.lmg.bayern.de/mam/informationen/ingolstadt-2.pdf",
+      "effective": "2024-01-01",
+      "verified": "2026-12-16h",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Bavaria",
+          "Bayern"
+        ],
+        "cities": [
+          "Ingolstadt"
+        ]
+      }
+    },
+    {
+      "id": "DE-REGENSBURG",
+      "country": "DE",
+      "region": "레겐스부르크",
+      "regionEn": "REGENSBURG",
+      "population": 151389,
+      "lat": 49.0151,
+      "lng": 12.1016,
+      "radiusKm": 10,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 5000,
+          "unitM": 76.92,
+          "fare": 0.2
+        },
+        {
+          "uptoM": null,
+          "unitM": 83.33,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 18.95,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 14.61,
+      "minFare": 5.1,
+      "surcharges": [],
+      "note": "레겐스부르크 택시 요금입니다(2025-03-01 기준). 기본 4.90유로, 5km까지 km당 2.60유로, 그 뒤 km당 2.40유로, 대기 시간당 38유로, 최저 5.10유로입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.lmg.bayern.de/mam/informationen/regensburg_stadt_25.pdf",
+      "effective": "2025-03-01",
+      "verified": "2026-12-16h",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Bavaria",
+          "Bayern"
+        ],
+        "cities": [
+          "Regensburg"
+        ],
+        "exclude": [
+          "Regen"
+        ]
+      }
+    },
+    {
+      "id": "DE-LANDSHUT",
+      "country": "DE",
+      "region": "란츠후트",
+      "regionEn": "LANDSHUT",
+      "population": 71863,
+      "lat": 48.5296,
+      "lng": 12.1618,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 3000,
+          "unitM": 80,
+          "fare": 0.2
+        },
+        {
+          "uptoM": 8000,
+          "unitM": 86.96,
+          "fare": 0.2
+        },
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 22.5,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 12.8,
+      "minFare": 4.7,
+      "surcharges": [
+        {
+          "name": "Nacht (22-6)",
+          "startHour": 22,
+          "endHour": 6,
+          "baseFare": 6
+        }
+      ],
+      "note": "란츠후트 택시 요금입니다(2022-09-13 기준). 기본 4.50유로, 3km까지 km당 2.50유로, 8km까지 km당 2.30유로, 그 뒤 km당 2유로, 대기 시간당 32유로, 최저 4.70유로입니다. 22~6시 기본 6유로. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.lmg.bayern.de/mam/informationen/landshut-stadt.pdf",
+      "effective": "2022-09-13",
+      "verified": "2026-12-16h",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Bavaria",
+          "Bayern"
+        ],
+        "cities": [
+          "Landshut"
+        ]
+      }
+    },
+    {
+      "id": "DE-BAMBERG",
+      "country": "DE",
+      "region": "밤베르크",
+      "regionEn": "BAMBERG",
+      "population": 70047,
+      "lat": 49.8987,
+      "lng": 10.9007,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 3000,
+          "unitM": 100,
+          "fare": 0.3
+        },
+        {
+          "uptoM": 6000,
+          "unitM": 107.14,
+          "fare": 0.3
+        },
+        {
+          "uptoM": null,
+          "unitM": 136.36,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 27,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 13.33,
+      "minFare": 5.2,
+      "surcharges": [],
+      "note": "밤베르크 택시 요금입니다(2025-06-01 기준). 기본 4.90유로, 3km까지 km당 3유로, 6km까지 km당 2.80유로, 그 뒤 km당 2.20유로, 대기 시간당 40유로, 최저 5.20유로입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.lmg.bayern.de/mam/informationen/bamberg-stadt.pdf",
+      "effective": "2025-06-01",
+      "verified": "2026-12-16h",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Bavaria",
+          "Bayern"
+        ],
+        "cities": [
+          "Bamberg"
+        ],
+        "exclude": [
+          "Berg",
+          "Amberg",
+          "amberg"
+        ]
+      }
+    },
+    {
+      "id": "DE-BAYREUTH",
+      "country": "DE",
+      "region": "바이로이트",
+      "regionEn": "BAYREUTH",
+      "population": 72940,
+      "lat": 49.9478,
+      "lng": 11.5789,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 5.2,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 2000,
+          "unitM": 51.28,
+          "fare": 0.2
+        },
+        {
+          "uptoM": 9000,
+          "unitM": 68.97,
+          "fare": 0.2
+        },
+        {
+          "uptoM": null,
+          "unitM": 95.24,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 20,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 9.23,
+      "minFare": 5.4,
+      "surcharges": [
+        {
+          "name": "Nacht (21-6)",
+          "startHour": 21,
+          "endHour": 6,
+          "baseFare": 7.7
+        }
+      ],
+      "note": "바이로이트 택시 요금입니다(2026-11-01 기준). 기본 5.20유로, 2km까지 km당 3.90유로, 9km까지 km당 2.90유로, 그 뒤 km당 2.10유로, 대기 시간당 36유로, 최저 5.40유로입니다. 21~6시 기본 7.70유로. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.lmg.bayern.de/mam/informationen/bayreuth-stadt.pdf",
+      "effective": "2026-11-01",
+      "verified": "2026-12-16h",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Bavaria",
+          "Bayern"
+        ],
+        "cities": [
+          "Bayreuth"
+        ],
+        "exclude": [
+          "Reuth",
+          "Reut"
+        ]
+      }
+    },
+    {
+      "id": "DE-ROSENHEIM",
+      "country": "DE",
+      "region": "로젠하임",
+      "regionEn": "ROSENHEIM",
+      "population": 60167,
+      "lat": 47.8564,
+      "lng": 12.1225,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 6.3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 80,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 18.46,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 15.6,
+      "minFare": 6.5,
+      "surcharges": [],
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 76.92,
+                "fare": 0.2
+              }
+            ],
+            "slowSpeedKmh": 15,
+            "note": "further step 2028-01-01 km 2.70"
+          }
+        }
+      ],
+      "note": "로젠하임 택시 요금입니다(2026-08-01 기준). 기본 6.30유로, km당 2.50유로, 대기 시간당 39유로, 최저 6.50유로입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.lmg.bayern.de/mam/informationen/rosenheim.pdf",
+      "effective": "2026-08-01",
+      "verified": "2026-12-16h",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Bavaria",
+          "Bayern"
+        ],
+        "cities": [
+          "Rosenheim"
+        ]
+      }
+    },
+    {
+      "id": "DE-KEMPTEN",
+      "country": "DE",
+      "region": "켐프텐",
+      "regionEn": "KEMPTEN  ALLGAU",
+      "population": 61399,
+      "lat": 47.7267,
+      "lng": 10.3139,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 83.33,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 20.57,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 14.58,
+      "minFare": 4.9,
+      "surcharges": [
+        {
+          "name": "Nacht (22-6)",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 8.33,
+          "baseFare": 4.7
+        }
+      ],
+      "note": "켐프텐 택시 요금입니다(2025-07-15 기준). 기본 4.70유로, km당 2.40유로, 대기 시간당 35유로, 최저 4.90유로입니다. 22~6시 km당 2.60유로. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.lmg.bayern.de/mam/informationen/kempten-stadt-4.pdf",
+      "effective": "2025-07-15",
+      "verified": "2026-12-16h",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Bavaria",
+          "Bayern"
+        ],
+        "cities": [
+          "Kempten",
+          "Kempten (Allgäu)"
+        ]
+      }
+    },
+    {
+      "id": "DE-PASSAU",
+      "country": "DE",
+      "region": "파사우",
+      "regionEn": "PASSAU",
+      "population": 50560,
+      "lat": 48.5665,
+      "lng": 13.4312,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.8,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 5000,
+          "unitM": 35.71,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 40,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 8.57,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 15,
+      "minFare": 4.9,
+      "surcharges": [
+        {
+          "name": "Nacht (22-6)",
+          "startHour": 22,
+          "endHour": 6,
+          "baseFare": 6.4
+        }
+      ],
+      "note": "파사우 택시 요금입니다(2025-03-12 기준). 기본 4.80유로, 5km까지 km당 2.80유로, 그 뒤 km당 2.50유로, 대기 시간당 42유로, 최저 4.90유로입니다. 22~6시 기본 6.40유로. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.lmg.bayern.de/mam/informationen/passau-stadt-lese.pdf",
+      "effective": "2025-03-12",
+      "verified": "2026-12-16h",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Bavaria",
+          "Bayern"
+        ],
+        "cities": [
+          "Passau"
+        ]
+      }
+    },
+    {
+      "id": "DE-BERCHTESGADENERLAND",
+      "country": "DE",
+      "region": "바트라이헨할",
+      "regionEn": "BAD REICHENHALL",
+      "population": 16910,
+      "lat": 47.7295,
+      "lng": 12.8782,
+      "radiusKm": 5,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 5.4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 1000,
+          "unitM": 54.05,
+          "fare": 0.2
+        },
+        {
+          "uptoM": null,
+          "unitM": 80,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 18.95,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 10.27,
+      "minFare": 5.6,
+      "surcharges": [
+        {
+          "name": "Nacht (22-6)",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 4,
+          "baseFare": 6.4
+        },
+        {
+          "name": "Sonn- und Feiertage ganztägig (holidays)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 4,
+          "baseFare": 6.4
+        }
+      ],
+      "note": "바트라이헨할 택시 요금입니다(2025-11-15 기준). 기본 5.40유로, 1km까지 km당 3.70유로, 그 뒤 km당 2.50유로, 대기 시간당 38유로, 최저 5.60유로입니다. 22~6시 기본 6.40유로, 1km까지 km당 3.70유로, 그 뒤 km당 2.70유로 / 일요일 하루 종일 기본 6.40유로, 1km까지 km당 3.70유로, 그 뒤 km당 2.70유로. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.lmg.bayern.de/mam/informationen/berchtesgadener_land-lkr.pdf",
+      "effective": "2025-11-15",
+      "verified": "2026-12-16h",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Bavaria",
+          "Bayern"
+        ],
+        "cities": [
+          "Bad Reichenhall",
+          "Landkreis Berchtesgadener Land",
+          "Berchtesgaden",
+          "Freilassing",
+          "Bischofswiesen",
+          "Laufen"
+        ],
+        "exclude": [
+          "Wiesen",
+          "Ramsau bei Berchtesgaden",
+          "Lauf"
+        ]
+      }
+    },
+    {
+      "id": "DE-GARMISCH",
+      "country": "DE",
+      "region": "가르미슈파르텐키르헨",
+      "regionEn": "GARMISCH-PARTENKIRCHEN",
+      "population": 26022,
+      "lat": 47.4921,
+      "lng": 11.0958,
+      "radiusKm": 5,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 5.3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 74.07,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 18.95,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 14.07,
+      "minFare": 5.5,
+      "surcharges": [],
+      "note": "가르미슈파르텐키르헨 택시 요금입니다(2025-07-01 기준). 기본 5.30유로, km당 2.70유로, 대기 시간당 38유로, 최저 5.50유로입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.lmg.bayern.de/mam/informationen/garmisch-partenkirchen-lkr.pdf",
+      "effective": "2025-07-01",
+      "verified": "2026-12-16h",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Bavaria",
+          "Bayern"
+        ],
+        "cities": [
+          "Garmisch-Partenkirchen",
+          "Landkreis Garmisch-Partenkirchen",
+          "Mittenwald",
+          "Murnau am Staffelsee",
+          "Oberammergau"
+        ],
+        "exclude": [
+          "Wald"
+        ]
+      }
+    },
+    {
+      "id": "DE-ZWICKAU",
+      "country": "DE",
+      "region": "츠비카우",
+      "regionEn": "ZWICKAU",
+      "population": 98796,
+      "lat": 50.7272,
+      "lng": 12.4884,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 3000,
+          "unitM": 28.57,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 40,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 11.43,
+      "surcharges": [
+        {
+          "name": "Nacht (22-6)",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 6,
+          "baseFare": 5.5
+        },
+        {
+          "name": "Sonn- und Feiertage (holidays) ganztägig",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 6,
+          "baseFare": 5.5
+        }
+      ],
+      "note": "츠비카우 택시 요금입니다(2026-02-15 기준). 기본 5유로, 3km까지 km당 3.50유로, 그 뒤 km당 2.50유로, 대기 시간당 40유로입니다. 22~6시 기본 5.50유로, 3km까지 km당 3.50유로, 그 뒤 km당 2.80유로 / 일요일 하루 종일 기본 5.50유로, 3km까지 km당 3.50유로, 그 뒤 km당 2.80유로. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.landkreis-zwickau.de/presse/002_Ausgabe_12_01_2026.pdf",
+      "effective": "2026-02-15",
+      "verified": "2026-12-16h",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Saxony",
+          "Sachsen"
+        ],
+        "cities": [
+          "Zwickau",
+          "Landkreis Zwickau",
+          "Glauchau",
+          "Crimmitschau",
+          "Werdau",
+          "Meerane",
+          "Limbach-Oberfrohna",
+          "Hohenstein-Ernstthal",
+          "Lichtenstein"
+        ],
+        "exclude": [
+          "Werda",
+          "Limbach",
+          "Laucha"
+        ]
+      }
+    },
+    {
+      "id": "DE-LUDWIGSBURG",
+      "country": "DE",
+      "region": "루트비히스부르크",
+      "regionEn": "LUDWIGSBURG",
+      "population": 87603,
+      "lat": 48.8973,
+      "lng": 9.1916,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 31.25,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 9.47,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 11.88,
+      "surcharges": [
+        {
+          "name": "Nacht (22-5)",
+          "startHour": 22,
+          "endHour": 5,
+          "baseFare": 5.8
+        },
+        {
+          "name": "Sonn- und Feiertage (holidays) ganztägig",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "baseFare": 5.8
+        }
+      ],
+      "note": "루트비히스부르크 택시 요금입니다(2026-08-01 기준). 기본 4.50유로, km당 3.20유로, 대기 시간당 38유로입니다. 22~5시 기본 5.80유로 / 일요일 하루 종일 기본 5.80유로. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.landkreis-ludwigsburg.de/fileadmin/user_upload/seiteninhalte/verkehr-sicherheit/bus-bahn/personenbefoerderung-taxi-mietwagen/Taxitarif-Verordnung_2026.pdf",
+      "effective": "2026-08-01",
+      "verified": "2026-12-16h",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Baden-Wurttemberg",
+          "Baden-Württemberg"
+        ],
+        "cities": [
+          "Ludwigsburg",
+          "Landkreis Ludwigsburg",
+          "Bietigheim-Bissingen",
+          "Kornwestheim",
+          "Ditzingen",
+          "Vaihingen an der Enz",
+          "Marbach am Neckar",
+          "Remseck am Neckar",
+          "Besigheim",
+          "Asperg",
+          "Freiberg am Neckar",
+          "Gerlingen",
+          "Korntal-Münchingen",
+          "Markgröningen",
+          "Schwieberdingen",
+          "Sachsenheim",
+          "Steinheim an der Murr",
+          "Möglingen",
+          "Tamm"
+        ],
+        "exclude": [
+          "Singen",
+          "Murr",
+          "Korntal",
+          "Holzgerlingen",
+          "Eberdingen",
+          "Bietigheim",
+          "Berg",
+          "Zingen"
+        ]
+      }
+    },
+    {
+      "id": "DE-SALZGITTER",
+      "country": "DE",
+      "region": "잘츠기터",
+      "regionEn": "SALZGITTER",
+      "population": 104970,
+      "lat": 52.157,
+      "lng": 10.4154,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.9,
+      "baseDistanceM": 38.46,
+      "distanceTiers": [
+        {
+          "uptoM": 3000,
+          "unitM": 38.46,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 45.45,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12.86,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 10.77,
+      "surcharges": [
+        {
+          "name": "Nacht (22-6)",
+          "startHour": 22,
+          "endHour": 6,
+          "baseFare": 4.3
+        },
+        {
+          "name": "Sonn- und Feiertage (holidays) ganztägig",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "baseFare": 4.3
+        }
+      ],
+      "note": "잘츠기터 택시 요금입니다(2022-05-01 기준). 기본 3.90유로(38.46m 포함), 3km까지 km당 2.60유로, 그 뒤 km당 2.20유로, 대기 시간당 28유로입니다. 22~6시 기본 4.30유로 / 일요일 하루 종일 기본 4.30유로. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.salzgitter.de/rathaus/vv/tsabus/taxigenehmigung-erteilung.php.media/111878/Taxentarifordnung-komplett-nach-14.AenderungsVO.pdf",
+      "effective": "2022-05-01",
+      "verified": "2026-12-16h",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Lower Saxony",
+          "Niedersachsen"
+        ],
+        "cities": [
+          "Salzgitter"
+        ]
+      }
+    },
+    {
+      "id": "DE-HEILBRONN",
+      "country": "DE",
+      "region": "하일브론",
+      "regionEn": "HEILBRONN",
+      "population": 120733,
+      "lat": 49.1399,
+      "lng": 9.2205,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.2,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 3000,
+          "unitM": 31.25,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 40,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 8.37,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 13.44,
+      "minFare": 4.3,
+      "surcharges": [],
+      "note": "하일브론 택시 요금입니다(2024-04-02 기준). 기본 4.20유로, 3km까지 km당 3.20유로, 그 뒤 km당 2.50유로, 대기 시간당 43유로, 최저 4.30유로입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.heilbronn.de/fileadmin/daten/stadtheilbronn/formulare/rathaus/ordnungsamt/gewerberecht/Befoerderungsentgelte_Taxen_2024.pdf",
+      "effective": "2024-04-02",
+      "verified": "2026-12-16h",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Baden-Wurttemberg",
+          "Baden-Württemberg"
+        ],
+        "cities": [
+          "Heilbronn"
+        ]
+      }
+    },
+    {
+      "id": "DE-PFORZHEIM",
+      "country": "DE",
+      "region": "포르츠하임",
+      "regionEn": "PFORZHEIM",
+      "population": 119313,
+      "lat": 48.8844,
+      "lng": 8.6989,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 1000,
+          "unitM": 22.22,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 45.45,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 9.47,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 8.45,
+      "surcharges": [
+        {
+          "name": "Nacht (22-6)",
+          "startHour": 22,
+          "endHour": 6,
+          "baseFare": 7.3
+        }
+      ],
+      "note": "포르츠하임 택시 요금입니다(2024-03-01 기준). 기본 4.30유로, 1km까지 km당 4.50유로, 그 뒤 km당 2.20유로, 대기 시간당 38유로입니다. 22~6시 기본 7.30유로. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.pforzheim.de/fileadmin/user_upload/hauptamt/stadtrecht/1_SICHORD/1-4.pdf",
+      "effective": "2024-03-01",
+      "verified": "2026-12-16h",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Baden-Wurttemberg",
+          "Baden-Württemberg"
+        ],
+        "cities": [
+          "Pforzheim"
+        ]
+      }
+    },
+    {
+      "id": "DE-ULM",
+      "country": "DE",
+      "region": "울름",
+      "regionEn": "ULM",
+      "population": 120451,
+      "lat": 48.3984,
+      "lng": 9.9916,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 2000,
+          "unitM": 26.32,
+          "fare": 0.1
+        },
+        {
+          "uptoM": 5000,
+          "unitM": 43.48,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 47.62,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12.5,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 7.58,
+      "surcharges": [],
+      "note": "울름 택시 요금입니다(2023-06-01 기준). 기본 3.90유로, 2km까지 km당 3.80유로, 5km까지 km당 2.30유로, 그 뒤 km당 2.10유로, 대기 시간당 28.80유로입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://Ulm.de/-/media/ulm/zdv/downloads/oeffentliche-bekanntmachungen/2023/maerz-2023/20230330achteverordnungzurnderungderrechtsverordnungberdiefestsetzungder-befrderungsentgelteundbefrd.pdf",
+      "effective": "2023-06-01",
+      "verified": "2026-12-16h",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Baden-Wurttemberg",
+          "Baden-Württemberg"
+        ],
+        "cities": [
+          "Ulm"
+        ]
+      }
+    },
+    {
+      "id": "DE-GOETTINGEN",
+      "country": "DE",
+      "region": "괴팅겐",
+      "regionEn": "GOTTINGEN",
+      "population": 122149,
+      "lat": 51.5344,
+      "lng": 9.9323,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 5.8,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 3000,
+          "unitM": 26.32,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 37.04,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 7.9,
+      "surcharges": [],
+      "note": "괴팅겐 택시 요금(참고용)입니다(2026-11-01 기준). 기본 5.80유로, 3km까지 km당 3.80유로, 그 뒤 km당 2.70유로, 대기 시간당 30유로입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.volksstimme.de/panorama/wo-taxifahren-in-niedersachsen-teurer-wird-4292444",
+      "effective": "2026-11-01",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Lower Saxony",
+          "Niedersachsen"
+        ],
+        "cities": [
+          "Göttingen"
+        ]
+      }
+    },
+    {
+      "id": "DE-STRAUBING",
+      "country": "DE",
+      "region": "슈트라우빙",
+      "regionEn": "STRAUBING",
+      "population": 44580,
+      "lat": 48.8813,
+      "lng": 12.5739,
+      "radiusKm": 5,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 80,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 18.95,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 15.2,
+      "minFare": 4.9,
+      "surcharges": [
+        {
+          "name": "Nacht (22-6)",
+          "startHour": 22,
+          "endHour": 6,
+          "baseFare": 6.4
+        }
+      ],
+      "note": "슈트라우빙 택시 요금입니다(2025-08-01 기준). 기본 4.70유로, km당 2.50유로, 대기 시간당 38유로, 최저 4.90유로입니다. 22~6시 기본 6.40유로. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.lmg.bayern.de/mam/informationen/straubing-stadt.pdf",
+      "effective": "2025-08-01",
+      "verified": "2026-12-16h",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Bavaria",
+          "Bayern"
+        ],
+        "cities": [
+          "Straubing"
+        ]
+      }
+    },
+    {
+      "id": "DE-SCHWEINFURT",
+      "country": "DE",
+      "region": "슈바인푸르트",
+      "regionEn": "SCHWEINFURT",
+      "population": 54012,
+      "lat": 50.0494,
+      "lng": 10.2218,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 3000,
+          "unitM": 71.43,
+          "fare": 0.2
+        },
+        {
+          "uptoM": null,
+          "unitM": 90.91,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 20,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 12.86,
+      "minFare": 4.5,
+      "surcharges": [
+        {
+          "name": "Nacht (22-6)",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 4.06
+        }
+      ],
+      "note": "슈바인푸르트 택시 요금입니다(2023-04-01 기준). 기본 4.30유로, 3km까지 km당 2.80유로, 그 뒤 km당 2.20유로, 대기 시간당 36유로, 최저 4.50유로입니다. 22~6시 3km까지 km당 2.90유로, 그 뒤 km당 2.30유로. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.lmg.bayern.de/mam/informationen/schweinfurt.pdf",
+      "effective": "2023-04-01",
+      "verified": "2026-12-16h",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Bavaria",
+          "Bayern"
+        ],
+        "cities": [
+          "Schweinfurt"
+        ]
+      }
+    },
+    {
+      "id": "DE-MEMMINGEN",
+      "country": "DE",
+      "region": "멤밍겐",
+      "regionEn": "MEMMINGEN",
+      "population": 44192,
+      "lat": 47.9837,
+      "lng": 10.1853,
+      "radiusKm": 5,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 6.2,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 76.92,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 17.14,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 16.16,
+      "minFare": 6.4,
+      "surcharges": [
+        {
+          "name": "Nacht (22-6)",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 3.85
+        }
+      ],
+      "note": "멤밍겐 택시 요금입니다(2023-11-15 기준). 기본 6.20유로, km당 2.60유로, 대기 시간당 42유로, 최저 6.40유로입니다. 22~6시 km당 2.70유로. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.lmg.bayern.de/mam/informationen/memmingen.pdf",
+      "effective": "2023-11-15",
+      "verified": "2026-12-16h",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Bavaria",
+          "Bayern"
+        ],
+        "cities": [
+          "Memmingen"
+        ]
+      }
+    },
+    {
+      "id": "DE-DARMSTADT",
+      "country": "DE",
+      "region": "다름슈타트",
+      "regionEn": "DARMSTADT",
+      "population": 167029,
+      "lat": 49.8717,
+      "lng": 8.6503,
+      "radiusKm": 10,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 90.91,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 20,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 16.36,
+      "surcharges": [],
+      "note": "다름슈타트 택시 요금(참고용)입니다(2022-09-01 기준). 기본 4유로, km당 2.20유로, 대기 시간당 36유로입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.taxi-rechner.de/taxitarif-darmstadt/16",
+      "effective": "2022-09-01",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Hesse",
+          "Hessen"
+        ],
+        "cities": [
+          "Darmstadt"
+        ]
+      }
+    },
+    {
+      "id": "DE-HEIDELBERG",
+      "country": "DE",
+      "region": "하이델베르크",
+      "regionEn": "HEIDELBERG",
+      "population": 143345,
+      "lat": 49.4077,
+      "lng": 8.6908,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 2000,
+          "unitM": 58.82,
+          "fare": 0.2
+        },
+        {
+          "uptoM": null,
+          "unitM": 86.96,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 21.82,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 9.7,
+      "surcharges": [],
+      "note": "하이델베르크 택시 요금(참고용)입니다(2022-08-01 기준). 기본 3.90유로, 2km까지 km당 3.40유로, 그 뒤 km당 2.30유로, 대기 시간당 33유로입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.taxi-rechner.de/taxitarif-heidelberg/84",
+      "effective": "2022-08-01",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Baden-Wurttemberg",
+          "Baden-Württemberg"
+        ],
+        "cities": [
+          "Heidelberg"
+        ],
+        "exclude": [
+          "Berg"
+        ]
+      }
+    },
+    {
+      "id": "DE-KONSTANZ",
+      "country": "DE",
+      "region": "콘스탄츠",
+      "regionEn": "KONSTANZ",
+      "population": 81275,
+      "lat": 47.6603,
+      "lng": 9.1758,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 5000,
+          "unitM": 66.67,
+          "fare": 0.2
+        },
+        {
+          "uptoM": null,
+          "unitM": 71.43,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 18,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 13.33,
+      "surcharges": [
+        {
+          "name": "Nacht (22-6)",
+          "startHour": 22,
+          "endHour": 6,
+          "baseFare": 6.9
+        },
+        {
+          "name": "Sonn- und Feiertage (holidays) ganztägig",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "baseFare": 6.9
+        }
+      ],
+      "note": "콘스탄츠 택시 요금(참고용)입니다(2025-07-01 기준). 기본 4.90유로, 5km까지 km당 3유로, 그 뒤 km당 2.80유로, 대기 시간당 40유로입니다. 22~6시 기본 6.90유로 / 일요일 하루 종일 기본 6.90유로. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.taxi-rechner.de/taxitarif-konstanz/142",
+      "effective": "2025-07-01",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Baden-Wurttemberg",
+          "Baden-Württemberg"
+        ],
+        "cities": [
+          "Konstanz"
+        ]
+      }
+    },
+    {
+      "id": "DE-FRIEDRICHSHAFEN",
+      "country": "DE",
+      "region": "프리드리히스하펜",
+      "regionEn": "FRIEDRICHSHAFEN",
+      "population": 58403,
+      "lat": 47.6569,
+      "lng": 9.4755,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 5000,
+          "unitM": 68.97,
+          "fare": 0.2
+        },
+        {
+          "uptoM": null,
+          "unitM": 74.07,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 18,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 13.79,
+      "surcharges": [
+        {
+          "name": "Nacht (22-6)",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 3.58,
+          "baseFare": 5
+        },
+        {
+          "name": "Sonn- und Feiertage (holidays) ganztägig",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 3.58,
+          "baseFare": 5
+        }
+      ],
+      "note": "프리드리히스하펜 택시 요금(참고용)입니다(2026-04-01 기준). 기본 4.50유로, 5km까지 km당 2.90유로, 그 뒤 km당 2.70유로, 대기 시간당 40유로입니다. 22~6시 기본 5유로, 5km까지 km당 3유로, 그 뒤 km당 2.80유로 / 일요일 하루 종일 기본 5유로, 5km까지 km당 3유로, 그 뒤 km당 2.80유로. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.taxi-rechner.de/taxitarif-bodenseekreis/396",
+      "effective": "2026-04-01",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Baden-Wurttemberg",
+          "Baden-Württemberg"
+        ],
+        "cities": [
+          "Friedrichshafen",
+          "Bodenseekreis",
+          "Überlingen",
+          "Tettnang",
+          "Meersburg",
+          "Markdorf"
+        ]
+      }
+    },
+    {
+      "id": "DE-HILDESHEIM",
+      "country": "DE",
+      "region": "힐데스하임",
+      "regionEn": "HILDESHEIM",
+      "population": 103052,
+      "lat": 52.1508,
+      "lng": 9.9511,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 80,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 25.71,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 11.2,
+      "surcharges": [
+        {
+          "name": "Nacht (23-6)",
+          "startHour": 23,
+          "endHour": 6,
+          "baseFare": 6
+        }
+      ],
+      "note": "힐데스하임 택시 요금(참고용)입니다(2022-09-29 기준). 기본 4유로, km당 2.50유로, 대기 시간당 28유로입니다. 23~6시 기본 6유로. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.taxi-rechner.de/taxitarif-hildesheim/49",
+      "effective": "2022-09-29",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Lower Saxony",
+          "Niedersachsen"
+        ],
+        "cities": [
+          "Hildesheim"
         ]
       }
     },
@@ -65873,6 +69258,963 @@
           "Boerne",
           "Seguin",
           "Anton"
+        ]
+      }
+    },
+    {
+      "id": "US-MONTGOMERYCO",
+      "country": "US",
+      "region": "몽고메리 카운티",
+      "regionEn": "MONTGOMERY COUNTY",
+      "population": 1062061,
+      "lat": 39.084,
+      "lng": -77.1528,
+      "radiusKm": 14,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 321.87,
+          "fare": 0.5
+        }
+      ],
+      "timeUnitSec": 64.29,
+      "timeFare": 0.5,
+      "slowSpeedKmh": 18.02,
+      "surcharges": [
+        {
+          "name": "Night 22-05",
+          "startHour": 22,
+          "endHour": 5,
+          "flat": 1
+        }
+      ],
+      "note": "몽고메리 카운티 전체 택시 요금입니다(2026-02-01 기준). 기본 4달러, 마일당 2.50달러, 대기 시간당 28달러입니다. 22~5시 1달러 추가. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://montgomerycountymd.gov/DOT-DIR/taxi_reg/taximeterrate.html",
+      "effective": "2026-02-01",
+      "verified": "2026-12-16h",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Maryland",
+          "MD"
+        ],
+        "wholeRegion": true,
+        "exclude": [
+          "Baltimore"
+        ]
+      }
+    },
+    {
+      "id": "US-ARLINGTON-VA",
+      "country": "US",
+      "region": "알링턴 카운티",
+      "regionEn": "ARLINGTON",
+      "population": 207627,
+      "lat": 38.881,
+      "lng": -77.1043,
+      "radiusKm": 6,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4.5,
+      "baseDistanceM": 322,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 321.87,
+          "fare": 0.52
+        }
+      ],
+      "timeUnitSec": 56,
+      "timeFare": 0.52,
+      "slowSpeedKmh": 20.69,
+      "surcharges": [],
+      "note": "알링턴 카운티 전체 택시 요금입니다(2026-01-01 기준). 기본 4.50달러(322m 포함), 마일당 2.60달러, 대기 시간당 33.43달러입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.arlingtonva.us/Government/Programs/Transportation/Taxis",
+      "effective": "2026-01-01",
+      "verified": "2026-12-16h",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Virginia",
+          "VA"
+        ],
+        "wholeRegion": true,
+        "exclude": [
+          "Alexandria"
+        ]
+      }
+    },
+    {
+      "id": "US-ALEXANDRIA-VA",
+      "country": "US",
+      "region": "알렉산드리아",
+      "regionEn": "ALEXANDRIA",
+      "population": 159467,
+      "lat": 38.8048,
+      "lng": -77.0469,
+      "radiusKm": 10,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 433.28,
+          "fare": 0.7
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "알렉산드리아 택시 요금입니다(2024-05-18 기준). 기본 5달러, 마일당 2.60달러입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://alexandriava.gov/Taxis",
+      "effective": "2024-05-18",
+      "verified": "2026-12-16h",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Virginia"
+        ],
+        "cities": [
+          "Alexandria"
+        ]
+      }
+    },
+    {
+      "id": "US-FAIRFAX-VA",
+      "country": "US",
+      "region": "페어팩스 카운티",
+      "regionEn": "FAIRFAX COUNTY",
+      "population": 1150309,
+      "lat": 38.8462,
+      "lng": -77.3064,
+      "radiusKm": 12,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 268,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 268.22,
+          "fare": 0.4
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 0.4,
+      "slowSpeedKmh": 16.09,
+      "surcharges": [],
+      "note": "페어팩스 카운티 전체 택시 요금입니다(2024-09-17 기준). 기본 4달러(268m 포함), 마일당 2.40달러, 대기 시간당 24달러입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.fairfaxcounty.gov/cableconsumer/csd/regulation-licensing/taxicab-services",
+      "effective": "2024-09-17",
+      "verified": "2026-12-16h",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Virginia",
+          "VA"
+        ],
+        "wholeRegion": true,
+        "exclude": [
+          "Alexandria"
+        ]
+      }
+    },
+    {
+      "id": "US-RALEIGH",
+      "country": "US",
+      "region": "롤리",
+      "regionEn": "RALEIGH",
+      "population": 482295,
+      "lat": 35.7721,
+      "lng": -78.6386,
+      "radiusKm": 14,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 375.51,
+          "fare": 0.7
+        }
+      ],
+      "timeUnitSec": 140,
+      "timeFare": 0.7,
+      "slowSpeedKmh": 9.66,
+      "surcharges": [],
+      "note": "롤리 택시 요금입니다(2024-05-01 기준). 기본 3달러, 마일당 3달러, 대기 시간당 18달러입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://raleighnc.gov/transportation/services/taxi-fares",
+      "effective": "2024-05-01",
+      "verified": "2026-12-16h",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "North Carolina"
+        ],
+        "cities": [
+          "Raleigh"
+        ]
+      }
+    },
+    {
+      "id": "US-HONOLULU",
+      "country": "US",
+      "region": "호놀룰루",
+      "regionEn": "HONOLULU",
+      "population": 350964,
+      "lat": 21.3069,
+      "lng": -157.8583,
+      "radiusKm": 10,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4.8,
+      "baseDistanceM": 161,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.46
+        }
+      ],
+      "timeUnitSec": 34.5,
+      "timeFare": 0.46,
+      "slowSpeedKmh": 16.79,
+      "surcharges": [
+        {
+          "name": "Rate 3 night 21-05 (non-exempt riders)",
+          "startHour": 21,
+          "endHour": 5,
+          "percent": 13.04,
+          "baseFare": 4.8
+        }
+      ],
+      "note": "호놀룰루 택시 요금입니다. 기본 4.80달러(161m 포함), 마일당 4.60달러, 대기 시간당 48달러입니다. 21~5시 마일당 5.20달러. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.charleystaxi.com/meter-rates",
+      "verified": "2026-12-16h",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Hawaii"
+        ],
+        "cities": [
+          "Honolulu"
+        ],
+        "exclude": [
+          "East Honolulu",
+          "Ist Khonolulu",
+          "Orienta Honoluluo"
+        ]
+      }
+    },
+    {
+      "id": "US-NASHVILLE",
+      "country": "US",
+      "region": "내슈빌",
+      "regionEn": "NASHVILLE",
+      "population": 689447,
+      "lat": 36.1659,
+      "lng": -86.7844,
+      "radiusKm": 14,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 42.86,
+      "timeFare": 0.25,
+      "slowSpeedKmh": 13.52,
+      "surcharges": [],
+      "note": "내슈빌 택시 요금입니다. 기본 5달러, 마일당 2.50달러, 대기 시간당 21달러입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.nashville.gov/tlc/taxicab-rules-and-procedures",
+      "verified": "2026-12-16h",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Tennessee"
+        ],
+        "cities": [
+          "Nashville"
+        ]
+      }
+    },
+    {
+      "id": "US-LOUISVILLE",
+      "country": "US",
+      "region": "루이빌",
+      "regionEn": "LOUISVILLE",
+      "population": 624444,
+      "lat": 38.2542,
+      "lng": -85.7594,
+      "radiusKm": 14,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5.5,
+      "baseDistanceM": 1609,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 441.78,
+          "fare": 0.7
+        }
+      ],
+      "timeUnitSec": 105.62,
+      "timeFare": 0.7,
+      "slowSpeedKmh": 15.06,
+      "surcharges": [],
+      "note": "루이빌 택시 요금입니다(2022-05-11 기준). 기본 5.50달러(1609m 포함), 마일당 2.55달러, 대기 시간당 23.86달러입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://codelibrary.amlegal.com/codes/louisvillemetro/latest/loukymetro/0-0-0-11836",
+      "effective": "2022-05-11",
+      "verified": "2026-12-16h",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Kentucky"
+        ],
+        "cities": [
+          "Louisville"
+        ]
+      }
+    },
+    {
+      "id": "US-OMAHA",
+      "country": "US",
+      "region": "오마하",
+      "regionEn": "OMAHA",
+      "population": 486051,
+      "lat": 41.2563,
+      "lng": -95.9404,
+      "radiusKm": 14,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 2.95,
+      "baseDistanceM": 268,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 146.3,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 28.66,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 18.38,
+      "surcharges": [],
+      "note": "오마하 택시 요금입니다(2021-11-16 기준). 기본 2.95달러(268m 포함), 마일당 2.20달러, 대기 시간당 25.12달러입니다. 요금 구역 밖은 km당 2.25달러인데 반영하지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://psc.nebraska.gov/sites/psc.nebraska.gov/files/doc/B-1801%20City%20Taxi%20Inc.-%20Rate%20Sheet.pdf",
+      "effective": "2021-11-16",
+      "verified": "2026-12-16h",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Nebraska"
+        ],
+        "cities": [
+          "Omaha"
+        ]
+      }
+    },
+    {
+      "id": "US-NEWORLEANS",
+      "country": "US",
+      "region": "뉴올리언스",
+      "regionEn": "NEW ORLEANS",
+      "population": 362701,
+      "lat": 29.9547,
+      "lng": -90.0751,
+      "radiusKm": 10,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 201,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 201.17,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 40,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 18.11,
+      "surcharges": [],
+      "note": "뉴올리언스 택시 요금입니다. 기본 3.50달러(201m 포함), 마일당 2.40달러, 대기 시간당 27달러입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://content.govdelivery.com/attachments/LANOLA/2026/06/10/file_attachments/3680195/35471.pdf",
+      "verified": "2026-12-16h",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Louisiana"
+        ],
+        "cities": [
+          "New Orleans"
+        ]
+      }
+    },
+    {
+      "id": "US-HILLSBOROUGH-FL",
+      "country": "US",
+      "region": "탬파",
+      "regionEn": "TAMPA  HILLSBOROUGH COUNTY",
+      "population": 414547,
+      "lat": 27.9475,
+      "lng": -82.4584,
+      "radiusKm": 14,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 395.28,
+          "fare": 0.7
+        }
+      ],
+      "timeUnitSec": 105,
+      "timeFare": 0.7,
+      "slowSpeedKmh": 13.55,
+      "surcharges": [],
+      "note": "탬파 전체 택시 요금입니다. 기본 3.50달러, 마일당 2.85달러, 대기 시간당 24달러입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.hillstaxfl.gov/other-services/vehicle-for-hire/rates/",
+      "verified": "2026-12-16h",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Florida"
+        ],
+        "wholeRegion": true,
+        "exclude": [
+          "Andover",
+          "East Lake",
+          "Keystone Heights",
+          "Mangonia Park",
+          "University Park",
+          "la ge",
+          "balm bay",
+          "balm bytsh ghardnz",
+          "balm kwst",
+          "balm sbrnghz",
+          "balmytw bay",
+          "rwyal balm bytsh",
+          "wyst balm bytsh",
+          "Key West",
+          "Miami",
+          "Miami Beach",
+          "Hialeah",
+          "Coral Gables",
+          "Doral",
+          "Homestead",
+          "North Miami",
+          "North Miami Beach",
+          "Miami Gardens",
+          "Aventura",
+          "Kendall",
+          "Key Biscayne",
+          "Miami Lakes",
+          "Sweetwater"
+        ]
+      }
+    },
+    {
+      "id": "US-TULSA",
+      "country": "US",
+      "region": "털사",
+      "regionEn": "TULSA",
+      "population": 413066,
+      "lat": 36.154,
+      "lng": -95.9928,
+      "radiusKm": 14,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 2,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 321.87,
+          "fare": 0.4
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 0.4,
+      "slowSpeedKmh": 19.31,
+      "surcharges": [],
+      "note": "털사 택시 요금(참고용)입니다. 기본 2달러, 마일당 2달러, 대기 시간당 24달러입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://flytulsa.com/?p=2297",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Oklahoma"
+        ],
+        "cities": [
+          "Tulsa"
+        ]
+      }
+    },
+    {
+      "id": "US-RHODEISLAND",
+      "country": "US",
+      "region": "로드아일랜드",
+      "regionEn": "RHODE ISLAND  STATEWIDE",
+      "population": 190934,
+      "lat": 41.824,
+      "lng": -71.4128,
+      "radiusKm": 20,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 161,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.4
+        }
+      ],
+      "timeUnitSec": 36,
+      "timeFare": 0.4,
+      "slowSpeedKmh": 16.09,
+      "surcharges": [],
+      "note": "로드아일랜드 전체 택시 요금입니다(2026-05-01 기준). 기본 4달러(161m 포함), 마일당 4달러, 대기 시간당 40달러입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://ripuc.ri.gov/sites/g/files/xkgbur841/files/2026-05/Interim%20Taxi%20Tariff%202026.pdf",
+      "effective": "2026-05-01",
+      "verified": "2026-12-16h",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Rhode Island",
+          "RI"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "US-SAVANNAH",
+      "country": "US",
+      "region": "사바나",
+      "regionEn": "SAVANNAH",
+      "population": 147780,
+      "lat": 32.0835,
+      "lng": -81.0998,
+      "radiusKm": 7,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.23,
+      "baseDistanceM": 268,
+      "distanceTiers": [
+        {
+          "uptoM": 1609,
+          "unitM": 268.22,
+          "fare": 0.54
+        },
+        {
+          "uptoM": null,
+          "unitM": 323.07,
+          "fare": 0.54
+        }
+      ],
+      "timeUnitSec": 77.76,
+      "timeFare": 0.54,
+      "slowSpeedKmh": 12.42,
+      "surcharges": [],
+      "note": "사바나 택시 요금입니다. 기본 3.23달러(268m 포함), 1마일까지 마일당 3.24달러, 그 뒤 마일당 2.69달러, 대기 시간당 25달러입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://savannahairport.com/airport/ground-transportation/taxi-cab-rate-system",
+      "verified": "2026-12-16h",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Georgia"
+        ],
+        "cities": [
+          "Savannah"
+        ]
+      }
+    },
+    {
+      "id": "US-KEYWEST",
+      "country": "US",
+      "region": "키웨스트",
+      "regionEn": "KEY WEST",
+      "population": 25755,
+      "lat": 24.5552,
+      "lng": -81.7816,
+      "radiusKm": 5,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.95,
+      "baseDistanceM": 322,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 321.87,
+          "fare": 0.7
+        }
+      ],
+      "timeUnitSec": 50,
+      "timeFare": 0.7,
+      "slowSpeedKmh": 23.17,
+      "surcharges": [],
+      "note": "키웨스트 택시 요금(참고용)입니다. 기본 3.95달러(322m 포함), 마일당 3.50달러, 대기 시간당 50.40달러입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://eyw.com/taxi",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Florida"
+        ],
+        "cities": [
+          "Key West"
+        ]
+      }
+    },
+    {
+      "id": "US-SALTLAKE",
+      "country": "US",
+      "region": "솔트레이크시티",
+      "regionEn": "SALT LAKE CITY",
+      "population": 215548,
+      "lat": 40.7608,
+      "lng": -111.8911,
+      "radiusKm": 10,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 2.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 489.8,
+          "fare": 0.7
+        }
+      ],
+      "timeUnitSec": 100.8,
+      "timeFare": 0.7,
+      "slowSpeedKmh": 17.49,
+      "surcharges": [],
+      "note": "솔트레이크시티 택시 요금(참고용)입니다(2023-01-01 기준). 기본 2.50달러, 마일당 2.30달러, 대기 시간당 25달러입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.Slcairport.Com/assets/pdfDocuments/Ground-Transportation/Yellow-Cab-Taxi-Rates-JAN23.pdf",
+      "effective": "2023-01-01",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Utah"
+        ],
+        "cities": [
+          "Salt Lake City"
+        ],
+        "exclude": [
+          "Lake City"
+        ]
+      }
+    },
+    {
+      "id": "US-PITTSBURGH",
+      "country": "US",
+      "region": "피츠버그",
+      "regionEn": "PITTSBURGH",
+      "population": 304391,
+      "lat": 40.4406,
+      "lng": -79.9959,
+      "radiusKm": 10,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 2.25,
+      "baseDistanceM": 230,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 643.74,
+          "fare": 0.7
+        }
+      ],
+      "timeUnitSec": 168,
+      "timeFare": 0.7,
+      "slowSpeedKmh": 13.79,
+      "surcharges": [],
+      "note": "피츠버그 택시 요금(참고용)입니다. 기본 2.25달러(230m 포함), 마일당 1.75달러, 대기 시간당 15달러입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://wheelchairtravel.org/pittsburgh-taxis/",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Pennsylvania"
+        ],
+        "cities": [
+          "Pittsburgh"
+        ],
+        "exclude": [
+          "East Pittsburgh"
+        ]
+      }
+    },
+    {
+      "id": "US-INDIANAPOLIS",
+      "country": "US",
+      "region": "인디애나폴리스",
+      "regionEn": "INDIANAPOLIS",
+      "population": 887642,
+      "lat": 39.7684,
+      "lng": -86.158,
+      "radiusKm": 14,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 563.27,
+          "fare": 0.7
+        }
+      ],
+      "timeUnitSec": 105,
+      "timeFare": 0.7,
+      "slowSpeedKmh": 19.31,
+      "surcharges": [],
+      "note": "인디애나폴리스 택시 요금(참고용)입니다. 기본 3달러, 마일당 2달러, 대기 시간당 24달러입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://wheelchairtravel.org/indianapolis/taxis",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Indiana"
+        ],
+        "cities": [
+          "Indianapolis"
+        ]
+      }
+    },
+    {
+      "id": "US-MEMPHIS",
+      "country": "US",
+      "region": "멤피스",
+      "regionEn": "MEMPHIS",
+      "population": 633104,
+      "lat": 35.1495,
+      "lng": -90.049,
+      "radiusKm": 14,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 2,
+      "baseDistanceM": 179,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 178.82,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 36,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 17.88,
+      "surcharges": [],
+      "note": "멤피스 택시 요금(참고용)입니다. 기본 2달러(179m 포함), 마일당 1.80달러, 대기 시간당 20달러입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.welcomepickups.com/memphis/taxi/",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Tennessee"
+        ],
+        "cities": [
+          "Memphis"
+        ]
+      }
+    },
+    {
+      "id": "US-FORTWORTH",
+      "country": "US",
+      "region": "포트워스",
+      "regionEn": "FORT WORTH",
+      "population": 1008106,
+      "lat": 32.7254,
+      "lng": -97.3208,
+      "radiusKm": 20,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 2.25,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 178.82,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "포트워스 택시 요금(참고용)입니다(2016-09-26 기준). 기본 2.25달러, 마일당 1.80달러입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.fortworthtexas.gov/files/assets/public/tpw/documents/rates.pdf",
+      "effective": "2016-09-26",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Texas"
+        ],
+        "cities": [
+          "Fort Worth"
+        ]
+      }
+    },
+    {
+      "id": "US-CAMBRIDGE-MA",
+      "country": "US",
+      "region": "케임브리지",
+      "regionEn": "CAMBRIDGE",
+      "population": 110402,
+      "lat": 42.3751,
+      "lng": -71.1056,
+      "radiusKm": 7,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.8,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 201.17,
+          "fare": 0.5
+        }
+      ],
+      "timeUnitSec": 56.25,
+      "timeFare": 0.5,
+      "slowSpeedKmh": 12.87,
+      "surcharges": [],
+      "note": "케임브리지 택시 요금입니다(2024-03-15 기준). 기본 3.80달러, 마일당 4달러, 대기 시간당 32달러입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.cambridgema.gov:443/-/media/Files/licensecommission/Hackney/metertaxifeesupdated2024.pdf",
+      "effective": "2024-03-15",
+      "verified": "2026-12-16h",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Massachusetts"
+        ],
+        "cities": [
+          "Cambridge"
+        ],
+        "exclude": [
+          "East Cambridge",
+          "West Cambridge/Harvard Square",
+          "Cambridge Crossing",
+          "Kleines Cambridge",
+          "Le Petit Cambridge",
+          "Little Cambridge",
+          "Pequenos Cambridge",
+          "Cambridge Farms"
+        ]
+      }
+    },
+    {
+      "id": "US-SANJOSE",
+      "country": "US",
+      "region": "새너제이",
+      "regionEn": "SAN JOSE",
+      "population": 997368,
+      "lat": 37.3394,
+      "lng": -121.895,
+      "radiusKm": 14,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 15,
+      "baseDistanceM": 1609,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 250.34,
+          "fare": 0.7
+        }
+      ],
+      "timeUnitSec": 21,
+      "timeFare": 0.7,
+      "slowSpeedKmh": 42.92,
+      "surcharges": [],
+      "note": "새너제이 택시 요금입니다(2025-03-20 기준). 기본 15달러(1609m 포함), 마일당 4.50달러, 대기 시간당 120달러입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.sanjoseca.gov/home/showpublisheddocument/119778/638785955517300000",
+      "effective": "2025-03-20",
+      "verified": "2026-12-16h",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "California"
+        ],
+        "cities": [
+          "San Jose"
+        ],
+        "exclude": [
+          "South San Jose Hills",
+          "Mission San Jose"
+        ]
+      }
+    },
+    {
+      "id": "US-BIRMINGHAM-AL",
+      "country": "US",
+      "region": "버밍햄",
+      "regionEn": "BIRMINGHAM",
+      "population": 196357,
+      "lat": 33.5207,
+      "lng": -86.8025,
+      "radiusKm": 10,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 402,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 201.17,
+          "fare": 0.32
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "버밍햄 택시 요금(참고용)입니다(2022-06-01 기준). 기본 3달러(402m 포함), 마일당 2.56달러입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.birminghamalcitycouncil.org/wp-content/uploads/2022/06/AMENDED-TAXI-RATES-AND-TEMPORARY-SURCHARGE-ORDINANCE.pdf",
+      "effective": "2022-06-01",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Alabama"
+        ],
+        "cities": [
+          "Birmingham"
         ]
       }
     },
