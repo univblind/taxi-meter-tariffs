@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 38,
+  "version": 39,
   "updated": "2026-12-17",
   "countries": [
     {
@@ -83107,6 +83107,134 @@
       }
     },
     {
+      "id": "ES-TELDE",
+      "country": "ES",
+      "region": "텔데",
+      "regionEn": "TELDE",
+      "population": 123265,
+      "lat": 27.9924,
+      "lng": -15.4192,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.95,
+      "baseDistanceM": 1032,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 62.5,
+          "fare": 0.05
+        }
+      ],
+      "timeUnitSec": 11.02,
+      "timeFare": 0.05,
+      "slowSpeedKmh": 20.42,
+      "surcharges": [
+        {
+          "name": "Nocturna",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 6.25,
+          "baseFare": 3.6
+        },
+        {
+          "name": "Domingos y festivos",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 6.25,
+          "baseFare": 3.6
+        }
+      ],
+      "note": "텔데 택시 요금입니다(2023 기준). 기본 2.95유로(1032m 포함), km당 0.80유로, 대기 시간당 16.34유로입니다. 22~6시 기본 3.60유로, km당 0.85유로 / 일요일 6~22시 기본 3.60유로, km당 0.85유로. 2026년 인상안(기본 3.20유로, km당 0.85유로)은 카나리아 정부 승인을 기다리고 있습니다. 공휴일에도 밤 요금을 받습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://teldeactualidad.com/archive/154812/el-gobierno-canario-aprueba-la-nueva-tarifa-de-taxis-en-telde-con-una-subida-de-entre-el-15-y-el-26",
+      "effective": "2023",
+      "verified": "2026-12-17",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Canary Islands",
+          "Canarias",
+          "Islas Canarias"
+        ],
+        "cities": [
+          "Telde"
+        ]
+      }
+    },
+    {
+      "id": "ES-TERRASSA",
+      "country": "ES",
+      "region": "테라사",
+      "regionEn": "TERRASSA",
+      "population": 218535,
+      "lat": 41.5667,
+      "lng": 2.0167,
+      "radiusKm": 10,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.1,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 40.98,
+          "fare": 0.05
+        }
+      ],
+      "timeUnitSec": 8.11,
+      "timeFare": 0.05,
+      "slowSpeedKmh": 18.19,
+      "surcharges": [
+        {
+          "name": "Mòdul 3",
+          "startHour": 21,
+          "endHour": 7,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 27.05,
+          "baseFare": 4.2
+        },
+        {
+          "name": "Mòdul 2",
+          "startHour": 21,
+          "endHour": 7,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "percent": 5.74,
+          "baseFare": 3.35
+        }
+      ],
+      "note": "테라사 택시 요금(참고용)입니다(2025 기준). 기본 3.10유로, km당 1.22유로, 대기 시간당 22.20유로입니다. 월·화·수·목·금요일 21~7시 기본 3.35유로, km당 1.29유로 / 일·토요일 21~7시 기본 4.20유로, km당 1.55유로. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 기본요금은 2025년, km당·대기 요금은 2023년 값이라 실제는 조금 더 비쌀 수 있습니다. 집 앞 호출은 2.55유로, 5명 이상은 4.30유로가 더 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.diarideterrassa.com/terrassa/2023/12/11/terrassa-puja-les-tarifes-del-taxi-i-dels-aparcaments/",
+      "effective": "2025",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Catalonia",
+          "Catalunya",
+          "Cataluña"
+        ],
+        "cities": [
+          "Terrassa",
+          "Tarrasa"
+        ]
+      }
+    },
+    {
       "id": "PT-LISBON",
       "country": "PT",
       "region": "리스본",
@@ -93723,6 +93851,1046 @@
         "cities": [
           "Mar del Plata",
           "Batán"
+        ]
+      }
+    },
+    {
+      "id": "AR-SALTA",
+      "country": "AR",
+      "region": "살타",
+      "regionEn": "SALTA",
+      "population": 520683,
+      "lat": -24.8065,
+      "lng": -65.42,
+      "radiusKm": 14,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 1280,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 128
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 128,
+      "slowSpeedKmh": 6,
+      "surcharges": [
+        {
+          "name": "Tarifa nocturna",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 20.31,
+          "baseFare": 1536
+        },
+        {
+          "name": "Domingos y feriados",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 20.31,
+          "baseFare": 1536
+        },
+        {
+          "name": "Sábado tarde",
+          "startHour": 13,
+          "endHour": 22,
+          "days": [
+            6
+          ],
+          "percent": 20.31,
+          "baseFare": 1536
+        }
+      ],
+      "note": "살타 택시 요금입니다(2026-12-01 기준). 기본 1,280아르헨티나 페소, km당 1,280아르헨티나 페소, 대기 시간당 7,680아르헨티나 페소입니다. 22~6시 기본 1,536아르헨티나 페소, km당 1,540아르헨티나 페소 / 일요일 6~22시 기본 1,536아르헨티나 페소, km당 1,540아르헨티나 페소 / 토요일 13~22시 기본 1,536아르헨티나 페소, km당 1,540아르헨티나 페소. 토요일 13시 이후와 일요일·공휴일에도 밤 요금을 받습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.quepasasalta.com.ar/salta/taxis-y-remis-tarifas-diciembre-cuanto-viene/",
+      "effective": "2026-12-01",
+      "verified": "2026-12-17",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Salta",
+          "Salta Province",
+          "Provincia de Salta",
+          "Provincia del Salta"
+        ],
+        "cities": [
+          "Salta"
+        ]
+      }
+    },
+    {
+      "id": "AR-SANTAFE",
+      "country": "AR",
+      "region": "산타페",
+      "regionEn": "SANTA FE",
+      "population": 391164,
+      "lat": -31.6488,
+      "lng": -60.7087,
+      "radiusKm": 10,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 1790,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 130,
+          "fare": 179
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Tarifa nocturna",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 15.08,
+          "baseFare": 2058
+        }
+      ],
+      "note": "산타페 택시 요금입니다(2026-07-11 기준). 기본 1,790아르헨티나 페소, km당 1,376.92아르헨티나 페소입니다. 22~6시 기본 2,058아르헨티나 페소, km당 1,584.62아르헨티나 페소. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.cfin.com.ar/ciudad/aumento-tarifas-taxis-santa-fe-julio-2026/",
+      "effective": "2026-07-11",
+      "verified": "2026-12-17",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Santa Fe",
+          "Santa Fe Province",
+          "Provincia de Santa Fe",
+          "Provincia del Santa Fe"
+        ],
+        "cities": [
+          "Santa Fe"
+        ]
+      }
+    },
+    {
+      "id": "AR-POSADAS",
+      "country": "AR",
+      "region": "포사다스",
+      "regionEn": "POSADAS",
+      "population": 305874,
+      "lat": -27.3918,
+      "lng": -55.9238,
+      "radiusKm": 10,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 1300,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 120
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "포사다스 택시 요금입니다(2025-12-10 기준). 기본 1,300아르헨티나 페소, km당 1,200아르헨티나 페소입니다. 2026년 12월 3일에 요금 조정 공청회가 열려 곧 바뀔 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.fracran.com.ar/noticias/2026-12-03-posadas-taxis-audiencia-tarifa",
+      "effective": "2025-12-10",
+      "verified": "2026-12-17",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Misiones",
+          "Misiones Province",
+          "Provincia de Misiones",
+          "Provincia del Misiones"
+        ],
+        "cities": [
+          "Posadas"
+        ]
+      }
+    },
+    {
+      "id": "AR-BAHIABLANCA",
+      "country": "AR",
+      "region": "바이아블랑카",
+      "regionEn": "BAHIA BLANCA",
+      "population": 299101,
+      "lat": -38.7176,
+      "lng": -62.2655,
+      "radiusKm": 10,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 2153,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 161
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "바이아블랑카 택시 요금입니다(2026-06-18 기준). 기본 2,153아르헨티나 페소, km당 1,610아르헨티나 페소입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.villamitredigital.com/post/desde-hoy-vale-m%C3%A1s-andar-en-taxi-en-bah%C3%ADa-blanca",
+      "effective": "2026-06-18",
+      "verified": "2026-12-17",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Buenos Aires",
+          "Buenos Aires Province",
+          "Provincia de Buenos Aires",
+          "Provincia del Buenos Aires"
+        ],
+        "cities": [
+          "Bahía Blanca",
+          "Bahia Blanca"
+        ]
+      }
+    },
+    {
+      "id": "AR-JUJUY",
+      "country": "AR",
+      "region": "산살바도르데후후이",
+      "regionEn": "SAN SALVADOR DE JUJUY",
+      "population": 257970,
+      "lat": -24.1928,
+      "lng": -65.2934,
+      "radiusKm": 10,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 1070,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 107
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Tarifa nocturna",
+          "startHour": 22,
+          "endHour": 5,
+          "percent": 27.1,
+          "baseFare": 1360
+        },
+        {
+          "name": "Domingos y feriados",
+          "startHour": 5,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 27.1,
+          "baseFare": 1360
+        }
+      ],
+      "note": "산살바도르데후후이 택시 요금입니다(2026-02-18 기준). 기본 1,070아르헨티나 페소, km당 1,070아르헨티나 페소입니다. 22~5시 기본 1,360아르헨티나 페소, km당 1,360아르헨티나 페소 / 일요일 5~22시 기본 1,360아르헨티나 페소, km당 1,360아르헨티나 페소. 일요일·공휴일에도 밤 요금을 받습니다. 합승 택시(Taxi Compartido)는 1인당 정액으로 따로 받습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.sansalvadordejujuy.gob.ar/nueva-tarifa-para-el-transporte-alternativo-de-pasajeros/",
+      "effective": "2026-02-18",
+      "verified": "2026-12-17",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Jujuy",
+          "Jujuy Province",
+          "Provincia de Jujuy",
+          "Provincia del Jujuy"
+        ],
+        "cities": [
+          "San Salvador de Jujuy"
+        ]
+      }
+    },
+    {
+      "id": "AR-SANTIAGOESTERO",
+      "country": "AR",
+      "region": "산티아고델에스테로",
+      "regionEn": "SANTIAGO DEL ESTERO",
+      "population": 252192,
+      "lat": -27.8005,
+      "lng": -64.2629,
+      "radiusKm": 10,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 1000,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 100,
+      "slowSpeedKmh": 6,
+      "surcharges": [
+        {
+          "name": "Tarifa nocturna",
+          "startHour": 23,
+          "endHour": 6,
+          "percent": 25,
+          "baseFare": 1250
+        },
+        {
+          "name": "Domingos y feriados",
+          "startHour": 6,
+          "endHour": 23,
+          "days": [
+            0
+          ],
+          "percent": 25,
+          "baseFare": 1250
+        }
+      ],
+      "note": "산티아고델에스테로 택시 요금입니다(2026-03 기준). 기본 1,000아르헨티나 페소, km당 1,000아르헨티나 페소, 대기 시간당 6,000아르헨티나 페소입니다. 23~6시 기본 1,250아르헨티나 페소, km당 1,250아르헨티나 페소 / 일요일 6~23시 기본 1,250아르헨티나 페소, km당 1,250아르헨티나 페소. 일요일·공휴일에도 밤 요금을 받습니다. 밤 요금이 끝나는 시각(6시)은 확인이 덜 된 값입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.elliberal.com.ar/nota/74810/2026/03/el-deliberativo-capitalino-aprobo-nuevo-cuadro-tarifario-para-taxis-y-radiotaxis-con-un-25-en-porciento--de-suba",
+      "effective": "2026-03",
+      "verified": "2026-12-17",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Santiago del Estero",
+          "Santiago del Estero Province",
+          "Provincia de Santiago del Estero",
+          "Provincia del Santiago del Estero"
+        ],
+        "cities": [
+          "Santiago del Estero",
+          "Santiago del Estero Capital"
+        ]
+      }
+    },
+    {
+      "id": "AR-COMODORO",
+      "country": "AR",
+      "region": "코모도로리바다비아",
+      "regionEn": "COMODORO RIVADAVIA",
+      "population": 140850,
+      "lat": -45.8626,
+      "lng": -67.494,
+      "radiusKm": 7,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 2933,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 80,
+          "fare": 97.75
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Tarifa nocturna",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 15.29,
+          "baseFare": 3381
+        }
+      ],
+      "note": "코모도로리바다비아 택시 요금입니다(2026-12-01 기준). 기본 2,933아르헨티나 페소, km당 1,221.88아르헨티나 페소입니다. 22~6시 기본 3,381아르헨티나 페소, km당 1,408.75아르헨티나 페소. 밤 요금 시간(22시~06시)은 확인이 덜 된 값입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://comodoro24.com.ar/el-concejo-deliberante-aprobo-por-unanimidad-la-actualizacion-de-la-tarifa-de-taxis/",
+      "effective": "2026-12-01",
+      "verified": "2026-12-17",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Chubut",
+          "Chubut Province",
+          "Provincia de Chubut",
+          "Provincia del Chubut"
+        ],
+        "cities": [
+          "Comodoro Rivadavia"
+        ]
+      }
+    },
+    {
+      "id": "AR-TRELEW",
+      "country": "AR",
+      "region": "트렐레우",
+      "regionEn": "TRELEW",
+      "population": 97915,
+      "lat": -43.249,
+      "lng": -65.305,
+      "radiusKm": 7,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 2100,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 169
+        }
+      ],
+      "timeUnitSec": 45,
+      "timeFare": 169,
+      "slowSpeedKmh": 8,
+      "surcharges": [
+        {
+          "name": "Tarifa nocturna",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 20.12,
+          "baseFare": 2500
+        }
+      ],
+      "note": "트렐레우 택시 요금입니다(2026-04-01 기준). 기본 2,100아르헨티나 페소, km당 1,690아르헨티나 페소, 대기 시간당 13,520아르헨티나 페소입니다. 22~6시 기본 2,500아르헨티나 페소, km당 2,030아르헨티나 페소. 시 밖으로 나가면 km당 2,100페소입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.elchubut.com.ar/trelew/2026-3-19-11-54-0-trelew-se-aprobo-el-aumento-de-la-tarifa-de-taxis-en-la-ciudad",
+      "effective": "2026-04-01",
+      "verified": "2026-12-17",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Chubut",
+          "Chubut Province",
+          "Provincia de Chubut",
+          "Provincia del Chubut"
+        ],
+        "cities": [
+          "Trelew"
+        ]
+      }
+    },
+    {
+      "id": "AR-SANJUAN",
+      "country": "AR",
+      "region": "산후안",
+      "regionEn": "SAN JUAN",
+      "population": 109123,
+      "lat": -31.5373,
+      "lng": -68.5257,
+      "radiusKm": 7,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 1386,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 92.4
+        }
+      ],
+      "timeUnitSec": 40,
+      "timeFare": 92.4,
+      "slowSpeedKmh": 9,
+      "surcharges": [
+        {
+          "name": "Tarifa nocturna",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 9.31,
+          "baseFare": 1501
+        }
+      ],
+      "note": "산후안 택시 요금(참고용)입니다(2025-12-01 기준). 기본 1,386아르헨티나 페소, km당 924아르헨티나 페소, 대기 시간당 8,316아르헨티나 페소입니다. 22~6시 기본 1,501아르헨티나 페소, km당 1,010아르헨티나 페소. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 2025년 12월 주 정부 결의 기준이며, 2026년 11월 기사 노조는 기본요금이 1,100페소쯤이라고 말해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.tiempodesanjuan.com/san-juan/san-juan-actualizo-las-tarifas-taxis-y-remises-aumentaran-un-40-el-1-diciembre-n417777",
+      "effective": "2025-12-01",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "San Juan",
+          "San Juan Province",
+          "Provincia de San Juan",
+          "Provincia del San Juan"
+        ],
+        "cities": [
+          "San Juan",
+          "Rawson",
+          "Chimbas",
+          "Rivadavia",
+          "Santa Lucía",
+          "Pocito",
+          "Villa Krause"
+        ]
+      }
+    },
+    {
+      "id": "AR-SANLUIS",
+      "country": "AR",
+      "region": "산루이스",
+      "regionEn": "SAN LUIS",
+      "population": 169947,
+      "lat": -33.2914,
+      "lng": -66.3247,
+      "radiusKm": 10,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 981,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 130,
+          "fare": 97
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 97,
+      "slowSpeedKmh": 7.8,
+      "surcharges": [
+        {
+          "name": "Tarifa nocturna",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 19.59,
+          "baseFare": 1177
+        },
+        {
+          "name": "Domingos y feriados",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 19.59,
+          "baseFare": 1177
+        }
+      ],
+      "note": "산루이스 택시 요금입니다(2026-11 기준). 기본 981아르헨티나 페소, km당 746.15아르헨티나 페소, 대기 시간당 5,820아르헨티나 페소입니다. 22~6시 기본 1,177아르헨티나 페소, km당 892.31아르헨티나 페소 / 일·토요일 6~22시 기본 1,177아르헨티나 페소, km당 892.31아르헨티나 페소. 토·일요일과 공휴일에도 밤 요금을 받습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.sanluisreal.com.ar/2026/11/20/el-concejo-deliberante-aprobo-un-nuevo-aumento-para-la-tarifa-de-taxis/",
+      "effective": "2026-11",
+      "verified": "2026-12-17",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "San Luis",
+          "San Luis Province",
+          "Provincia de San Luis",
+          "Provincia del San Luis"
+        ],
+        "cities": [
+          "San Luis"
+        ]
+      }
+    },
+    {
+      "id": "AR-TANDIL",
+      "country": "AR",
+      "region": "탄딜",
+      "regionEn": "TANDIL",
+      "population": 115877,
+      "lat": -37.3287,
+      "lng": -59.1369,
+      "radiusKm": 7,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 2100,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 116,
+          "fare": 210
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 210,
+      "slowSpeedKmh": 6.96,
+      "surcharges": [
+        {
+          "name": "Tarifa nocturna",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 20,
+          "baseFare": 2520
+        }
+      ],
+      "note": "탄딜 택시 요금입니다(2026-07-01 기준). 기본 2,100아르헨티나 페소, km당 1,810.35아르헨티나 페소, 대기 시간당 12,600아르헨티나 페소입니다. 22~6시 기본 2,520아르헨티나 페소, km당 2,172.41아르헨티나 페소. 시가지 밖은 포장도로 km당 1,116페소(밤 1,339페소)입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.laopiniondetandil.com.ar/2026/06/26/viajas-en-taxi-se-aprobo-un-nuevo-aumento-y-asi-quedaron-las-tarifas-en-tandil/",
+      "effective": "2026-07-01",
+      "verified": "2026-12-17",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Buenos Aires",
+          "Buenos Aires Province",
+          "Provincia de Buenos Aires",
+          "Provincia del Buenos Aires"
+        ],
+        "cities": [
+          "Tandil"
+        ]
+      }
+    },
+    {
+      "id": "AR-SANTAROSA",
+      "country": "AR",
+      "region": "산타로사",
+      "regionEn": "SANTA ROSA",
+      "population": 102860,
+      "lat": -36.6162,
+      "lng": -64.2899,
+      "radiusKm": 7,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 1800,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 90,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "산타로사 택시 요금(참고용)입니다(2026-01 기준). 기본 1,800아르헨티나 페소, km당 1,111.11아르헨티나 페소입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 2026년 11월 새 조례는 요금을 휘발유 값(기본 1.5리터, 90m마다 0.1리터)에 맞추기로 해 곧 바뀔 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://diariotextual.com/inicio/index.php/2026/01/07/taxistas-de-santa-rosa-no-suben-tarifas-para-que-el-servicio-no-siga-cayendo-falta-trabajo-y-no-hay-plata/",
+      "effective": "2026-01",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "La Pampa",
+          "La Pampa Province",
+          "Provincia de La Pampa",
+          "Provincia del La Pampa"
+        ],
+        "cities": [
+          "Santa Rosa"
+        ]
+      }
+    },
+    {
+      "id": "AR-LARIOJA",
+      "country": "AR",
+      "region": "라리오하",
+      "regionEn": "LA RIOJA",
+      "population": 178872,
+      "lat": -29.4133,
+      "lng": -66.8564,
+      "radiusKm": 10,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 1150,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 120
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 120,
+      "slowSpeedKmh": 12,
+      "surcharges": [
+        {
+          "name": "Tarifa nocturna",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 16.67,
+          "baseFare": 1380
+        },
+        {
+          "name": "Domingos y feriados",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 16.67,
+          "baseFare": 1380
+        }
+      ],
+      "note": "라리오하 택시 요금입니다(2025-12 기준). 기본 1,150아르헨티나 페소, km당 1,200아르헨티나 페소, 대기 시간당 14,400아르헨티나 페소입니다. 22~6시 기본 1,380아르헨티나 페소, km당 1,400아르헨티나 페소 / 일·토요일 6~22시 기본 1,380아르헨티나 페소, km당 1,400아르헨티나 페소. 주말·공휴일에도 밤 요금을 받습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://laredlarioja.com.ar/aprobaron-el-presupuesto-2026-la-impositiva-y-la-actualizacion-de-tarifas-para-taxis-y-remises/",
+      "effective": "2025-12",
+      "verified": "2026-12-17",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "La Rioja",
+          "La Rioja Province",
+          "Provincia de La Rioja",
+          "Provincia del La Rioja"
+        ],
+        "cities": [
+          "La Rioja"
+        ]
+      }
+    },
+    {
+      "id": "AR-CATAMARCA",
+      "country": "AR",
+      "region": "카타마르카",
+      "regionEn": "SAN FERNANDO DEL VALLE DE CATAMARCA",
+      "population": 159139,
+      "lat": -28.4696,
+      "lng": -65.7852,
+      "radiusKm": 10,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 1150,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 110
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Tarifa nocturna",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 9.09,
+          "baseFare": 1300
+        }
+      ],
+      "note": "카타마르카 택시 요금(참고용)입니다(2025-03 기준). 기본 1,150아르헨티나 페소, km당 1,100아르헨티나 페소입니다. 22~6시 기본 1,300아르헨티나 페소, km당 1,200아르헨티나 페소. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 2025년 3월 값이라 그 뒤 올랐을 수 있습니다. 밤 시간(22시~06시)은 확인이 덜 된 값입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.catamarcactual.com.ar/economia/2025/3/20/aumento-la-tarifa-de-taxis-remises-cuanto-vas-pagar-partir-de-ahora-268633.html",
+      "effective": "2025-03",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Catamarca",
+          "Catamarca Province",
+          "Provincia de Catamarca",
+          "Provincia del Catamarca"
+        ],
+        "cities": [
+          "San Fernando del Valle de Catamarca",
+          "Catamarca"
+        ]
+      }
+    },
+    {
+      "id": "AR-SANNICOLAS",
+      "country": "AR",
+      "region": "산니콜라스",
+      "regionEn": "SAN NICOLAS DE LOS ARROYOS",
+      "population": 134217,
+      "lat": -33.3342,
+      "lng": -60.2108,
+      "radiusKm": 7,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 1800,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 115
+        }
+      ],
+      "timeUnitSec": 81.18,
+      "timeFare": 115,
+      "slowSpeedKmh": 4.43,
+      "surcharges": [],
+      "note": "산니콜라스 택시 요금(참고용)입니다(2025-04-10 기준). 기본 1,800아르헨티나 페소, km당 1,150아르헨티나 페소, 대기 시간당 5,100아르헨티나 페소입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 2025년 4월 값이라 그 뒤 올랐을 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.opinandosannicolas.ar/2025/04/el-hcd-de-san-nicolas-aprobo-suba-en-tarifas-de-taxis-y-remises/",
+      "effective": "2025-04-10",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Buenos Aires",
+          "Buenos Aires Province",
+          "Provincia de Buenos Aires",
+          "Provincia del Buenos Aires"
+        ],
+        "cities": [
+          "San Nicolás de los Arroyos",
+          "San Nicolás",
+          "San Nicolas"
+        ]
+      }
+    },
+    {
+      "id": "AR-SANRAFAEL",
+      "country": "AR",
+      "region": "산라파엘",
+      "regionEn": "SAN RAFAEL",
+      "population": 118009,
+      "lat": -34.6153,
+      "lng": -68.3324,
+      "radiusKm": 7,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 1919,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 80,
+          "fare": 107
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 107,
+      "slowSpeedKmh": 4.8,
+      "surcharges": [
+        {
+          "name": "Tarifa nocturna",
+          "startHour": 22,
+          "endHour": 5,
+          "percent": 13.08,
+          "baseFare": 2291
+        }
+      ],
+      "note": "산라파엘 택시 요금입니다(2026-07-15 기준). 기본 1,919아르헨티나 페소, km당 1,337.5아르헨티나 페소, 대기 시간당 6,420아르헨티나 페소입니다. 22~5시 기본 2,291아르헨티나 페소, km당 1,512.5아르헨티나 페소. 주 정부가 정한 최고 요금입니다. 한 구간 길이(80m)는 멘도사 광역과 같다고 보았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.elsol.com.ar/wp-content/uploads/2026/07/pedido_320741_14072026.pdf",
+      "effective": "2026-07-15",
+      "verified": "2026-12-17",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Mendoza",
+          "Mendoza Province",
+          "Provincia de Mendoza",
+          "Provincia del Mendoza"
+        ],
+        "cities": [
+          "San Rafael"
+        ]
+      }
+    },
+    {
+      "id": "AR-SANMARTINMZA",
+      "country": "AR",
+      "region": "산마르틴(멘도사)",
+      "regionEn": "SAN MARTIN",
+      "population": 82549,
+      "lat": -33.0834,
+      "lng": -68.4731,
+      "radiusKm": 7,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 1919,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 80,
+          "fare": 107
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 107,
+      "slowSpeedKmh": 4.8,
+      "surcharges": [
+        {
+          "name": "Tarifa nocturna",
+          "startHour": 22,
+          "endHour": 5,
+          "percent": 13.08,
+          "baseFare": 2291
+        }
+      ],
+      "note": "산마르틴(멘도사) 택시 요금입니다(2026-07-15 기준). 기본 1,919아르헨티나 페소, km당 1,337.5아르헨티나 페소, 대기 시간당 6,420아르헨티나 페소입니다. 22~5시 기본 2,291아르헨티나 페소, km당 1,512.5아르헨티나 페소. 주 정부가 정한 최고 요금입니다. 한 구간 길이(80m)는 멘도사 광역과 같다고 보았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.elsol.com.ar/wp-content/uploads/2026/07/pedido_320741_14072026.pdf",
+      "effective": "2026-07-15",
+      "verified": "2026-12-17",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Mendoza",
+          "Mendoza Province",
+          "Provincia de Mendoza",
+          "Provincia del Mendoza"
+        ],
+        "cities": [
+          "San Martín",
+          "San Martin"
+        ]
+      }
+    },
+    {
+      "id": "AR-TUNUYAN",
+      "country": "AR",
+      "region": "투누얀",
+      "regionEn": "TUNUYAN",
+      "population": 38367,
+      "lat": -33.5812,
+      "lng": -69.0154,
+      "radiusKm": 5,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 1919,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 80,
+          "fare": 107
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 107,
+      "slowSpeedKmh": 4.8,
+      "surcharges": [
+        {
+          "name": "Tarifa nocturna",
+          "startHour": 22,
+          "endHour": 5,
+          "percent": 13.08,
+          "baseFare": 2291
+        }
+      ],
+      "note": "투누얀 택시 요금입니다(2026-07-15 기준). 기본 1,919아르헨티나 페소, km당 1,337.5아르헨티나 페소, 대기 시간당 6,420아르헨티나 페소입니다. 22~5시 기본 2,291아르헨티나 페소, km당 1,512.5아르헨티나 페소. 주 정부가 정한 최고 요금입니다. 한 구간 길이(80m)는 멘도사 광역과 같다고 보았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.elsol.com.ar/wp-content/uploads/2026/07/pedido_320741_14072026.pdf",
+      "effective": "2026-07-15",
+      "verified": "2026-12-17",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Mendoza",
+          "Mendoza Province",
+          "Provincia de Mendoza",
+          "Provincia del Mendoza"
+        ],
+        "cities": [
+          "Tunuyán",
+          "Tunuyan"
+        ]
+      }
+    },
+    {
+      "id": "AR-GENERALALVEAR",
+      "country": "AR",
+      "region": "헤네랄알베아르",
+      "regionEn": "GENERAL ALVEAR",
+      "population": 35626,
+      "lat": -34.9775,
+      "lng": -67.6962,
+      "radiusKm": 5,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 1919,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 80,
+          "fare": 107
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 107,
+      "slowSpeedKmh": 4.8,
+      "surcharges": [
+        {
+          "name": "Tarifa nocturna",
+          "startHour": 22,
+          "endHour": 5,
+          "percent": 13.08,
+          "baseFare": 2291
+        }
+      ],
+      "note": "헤네랄알베아르 택시 요금입니다(2026-07-15 기준). 기본 1,919아르헨티나 페소, km당 1,337.5아르헨티나 페소, 대기 시간당 6,420아르헨티나 페소입니다. 22~5시 기본 2,291아르헨티나 페소, km당 1,512.5아르헨티나 페소. 주 정부가 정한 최고 요금입니다. 한 구간 길이(80m)는 멘도사 광역과 같다고 보았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.elsol.com.ar/wp-content/uploads/2026/07/pedido_320741_14072026.pdf",
+      "effective": "2026-07-15",
+      "verified": "2026-12-17",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Mendoza",
+          "Mendoza Province",
+          "Provincia de Mendoza",
+          "Provincia del Mendoza"
+        ],
+        "cities": [
+          "General Alvear"
+        ]
+      }
+    },
+    {
+      "id": "AR-MALARGUE",
+      "country": "AR",
+      "region": "말라르구에",
+      "regionEn": "MALARGUE",
+      "population": 27355,
+      "lat": -35.4779,
+      "lng": -69.5852,
+      "radiusKm": 5,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 1919,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 80,
+          "fare": 107
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 107,
+      "slowSpeedKmh": 4.8,
+      "surcharges": [
+        {
+          "name": "Tarifa nocturna",
+          "startHour": 22,
+          "endHour": 5,
+          "percent": 13.08,
+          "baseFare": 2291
+        }
+      ],
+      "note": "말라르구에 택시 요금입니다(2026-07-15 기준). 기본 1,919아르헨티나 페소, km당 1,337.5아르헨티나 페소, 대기 시간당 6,420아르헨티나 페소입니다. 22~5시 기본 2,291아르헨티나 페소, km당 1,512.5아르헨티나 페소. 주 정부가 정한 최고 요금입니다. 한 구간 길이(80m)는 멘도사 광역과 같다고 보았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.elsol.com.ar/wp-content/uploads/2026/07/pedido_320741_14072026.pdf",
+      "effective": "2026-07-15",
+      "verified": "2026-12-17",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Mendoza",
+          "Mendoza Province",
+          "Provincia de Mendoza",
+          "Provincia del Mendoza"
+        ],
+        "cities": [
+          "Malargüe",
+          "Malargue"
         ]
       }
     },
