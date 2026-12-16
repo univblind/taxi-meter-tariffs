@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 18,
+  "version": 19,
   "updated": "2026-12-16",
   "countries": [
     {
@@ -36171,11 +36171,46 @@
           "Illescas"
         ]
       },
-      "review": {
-        "on": "2026-12-20",
-        "why": "2027-01-01 평균 4.83% 인상안이 가격위원회 절차 중입니다. 확정 금액을 확인하세요."
-      },
-      "population": 6800000
+      "population": 6800000,
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "baseFare": 2.6,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 6.67,
+                "fare": 0.01
+              }
+            ],
+            "timeUnitSec": 1.24,
+            "slowSpeedKmh": 19.33,
+            "surcharges": [
+              {
+                "name": "TARIFA 2 (noche)",
+                "startHour": 21,
+                "endHour": 7,
+                "percent": 13.33,
+                "baseFare": 3.25
+              },
+              {
+                "name": "TARIFA 2 (sáb., dom. y festivos)",
+                "startHour": 7,
+                "endHour": 21,
+                "days": [
+                  0,
+                  6
+                ],
+                "percent": 13.33,
+                "baseFare": 3.25
+              }
+            ],
+            "note": "마드리드 공동운행구역(APC) 일반 택시의 2027년 요금(2027-01-01 시행)입니다. 요금 1은 평일 07~21시(기본 2.60유로, km당 1.50유로, 시간당 29유로), 요금 2는 매일 21~07시와 토·일·공휴일 종일(기본 3.25유로, km당 1.70유로, 시간당 31유로) 적용됩니다. 공항↔M-30 안쪽 정액 34유로, 공항 출발 최저 22유로(9km 포함), 주요 역·IFEMA 출발 시의 요금 7(기본 8.50유로), 12월 24·31일 밤 7.50유로는 반영하지 않았습니다.",
+            "source": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/11/BOCM-20261211-52.PDF"
+          }
+        }
+      ]
     },
     {
       "id": "ES-BARCELONA",
@@ -36792,7 +36827,45 @@
           "Deià"
         ],
         "exclude": []
-      }
+      },
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 40,
+                "fare": 0.05
+              }
+            ],
+            "timeUnitSec": 9.23,
+            "slowSpeedKmh": 15.6,
+            "surcharges": [
+              {
+                "name": "Tarifa 2 (nit)",
+                "startHour": 21,
+                "endHour": 7,
+                "percent": 16,
+                "baseFare": 2.85
+              },
+              {
+                "name": "Tarifa 2 (dissabtes, diumenges i festius)",
+                "startHour": 7,
+                "endHour": 21,
+                "days": [
+                  0,
+                  6
+                ],
+                "percent": 16,
+                "baseFare": 2.85
+              }
+            ],
+            "note": "마요르카섬 기준 택시 요금(발레아레스 주정부 2026-12-03 관보 고시, 2027-01-01 시행)으로, 팔마를 포함한 공동 승차 구역 시들의 시내 요금입니다. 요금 1은 평일 07~21시(기본 2.50유로, km당 1.25유로, 시간당 19.50유로), 요금 2는 평일 21~07시와 토·일·공휴일(기본 2.85유로, km당 1.45유로, 시간당 21.40유로)입니다. 공항·항구 추가금 4.65유로(공항 출발은 7km 포함 17.65유로), 산악 추가금, 5인 이상 추가금, 성탄·새해 추가금 4.75유로, 호출 추가금 1.15유로는 반영하지 않았습니다.",
+            "source": "https://www.caib.es/eboibfront/es/2026/12369/722995/resolucio-del-conseller-d-habitatge-territori-i-mo"
+          }
+        }
+      ]
     },
     {
       "id": "ES-ALICANTE",
@@ -41452,6 +41525,1689 @@
           "Palma",
           "Calvià"
         ]
+      }
+    },
+    {
+      "id": "ES-R-ANDALUCIA",
+      "country": "ES",
+      "region": "안달루시아",
+      "regionEn": "ANDALUSIA",
+      "population": 8630000,
+      "lat": 37.45,
+      "lng": -4.05,
+      "radiusKm": 0.1,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.66,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 7.04,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 2.05,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 12.37,
+      "minFare": 3.83,
+      "surcharges": [
+        {
+          "name": "Tarifa 8 (noche)",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 15.49,
+          "baseFare": 3.6
+        },
+        {
+          "name": "Tarifa 8 (sábados, domingos y festivos)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 15.49,
+          "baseFare": 3.6
+        }
+      ],
+      "note": "자체 시내 요금이 없는 안달루시아 시·읍에서 쓰는 주 정부의 시외(interurbano) 택시 최고 요금입니다(2026-03-13 시행). 요금 7(평일 06~22시)은 기본 3.66유로(12km 미만일 때만), 주행 km당 0.71유로를 출발지까지 돌아오는 거리로 계산하므로 편도 승객은 km당 약 1.42유로, 대기 시간당 17.57유로, 최저 3.83유로이며, 요금 8(밤 22~06시와 토·일·공휴일)은 km당 0.82유로(편도 약 1.64유로), 최저 4.51유로입니다.",
+      "source": "https://juntadeandalucia.es/eboja/2026/49/BOJA26-049-00004-3321-01_00334542.pdf",
+      "effective": "2026-03-13",
+      "verified": "2026-12-16r",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Andalusia",
+          "Andalucía"
+        ],
+        "exclude": [
+          "Adra",
+          "Albox",
+          "Almería",
+          "Berja",
+          "Cuevas del Almanzora",
+          "Garrucha",
+          "Huércal de Almería",
+          "Huércal-Overa",
+          "Níjar",
+          "Pulpí",
+          "Roquetas de Mar",
+          "Vera",
+          "Vícar",
+          "El Ejido",
+          "Algeciras",
+          "Arcos de la Frontera",
+          "Barbate",
+          "Los Barrios",
+          "Cádiz",
+          "Conil de la Frontera",
+          "Chiclana de la Frontera",
+          "Chipiona",
+          "Jerez de la Frontera",
+          "La Línea de la Concepción",
+          "Medina Sidonia",
+          "El Puerto de Santa María",
+          "Puerto Real",
+          "Rota",
+          "San Fernando",
+          "Sanlúcar de Barrameda",
+          "San Roque",
+          "Tarifa",
+          "Ubrique",
+          "Vejer de la Frontera",
+          "Villamartín",
+          "Aguilar de la Frontera",
+          "Baena",
+          "Cabra",
+          "La Carlota",
+          "Córdoba",
+          "Lucena",
+          "Montilla",
+          "Palma del Río",
+          "Peñarroya-Pueblonuevo",
+          "Pozoblanco",
+          "Priego de Córdoba",
+          "Puente Genil",
+          "Albolote",
+          "Alhendín",
+          "Almuñécar",
+          "Armilla",
+          "Atarfe",
+          "Baza",
+          "Churriana de la Vega",
+          "Granada",
+          "Guadix",
+          "Huétor Tájar",
+          "Huétor Vega",
+          "Loja",
+          "Maracena",
+          "Motril",
+          "Ogíjares",
+          "Peligros",
+          "Salobreña",
+          "Santa Fe",
+          "La Zubia",
+          "Las Gabias",
+          "Vegas del Genil",
+          "Aljaraque",
+          "Almonte",
+          "Ayamonte",
+          "Bollullos Par del Condado",
+          "Cartaya",
+          "Gibraleón",
+          "Huelva",
+          "Isla Cristina",
+          "Lepe",
+          "Moguer",
+          "La Palma del Condado",
+          "Palos de la Frontera",
+          "Punta Umbría",
+          "San Juan del Puerto",
+          "Valverde del Camino",
+          "Alcalá la Real",
+          "Alcaudete",
+          "Andújar",
+          "Baeza",
+          "Bailén",
+          "La Carolina",
+          "Jaén",
+          "Jódar",
+          "Linares",
+          "Mancha Real",
+          "Martos",
+          "Mengíbar",
+          "Torredelcampo",
+          "Torredonjimeno",
+          "Úbeda",
+          "Villacarrillo",
+          "Alhaurín de la Torre",
+          "Alhaurín el Grande",
+          "Álora",
+          "Antequera",
+          "Benalmádena",
+          "Cártama",
+          "Coín",
+          "Estepona",
+          "Fuengirola",
+          "Málaga",
+          "Manilva",
+          "Marbella",
+          "Mijas",
+          "Nerja",
+          "Pizarra",
+          "Rincón de la Victoria",
+          "Ronda",
+          "Torrox",
+          "Vélez-Málaga",
+          "Torremolinos",
+          "Alcalá de Guadaíra",
+          "Alcalá del Río",
+          "La Algaba",
+          "Arahal",
+          "Bollullos de la Mitación",
+          "Bormujos",
+          "Brenes",
+          "Las Cabezas de San Juan",
+          "Camas",
+          "Cantillana",
+          "Carmona",
+          "Castilleja de la Cuesta",
+          "Coria del Río",
+          "Dos Hermanas",
+          "Écija",
+          "Espartinas",
+          "Estepa",
+          "Gelves",
+          "Gines",
+          "Guillena",
+          "Lebrija",
+          "Lora del Río",
+          "Mairena del Alcor",
+          "Mairena del Aljarafe",
+          "Marchena",
+          "Morón de la Frontera",
+          "Osuna",
+          "Los Palacios y Villafranca",
+          "Pilas",
+          "La Puebla de Cazalla",
+          "La Puebla del Río",
+          "La Rinconada",
+          "San Juan de Aznalfarache",
+          "Sanlúcar la Mayor",
+          "Sevilla",
+          "Tomares",
+          "Utrera",
+          "El Viso del Alcor"
+        ],
+        "rural": true,
+        "manual": true
+      }
+    },
+    {
+      "id": "ES-R-CATALUNA",
+      "country": "ES",
+      "region": "카탈루냐",
+      "regionEn": "CATALONIA",
+      "population": 8100000,
+      "lat": 41.85,
+      "lng": 1.55,
+      "radiusKm": 0.1,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 7.25,
+      "baseDistanceM": 3299.15,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 30.49,
+          "fare": 0.05
+        }
+      ],
+      "timeUnitSec": 8.01,
+      "timeFare": 0.05,
+      "slowSpeedKmh": 13.7,
+      "minFare": 7.25,
+      "surcharges": [
+        {
+          "name": "Tarifa 7 (nit)",
+          "startHour": 20,
+          "endHour": 8,
+          "percent": 8.54,
+          "baseFare": 7.9
+        },
+        {
+          "name": "Tarifa 7 (dissabtes i festius)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 8.54,
+          "baseFare": 7.9
+        }
+      ],
+      "note": "자체 시내 요금이 없는 카탈루냐 시·읍에서 쓰는 주 정부의 시외(interurbà) 택시 요금입니다(Ordre TER/215/2025, 2025-12-25 시행). 요금 6(평일 08~20시)은 최저 7.25유로에 약 3.3km가 포함되고 이후 주행 km당 0.82유로를 출발지까지 돌아오는 거리로 계산하므로 편도 승객은 km당 1.64유로, 대기 시간당 22.47유로이며, 요금 7(밤 20~08시와 토요일·공휴일)은 최저 7.90유로, 편도 km당 1.78유로입니다. 공항 출입 4.60유로 등 추가금은 반영하지 않았습니다.",
+      "source": "https://web.girona.cat/documents/20147/271997/tarifes-taxis-interurba-2026.pdf",
+      "effective": "2025-12-25",
+      "verified": "2026-12-16r",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Catalonia",
+          "Catalunya",
+          "Cataluña"
+        ],
+        "exclude": [
+          "Abrera",
+          "Alella",
+          "Arenys de Mar",
+          "Argentona",
+          "Badalona",
+          "Barcelona",
+          "Berga",
+          "Bigues i Riells del Fai",
+          "Caldes de Montbui",
+          "Calella",
+          "Canet de Mar",
+          "Canovelles",
+          "Cardedeu",
+          "Castellar del Vallès",
+          "Castellbisbal",
+          "Castelldefels",
+          "Corbera de Llobregat",
+          "Cornellà de Llobregat",
+          "Cubelles",
+          "Esparreguera",
+          "Esplugues de Llobregat",
+          "Les Franqueses del Vallès",
+          "La Garriga",
+          "Gavà",
+          "Granollers",
+          "L'Hospitalet de Llobregat",
+          "Igualada",
+          "La Llagosta",
+          "Llinars del Vallès",
+          "Lliçà d'Amunt",
+          "Malgrat de Mar",
+          "Manlleu",
+          "Manresa",
+          "Martorell",
+          "El Masnou",
+          "Masquefa",
+          "Mataró",
+          "Molins de Rei",
+          "Mollet del Vallès",
+          "Montcada i Reixac",
+          "Montgat",
+          "Montornès del Vallès",
+          "Olesa de Montserrat",
+          "Palafolls",
+          "Palau-solità i Plegamans",
+          "Pallejà",
+          "Parets del Vallès",
+          "Piera",
+          "Pineda de Mar",
+          "El Prat de Llobregat",
+          "Premià de Mar",
+          "Ripollet",
+          "La Roca del Vallès",
+          "Rubí",
+          "Sabadell",
+          "Sant Adrià de Besòs",
+          "Sant Andreu de la Barca",
+          "Sant Andreu de Llavaneres",
+          "Sant Boi de Llobregat",
+          "Sant Celoni",
+          "Sant Cugat del Vallès",
+          "Sant Feliu de Llobregat",
+          "Sant Joan Despí",
+          "Sant Joan de Vilatorrada",
+          "Vilassar de Mar",
+          "Sant Just Desvern",
+          "Premià de Dalt",
+          "Sant Pere de Ribes",
+          "Sant Quirze del Vallès",
+          "Sant Sadurní d'Anoia",
+          "Santa Coloma de Gramenet",
+          "Santa Margarida de Montbui",
+          "Barberà del Vallès",
+          "Santa Maria de Palautordera",
+          "Santa Perpètua de Mogoda",
+          "Sant Vicenç dels Horts",
+          "Cerdanyola del Vallès",
+          "Sitges",
+          "Terrassa",
+          "Tordera",
+          "Torelló",
+          "Vallirana",
+          "Vic",
+          "Viladecans",
+          "Vilanova del Camí",
+          "Vilafranca del Penedès",
+          "Vilanova i la Geltrú",
+          "Badia del Vallès",
+          "Banyoles",
+          "La Bisbal d'Empordà",
+          "Blanes",
+          "Calonge i Sant Antoni",
+          "Cassà de la Selva",
+          "Castelló d'Empúries",
+          "Platja d'Aro i s'Agaró Castell d'Aro",
+          "L'Escala",
+          "Figueres",
+          "Girona",
+          "Lloret de Mar",
+          "Olot",
+          "Palafrugell",
+          "Palamós",
+          "Puigcerdà",
+          "Ripoll",
+          "Roses",
+          "Salt",
+          "Sant Feliu de Guíxols",
+          "Santa Coloma de Farners",
+          "Torroella de Montgrí",
+          "Alcarràs",
+          "Balaguer",
+          "Lleida",
+          "Mollerussa",
+          "La Seu d'Urgell",
+          "Tàrrega",
+          "Alcanar",
+          "Amposta",
+          "Calafell",
+          "Cambrils",
+          "Cunit",
+          "Mont-roig del Camp",
+          "Reus",
+          "La Ràpita",
+          "Tarragona",
+          "Torredembarra",
+          "Tortosa",
+          "Valls",
+          "El Vendrell",
+          "Vila-seca",
+          "Deltebre",
+          "Salou"
+        ],
+        "rural": true,
+        "manual": true
+      }
+    },
+    {
+      "id": "ES-R-PAISVASCO",
+      "country": "ES",
+      "region": "바스크 지방",
+      "regionEn": "BASQUE COUNTRY",
+      "population": 2230000,
+      "lat": 43.02,
+      "lng": -2.62,
+      "radiusKm": 0.1,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 8.05,
+      "baseDistanceM": 1500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 5.83,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.53,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 13.73,
+      "minFare": 8.05,
+      "surcharges": [
+        {
+          "name": "Tarifa IV (nocturna)",
+          "startHour": 22,
+          "endHour": 7,
+          "percent": 10.59,
+          "baseFare": 8.84
+        },
+        {
+          "name": "Tarifa IV (sábados, domingos y festivos)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 10.59,
+          "baseFare": 8.84
+        }
+      ],
+      "note": "자체 시내 요금이 없는 바스크 지방 시·읍에서 쓰는 바스크 정부의 시외(interurbano) 택시 최고 요금입니다(2026-11-17 명령, 2026-11-28 시행). 요금 III(07~22시)은 최저 8.05유로에 1,500m가 포함되고 주행 km당 0.857397유로를 출발지까지 돌아오는 거리로 계산하므로 편도 승객은 km당 약 1.71유로, 대기 시간당 23.55유로이며, 요금 IV(밤 22~07시와 토·일·공휴일)는 최저 8.84유로, km당 0.948181유로(편도 약 1.90유로)입니다.",
+      "source": "https://www.euskadi.eus/bopv2/datos/2026/11/2605077a.pdf",
+      "effective": "2026-11-28",
+      "verified": "2026-12-16r",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Basque Country",
+          "País Vasco",
+          "Euskadi"
+        ],
+        "exclude": [
+          "Amurrio",
+          "Laudio",
+          "Llodio",
+          "Vitoria-Gasteiz",
+          "Andoain",
+          "Azkoitia",
+          "Azpeitia",
+          "Beasain",
+          "Eibar",
+          "Elgoibar",
+          "Hondarribia",
+          "Hernani",
+          "Irun",
+          "Arrasate",
+          "Mondragón",
+          "Oñati",
+          "Oiartzun",
+          "Pasaia",
+          "Errenteria",
+          "Donostia",
+          "San Sebastián",
+          "Tolosa",
+          "Bergara",
+          "Ordizia",
+          "Zarautz",
+          "Zumaia",
+          "Lasarte-Oria",
+          "Amorebieta-Etxano",
+          "Arrigorriaga",
+          "Barakaldo",
+          "Basauri",
+          "Bermeo",
+          "Bilbao",
+          "Durango",
+          "Etxebarri",
+          "Ermua",
+          "Galdakao",
+          "Getxo",
+          "Gernika-Lumo",
+          "Leioa",
+          "Mungia",
+          "Portugalete",
+          "Valle de Trápaga-Trapagaran",
+          "Santurtzi",
+          "Sestao",
+          "Sopela",
+          "Erandio"
+        ],
+        "rural": true,
+        "manual": true
+      }
+    },
+    {
+      "id": "ES-R-MADRID",
+      "country": "ES",
+      "region": "마드리드 자치주",
+      "regionEn": "COMMUNITY OF MADRID",
+      "population": 7050000,
+      "lat": 40.95,
+      "lng": -3.72,
+      "radiusKm": 0.1,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.55,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 7.14,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.33,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 19.29,
+      "surcharges": [
+        {
+          "name": "Noche",
+          "startHour": 21,
+          "endHour": 7,
+          "percent": 14.29,
+          "baseFare": 3.2
+        },
+        {
+          "name": "Sábados, domingos y festivos",
+          "startHour": 7,
+          "endHour": 21,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 14.29,
+          "baseFare": 3.2
+        }
+      ],
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "baseFare": 2.6,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 6.67,
+                "fare": 0.01
+              }
+            ],
+            "timeUnitSec": 1.24,
+            "slowSpeedKmh": 19.33,
+            "surcharges": [
+              {
+                "name": "Noche",
+                "startHour": 21,
+                "endHour": 7,
+                "percent": 13.33,
+                "baseFare": 3.25
+              },
+              {
+                "name": "Sábados, domingos y festivos",
+                "startHour": 7,
+                "endHour": 21,
+                "days": [
+                  0,
+                  6
+                ],
+                "percent": 13.33,
+                "baseFare": 3.25
+              }
+            ],
+            "note": "마드리드 공동 영업 구역(APC)에 들지 않고 자체 시내 요금도 없는 마드리드 자치주 시·읍에서 쓰는 주 정부의 시외(interurbano) 택시 최고 요금입니다(2027-01-01 시행). 평일 07~21시는 기본 2.60유로, km당 1.50유로, 시간당 29유로이고, 밤 21~07시와 토·일·공휴일은 기본 3.25유로, km당 1.70유로, 시간당 31유로입니다.",
+            "source": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/11/BOCM-20261211-27.PDF"
+          }
+        }
+      ],
+      "note": "마드리드 공동 영업 구역(APC, 69개 시)에 들지 않고 자체 시내 요금도 없는 마드리드 자치주 시·읍에서 쓰는 주 정부의 시외(interurbano) 택시 최고 요금입니다(2026-01-01 시행). 평일 07~21시는 기본 2.55유로, km당 1.40유로, 대기 시간당 27유로이고, 밤 21~07시와 토·일·공휴일은 기본 3.20유로, km당 1.60유로, 시간당 29유로로 마드리드 시내 요금과 같은 금액입니다.",
+      "source": "https://www.bocm.es/boletin/CM_Orden_BOCM/2025/12/03/BOCM-20251203-38.PDF",
+      "effective": "2026-01-01",
+      "verified": "2026-12-16r",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Community of Madrid",
+          "Comunidad de Madrid",
+          "Madrid"
+        ],
+        "exclude": [
+          "El Álamo",
+          "Alcalá de Henares",
+          "Alcobendas",
+          "Alcorcón",
+          "Algete",
+          "Alpedrete",
+          "Aranjuez",
+          "Arganda del Rey",
+          "Arroyomolinos",
+          "Boadilla del Monte",
+          "Brunete",
+          "Ciempozuelos",
+          "Colmenar Viejo",
+          "Collado Villalba",
+          "Coslada",
+          "Daganzo de Arriba",
+          "El Escorial",
+          "Fuenlabrada",
+          "Galapagar",
+          "Getafe",
+          "Griñón",
+          "Guadarrama",
+          "Humanes de Madrid",
+          "Leganés",
+          "Madrid",
+          "Majadahonda",
+          "Meco",
+          "Mejorada del Campo",
+          "El Molar",
+          "Moralzarzal",
+          "Móstoles",
+          "Navalcarnero",
+          "Paracuellos de Jarama",
+          "Parla",
+          "Pinto",
+          "Pozuelo de Alarcón",
+          "Rivas-Vaciamadrid",
+          "Las Rozas de Madrid",
+          "San Agustín del Guadalix",
+          "San Fernando de Henares",
+          "San Lorenzo de El Escorial",
+          "San Martín de la Vega",
+          "San Sebastián de los Reyes",
+          "Torrejón de Ardoz",
+          "Torrejón de la Calzada",
+          "Torrelodones",
+          "Valdemorillo",
+          "Valdemoro",
+          "Velilla de San Antonio",
+          "Villalbilla",
+          "Villanueva de la Cañada",
+          "Villanueva del Pardillo",
+          "Villaviciosa de Odón",
+          "Tres Cantos"
+        ],
+        "rural": true,
+        "manual": true
+      }
+    },
+    {
+      "id": "ES-R-GALICIA",
+      "country": "ES",
+      "region": "갈리시아",
+      "regionEn": "GALICIA",
+      "population": 2700000,
+      "lat": 42.78,
+      "lng": -7.95,
+      "radiusKm": 0.1,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.6,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 41.67,
+          "fare": 0.05
+        }
+      ],
+      "timeUnitSec": 11.25,
+      "timeFare": 0.05,
+      "slowSpeedKmh": 13.33,
+      "minFare": 3.6,
+      "surcharges": [
+        {
+          "name": "Tarifa B (noche)",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 20,
+          "baseFare": 4.32
+        },
+        {
+          "name": "Tarifa B (domingos y festivos)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 20,
+          "baseFare": 4.32
+        }
+      ],
+      "note": "자체 시내 요금이 없는 갈리시아 시·읍에서 쓰는 갈리시아 정부(Xunta)의 시외(interurbano) 택시 요금입니다(2022-04-26 명령). 요금 A(월~토 평일 06~22시)는 최저 3.60유로에 처음 3km가 포함되고 이후 가는 거리 기준 km당 1.20유로, 대기 시간당 16유로이며, 요금 B(밤 22~06시와 일요일·공휴일)는 최저 4.32유로, km당 1.44유로입니다. 요금은 가는 길에만 매기고 빈 차로 돌아오는 거리는 따로 받지 않습니다.",
+      "source": "https://www.xunta.gal/dog/Publicados/2022/20220506/AnuncioG0533-270422-0003_es.html",
+      "effective": "2022-05-23",
+      "verified": "2026-12-16r",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Galicia",
+          "Galiza"
+        ],
+        "exclude": [
+          "Ames",
+          "Arteixo",
+          "Betanzos",
+          "Boiro",
+          "Cambre",
+          "Carballo",
+          "A Coruña",
+          "Culleredo",
+          "Fene",
+          "Ferrol",
+          "A Laracha",
+          "Narón",
+          "Noia",
+          "Oleiros",
+          "Ordes",
+          "Rianxo",
+          "Ribeira",
+          "Sada",
+          "Santiago de Compostela",
+          "Teo",
+          "Foz",
+          "Lugo",
+          "Monforte de Lemos",
+          "Ribadeo",
+          "Sarria",
+          "Vilalba",
+          "Viveiro",
+          "Barbadás",
+          "O Barco de Valdeorras",
+          "O Carballiño",
+          "Ourense",
+          "Verín",
+          "Baiona",
+          "Bueu",
+          "Cambados",
+          "Cangas",
+          "A Estrada",
+          "Gondomar",
+          "O Grove",
+          "A Guarda",
+          "Lalín",
+          "Marín",
+          "Moaña",
+          "Mos",
+          "Nigrán",
+          "Pontevedra",
+          "O Porriño",
+          "Poio",
+          "Ponteareas",
+          "Redondela",
+          "Salvaterra de Miño",
+          "Sanxenxo",
+          "Tomiño",
+          "Tui",
+          "Vigo",
+          "Vilagarcía de Arousa",
+          "Vilanova de Arousa"
+        ],
+        "rural": true,
+        "manual": true
+      }
+    },
+    {
+      "id": "ES-R-ASTURIAS",
+      "country": "ES",
+      "region": "아스투리아스",
+      "regionEn": "ASTURIAS",
+      "population": 1010000,
+      "lat": 43.25,
+      "lng": -6.15,
+      "radiusKm": 0.1,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 0,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 7.69,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 2.14,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 12.95,
+      "minFare": 3.99,
+      "surcharges": [
+        {
+          "name": "Nocturna",
+          "startHour": 22,
+          "endHour": 7,
+          "percent": 20
+        },
+        {
+          "name": "Sábados desde las 15 h",
+          "startHour": 15,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "percent": 20
+        },
+        {
+          "name": "Domingos y festivos",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 20
+        }
+      ],
+      "note": "자체 시내 요금이 없는 아스투리아스 시·읍에서 쓰는 주 정부의 시외(interurbano) 택시 최고 요금입니다(Decreto 62/2022, 2022-10-24 시행). 낮 요금은 주행 km당 0.65유로를 출발지까지 돌아오는 거리로 계산하므로 편도 승객은 km당 약 1.30유로, 대기 시간당 16.83유로, 최저 3.99유로이며, 밤 22~07시·토요일 15시 이후·일요일과 공휴일은 km당 0.78유로(편도 약 1.56유로), 최저 4.79유로입니다.",
+      "source": "https://laadministracionaldia.inap.es/noticia.asp?id=1227072",
+      "effective": "2022-10-24",
+      "verified": "2026-12-16r",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Asturias",
+          "Principality of Asturias",
+          "Principado de Asturias",
+          "Principáu d'Asturies"
+        ],
+        "exclude": [
+          "Aller",
+          "Avilés",
+          "Cangas del Narcea",
+          "Carreño",
+          "Castrillón",
+          "Corvera de Asturias",
+          "Gijón",
+          "Gozón",
+          "Langreo",
+          "Laviana",
+          "Lena",
+          "Valdés",
+          "Llanera",
+          "Llanes",
+          "Mieres",
+          "Oviedo",
+          "San Martín del Rey Aurelio",
+          "Siero",
+          "Villaviciosa"
+        ],
+        "rural": true,
+        "manual": true
+      }
+    },
+    {
+      "id": "ES-R-VALENCIANA",
+      "country": "ES",
+      "region": "발렌시아 자치주",
+      "regionEn": "VALENCIAN COMMUNITY",
+      "population": 5400000,
+      "lat": 39.15,
+      "lng": -0.85,
+      "radiusKm": 0.1,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.25,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 6.85,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.89,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 13.01,
+      "surcharges": [
+        {
+          "name": "Tarifa especial (noche)",
+          "startHour": 21,
+          "endHour": 7,
+          "percent": 15.07,
+          "baseFare": 2.8
+        },
+        {
+          "name": "Tarifa especial (domingos y festivos)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 15.07,
+          "baseFare": 2.8
+        }
+      ],
+      "note": "자체 시내 요금이 없는 발렌시아 자치주 시·읍에서 쓰는 주 정부의 시외(interurbano) 택시 요금입니다(2025-12-30 시행). 보통 요금은 기본 2.25유로, 주행 km당 1.46유로, 대기 시간당 19유로이고, 특별 요금(밤 21~07시와 일요일·공휴일)은 기본 2.80유로, km당 1.68유로, 대기 시간당 21.40유로이며, 빈 차로 돌아오는 거리는 따로 받지 않습니다.",
+      "source": "https://dogv.gva.es/datos/2025/12/30/pdf/2025_52524_es.pdf",
+      "effective": "2025-12-30",
+      "verified": "2026-12-16r",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Valencian Community",
+          "Comunidad Valenciana",
+          "Comunitat Valenciana"
+        ],
+        "exclude": [
+          "Albatera",
+          "Alcoi",
+          "Alcoy",
+          "l'Alfàs del Pi",
+          "Alacant",
+          "Alicante",
+          "Almoradí",
+          "Altea",
+          "Aspe",
+          "Benidorm",
+          "Benissa",
+          "Calp",
+          "Callosa de Segura",
+          "el Campello",
+          "Castalla",
+          "Cocentaina",
+          "Crevillent",
+          "Dénia",
+          "Elx",
+          "Elche",
+          "Elda",
+          "Finestrat",
+          "Guardamar del Segura",
+          "Ibi",
+          "Xàbia",
+          "Jávea",
+          "Monòver",
+          "Monóvar",
+          "Mutxamel",
+          "Novelda",
+          "la Nucia",
+          "Orihuela",
+          "Pego",
+          "Petrer",
+          "Rojales",
+          "San Fulgencio",
+          "Sant Joan d'Alacant",
+          "Santa Pola",
+          "Sant Vicent del Raspeig",
+          "San Vicente del Raspeig",
+          "Sax",
+          "Teulada",
+          "Torrevieja",
+          "la Vila Joiosa",
+          "Villajoyosa",
+          "Villena",
+          "Pilar de la Horadada",
+          "l'Alcora",
+          "Almassora",
+          "Benicarló",
+          "Benicàssim",
+          "Benicasim",
+          "Borriana",
+          "Burriana",
+          "Castelló de la Plana",
+          "Castellón de la Plana",
+          "Nules",
+          "Onda",
+          "Orpesa",
+          "Oropesa del Mar",
+          "Segorbe",
+          "la Vall d'Uixó",
+          "Vila-real",
+          "Vinaròs",
+          "Alaquàs",
+          "Albal",
+          "Alberic",
+          "Alboraia",
+          "Alboraya",
+          "Alcàsser",
+          "Alzira",
+          "l'Alcúdia",
+          "Aldaia",
+          "Alfafar",
+          "Algemesí",
+          "Alginet",
+          "Benaguasil",
+          "Benetússer",
+          "Benifaió",
+          "Bétera",
+          "Burjassot",
+          "Canals",
+          "Carcaixent",
+          "Carlet",
+          "Catarroja",
+          "Quart de Poblet",
+          "Cullera",
+          "Xirivella",
+          "Chiva",
+          "l'Eliana",
+          "Gandia",
+          "Godella",
+          "Xàtiva",
+          "Llíria",
+          "Manises",
+          "Massamagrell",
+          "Massanassa",
+          "Meliana",
+          "Mislata",
+          "Montcada",
+          "Moncada",
+          "Montserrat",
+          "Oliva",
+          "Ontinyent",
+          "Paiporta",
+          "Paterna",
+          "Picanya",
+          "Picassent",
+          "la Pobla de Vallbona",
+          "Puçol",
+          "Rafelbunyol",
+          "Requena",
+          "Riba-roja de Túria",
+          "Sagunt",
+          "Sagunto",
+          "Sedaví",
+          "Silla",
+          "Sueca",
+          "Tavernes de la Valldigna",
+          "Torrent",
+          "Utiel",
+          "València",
+          "Vilamarxant",
+          "San Antonio de Benagéber"
+        ],
+        "rural": true,
+        "manual": true
+      }
+    },
+    {
+      "id": "ES-R-EXTREMADURA",
+      "country": "ES",
+      "region": "에스트레마두라",
+      "regionEn": "EXTREMADURA",
+      "population": 1050000,
+      "lat": 39.22,
+      "lng": -6.05,
+      "radiusKm": 0.1,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 0,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 7.81,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 2.23,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 12.59,
+      "minFare": 3.52,
+      "surcharges": [
+        {
+          "name": "Nocturno",
+          "startHour": 23,
+          "endHour": 6,
+          "percent": 18.75
+        },
+        {
+          "name": "Domingos y festivos",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 18.75
+        }
+      ],
+      "note": "자체 시내 요금이 없는 에스트레마두라 시·읍에서 쓰는 주 정부의 시외(interurbano) 택시 최고 요금입니다(2021-05-31 명령, 2021-06-10 시행). 주행 km당 0.64유로를 출발지까지 돌아오는 거리로 계산하므로 편도 승객은 km당 약 1.28유로, 대기 15분당 4.03유로, 최저 3.52유로이며, 평일 밤 23~06시와 일요일·공휴일은 km당 0.76유로(편도 약 1.52유로)입니다.",
+      "source": "http://doe.juntaex.es/pdfs/doe/2021/1090o/21050091.pdf",
+      "effective": "2021-06-10",
+      "verified": "2026-12-16r",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Extremadura"
+        ],
+        "exclude": [
+          "Almendralejo",
+          "Badajoz",
+          "Don Benito",
+          "Mérida",
+          "Montijo",
+          "Olivenza",
+          "Villafranca de los Barros",
+          "Villanueva de la Serena",
+          "Zafra",
+          "Cáceres",
+          "Coria",
+          "Navalmoral de la Mata",
+          "Plasencia"
+        ],
+        "rural": true,
+        "manual": true
+      }
+    },
+    {
+      "id": "ES-R-ARAGON",
+      "country": "ES",
+      "region": "아라곤",
+      "regionEn": "ARAGON",
+      "population": 1350000,
+      "lat": 41.35,
+      "lng": -0.35,
+      "radiusKm": 0.1,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 0,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 7.81,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 2.12,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 13.28,
+      "minFare": 3.35,
+      "surcharges": [
+        {
+          "name": "Nocturna",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 10.94
+        },
+        {
+          "name": "Domingos y festivos",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 10.94
+        }
+      ],
+      "note": "자체 시내 요금이 없는 아라곤 시·읍에서 쓰는 주 정부의 시외(interurbano) 택시 요금입니다(2022-01-18 명령, 2022-01-29 시행). 낮 06~22시는 주행 km당 0.64유로를 출발지까지 돌아오는 거리로 계산하므로 편도 승객은 km당 약 1.28유로, 대기 시간당 17유로, 최저 3.35유로이며, 밤 22~06시와 공휴일은 km당 0.71유로(편도 약 1.42유로), 최저 3.50유로입니다.",
+      "source": "http://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1203998845555&type=pdf",
+      "effective": "2022-01-29",
+      "verified": "2026-12-16r",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Aragon",
+          "Aragón"
+        ],
+        "exclude": [
+          "Barbastro",
+          "Binéfar",
+          "Fraga",
+          "Huesca",
+          "Jaca",
+          "Monzón",
+          "Alcañiz",
+          "Teruel",
+          "Calatayud",
+          "Caspe",
+          "Cuarte de Huerva",
+          "Ejea de los Caballeros",
+          "Tarazona",
+          "Utebo",
+          "Zaragoza"
+        ],
+        "rural": true,
+        "manual": true
+      }
+    },
+    {
+      "id": "ES-R-MURCIA",
+      "country": "ES",
+      "region": "무르시아",
+      "regionEn": "REGION OF MURCIA",
+      "population": 1570000,
+      "lat": 38.1,
+      "lng": -1.75,
+      "radiusKm": 0.1,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 0,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 8.33,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 2,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 15,
+      "minFare": 3.29,
+      "surcharges": [
+        {
+          "name": "Nocturna",
+          "startHour": 23,
+          "endHour": 6,
+          "percent": 18.33
+        },
+        {
+          "name": "Domingos y festivos",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 18.33
+        }
+      ],
+      "note": "자체 시내 요금이 없는 무르시아 시·읍에서 쓰는 주 정부의 시외(interurbano) 택시 요금입니다(2024-07-17 시행). 주행 km당 0.60유로를 출발지까지 돌아오는 거리로 계산하므로 편도 승객은 km당 약 1.20유로, 대기 시간당 18유로, 최저 3.29유로이며, 밤 23~06시와 일요일·공휴일은 km당 0.71유로(편도 약 1.42유로)입니다.",
+      "source": "https://www.borm.es/services/anuncio/828178/pdf",
+      "effective": "2024-07-17",
+      "verified": "2026-12-16r",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Region of Murcia",
+          "Región de Murcia",
+          "Murcia"
+        ],
+        "exclude": [
+          "Abarán",
+          "Águilas",
+          "Alcantarilla",
+          "Alguazas",
+          "Alhama de Murcia",
+          "Archena",
+          "Beniel",
+          "Bullas",
+          "Calasparra",
+          "Caravaca de la Cruz",
+          "Cartagena",
+          "Cehegín",
+          "Ceutí",
+          "Cieza",
+          "Fortuna",
+          "Fuente Álamo de Murcia",
+          "Jumilla",
+          "Lorca",
+          "Mazarrón",
+          "Molina de Segura",
+          "Mula",
+          "Murcia",
+          "Puerto Lumbreras",
+          "San Javier",
+          "San Pedro del Pinatar",
+          "Torre-Pacheco",
+          "Las Torres de Cotillas",
+          "Totana",
+          "La Unión",
+          "Yecla",
+          "Santomera",
+          "Los Alcázares"
+        ],
+        "rural": true,
+        "manual": true
+      }
+    },
+    {
+      "id": "ES-R-CANARIAS",
+      "country": "ES",
+      "region": "카나리아 제도",
+      "regionEn": "CANARY ISLANDS",
+      "population": 2250000,
+      "lat": 28.4,
+      "lng": -14,
+      "radiusKm": 0.1,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.85,
+      "baseDistanceM": 1500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 37.04,
+          "fare": 0.05
+        }
+      ],
+      "timeUnitSec": 9.73,
+      "timeFare": 0.05,
+      "slowSpeedKmh": 13.7,
+      "minFare": 3.85,
+      "surcharges": [
+        {
+          "name": "Nocturna",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 14.81,
+          "baseFare": 4.25
+        },
+        {
+          "name": "Domingos y festivos",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 14.81,
+          "baseFare": 4.25
+        }
+      ],
+      "note": "자체 시내 요금이 없는 카나리아 제도 시·읍에서 쓰는 주 정부의 시외(interurbano, T3) 택시 최고 요금입니다(2023-03-25 시행). 낮 06~22시는 최저 3.85유로에 1,500m가 포함되고 이후 km당 1.35유로, 대기 시간당 18.50유로이며, 밤 22~06시와 일요일·공휴일은 최저 4.25유로, km당 1.55유로입니다. 빈 차로 돌아오는 거리는 따로 받지 않으며, 공항·항구 2.10유로와 콜택시 0.60유로 추가금은 반영하지 않았습니다.",
+      "source": "https://sede.gobiernodecanarias.org/boc/boc-a-2023-072-1096.pdf",
+      "effective": "2023-03-25",
+      "verified": "2026-12-16r",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Canary Islands",
+          "Canarias",
+          "Islas Canarias"
+        ],
+        "exclude": [
+          "Agüimes",
+          "Antigua",
+          "Arrecife",
+          "Arucas",
+          "Gáldar",
+          "Ingenio",
+          "Mogán",
+          "La Oliva",
+          "Pájara",
+          "Las Palmas de Gran Canaria",
+          "Puerto del Rosario",
+          "San Bartolomé",
+          "San Bartolomé de Tirajana",
+          "Santa Brígida",
+          "Santa Lucía de Tirajana",
+          "Santa María de Guía de Gran Canaria",
+          "Teguise",
+          "Telde",
+          "Teror",
+          "Tías",
+          "Tuineje",
+          "Yaiza",
+          "Adeje",
+          "Arona",
+          "Candelaria",
+          "Granadilla de Abona",
+          "Guía de Isora",
+          "Güímar",
+          "Icod de los Vinos",
+          "San Cristóbal de La Laguna",
+          "Los Llanos de Aridane",
+          "La Orotava",
+          "Puerto de la Cruz",
+          "Los Realejos",
+          "El Rosario",
+          "San Miguel de Abona",
+          "Santa Cruz de la Palma",
+          "Santa Cruz de Tenerife",
+          "Santa Úrsula",
+          "Santiago del Teide",
+          "Tacoronte",
+          "Tegueste"
+        ],
+        "rural": true,
+        "manual": true
+      }
+    },
+    {
+      "id": "ES-R-CASTILLAYLEON",
+      "country": "ES",
+      "region": "카스티야이레온",
+      "regionEn": "CASTILE AND LEON",
+      "population": 2390000,
+      "lat": 41.75,
+      "lng": -4.35,
+      "radiusKm": 0.1,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 0,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 7.14,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 2.18,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 11.79,
+      "minFare": 4.05,
+      "surcharges": [
+        {
+          "name": "Nocturna",
+          "startHour": 23,
+          "endHour": 7,
+          "percent": 14.29
+        },
+        {
+          "name": "Sábados desde las 16 h",
+          "startHour": 16,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "percent": 14.29
+        },
+        {
+          "name": "Domingos y festivos",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 14.29
+        }
+      ],
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 6.94,
+                "fare": 0.01
+              }
+            ],
+            "timeUnitSec": 2.13,
+            "slowSpeedKmh": 11.74,
+            "surcharges": [
+              {
+                "name": "Nocturna",
+                "startHour": 23,
+                "endHour": 7,
+                "percent": 13.89
+              },
+              {
+                "name": "Sábados desde las 16 h",
+                "startHour": 16,
+                "endHour": 24,
+                "days": [
+                  6
+                ],
+                "percent": 13.89
+              },
+              {
+                "name": "Domingos y festivos",
+                "startHour": 0,
+                "endHour": 24,
+                "days": [
+                  0
+                ],
+                "percent": 13.89
+              }
+            ],
+            "note": "자체 시내 요금이 없는 카스티야이레온 시·읍에서 쓰는 주 정부의 시외(interurbano) 택시 최고 요금입니다(2027-01-01 시행). 주행 km당 0.72유로를 출발지까지 돌아오는 거리로 계산하므로 편도 승객은 km당 약 1.44유로, 대기 시간당 16.90유로, 최저 4.05유로이며, 밤 23~07시·토요일 16시 이후·일요일과 공휴일은 km당 0.82유로(편도 약 1.64유로), 최저 5.05유로입니다.",
+            "source": "https://bocyl.jcyl.es/boletines/2026/12/03/pdf/BOCYL-D-03122026-234-29.pdf"
+          }
+        }
+      ],
+      "note": "자체 시내 요금이 없는 카스티야이레온 시·읍에서 쓰는 주 정부의 시외(interurbano) 택시 최고 요금입니다(2026-01-01 시행). 주행 km당 0.70유로를 출발지까지 돌아오는 거리로 계산하므로 편도 승객은 km당 약 1.40유로, 대기 시간당 16.50유로, 최저 4.05유로이며, 밤 23~07시·토요일 16시 이후·일요일과 공휴일은 km당 0.80유로(편도 약 1.60유로), 최저 5.05유로입니다.",
+      "source": "https://bocyl.jcyl.es/boletines/2025/12/04/pdf/BOCYL-D-04122025-24.pdf",
+      "effective": "2026-01-01",
+      "verified": "2026-12-16r",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Castile and León",
+          "Castile and Leon",
+          "Castilla y León"
+        ],
+        "exclude": [
+          "Ávila",
+          "Aranda de Duero",
+          "Burgos",
+          "Miranda de Ebro",
+          "Astorga",
+          "La Bañeza",
+          "León",
+          "Ponferrada",
+          "San Andrés del Rabanedo",
+          "Villaquilambre",
+          "Palencia",
+          "Béjar",
+          "Ciudad Rodrigo",
+          "Salamanca",
+          "Santa Marta de Tormes",
+          "El Espinar",
+          "Segovia",
+          "Soria",
+          "Arroyo de la Encomienda",
+          "Laguna de Duero",
+          "Medina del Campo",
+          "Valladolid",
+          "Benavente",
+          "Zamora"
+        ],
+        "rural": true,
+        "manual": true
+      }
+    },
+    {
+      "id": "ES-R-BALEARES",
+      "country": "ES",
+      "region": "발레아레스 제도",
+      "regionEn": "BALEARIC ISLANDS",
+      "population": 1230000,
+      "lat": 39.6,
+      "lng": 3.05,
+      "radiusKm": 0.1,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.31,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 172.41,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 36.89,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 16.83,
+      "surcharges": [
+        {
+          "name": "Tarifa 4 (nocturna)",
+          "startHour": 21,
+          "endHour": 6,
+          "percent": 13.79,
+          "baseFare": 4.25
+        },
+        {
+          "name": "Tarifa 4 (sábados desde las 14 h)",
+          "startHour": 14,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "percent": 13.79,
+          "baseFare": 4.25
+        },
+        {
+          "name": "Tarifa 4 (domingos y festivos)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 13.79,
+          "baseFare": 4.25
+        }
+      ],
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "baseFare": 3.35,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 40,
+                "fare": 0.05
+              }
+            ],
+            "timeUnitSec": 9.23,
+            "timeFare": 0.05,
+            "slowSpeedKmh": 15.6,
+            "surcharges": [
+              {
+                "name": "Tarifa 4 (nocturna)",
+                "startHour": 21,
+                "endHour": 6,
+                "percent": 16,
+                "baseFare": 4.25
+              },
+              {
+                "name": "Tarifa 4 (sábados, domingos y festivos)",
+                "startHour": 0,
+                "endHour": 24,
+                "days": [
+                  0,
+                  6
+                ],
+                "percent": 16,
+                "baseFare": 4.25
+              }
+            ],
+            "note": "마요르카섬의 시외(interurbano) 택시 요금입니다(2027-01-01 시행). 평일 낮은 기본 3.35유로, 주행 km당 1.25유로, 대기 시간당 19.50유로이고, 밤 21~06시와 토·일·공휴일은 기본 4.25유로, km당 1.45유로, 대기 시간당 21.40유로입니다. 메노르카·이비사·포르멘테라는 섬마다 요금이 달라 이 금액과 다를 수 있습니다.",
+            "source": "https://www.caib.es/eboibfront/pdf/es/2026/156/1234716"
+          }
+        }
+      ],
+      "note": "마요르카섬의 시외(interurbano) 택시 요금입니다(2022년 3월 개정). 낮 요금은 기본 3.31유로에 첫 1km가 포함되고 이후 km당 0.58유로를 돌아오는 거리까지 계산해 편도 승객은 km당 약 1.16유로, 대기 시간당 19.52유로이며, 밤 21~06시·토요일 14시 이후·일요일과 공휴일은 기본 4.25유로, 편도 km당 약 1.32유로입니다. 메노르카·이비사·포르멘테라는 섬마다 요금이 달라 이 금액과 다를 수 있습니다.",
+      "source": "https://www.mobipalma.mobi/wp-content/uploads/2024/04/BOIB-circular-informativa-2-4-2022-horaris-interurbans-cast.pdf",
+      "effective": "2022-03-05",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Balearic Islands",
+          "Illes Balears",
+          "Islas Baleares"
+        ],
+        "exclude": [
+          "Alaior",
+          "Alcúdia",
+          "Andratx",
+          "Calvià",
+          "Campos",
+          "Capdepera",
+          "Ciutadella de Menorca",
+          "Felanitx",
+          "Formentera",
+          "Eivissa",
+          "Inca",
+          "Llucmajor",
+          "Maó",
+          "Manacor",
+          "Marratxí",
+          "Palma",
+          "Pollença",
+          "Sa Pobla",
+          "Sant Antoni de Portmany",
+          "Sant Josep de sa Talaia",
+          "Santa Eulària des Riu",
+          "Santa Margalida",
+          "Santanyí",
+          "Sóller",
+          "Son Servera"
+        ],
+        "rural": true,
+        "manual": true
       }
     },
     {
