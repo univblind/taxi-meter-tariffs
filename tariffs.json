@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 24,
+  "version": 25,
   "updated": "2026-12-16",
   "countries": [
     {
@@ -33976,6 +33976,912 @@
           "Ford",
           "Bradford on Avon",
           "Bradford Abbas"
+        ]
+      }
+    },
+    {
+      "id": "GB-PRESTON",
+      "country": "GB",
+      "region": "프레스턴",
+      "regionEn": "PRESTON",
+      "population": 313332,
+      "lat": 53.7628,
+      "lng": -2.7045,
+      "radiusKm": 10,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 2.2,
+      "baseDistanceM": 347.47,
+      "distanceTiers": [
+        {
+          "uptoM": 4023,
+          "unitM": 132.59,
+          "fare": 0.2
+        },
+        {
+          "uptoM": null,
+          "unitM": 118.87,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 20,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 22:00-07:00 Mon-Sat",
+          "startHour": 22,
+          "endHour": 7,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "baseFare": 2.8
+        },
+        {
+          "name": "Tariff 2 Sunday and bank holidays",
+          "startHour": 7,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "baseFare": 2.8
+        }
+      ],
+      "note": "프레스턴 택시 요금입니다(2026-10-01 기준). 기본 2.20파운드(347.47m 포함), 4.0234km까지 km당 1.51파운드, 그 뒤 km당 1.68파운드, 대기 시간당 24파운드입니다. 월·화·수·목·금·토요일 22~7시 기본 2.80파운드, 0.3475km까지 km당 0파운드, 그 뒤 km당 1.68파운드 / 일요일 7~22시 기본 2.80파운드, 0.3475km까지 km당 0파운드, 그 뒤 km당 1.68파운드. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://publicnoticeportal.uk/notice/traffic-and-roads/6a8e2d80164bd86dcebcdebf",
+      "effective": "2026-10-01",
+      "verified": "2026-12-16i",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Preston"
+        ],
+        "exclude": [
+          "Preston Candover",
+          "Long Preston",
+          "Eston"
+        ]
+      }
+    },
+    {
+      "id": "GB-COLCHESTER",
+      "country": "GB",
+      "region": "콜체스터",
+      "regionEn": "COLCHESTER",
+      "population": 130245,
+      "lat": 51.8892,
+      "lng": 0.9042,
+      "radiusKm": 7,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 183,
+      "distanceTiers": [
+        {
+          "uptoM": 1597,
+          "unitM": 202,
+          "fare": 0.4
+        },
+        {
+          "uptoM": 3202,
+          "unitM": 534.97,
+          "fare": 0.4
+        },
+        {
+          "uptoM": null,
+          "unitM": 320,
+          "fare": 0.4
+        }
+      ],
+      "timeUnitSec": 65.01,
+      "timeFare": 0.4,
+      "slowSpeedKmh": 20,
+      "surcharges": [
+        {
+          "name": "Rate 2 night 22:00-06:00 Mon-Sat",
+          "startHour": 22,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "percent": 33.34,
+          "baseFare": 5.4
+        },
+        {
+          "name": "Rate 2 Sunday and bank holidays",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 33.34,
+          "baseFare": 5.4
+        },
+        {
+          "name": "Rate 2 Sunday night 22:00-06:00",
+          "startHour": 22,
+          "endHour": 6,
+          "days": [
+            0
+          ],
+          "percent": 33.34,
+          "baseFare": 5.4
+        }
+      ],
+      "note": "콜체스터 택시 요금입니다(2024-11-13 기준). 기본 4파운드(183m 포함), 1.597km까지 km당 1.98파운드, 3.202km까지 km당 0.75파운드, 그 뒤 km당 1.25파운드, 대기 시간당 22.15파운드입니다. 월·화·수·목·금·토요일 22~6시 기본 5.40파운드, 0.183km까지 km당 0파운드, 1.549km까지 km당 2.63파운드, 3.154km까지 km당 1.00파운드, 그 뒤 km당 1.67파운드 / 일요일 6~22시 기본 5.40파운드, 0.183km까지 km당 0파운드, 1.549km까지 km당 2.63파운드, 3.154km까지 km당 1.00파운드, 그 뒤 km당 1.67파운드 / 일요일 22~6시 기본 5.40파운드, 0.183km까지 km당 0파운드, 1.549km까지 km당 2.63파운드, 3.154km까지 km당 1.00파운드, 그 뒤 km당 1.67파운드. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://cbccrmdata.blob.core.windows.net/noteattachment/CBC-null-Hackney-Carriage-Tariff---up-to-4-passengers-24-HC%202024%20Tariff%20Saloon_compressed%20(1).pdf",
+      "effective": "2024-11-13",
+      "verified": "2026-12-16i",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Colchester"
+        ],
+        "exclude": [
+          "Chester"
+        ]
+      }
+    },
+    {
+      "id": "GB-BATH",
+      "country": "GB",
+      "region": "바스",
+      "regionEn": "BATH",
+      "population": 101557,
+      "lat": 51.3751,
+      "lng": -2.3617,
+      "radiusKm": 7,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.4,
+      "baseDistanceM": 301.75,
+      "distanceTiers": [
+        {
+          "uptoM": 8047,
+          "unitM": 141.73,
+          "fare": 0.2
+        },
+        {
+          "uptoM": null,
+          "unitM": 116.13,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 40,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 20,
+      "surcharges": [
+        {
+          "name": "Tariff 3 night 00:00-06:00 daily",
+          "startHour": 0,
+          "endHour": 6,
+          "baseFare": 4.5
+        },
+        {
+          "name": "Tariff 2 evening Mon-Sat 20:00-24:00",
+          "startHour": 20,
+          "endHour": 24,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "baseFare": 3.9
+        },
+        {
+          "name": "Tariff 2 Sunday 06:00-24:00",
+          "startHour": 6,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "baseFare": 3.9
+        }
+      ],
+      "note": "바스 택시 요금입니다(2023-02-27 기준). 기본 3.40파운드(301.75m 포함), 8.0467km까지 km당 1.41파운드, 그 뒤 km당 1.72파운드, 대기 시간당 18파운드입니다. 월·화·수·목·금·토요일 20~24시 기본 3.90파운드 / 일요일 6~24시 기본 3.90파운드 / 0~6시 기본 4.50파운드. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.bathnes.gov.uk/taxi-tariffs-and-fares",
+      "effective": "2023-02-27",
+      "verified": "2026-12-16i",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Bath",
+          "Keynsham",
+          "Midsomer Norton",
+          "Radstock",
+          "Peasedown St John"
+        ],
+        "exclude": [
+          "Stock",
+          "Norton",
+          "Eynsham",
+          "Burton Bradstock",
+          "Bathford"
+        ]
+      }
+    },
+    {
+      "id": "GB-DERBY",
+      "country": "GB",
+      "region": "더비",
+      "regionEn": "DERBY",
+      "population": 270468,
+      "lat": 52.9228,
+      "lng": -1.4766,
+      "radiusKm": 10,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.2,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.94,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 20,
+      "surcharges": [
+        {
+          "name": "Tariff 3 weekend night Fri-Sat 22:00-06:00",
+          "startHour": 22,
+          "endHour": 6,
+          "days": [
+            5,
+            6
+          ],
+          "percent": 10.01,
+          "baseFare": 3.8
+        },
+        {
+          "name": "Tariff 2 night Sun-Thu 22:00-06:00",
+          "startHour": 22,
+          "endHour": 6,
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "percent": 5,
+          "baseFare": 3.6
+        },
+        {
+          "name": "Tariff 2 Fri-Sat evening 18:00-22:00",
+          "startHour": 18,
+          "endHour": 22,
+          "days": [
+            5,
+            6
+          ],
+          "percent": 5,
+          "baseFare": 3.6
+        }
+      ],
+      "note": "더비 택시 요금(참고용)입니다(2023-01-03 기준). 기본 3.20파운드, km당 1.24파운드, 대기 시간당 12파운드입니다. 일·월·화·수·목요일 22~6시 기본 3.60파운드, 1.6093km까지 km당 1.24파운드, 그 뒤 km당 1.37파운드 / 금·토요일 18~22시 기본 3.60파운드, 1.6093km까지 km당 1.24파운드, 그 뒤 km당 1.37파운드 / 금·토요일 22~6시 기본 3.80파운드, 1.6093km까지 km당 1.24파운드, 그 뒤 km당 1.49파운드. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.derby.gov.uk/media/derbycitycouncil/contentassets/documents/licences/taxis/hackney-carriage-fare-table.pdf",
+      "effective": "2023-01-03",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Derby"
+        ],
+        "exclude": [
+          "West Derby",
+          "Enderby",
+          "Staveley i Derbyshire",
+          "Ripley i Derbyshire"
+        ]
+      }
+    },
+    {
+      "id": "GB-SOUTHEND",
+      "country": "GB",
+      "region": "사우스엔드온시",
+      "regionEn": "SOUTHEND-ON-SEA",
+      "population": 295310,
+      "lat": 51.5378,
+      "lng": 0.7143,
+      "radiusKm": 10,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4.5,
+      "baseDistanceM": 402.34,
+      "distanceTiers": [
+        {
+          "uptoM": 4755,
+          "unitM": 155.45,
+          "fare": 0.2
+        },
+        {
+          "uptoM": null,
+          "unitM": 122.53,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 36,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 20,
+      "surcharges": [
+        {
+          "name": "Unsocial 21:00-24:00 daily (+1.00)",
+          "startHour": 21,
+          "endHour": 24,
+          "flat": 1
+        },
+        {
+          "name": "Unsocial Sunday and bank holidays 06:00-21:00 (+1.00)",
+          "startHour": 6,
+          "endHour": 21,
+          "days": [
+            0
+          ],
+          "flat": 1
+        },
+        {
+          "name": "Unsocial 00:00-04:00 daily (+2.00)",
+          "startHour": 0,
+          "endHour": 4,
+          "flat": 2
+        },
+        {
+          "name": "Unsocial 04:00-06:00 Mon-Fri (+1.00)",
+          "startHour": 4,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "flat": 1
+        },
+        {
+          "name": "Unsocial 04:00-06:00 Sat/Sun (+2.00)",
+          "startHour": 4,
+          "endHour": 6,
+          "days": [
+            6,
+            0
+          ],
+          "flat": 2
+        }
+      ],
+      "note": "사우스엔드온시 택시 요금입니다(2026-07-02 기준). 기본 4.50파운드(402.34m 포함), 4.7549km까지 km당 1.29파운드, 그 뒤 km당 1.63파운드, 대기 시간당 20파운드입니다. 21~24시 1파운드 추가 / 일요일 6~21시 1파운드 추가 / 0~4시 2파운드 추가 / 월·화·수·목·금요일 4~6시 1파운드 추가 / 토·일요일 4~6시 2파운드 추가. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://publicnoticeportal.uk/notice/statutory/6a4b6f650476ae4bd6e9460f",
+      "effective": "2026-07-02",
+      "verified": "2026-12-16i",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Southend-on-Sea",
+          "Leigh-on-Sea",
+          "Shoeburyness",
+          "Westcliff-on-Sea"
+        ],
+        "exclude": [
+          "Leigh",
+          "Hendon",
+          "Endon",
+          "Bury"
+        ]
+      }
+    },
+    {
+      "id": "GB-CHELMSFORD",
+      "country": "GB",
+      "region": "첼름스퍼드",
+      "regionEn": "CHELMSFORD",
+      "population": 111511,
+      "lat": 51.7358,
+      "lng": 0.4696,
+      "radiusKm": 7,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 571.5,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 126.22,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 17.5,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 20,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 23:00-06:00 daily (and bank holidays)",
+          "startHour": 23,
+          "endHour": 6,
+          "percent": 40.78,
+          "baseFare": 5
+        },
+        {
+          "name": "Tariff 3 Sunday 06:00-23:00",
+          "startHour": 6,
+          "endHour": 23,
+          "days": [
+            0
+          ],
+          "baseFare": 5
+        }
+      ],
+      "note": "첼름스퍼드 택시 요금입니다(2026-08-06 기준). 기본 4파운드(571.5m 포함), km당 1.58파운드, 대기 시간당 41.14파운드입니다. 23~6시 기본 5파운드, 0.6401km까지 km당 0파운드, 그 뒤 km당 2.23파운드 / 일요일 6~23시 기본 5파운드, 0.3749km까지 km당 0파운드, 그 뒤 km당 1.58파운드. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.chelmsford.gov.uk/business/licensing/taxis/hackney-carriage-fares/",
+      "effective": "2026-08-06",
+      "verified": "2026-12-16i",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Chelmsford",
+          "Great Baddow",
+          "Broomfield",
+          "Writtle",
+          "South Woodham Ferrers",
+          "Danbury"
+        ],
+        "exclude": [
+          "Ford",
+          "Bury"
+        ]
+      }
+    },
+    {
+      "id": "GB-BLACKPOOL",
+      "country": "GB",
+      "region": "블랙풀",
+      "regionEn": "BLACKPOOL",
+      "population": 145007,
+      "lat": 53.8167,
+      "lng": -3.05,
+      "radiusKm": 7,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 2.9,
+      "baseDistanceM": 138.99,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 138.99,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 20,
+      "surcharges": [
+        {
+          "name": "Tariff 3 night 00:00-06:00 daily",
+          "startHour": 0,
+          "endHour": 6,
+          "percent": 32.17,
+          "baseFare": 3.9
+        },
+        {
+          "name": "Tariff 2 Mon-Fri evening 20:00-24:00",
+          "startHour": 20,
+          "endHour": 24,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "percent": 32.17,
+          "baseFare": 2.9
+        },
+        {
+          "name": "Tariff 2 Saturday and Sunday 06:00-24:00 (and bank holidays)",
+          "startHour": 6,
+          "endHour": 24,
+          "days": [
+            6,
+            0
+          ],
+          "percent": 32.17,
+          "baseFare": 2.9
+        }
+      ],
+      "note": "블랙풀 택시 요금입니다. 기본 2.90파운드(138.99m 포함), km당 1.44파운드, 대기 시간당 24파운드입니다. 월·화·수·목·금요일 20~24시 0.1052km까지 km당 0파운드, 그 뒤 km당 1.90파운드 / 토·일요일 6~24시 0.1052km까지 km당 0파운드, 그 뒤 km당 1.90파운드 / 0~6시 기본 3.90파운드, 0.1052km까지 km당 0파운드, 그 뒤 km당 1.90파운드. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.blackpool.gov.uk/business/licensing-and-permits/taxis-landaus-and-private-hire/hackney-carriage-fares",
+      "verified": "2026-12-16i",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Blackpool",
+          "Bispham",
+          "Layton",
+          "Marton"
+        ],
+        "exclude": [
+          "Tadmarton",
+          "Pool",
+          "Clayton West",
+          "Clayton le Moors",
+          "Clayton",
+          "Clayton-le-Woods",
+          "Great Marton"
+        ]
+      }
+    },
+    {
+      "id": "GB-NORWICH",
+      "country": "GB",
+      "region": "노리치",
+      "regionEn": "NORWICH",
+      "population": 143135,
+      "lat": 52.6278,
+      "lng": 1.2983,
+      "radiusKm": 7,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4.4,
+      "baseDistanceM": 36.58,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.03,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 36,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 20,
+      "surcharges": [
+        {
+          "name": "Tariff 3 Sunday",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 11.47,
+          "baseFare": 4.8
+        }
+      ],
+      "note": "노리치 택시 요금입니다(2025-05-12 기준). 기본 4.40파운드(36.58m 포함), km당 1.25파운드, 대기 시간당 20파운드입니다. 일요일 하루 종일 기본 4.80파운드, 0.0823km까지 km당 0파운드, 그 뒤 km당 1.39파운드. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.norwich.gov.uk/download/downloads/id/10802/hackney_carrriage_fares_-_12_may_2025.pdf",
+      "effective": "2025-05-12",
+      "verified": "2026-12-16i",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Norwich"
+        ]
+      }
+    },
+    {
+      "id": "GB-MIDDLESBROUGH",
+      "country": "GB",
+      "region": "미들즈브러",
+      "regionEn": "MIDDLESBROUGH",
+      "population": 142707,
+      "lat": 54.5762,
+      "lng": -1.2348,
+      "radiusKm": 7,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.2,
+      "baseDistanceM": 1609.34,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 94.64,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 20,
+      "surcharges": [],
+      "note": "미들즈브러 택시 요금(참고용)입니다(2021-12-01 기준). 기본 3.20파운드(1609.34m 포함), km당 1.06파운드, 대기 시간당 12파운드입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://moderngov.stockton.gov.uk/Data/General Licensing Committee/202204121000/Agenda/att42494.pdf",
+      "effective": "2021-12-01",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Middlesbrough"
+        ],
+        "exclude": [
+          "Brough"
+        ]
+      }
+    },
+    {
+      "id": "GB-GLOUCESTER",
+      "country": "GB",
+      "region": "글로스터",
+      "regionEn": "GLOUCESTER",
+      "population": 132416,
+      "lat": 51.8657,
+      "lng": -2.2431,
+      "radiusKm": 7,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.6,
+      "baseDistanceM": 475.49,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 196.59,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 39,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 20,
+      "surcharges": [
+        {
+          "name": "Rate 2 night 21:00-07:00 daily (Sunday all day: see next band)",
+          "startHour": 21,
+          "endHour": 7,
+          "percent": 27.98,
+          "baseFare": 4
+        },
+        {
+          "name": "Rate 2 Sunday 07:00-21:00",
+          "startHour": 7,
+          "endHour": 21,
+          "days": [
+            0
+          ],
+          "percent": 27.98,
+          "baseFare": 4
+        }
+      ],
+      "note": "글로스터 택시 요금입니다(2024-11-01 기준). 기본 3.60파운드(475.49m 포함), km당 1.53파운드, 대기 시간당 27.69파운드입니다. 21~7시 기본 4파운드, 0.1993km까지 km당 0파운드, 그 뒤 km당 1.95파운드 / 일요일 7~21시 기본 4파운드, 0.1993km까지 km당 0파운드, 그 뒤 km당 1.95파운드. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.gloucester.gov.uk/media/xgtllghi/taxi-tariff-november-2024.pdf",
+      "effective": "2024-11-01",
+      "verified": "2026-12-16i",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Gloucester"
+        ]
+      }
+    },
+    {
+      "id": "GB-BEDFORD",
+      "country": "GB",
+      "region": "베드퍼드",
+      "regionEn": "BEDFORD",
+      "population": 106940,
+      "lat": 52.1346,
+      "lng": -0.4663,
+      "radiusKm": 7,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.6,
+      "baseDistanceM": 402.34,
+      "distanceTiers": [
+        {
+          "uptoM": 8047,
+          "unitM": 89.33,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 73.15,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 20,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 20,
+      "surcharges": [
+        {
+          "name": "Surcharge 22:00-24:00 daily (+1.00)",
+          "startHour": 22,
+          "endHour": 24,
+          "flat": 1
+        },
+        {
+          "name": "Surcharge 00:00-06:30 daily (+1.00)",
+          "startHour": 0,
+          "endHour": 6.5,
+          "flat": 1
+        },
+        {
+          "name": "Surcharge Sunday and bank holidays from 06:00 (+1.00)",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "flat": 1
+        }
+      ],
+      "note": "베드퍼드 택시 요금(참고용)입니다(2022-07-01 기준). 기본 3.60파운드(402.34m 포함), 8.0467km까지 km당 1.12파운드, 그 뒤 km당 1.37파운드, 대기 시간당 18파운드입니다. 22~24시 1파운드 추가 / 0~6.5시 1파운드 추가 / 일요일 6~22시 1파운드 추가. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.bedford.gov.uk/files/bedford-taxi-fares-stickera5-v8.pdf/download",
+      "effective": "2022-07-01",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Bedford"
+        ],
+        "exclude": [
+          "Ford"
+        ]
+      }
+    },
+    {
+      "id": "GB-SANDWELL",
+      "country": "GB",
+      "region": "샌드웰",
+      "regionEn": "SANDWELL",
+      "population": 103112,
+      "lat": 52.5187,
+      "lng": -1.9945,
+      "radiusKm": 7,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 1609.34,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 83.82,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "샌드웰 택시 요금(참고용)입니다(2022-05-10 기준). 기본 5파운드(1609.34m 포함), km당 1.19파운드입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.taxi-point.co.uk/post/rising-cabbie-costs-three-more-taxi-licensing-authorities-announce-rise-in-tariffs",
+      "effective": "2022-05-10",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Sandwell",
+          "West Bromwich",
+          "Smethwick",
+          "Oldbury",
+          "Tipton",
+          "Wednesbury",
+          "Rowley Regis",
+          "Cradley Heath",
+          "Great Bridge"
+        ],
+        "exclude": [
+          "Wick",
+          "Ridge",
+          "Radley",
+          "Bury",
+          "Bridge"
+        ]
+      }
+    },
+    {
+      "id": "GB-SUNDERLAND",
+      "country": "GB",
+      "region": "선덜랜드",
+      "regionEn": "SUNDERLAND",
+      "population": 170134,
+      "lat": 54.9046,
+      "lng": -1.3822,
+      "radiusKm": 10,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.2,
+      "baseDistanceM": 91.44,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 149.04,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 23:00-07:00 (start 3.60)",
+          "startHour": 23,
+          "endHour": 7,
+          "baseFare": 3.6
+        },
+        {
+          "name": "Tariff 2 Sunday (start 3.60)",
+          "startHour": 7,
+          "endHour": 23,
+          "days": [
+            0
+          ],
+          "baseFare": 3.6
+        }
+      ],
+      "note": "선덜랜드 택시 요금(참고용)입니다(2026-04-01 기준). 기본 3.20파운드(91.44m 포함), km당 1.34파운드입니다. 23~7시 기본 3.60파운드 / 일요일 7~23시 기본 3.60파운드. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://icm.sunderland.gov.uk/article/22803/Hackney-carriage-tariff",
+      "effective": "2026-04-01",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Sunderland",
+          "Washington",
+          "Houghton-le-Spring",
+          "Hetton-le-Hole"
+        ],
+        "exclude": [
+          "North Sunderland",
+          "Hetton",
+          "Etton",
+          "Ashington",
+          "Houghton"
         ]
       }
     },
@@ -72234,6 +73140,279 @@
       "population": 5500000
     },
     {
+      "id": "AU-BLUEMOUNTAINS",
+      "country": "AU",
+      "region": "블루마운틴스",
+      "regionEn": "BLUE MOUNTAINS",
+      "lat": -33.7122,
+      "lng": 150.3119,
+      "radiusKm": 25,
+      "currency": "AUD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5.17,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 12000,
+          "unitM": 38.31,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 42.19,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 5.31,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 26,
+      "surcharges": [
+        {
+          "name": "Night rate",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 18.77,
+          "baseFare": 5.17
+        },
+        {
+          "name": "Peak time hiring charge",
+          "startHour": 22,
+          "endHour": 6,
+          "days": [
+            5,
+            6
+          ],
+          "flat": 2.65
+        }
+      ],
+      "note": "뉴사우스웨일스주 도시 지역(블루마운틴스)에서 길에서 잡거나 승강장에서 타는 택시의 법정 최고 요금으로 2026년 6월 1일부터 시행 중입니다(기본 5.17달러, 12km까지 km당 2.61달러, 이후 2.37달러, 시속 26km 미만일 때 분당 1.13달러). 밤 22시~06시는 km 요금이 약 20% 오르고, 금·토요일 밤에는 2.65달러가 더 붙습니다. 통행료, 공항 이용료, 카드 수수료(최대 5%), 대형 택시 요금, 예약 택시 요금은 반영하지 않았습니다.",
+      "extras": [
+        {
+          "name": "승객 서비스 부담금(PSL, 부가세 포함)",
+          "amount": 1.32
+        }
+      ],
+      "source": "https://transportnsw.info/travel-info/ways-to-get-around/taxi-hire-vehicle/rank-hail-taxi-fares-charges",
+      "effective": "2026-06-01",
+      "verified": "2026-11-21",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "New South Wales"
+        ],
+        "exclude": [
+          "Lithgow",
+          "Oberon"
+        ]
+      },
+      "population": 78000
+    },
+    {
+      "id": "AU-CENTRALCOAST",
+      "country": "AU",
+      "region": "센트럴코스트",
+      "regionEn": "CENTRAL COAST",
+      "lat": -33.4244,
+      "lng": 151.3442,
+      "radiusKm": 25,
+      "currency": "AUD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5.17,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 12000,
+          "unitM": 38.31,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 42.19,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 5.31,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 26,
+      "surcharges": [
+        {
+          "name": "Night rate",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 18.77,
+          "baseFare": 5.17
+        },
+        {
+          "name": "Peak time hiring charge",
+          "startHour": 22,
+          "endHour": 6,
+          "days": [
+            5,
+            6
+          ],
+          "flat": 2.65
+        }
+      ],
+      "note": "뉴사우스웨일스주 도시 지역(고스퍼드·와이옹)에서 길에서 잡거나 승강장에서 타는 택시의 법정 최고 요금으로 2026년 6월 1일부터 시행 중입니다(기본 5.17달러, 12km까지 km당 2.61달러, 이후 2.37달러, 시속 26km 미만일 때 분당 1.13달러). 밤 22시~06시는 km 요금이 약 20% 오르고, 금·토요일 밤에는 2.65달러가 더 붙습니다. 통행료, 공항 이용료, 카드 수수료(최대 5%), 대형 택시 요금, 예약 택시 요금은 반영하지 않았습니다.",
+      "extras": [
+        {
+          "name": "승객 서비스 부담금(PSL, 부가세 포함)",
+          "amount": 1.32
+        }
+      ],
+      "source": "https://transportnsw.info/travel-info/ways-to-get-around/taxi-hire-vehicle/rank-hail-taxi-fares-charges",
+      "effective": "2026-06-01",
+      "verified": "2026-11-21",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "New South Wales"
+        ]
+      },
+      "population": 346000
+    },
+    {
+      "id": "AU-WOLLONGONG",
+      "country": "AU",
+      "region": "울런공",
+      "regionEn": "WOLLONGONG",
+      "lat": -34.424,
+      "lng": 150.8935,
+      "radiusKm": 22,
+      "currency": "AUD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5.17,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 12000,
+          "unitM": 38.31,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 42.19,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 5.31,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 26,
+      "surcharges": [
+        {
+          "name": "Night rate",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 18.77,
+          "baseFare": 5.17
+        },
+        {
+          "name": "Peak time hiring charge",
+          "startHour": 22,
+          "endHour": 6,
+          "days": [
+            5,
+            6
+          ],
+          "flat": 2.65
+        }
+      ],
+      "note": "뉴사우스웨일스주 도시 지역(울런공·셸하버)에서 길에서 잡거나 승강장에서 타는 택시의 법정 최고 요금으로 2026년 6월 1일부터 시행 중입니다(기본 5.17달러, 12km까지 km당 2.61달러, 이후 2.37달러, 시속 26km 미만일 때 분당 1.13달러). 밤 22시~06시는 km 요금이 약 20% 오르고, 금·토요일 밤에는 2.65달러가 더 붙습니다. 통행료, 공항 이용료, 카드 수수료(최대 5%), 대형 택시 요금, 예약 택시 요금은 반영하지 않았습니다.",
+      "extras": [
+        {
+          "name": "승객 서비스 부담금(PSL, 부가세 포함)",
+          "amount": 1.32
+        }
+      ],
+      "source": "https://transportnsw.info/travel-info/ways-to-get-around/taxi-hire-vehicle/rank-hail-taxi-fares-charges",
+      "effective": "2026-06-01",
+      "verified": "2026-11-21",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "New South Wales"
+        ],
+        "exclude": [
+          "Kiama",
+          "Bowral",
+          "Mittagong"
+        ]
+      },
+      "population": 261000
+    },
+    {
+      "id": "AU-NEWCASTLE",
+      "country": "AU",
+      "region": "뉴캐슬",
+      "regionEn": "NEWCASTLE",
+      "lat": -32.9272,
+      "lng": 151.7765,
+      "radiusKm": 32,
+      "currency": "AUD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5.17,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 12000,
+          "unitM": 38.31,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 42.19,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 5.31,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 26,
+      "surcharges": [
+        {
+          "name": "Night rate",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 18.77,
+          "baseFare": 5.17
+        },
+        {
+          "name": "Peak time hiring charge",
+          "startHour": 22,
+          "endHour": 6,
+          "days": [
+            5,
+            6
+          ],
+          "flat": 2.65
+        }
+      ],
+      "note": "뉴사우스웨일스주 도시 지역(뉴캐슬·메이틀랜드)에서 길에서 잡거나 승강장에서 타는 택시의 법정 최고 요금으로 2026년 6월 1일부터 시행 중입니다(기본 5.17달러, 12km까지 km당 2.61달러, 이후 2.37달러, 시속 26km 미만일 때 분당 1.13달러). 밤 22시~06시는 km 요금이 약 20% 오르고, 금·토요일 밤에는 2.65달러가 더 붙습니다. 통행료, 공항 이용료, 카드 수수료(최대 5%), 대형 택시 요금, 예약 택시 요금은 반영하지 않았습니다.",
+      "extras": [
+        {
+          "name": "승객 서비스 부담금(PSL, 부가세 포함)",
+          "amount": 1.32
+        }
+      ],
+      "source": "https://transportnsw.info/travel-info/ways-to-get-around/taxi-hire-vehicle/rank-hail-taxi-fares-charges",
+      "effective": "2026-06-01",
+      "verified": "2026-11-21",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "New South Wales"
+        ],
+        "exclude": [
+          "Cessnock",
+          "Nelson Bay"
+        ]
+      },
+      "population": 322000
+    },
+    {
       "id": "AU-MELBOURNE",
       "country": "AU",
       "region": "멜버른",
@@ -72419,37 +73598,105 @@
         "regions": [
           "Queensland"
         ],
-        "cities": [
-          "Brisbane",
-          "Brisbane City",
-          "Gold Coast",
-          "City of Gold Coast",
-          "Ipswich",
-          "City of Ipswich",
-          "Logan",
-          "Logan City",
-          "Redland",
-          "Redland City",
-          "Moreton Bay",
-          "City of Moreton Bay",
-          "Redcliffe",
-          "Caboolture",
-          "Sunshine Coast",
-          "Sunshine Coast Regional",
-          "Beaudesert",
-          "Scenic Rim",
-          "Bribie Island",
-          "Tamborine Mountain",
-          "Laidley",
-          "Lockyer Valley",
-          "Beerwah"
-        ],
         "exclude": [
           "Toowoomba",
           "Gympie",
           "Tweed Heads",
           "Coolangatta (NSW side: Tweed Heads)",
           "Eton"
+        ]
+      }
+    },
+    {
+      "id": "AU-SUNSHINECOAST",
+      "country": "AU",
+      "region": "선샤인코스트",
+      "regionEn": "SUNSHINE COAST",
+      "population": 399000,
+      "lat": -26.65,
+      "lng": 153.0667,
+      "radiusKm": 35,
+      "currency": "AUD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.8,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 36.1,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 5.77,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 22.52,
+      "surcharges": [
+        {
+          "name": "Night/weekend flagfall",
+          "startHour": 19,
+          "endHour": 7,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "percent": 0,
+          "baseFare": 6.2
+        },
+        {
+          "name": "Night/weekend flagfall",
+          "startHour": 19,
+          "endHour": 24,
+          "days": [
+            5
+          ],
+          "percent": 0,
+          "baseFare": 6.2
+        },
+        {
+          "name": "Night/weekend flagfall",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "percent": 0,
+          "baseFare": 6.2
+        },
+        {
+          "name": "Night/weekend flagfall",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 0,
+          "baseFare": 6.2
+        },
+        {
+          "name": "Night/weekend flagfall",
+          "startHour": 0,
+          "endHour": 7,
+          "days": [
+            1
+          ],
+          "percent": 0,
+          "baseFare": 6.2
+        }
+      ],
+      "note": "퀸즐랜드주 남동부(브리즈번·골드코스트·입스위치·선샤인코스트 등)에서 길에서 잡거나 승강장에서 타는 택시의 법정 최고 요금으로 2026년 7월 1일부터 시행 중입니다. 기본요금은 평일 07~19시 3.80달러, 그 밖의 시간(주말·공휴일 포함) 6.20달러이고, km당 2.77달러, 정차 중 분당 1.04달러입니다. 통행료·공항 이용료, 예약비(최대 1.90달러)는 반영하지 않았습니다.",
+      "source": "https://www.qld.gov.au/transport/public/operators/information-for-passengers/passenger-rights-and-fares/taxi-service-standards",
+      "effective": "2026-07-01",
+      "verified": "2026-11-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Queensland"
+        ],
+        "exclude": [
+          "Gympie"
         ]
       }
     },
@@ -72924,25 +74171,657 @@
         "regions": [
           "Tasmania"
         ],
-        "cities": [
-          "Hobart",
-          "Glenorchy",
-          "Clarence",
-          "Kingborough",
-          "Brighton",
-          "Sorell",
-          "Launceston",
-          "West Tamar",
-          "Devonport",
-          "Burnie",
-          "Ulverstone",
-          "Perth"
-        ],
-        "exclude": [
-          "Port Sorell",
-          "East Devonport"
+        "regionDefault": true
+      },
+      "upcoming": [
+        {
+          "effective": "2027-01-29",
+          "set": {
+            "baseFare": 6.2,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 35.59,
+                "fare": 0.1
+              }
+            ],
+            "timeUnitSec": 7.92,
+            "surcharges": [
+              {
+                "name": "Second tariff",
+                "startHour": 20,
+                "endHour": 6,
+                "days": [
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "percent": 19.57
+              },
+              {
+                "name": "Second tariff",
+                "startHour": 20,
+                "endHour": 24,
+                "days": [
+                  5
+                ],
+                "percent": 19.57
+              },
+              {
+                "name": "Second tariff",
+                "startHour": 0,
+                "endHour": 24,
+                "days": [
+                  6
+                ],
+                "percent": 19.57
+              },
+              {
+                "name": "Second tariff",
+                "startHour": 0,
+                "endHour": 24,
+                "days": [
+                  0
+                ],
+                "percent": 19.57
+              },
+              {
+                "name": "Second tariff",
+                "startHour": 0,
+                "endHour": 6,
+                "days": [
+                  1
+                ],
+                "percent": 19.57
+              },
+              {
+                "name": "Late night surcharge",
+                "startHour": 22,
+                "endHour": 6,
+                "days": [
+                  5
+                ],
+                "flat": 4
+              },
+              {
+                "name": "Late night surcharge",
+                "startHour": 22,
+                "endHour": 6,
+                "days": [
+                  6
+                ],
+                "flat": 4
+              }
+            ],
+            "note": "태즈메이니아주 모든 택시 구역의 법정 요금으로 2027년 1월 29일부터 시행 중입니다(기본 6.20달러, 평일 06~20시 km당 2.81달러, 그 밖의 시간·주말·공휴일 km당 3.36달러, 대기 분당 0.758달러, 금·토요일 밤 22시~06시 4달러 추가)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "AU-BURNIE",
+      "country": "AU",
+      "region": "버니",
+      "regionEn": "BURNIE",
+      "population": 20000,
+      "lat": -41.0526,
+      "lng": 145.9063,
+      "radiusKm": 15,
+      "currency": "AUD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5.4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 40.49,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 8.03,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 18.1,
+      "surcharges": [
+        {
+          "name": "Second tariff",
+          "startHour": 20,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "percent": 19.84
+        },
+        {
+          "name": "Second tariff",
+          "startHour": 20,
+          "endHour": 24,
+          "days": [
+            5
+          ],
+          "percent": 19.84
+        },
+        {
+          "name": "Second tariff",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "percent": 19.84
+        },
+        {
+          "name": "Second tariff",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 19.84
+        },
+        {
+          "name": "Second tariff",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1
+          ],
+          "percent": 19.84
+        },
+        {
+          "name": "Late night surcharge",
+          "startHour": 22,
+          "endHour": 6,
+          "days": [
+            5
+          ],
+          "flat": 4
+        },
+        {
+          "name": "Late night surcharge",
+          "startHour": 22,
+          "endHour": 6,
+          "days": [
+            6
+          ],
+          "flat": 4
+        }
+      ],
+      "note": "태즈메이니아주 도시 택시 구역(호바트·론서스턴·데번포트·버니 등)의 법정 요금으로 2026년 1월 29일부터 시행 중입니다(기본 5.40달러, 평일 06~20시 km당 2.47달러, 그 밖의 시간·주말·공휴일 km당 2.96달러, 대기 분당 0.747달러, 금·토요일 밤 22시~06시 4달러 추가). 2027년 1월 29일부터 기본 6.20달러, km당 2.81/3.36달러, 대기 분당 0.758달러로 오를 예정입니다.",
+      "source": "https://www.legislation.tas.gov.au/view/pdf/authorised/2026-04-22%202026-04-22/sr-2025-001",
+      "effective": "2026-01-29",
+      "verified": "2026-11-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Tasmania"
         ]
-      }
+      },
+      "upcoming": [
+        {
+          "effective": "2027-01-29",
+          "set": {
+            "baseFare": 6.2,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 35.59,
+                "fare": 0.1
+              }
+            ],
+            "timeUnitSec": 7.92,
+            "surcharges": [
+              {
+                "name": "Second tariff",
+                "startHour": 20,
+                "endHour": 6,
+                "days": [
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "percent": 19.57
+              },
+              {
+                "name": "Second tariff",
+                "startHour": 20,
+                "endHour": 24,
+                "days": [
+                  5
+                ],
+                "percent": 19.57
+              },
+              {
+                "name": "Second tariff",
+                "startHour": 0,
+                "endHour": 24,
+                "days": [
+                  6
+                ],
+                "percent": 19.57
+              },
+              {
+                "name": "Second tariff",
+                "startHour": 0,
+                "endHour": 24,
+                "days": [
+                  0
+                ],
+                "percent": 19.57
+              },
+              {
+                "name": "Second tariff",
+                "startHour": 0,
+                "endHour": 6,
+                "days": [
+                  1
+                ],
+                "percent": 19.57
+              },
+              {
+                "name": "Late night surcharge",
+                "startHour": 22,
+                "endHour": 6,
+                "days": [
+                  5
+                ],
+                "flat": 4
+              },
+              {
+                "name": "Late night surcharge",
+                "startHour": 22,
+                "endHour": 6,
+                "days": [
+                  6
+                ],
+                "flat": 4
+              }
+            ],
+            "note": "태즈메이니아주 모든 택시 구역의 법정 요금으로 2027년 1월 29일부터 시행 중입니다(기본 6.20달러, 평일 06~20시 km당 2.81달러, 그 밖의 시간·주말·공휴일 km당 3.36달러, 대기 분당 0.758달러, 금·토요일 밤 22시~06시 4달러 추가)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "AU-DEVONPORT",
+      "country": "AU",
+      "region": "데번포트",
+      "regionEn": "DEVONPORT",
+      "population": 26000,
+      "lat": -41.1796,
+      "lng": 146.3519,
+      "radiusKm": 15,
+      "currency": "AUD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5.4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 40.49,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 8.03,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 18.1,
+      "surcharges": [
+        {
+          "name": "Second tariff",
+          "startHour": 20,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "percent": 19.84
+        },
+        {
+          "name": "Second tariff",
+          "startHour": 20,
+          "endHour": 24,
+          "days": [
+            5
+          ],
+          "percent": 19.84
+        },
+        {
+          "name": "Second tariff",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "percent": 19.84
+        },
+        {
+          "name": "Second tariff",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 19.84
+        },
+        {
+          "name": "Second tariff",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1
+          ],
+          "percent": 19.84
+        },
+        {
+          "name": "Late night surcharge",
+          "startHour": 22,
+          "endHour": 6,
+          "days": [
+            5
+          ],
+          "flat": 4
+        },
+        {
+          "name": "Late night surcharge",
+          "startHour": 22,
+          "endHour": 6,
+          "days": [
+            6
+          ],
+          "flat": 4
+        }
+      ],
+      "note": "태즈메이니아주 도시 택시 구역(호바트·론서스턴·데번포트·버니 등)의 법정 요금으로 2026년 1월 29일부터 시행 중입니다(기본 5.40달러, 평일 06~20시 km당 2.47달러, 그 밖의 시간·주말·공휴일 km당 2.96달러, 대기 분당 0.747달러, 금·토요일 밤 22시~06시 4달러 추가). 2027년 1월 29일부터 기본 6.20달러, km당 2.81/3.36달러, 대기 분당 0.758달러로 오를 예정입니다.",
+      "source": "https://www.legislation.tas.gov.au/view/pdf/authorised/2026-04-22%202026-04-22/sr-2025-001",
+      "effective": "2026-01-29",
+      "verified": "2026-11-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Tasmania"
+        ]
+      },
+      "upcoming": [
+        {
+          "effective": "2027-01-29",
+          "set": {
+            "baseFare": 6.2,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 35.59,
+                "fare": 0.1
+              }
+            ],
+            "timeUnitSec": 7.92,
+            "surcharges": [
+              {
+                "name": "Second tariff",
+                "startHour": 20,
+                "endHour": 6,
+                "days": [
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "percent": 19.57
+              },
+              {
+                "name": "Second tariff",
+                "startHour": 20,
+                "endHour": 24,
+                "days": [
+                  5
+                ],
+                "percent": 19.57
+              },
+              {
+                "name": "Second tariff",
+                "startHour": 0,
+                "endHour": 24,
+                "days": [
+                  6
+                ],
+                "percent": 19.57
+              },
+              {
+                "name": "Second tariff",
+                "startHour": 0,
+                "endHour": 24,
+                "days": [
+                  0
+                ],
+                "percent": 19.57
+              },
+              {
+                "name": "Second tariff",
+                "startHour": 0,
+                "endHour": 6,
+                "days": [
+                  1
+                ],
+                "percent": 19.57
+              },
+              {
+                "name": "Late night surcharge",
+                "startHour": 22,
+                "endHour": 6,
+                "days": [
+                  5
+                ],
+                "flat": 4
+              },
+              {
+                "name": "Late night surcharge",
+                "startHour": 22,
+                "endHour": 6,
+                "days": [
+                  6
+                ],
+                "flat": 4
+              }
+            ],
+            "note": "태즈메이니아주 모든 택시 구역의 법정 요금으로 2027년 1월 29일부터 시행 중입니다(기본 6.20달러, 평일 06~20시 km당 2.81달러, 그 밖의 시간·주말·공휴일 km당 3.36달러, 대기 분당 0.758달러, 금·토요일 밤 22시~06시 4달러 추가)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "AU-LAUNCESTON",
+      "country": "AU",
+      "region": "론서스턴",
+      "regionEn": "LAUNCESTON",
+      "population": 90000,
+      "lat": -41.4388,
+      "lng": 147.1347,
+      "radiusKm": 20,
+      "currency": "AUD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5.4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 40.49,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 8.03,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 18.1,
+      "surcharges": [
+        {
+          "name": "Second tariff",
+          "startHour": 20,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "percent": 19.84
+        },
+        {
+          "name": "Second tariff",
+          "startHour": 20,
+          "endHour": 24,
+          "days": [
+            5
+          ],
+          "percent": 19.84
+        },
+        {
+          "name": "Second tariff",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "percent": 19.84
+        },
+        {
+          "name": "Second tariff",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 19.84
+        },
+        {
+          "name": "Second tariff",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1
+          ],
+          "percent": 19.84
+        },
+        {
+          "name": "Late night surcharge",
+          "startHour": 22,
+          "endHour": 6,
+          "days": [
+            5
+          ],
+          "flat": 4
+        },
+        {
+          "name": "Late night surcharge",
+          "startHour": 22,
+          "endHour": 6,
+          "days": [
+            6
+          ],
+          "flat": 4
+        }
+      ],
+      "note": "태즈메이니아주 도시 택시 구역(호바트·론서스턴·데번포트·버니 등)의 법정 요금으로 2026년 1월 29일부터 시행 중입니다(기본 5.40달러, 평일 06~20시 km당 2.47달러, 그 밖의 시간·주말·공휴일 km당 2.96달러, 대기 분당 0.747달러, 금·토요일 밤 22시~06시 4달러 추가). 2027년 1월 29일부터 기본 6.20달러, km당 2.81/3.36달러, 대기 분당 0.758달러로 오를 예정입니다.",
+      "source": "https://www.legislation.tas.gov.au/view/pdf/authorised/2026-04-22%202026-04-22/sr-2025-001",
+      "effective": "2026-01-29",
+      "verified": "2026-11-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Tasmania"
+        ]
+      },
+      "upcoming": [
+        {
+          "effective": "2027-01-29",
+          "set": {
+            "baseFare": 6.2,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 35.59,
+                "fare": 0.1
+              }
+            ],
+            "timeUnitSec": 7.92,
+            "surcharges": [
+              {
+                "name": "Second tariff",
+                "startHour": 20,
+                "endHour": 6,
+                "days": [
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "percent": 19.57
+              },
+              {
+                "name": "Second tariff",
+                "startHour": 20,
+                "endHour": 24,
+                "days": [
+                  5
+                ],
+                "percent": 19.57
+              },
+              {
+                "name": "Second tariff",
+                "startHour": 0,
+                "endHour": 24,
+                "days": [
+                  6
+                ],
+                "percent": 19.57
+              },
+              {
+                "name": "Second tariff",
+                "startHour": 0,
+                "endHour": 24,
+                "days": [
+                  0
+                ],
+                "percent": 19.57
+              },
+              {
+                "name": "Second tariff",
+                "startHour": 0,
+                "endHour": 6,
+                "days": [
+                  1
+                ],
+                "percent": 19.57
+              },
+              {
+                "name": "Late night surcharge",
+                "startHour": 22,
+                "endHour": 6,
+                "days": [
+                  5
+                ],
+                "flat": 4
+              },
+              {
+                "name": "Late night surcharge",
+                "startHour": 22,
+                "endHour": 6,
+                "days": [
+                  6
+                ],
+                "flat": 4
+              }
+            ],
+            "note": "태즈메이니아주 모든 택시 구역의 법정 요금으로 2027년 1월 29일부터 시행 중입니다(기본 6.20달러, 평일 06~20시 km당 2.81달러, 그 밖의 시간·주말·공휴일 km당 3.36달러, 대기 분당 0.758달러, 금·토요일 밤 22시~06시 4달러 추가)."
+          }
+        }
+      ]
     },
     {
       "id": "AU-DARWIN",
@@ -73044,6 +74923,1461 @@
       }
     },
     {
+      "id": "AU-NSWCOUNTRY",
+      "country": "AU",
+      "region": "뉴사우스웨일스 지방(시드니·도시권 밖)",
+      "regionEn": "NEW SOUTH WALES COUNTRY AREAS",
+      "population": 43516,
+      "lat": -32.243,
+      "lng": 148.6048,
+      "radiusKm": 60,
+      "currency": "AUD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5.29,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 12000,
+          "unitM": 40.16,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 29.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 5.55,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 26.05,
+      "surcharges": [
+        {
+          "name": "Night 22:00-06:00",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 19.32
+        },
+        {
+          "name": "Sunday and public holidays 06:00-22:00",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 19.32
+        }
+      ],
+      "note": "뉴사우스웨일스 지방(시드니·도시권 밖) 전체 택시 요금입니다. 기본 5.29호주 달러, 12km까지 km당 2.49호주 달러, 그 뒤 km당 3.41호주 달러, 대기 시간당 64.83호주 달러입니다. 22~6시 12km까지 km당 2.97호주 달러, 그 뒤 km당 4.07호주 달러 / 일요일 6~22시 12km까지 km당 2.97호주 달러, 그 뒤 km당 4.07호주 달러. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://transportnsw.info/travel-info/ways-to-get-around/taxi-hire-vehicle/rank-hail-taxi-fares-charges",
+      "verified": "2026-12-16i",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "New South Wales"
+        ],
+        "regionDefault": true
+      }
+    },
+    {
+      "id": "AU-VIC-REGIONAL",
+      "country": "AU",
+      "region": "질롱",
+      "regionEn": "GEELONG",
+      "population": 282809,
+      "lat": -38.1471,
+      "lng": 144.3607,
+      "radiusKm": 22,
+      "currency": "AUD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4.6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 42.55,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 7.5,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 20.42,
+      "surcharges": [
+        {
+          "name": "Late night fee 19:00-06:00 Fri/Sat",
+          "startHour": 19,
+          "endHour": 6,
+          "days": [
+            5,
+            6
+          ],
+          "flat": 4.4
+        },
+        {
+          "name": "Late night fee 00:00-06:00 Mon-Fri",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "flat": 4.4
+        }
+      ],
+      "note": "질롱 택시 요금입니다(2026-07-01 기준). 기본 4.60호주 달러, km당 2.35호주 달러, 대기 시간당 48호주 달러입니다. 금·토요일 19~6시 4.40호주 달러 추가 / 월·화·수·목·금요일 0~6시 4.40호주 달러 추가. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://safetransport.vic.gov.au/on-the-road/cpv-driver-accreditation/fares-and-levies/",
+      "effective": "2026-07-01",
+      "verified": "2026-12-16i",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Victoria"
+        ]
+      }
+    },
+    {
+      "id": "AU-BENDIGO",
+      "country": "AU",
+      "region": "벤디고",
+      "regionEn": "BENDIGO",
+      "population": 100000,
+      "lat": -36.757,
+      "lng": 144.2794,
+      "radiusKm": 15,
+      "currency": "AUD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4.6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 42.55,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 7.5,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 20.42,
+      "surcharges": [
+        {
+          "name": "Late night fee 19:00-06:00 Fri/Sat",
+          "startHour": 19,
+          "endHour": 6,
+          "days": [
+            5,
+            6
+          ],
+          "flat": 4.4
+        },
+        {
+          "name": "Late night fee 00:00-06:00 Mon-Fri",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "flat": 4.4
+        }
+      ],
+      "note": "벤디고 택시 요금입니다(2026-07-01 기준). 기본 4.60호주 달러, km당 2.35호주 달러, 대기 시간당 48호주 달러입니다. 금·토요일 19~6시 4.40호주 달러 추가 / 월·화·수·목·금요일 0~6시 4.40호주 달러 추가. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://safetransport.vic.gov.au/on-the-road/cpv-driver-accreditation/fares-and-levies/",
+      "effective": "2026-07-01",
+      "verified": "2026-12-16i",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Victoria"
+        ]
+      }
+    },
+    {
+      "id": "AU-BALLARAT",
+      "country": "AU",
+      "region": "밸러랫",
+      "regionEn": "BALLARAT",
+      "population": 111000,
+      "lat": -37.5622,
+      "lng": 143.8503,
+      "radiusKm": 15,
+      "currency": "AUD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4.6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 42.55,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 7.5,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 20.42,
+      "surcharges": [
+        {
+          "name": "Late night fee 19:00-06:00 Fri/Sat",
+          "startHour": 19,
+          "endHour": 6,
+          "days": [
+            5,
+            6
+          ],
+          "flat": 4.4
+        },
+        {
+          "name": "Late night fee 00:00-06:00 Mon-Fri",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "flat": 4.4
+        }
+      ],
+      "note": "밸러랫 택시 요금입니다(2026-07-01 기준). 기본 4.60호주 달러, km당 2.35호주 달러, 대기 시간당 48호주 달러입니다. 금·토요일 19~6시 4.40호주 달러 추가 / 월·화·수·목·금요일 0~6시 4.40호주 달러 추가. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://safetransport.vic.gov.au/on-the-road/cpv-driver-accreditation/fares-and-levies/",
+      "effective": "2026-07-01",
+      "verified": "2026-12-16i",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Victoria"
+        ]
+      }
+    },
+    {
+      "id": "AU-QLD-REGIONAL",
+      "country": "AU",
+      "region": "퀸즐랜드 지방(남동부 밖)",
+      "regionEn": "QUEENSLAND REGIONAL AREAS",
+      "population": 201313,
+      "lat": -19.2664,
+      "lng": 146.8057,
+      "radiusKm": 40,
+      "currency": "AUD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.8,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 34.72,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 5.77,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 21.66,
+      "surcharges": [
+        {
+          "name": "Non-weekday flagfall Mon-Thu 19:00-07:00",
+          "startHour": 19,
+          "endHour": 7,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "baseFare": 6.2
+        },
+        {
+          "name": "Fri 19:00-24:00",
+          "startHour": 19,
+          "endHour": 24,
+          "days": [
+            5
+          ],
+          "baseFare": 6.2
+        },
+        {
+          "name": "Saturday and holidays",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "baseFare": 6.2
+        },
+        {
+          "name": "Sunday and holidays",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "baseFare": 6.2
+        },
+        {
+          "name": "Mon 00:00-07:00",
+          "startHour": 0,
+          "endHour": 7,
+          "days": [
+            1
+          ],
+          "baseFare": 6.2
+        }
+      ],
+      "note": "퀸즐랜드 지방(남동부 밖) 전체 택시 요금입니다(2026-07-01 기준). 기본 3.80호주 달러, km당 2.88호주 달러, 대기 시간당 62.40호주 달러입니다. 월·화·수·목요일 19~7시 기본 6.20호주 달러 / 금요일 19~24시 기본 6.20호주 달러 / 토요일 하루 종일 기본 6.20호주 달러 / 일요일 하루 종일 기본 6.20호주 달러 / 월요일 0~7시 기본 6.20호주 달러. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.qld.gov.au/transport/public/operators/information-for-passengers/passenger-rights-and-fares/taxi-service-standards",
+      "effective": "2026-07-01",
+      "verified": "2026-12-16i",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Queensland"
+        ],
+        "regionDefault": true
+      }
+    },
+    {
+      "id": "AU-WA-GASCOYNE",
+      "country": "AU",
+      "region": "가스코인 지역(서호주)",
+      "regionEn": "GASCOYNE REGION  WA",
+      "population": 4879,
+      "lat": -24.8826,
+      "lng": 113.6571,
+      "radiusKm": 15,
+      "currency": "AUD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5.6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.78,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 5.71,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 21.3,
+      "surcharges": [
+        {
+          "name": "Tariff 2 Mon-Thu 18:00-06:00",
+          "startHour": 18,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "baseFare": 8
+        },
+        {
+          "name": "Tariff 2 Fri 18:00-24:00",
+          "startHour": 18,
+          "endHour": 24,
+          "days": [
+            5
+          ],
+          "baseFare": 8
+        },
+        {
+          "name": "Tariff 2 Saturday and public holidays",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "baseFare": 8
+        },
+        {
+          "name": "Tariff 2 Sunday and public holidays",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "baseFare": 8
+        },
+        {
+          "name": "Tariff 2 Mon 00:00-06:00",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1
+          ],
+          "baseFare": 8
+        },
+        {
+          "name": "Ultra peak surcharge 00:00-05:00 Sat/Sun (added on top of Tariff 2)",
+          "startHour": 0,
+          "endHour": 5,
+          "days": [
+            6,
+            0
+          ],
+          "flat": 3.5
+        }
+      ],
+      "note": "가스코인 지역(서호주) 택시 요금입니다(2026-10-12 기준). 기본 5.60호주 달러, km당 2.96호주 달러, 대기 시간당 63호주 달러입니다. 월·화·수·목요일 18~6시 기본 8호주 달러 / 금요일 18~24시 기본 8호주 달러 / 토요일 하루 종일 기본 8호주 달러 / 일요일 하루 종일 기본 8호주 달러 / 월요일 0~6시 기본 8호주 달러 / 토·일요일 0~5시 3.50호주 달러 추가. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.transport.wa.gov.au/On-demandTransport/on-demand-rank-or-hail-taxi-fares.asp",
+      "effective": "2026-10-12",
+      "verified": "2026-12-16i",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Western Australia",
+          "WA"
+        ],
+        "cities": [
+          "Gascoyne region",
+          "Carnarvon",
+          "Denham",
+          "Exmouth"
+        ]
+      }
+    },
+    {
+      "id": "AU-WA-GOLDFIELDS",
+      "country": "AU",
+      "region": "골드필즈에스퍼런스 지역(서호주)",
+      "regionEn": "GOLDFIELDS-ESPERANCE REGION  WA",
+      "population": 29072,
+      "lat": -30.7461,
+      "lng": 121.4742,
+      "radiusKm": 15,
+      "currency": "AUD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5.6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 43.29,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 5.71,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 27.29,
+      "surcharges": [
+        {
+          "name": "Tariff 2 Mon-Thu 18:00-06:00",
+          "startHour": 18,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "baseFare": 8
+        },
+        {
+          "name": "Tariff 2 Fri 18:00-24:00",
+          "startHour": 18,
+          "endHour": 24,
+          "days": [
+            5
+          ],
+          "baseFare": 8
+        },
+        {
+          "name": "Tariff 2 Saturday and public holidays",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "baseFare": 8
+        },
+        {
+          "name": "Tariff 2 Sunday and public holidays",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "baseFare": 8
+        },
+        {
+          "name": "Tariff 2 Mon 00:00-06:00",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1
+          ],
+          "baseFare": 8
+        },
+        {
+          "name": "Ultra peak surcharge 00:00-05:00 Sat/Sun (added on top of Tariff 2)",
+          "startHour": 0,
+          "endHour": 5,
+          "days": [
+            6,
+            0
+          ],
+          "flat": 3.5
+        }
+      ],
+      "note": "골드필즈에스퍼런스 지역(서호주) 택시 요금입니다(2026-10-12 기준). 기본 5.60호주 달러, km당 2.31호주 달러, 대기 시간당 63호주 달러입니다. 월·화·수·목요일 18~6시 기본 8호주 달러 / 금요일 18~24시 기본 8호주 달러 / 토요일 하루 종일 기본 8호주 달러 / 일요일 하루 종일 기본 8호주 달러 / 월요일 0~6시 기본 8호주 달러 / 토·일요일 0~5시 3.50호주 달러 추가. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.transport.wa.gov.au/On-demandTransport/on-demand-rank-or-hail-taxi-fares.asp",
+      "effective": "2026-10-12",
+      "verified": "2026-12-16i",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Western Australia",
+          "WA"
+        ],
+        "cities": [
+          "Goldfields-Esperance region",
+          "Coolgardie",
+          "Esperance",
+          "Hopetoun",
+          "Kalgoorlie",
+          "Boulder",
+          "Kambalda",
+          "Kalgoorlie-Boulder",
+          "South Kalgoorlie",
+          "Kambalda West",
+          "Kambalda East"
+        ]
+      }
+    },
+    {
+      "id": "AU-WA-GREATSOUTHERN",
+      "country": "AU",
+      "region": "그레이트서던 지역(서호주)",
+      "regionEn": "GREAT SOUTHERN REGION  WA",
+      "population": 35053,
+      "lat": -35.0269,
+      "lng": 117.8837,
+      "radiusKm": 15,
+      "currency": "AUD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5.6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 44.64,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 5.71,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 28.14,
+      "surcharges": [
+        {
+          "name": "Tariff 2 Mon-Thu 18:00-06:00",
+          "startHour": 18,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "baseFare": 8
+        },
+        {
+          "name": "Tariff 2 Fri 18:00-24:00",
+          "startHour": 18,
+          "endHour": 24,
+          "days": [
+            5
+          ],
+          "baseFare": 8
+        },
+        {
+          "name": "Tariff 2 Saturday and public holidays",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "baseFare": 8
+        },
+        {
+          "name": "Tariff 2 Sunday and public holidays",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "baseFare": 8
+        },
+        {
+          "name": "Tariff 2 Mon 00:00-06:00",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1
+          ],
+          "baseFare": 8
+        },
+        {
+          "name": "Ultra peak surcharge 00:00-05:00 Sat/Sun (added on top of Tariff 2)",
+          "startHour": 0,
+          "endHour": 5,
+          "days": [
+            6,
+            0
+          ],
+          "flat": 3.5
+        }
+      ],
+      "note": "그레이트서던 지역(서호주) 택시 요금입니다(2026-10-12 기준). 기본 5.60호주 달러, km당 2.24호주 달러, 대기 시간당 63호주 달러입니다. 월·화·수·목요일 18~6시 기본 8호주 달러 / 금요일 18~24시 기본 8호주 달러 / 토요일 하루 종일 기본 8호주 달러 / 일요일 하루 종일 기본 8호주 달러 / 월요일 0~6시 기본 8호주 달러 / 토·일요일 0~5시 3.50호주 달러 추가. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.transport.wa.gov.au/On-demandTransport/on-demand-rank-or-hail-taxi-fares.asp",
+      "effective": "2026-10-12",
+      "verified": "2026-12-16i",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Western Australia",
+          "WA"
+        ],
+        "cities": [
+          "Great Southern region",
+          "Albany",
+          "Denmark",
+          "Katanning",
+          "Mount Barker"
+        ]
+      }
+    },
+    {
+      "id": "AU-WA-KIMBERLEY",
+      "country": "AU",
+      "region": "킴벌리 지역(서호주)",
+      "regionEn": "KIMBERLEY REGION  WA",
+      "population": 14660,
+      "lat": -17.9554,
+      "lng": 122.2392,
+      "radiusKm": 15,
+      "currency": "AUD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5.6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 34.48,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 5.71,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 21.74,
+      "surcharges": [
+        {
+          "name": "Tariff 2 Mon-Thu 18:00-06:00",
+          "startHour": 18,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "baseFare": 8
+        },
+        {
+          "name": "Tariff 2 Fri 18:00-24:00",
+          "startHour": 18,
+          "endHour": 24,
+          "days": [
+            5
+          ],
+          "baseFare": 8
+        },
+        {
+          "name": "Tariff 2 Saturday and public holidays",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "baseFare": 8
+        },
+        {
+          "name": "Tariff 2 Sunday and public holidays",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "baseFare": 8
+        },
+        {
+          "name": "Tariff 2 Mon 00:00-06:00",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1
+          ],
+          "baseFare": 8
+        },
+        {
+          "name": "Ultra peak surcharge 00:00-05:00 Sat/Sun (added on top of Tariff 2)",
+          "startHour": 0,
+          "endHour": 5,
+          "days": [
+            6,
+            0
+          ],
+          "flat": 3.5
+        }
+      ],
+      "note": "킴벌리 지역(서호주) 택시 요금입니다(2026-10-12 기준). 기본 5.60호주 달러, km당 2.90호주 달러, 대기 시간당 63호주 달러입니다. 월·화·수·목요일 18~6시 기본 8호주 달러 / 금요일 18~24시 기본 8호주 달러 / 토요일 하루 종일 기본 8호주 달러 / 일요일 하루 종일 기본 8호주 달러 / 월요일 0~6시 기본 8호주 달러 / 토·일요일 0~5시 3.50호주 달러 추가. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.transport.wa.gov.au/On-demandTransport/on-demand-rank-or-hail-taxi-fares.asp",
+      "effective": "2026-10-12",
+      "verified": "2026-12-16i",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Western Australia",
+          "WA"
+        ],
+        "cities": [
+          "Kimberley region",
+          "Broome",
+          "Derby",
+          "Fitzroy Crossing",
+          "Halls Creek",
+          "Kununurra",
+          "Wyndham"
+        ]
+      }
+    },
+    {
+      "id": "AU-WA-MIDWEST",
+      "country": "AU",
+      "region": "미드웨스트 지역(서호주)",
+      "regionEn": "MID WEST REGION  WA",
+      "population": 38595,
+      "lat": -28.779,
+      "lng": 114.6146,
+      "radiusKm": 15,
+      "currency": "AUD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5.7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 44.25,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 5.67,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 28.1,
+      "surcharges": [
+        {
+          "name": "Tariff 2 Mon-Thu 18:00-06:00",
+          "startHour": 18,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "baseFare": 8.1
+        },
+        {
+          "name": "Tariff 2 Fri 18:00-24:00",
+          "startHour": 18,
+          "endHour": 24,
+          "days": [
+            5
+          ],
+          "baseFare": 8.1
+        },
+        {
+          "name": "Tariff 2 Saturday and public holidays",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "baseFare": 8.1
+        },
+        {
+          "name": "Tariff 2 Sunday and public holidays",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "baseFare": 8.1
+        },
+        {
+          "name": "Tariff 2 Mon 00:00-06:00",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1
+          ],
+          "baseFare": 8.1
+        },
+        {
+          "name": "Ultra peak surcharge 00:00-05:00 Sat/Sun (added on top of Tariff 2)",
+          "startHour": 0,
+          "endHour": 5,
+          "days": [
+            6,
+            0
+          ],
+          "flat": 3.5
+        }
+      ],
+      "note": "미드웨스트 지역(서호주) 택시 요금입니다(2026-10-12 기준). 기본 5.70호주 달러, km당 2.26호주 달러, 대기 시간당 63.50호주 달러입니다. 월·화·수·목요일 18~6시 기본 8.10호주 달러 / 금요일 18~24시 기본 8.10호주 달러 / 토요일 하루 종일 기본 8.10호주 달러 / 일요일 하루 종일 기본 8.10호주 달러 / 월요일 0~6시 기본 8.10호주 달러 / 토·일요일 0~5시 3.50호주 달러 추가. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.transport.wa.gov.au/On-demandTransport/on-demand-rank-or-hail-taxi-fares.asp",
+      "effective": "2026-10-12",
+      "verified": "2026-12-16i",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Western Australia",
+          "WA"
+        ],
+        "cities": [
+          "Mid West region",
+          "Dongara",
+          "Geraldton",
+          "Kalbarri",
+          "Meekatharra"
+        ]
+      }
+    },
+    {
+      "id": "AU-WA-PEEL",
+      "country": "AU",
+      "region": "필 지역(서호주)",
+      "regionEn": "PEEL REGION  WA",
+      "population": 107643,
+      "lat": -32.5269,
+      "lng": 115.7217,
+      "radiusKm": 15,
+      "currency": "AUD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5.6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 44.64,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 5.71,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 28.14,
+      "surcharges": [
+        {
+          "name": "Tariff 2 Mon-Thu 18:00-06:00",
+          "startHour": 18,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "baseFare": 8
+        },
+        {
+          "name": "Tariff 2 Fri 18:00-24:00",
+          "startHour": 18,
+          "endHour": 24,
+          "days": [
+            5
+          ],
+          "baseFare": 8
+        },
+        {
+          "name": "Tariff 2 Saturday and public holidays",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "baseFare": 8
+        },
+        {
+          "name": "Tariff 2 Sunday and public holidays",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "baseFare": 8
+        },
+        {
+          "name": "Tariff 2 Mon 00:00-06:00",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1
+          ],
+          "baseFare": 8
+        },
+        {
+          "name": "Ultra peak surcharge 00:00-05:00 Sat/Sun (added on top of Tariff 2)",
+          "startHour": 0,
+          "endHour": 5,
+          "days": [
+            6,
+            0
+          ],
+          "flat": 3.5
+        }
+      ],
+      "note": "필 지역(서호주) 택시 요금입니다(2026-10-12 기준). 기본 5.60호주 달러, km당 2.24호주 달러, 대기 시간당 63호주 달러입니다. 월·화·수·목요일 18~6시 기본 8호주 달러 / 금요일 18~24시 기본 8호주 달러 / 토요일 하루 종일 기본 8호주 달러 / 일요일 하루 종일 기본 8호주 달러 / 월요일 0~6시 기본 8호주 달러 / 토·일요일 0~5시 3.50호주 달러 추가. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.transport.wa.gov.au/On-demandTransport/on-demand-rank-or-hail-taxi-fares.asp",
+      "effective": "2026-10-12",
+      "verified": "2026-12-16i",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Western Australia",
+          "WA"
+        ],
+        "cities": [
+          "Peel region",
+          "Mandurah",
+          "Pinjarra",
+          "Waroona"
+        ]
+      }
+    },
+    {
+      "id": "AU-WA-PILBARA",
+      "country": "AU",
+      "region": "필바라 지역(서호주)",
+      "regionEn": "PILBARA REGION  WA",
+      "population": 17013,
+      "lat": -20.7376,
+      "lng": 116.8463,
+      "radiusKm": 15,
+      "currency": "AUD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5.6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.78,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 5.71,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 21.3,
+      "surcharges": [
+        {
+          "name": "Tariff 2 Mon-Thu 18:00-06:00",
+          "startHour": 18,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "baseFare": 8
+        },
+        {
+          "name": "Tariff 2 Fri 18:00-24:00",
+          "startHour": 18,
+          "endHour": 24,
+          "days": [
+            5
+          ],
+          "baseFare": 8
+        },
+        {
+          "name": "Tariff 2 Saturday and public holidays",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "baseFare": 8
+        },
+        {
+          "name": "Tariff 2 Sunday and public holidays",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "baseFare": 8
+        },
+        {
+          "name": "Tariff 2 Mon 00:00-06:00",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1
+          ],
+          "baseFare": 8
+        },
+        {
+          "name": "Ultra peak surcharge 00:00-05:00 Sat/Sun (added on top of Tariff 2)",
+          "startHour": 0,
+          "endHour": 5,
+          "days": [
+            6,
+            0
+          ],
+          "flat": 3.5
+        }
+      ],
+      "note": "필바라 지역(서호주) 택시 요금입니다(2026-10-12 기준). 기본 5.60호주 달러, km당 2.96호주 달러, 대기 시간당 63호주 달러입니다. 월·화·수·목요일 18~6시 기본 8호주 달러 / 금요일 18~24시 기본 8호주 달러 / 토요일 하루 종일 기본 8호주 달러 / 일요일 하루 종일 기본 8호주 달러 / 월요일 0~6시 기본 8호주 달러 / 토·일요일 0~5시 3.50호주 달러 추가. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.transport.wa.gov.au/On-demandTransport/on-demand-rank-or-hail-taxi-fares.asp",
+      "effective": "2026-10-12",
+      "verified": "2026-12-16i",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Western Australia",
+          "WA"
+        ],
+        "cities": [
+          "Pilbara region",
+          "Dampier",
+          "Karratha",
+          "Newman",
+          "Onslow",
+          "Port Hedland",
+          "Roebourne",
+          "Wickham",
+          "Tom Price"
+        ]
+      }
+    },
+    {
+      "id": "AU-WA-SOUTHWEST",
+      "country": "AU",
+      "region": "사우스웨스트 지역(서호주)",
+      "regionEn": "SOUTH WEST REGION  WA",
+      "population": 76452,
+      "lat": -33.3271,
+      "lng": 115.6414,
+      "radiusKm": 15,
+      "currency": "AUD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5.6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 44.64,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 5.71,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 28.14,
+      "surcharges": [
+        {
+          "name": "Tariff 2 Mon-Thu 18:00-06:00",
+          "startHour": 18,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "baseFare": 8
+        },
+        {
+          "name": "Tariff 2 Fri 18:00-24:00",
+          "startHour": 18,
+          "endHour": 24,
+          "days": [
+            5
+          ],
+          "baseFare": 8
+        },
+        {
+          "name": "Tariff 2 Saturday and public holidays",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "baseFare": 8
+        },
+        {
+          "name": "Tariff 2 Sunday and public holidays",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "baseFare": 8
+        },
+        {
+          "name": "Tariff 2 Mon 00:00-06:00",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1
+          ],
+          "baseFare": 8
+        },
+        {
+          "name": "Ultra peak surcharge 00:00-05:00 Sat/Sun (added on top of Tariff 2)",
+          "startHour": 0,
+          "endHour": 5,
+          "days": [
+            6,
+            0
+          ],
+          "flat": 3.5
+        }
+      ],
+      "note": "사우스웨스트 지역(서호주) 택시 요금입니다(2026-10-12 기준). 기본 5.60호주 달러, km당 2.24호주 달러, 대기 시간당 63호주 달러입니다. 월·화·수·목요일 18~6시 기본 8호주 달러 / 금요일 18~24시 기본 8호주 달러 / 토요일 하루 종일 기본 8호주 달러 / 일요일 하루 종일 기본 8호주 달러 / 월요일 0~6시 기본 8호주 달러 / 토·일요일 0~5시 3.50호주 달러 추가. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.transport.wa.gov.au/On-demandTransport/on-demand-rank-or-hail-taxi-fares.asp",
+      "effective": "2026-10-12",
+      "verified": "2026-12-16i",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Western Australia",
+          "WA"
+        ],
+        "cities": [
+          "South West region",
+          "Augusta",
+          "Bridgetown",
+          "Bunbury",
+          "Busselton",
+          "Collie",
+          "Dunsborough",
+          "Harvey",
+          "Manjimup",
+          "Margaret River",
+          "West Busselton"
+        ]
+      }
+    },
+    {
+      "id": "AU-WA-WHEATBELT",
+      "country": "AU",
+      "region": "휘트벨트 지역(서호주)",
+      "regionEn": "WHEATBELT REGION  WA",
+      "population": 6517,
+      "lat": -31.6493,
+      "lng": 116.6742,
+      "radiusKm": 15,
+      "currency": "AUD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5.6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 43.29,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 5.71,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 27.29,
+      "surcharges": [
+        {
+          "name": "Tariff 2 Mon-Thu 18:00-06:00",
+          "startHour": 18,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "baseFare": 8
+        },
+        {
+          "name": "Tariff 2 Fri 18:00-24:00",
+          "startHour": 18,
+          "endHour": 24,
+          "days": [
+            5
+          ],
+          "baseFare": 8
+        },
+        {
+          "name": "Tariff 2 Saturday and public holidays",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "baseFare": 8
+        },
+        {
+          "name": "Tariff 2 Sunday and public holidays",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "baseFare": 8
+        },
+        {
+          "name": "Tariff 2 Mon 00:00-06:00",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1
+          ],
+          "baseFare": 8
+        },
+        {
+          "name": "Ultra peak surcharge 00:00-05:00 Sat/Sun (added on top of Tariff 2)",
+          "startHour": 0,
+          "endHour": 5,
+          "days": [
+            6,
+            0
+          ],
+          "flat": 3.5
+        }
+      ],
+      "note": "휘트벨트 지역(서호주) 택시 요금입니다(2026-10-12 기준). 기본 5.60호주 달러, km당 2.31호주 달러, 대기 시간당 63호주 달러입니다. 월·화·수·목요일 18~6시 기본 8호주 달러 / 금요일 18~24시 기본 8호주 달러 / 토요일 하루 종일 기본 8호주 달러 / 일요일 하루 종일 기본 8호주 달러 / 월요일 0~6시 기본 8호주 달러 / 토·일요일 0~5시 3.50호주 달러 추가. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.transport.wa.gov.au/On-demandTransport/on-demand-rank-or-hail-taxi-fares.asp",
+      "effective": "2026-10-12",
+      "verified": "2026-12-16i",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Western Australia",
+          "WA"
+        ],
+        "cities": [
+          "Wheatbelt region",
+          "Jurien",
+          "Merredin",
+          "Narrogin",
+          "Northam",
+          "Toodyay",
+          "Wongan Hills",
+          "York",
+          "Jurien Bay"
+        ],
+        "exclude": [
+          "Northampton"
+        ]
+      }
+    },
+    {
+      "id": "AU-TAS-ISLANDS",
+      "country": "AU",
+      "region": "킹섬·플린더스섬",
+      "regionEn": "KING ISLAND AND FLINDERS ISLAND",
+      "population": 1600,
+      "lat": -39.93,
+      "lng": 143.85,
+      "radiusKm": 30,
+      "currency": "AUD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5.9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 37.31,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 8.02,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 16.75,
+      "surcharges": [
+        {
+          "name": "Second tariff Mon-Thu 20:00-06:00",
+          "startHour": 20,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "percent": 19.4
+        },
+        {
+          "name": "Second tariff Fri 20:00-24:00",
+          "startHour": 20,
+          "endHour": 24,
+          "days": [
+            5
+          ],
+          "percent": 19.4
+        },
+        {
+          "name": "Second tariff Saturday and holidays",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "percent": 19.4
+        },
+        {
+          "name": "Second tariff Sunday and holidays",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 19.4
+        },
+        {
+          "name": "Second tariff Mon 00:00-06:00",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1
+          ],
+          "percent": 19.4
+        },
+        {
+          "name": "Late night surcharge Fri/Sat 22:00-06:00",
+          "startHour": 22,
+          "endHour": 6,
+          "days": [
+            5,
+            6
+          ],
+          "flat": 4
+        }
+      ],
+      "upcoming": [
+        {
+          "effective": "2027-01-29",
+          "set": {
+            "baseFare": 6.2,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 35.59,
+                "fare": 0.1
+              }
+            ],
+            "timeUnitSec": 7.92,
+            "slowSpeedKmh": 16.18,
+            "surcharges": [
+              {
+                "name": "Second tariff Mon-Thu 20:00-06:00",
+                "startHour": 20,
+                "endHour": 6,
+                "days": [
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "percent": 19.57
+              },
+              {
+                "name": "Second tariff Fri 20:00-24:00",
+                "startHour": 20,
+                "endHour": 24,
+                "days": [
+                  5
+                ],
+                "percent": 19.57
+              },
+              {
+                "name": "Second tariff Saturday and holidays",
+                "startHour": 0,
+                "endHour": 24,
+                "days": [
+                  6
+                ],
+                "percent": 19.57
+              },
+              {
+                "name": "Second tariff Sunday and holidays",
+                "startHour": 0,
+                "endHour": 24,
+                "days": [
+                  0
+                ],
+                "percent": 19.57
+              },
+              {
+                "name": "Second tariff Mon 00:00-06:00",
+                "startHour": 0,
+                "endHour": 6,
+                "days": [
+                  1
+                ],
+                "percent": 19.57
+              },
+              {
+                "name": "Late night surcharge Fri/Sat 22:00-06:00",
+                "startHour": 22,
+                "endHour": 6,
+                "days": [
+                  5,
+                  6
+                ],
+                "flat": 4
+              }
+            ],
+            "note": "킹섬·플린더스섬 택시 요금입니다(2027-01-29 기준). 기본 6.20호주 달러, km당 2.81호주 달러, 대기 시간당 45.48호주 달러입니다. 월·화·수·목요일 20~6시 km당 3.36호주 달러 / 금요일 20~24시 km당 3.36호주 달러 / 토요일 하루 종일 km당 3.36호주 달러 / 일요일 하루 종일 km당 3.36호주 달러 / 월요일 0~6시 km당 3.36호주 달러 / 금·토요일 22~6시 4호주 달러 추가. 짐·호출·공항 같은 추가금은 반영하지 않았습니다."
+          }
+        }
+      ],
+      "note": "킹섬·플린더스섬 택시 요금입니다(2026-01-29 기준). 기본 5.90호주 달러, km당 2.68호주 달러, 대기 시간당 44.88호주 달러입니다. 월·화·수·목요일 20~6시 km당 3.20호주 달러 / 금요일 20~24시 km당 3.20호주 달러 / 토요일 하루 종일 km당 3.20호주 달러 / 일요일 하루 종일 km당 3.20호주 달러 / 월요일 0~6시 km당 3.20호주 달러 / 금·토요일 22~6시 4호주 달러 추가. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.legislation.tas.gov.au/view/pdf/authorised/2026-04-22%202026-04-22/sr-2025-001",
+      "effective": "2026-01-29",
+      "verified": "2026-12-16i",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Tasmania"
+        ],
+        "cities": [
+          "King Island and Flinders Island",
+          "King Island",
+          "Flinders Island",
+          "Currie",
+          "Grassy",
+          "Whitemark",
+          "Lady Barron"
+        ]
+      }
+    },
+    {
       "id": "NZ-AUCKLAND",
       "country": "NZ",
       "region": "오클랜드",
@@ -73134,6 +76468,170 @@
           "Paraparaumu",
           "Masterton",
           "Featherston"
+        ]
+      }
+    },
+    {
+      "id": "NZ-ROTORUA",
+      "country": "NZ",
+      "region": "로토루아",
+      "regionEn": "ROTORUA",
+      "population": 65901,
+      "lat": -38.1387,
+      "lng": 176.2452,
+      "radiusKm": 7,
+      "currency": "NZD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 28.57,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 17.14,
+      "surcharges": [],
+      "note": "로토루아 택시 요금입니다. 기본 4뉴질랜드 달러, km당 3.50뉴질랜드 달러, 대기 시간당 60뉴질랜드 달러입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.rotoruataxis.co.nz/tariffs-and-fares",
+      "verified": "2026-12-16i",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Bay of Plenty"
+        ],
+        "cities": [
+          "Rotorua"
+        ]
+      }
+    },
+    {
+      "id": "NZ-NELSON",
+      "country": "NZ",
+      "region": "넬슨",
+      "regionEn": "NELSON",
+      "population": 54400,
+      "lat": -41.2708,
+      "lng": 173.284,
+      "radiusKm": 7,
+      "currency": "NZD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 29.41,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 17.65,
+      "surcharges": [
+        {
+          "name": "Tariff 3 23:00-04:00",
+          "startHour": 23,
+          "endHour": 4,
+          "percent": 17.65
+        }
+      ],
+      "note": "넬슨 택시 요금(참고용)입니다. 기본 4.50뉴질랜드 달러, km당 3.40뉴질랜드 달러, 대기 시간당 60뉴질랜드 달러입니다. 23~4시 km당 4뉴질랜드 달러. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.nelsontaxis.co.nz/services/fare-schedules",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Nelson Region"
+        ],
+        "cities": [
+          "Nelson",
+          "Richmond"
+        ]
+      }
+    },
+    {
+      "id": "NZ-PALMERSTONNORTH",
+      "country": "NZ",
+      "region": "파머스턴노스",
+      "regionEn": "PALMERSTON NORTH",
+      "population": 90500,
+      "lat": -40.3564,
+      "lng": 175.6111,
+      "radiusKm": 7,
+      "currency": "NZD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 31.25,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 18.75,
+      "surcharges": [],
+      "note": "파머스턴노스 택시 요금(참고용)입니다. 기본 4뉴질랜드 달러, km당 3.20뉴질랜드 달러, 대기 시간당 60뉴질랜드 달러입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.pntaxis.co.nz/services/",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Manawatu-Wanganui"
+        ],
+        "cities": [
+          "Palmerston North"
+        ]
+      }
+    },
+    {
+      "id": "NZ-NEWPLYMOUTH",
+      "country": "NZ",
+      "region": "뉴플리머스",
+      "regionEn": "NEW PLYMOUTH",
+      "population": 90100,
+      "lat": -39.0667,
+      "lng": 174.0833,
+      "radiusKm": 7,
+      "currency": "NZD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 23.81,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Tariff 2 21:00-04:00",
+          "startHour": 21,
+          "endHour": 4,
+          "percent": 14.29
+        }
+      ],
+      "note": "뉴플리머스 택시 요금(참고용)입니다. 기본 3뉴질랜드 달러, km당 4.20뉴질랜드 달러입니다. 21~4시 km당 4.80뉴질랜드 달러. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://newplymouthtaxis.co.nz/",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Taranaki Region"
+        ],
+        "cities": [
+          "New Plymouth"
         ]
       }
     },
