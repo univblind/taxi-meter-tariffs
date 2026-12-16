@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 35,
+  "version": 36,
   "updated": "2026-12-17",
   "countries": [
     {
@@ -42603,6 +42603,1152 @@
           "Etton",
           "Ashington",
           "Houghton"
+        ]
+      }
+    },
+    {
+      "id": "GB-LUTON",
+      "country": "GB",
+      "region": "루턴",
+      "regionEn": "LUTON",
+      "population": 225262,
+      "lat": 51.8797,
+      "lng": -0.4175,
+      "radiusKm": 10,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 876,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 145.99,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 40,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 13.14,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 23:00-06:00",
+          "startHour": 23,
+          "endHour": 6,
+          "percent": 25.84,
+          "baseFare": 4.6
+        }
+      ],
+      "note": "루턴 택시 요금입니다(2024-03-05 기준). 기본 4파운드(876m 포함), km당 1.37파운드, 대기 시간당 18파운드입니다. 23~6시 기본 4.60파운드, km당 1.72파운드. 공휴일에도 밤 요금을 받습니다. 루턴 공항에서 출발하면 기본 4.60파운드부터 더 비싼 별도 요금입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.luton.gov.uk/sites/default/files/2026-03/hackney-carriage-table-of-fares.pdf",
+      "effective": "2024-03-05",
+      "verified": "2026-12-17",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Luton"
+        ]
+      }
+    },
+    {
+      "id": "GB-SWINDON",
+      "country": "GB",
+      "region": "스윈던",
+      "regionEn": "SWINDON",
+      "population": 201669,
+      "lat": 51.558,
+      "lng": -1.7812,
+      "radiusKm": 10,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 5.5,
+      "baseDistanceM": 368.8,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 184.33,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 39.6,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 16.76,
+      "surcharges": [],
+      "note": "스윈던 택시 요금입니다(2024-10-01 기준). 기본 5.50파운드(368.8m 포함), km당 1.09파운드, 대기 시간당 18.18파운드입니다. 밤과 일요일·공휴일에는 기본 6.50파운드인데 시간을 확인하지 못해 자동으로 더하지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.swindon.gov.uk/download/downloads/id/6753/hackney_carriage_tariff.pdf",
+      "effective": "2024-10-01",
+      "verified": "2026-12-17",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Swindon"
+        ]
+      }
+    },
+    {
+      "id": "GB-WIGAN",
+      "country": "GB",
+      "region": "위건",
+      "regionEn": "WIGAN",
+      "population": 175405,
+      "lat": 53.543,
+      "lng": -2.6371,
+      "radiusKm": 10,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 160.9,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.9,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 58.02,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 9.98,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 23:00-07:00",
+          "startHour": 23,
+          "endHour": 7,
+          "percent": 25.18,
+          "baseFare": 3.5
+        }
+      ],
+      "note": "위건 택시 요금입니다(2023-04-26 기준). 기본 3파운드(160.9m 포함), km당 1.24파운드, 대기 시간당 12.41파운드입니다. 23~7시 기본 3.50파운드, km당 1.56파운드. 공휴일에도 밤 요금을 받습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.wigan.gov.uk/Business/Licensing-Permits-Registrations/Taxi-and-Private-Hire/Taxi-fares.aspx",
+      "effective": "2023-04-26",
+      "verified": "2026-12-17",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Wigan",
+          "Leigh",
+          "Ashton in Makerfield",
+          "Hindley",
+          "Atherton",
+          "Standish"
+        ],
+        "exclude": [
+          "Winkleigh",
+          "Westerleigh",
+          "Thurleigh",
+          "Sleights",
+          "Rayleigh",
+          "Purleigh",
+          "North Leigh",
+          "Monks Eleigh",
+          "Leighton Buzzard",
+          "Leigh-on-Sea",
+          "Hatherleigh",
+          "Hadleigh",
+          "Great Leighs",
+          "Eastleigh",
+          "East Budleigh",
+          "Cranleigh",
+          "Chulmleigh",
+          "Chudleigh Knighton",
+          "Chudleigh",
+          "Chawleigh",
+          "Butleigh",
+          "Budleigh Salterton",
+          "Buckfastleigh",
+          "Ardleigh",
+          "Monkton Farleigh",
+          "Bickleigh",
+          "Ashton"
+        ]
+      }
+    },
+    {
+      "id": "GB-EXETER",
+      "country": "GB",
+      "region": "엑서터",
+      "regionEn": "EXETER",
+      "population": 130709,
+      "lat": 50.7236,
+      "lng": -3.5275,
+      "radiusKm": 7,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.8,
+      "baseDistanceM": 160.9,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.86,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 9.65,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 19:00-07:00",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 26.65,
+          "baseFare": 4.6
+        },
+        {
+          "name": "Tariff 2 Sunday",
+          "startHour": 7,
+          "endHour": 19,
+          "days": [
+            0
+          ],
+          "percent": 26.65,
+          "baseFare": 4.6
+        }
+      ],
+      "note": "엑서터 택시 요금입니다(2025 기준). 기본 3.80파운드(160.9m 포함), km당 1.87파운드, 대기 시간당 18파운드입니다. 19~7시 기본 4.60파운드, km당 2.36파운드 / 일요일 7~19시 기본 4.60파운드, km당 2.36파운드. 공휴일에도 밤 요금을 받습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://committees.exeter.gov.uk/documents/s101628/Appendix%20C%20-%20Draft%20Fare%20Notice%202025.pdf",
+      "effective": "2025",
+      "verified": "2026-12-17",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Exeter"
+        ]
+      }
+    },
+    {
+      "id": "GB-MAIDSTONE",
+      "country": "GB",
+      "region": "메이드스톤",
+      "regionEn": "MAIDSTONE",
+      "population": 107627,
+      "lat": 51.2667,
+      "lng": 0.5167,
+      "radiusKm": 7,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.8,
+      "baseDistanceM": 495,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 104.99,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 20,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 18.9,
+      "surcharges": [
+        {
+          "name": "Midnight-06:00 +50%",
+          "startHour": 0,
+          "endHour": 6,
+          "percent": 50
+        },
+        {
+          "name": "Sunday +50%",
+          "startHour": 6,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 50
+        }
+      ],
+      "note": "메이드스톤 택시 요금입니다. 기본 3.80파운드(495m 포함), km당 1.91파운드, 대기 시간당 36파운드입니다. 0~6시 50% 추가 / 일요일 6~24시 50% 추가. 공휴일에도 50% 비쌉니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://maidstone.gov.uk/home/primary-services/business-and-investment/licences-and-permits/taxis-and-private-hire",
+      "verified": "2026-12-17",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Maidstone"
+        ],
+        "exclude": [
+          "Stone"
+        ]
+      }
+    },
+    {
+      "id": "GB-BLACKBURN",
+      "country": "GB",
+      "region": "블랙번",
+      "regionEn": "BLACKBURN",
+      "population": 146521,
+      "lat": 53.75,
+      "lng": -2.4833,
+      "radiusKm": 7,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 672,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 77.7,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 54.96,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 5.09,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 22:00-06:00",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 13.44,
+          "baseFare": 3.5
+        }
+      ],
+      "note": "블랙번 택시 요금입니다. 기본 3.50파운드(672m 포함), km당 1.29파운드, 대기 시간당 6.55파운드입니다. 22~6시 km당 1.46파운드. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.blackburn.gov.uk/taxis-and-private-hire/passengers/taxi-fares",
+      "verified": "2026-12-17",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Blackburn",
+          "Darwen"
+        ]
+      }
+    },
+    {
+      "id": "GB-MEDWAY",
+      "country": "GB",
+      "region": "메드웨이(길링엄·채텀·로체스터)",
+      "regionEn": "GILLINGHAM",
+      "population": 101187,
+      "lat": 51.3891,
+      "lng": 0.5486,
+      "radiusKm": 7,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 155.4,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 40,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 13.99,
+      "surcharges": [
+        {
+          "name": "Midnight-06:00 +50%",
+          "startHour": 0,
+          "endHour": 6,
+          "percent": 50
+        }
+      ],
+      "note": "메드웨이(길링엄·채텀·로체스터) 택시 요금입니다(2024-04 기준). 기본 4파운드, km당 1.29파운드, 대기 시간당 18파운드입니다. 0~6시 50% 추가. 공휴일에도 50% 비쌉니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://democracy.medway.gov.uk/mgconvert2pdf.aspx?id=81976",
+      "effective": "2024-04",
+      "verified": "2026-12-17",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Gillingham",
+          "Chatham",
+          "Rochester",
+          "Rainham",
+          "Strood",
+          "Medway"
+        ],
+        "exclude": [
+          "Roche",
+          "Chester",
+          "illi"
+        ]
+      }
+    },
+    {
+      "id": "GB-STOKE",
+      "country": "GB",
+      "region": "스토크온트렌트",
+      "regionEn": "STOKE-ON-TRENT",
+      "population": 258366,
+      "lat": 53.0042,
+      "lng": -2.1854,
+      "radiusKm": 10,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 1073.3,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 134.05,
+          "fare": 0.15
+        }
+      ],
+      "timeUnitSec": 45,
+      "timeFare": 0.15,
+      "slowSpeedKmh": 10.72,
+      "surcharges": [],
+      "note": "스토크온트렌트 택시 요금입니다. 기본 3.50파운드(1073.3m 포함), km당 1.12파운드, 대기 시간당 12파운드입니다. 밤과 공휴일에는 더 비싼데 값을 확인하지 못해 자동으로 더하지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.phtm.co.uk/news/4387/phtm-news/taxi-fares-are-due-to-go-up-in-stoke-on-trent-on-1-march",
+      "verified": "2026-12-17",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Stoke-on-Trent",
+          "Hanley",
+          "Burslem",
+          "Longton",
+          "Fenton",
+          "Tunstall"
+        ],
+        "exclude": [
+          "Stoke",
+          "Church Fenton",
+          "Hanley Swan",
+          "Basford, Stoke-on-Trent"
+        ]
+      }
+    },
+    {
+      "id": "GB-SWANSEA",
+      "country": "GB",
+      "region": "스완지",
+      "regionEn": "SWANSEA",
+      "population": 300352,
+      "lat": 51.6208,
+      "lng": -3.9432,
+      "radiusKm": 10,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 2.8,
+      "baseDistanceM": 123.8,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 123.76,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 22:00-05:00",
+          "startHour": 22,
+          "endHour": 5,
+          "percent": 15.41,
+          "baseFare": 3.2
+        },
+        {
+          "name": "Tariff 2 Fri/Sat evening",
+          "startHour": 18,
+          "endHour": 22,
+          "days": [
+            5,
+            6
+          ],
+          "percent": 15.41,
+          "baseFare": 3.2
+        },
+        {
+          "name": "Tariff 2 Sunday",
+          "startHour": 5,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 15.41,
+          "baseFare": 3.2
+        }
+      ],
+      "note": "스완지 택시 요금입니다. 기본 2.80파운드(123.8m 포함), km당 1.62파운드입니다. 22~5시 기본 3.20파운드, km당 1.87파운드 / 금·토요일 18~22시 기본 3.20파운드, km당 1.87파운드 / 일요일 5~22시 기본 3.20파운드, km당 1.87파운드. 공휴일에도 밤 요금을 받습니다. 대기 요금은 확인하지 못해 넣지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.swansea.gov.uk/hackneycarriagetariffs",
+      "verified": "2026-12-17",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Wales"
+        ],
+        "cities": [
+          "Swansea"
+        ]
+      }
+    },
+    {
+      "id": "GB-BOLTON",
+      "country": "GB",
+      "region": "볼턴",
+      "regionEn": "BOLTON",
+      "population": 141331,
+      "lat": 53.5833,
+      "lng": -2.4333,
+      "radiusKm": 7,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 2,
+      "baseDistanceM": 155.4,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 155.4,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 44.01,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 12.71,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 22:00-06:00",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 26.88,
+          "baseFare": 2.6
+        }
+      ],
+      "note": "볼턴 택시 요금(참고용)입니다(2020 기준). 기본 2파운드(155.4m 포함), km당 1.29파운드, 대기 시간당 16.36파운드입니다. 22~6시 기본 2.60파운드, km당 1.63파운드. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.bolton.gov.uk/directory-record/1879/proposed-fares-for-hackney-carriages---2020",
+      "effective": "2020",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Bolton",
+          "Farnworth",
+          "Horwich",
+          "Westhoughton"
+        ],
+        "exclude": [
+          "Worth",
+          "Kimbolton",
+          "Chilbolton",
+          "Bolton upon Dearne",
+          "Bolton le Sands",
+          "Houghton"
+        ]
+      }
+    },
+    {
+      "id": "GB-SLOUGH",
+      "country": "GB",
+      "region": "슬라우",
+      "regionEn": "SLOUGH",
+      "population": 164793,
+      "lat": 51.5095,
+      "lng": -0.5954,
+      "radiusKm": 10,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.4,
+      "baseDistanceM": 228.6,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 138.12,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 8.29,
+      "surcharges": [
+        {
+          "name": "Start 00:00-05:00",
+          "startHour": 0,
+          "endHour": 5,
+          "baseFare": 5.4
+        }
+      ],
+      "note": "슬라우 택시 요금(참고용)입니다(2022 기준). 기본 3.40파운드(228.6m 포함), km당 1.45파운드, 대기 시간당 12파운드입니다. 0~5시 기본 5.40파운드. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 2022년 요금이며 그 뒤 조금 오른 것으로 보입니다. 성인 4명째부터 1인당 0.40파운드가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.sloughobserver.co.uk/news/20009351.fuel-prices-force-slough-hackney-carraige-fares-spike/",
+      "effective": "2022",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Slough"
+        ]
+      }
+    },
+    {
+      "id": "GB-ROTHERHAM",
+      "country": "GB",
+      "region": "로더럼",
+      "regionEn": "ROTHERHAM",
+      "population": 117618,
+      "lat": 53.4301,
+      "lng": -1.3568,
+      "radiusKm": 7,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4.8,
+      "baseDistanceM": 1609,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 284.09,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 17.05,
+      "surcharges": [],
+      "note": "로더럼 택시 요금입니다(2024-01 기준). 기본 4.80파운드(1609m 포함), km당 1.06파운드, 대기 시간당 18파운드입니다. 밤과 공휴일에는 더 비싼데 값을 확인하지 못해 자동으로 더하지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.rotherhamadvertiser.co.uk/business/rotherhams-hackney-carriage-fares-are-rising-4490077",
+      "effective": "2024-01",
+      "verified": "2026-12-17",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Rotherham",
+          "Maltby",
+          "Wath upon Dearne",
+          "Rawmarsh"
+        ],
+        "exclude": [
+          "Arne"
+        ]
+      }
+    },
+    {
+      "id": "GB-HUDDERSFIELD",
+      "country": "GB",
+      "region": "허더즈필드(커클리스)",
+      "regionEn": "HUDDERSFIELD",
+      "population": 149017,
+      "lat": 53.649,
+      "lng": -1.7842,
+      "radiusKm": 14,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 548.6,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 109.77,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 24,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 16.47,
+      "surcharges": [],
+      "upcoming": [
+        {
+          "effective": "2027-01-06",
+          "set": {
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 91.41,
+                "fare": 0.1
+              }
+            ],
+            "slowSpeedKmh": 13.71,
+            "note": "허더즈필드(커클리스) 택시 요금입니다(2027-01-06 기준). 기본 3.50파운드(548.6m 포함), km당 1.09파운드, 대기 시간당 15파운드입니다. 20시부터 6시까지는 조금 더 비싼데(2마일 약 7파운드) 기준을 확인하지 못해 자동으로 더하지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다."
+          }
+        }
+      ],
+      "note": "허더즈필드(커클리스) 택시 요금입니다. 기본 3.50파운드(548.6m 포함), km당 0.91파운드, 대기 시간당 15파운드입니다. 20시부터 6시까지는 조금 더 비싼데(2마일 약 7파운드) 기준을 확인하지 못해 자동으로 더하지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.asianstandard.co.uk/kirklees-taxi-fares-to-rise-from-january-as-drivers-face-rising-costs-and-uber-competition/",
+      "verified": "2026-12-17",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Huddersfield",
+          "Dewsbury",
+          "Batley",
+          "Mirfield",
+          "Holmfirth",
+          "Heckmondwike",
+          "Cleckheaton",
+          "Kirklees"
+        ],
+        "exclude": [
+          "Lees",
+          "Eaton",
+          "Bury"
+        ]
+      }
+    },
+    {
+      "id": "GB-WOLVERHAMPTON",
+      "country": "GB",
+      "region": "울버햄프턴",
+      "regionEn": "WOLVERHAMPTON",
+      "population": 263700,
+      "lat": 52.5855,
+      "lng": -2.123,
+      "radiusKm": 10,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.3,
+      "baseDistanceM": 402.3,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 80.45,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 9.65,
+      "surcharges": [
+        {
+          "name": "Night 22:00-06:00",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 9.98,
+          "baseFare": 3.5
+        }
+      ],
+      "note": "울버햄프턴 택시 요금입니다. 기본 3.30파운드(402.3m 포함), km당 1.24파운드, 대기 시간당 12파운드입니다. 22~6시 기본 3.50파운드, km당 1.37파운드. 기본 3.50파운드, 1마일당 2.20파운드로 올리는 안이 2026년 10월 공고됐습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://wolverhampton.moderngov.co.uk/mgConvert2PDF.aspx?ID=196203",
+      "verified": "2026-12-17",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Wolverhampton",
+          "Wednesfield",
+          "Bilston",
+          "Tettenhall"
+        ],
+        "exclude": [
+          "Hampton"
+        ]
+      }
+    },
+    {
+      "id": "GB-SOUTHAMPTON",
+      "country": "GB",
+      "region": "사우샘프턴",
+      "regionEn": "SOUTHAMPTON",
+      "population": 269781,
+      "lat": 50.904,
+      "lng": -1.4043,
+      "radiusKm": 10,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.2,
+      "baseDistanceM": 89.6,
+      "distanceTiers": [
+        {
+          "uptoM": 1609,
+          "unitM": 108.52,
+          "fare": 0.2
+        },
+        {
+          "uptoM": null,
+          "unitM": 134.14,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 13.02,
+      "surcharges": [],
+      "note": "사우샘프턴 택시 요금입니다(2026-03-17 기준). 기본 3.20파운드(89.6m 포함), 1.609km까지 km당 1.84파운드, 그 뒤 km당 1.49파운드, 대기 시간당 24파운드입니다. 밤에는 기본 4.20파운드부터인데 시간을 확인하지 못해 자동으로 더하지 않았습니다. 크루즈 터미널 승차장은 2파운드가 붙습니다. 기본요금을 4.60파운드로 올리는 안이 2026년 12월 공고됐습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.southampton.gov.uk/business-licensing/licensing/taxis-private-hire/taxi-fares/",
+      "effective": "2026-03-17",
+      "verified": "2026-12-17",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Southampton"
+        ],
+        "exclude": [
+          "Southam",
+          "Hampton"
+        ]
+      }
+    },
+    {
+      "id": "GB-COVENTRY",
+      "country": "GB",
+      "region": "코번트리",
+      "regionEn": "COVENTRY",
+      "population": 345324,
+      "lat": 52.4066,
+      "lng": -1.5122,
+      "radiusKm": 10,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.8,
+      "baseDistanceM": 760,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 161.99,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 48,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 12.15,
+      "surcharges": [
+        {
+          "name": "Night 22:00-06:00",
+          "startHour": 22,
+          "endHour": 6,
+          "baseFare": 4.6
+        }
+      ],
+      "note": "코번트리 택시 요금입니다(2026-09-28 기준). 기본 3.80파운드(760m 포함), km당 1.85파운드, 대기 시간당 22.50파운드입니다. 22~6시 기본 4.60파운드. 공휴일에는 기본 4.90파운드, 162m마다 0.35파운드입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.taxi-point.co.uk/post/coventry-taxi-fare-increase-moves-forward-after-unite-proposal",
+      "effective": "2026-09-28",
+      "verified": "2026-12-17",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Coventry"
+        ],
+        "exclude": [
+          "Cove",
+          "Coven"
+        ]
+      }
+    },
+    {
+      "id": "GB-SALFORD",
+      "country": "GB",
+      "region": "솔퍼드",
+      "regionEn": "SALFORD",
+      "population": 129794,
+      "lat": 53.4877,
+      "lng": -2.2904,
+      "radiusKm": 7,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 2.8,
+      "baseDistanceM": 420.6,
+      "distanceTiers": [
+        {
+          "uptoM": 4828,
+          "unitM": 153.61,
+          "fare": 0.2
+        },
+        {
+          "uptoM": null,
+          "unitM": 116.14,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 48,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 11.52,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 22:00-05:00",
+          "startHour": 22,
+          "endHour": 5,
+          "percent": 30.07,
+          "baseFare": 3.6
+        }
+      ],
+      "note": "솔퍼드 택시 요금입니다(2026-04-01 기준). 기본 2.80파운드(420.6m 포함), 4.828km까지 km당 1.30파운드, 그 뒤 km당 1.72파운드, 대기 시간당 15파운드입니다. 22~5시 기본 3.60파운드, 4.828km까지 km당 1.68파운드, 그 뒤 km당 2.26파운드. 공휴일에도 밤 요금을 받고, 성탄절·새해에는 두 배입니다. 둘째 승객부터 1인당 0.20파운드가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.salford.gov.uk/licensing-and-permits/streets-and-traffic/taxis-and-private-hire/hackney-carriage-fares",
+      "effective": "2026-04-01",
+      "verified": "2026-12-17",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Salford",
+          "Eccles",
+          "Swinton",
+          "Walkden",
+          "Worsley"
+        ],
+        "exclude": [
+          "Salfords",
+          "Salford Priors",
+          "Great Eccleston",
+          "Ford",
+          "Eccleston",
+          "Eccleshall",
+          "Beccles",
+          "Alford"
+        ]
+      }
+    },
+    {
+      "id": "GB-BUCKINGHAMSHIRE",
+      "country": "GB",
+      "region": "버킹엄셔(하이위컴·에일즈버리)",
+      "regionEn": "HIGH WYCOMBE",
+      "population": 133204,
+      "lat": 51.6291,
+      "lng": -0.7493,
+      "radiusKm": 25,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 804.7,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.9,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 40,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 14.48,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 23:00-06:00",
+          "startHour": 23,
+          "endHour": 6,
+          "percent": 49.96,
+          "baseFare": 7.5
+        },
+        {
+          "name": "Tariff 2 Sunday",
+          "startHour": 6,
+          "endHour": 23,
+          "days": [
+            0
+          ],
+          "percent": 49.96,
+          "baseFare": 7.5
+        }
+      ],
+      "note": "버킹엄셔(하이위컴·에일즈버리) 택시 요금입니다(2024-08-05 기준). 기본 5파운드(804.7m 포함), km당 1.24파운드, 대기 시간당 18파운드입니다. 23~6시 기본 7.50파운드, km당 1.86파운드 / 일요일 6~23시 기본 7.50파운드, km당 1.86파운드. 공휴일에도 밤 요금을 받습니다. 승차장이 아닌 곳에서 타면 1파운드가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.buckinghamshire.gov.uk/parking-roads-and-transport/taxis-and-private-hire/taxi-passenger-fares",
+      "effective": "2024-08-05",
+      "verified": "2026-12-17",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "High Wycombe",
+          "Aylesbury",
+          "Amersham",
+          "Chesham",
+          "Beaconsfield",
+          "Marlow",
+          "Buckingham",
+          "Princes Risborough",
+          "Wendover",
+          "Gerrards Cross"
+        ],
+        "exclude": [
+          "Over",
+          "Mersham",
+          "Little Marlow",
+          "Lesbury",
+          "Kingham",
+          "Ince",
+          "Dover",
+          "Bury",
+          "Amersham on the Hill",
+          "Chesham Bois"
+        ]
+      }
+    },
+    {
+      "id": "GB-CRAWLEY",
+      "country": "GB",
+      "region": "크롤리",
+      "regionEn": "CRAWLEY",
+      "population": 124008,
+      "lat": 51.113,
+      "lng": -0.1831,
+      "radiusKm": 7,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4.7,
+      "baseDistanceM": 1379.5,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 114.88,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 13.79,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 23:00-06:30",
+          "startHour": 23,
+          "endHour": 6.5,
+          "percent": 28.49,
+          "baseFare": 6.1
+        }
+      ],
+      "note": "크롤리 택시 요금입니다. 기본 4.70파운드(1379.5m 포함), km당 1.74파운드, 대기 시간당 24파운드입니다. 23~6.5시 기본 6.10파운드, km당 2.24파운드. 처음 183m까지는 4.50파운드입니다. 공휴일에도 밤 요금을 받습니다. 기본요금을 1파운드 올리는 안이 2026년 7월 공고돼 이미 올랐을 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://publicnoticeportal.uk/notice/other/6a4d942615735fa72a162652",
+      "verified": "2026-12-17",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Crawley"
+        ],
+        "exclude": [
+          "North Crawley",
+          "Crawley Down",
+          "Husborne Crawley"
+        ]
+      }
+    },
+    {
+      "id": "GB-BASINGSTOKE",
+      "country": "GB",
+      "region": "베이싱스토크",
+      "regionEn": "BASINGSTOKE",
+      "population": 107642,
+      "lat": 51.2625,
+      "lng": -1.0871,
+      "radiusKm": 7,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4.2,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.9,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 19.31,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 23:00-06:00",
+          "startHour": 23,
+          "endHour": 6,
+          "percent": 49.96,
+          "baseFare": 5.5
+        }
+      ],
+      "note": "베이싱스토크 택시 요금입니다(2025-01-29 기준). 기본 4.20파운드, km당 1.24파운드, 대기 시간당 24파운드입니다. 23~6시 기본 5.50파운드, km당 1.86파운드. 공휴일에도 밤 요금을 받습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.basingstoke.gov.uk/content/page/70698/Basingstoke%20Hackney%20Carriage%20fare%20table.pdf",
+      "effective": "2025-01-29",
+      "verified": "2026-12-17",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Basingstoke"
+        ],
+        "exclude": [
+          "Stoke",
+          "ba si"
+        ]
+      }
+    },
+    {
+      "id": "GB-NEWCASTLE",
+      "country": "GB",
+      "region": "뉴캐슬어폰타인",
+      "regionEn": "NEWCASTLE UPON TYNE",
+      "population": 300125,
+      "lat": 54.9733,
+      "lng": -1.614,
+      "radiusKm": 10,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 2.4,
+      "baseDistanceM": 160,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 183.49,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "뉴캐슬어폰타인 택시 요금(참고용)입니다. 기본 2.40파운드(160m 포함), km당 1.09파운드입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 밤과 일요일·공휴일에는 km당 1.27파운드인데 시간을 확인하지 못해 자동으로 더하지 않았습니다. 대기 요금은 확인하지 못해 넣지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://rideestimate.com/cities/newcastle-upon-tyne-gb",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Newcastle upon Tyne"
         ]
       }
     },
