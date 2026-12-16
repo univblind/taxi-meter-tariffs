@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 28,
+  "version": 29,
   "updated": "2026-12-16",
   "countries": [
     {
@@ -37746,29 +37746,30 @@
       "country": "EG",
       "region": "카이로",
       "regionEn": "CAIRO",
+      "population": 9606916,
       "lat": 30.0444,
       "lng": 31.2357,
       "radiusKm": 45,
       "currency": "EGP",
       "symbol": "E£",
       "decimals": 2,
-      "baseFare": 15,
+      "baseFare": 17,
       "baseDistanceM": 1000,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 125,
+          "unitM": 111.11,
           "fare": 0.5
         }
       ],
-      "timeUnitSec": 56.25,
+      "timeUnitSec": 51.43,
       "timeFare": 0.5,
-      "slowSpeedKmh": 8,
+      "slowSpeedKmh": 7.78,
       "surcharges": [],
-      "note": "카이로 흰색 미터 택시의 2026년 3월 10일 시행 요금입니다(기본 15파운드에 첫 1km 포함, 이후 km당 4파운드, 대기 첫 1시간 32파운드). 실제로는 미터를 켜지 않고 흥정하는 기사가 많아 실제 지불액은 다를 수 있습니다.",
-      "source": "https://www.youm7.com/story/2026/3/31/%E2%80%8B%D8%B1%D8%B3%D9%85%D9%8A%D8%A7-%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-%D8%AA%D8%B9%D8%B1%D9%8A%D9%81%D8%A9-%D8%B1%D9%83%D9%88%D8%A8-%D8%A7%D9%84%D8%AA%D8%A7%D9%83%D8%B3%D9%89-%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B6-%D8%A8%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D9%88%D9%81%D8%AA%D8%AD-%D8%A7%D9%84%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A8%D9%80/7360111",
-      "effective": "2026-03-10",
-      "verified": "2026-11-21",
+      "note": "카이로 전체 택시 요금입니다(2026-12-10 기준). 기본 17이집트 파운드(1000m 포함), km당 4.50이집트 파운드, 대기 시간당 35이집트 파운드입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.egypttelegraph.com/304459",
+      "effective": "2026-12-10",
+      "verified": "2026-12-16m",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -37786,6 +37787,334 @@
           "Obour City",
           "10th of Ramadan City",
           "Banha"
+        ]
+      }
+    },
+    {
+      "id": "EG-GHARBIA",
+      "country": "EG",
+      "region": "가르비야",
+      "regionEn": "GHARBIA",
+      "population": 1605130,
+      "lat": 30.7885,
+      "lng": 31.0019,
+      "radiusKm": 40,
+      "currency": "EGP",
+      "symbol": "E£",
+      "decimals": 2,
+      "baseFare": 18,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 125,
+          "fare": 0.5
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "가르비야 전체 택시 요금입니다(2026-12-10 기준). 기본 18이집트 파운드, km당 4이집트 파운드입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://elbalad.news/7212381",
+      "effective": "2026-12-10",
+      "verified": "2026-12-16m",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Gharbia",
+          "Gharbia Governorate",
+          "الغربية",
+          "محافظة الغربية"
+        ],
+        "wholeRegion": true,
+        "exclude": [
+          "Sharm el-Sheikh",
+          "Sharm El Sheikh",
+          "Sharm ash Shaykh",
+          "شرم الشيخ",
+          "Naama Bay"
+        ]
+      }
+    },
+    {
+      "id": "EG-MONUFIA",
+      "country": "EG",
+      "region": "무누피야",
+      "regionEn": "MONUFIA",
+      "population": 955433,
+      "lat": 30.5526,
+      "lng": 31.009,
+      "radiusKm": 40,
+      "currency": "EGP",
+      "symbol": "E£",
+      "decimals": 2,
+      "baseFare": 16,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.5
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "무누피야 전체 택시 요금입니다(2026-12-10 기준). 기본 16이집트 파운드, km당 5이집트 파운드입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://elbalad.news/7212381",
+      "effective": "2026-12-10",
+      "verified": "2026-12-16m",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Monufia",
+          "Monufia Governorate",
+          "المنوفية",
+          "محافظة المنوفية"
+        ],
+        "wholeRegion": true,
+        "exclude": [
+          "Sharm el-Sheikh",
+          "Sharm El Sheikh",
+          "Sharm ash Shaykh",
+          "شرم الشيخ",
+          "Naama Bay"
+        ]
+      }
+    },
+    {
+      "id": "EG-DAKAHLIA",
+      "country": "EG",
+      "region": "만수라",
+      "regionEn": "MANSOURA",
+      "population": 2143649,
+      "lat": 31.0364,
+      "lng": 31.3807,
+      "radiusKm": 40,
+      "currency": "EGP",
+      "symbol": "E£",
+      "decimals": 2,
+      "baseFare": 17,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 142.86,
+          "fare": 0.5
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "만수라 전체 택시 요금입니다(2026-12-10 기준). 기본 17이집트 파운드, km당 3.50이집트 파운드입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.egypttelegraph.com/304428",
+      "effective": "2026-12-10",
+      "verified": "2026-12-16m",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Dakahlia",
+          "Dakahlia Governorate",
+          "الدقهلية",
+          "محافظة الدقهلية"
+        ],
+        "wholeRegion": true,
+        "exclude": [
+          "Sharm el-Sheikh",
+          "Sharm El Sheikh",
+          "Sharm ash Shaykh",
+          "شرم الشيخ",
+          "Naama Bay"
+        ]
+      }
+    },
+    {
+      "id": "EG-ISMAILIA",
+      "country": "EG",
+      "region": "이스마일리아",
+      "regionEn": "ISMAILIA",
+      "population": 496339,
+      "lat": 30.6043,
+      "lng": 32.2722,
+      "radiusKm": 40,
+      "currency": "EGP",
+      "symbol": "E£",
+      "decimals": 2,
+      "baseFare": 15,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 125,
+          "fare": 0.5
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "이스마일리아 전체 택시 요금(참고용)입니다(2026-12-10 기준). 기본 15이집트 파운드, km당 4이집트 파운드입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://shbabbek.com/show/290650",
+      "effective": "2026-12-10",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Ismailia",
+          "Ismailia Governorate",
+          "الإسماعيلية",
+          "محافظة الإسماعيلية"
+        ],
+        "wholeRegion": true,
+        "exclude": [
+          "Sharm el-Sheikh",
+          "Sharm El Sheikh",
+          "Sharm ash Shaykh",
+          "شرم الشيخ",
+          "Naama Bay"
+        ]
+      }
+    },
+    {
+      "id": "EG-MATRUH",
+      "country": "EG",
+      "region": "마르사마트루",
+      "regionEn": "MARSA MATRUH",
+      "population": 332242,
+      "lat": 31.3529,
+      "lng": 27.2372,
+      "radiusKm": 40,
+      "currency": "EGP",
+      "symbol": "E£",
+      "decimals": 2,
+      "baseFare": 18,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 76.92,
+          "fare": 0.5
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "마르사마트루 전체 택시 요금입니다(2026-12-10 기준). 기본 18이집트 파운드, km당 6.50이집트 파운드입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://elbalad.news/7212381",
+      "effective": "2026-12-10",
+      "verified": "2026-12-16m",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Matruh",
+          "Matruh Governorate",
+          "مطروح",
+          "محافظة مطروح"
+        ],
+        "wholeRegion": true,
+        "exclude": [
+          "Sharm el-Sheikh",
+          "Sharm El Sheikh",
+          "Sharm ash Shaykh",
+          "شرم الشيخ",
+          "Naama Bay"
+        ]
+      }
+    },
+    {
+      "id": "EG-SHARM",
+      "country": "EG",
+      "region": "샤름엘셰이크",
+      "regionEn": "SHARM EL-SHEIKH",
+      "population": 38478,
+      "lat": 27.9158,
+      "lng": 34.3299,
+      "radiusKm": 25,
+      "currency": "EGP",
+      "symbol": "E£",
+      "decimals": 2,
+      "baseFare": 32,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 32.26,
+          "fare": 0.5
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "샤름엘셰이크 택시 요금입니다(2026-12-10 기준). 기본 32이집트 파운드, km당 15.50이집트 파운드입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.masrawy.com/news/news_regions/details/2026/12/10/3091853/",
+      "effective": "2026-12-10",
+      "verified": "2026-12-16m",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "South Sinai",
+          "South Sinai Governorate",
+          "جنوب سيناء",
+          "محافظة جنوب سيناء"
+        ],
+        "cities": [
+          "Sharm el-Sheikh",
+          "Sharm El Sheikh",
+          "Sharm ash Shaykh",
+          "شرم الشيخ",
+          "Naama Bay"
+        ]
+      }
+    },
+    {
+      "id": "EG-SOUTHSINAI",
+      "country": "EG",
+      "region": "남시나이",
+      "regionEn": "SOUTH SINAI",
+      "population": 95066,
+      "lat": 28.4821,
+      "lng": 34.495,
+      "radiusKm": 40,
+      "currency": "EGP",
+      "symbol": "E£",
+      "decimals": 2,
+      "baseFare": 13.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 76.92,
+          "fare": 0.5
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "남시나이 전체 택시 요금입니다(2026-12-10 기준). 기본 13.50이집트 파운드, km당 6.50이집트 파운드입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.masrawy.com/news/news_regions/details/2026/12/10/3091853/",
+      "effective": "2026-12-10",
+      "verified": "2026-12-16m",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "South Sinai",
+          "South Sinai Governorate",
+          "جنوب سيناء",
+          "محافظة جنوب سيناء"
+        ],
+        "wholeRegion": true,
+        "exclude": [
+          "Sharm",
+          "شرم الشيخ",
+          "Sharm el-Sheikh",
+          "Sharm El Sheikh",
+          "Sharm ash Shaykh",
+          "Naama Bay"
         ]
       }
     },
@@ -80623,7 +80952,7 @@
       "note": "키엘체 택시 요금입니다(2021-10-23 기준). 기본 6즈워티, km당 3즈워티, 대기 시간당 40즈워티입니다. 22~6시 km당 4.50즈워티 / 일요일 하루 종일 km당 4.50즈워티. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
       "source": "https://edziennik.kielce.uw.gov.pl/eli/POL_WOJ_SK/2021/3069/ogl/pol/pdf",
       "effective": "2021-10-23",
-      "verified": "2026-12-16l",
+      "verified": "2026-12-16m",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -80779,6 +81108,200 @@
         ],
         "cities": [
           "Kalisz"
+        ]
+      }
+    },
+    {
+      "id": "PL-POZNAN",
+      "country": "PL",
+      "region": "포즈난",
+      "regionEn": "POZNAN",
+      "population": 536151,
+      "lat": 52.4069,
+      "lng": 16.9299,
+      "radiusKm": 14,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 11,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 20,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 7.2,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 10,
+      "surcharges": [
+        {
+          "name": "Taryfa II night 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 40,
+          "baseFare": 11
+        },
+        {
+          "name": "Taryfa II Sundays and holidays",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 40,
+          "baseFare": 11
+        }
+      ],
+      "note": "포즈난 택시 요금입니다(2026-03-01 기준). 기본 11즈워티(1000m 포함), km당 5즈워티, 대기 시간당 50즈워티입니다. 22~6시 km당 7즈워티 / 일요일 하루 종일 km당 7즈워티. 요금 구역 밖은 km당 10즈워티인데 반영하지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "http://www.taxirmi.pl/cennik",
+      "effective": "2026-03-01",
+      "verified": "2026-12-16m",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Greater Poland"
+        ],
+        "cities": [
+          "Poznań"
+        ]
+      }
+    },
+    {
+      "id": "PL-GDANSK",
+      "country": "PL",
+      "region": "그단스크",
+      "regionEn": "GDANSK",
+      "population": 487371,
+      "lat": 54.3523,
+      "lng": 18.6491,
+      "radiusKm": 14,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 7.2,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 12.5,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 night 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 9
+        },
+        {
+          "name": "Taryfa 2 Sundays and holidays",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 9
+        }
+      ],
+      "note": "그단스크 택시 요금입니다. 기본 9즈워티, km당 4즈워티, 대기 시간당 50즈워티입니다. 22~6시 km당 6즈워티 / 일요일 하루 종일 km당 6즈워티. 요금 구역 밖은 km당 8즈워티인데 반영하지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://superhallo.pl/cennik",
+      "verified": "2026-12-16m",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Pomerania"
+        ],
+        "cities": [
+          "Gdańsk"
+        ],
+        "exclude": [
+          "Starogard Gdański",
+          "Pruszcz Gdański",
+          "Nowy Dwór Gdański",
+          "Lublewo Gdańskie",
+          "Gdansko Starogardas",
+          "Starogard Gdanski",
+          "Starogard-Gdan'ski",
+          "Starogard-Gdan'skij",
+          "Starogard-Gdans'kij",
+          "Starogarda Gdanska",
+          "Starogarda Gdaņska",
+          "astarwgard gdansky",
+          "Gdansko Pruscas",
+          "Gdansko Pruščas",
+          "Prusca Gdanska",
+          "Prushch Gdanski",
+          "Prushh-Gdan'skij",
+          "Prushh-Gdans'kij",
+          "Pruszcz Gdanski",
+          "Prušča Gdaņska"
+        ]
+      }
+    },
+    {
+      "id": "PL-TORUN",
+      "country": "PL",
+      "region": "토룬",
+      "regionEn": "TORUN",
+      "population": 196935,
+      "lat": 53.0138,
+      "lng": 18.5981,
+      "radiusKm": 10,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 9.9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 27.78,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 7.2,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 13.89,
+      "surcharges": [
+        {
+          "name": "Taryfa II night 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 9.9
+        },
+        {
+          "name": "Taryfa II Sundays and holidays",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 9.9
+        }
+      ],
+      "note": "토룬 택시 요금입니다. 기본 9.90즈워티, km당 3.60즈워티, 대기 시간당 50즈워티입니다. 22~6시 km당 5.40즈워티 / 일요일 하루 종일 km당 5.40즈워티. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "http://taxi.torun.pl",
+      "verified": "2026-12-16m",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Kujawsko-Pomorskie"
+        ],
+        "cities": [
+          "Toruń"
         ]
       }
     },
@@ -91274,6 +91797,68 @@
           "La Calera",
           "Madrid",
           "Zipaquirá"
+        ]
+      }
+    },
+    {
+      "id": "CO-CALI",
+      "country": "CO",
+      "region": "칼리",
+      "regionEn": "CALI",
+      "population": 2392877,
+      "lat": 3.4305,
+      "lng": -76.5199,
+      "radiusKm": 20,
+      "currency": "COP",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 0,
+      "baseFare": 3700,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 80,
+          "fare": 150
+        }
+      ],
+      "timeUnitSec": 50,
+      "timeFare": 150,
+      "slowSpeedKmh": 5.76,
+      "minFare": 7100,
+      "surcharges": [
+        {
+          "name": "Night 19:00-06:00 surcharge (12 units)",
+          "startHour": 19,
+          "endHour": 6,
+          "flat": 1800
+        },
+        {
+          "name": "Sundays and holidays 06:00-19:00 surcharge (12 units)",
+          "startHour": 6,
+          "endHour": 19,
+          "days": [
+            0
+          ],
+          "flat": 1800
+        }
+      ],
+      "note": "칼리 택시 요금입니다(2025-12-24 기준). 기본 3,700콜롬비아 페소, km당 1,875콜롬비아 페소, 대기 시간당 10,800콜롬비아 페소, 최저 7,100콜롬비아 페소입니다. 19~6시 1,800콜롬비아 페소 추가 / 일요일 6~19시 1,800콜롬비아 페소 추가. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://normagrama.cali.gov.co/compilacion/docs/pdf/d_alcacali_1084_2025.pdf",
+      "effective": "2025-12-24",
+      "verified": "2026-12-16m",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Valle del Cauca",
+          "Valle del Cauca Department"
+        ],
+        "cities": [
+          "Cali",
+          "Santiago de Cali"
+        ],
+        "exclude": [
+          "Calimita"
         ]
       }
     },
