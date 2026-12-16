@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 25,
+  "version": 26,
   "updated": "2026-12-16",
   "countries": [
     {
@@ -30213,32 +30213,34 @@
       "symbol": "₫",
       "symbolAfter": true,
       "decimals": 0,
-      "baseFare": 14800,
-      "baseDistanceM": 800,
+      "baseFare": 15000,
+      "baseDistanceM": 600,
       "distanceTiers": [
         {
-          "uptoM": 15000,
-          "unitM": 6.85,
+          "uptoM": 12000,
+          "unitM": 7.81,
           "fare": 100
         },
         {
-          "uptoM": 30000,
-          "unitM": 7.35,
+          "uptoM": 25000,
+          "unitM": 8.7,
           "fare": 100
         },
         {
           "uptoM": null,
-          "unitM": 9.09,
+          "unitM": 9.8,
           "fare": 100
         }
       ],
-      "timeUnitSec": 7.2,
+      "timeUnitSec": 6,
       "timeFare": 100,
-      "slowSpeedKmh": 3.42,
+      "slowSpeedKmh": 5,
       "surcharges": [],
-      "note": "베트남은 법으로 정한 택시 요금이 없고, 택시 회사가 요금을 정해 시 당국에 신고(가격 신고제, 가격법·정령 85/2024/NĐ-CP)합니다. 아래는 하이퐁 Én Vàng 택시(Xanh SM 제휴) 4인승 넓은 차 게시 요금(2025-01)을 참고값으로 씁니다: 기본 14,800동/800m, 15km까지 km당 14,600동, 16~30km 13,600동, 30km 초과 11,000동, 대기 시간당 50,000동. 회사마다 요금이 다르며 다리·페리 통행료는 따로 냅니다.",
-      "source": "https://www.greensm.com/vn-vi/news/taxi-hai-phong",
-      "confidence": "low",
+      "note": "하이퐁 택시 요금입니다(2026-12-16 기준). 기본 15,000동(600m 포함), 12km까지 km당 12,800동, 25km까지 km당 11,500동, 그 뒤 km당 10,200동, 대기 시간당 60,000동입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/vn-vi/greensm-car",
+      "effective": "2026-12-16",
+      "verified": "2026-12-16j",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Hai Phong",
@@ -30272,12 +30274,12 @@
       "distanceTiers": [
         {
           "uptoM": 12000,
-          "unitM": 5.88,
+          "unitM": 6.54,
           "fare": 100
         },
         {
           "uptoM": 25000,
-          "unitM": 6.45,
+          "unitM": 7.14,
           "fare": 100
         },
         {
@@ -30288,11 +30290,13 @@
       ],
       "timeUnitSec": 6,
       "timeFare": 100,
-      "slowSpeedKmh": 3.53,
+      "slowSpeedKmh": 5,
       "surcharges": [],
-      "note": "베트남은 법으로 정한 택시 요금이 없고, 택시 회사가 요금을 정해 시 당국에 신고(가격 신고제, 가격법·정령 85/2024/NĐ-CP)합니다. 아래는 다낭 Xanh SM(전기 택시) 게시 요금(2025-02)을 참고값으로 씁니다: 처음 2km 30,500동, 3~12km km당 17,000동, 13~25km 15,500동, 26km부터 13,000동, 대기 시간당 60,000동. Tiên Sa·Mai Linh·Vinasun 등 다른 회사는 요금이 다르고, 공항 진입료·통행료는 따로 냅니다.",
-      "source": "https://www.greensm.com/vn-vi/news/taxi-da-nang",
-      "confidence": "low",
+      "note": "다낭 택시 요금입니다(2026-12-16 기준). 기본 30,500동(2000m 포함), 12km까지 km당 15,300동, 25km까지 km당 14,000동, 그 뒤 km당 13,000동, 대기 시간당 60,000동입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/vn-vi/greensm-car",
+      "effective": "2026-12-16",
+      "verified": "2026-12-16j",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Da Nang",
@@ -30319,27 +30323,29 @@
       "symbol": "₫",
       "symbolAfter": true,
       "decimals": 0,
-      "baseFare": 10000,
-      "baseDistanceM": 500,
+      "baseFare": 31000,
+      "baseDistanceM": 2000,
       "distanceTiers": [
         {
           "uptoM": 30000,
-          "unitM": 6.45,
+          "unitM": 6.8,
           "fare": 100
         },
         {
           "uptoM": null,
-          "unitM": 7.14,
+          "unitM": 7.41,
           "fare": 100
         }
       ],
       "timeUnitSec": 6,
       "timeFare": 100,
-      "slowSpeedKmh": 3.87,
+      "slowSpeedKmh": 5,
       "surcharges": [],
-      "note": "베트남은 법으로 정한 택시 요금이 없고, 택시 회사가 요금을 정해 시 당국에 신고(가격 신고제, 가격법·정령 85/2024/NĐ-CP)합니다. 아래는 껀터 Xanh SM(전기 택시) 게시 요금(2025-01)을 참고값으로 씁니다: 기본 10,000동/500m, 30km까지 km당 15,500동, 31km부터 14,000동, 대기 시간당 60,000동. Mai Linh·Mekong 등 다른 회사는 요금이 다르고 통행료는 따로 냅니다.",
-      "source": "https://www.greensm.com/vn-vi/news/taxi-can-tho",
-      "confidence": "low",
+      "note": "껀터 택시 요금입니다(2026-12-16 기준). 기본 31,000동(2000m 포함), 30km까지 km당 14,700동, 그 뒤 km당 13,500동, 대기 시간당 60,000동입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/vn-vi/greensm-car",
+      "effective": "2026-12-16",
+      "verified": "2026-12-16j",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Can Tho",
@@ -30354,6 +30360,2161 @@
       }
     },
     {
+      "id": "VN-HALONG",
+      "country": "VN",
+      "region": "하롱",
+      "regionEn": "HA LONG",
+      "population": 270054,
+      "lat": 20.9505,
+      "lng": 107.0734,
+      "radiusKm": 10,
+      "currency": "VND",
+      "symbol": "₫",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 29500,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": 25000,
+          "unitM": 8.06,
+          "fare": 100
+        },
+        {
+          "uptoM": null,
+          "unitM": 9.09,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 100,
+      "slowSpeedKmh": 5,
+      "surcharges": [],
+      "note": "하롱 택시 요금입니다(2026-12-16 기준). 기본 29,500동(2000m 포함), 25km까지 km당 12,400동, 그 뒤 km당 11,000동, 대기 시간당 60,000동입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/vn-vi/greensm-car",
+      "effective": "2026-12-16",
+      "verified": "2026-12-16j",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Quang Ninh",
+          "Quảng Ninh",
+          "Tỉnh Quảng Ninh",
+          "Quang Ninh Province"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "VN-THAINGUYEN",
+      "country": "VN",
+      "region": "타이응우옌",
+      "regionEn": "THAI NGUYEN",
+      "population": 420000,
+      "lat": 21.5942,
+      "lng": 105.8482,
+      "radiusKm": 14,
+      "currency": "VND",
+      "symbol": "₫",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 27000,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": 12000,
+          "unitM": 7.04,
+          "fare": 100
+        },
+        {
+          "uptoM": 25000,
+          "unitM": 7.69,
+          "fare": 100
+        },
+        {
+          "uptoM": null,
+          "unitM": 8.33,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 100,
+      "slowSpeedKmh": 5,
+      "surcharges": [],
+      "note": "타이응우옌 택시 요금입니다(2026-12-16 기준). 기본 27,000동(2000m 포함), 12km까지 km당 14,200동, 25km까지 km당 13,000동, 그 뒤 km당 12,000동, 대기 시간당 60,000동입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/vn-vi/greensm-car",
+      "effective": "2026-12-16",
+      "verified": "2026-12-16j",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Thai Nguyen",
+          "Thái Nguyên",
+          "Tỉnh Thái Nguyên",
+          "Thai Nguyen Province",
+          "Bac Kan",
+          "Bắc Kạn",
+          "Tỉnh Bắc Kạn",
+          "Bac Kan Province"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "VN-HUNGYEN",
+      "country": "VN",
+      "region": "흥옌",
+      "regionEn": "HUNG YEN",
+      "population": 118646,
+      "lat": 20.6464,
+      "lng": 106.0511,
+      "radiusKm": 7,
+      "currency": "VND",
+      "symbol": "₫",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 28000,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": 25000,
+          "unitM": 8,
+          "fare": 100
+        },
+        {
+          "uptoM": null,
+          "unitM": 9.43,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 100,
+      "slowSpeedKmh": 5,
+      "surcharges": [],
+      "note": "흥옌 택시 요금입니다(2026-12-16 기준). 기본 28,000동(2000m 포함), 25km까지 km당 12,500동, 그 뒤 km당 10,600동, 대기 시간당 60,000동입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/vn-vi/greensm-car",
+      "effective": "2026-12-16",
+      "verified": "2026-12-16j",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Hung Yen",
+          "Hưng Yên",
+          "Tỉnh Hưng Yên",
+          "Hung Yen Province"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "VN-THAIBINH",
+      "country": "VN",
+      "region": "타이빈",
+      "regionEn": "THAI BINH",
+      "population": 53071,
+      "lat": 20.45,
+      "lng": 106.34,
+      "radiusKm": 7,
+      "currency": "VND",
+      "symbol": "₫",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 28000,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": 25000,
+          "unitM": 8,
+          "fare": 100
+        },
+        {
+          "uptoM": null,
+          "unitM": 9.43,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 100,
+      "slowSpeedKmh": 5,
+      "surcharges": [],
+      "note": "타이빈 택시 요금입니다(2026-12-16 기준). 기본 28,000동(2000m 포함), 25km까지 km당 12,500동, 그 뒤 km당 10,600동, 대기 시간당 60,000동입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/vn-vi/greensm-car",
+      "effective": "2026-12-16",
+      "verified": "2026-12-16j",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Thai Binh",
+          "Thái Bình",
+          "Tỉnh Thái Bình",
+          "Thai Binh Province"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "VN-NINHBINH",
+      "country": "VN",
+      "region": "닌빈",
+      "regionEn": "NINH BINH",
+      "population": 319125,
+      "lat": 20.2581,
+      "lng": 105.9797,
+      "radiusKm": 10,
+      "currency": "VND",
+      "symbol": "₫",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 30000,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": 25000,
+          "unitM": 7.58,
+          "fare": 100
+        },
+        {
+          "uptoM": null,
+          "unitM": 8.85,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 100,
+      "slowSpeedKmh": 5,
+      "surcharges": [],
+      "note": "닌빈 택시 요금입니다(2026-12-16 기준). 기본 30,000동(2000m 포함), 25km까지 km당 13,200동, 그 뒤 km당 11,300동, 대기 시간당 60,000동입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/vn-vi/greensm-car",
+      "effective": "2026-12-16",
+      "verified": "2026-12-16j",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Ninh Binh",
+          "Ninh Bình",
+          "Tỉnh Ninh Bình",
+          "Ninh Binh Province"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "VN-NAMDINH",
+      "country": "VN",
+      "region": "남딘",
+      "regionEn": "NAM DINH",
+      "population": 448225,
+      "lat": 20.4339,
+      "lng": 106.1773,
+      "radiusKm": 14,
+      "currency": "VND",
+      "symbol": "₫",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 30000,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": 25000,
+          "unitM": 7.58,
+          "fare": 100
+        },
+        {
+          "uptoM": null,
+          "unitM": 8.85,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 100,
+      "slowSpeedKmh": 5,
+      "surcharges": [],
+      "note": "남딘 택시 요금입니다(2026-12-16 기준). 기본 30,000동(2000m 포함), 25km까지 km당 13,200동, 그 뒤 km당 11,300동, 대기 시간당 60,000동입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/vn-vi/greensm-car",
+      "effective": "2026-12-16",
+      "verified": "2026-12-16j",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Nam Dinh",
+          "Nam Định",
+          "Tỉnh Nam Định",
+          "Nam Dinh Province"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "VN-PHULY",
+      "country": "VN",
+      "region": "푸리",
+      "regionEn": "PHU LY",
+      "population": 136654,
+      "lat": 20.5453,
+      "lng": 105.9122,
+      "radiusKm": 7,
+      "currency": "VND",
+      "symbol": "₫",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 30000,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": 25000,
+          "unitM": 7.58,
+          "fare": 100
+        },
+        {
+          "uptoM": null,
+          "unitM": 8.85,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 100,
+      "slowSpeedKmh": 5,
+      "surcharges": [],
+      "note": "푸리 택시 요금입니다(2026-12-16 기준). 기본 30,000동(2000m 포함), 25km까지 km당 13,200동, 그 뒤 km당 11,300동, 대기 시간당 60,000동입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/vn-vi/greensm-car",
+      "effective": "2026-12-16",
+      "verified": "2026-12-16j",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Ha Nam",
+          "Hà Nam",
+          "Tỉnh Hà Nam",
+          "Ha Nam Province"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "VN-LAOCAI",
+      "country": "VN",
+      "region": "라오까이",
+      "regionEn": "LAO CAI",
+      "population": 130671,
+      "lat": 22.4856,
+      "lng": 103.9707,
+      "radiusKm": 7,
+      "currency": "VND",
+      "symbol": "₫",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 12500,
+      "baseDistanceM": 500,
+      "distanceTiers": [
+        {
+          "uptoM": 25000,
+          "unitM": 8.06,
+          "fare": 100
+        },
+        {
+          "uptoM": null,
+          "unitM": 9.01,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 100,
+      "slowSpeedKmh": 5,
+      "surcharges": [],
+      "note": "라오까이 택시 요금입니다(2026-12-16 기준). 기본 12,500동(500m 포함), 25km까지 km당 12,400동, 그 뒤 km당 11,100동, 대기 시간당 60,000동입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/vn-vi/greensm-car",
+      "effective": "2026-12-16",
+      "verified": "2026-12-16j",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Lao Cai",
+          "Lào Cai",
+          "Tỉnh Lào Cai",
+          "Lao Cai Province"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "VN-YENBAI",
+      "country": "VN",
+      "region": "옌바이",
+      "regionEn": "YEN BAI",
+      "population": 100631,
+      "lat": 21.7229,
+      "lng": 104.9113,
+      "radiusKm": 7,
+      "currency": "VND",
+      "symbol": "₫",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 12500,
+      "baseDistanceM": 500,
+      "distanceTiers": [
+        {
+          "uptoM": 25000,
+          "unitM": 8.06,
+          "fare": 100
+        },
+        {
+          "uptoM": null,
+          "unitM": 9.01,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 100,
+      "slowSpeedKmh": 5,
+      "surcharges": [],
+      "note": "옌바이 택시 요금입니다(2026-12-16 기준). 기본 12,500동(500m 포함), 25km까지 km당 12,400동, 그 뒤 km당 11,100동, 대기 시간당 60,000동입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/vn-vi/greensm-car",
+      "effective": "2026-12-16",
+      "verified": "2026-12-16j",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Yen Bai",
+          "Yên Bái",
+          "Tỉnh Yên Bái",
+          "Yen Bai Province"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "VN-BACNINH",
+      "country": "VN",
+      "region": "박닌",
+      "regionEn": "BAC NINH",
+      "population": 287658,
+      "lat": 21.1861,
+      "lng": 106.0763,
+      "radiusKm": 10,
+      "currency": "VND",
+      "symbol": "₫",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 30000,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": 25000,
+          "unitM": 7.69,
+          "fare": 100
+        },
+        {
+          "uptoM": null,
+          "unitM": 9.09,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 100,
+      "slowSpeedKmh": 5,
+      "surcharges": [],
+      "note": "박닌 택시 요금입니다(2026-12-16 기준). 기본 30,000동(2000m 포함), 25km까지 km당 13,000동, 그 뒤 km당 11,000동, 대기 시간당 60,000동입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/vn-vi/greensm-car",
+      "effective": "2026-12-16",
+      "verified": "2026-12-16j",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Bac Ninh",
+          "Bắc Ninh",
+          "Tỉnh Bắc Ninh",
+          "Bac Ninh Province"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "VN-BACGIANG",
+      "country": "VN",
+      "region": "박장",
+      "regionEn": "BAC GIANG",
+      "population": 450000,
+      "lat": 21.2731,
+      "lng": 106.1946,
+      "radiusKm": 14,
+      "currency": "VND",
+      "symbol": "₫",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 30000,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": 25000,
+          "unitM": 7.69,
+          "fare": 100
+        },
+        {
+          "uptoM": null,
+          "unitM": 9.09,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 100,
+      "slowSpeedKmh": 5,
+      "surcharges": [],
+      "note": "박장 택시 요금입니다(2026-12-16 기준). 기본 30,000동(2000m 포함), 25km까지 km당 13,000동, 그 뒤 km당 11,000동, 대기 시간당 60,000동입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/vn-vi/greensm-car",
+      "effective": "2026-12-16",
+      "verified": "2026-12-16j",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Bac Giang",
+          "Bắc Giang",
+          "Tỉnh Bắc Giang",
+          "Bac Giang Province"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "VN-TUYENQUANG",
+      "country": "VN",
+      "region": "뚜옌꽝",
+      "regionEn": "TUYEN QUANG",
+      "population": 104645,
+      "lat": 21.8236,
+      "lng": 105.2142,
+      "radiusKm": 7,
+      "currency": "VND",
+      "symbol": "₫",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 15000,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": 12000,
+          "unitM": 7.69,
+          "fare": 100
+        },
+        {
+          "uptoM": 30000,
+          "unitM": 8,
+          "fare": 100
+        },
+        {
+          "uptoM": null,
+          "unitM": 9.09,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 100,
+      "slowSpeedKmh": 5,
+      "surcharges": [],
+      "note": "뚜옌꽝 택시 요금입니다(2026-12-16 기준). 기본 15,000동(1000m 포함), 12km까지 km당 13,000동, 30km까지 km당 12,500동, 그 뒤 km당 11,000동, 대기 시간당 60,000동입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/vn-vi/greensm-car",
+      "effective": "2026-12-16",
+      "verified": "2026-12-16j",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Tuyen Quang",
+          "Tuyên Quang",
+          "Tỉnh Tuyên Quang",
+          "Tuyen Quang Province"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "VN-HAGIANG",
+      "country": "VN",
+      "region": "하장",
+      "regionEn": "HA GIANG",
+      "population": 55559,
+      "lat": 22.8233,
+      "lng": 104.9836,
+      "radiusKm": 7,
+      "currency": "VND",
+      "symbol": "₫",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 15000,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": 12000,
+          "unitM": 7.69,
+          "fare": 100
+        },
+        {
+          "uptoM": 30000,
+          "unitM": 8,
+          "fare": 100
+        },
+        {
+          "uptoM": null,
+          "unitM": 9.09,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 100,
+      "slowSpeedKmh": 5,
+      "surcharges": [],
+      "note": "하장 택시 요금입니다(2026-12-16 기준). 기본 15,000동(1000m 포함), 12km까지 km당 13,000동, 30km까지 km당 12,500동, 그 뒤 km당 11,000동, 대기 시간당 60,000동입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/vn-vi/greensm-car",
+      "effective": "2026-12-16",
+      "verified": "2026-12-16j",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Ha Giang",
+          "Hà Giang",
+          "Tỉnh Hà Giang",
+          "Ha Giang Province"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "VN-HAIDUONG",
+      "country": "VN",
+      "region": "하이즈엉",
+      "regionEn": "HAI DUONG",
+      "population": 241373,
+      "lat": 20.941,
+      "lng": 106.333,
+      "radiusKm": 10,
+      "currency": "VND",
+      "symbol": "₫",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 15000,
+      "baseDistanceM": 600,
+      "distanceTiers": [
+        {
+          "uptoM": 12000,
+          "unitM": 7.81,
+          "fare": 100
+        },
+        {
+          "uptoM": 25000,
+          "unitM": 8.7,
+          "fare": 100
+        },
+        {
+          "uptoM": null,
+          "unitM": 9.8,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 100,
+      "slowSpeedKmh": 5,
+      "surcharges": [],
+      "note": "하이즈엉 택시 요금입니다(2026-12-16 기준). 기본 15,000동(600m 포함), 12km까지 km당 12,800동, 25km까지 km당 11,500동, 그 뒤 km당 10,200동, 대기 시간당 60,000동입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/vn-vi/greensm-car",
+      "effective": "2026-12-16",
+      "verified": "2026-12-16j",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Hai Duong",
+          "Hải Dương",
+          "Tỉnh Hải Dương",
+          "Hai Duong Province",
+          "Hai Phong",
+          "Haiphong",
+          "Hải Phòng",
+          "Thành phố Hải Phòng"
+        ],
+        "cities": [
+          "Hai Duong",
+          "Hải Dương",
+          "Thành phố Hải Dương",
+          "Chi Linh",
+          "Chí Linh",
+          "Kinh Mon",
+          "Kinh Môn"
+        ]
+      }
+    },
+    {
+      "id": "VN-HUE",
+      "country": "VN",
+      "region": "후에",
+      "regionEn": "HUE",
+      "population": 1380000,
+      "lat": 16.4619,
+      "lng": 107.5955,
+      "radiusKm": 20,
+      "currency": "VND",
+      "symbol": "₫",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 30000,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": 12000,
+          "unitM": 6.58,
+          "fare": 100
+        },
+        {
+          "uptoM": 25000,
+          "unitM": 7.25,
+          "fare": 100
+        },
+        {
+          "uptoM": null,
+          "unitM": 8.7,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 100,
+      "slowSpeedKmh": 5,
+      "surcharges": [],
+      "note": "후에 택시 요금입니다(2026-12-16 기준). 기본 30,000동(2000m 포함), 12km까지 km당 15,200동, 25km까지 km당 13,800동, 그 뒤 km당 11,500동, 대기 시간당 60,000동입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/vn-vi/greensm-car",
+      "effective": "2026-12-16",
+      "verified": "2026-12-16j",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Hue",
+          "Huế",
+          "Thành phố Huế",
+          "Hue City",
+          "Thua Thien Hue",
+          "Thừa Thiên Huế",
+          "Tỉnh Thừa Thiên Huế",
+          "Thua Thien Hue Province",
+          "Thừa Thiên - Huế"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "VN-THANHHOA",
+      "country": "VN",
+      "region": "타인호아",
+      "regionEn": "THANH HOA",
+      "population": 850000,
+      "lat": 19.8,
+      "lng": 105.7667,
+      "radiusKm": 14,
+      "currency": "VND",
+      "symbol": "₫",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 18000,
+      "baseDistanceM": 1500,
+      "distanceTiers": [
+        {
+          "uptoM": 12000,
+          "unitM": 7.04,
+          "fare": 100
+        },
+        {
+          "uptoM": 25000,
+          "unitM": 7.69,
+          "fare": 100
+        },
+        {
+          "uptoM": null,
+          "unitM": 8.33,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 100,
+      "slowSpeedKmh": 5,
+      "surcharges": [],
+      "note": "타인호아 택시 요금입니다(2026-12-16 기준). 기본 18,000동(1500m 포함), 12km까지 km당 14,200동, 25km까지 km당 13,000동, 그 뒤 km당 12,000동, 대기 시간당 60,000동입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/vn-vi/greensm-car",
+      "effective": "2026-12-16",
+      "verified": "2026-12-16j",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Thanh Hoa",
+          "Thanh Hóa",
+          "Tỉnh Thanh Hóa",
+          "Thanh Hoa Province"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "VN-DONGHOI",
+      "country": "VN",
+      "region": "동허이",
+      "regionEn": "DONG HOI",
+      "population": 133672,
+      "lat": 17.4688,
+      "lng": 106.6223,
+      "radiusKm": 7,
+      "currency": "VND",
+      "symbol": "₫",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 20000,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 8.47,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 100,
+      "slowSpeedKmh": 5,
+      "surcharges": [],
+      "note": "동허이 택시 요금입니다(2026-12-16 기준). 기본 20,000동(1000m 포함), km당 11,800동, 대기 시간당 60,000동입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/vn-vi/greensm-car",
+      "effective": "2026-12-16",
+      "verified": "2026-12-16j",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Quang Binh",
+          "Quảng Bình",
+          "Tỉnh Quảng Bình",
+          "Quang Binh Province"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "VN-DONGHA",
+      "country": "VN",
+      "region": "동하",
+      "regionEn": "DONG HA",
+      "population": 164228,
+      "lat": 16.8163,
+      "lng": 107.1003,
+      "radiusKm": 10,
+      "currency": "VND",
+      "symbol": "₫",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 20000,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 8.47,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 100,
+      "slowSpeedKmh": 5,
+      "surcharges": [],
+      "note": "동하 택시 요금입니다(2026-12-16 기준). 기본 20,000동(1000m 포함), km당 11,800동, 대기 시간당 60,000동입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/vn-vi/greensm-car",
+      "effective": "2026-12-16",
+      "verified": "2026-12-16j",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Quang Tri",
+          "Quảng Trị",
+          "Tỉnh Quảng Trị",
+          "Quang Tri Province"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "VN-QUANGNGAI",
+      "country": "VN",
+      "region": "꽝응아이",
+      "regionEn": "QUANG NGAI",
+      "population": 278496,
+      "lat": 15.1205,
+      "lng": 108.7923,
+      "radiusKm": 10,
+      "currency": "VND",
+      "symbol": "₫",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 20000,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": 25000,
+          "unitM": 7.14,
+          "fare": 100
+        },
+        {
+          "uptoM": null,
+          "unitM": 8.4,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 100,
+      "slowSpeedKmh": 5,
+      "surcharges": [],
+      "note": "꽝응아이 택시 요금입니다(2026-12-16 기준). 기본 20,000동(1000m 포함), 25km까지 km당 14,000동, 그 뒤 km당 11,900동, 대기 시간당 60,000동입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/vn-vi/greensm-car",
+      "effective": "2026-12-16",
+      "verified": "2026-12-16j",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Quang Ngai",
+          "Quảng Ngãi",
+          "Tỉnh Quảng Ngãi",
+          "Quang Ngai Province"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "VN-KONTUM",
+      "country": "VN",
+      "region": "꼰뚬",
+      "regionEn": "KON TUM",
+      "population": 205762,
+      "lat": 14.3545,
+      "lng": 108.0076,
+      "radiusKm": 10,
+      "currency": "VND",
+      "symbol": "₫",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 20000,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": 25000,
+          "unitM": 7.14,
+          "fare": 100
+        },
+        {
+          "uptoM": null,
+          "unitM": 8.4,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 100,
+      "slowSpeedKmh": 5,
+      "surcharges": [],
+      "note": "꼰뚬 택시 요금입니다(2026-12-16 기준). 기본 20,000동(1000m 포함), 25km까지 km당 14,000동, 그 뒤 km당 11,900동, 대기 시간당 60,000동입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/vn-vi/greensm-car",
+      "effective": "2026-12-16",
+      "verified": "2026-12-16j",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Kon Tum",
+          "Tỉnh Kon Tum",
+          "Kon Tum Province"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "VN-PLEIKU",
+      "country": "VN",
+      "region": "쁠레이꾸",
+      "regionEn": "PLEIKU",
+      "population": 114225,
+      "lat": 13.9833,
+      "lng": 108,
+      "radiusKm": 7,
+      "currency": "VND",
+      "symbol": "₫",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 20000,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 9.09,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 100,
+      "slowSpeedKmh": 5,
+      "surcharges": [],
+      "note": "쁠레이꾸 택시 요금입니다(2026-12-16 기준). 기본 20,000동(2000m 포함), km당 11,000동, 대기 시간당 60,000동입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/vn-vi/greensm-car",
+      "effective": "2026-12-16",
+      "verified": "2026-12-16j",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Gia Lai",
+          "Tỉnh Gia Lai",
+          "Gia Lai Province"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "VN-QUYNHON",
+      "country": "VN",
+      "region": "꾸이년",
+      "regionEn": "QUY NHON",
+      "population": 519208,
+      "lat": 13.7765,
+      "lng": 109.2237,
+      "radiusKm": 14,
+      "currency": "VND",
+      "symbol": "₫",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 20000,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 9.09,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 100,
+      "slowSpeedKmh": 5,
+      "surcharges": [],
+      "note": "꾸이년 택시 요금입니다(2026-12-16 기준). 기본 20,000동(2000m 포함), km당 11,000동, 대기 시간당 60,000동입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/vn-vi/greensm-car",
+      "effective": "2026-12-16",
+      "verified": "2026-12-16j",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Binh Dinh",
+          "Bình Định",
+          "Tỉnh Bình Định",
+          "Binh Dinh Province"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "VN-NHATRANG",
+      "country": "VN",
+      "region": "나짱",
+      "regionEn": "NHA TRANG",
+      "population": 579000,
+      "lat": 12.2451,
+      "lng": 109.1943,
+      "radiusKm": 14,
+      "currency": "VND",
+      "symbol": "₫",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 27000,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": 25000,
+          "unitM": 5.85,
+          "fare": 100
+        },
+        {
+          "uptoM": null,
+          "unitM": 8.4,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 100,
+      "slowSpeedKmh": 5,
+      "surcharges": [],
+      "note": "나짱 택시 요금입니다(2026-12-16 기준). 기본 27,000동(2000m 포함), 25km까지 km당 17,100동, 그 뒤 km당 11,900동, 대기 시간당 60,000동입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/vn-vi/greensm-car",
+      "effective": "2026-12-16",
+      "verified": "2026-12-16j",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Khanh Hoa",
+          "Khánh Hòa",
+          "Tỉnh Khánh Hòa",
+          "Khanh Hoa Province",
+          "Ninh Thuan",
+          "Ninh Thuận",
+          "Tỉnh Ninh Thuận",
+          "Ninh Thuan Province"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "VN-BUONMATHUOT",
+      "country": "VN",
+      "region": "부온마투옷",
+      "regionEn": "BUON MA THUOT",
+      "population": 434256,
+      "lat": 12.6675,
+      "lng": 108.0378,
+      "radiusKm": 14,
+      "currency": "VND",
+      "symbol": "₫",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 30000,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 7.14,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 100,
+      "slowSpeedKmh": 5,
+      "surcharges": [],
+      "note": "부온마투옷 택시 요금입니다(2026-12-16 기준). 기본 30,000동(2000m 포함), km당 14,000동, 대기 시간당 60,000동입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/vn-vi/greensm-car",
+      "effective": "2026-12-16",
+      "verified": "2026-12-16j",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Dak Lak",
+          "Đắk Lắk",
+          "Tỉnh Đắk Lắk",
+          "Dak Lak Province",
+          "Đăk Lăk"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "VN-TUYHOA",
+      "country": "VN",
+      "region": "뚜이호아",
+      "regionEn": "TUY HOA",
+      "population": 155921,
+      "lat": 13.0955,
+      "lng": 109.3209,
+      "radiusKm": 10,
+      "currency": "VND",
+      "symbol": "₫",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 30000,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 7.14,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 100,
+      "slowSpeedKmh": 5,
+      "surcharges": [],
+      "note": "뚜이호아 택시 요금입니다(2026-12-16 기준). 기본 30,000동(2000m 포함), km당 14,000동, 대기 시간당 60,000동입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/vn-vi/greensm-car",
+      "effective": "2026-12-16",
+      "verified": "2026-12-16j",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Phu Yen",
+          "Phú Yên",
+          "Tỉnh Phú Yên",
+          "Phu Yen Province"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "VN-HOIAN",
+      "country": "VN",
+      "region": "호이안",
+      "regionEn": "HOI AN",
+      "population": 32757,
+      "lat": 15.8794,
+      "lng": 108.335,
+      "radiusKm": 5,
+      "currency": "VND",
+      "symbol": "₫",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 30500,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": 12000,
+          "unitM": 6.54,
+          "fare": 100
+        },
+        {
+          "uptoM": 25000,
+          "unitM": 7.14,
+          "fare": 100
+        },
+        {
+          "uptoM": null,
+          "unitM": 7.69,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 100,
+      "slowSpeedKmh": 5,
+      "surcharges": [],
+      "note": "호이안 택시 요금입니다(2026-12-16 기준). 기본 30,500동(2000m 포함), 12km까지 km당 15,300동, 25km까지 km당 14,000동, 그 뒤 km당 13,000동, 대기 시간당 60,000동입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/vn-vi/greensm-car",
+      "effective": "2026-12-16",
+      "verified": "2026-12-16j",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Quang Nam",
+          "Quảng Nam",
+          "Tỉnh Quảng Nam",
+          "Quang Nam Province"
+        ],
+        "wholeRegion": true,
+        "exclude": [
+          "Tam Ky",
+          "Tam Kỳ",
+          "Thành phố Tam Kỳ"
+        ]
+      }
+    },
+    {
+      "id": "VN-TAMKY",
+      "country": "VN",
+      "region": "땀끼",
+      "regionEn": "TAM KY",
+      "population": 165240,
+      "lat": 15.5736,
+      "lng": 108.474,
+      "radiusKm": 10,
+      "currency": "VND",
+      "symbol": "₫",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 30500,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": 12000,
+          "unitM": 6.54,
+          "fare": 100
+        },
+        {
+          "uptoM": 25000,
+          "unitM": 7.14,
+          "fare": 100
+        },
+        {
+          "uptoM": null,
+          "unitM": 7.69,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 100,
+      "slowSpeedKmh": 5,
+      "surcharges": [],
+      "note": "땀끼 택시 요금입니다(2026-12-16 기준). 기본 30,500동(2000m 포함), 12km까지 km당 15,300동, 25km까지 km당 14,000동, 그 뒤 km당 13,000동, 대기 시간당 60,000동입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/vn-vi/greensm-car",
+      "effective": "2026-12-16",
+      "verified": "2026-12-16j",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Quang Nam",
+          "Quảng Nam",
+          "Tỉnh Quảng Nam",
+          "Quang Nam Province",
+          "Da Nang",
+          "Danang",
+          "Đà Nẵng",
+          "Thành phố Đà Nẵng"
+        ],
+        "cities": [
+          "Tam Ky",
+          "Tam Kỳ",
+          "Thành phố Tam Kỳ"
+        ]
+      }
+    },
+    {
+      "id": "VN-VUNGTAU",
+      "country": "VN",
+      "region": "붕따우",
+      "regionEn": "VUNG TAU",
+      "population": 464860,
+      "lat": 10.346,
+      "lng": 107.0843,
+      "radiusKm": 14,
+      "currency": "VND",
+      "symbol": "₫",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 30500,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": 12000,
+          "unitM": 6.58,
+          "fare": 100
+        },
+        {
+          "uptoM": 25000,
+          "unitM": 6.8,
+          "fare": 100
+        },
+        {
+          "uptoM": null,
+          "unitM": 7.52,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 100,
+      "slowSpeedKmh": 5,
+      "surcharges": [],
+      "note": "붕따우 택시 요금입니다(2026-12-16 기준). 기본 30,500동(2000m 포함), 12km까지 km당 15,200동, 25km까지 km당 14,700동, 그 뒤 km당 13,300동, 대기 시간당 60,000동입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/vn-vi/greensm-car",
+      "effective": "2026-12-16",
+      "verified": "2026-12-16j",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Ba Ria - Vung Tau",
+          "Bà Rịa - Vũng Tàu",
+          "Tỉnh Bà Rịa - Vũng Tàu",
+          "Ba Ria - Vung Tau Province",
+          "Ho Chi Minh City",
+          "Ho Chi Minh",
+          "Thành phố Hồ Chí Minh",
+          "Hồ Chí Minh"
+        ],
+        "cities": [
+          "Vung Tau",
+          "Vũng Tàu",
+          "Thành phố Vũng Tàu",
+          "Ba Ria",
+          "Bà Rịa",
+          "Phu My",
+          "Phú Mỹ",
+          "Long Hai",
+          "Con Dao"
+        ]
+      }
+    },
+    {
+      "id": "VN-THUDAUMOT",
+      "country": "VN",
+      "region": "투저우못",
+      "regionEn": "THU DAU MOT",
+      "population": 373105,
+      "lat": 10.9804,
+      "lng": 106.6519,
+      "radiusKm": 10,
+      "currency": "VND",
+      "symbol": "₫",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 30500,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": 12000,
+          "unitM": 6.58,
+          "fare": 100
+        },
+        {
+          "uptoM": 25000,
+          "unitM": 6.8,
+          "fare": 100
+        },
+        {
+          "uptoM": null,
+          "unitM": 7.52,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 100,
+      "slowSpeedKmh": 5,
+      "surcharges": [],
+      "note": "투저우못 택시 요금입니다(2026-12-16 기준). 기본 30,500동(2000m 포함), 12km까지 km당 15,200동, 25km까지 km당 14,700동, 그 뒤 km당 13,300동, 대기 시간당 60,000동입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/vn-vi/greensm-car",
+      "effective": "2026-12-16",
+      "verified": "2026-12-16j",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Binh Duong",
+          "Bình Dương",
+          "Tỉnh Bình Dương",
+          "Binh Duong Province",
+          "Ho Chi Minh City",
+          "Ho Chi Minh",
+          "Thành phố Hồ Chí Minh",
+          "Hồ Chí Minh"
+        ],
+        "cities": [
+          "Thu Dau Mot",
+          "Thủ Dầu Một",
+          "Thành phố Thủ Dầu Một",
+          "Di An",
+          "Dĩ An",
+          "Thuan An",
+          "Thuận An",
+          "Ben Cat",
+          "Bến Cát",
+          "Tan Uyen",
+          "Tân Uyên"
+        ]
+      }
+    },
+    {
+      "id": "VN-BIENHOA",
+      "country": "VN",
+      "region": "비엔호아",
+      "regionEn": "BIEN HOA",
+      "population": 1272235,
+      "lat": 10.9447,
+      "lng": 106.8243,
+      "radiusKm": 20,
+      "currency": "VND",
+      "symbol": "₫",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 30500,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": 12000,
+          "unitM": 6.67,
+          "fare": 100
+        },
+        {
+          "uptoM": 25000,
+          "unitM": 6.85,
+          "fare": 100
+        },
+        {
+          "uptoM": null,
+          "unitM": 7.41,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 100,
+      "slowSpeedKmh": 5,
+      "surcharges": [],
+      "note": "비엔호아 택시 요금입니다(2026-12-16 기준). 기본 30,500동(2000m 포함), 12km까지 km당 15,000동, 25km까지 km당 14,600동, 그 뒤 km당 13,500동, 대기 시간당 60,000동입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/vn-vi/greensm-car",
+      "effective": "2026-12-16",
+      "verified": "2026-12-16j",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Dong Nai",
+          "Đồng Nai",
+          "Tỉnh Đồng Nai",
+          "Dong Nai Province"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "VN-DONGXOAI",
+      "country": "VN",
+      "region": "동쏘아이",
+      "regionEn": "DONG XOAI",
+      "population": 168000,
+      "lat": 11.535,
+      "lng": 106.8832,
+      "radiusKm": 10,
+      "currency": "VND",
+      "symbol": "₫",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 30500,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": 12000,
+          "unitM": 6.67,
+          "fare": 100
+        },
+        {
+          "uptoM": 25000,
+          "unitM": 6.85,
+          "fare": 100
+        },
+        {
+          "uptoM": null,
+          "unitM": 7.41,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 100,
+      "slowSpeedKmh": 5,
+      "surcharges": [],
+      "note": "동쏘아이 택시 요금입니다(2026-12-16 기준). 기본 30,500동(2000m 포함), 12km까지 km당 15,000동, 25km까지 km당 14,600동, 그 뒤 km당 13,500동, 대기 시간당 60,000동입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/vn-vi/greensm-car",
+      "effective": "2026-12-16",
+      "verified": "2026-12-16j",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Binh Phuoc",
+          "Bình Phước",
+          "Tỉnh Bình Phước",
+          "Binh Phuoc Province"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "VN-TAYNINH",
+      "country": "VN",
+      "region": "떠이닌",
+      "regionEn": "TAY NINH",
+      "population": 135254,
+      "lat": 11.31,
+      "lng": 106.0983,
+      "radiusKm": 7,
+      "currency": "VND",
+      "symbol": "₫",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 29500,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": 12000,
+          "unitM": 6.58,
+          "fare": 100
+        },
+        {
+          "uptoM": 25000,
+          "unitM": 6.8,
+          "fare": 100
+        },
+        {
+          "uptoM": null,
+          "unitM": 9.52,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 100,
+      "slowSpeedKmh": 5,
+      "surcharges": [],
+      "note": "떠이닌 택시 요금입니다(2026-12-16 기준). 기본 29,500동(2000m 포함), 12km까지 km당 15,200동, 25km까지 km당 14,700동, 그 뒤 km당 10,500동, 대기 시간당 60,000동입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/vn-vi/greensm-car",
+      "effective": "2026-12-16",
+      "verified": "2026-12-16j",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Tay Ninh",
+          "Tây Ninh",
+          "Tỉnh Tây Ninh",
+          "Tay Ninh Province"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "VN-TANAN",
+      "country": "VN",
+      "region": "떤안",
+      "regionEn": "TAN AN",
+      "population": 215250,
+      "lat": 10.5359,
+      "lng": 106.4137,
+      "radiusKm": 10,
+      "currency": "VND",
+      "symbol": "₫",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 29500,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": 12000,
+          "unitM": 6.58,
+          "fare": 100
+        },
+        {
+          "uptoM": 25000,
+          "unitM": 6.8,
+          "fare": 100
+        },
+        {
+          "uptoM": null,
+          "unitM": 9.52,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 100,
+      "slowSpeedKmh": 5,
+      "surcharges": [],
+      "note": "떤안 택시 요금입니다(2026-12-16 기준). 기본 29,500동(2000m 포함), 12km까지 km당 15,200동, 25km까지 km당 14,700동, 그 뒤 km당 10,500동, 대기 시간당 60,000동입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/vn-vi/greensm-car",
+      "effective": "2026-12-16",
+      "verified": "2026-12-16j",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Long An",
+          "Tỉnh Long An",
+          "Long An Province"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "VN-SOCTRANG",
+      "country": "VN",
+      "region": "속짱",
+      "regionEn": "SOC TRANG",
+      "population": 221430,
+      "lat": 9.5999,
+      "lng": 105.9719,
+      "radiusKm": 10,
+      "currency": "VND",
+      "symbol": "₫",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 31000,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": 30000,
+          "unitM": 6.8,
+          "fare": 100
+        },
+        {
+          "uptoM": null,
+          "unitM": 7.41,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 100,
+      "slowSpeedKmh": 5,
+      "surcharges": [],
+      "note": "속짱 택시 요금입니다(2026-12-16 기준). 기본 31,000동(2000m 포함), 30km까지 km당 14,700동, 그 뒤 km당 13,500동, 대기 시간당 60,000동입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/vn-vi/greensm-car",
+      "effective": "2026-12-16",
+      "verified": "2026-12-16j",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Soc Trang",
+          "Sóc Trăng",
+          "Tỉnh Sóc Trăng",
+          "Soc Trang Province",
+          "Hau Giang",
+          "Hậu Giang",
+          "Tỉnh Hậu Giang",
+          "Hau Giang Province"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "VN-VINHLONG",
+      "country": "VN",
+      "region": "빈롱",
+      "regionEn": "VINH LONG",
+      "population": 137870,
+      "lat": 10.2537,
+      "lng": 105.9722,
+      "radiusKm": 7,
+      "currency": "VND",
+      "symbol": "₫",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 30500,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": 25000,
+          "unitM": 7.14,
+          "fare": 100
+        },
+        {
+          "uptoM": null,
+          "unitM": 7.69,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 100,
+      "slowSpeedKmh": 5,
+      "surcharges": [],
+      "note": "빈롱 택시 요금입니다(2026-12-16 기준). 기본 30,500동(2000m 포함), 25km까지 km당 14,000동, 그 뒤 km당 13,000동, 대기 시간당 60,000동입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/vn-vi/greensm-car",
+      "effective": "2026-12-16",
+      "verified": "2026-12-16j",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Vinh Long",
+          "Vĩnh Long",
+          "Tỉnh Vĩnh Long",
+          "Vinh Long Province"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "VN-BENTRE",
+      "country": "VN",
+      "region": "번째",
+      "regionEn": "BEN TRE",
+      "population": 124449,
+      "lat": 10.2415,
+      "lng": 106.3758,
+      "radiusKm": 7,
+      "currency": "VND",
+      "symbol": "₫",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 30500,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": 25000,
+          "unitM": 7.14,
+          "fare": 100
+        },
+        {
+          "uptoM": null,
+          "unitM": 7.69,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 100,
+      "slowSpeedKmh": 5,
+      "surcharges": [],
+      "note": "번째 택시 요금입니다(2026-12-16 기준). 기본 30,500동(2000m 포함), 25km까지 km당 14,000동, 그 뒤 km당 13,000동, 대기 시간당 60,000동입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/vn-vi/greensm-car",
+      "effective": "2026-12-16",
+      "verified": "2026-12-16j",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Ben Tre",
+          "Bến Tre",
+          "Tỉnh Bến Tre",
+          "Ben Tre Province"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "VN-TRAVINH",
+      "country": "VN",
+      "region": "짜빈",
+      "regionEn": "TRA VINH",
+      "population": 160310,
+      "lat": 9.9472,
+      "lng": 106.3423,
+      "radiusKm": 10,
+      "currency": "VND",
+      "symbol": "₫",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 30500,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": 25000,
+          "unitM": 7.14,
+          "fare": 100
+        },
+        {
+          "uptoM": null,
+          "unitM": 7.69,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 100,
+      "slowSpeedKmh": 5,
+      "surcharges": [],
+      "note": "짜빈 택시 요금입니다(2026-12-16 기준). 기본 30,500동(2000m 포함), 25km까지 km당 14,000동, 그 뒤 km당 13,000동, 대기 시간당 60,000동입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/vn-vi/greensm-car",
+      "effective": "2026-12-16",
+      "verified": "2026-12-16j",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Tra Vinh",
+          "Trà Vinh",
+          "Tỉnh Trà Vinh",
+          "Tra Vinh Province"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "VN-MYTHO",
+      "country": "VN",
+      "region": "미토",
+      "regionEn": "MY THO",
+      "population": 270700,
+      "lat": 10.36,
+      "lng": 106.36,
+      "radiusKm": 10,
+      "currency": "VND",
+      "symbol": "₫",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 25000,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": 30000,
+          "unitM": 7.35,
+          "fare": 100
+        },
+        {
+          "uptoM": null,
+          "unitM": 11.11,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 100,
+      "slowSpeedKmh": 5,
+      "surcharges": [],
+      "note": "미토 택시 요금입니다(2026-12-16 기준). 기본 25,000동(2000m 포함), 30km까지 km당 13,600동, 그 뒤 km당 9,000동, 대기 시간당 60,000동입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/vn-vi/greensm-car",
+      "effective": "2026-12-16",
+      "verified": "2026-12-16j",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Tien Giang",
+          "Tiền Giang",
+          "Tỉnh Tiền Giang",
+          "Tien Giang Province"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "VN-CAOLANH",
+      "country": "VN",
+      "region": "까오라인",
+      "regionEn": "CAO LANH",
+      "population": 211912,
+      "lat": 10.4602,
+      "lng": 105.6329,
+      "radiusKm": 10,
+      "currency": "VND",
+      "symbol": "₫",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 25000,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": 30000,
+          "unitM": 7.35,
+          "fare": 100
+        },
+        {
+          "uptoM": null,
+          "unitM": 11.11,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 100,
+      "slowSpeedKmh": 5,
+      "surcharges": [],
+      "note": "까오라인 택시 요금입니다(2026-12-16 기준). 기본 25,000동(2000m 포함), 30km까지 km당 13,600동, 그 뒤 km당 9,000동, 대기 시간당 60,000동입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/vn-vi/greensm-car",
+      "effective": "2026-12-16",
+      "verified": "2026-12-16j",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Dong Thap",
+          "Đồng Tháp",
+          "Tỉnh Đồng Tháp",
+          "Dong Thap Province"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "VN-PHUQUOC",
+      "country": "VN",
+      "region": "푸꾸옥",
+      "regionEn": "PHU QUOC",
+      "population": 294419,
+      "lat": 10.2241,
+      "lng": 103.9716,
+      "radiusKm": 10,
+      "currency": "VND",
+      "symbol": "₫",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 25000,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": 12000,
+          "unitM": 6.37,
+          "fare": 100
+        },
+        {
+          "uptoM": 25000,
+          "unitM": 6.67,
+          "fare": 100
+        },
+        {
+          "uptoM": null,
+          "unitM": 6.9,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 100,
+      "slowSpeedKmh": 5,
+      "surcharges": [],
+      "note": "푸꾸옥 택시 요금입니다(2026-12-16 기준). 기본 25,000동(2000m 포함), 12km까지 km당 15,700동, 25km까지 km당 15,000동, 그 뒤 km당 14,500동, 대기 시간당 60,000동입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/vn-vi/greensm-car",
+      "effective": "2026-12-16",
+      "verified": "2026-12-16j",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Kien Giang",
+          "Kiên Giang",
+          "Tỉnh Kiên Giang",
+          "Kien Giang Province",
+          "An Giang",
+          "Tỉnh An Giang",
+          "An Giang Province"
+        ],
+        "cities": [
+          "Phu Quoc",
+          "Phú Quốc",
+          "Thành phố Phú Quốc"
+        ]
+      }
+    },
+    {
+      "id": "VN-LANGSON",
+      "country": "VN",
+      "region": "랑선",
+      "regionEn": "LANG SON",
+      "population": 200108,
+      "lat": 21.8526,
+      "lng": 106.761,
+      "radiusKm": 10,
+      "currency": "VND",
+      "symbol": "₫",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 13200,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": 30000,
+          "unitM": 7.87,
+          "fare": 100
+        },
+        {
+          "uptoM": null,
+          "unitM": 8.62,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 100,
+      "slowSpeedKmh": 5,
+      "surcharges": [],
+      "note": "랑선 택시 요금(참고용)입니다(2026-12-16 기준). 기본 13,200동(1000m 포함), 30km까지 km당 12,700동, 그 뒤 km당 11,600동, 대기 시간당 60,000동입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/vn-vi/greensm-car",
+      "effective": "2026-12-16",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Lang Son",
+          "Lạng Sơn",
+          "Tỉnh Lạng Sơn",
+          "Lang Son Province"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "VN-HOABINH",
+      "country": "VN",
+      "region": "호아빈",
+      "regionEn": "HOA BINH",
+      "population": 105260,
+      "lat": 20.8172,
+      "lng": 105.3376,
+      "radiusKm": 7,
+      "currency": "VND",
+      "symbol": "₫",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 16500,
+      "baseDistanceM": 800,
+      "distanceTiers": [
+        {
+          "uptoM": 12000,
+          "unitM": 8.93,
+          "fare": 100
+        },
+        {
+          "uptoM": 25000,
+          "unitM": 9.71,
+          "fare": 100
+        },
+        {
+          "uptoM": null,
+          "unitM": 10.64,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 100,
+      "slowSpeedKmh": 5,
+      "surcharges": [],
+      "note": "호아빈 택시 요금(참고용)입니다(2026-12-16 기준). 기본 16,500동(800m 포함), 12km까지 km당 11,200동, 25km까지 km당 10,300동, 그 뒤 km당 9,400동, 대기 시간당 60,000동입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/vn-vi/greensm-car",
+      "effective": "2026-12-16",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Hoa Binh",
+          "Hòa Bình",
+          "Tỉnh Hòa Bình",
+          "Hoa Binh Province"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "VN-VIETTRI",
+      "country": "VN",
+      "region": "비엣찌",
+      "regionEn": "VIET TRI",
+      "population": 415280,
+      "lat": 21.3227,
+      "lng": 105.402,
+      "radiusKm": 14,
+      "currency": "VND",
+      "symbol": "₫",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 13200,
+      "baseDistanceM": 500,
+      "distanceTiers": [
+        {
+          "uptoM": 25000,
+          "unitM": 6.9,
+          "fare": 100
+        },
+        {
+          "uptoM": null,
+          "unitM": 8.26,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 100,
+      "slowSpeedKmh": 5,
+      "surcharges": [],
+      "note": "비엣찌 택시 요금(참고용)입니다(2026-12-16 기준). 기본 13,200동(500m 포함), 25km까지 km당 14,500동, 그 뒤 km당 12,100동, 대기 시간당 60,000동입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/vn-vi/greensm-car",
+      "effective": "2026-12-16",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Phu Tho",
+          "Phú Thọ",
+          "Tỉnh Phú Thọ",
+          "Phu Tho Province",
+          "Vinh Phuc",
+          "Vĩnh Phúc",
+          "Tỉnh Vĩnh Phúc",
+          "Vinh Phuc Province"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "VN-CAMAU",
+      "country": "VN",
+      "region": "까마우",
+      "regionEn": "CA MAU",
+      "population": 226372,
+      "lat": 9.1768,
+      "lng": 105.1524,
+      "radiusKm": 10,
+      "currency": "VND",
+      "symbol": "₫",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 22000,
+      "baseDistanceM": 300,
+      "distanceTiers": [
+        {
+          "uptoM": 25000,
+          "unitM": 6.06,
+          "fare": 100
+        },
+        {
+          "uptoM": null,
+          "unitM": 7.58,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 100,
+      "slowSpeedKmh": 5,
+      "surcharges": [],
+      "note": "까마우 택시 요금(참고용)입니다(2026-12-16 기준). 기본 22,000동(300m 포함), 25km까지 km당 16,500동, 그 뒤 km당 13,200동, 대기 시간당 60,000동입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/vn-vi/greensm-car",
+      "effective": "2026-12-16",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Ca Mau",
+          "Cà Mau",
+          "Tỉnh Cà Mau",
+          "Ca Mau Province",
+          "Bac Lieu",
+          "Bạc Liêu",
+          "Tỉnh Bạc Liêu",
+          "Bac Lieu Province"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
       "id": "ID-JAKARTA",
       "country": "ID",
       "region": "자카르타",
@@ -30364,7 +32525,7 @@
       "currency": "IDR",
       "symbol": "Rp",
       "decimals": 0,
-      "baseFare": 9000,
+      "baseFare": 9500,
       "baseDistanceM": 1000,
       "distanceTiers": [
         {
@@ -30387,9 +32548,9 @@
       "timeFare": 100,
       "slowSpeedKmh": 8,
       "surcharges": [],
-      "note": "자카르타(자보데타벡) Blue Bird 일반 택시 요금: 기본 9,000루피아, 10km 미만 km당 6,000, 10~30km km당 5,200, 30km 초과 km당 5,000루피아(2024년 1월 조정, 2026년에도 동일하게 보도됨). 최소 요금은 현재 금액을 확인하지 못해 넣지 않았고, 대기 요금(시간당 48,000루피아)과 기본요금 포함 거리(1km)는 공식 확인이 되지 않은 값이며 통행료는 별도입니다.",
-      "source": "https://www.bluebirdgroup.com/news/penyesuaian-tarif-taksi-bluebird-di-wilayah-jabodetabek?lang=en",
-      "effective": "2024-01",
+      "note": "자카르타(자보데타벡) Blue Bird 일반 택시 요금: 기본 9,500루피아(2026년 11월 23일 인상), 10km 미만 km당 6,000, 10~30km km당 5,200, 30km 초과 km당 5,000루피아입니다. 할림 공항에서는 기본 15,000루피아입니다. km당 요금은 2024년 1월 공지 값이고, 대기 요금(시간당 48,000루피아)과 기본요금 포함 거리(1km)는 공식 확인이 되지 않은 값이며 통행료는 별도입니다.",
+      "source": "https://www.bluebirdgroup.com/news/penyesuaian-tarif-taksi-di-wilayah-jadetabek-dan-non-jadetabek",
+      "effective": "2026-11-23",
       "verified": "2026-11-21",
       "confidence": "medium",
       "match": {
@@ -30484,6 +32645,536 @@
           "Kabupaten Gianyar"
         ],
         "exclude": []
+      }
+    },
+    {
+      "id": "ID-SURABAYA",
+      "country": "ID",
+      "region": "수라바야",
+      "regionEn": "SURABAYA",
+      "population": 3018022,
+      "lat": -7.2492,
+      "lng": 112.7508,
+      "radiusKm": 20,
+      "currency": "IDR",
+      "symbol": "Rp",
+      "decimals": 0,
+      "baseFare": 8000,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 20,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 100,
+      "slowSpeedKmh": 12,
+      "surcharges": [],
+      "note": "수라바야 택시 요금입니다(2026-12-16 기준). 기본 8,000루피아(1000m 포함), km당 5,000루피아, 대기 시간당 60,000루피아입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/id-id/greensm-car",
+      "effective": "2026-12-16",
+      "verified": "2026-12-16j",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "East Java"
+        ],
+        "cities": [
+          "Surabaya",
+          "Kota Surabaya"
+        ]
+      }
+    },
+    {
+      "id": "ID-BANDUNG",
+      "country": "ID",
+      "region": "반둥",
+      "regionEn": "BANDUNG",
+      "population": 2528163,
+      "lat": -6.9222,
+      "lng": 107.6069,
+      "radiusKm": 20,
+      "currency": "IDR",
+      "symbol": "Rp",
+      "decimals": 0,
+      "baseFare": 7750,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 20,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 100,
+      "slowSpeedKmh": 12,
+      "surcharges": [],
+      "note": "반둥 택시 요금입니다(2026-12-16 기준). 기본 7,750루피아(1000m 포함), km당 5,000루피아, 대기 시간당 60,000루피아입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/id-id/greensm-car",
+      "effective": "2026-12-16",
+      "verified": "2026-12-16j",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "West Java"
+        ],
+        "cities": [
+          "Bandung",
+          "Kota Bandung"
+        ],
+        "exclude": [
+          "Babakanbandung",
+          "Barubandung"
+        ]
+      }
+    },
+    {
+      "id": "ID-MEDAN",
+      "country": "ID",
+      "region": "메단",
+      "regionEn": "MEDAN",
+      "population": 2486283,
+      "lat": 3.5833,
+      "lng": 98.6667,
+      "radiusKm": 20,
+      "currency": "IDR",
+      "symbol": "Rp",
+      "decimals": 0,
+      "baseFare": 6000,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 27.4,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 7.2,
+      "timeFare": 100,
+      "slowSpeedKmh": 14,
+      "surcharges": [],
+      "note": "메단 택시 요금입니다(2026-12-16 기준). 기본 6,000루피아(1000m 포함), km당 3,650루피아, 대기 시간당 50,000루피아입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/id-id/greensm-car",
+      "effective": "2026-12-16",
+      "verified": "2026-12-16j",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "North Sumatra"
+        ],
+        "cities": [
+          "Medan",
+          "Kota Medan"
+        ]
+      }
+    },
+    {
+      "id": "ID-MAKASSAR",
+      "country": "ID",
+      "region": "마카사르",
+      "regionEn": "MAKASSAR",
+      "population": 1474393,
+      "lat": -5.1486,
+      "lng": 119.4319,
+      "radiusKm": 20,
+      "currency": "IDR",
+      "symbol": "Rp",
+      "decimals": 0,
+      "baseFare": 8000,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 22.22,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 100,
+      "slowSpeedKmh": 13,
+      "surcharges": [],
+      "note": "마카사르 택시 요금입니다(2026-12-16 기준). 기본 8,000루피아(1000m 포함), km당 4,500루피아, 대기 시간당 60,000루피아입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/id-id/greensm-car",
+      "effective": "2026-12-16",
+      "verified": "2026-12-16j",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "South Sulawesi"
+        ],
+        "cities": [
+          "Makassar",
+          "Kota Makassar"
+        ]
+      }
+    },
+    {
+      "id": "ID-PALEMBANG",
+      "country": "ID",
+      "region": "팔렘방",
+      "regionEn": "PALEMBANG",
+      "population": 1801367,
+      "lat": -2.9167,
+      "lng": 104.7458,
+      "radiusKm": 20,
+      "currency": "IDR",
+      "symbol": "Rp",
+      "decimals": 0,
+      "baseFare": 7500,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 17.86,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 6.55,
+      "timeFare": 100,
+      "slowSpeedKmh": 10,
+      "surcharges": [],
+      "note": "팔렘방 택시 요금입니다(2026-12-16 기준). 기본 7,500루피아(1000m 포함), km당 5,600루피아, 대기 시간당 55,000루피아입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/id-id/greensm-car",
+      "effective": "2026-12-16",
+      "verified": "2026-12-16j",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "South Sumatra"
+        ],
+        "cities": [
+          "Palembang",
+          "Kota Palembang"
+        ]
+      }
+    },
+    {
+      "id": "ID-BATAM",
+      "country": "ID",
+      "region": "바탐",
+      "regionEn": "BATAM",
+      "population": 1296960,
+      "lat": 1.1494,
+      "lng": 104.0249,
+      "radiusKm": 20,
+      "currency": "IDR",
+      "symbol": "Rp",
+      "decimals": 0,
+      "baseFare": 7000,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 7.2,
+      "timeFare": 100,
+      "slowSpeedKmh": 13,
+      "surcharges": [],
+      "note": "바탐 택시 요금입니다(2026-12-16 기준). 기본 7,000루피아(1000m 포함), km당 4,000루피아, 대기 시간당 50,000루피아입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/id-id/greensm-car",
+      "effective": "2026-12-16",
+      "verified": "2026-12-16j",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Riau"
+        ],
+        "cities": [
+          "Batam",
+          "Kota Batam"
+        ]
+      }
+    },
+    {
+      "id": "ID-PEKANBARU",
+      "country": "ID",
+      "region": "페칸바루",
+      "regionEn": "PEKANBARU",
+      "population": 1167599,
+      "lat": 0.5167,
+      "lng": 101.4417,
+      "radiusKm": 20,
+      "currency": "IDR",
+      "symbol": "Rp",
+      "decimals": 0,
+      "baseFare": 7000,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 20,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 6.55,
+      "timeFare": 100,
+      "slowSpeedKmh": 11,
+      "surcharges": [],
+      "note": "페칸바루 택시 요금입니다(2026-12-16 기준). 기본 7,000루피아(1000m 포함), km당 5,000루피아, 대기 시간당 55,000루피아입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/id-id/greensm-car",
+      "effective": "2026-12-16",
+      "verified": "2026-12-16j",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Riau"
+        ],
+        "cities": [
+          "Pekanbaru",
+          "Kota Pekanbaru"
+        ]
+      }
+    },
+    {
+      "id": "ID-PADANG",
+      "country": "ID",
+      "region": "파당",
+      "regionEn": "PADANG",
+      "population": 942938,
+      "lat": -0.9492,
+      "lng": 100.3543,
+      "radiusKm": 14,
+      "currency": "IDR",
+      "symbol": "Rp",
+      "decimals": 0,
+      "baseFare": 7700,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 23.26,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 7.2,
+      "timeFare": 100,
+      "slowSpeedKmh": 12,
+      "surcharges": [],
+      "note": "파당 택시 요금입니다(2026-12-16 기준). 기본 7,700루피아(1000m 포함), km당 4,300루피아, 대기 시간당 50,000루피아입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/id-id/greensm-car",
+      "effective": "2026-12-16",
+      "verified": "2026-12-16j",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "West Sumatra"
+        ],
+        "cities": [
+          "Padang",
+          "Kota Padang"
+        ],
+        "exclude": [
+          "Padangpanjang",
+          "Padang Aro",
+          "Padangpandjang"
+        ]
+      }
+    },
+    {
+      "id": "ID-BANDARLAMPUNG",
+      "country": "ID",
+      "region": "반다르람풍",
+      "regionEn": "BANDAR LAMPUNG",
+      "population": 1088200,
+      "lat": -5.4292,
+      "lng": 105.2611,
+      "radiusKm": 20,
+      "currency": "IDR",
+      "symbol": "Rp",
+      "decimals": 0,
+      "baseFare": 7500,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 8,
+      "timeFare": 100,
+      "slowSpeedKmh": 11.25,
+      "surcharges": [],
+      "note": "반다르람풍 택시 요금입니다(2026-12-16 기준). 기본 7,500루피아(1000m 포함), km당 4,000루피아, 대기 시간당 45,000루피아입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/id-id/greensm-car",
+      "effective": "2026-12-16",
+      "verified": "2026-12-16j",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Lampung"
+        ],
+        "cities": [
+          "Bandar Lampung",
+          "Kota Bandar Lampung",
+          "Bandarlampung"
+        ]
+      }
+    },
+    {
+      "id": "ID-MANADO",
+      "country": "ID",
+      "region": "마나도",
+      "regionEn": "MANADO",
+      "population": 458582,
+      "lat": 1.4822,
+      "lng": 124.8489,
+      "radiusKm": 14,
+      "currency": "IDR",
+      "symbol": "Rp",
+      "decimals": 0,
+      "baseFare": 8000,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 17.39,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 8,
+      "timeFare": 100,
+      "slowSpeedKmh": 8,
+      "surcharges": [],
+      "note": "마나도 택시 요금입니다(2026-12-16 기준). 기본 8,000루피아(1000m 포함), km당 5,750루피아, 대기 시간당 45,000루피아입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/id-id/greensm-car",
+      "effective": "2026-12-16",
+      "verified": "2026-12-16j",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "North Sulawesi"
+        ],
+        "cities": [
+          "Manado",
+          "Kota Manado"
+        ]
+      }
+    },
+    {
+      "id": "ID-BALIKPAPAN",
+      "country": "ID",
+      "region": "발릭파판",
+      "regionEn": "BALIKPAPAN",
+      "population": 695287,
+      "lat": -1.2675,
+      "lng": 116.8289,
+      "radiusKm": 14,
+      "currency": "IDR",
+      "symbol": "Rp",
+      "decimals": 0,
+      "baseFare": 10000,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 16.67,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 7.2,
+      "timeFare": 100,
+      "slowSpeedKmh": 8,
+      "surcharges": [],
+      "note": "발릭파판 택시 요금입니다(2026-12-16 기준). 기본 10,000루피아(1000m 포함), km당 6,000루피아, 대기 시간당 50,000루피아입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/id-id/greensm-car",
+      "effective": "2026-12-16",
+      "verified": "2026-12-16j",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "East Kalimantan"
+        ],
+        "cities": [
+          "Balikpapan",
+          "Kota Balikpapan"
+        ]
+      }
+    },
+    {
+      "id": "ID-BANJARMASIN",
+      "country": "ID",
+      "region": "반자르마신",
+      "regionEn": "BANJARMASIN",
+      "population": 657663,
+      "lat": -3.3199,
+      "lng": 114.5907,
+      "radiusKm": 14,
+      "currency": "IDR",
+      "symbol": "Rp",
+      "decimals": 0,
+      "baseFare": 7000,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 20,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 100,
+      "slowSpeedKmh": 12,
+      "surcharges": [],
+      "note": "반자르마신 택시 요금입니다(2026-12-16 기준). 기본 7,000루피아(1000m 포함), km당 5,000루피아, 대기 시간당 60,000루피아입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/id-id/greensm-car",
+      "effective": "2026-12-16",
+      "verified": "2026-12-16j",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "South Kalimantan"
+        ],
+        "cities": [
+          "Banjarmasin",
+          "Kota Banjarmasin"
+        ]
+      }
+    },
+    {
+      "id": "ID-BANJARBARU",
+      "country": "ID",
+      "region": "반자르바루",
+      "regionEn": "BANJARBARU",
+      "population": 293332,
+      "lat": -3.4406,
+      "lng": 114.8365,
+      "radiusKm": 10,
+      "currency": "IDR",
+      "symbol": "Rp",
+      "decimals": 0,
+      "baseFare": 6000,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 20,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 100,
+      "slowSpeedKmh": 12,
+      "surcharges": [],
+      "note": "반자르바루 택시 요금입니다(2026-12-16 기준). 기본 6,000루피아(1000m 포함), km당 5,000루피아, 대기 시간당 60,000루피아입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/id-id/greensm-car",
+      "effective": "2026-12-16",
+      "verified": "2026-12-16j",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "South Kalimantan"
+        ],
+        "cities": [
+          "Banjarbaru",
+          "Kota Banjarbaru"
+        ]
       }
     },
     {
