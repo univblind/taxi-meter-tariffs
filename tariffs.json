@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 42,
+  "version": 43,
   "updated": "2026-12-18",
   "countries": [
     {
@@ -35265,15 +35265,22 @@
           "fare": 1
         }
       ],
-      "timeUnitSec": 0,
+      "timeUnitSec": 3600,
       "timeFare": 0,
       "slowSpeedKmh": 0,
-      "surcharges": [],
-      "note": "아마다바드는 길에서 잡는 미터 택시가 거의 없어 오토릭샤 요금을 씁니다. 구자라트 교통청장 회의(2026년 6월)에서 승인한 요금: 최소 25루피, km당 20루피. 대기·야간 요금은 넣지 않았습니다.",
-      "source": "https://deshgujarat.com/2026/06/22/auto-rickshaw-fares-hiked-in-ahmedabad/",
-      "effective": "2026-06",
-      "verified": "2026-11-22",
-      "confidence": "medium",
+      "surcharges": [
+        {
+          "name": "Night 23:00-05:00 +50%",
+          "startHour": 23,
+          "endHour": 5,
+          "percent": 50
+        }
+      ],
+      "note": "아마다바드 택시 요금입니다(2026-08-07 기준). 기본 25루피(1200m 포함), km당 20루피입니다. 23~5시 50% 추가. 구자라트 주정부가 고시한 오토릭샤 공식 요금입니다(2026년 8월 7일 시행). 대기는 처음 5분 무료, 그 뒤 1분당 1루피인데 자동으로 더하지 않습니다. 시 경계 밖 구간은 1.5배입니다(같은 차로 돌아오면 아님). 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.rangilagujarati.com/2026/11/gujarat-auto-rickshaw-fare-calculator.html",
+      "effective": "2026-08-07",
+      "verified": "2026-12-18",
+      "confidence": "high",
       "match": {
         "regions": [
           "Gujarat",
@@ -35505,6 +35512,428 @@
           "पुणे",
           "Pimpri-Chinchwad",
           "पिंपरी-चिंचवड"
+        ]
+      }
+    },
+    {
+      "id": "IN-GUJARAT",
+      "country": "IN",
+      "region": "구자라트주(수라트·바도다라·라지코트)",
+      "regionEn": "SURAT",
+      "population": 4591246,
+      "lat": 21.19594,
+      "lng": 72.83023,
+      "radiusKm": 40,
+      "currency": "INR",
+      "symbol": "₹",
+      "decimals": 0,
+      "baseFare": 25,
+      "baseDistanceM": 1200,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 50,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Night 23:00-05:00 +50%",
+          "startHour": 23,
+          "endHour": 5,
+          "percent": 50
+        }
+      ],
+      "note": "구자라트주(수라트·바도다라·라지코트) 택시 요금입니다(2026-08-07 기준). 기본 25루피(1200m 포함), km당 20루피입니다. 23~5시 50% 추가. 구자라트 주정부가 고시한 오토릭샤 공식 요금입니다(2026년 8월 7일 시행). 대기는 처음 5분 무료, 그 뒤 1분당 1루피인데 자동으로 더하지 않습니다. 시 경계 밖 구간은 1.5배입니다(같은 차로 돌아오면 아님). 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.rangilagujarati.com/2026/11/gujarat-auto-rickshaw-fare-calculator.html",
+      "effective": "2026-08-07",
+      "verified": "2026-12-18",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Gujarat",
+          "ગુજરાત"
+        ],
+        "wholeRegion": true,
+        "exclude": [
+          "Ahmedabad",
+          "અમદાવાદ",
+          "Aurangabad",
+          "Chhatrapati Sambhajinagar",
+          "Sambhajinagar",
+          "औरंगाबाद",
+          "छत्रपती संभाजीनगर",
+          "Nagpur",
+          "नागपूर",
+          "Nashik",
+          "नाशिक",
+          "Indore",
+          "इंदौर",
+          "Lucknow",
+          "लखनऊ",
+          "Kolkata",
+          "কলকাতা",
+          "Howrah",
+          "হাওড়া",
+          "Bidhannagar",
+          "বিধাননগর",
+          "New Town",
+          "নিউ টাউন",
+          "Bengaluru",
+          "Bangalore",
+          "ಬೆಂಗಳೂರು",
+          "Mysuru",
+          "Mysore",
+          "ಮೈಸೂರು",
+          "Hubballi",
+          "Hubli",
+          "ಹುಬ್ಬಳ್ಳಿ",
+          "Mangaluru",
+          "Mangalore",
+          "ಮಂಗಳೂರು",
+          "Chennai",
+          "சென்னை",
+          "Coimbatore",
+          "கோயம்புத்தூர்",
+          "Madurai",
+          "மதுரை",
+          "Tiruchirappalli",
+          "திருச்சிராப்பள்ளி",
+          "Hyderabad",
+          "హైదరాబాద్",
+          "Secunderabad",
+          "సికింద్రాబాద్",
+          "Warangal",
+          "వరంగల్",
+          "Pune",
+          "पुणे",
+          "Pimpri-Chinchwad",
+          "पिंपरी-चिंचवड"
+        ]
+      }
+    },
+    {
+      "id": "IN-GOA",
+      "country": "IN",
+      "region": "고아주",
+      "regionEn": "PANAJI",
+      "population": 1458545,
+      "lat": 15.49574,
+      "lng": 73.82624,
+      "radiusKm": 45,
+      "currency": "INR",
+      "symbol": "₹",
+      "decimals": 0,
+      "baseFare": 300,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 38.46,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 72,
+      "timeFare": 1,
+      "slowSpeedKmh": 1.92,
+      "surcharges": [
+        {
+          "name": "Night 23:00-05:00 +35%",
+          "startHour": 23,
+          "endHour": 5,
+          "percent": 35
+        }
+      ],
+      "note": "고아주 택시 요금입니다(2026-09-25 기준). 기본 300루피(3000m 포함), km당 26루피, 대기 시간당 50루피입니다. 23~5시 35% 추가. 고아 검정·노랑 택시(해치백·세단)의 공식 요금입니다: 3km까지 300루피, 3~8km는 430루피 정액, 그 뒤 km당 26루피. 앱은 3~8km를 거리에 따라 조금씩 올려 보여 주므로 중간에서는 430루피보다 낮게 나옵니다. 큰 차는 더 비싸고, 시 경계 밖 편도는 50%가 더 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://daijiworld.com/news/newsDisplay?newsID=1326782",
+      "effective": "2026-09-25",
+      "verified": "2026-12-18",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Goa",
+          "गोवा",
+          "गोंय"
+        ],
+        "wholeRegion": true,
+        "exclude": [
+          "Ahmedabad",
+          "અમદાવાદ",
+          "Aurangabad",
+          "Chhatrapati Sambhajinagar",
+          "Sambhajinagar",
+          "औरंगाबाद",
+          "छत्रपती संभाजीनगर",
+          "Nagpur",
+          "नागपूर",
+          "Nashik",
+          "नाशिक",
+          "Indore",
+          "इंदौर",
+          "Lucknow",
+          "लखनऊ",
+          "Kolkata",
+          "কলকাতা",
+          "Howrah",
+          "হাওড়া",
+          "Bidhannagar",
+          "বিধাননগর",
+          "New Town",
+          "নিউ টাউন",
+          "Bengaluru",
+          "Bangalore",
+          "ಬೆಂಗಳೂರು",
+          "Mysuru",
+          "Mysore",
+          "ಮೈಸೂರು",
+          "Hubballi",
+          "Hubli",
+          "ಹುಬ್ಬಳ್ಳಿ",
+          "Mangaluru",
+          "Mangalore",
+          "ಮಂಗಳೂರು",
+          "Chennai",
+          "சென்னை",
+          "Coimbatore",
+          "கோயம்புத்தூர்",
+          "Madurai",
+          "மதுரை",
+          "Tiruchirappalli",
+          "திருச்சிராப்பள்ளி",
+          "Hyderabad",
+          "హైదరాబాద్",
+          "Secunderabad",
+          "సికింద్రాబాద్",
+          "Warangal",
+          "వరంగల్",
+          "Pune",
+          "पुणे",
+          "Pimpri-Chinchwad",
+          "पिंपरी-चिंचवड"
+        ]
+      }
+    },
+    {
+      "id": "IN-AURANGABAD",
+      "country": "IN",
+      "region": "차트라파티 삼바지나가르(아우랑가바드)",
+      "regionEn": "AURANGABAD",
+      "population": 1175116,
+      "lat": 19.87757,
+      "lng": 75.34226,
+      "radiusKm": 20,
+      "currency": "INR",
+      "symbol": "₹",
+      "decimals": 0,
+      "baseFare": 26,
+      "baseDistanceM": 1500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 55.56,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "차트라파티 삼바지나가르(아우랑가바드) 택시 요금입니다(2026-04 기준). 기본 26루피(1500m 포함), km당 18루피입니다. 오토릭샤 미터 요금입니다(2026년 4월 기사). 밤 할증은 확인하지 못했고, 28루피/20루피로 올려 달라는 요구가 있어 올랐을 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.lokmattimes.com/aurangabad/rs-10-auto-fare-discontinued-in-city/amp",
+      "effective": "2026-04",
+      "verified": "2026-12-18",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Maharashtra",
+          "महाराष्ट्र"
+        ],
+        "cities": [
+          "Aurangabad",
+          "Chhatrapati Sambhajinagar",
+          "Sambhajinagar",
+          "औरंगाबाद",
+          "छत्रपती संभाजीनगर"
+        ],
+        "exclude": [
+          "Uran"
+        ]
+      }
+    },
+    {
+      "id": "IN-NAGPUR",
+      "country": "IN",
+      "region": "나그푸르",
+      "regionEn": "NAGPUR",
+      "population": 2405665,
+      "lat": 21.14631,
+      "lng": 79.08491,
+      "radiusKm": 20,
+      "currency": "INR",
+      "symbol": "₹",
+      "decimals": 0,
+      "baseFare": 26,
+      "baseDistanceM": 1500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 58.34,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 35.09,
+      "timeFare": 1,
+      "slowSpeedKmh": 5.99,
+      "surcharges": [
+        {
+          "name": "Night 00:00-05:00 +25%",
+          "startHour": 0,
+          "endHour": 5,
+          "percent": 25
+        }
+      ],
+      "note": "나그푸르 택시 요금(참고용)입니다(2025-02-01 기준). 기본 26루피(1500m 포함), km당 17.14루피, 대기 시간당 102.6루피입니다. 0~5시 25% 추가. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 오토릭샤 요금 참고 값입니다(2025년 2월). 이 도시의 2026년 새 요금은 찾지 못했습니다. 실제로는 미터 없이 흥정하는 일이 많습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://metersahi.in/nagpur/",
+      "effective": "2025-02-01",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Maharashtra",
+          "महाराष्ट्र"
+        ],
+        "cities": [
+          "Nagpur",
+          "नागपूर"
+        ]
+      }
+    },
+    {
+      "id": "IN-NASHIK",
+      "country": "IN",
+      "region": "나시크",
+      "regionEn": "NASHIK",
+      "population": 1486053,
+      "lat": 19.99727,
+      "lng": 73.79096,
+      "radiusKm": 20,
+      "currency": "INR",
+      "symbol": "₹",
+      "decimals": 0,
+      "baseFare": 26,
+      "baseDistanceM": 1500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 58.34,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 35.09,
+      "timeFare": 1,
+      "slowSpeedKmh": 5.99,
+      "surcharges": [
+        {
+          "name": "Night 00:00-05:00 +25%",
+          "startHour": 0,
+          "endHour": 5,
+          "percent": 25
+        }
+      ],
+      "note": "나시크 택시 요금(참고용)입니다(2025-02-01 기준). 기본 26루피(1500m 포함), km당 17.14루피, 대기 시간당 102.6루피입니다. 0~5시 25% 추가. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 오토릭샤 요금 참고 값입니다(2025년 2월). 이 도시의 2026년 새 요금은 찾지 못했습니다. 실제로는 미터 없이 흥정하는 일이 많습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://metersahi.in/nashik/",
+      "effective": "2025-02-01",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Maharashtra",
+          "महाराष्ट्र"
+        ],
+        "cities": [
+          "Nashik",
+          "नाशिक"
+        ]
+      }
+    },
+    {
+      "id": "IN-INDORE",
+      "country": "IN",
+      "region": "인도르",
+      "regionEn": "INDORE",
+      "population": 1994397,
+      "lat": 22.71792,
+      "lng": 75.8333,
+      "radiusKm": 20,
+      "currency": "INR",
+      "symbol": "₹",
+      "decimals": 0,
+      "baseFare": 20,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 58.82,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "인도르 택시 요금(참고용)입니다(2022-05-21 기준). 기본 20루피(1000m 포함), km당 17루피입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 지역교통청(RTA)이 2022년 5월에 정한 오토릭샤 요금입니다. 그 뒤 새 요금은 찾지 못했습니다. 밤에는 20% 비싼데 시간을 확인하지 못해 자동으로 더하지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://freepressjournal.in/indore/indore-now-shell-out-more-money-to-commute-in-auto-rickshaws",
+      "effective": "2022-05-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Madhya Pradesh",
+          "मध्य प्रदेश"
+        ],
+        "cities": [
+          "Indore",
+          "इंदौर"
+        ]
+      }
+    },
+    {
+      "id": "IN-LUCKNOW",
+      "country": "IN",
+      "region": "러크나우",
+      "regionEn": "LUCKNOW",
+      "population": 2472011,
+      "lat": 26.83928,
+      "lng": 80.92313,
+      "radiusKm": 20,
+      "currency": "INR",
+      "symbol": "₹",
+      "decimals": 0,
+      "baseFare": 0,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 97.66,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "러크나우 택시 요금(참고용)입니다(2023-02-06 기준). 기본 0루피, km당 10.24루피입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 주 교통청이 2023년 2월에 정한 오토릭샤 전체 대절 요금입니다(기본요금 없이 km당 10.24루피). 그 뒤 새 요금은 찾지 못했고, 실제로는 흥정으로 더 많이 부르는 일이 많습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.knocksense.com/amp/story/lucknow/auto-fare-in-lucknow-increased-by-419-per-km-by-state-transport-authority",
+      "effective": "2023-02-06",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Uttar Pradesh",
+          "उत्तर प्रदेश"
+        ],
+        "cities": [
+          "Lucknow",
+          "लखनऊ"
         ]
       }
     },
@@ -44348,6 +44777,703 @@
         ],
         "cities": [
           "Newcastle upon Tyne"
+        ]
+      }
+    },
+    {
+      "id": "GB-WIRRAL",
+      "country": "GB",
+      "region": "위럴(버컨헤드)",
+      "regionEn": "BIRKENHEAD",
+      "population": 324011,
+      "lat": 53.39337,
+      "lng": -3.01479,
+      "radiusKm": 10,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.6,
+      "baseDistanceM": 274.3,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 189.21,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 40,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 17.03,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 22:00-06:00",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 56.76,
+          "baseFare": 3.8
+        }
+      ],
+      "note": "위럴(버컨헤드) 택시 요금입니다(2025-12-11 기준). 기본 3.60파운드(274.3m 포함), km당 1.06파운드, 대기 시간당 18파운드입니다. 22~6시 기본 3.80파운드, km당 1.66파운드. 공휴일에도 밤 요금을 받습니다. 시 경계에서 4마일 넘게 나가면 별도 요금입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.wirral.gov.uk/business/licences-and-permits/taxi-and-private-hire/hackney-carriage-taxi-fares",
+      "effective": "2025-12-11",
+      "verified": "2026-12-18",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Birkenhead",
+          "Wirral",
+          "Wallasey",
+          "Bebington",
+          "Heswall",
+          "Hoylake",
+          "West Kirby",
+          "Bromborough",
+          "Greasby"
+        ],
+        "exclude": [
+          "Wall"
+        ]
+      }
+    },
+    {
+      "id": "GB-REDDITCH",
+      "country": "GB",
+      "region": "레디치",
+      "regionEn": "REDDITCH",
+      "population": 87847,
+      "lat": 52.3065,
+      "lng": -1.94569,
+      "radiusKm": 10,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4.6,
+      "baseDistanceM": 804.7,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.94,
+          "fare": 0.15
+        }
+      ],
+      "timeUnitSec": 45,
+      "timeFare": 0.15,
+      "slowSpeedKmh": 12.88,
+      "surcharges": [
+        {
+          "name": "Tariff Two 00:00-06:00",
+          "startHour": 0,
+          "endHour": 6,
+          "baseFare": 5.97
+        }
+      ],
+      "note": "레디치 택시 요금입니다(2026-08-24 기준). 기본 4.60파운드(804.7m 포함), km당 0.93파운드, 대기 시간당 12파운드입니다. 0~6시 기본 5.97파운드, km당 0.93파운드. 공휴일에는 밤 요금, 성탄절·새해에는 더 비싼 요금입니다. 7번째 승객부터 1인당 0.50파운드가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.redditchbc.gov.uk/media/egela1p3/rbc-hc-fare-tariff-aug-2026.pdf",
+      "effective": "2026-08-24",
+      "verified": "2026-12-18",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Redditch"
+        ]
+      }
+    },
+    {
+      "id": "GB-DOVER",
+      "country": "GB",
+      "region": "도버(딜·샌드위치)",
+      "regionEn": "DOVER",
+      "population": 116410,
+      "lat": 51.12598,
+      "lng": 1.31257,
+      "radiusKm": 14,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.8,
+      "baseDistanceM": 256,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 141.74,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 25,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 20.41,
+      "surcharges": [
+        {
+          "name": "Tariff 2 00:00-06:00",
+          "startHour": 0,
+          "endHour": 6,
+          "percent": 50.04,
+          "baseFare": 5.7
+        },
+        {
+          "name": "Sunday +1.00",
+          "startHour": 6,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "flat": 1
+        }
+      ],
+      "note": "도버(딜·샌드위치) 택시 요금입니다(2026-03-05 기준). 기본 3.80파운드(256m 포함), km당 1.41파운드, 대기 시간당 28.80파운드입니다. 0~6시 기본 5.70파운드, km당 2.12파운드 / 일요일 6~24시 1파운드 추가. 공휴일에도 밤 요금을 받고, 성탄절·새해에는 두 배입니다. 둘째 승객부터 1인당, 짐은 1개당 0.60파운드가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.dover.gov.uk/Business/Licensing/Taxis/PDF/Hackney-Carriage-Table-of-Fares-website.pdf",
+      "effective": "2026-03-05",
+      "verified": "2026-12-18",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Dover",
+          "Deal",
+          "Sandwich",
+          "Walmer",
+          "Whitfield"
+        ],
+        "exclude": [
+          "Preston Candover",
+          "Over",
+          "Doveridge",
+          "Dovercourt",
+          "Condover",
+          "Andoversford",
+          "Andover"
+        ]
+      }
+    },
+    {
+      "id": "GB-WINDSOR",
+      "country": "GB",
+      "region": "윈저·메이든헤드",
+      "regionEn": "MAIDENHEAD",
+      "population": 153900,
+      "lat": 51.52279,
+      "lng": -0.71986,
+      "radiusKm": 10,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.3,
+      "baseDistanceM": 739.7,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 116.14,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 29.2,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 14.32,
+      "minFare": 7,
+      "surcharges": [
+        {
+          "name": "Tariff Two night 23:00-06:00",
+          "startHour": 23,
+          "endHour": 6,
+          "percent": 35.13,
+          "baseFare": 4.95
+        }
+      ],
+      "note": "윈저·메이든헤드 택시 요금입니다. 기본 3.30파운드(739.7m 포함), km당 1.72파운드, 대기 시간당 24.66파운드, 최저 7파운드입니다. 23~6시 기본 4.95파운드, km당 2.33파운드. 최소 요금은 낮 7파운드, 밤 9파운드인데 밤 최소 요금은 자동으로 반영하지 않습니다. 공휴일과 로열 애스콧 기간 경마장 출발에는 밤 요금을 받습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://rbwm.gov.uk/business-and-economy/licensing-and-regulation/hackney-carriage-and-private-hire-licensing/hackney-carriage-fares",
+      "verified": "2026-12-18",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Maidenhead",
+          "Windsor",
+          "Ascot",
+          "Sunninghill",
+          "Sunningdale",
+          "Cookham",
+          "Datchet"
+        ],
+        "exclude": [
+          "Hill",
+          "Broadwindsor",
+          "Ascott under Wychwood"
+        ]
+      }
+    },
+    {
+      "id": "GB-RUSHMOOR",
+      "country": "GB",
+      "region": "러시무어(파넘버러·올더숏)",
+      "regionEn": "FARNBOROUGH",
+      "population": 99800,
+      "lat": 51.29424,
+      "lng": -0.75565,
+      "radiusKm": 6,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.6,
+      "baseDistanceM": 888.8,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 102.41,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 12.29,
+      "surcharges": [
+        {
+          "name": "Rate 3 night 23:00-07:00",
+          "startHour": 23,
+          "endHour": 7,
+          "percent": 49.97,
+          "baseFare": 5.4
+        },
+        {
+          "name": "Rate 2 evening 18:00-23:00",
+          "startHour": 18,
+          "endHour": 23,
+          "baseFare": 4
+        },
+        {
+          "name": "Rate 2 weekend day",
+          "startHour": 7,
+          "endHour": 18,
+          "days": [
+            0,
+            6
+          ],
+          "baseFare": 4
+        }
+      ],
+      "note": "러시무어(파넘버러·올더숏) 택시 요금입니다(2026-09-01 기준). 기본 3.60파운드(888.8m 포함), km당 1.95파운드, 대기 시간당 24파운드입니다. 23~7시 기본 5.40파운드, km당 2.93파운드 / 18~23시 기본 4파운드 / 일·토요일 7~18시 기본 4파운드. 공휴일에는 밤 요금, 성탄절·새해에는 더 비싼 요금입니다. 예약하거나 시 밖에서 타고 내리면 각각 1파운드가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.rushmoor.gov.uk/media/3wdicfjl/hc-fares-chart-2026-effective-from-1-sept-2026.pdf",
+      "effective": "2026-09-01",
+      "verified": "2026-12-18",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Farnborough",
+          "Aldershot",
+          "North Camp"
+        ]
+      }
+    },
+    {
+      "id": "GB-HERTSMERE",
+      "country": "GB",
+      "region": "허츠미어(보어햄우드·포터스바)",
+      "regionEn": "BOREHAMWOOD",
+      "population": 107800,
+      "lat": 51.65468,
+      "lng": -0.27762,
+      "radiusKm": 9,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.1,
+      "baseDistanceM": 259.6,
+      "distanceTiers": [
+        {
+          "uptoM": 5921,
+          "unitM": 129.68,
+          "fare": 0.26
+        },
+        {
+          "uptoM": null,
+          "unitM": 91,
+          "fare": 0.26
+        }
+      ],
+      "timeUnitSec": 26.6,
+      "timeFare": 0.26,
+      "slowSpeedKmh": 17.55,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 20:00-06:00",
+          "startHour": 20,
+          "endHour": 6,
+          "percent": 11.7
+        },
+        {
+          "name": "Tariff 2 weekend",
+          "startHour": 6,
+          "endHour": 20,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 11.7
+        }
+      ],
+      "note": "허츠미어(보어햄우드·포터스바) 택시 요금입니다(2025-01-20 기준). 기본 3.10파운드(259.6m 포함), 5.921km까지 km당 2.01파운드, 그 뒤 km당 2.86파운드, 대기 시간당 35.19파운드입니다. 20~6시 5.97km까지 km당 2.47파운드, 그 뒤 km당 2.86파운드 / 일·토요일 6~20시 5.97km까지 km당 2.47파운드, 그 뒤 km당 2.86파운드. 공휴일에는 50%, 성탄절·새해 첫날에는 100% 비쌉니다. 전화 예약은 2파운드가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.hertsmere.gov.uk/asset-library/Documents/02-Business/Licensing/Private-hire-Hackney-Carriage-Licensing/2025-New-HC-Fare-Table.pdf",
+      "effective": "2025-01-20",
+      "verified": "2026-12-18",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Borehamwood",
+          "Elstree",
+          "Potters Bar",
+          "Bushey",
+          "Radlett",
+          "Shenley"
+        ],
+        "exclude": [
+          "Shenley Church End",
+          "Henley",
+          "Boreham"
+        ]
+      }
+    },
+    {
+      "id": "GB-BURY",
+      "country": "GB",
+      "region": "베리",
+      "regionEn": "BURY",
+      "population": 193846,
+      "lat": 53.6,
+      "lng": -2.3,
+      "radiusKm": 10,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 2.5,
+      "baseDistanceM": 402.3,
+      "distanceTiers": [
+        {
+          "uptoM": 1609,
+          "unitM": 134.14,
+          "fare": 0.2
+        },
+        {
+          "uptoM": null,
+          "unitM": 123.76,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 40,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 12.07,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 22:00-06:00",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 18.81,
+          "baseFare": 2.9
+        },
+        {
+          "name": "Tariff 2 Sunday",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 18.81,
+          "baseFare": 2.9
+        }
+      ],
+      "note": "베리 택시 요금입니다. 기본 2.50파운드(402.3m 포함), 1.609km까지 km당 1.49파운드, 그 뒤 km당 1.62파운드, 대기 시간당 18파운드입니다. 22~6시 기본 2.90파운드, 1.609km까지 km당 1.82파운드, 그 뒤 km당 1.86파운드 / 일요일 6~22시 기본 2.90파운드, 1.609km까지 km당 1.82파운드, 그 뒤 km당 1.86파운드. 공휴일에도 밤 요금을 받고, 성탄절·새해에는 더 비쌉니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.bury.gov.uk/business/licensing/taxi-licensing/fares",
+      "verified": "2026-12-18",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Bury",
+          "Prestwich",
+          "Radcliffe",
+          "Whitefield",
+          "Ramsbottom",
+          "Tottington"
+        ],
+        "exclude": [
+          "Wybunbury",
+          "Whittlebury",
+          "Westbury",
+          "Westbury-sub-Mendip",
+          "Wembury",
+          "Wateringbury",
+          "Tollesbury",
+          "Tisbury",
+          "Timsbury",
+          "Tilbury",
+          "Thornbury",
+          "Tewkesbury",
+          "Tetbury",
+          "Tenbury Wells",
+          "Sunbury-on-Thames",
+          "Sudbury",
+          "Spetisbury",
+          "Shrewsbury",
+          "Shawbury",
+          "Shaftesbury",
+          "Salisbury",
+          "Rothbury",
+          "Ramsbury",
+          "Radcliffe on Trent",
+          "Pontesbury",
+          "Pembury",
+          "Padbury",
+          "Owslebury",
+          "North Cadbury",
+          "Norbury",
+          "Newbury",
+          "Musbury",
+          "Modbury",
+          "Malmesbury",
+          "Littlebury",
+          "Lesbury",
+          "Ledbury",
+          "Lathbury",
+          "Kislingbury",
+          "Kintbury",
+          "Kingsbury Episcopi",
+          "Kingsbury",
+          "Horbury",
+          "Holmbury St Mary",
+          "Highbury",
+          "Heytesbury",
+          "Haselbury Plucknett",
+          "Hartlebury",
+          "Harbury",
+          "Fladbury",
+          "East Tilbury",
+          "Denbury",
+          "Congresbury",
+          "Cliffe",
+          "Cleobury Mortimer",
+          "Chipping Sodbury",
+          "Charlbury",
+          "Canterbury",
+          "Burythorpe",
+          "Bury St Edmunds",
+          "Bunbury",
+          "Blewbury",
+          "Banbury",
+          "Avebury",
+          "Ashbury",
+          "Amesbury",
+          "Almondsbury",
+          "Alderbury",
+          "Aldbury",
+          "Alconbury",
+          "Albury",
+          "Adderbury",
+          "Flexbury",
+          "Hawkesbury Upton",
+          "St. Buryan",
+          "Barnsbury",
+          "Little Hallingbury",
+          "Woodbury",
+          "Tidbury Green",
+          "Newbury Park"
+        ]
+      }
+    },
+    {
+      "id": "GB-SOMERSET",
+      "country": "GB",
+      "region": "서머싯(톤턴·브리지워터·요빌)",
+      "regionEn": "TAUNTON",
+      "population": 571600,
+      "lat": 51.01494,
+      "lng": -3.10293,
+      "radiusKm": 45,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 5.06,
+      "baseDistanceM": 1609,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 159.02,
+          "fare": 0.35
+        }
+      ],
+      "timeUnitSec": 38.2,
+      "timeFare": 0.35,
+      "slowSpeedKmh": 14.99,
+      "surcharges": [
+        {
+          "name": "Night 22:00-07:00 +50%",
+          "startHour": 22,
+          "endHour": 7,
+          "percent": 50
+        },
+        {
+          "name": "Weekend +50%",
+          "startHour": 7,
+          "endHour": 22,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 50
+        }
+      ],
+      "note": "서머싯(톤턴·브리지워터·요빌) 택시 요금입니다(2026-09-19 기준). 기본 5.06파운드(1609m 포함), km당 2.20파운드, 대기 시간당 32.98파운드입니다. 22~7시 50% 추가 / 일·토요일 7~22시 50% 추가. 공휴일에는 100% 비쌉니다. 예약하면 최대 10파운드가 붙을 수 있습니다. 1마일 뒤 요금은 시가 밝힌 \"2마일 최대 8.60파운드\"로 계산한 값입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.somerset.gov.uk/news/somerset-council-approves-update-to-maximum-taxi-fares/",
+      "effective": "2026-09-19",
+      "verified": "2026-12-18",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Taunton",
+          "Bridgwater",
+          "Yeovil",
+          "Frome",
+          "Glastonbury",
+          "Minehead",
+          "Burnham-on-Sea",
+          "Chard",
+          "Crewkerne",
+          "Ilminster",
+          "Shepton Mallet",
+          "Highbridge",
+          "Wincanton"
+        ],
+        "exclude": [
+          "Ocle Pychard",
+          "Burnham",
+          "Bridge",
+          "Aston",
+          "Askham Richard"
+        ]
+      }
+    },
+    {
+      "id": "GB-WESTLOTHIAN",
+      "country": "GB",
+      "region": "웨스트로디언(리빙스턴)",
+      "regionEn": "LIVINGSTON",
+      "population": 181300,
+      "lat": 55.90288,
+      "lng": -3.52261,
+      "radiusKm": 14,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 160.9,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.9,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 40,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 14.48,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 18:00-06:00",
+          "startHour": 18,
+          "endHour": 6,
+          "baseFare": 3.4
+        },
+        {
+          "name": "Tariff 2 weekend",
+          "startHour": 6,
+          "endHour": 18,
+          "days": [
+            0,
+            6
+          ],
+          "baseFare": 3.4
+        }
+      ],
+      "note": "웨스트로디언(리빙스턴) 택시 요금입니다(2024-05-22 기준). 기본 3파운드(160.9m 포함), km당 1.24파운드, 대기 시간당 18파운드입니다. 18~6시 기본 3.40파운드 / 일·토요일 6~18시 기본 3.40파운드. 셋째 승객부터 1인당 0.60파운드, 예약하면 1파운드가 붙습니다. 성탄절·새해에는 더 비쌉니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://westlothian.gov.uk/taxi-private-hire-cars-fares",
+      "effective": "2024-05-22",
+      "verified": "2026-12-18",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Scotland"
+        ],
+        "cities": [
+          "Livingston",
+          "Bathgate",
+          "Linlithgow",
+          "Broxburn",
+          "Whitburn",
+          "Armadale",
+          "Uphall",
+          "West Calder",
+          "East Calder"
+        ]
+      }
+    },
+    {
+      "id": "GB-MORAY",
+      "country": "GB",
+      "region": "머리(엘긴)",
+      "regionEn": "ELGIN",
+      "population": 94280,
+      "lat": 57.64947,
+      "lng": -3.31844,
+      "radiusKm": 30,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 1609,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.92,
+          "fare": 0.35
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "머리(엘긴) 택시 요금입니다(2026-11-30 기준). 기본 4파운드(1609m 포함), km당 2.18파운드입니다. 대기 요금과 밤·공휴일 할증은 확인하지 못해 넣지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://newsroom.moray.gov.uk/news/maximum-moray-taxi-fares-to-increase-from-november",
+      "effective": "2026-11-30",
+      "verified": "2026-12-18",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Scotland"
+        ],
+        "cities": [
+          "Elgin",
+          "Forres",
+          "Buckie",
+          "Lossiemouth",
+          "Moray"
         ]
       }
     },
@@ -85480,41 +86606,40 @@
       "symbol": "zł",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 8,
+      "baseFare": 9,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 33.33,
+          "unitM": 25,
           "fare": 0.1
         }
       ],
       "timeUnitSec": 9,
       "timeFare": 0.1,
-      "slowSpeedKmh": 13.33,
+      "slowSpeedKmh": 10,
       "surcharges": [
         {
           "name": "Taryfa 2 night 22-6",
           "startHour": 22,
           "endHour": 6,
-          "percent": 50,
-          "baseFare": 8
+          "percent": 50
         },
         {
           "name": "Taryfa 2 Sundays and holidays",
-          "startHour": 0,
-          "endHour": 24,
+          "startHour": 6,
+          "endHour": 22,
           "days": [
             0
           ],
-          "percent": 50,
-          "baseFare": 8
+          "percent": 50
         }
       ],
-      "note": "카토비체 택시 요금(참고용)입니다(2017-02-26 기준). 기본 8즈워티, km당 3즈워티, 대기 시간당 40즈워티입니다. 22~6시 km당 4.50즈워티 / 일요일 하루 종일 km당 4.50즈워티. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 요금 구역 밖은 km당 6즈워티인데 반영하지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.se.pl/slask/katowice-za-taksowke-nie-zaplacisz-wiecej-niz-przewiduja-stawki-maksymalne-sprawdz-ile-aa-EMwZ-9dNR-3Dfu.html",
-      "effective": "2017-02-26",
-      "confidence": "low",
+      "note": "카토비체 택시 요금입니다(2025-02 기준). 기본 9즈워티, km당 4즈워티, 대기 시간당 40즈워티입니다. 22~6시 km당 6즈워티 / 일요일 6~22시 km당 6즈워티. 시의회가 정한 최고 요금입니다(2025년 1월 결의 XI/179/25). 회사에 따라 더 쌀 수 있습니다. 대기 요금은 2017년 값입니다. 밤(22~6시)·일요일 시간대는 폴란드의 일반 기준으로 가정했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://dzienniki.slask.eu/WDU_S/2025/651/akt.pdf",
+      "effective": "2025-02",
+      "verified": "2026-12-18",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Silesia"
@@ -85805,6 +86930,178 @@
         ],
         "cities": [
           "Toruń"
+        ]
+      }
+    },
+    {
+      "id": "PL-BYDGOSZCZ",
+      "country": "PL",
+      "region": "비드고슈치",
+      "regionEn": "BYDGOSZCZ",
+      "population": 330038,
+      "lat": 53.1235,
+      "lng": 18.00762,
+      "radiusKm": 10,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 22.22,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 7.2,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 11.11,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 night 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 38.89
+        },
+        {
+          "name": "Taryfa 2 Sundays and holidays",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 38.89
+        }
+      ],
+      "note": "비드고슈치 택시 요금(참고용)입니다(2026 기준). 기본 9즈워티, km당 4.50즈워티, 대기 시간당 50즈워티입니다. 22~6시 km당 6.25즈워티 / 일요일 6~22시 km당 6.25즈워티. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 시가 정한 최고 요금입니다(기본 9, km당 4.50 / 밤·일요일 6.25즈워티). 회사 요금은 보통 이보다 쌉니다. 밤(22~6시)·일요일 시간대는 폴란드의 일반 기준으로 가정했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://robotaxi.bydgoszcz.pl/blog/cennik-taxi-bydgoszcz-2026.html",
+      "effective": "2026",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Kujawsko-Pomorskie",
+          "Kuyavian-Pomeranian Voivodeship",
+          "Województwo kujawsko-pomorskie"
+        ],
+        "cities": [
+          "Bydgoszcz"
+        ]
+      }
+    },
+    {
+      "id": "PL-OPOLE",
+      "country": "PL",
+      "region": "오폴레",
+      "regionEn": "OPOLE",
+      "population": 127839,
+      "lat": 50.67211,
+      "lng": 17.92533,
+      "radiusKm": 10,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 10,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 15,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 night 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50
+        },
+        {
+          "name": "Taryfa 2 Sundays and holidays",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 50
+        }
+      ],
+      "note": "오폴레 택시 요금입니다(2026 기준). 기본 10즈워티(1000m 포함), km당 4즈워티, 대기 시간당 60즈워티입니다. 22~6시 km당 6즈워티 / 일요일 6~22시 km당 6즈워티. Halo Radio Taxi 9622 회사가 공개한 요금입니다. 기본요금에 1km가 들어 있습니다(밤에는 600m). 시 밖으로 나가면 km당 8(밤·일요일 12)즈워티입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.taxiopole9622.pl/cennik-taxi-opole/",
+      "effective": "2026",
+      "verified": "2026-12-18",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Opole Voivodeship",
+          "Opolskie",
+          "Województwo opolskie"
+        ],
+        "cities": [
+          "Opole"
+        ]
+      }
+    },
+    {
+      "id": "PL-LUBLIN",
+      "country": "PL",
+      "region": "루블린",
+      "regionEn": "LUBLIN",
+      "population": 336339,
+      "lat": 51.25,
+      "lng": 22.56667,
+      "radiusKm": 10,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 9.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 8,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 15,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 night 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 33.33
+        },
+        {
+          "name": "Taryfa 2 Sundays and holidays",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 33.33
+        }
+      ],
+      "note": "루블린 택시 요금입니다. 기본 9.50즈워티, km당 3즈워티, 대기 시간당 45즈워티입니다. 22~6시 km당 4즈워티 / 일요일 6~22시 km당 4즈워티. MPT 라디오택시 919 회사가 공개한 요금입니다. 회사마다 다를 수 있습니다. 밤(22~6시)·일요일 시간대는 폴란드의 일반 기준으로 가정했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.mptlublin.pl/oferta",
+      "verified": "2026-12-18",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Lublin Voivodeship",
+          "Lubelskie",
+          "Województwo lubelskie"
+        ],
+        "cities": [
+          "Lublin"
         ]
       }
     },
@@ -88210,6 +89507,45 @@
         ],
         "cities": [
           "Birmingham"
+        ]
+      }
+    },
+    {
+      "id": "US-OAKLAND",
+      "country": "US",
+      "region": "오클랜드",
+      "regionEn": "OAKLAND",
+      "population": 419267,
+      "lat": 37.80437,
+      "lng": -122.2708,
+      "radiusKm": 10,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.2,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.29
+        }
+      ],
+      "timeUnitSec": 36.25,
+      "timeFare": 0.29,
+      "slowSpeedKmh": 15.98,
+      "surcharges": [],
+      "note": "오클랜드 택시 요금입니다(2025-03-20 기준). 기본 3.20달러, km당 1.80달러, 대기 시간당 28.80달러입니다. 새너제이시 공문에 실린 오클랜드 택시 요금입니다(2025년 3월): 기본 3.20달러, 마일당 2.90달러, 대기 분당 0.48달러. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.sanjoseca.gov/home/showpublisheddocument/119778/638785955517300000",
+      "effective": "2025-03-20",
+      "verified": "2026-12-18",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "California"
+        ],
+        "cities": [
+          "Oakland"
         ]
       }
     },
@@ -95268,6 +96604,123 @@
       }
     },
     {
+      "id": "BR-PRESIDENTEPRUDENTE",
+      "country": "BR",
+      "region": "프레지덴치프루덴치",
+      "regionEn": "PRESIDENTE PRUDENTE",
+      "population": 231953,
+      "lat": -22.12556,
+      "lng": -51.38889,
+      "radiusKm": 12,
+      "currency": "BRL",
+      "symbol": "R$",
+      "decimals": 2,
+      "baseFare": 6.49,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 26.32,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 18,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 5.26,
+      "surcharges": [
+        {
+          "name": "Bandeira 2",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 24.21
+        },
+        {
+          "name": "Bandeira 2 (domingo/feriado)",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 24.21
+        }
+      ],
+      "note": "프레지덴치프루덴치 택시 요금입니다(2026 기준). 기본 6.49헤알, km당 3.80헤알, 대기 시간당 20헤알입니다. 22~6시 km당 4.72헤알 / 일요일 6~22시 km당 4.72헤알. 2026년 시 결정(37.515호) 요금입니다. 반데이라 2 시간은 기사에 없어 밤 22~6시와 일요일로 가정했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.imparcial.com.br/noticias/prefeitura-de-prudente-reajusta-em-ate-24-22-valores-dos-servicos-de-taxi,79207",
+      "effective": "2026",
+      "verified": "2026-12-18",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "São Paulo",
+          "State of São Paulo",
+          "SP"
+        ],
+        "cities": [
+          "Presidente Prudente"
+        ]
+      }
+    },
+    {
+      "id": "BR-SANTAREM",
+      "country": "BR",
+      "region": "산타렝",
+      "regionEn": "SANTAREM",
+      "population": 331937,
+      "lat": -2.44306,
+      "lng": -54.70833,
+      "radiusKm": 12,
+      "currency": "BRL",
+      "symbol": "R$",
+      "decimals": 2,
+      "baseFare": 5.39,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 17.86,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12.13,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 5.3,
+      "surcharges": [
+        {
+          "name": "Bandeira 2",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 14.82
+        },
+        {
+          "name": "Bandeira 2 (domingo/feriado)",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 14.82
+        }
+      ],
+      "note": "산타렝 택시 요금입니다(2026-02-23 기준). 기본 5.39헤알, km당 5.60헤알, 대기 시간당 29.68헤알입니다. 22~6시 km당 6.43헤알 / 일요일 6~22시 km당 6.43헤알. 2026년 2월 23일 시행된 시 결정 요금입니다. 반데이라 2 시간은 기사에 없어 밤 22~6시와 일요일로 가정했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.oestadonet.com.br/site/noticia/24551577/tarifa-de-taxi-em-santarem-tem-reajuste-de-20-apos-9-anos/",
+      "effective": "2026-02-23",
+      "verified": "2026-12-18",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Pará",
+          "State of Pará",
+          "PA"
+        ],
+        "cities": [
+          "Santarém"
+        ],
+        "exclude": [
+          "Santarém Novo"
+        ]
+      }
+    },
+    {
       "id": "AR-BUENOSAIRES",
       "country": "AR",
       "region": "부에노스아이레스",
@@ -101161,6 +102614,209 @@
       "lat": 33.5731,
       "lng": -7.5898,
       "radiusKm": 25
+    },
+    {
+      "id": "MA-MARRAKECH",
+      "country": "MA",
+      "region": "마라케시",
+      "regionEn": "MARRAKESH",
+      "population": 995871,
+      "lat": 31.63416,
+      "lng": -7.99994,
+      "radiusKm": 12,
+      "currency": "MAD",
+      "symbol": "DH",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 62.5,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "minFare": 7,
+      "surcharges": [
+        {
+          "name": "Nuit 20:00-06:00 +50%",
+          "startHour": 20,
+          "endHour": 6,
+          "percent": 50
+        }
+      ],
+      "note": "마라케시 택시 요금(참고용)입니다(2025 기준). 기본 2.50디르함, km당 3.20디르함, 최저 7디르함입니다. 20~6시 50% 추가. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 마라케시 프티 택시(소형 시내 택시)의 참고 요금입니다(2025년 여행 안내 자료). 공식 고시는 찾지 못했습니다. 최소 요금 7디르함은 이용자 제보 값입니다. 공항에서는 정액 요금을 받습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://moroccotravelandtourism.com/petit-taxi-morocco/",
+      "effective": "2025",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Marrakesh-Safi",
+          "Marrakech-Safi",
+          "مراكش آسفي"
+        ],
+        "cities": [
+          "Marrakesh",
+          "مراكش",
+          "Marrakech"
+        ]
+      }
+    },
+    {
+      "id": "MA-RABAT",
+      "country": "MA",
+      "region": "라바트",
+      "regionEn": "RABAT",
+      "population": 1655753,
+      "lat": 34.01325,
+      "lng": -6.83255,
+      "radiusKm": 12,
+      "currency": "MAD",
+      "symbol": "DH",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 66.67,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "minFare": 7,
+      "surcharges": [
+        {
+          "name": "Nuit 20:00-06:00 +50%",
+          "startHour": 20,
+          "endHour": 6,
+          "percent": 50
+        }
+      ],
+      "note": "라바트 택시 요금(참고용)입니다(2025 기준). 기본 2.50디르함, km당 3디르함, 최저 7디르함입니다. 20~6시 50% 추가. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 라바트 프티 택시(소형 시내 택시)의 참고 요금입니다(2025년 여행 안내 자료). 공식 고시는 찾지 못했습니다. 최소 요금 7디르함은 이용자 제보 값입니다. 공항에서는 정액 요금을 받습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://moroccotravelandtourism.com/petit-taxi-morocco/",
+      "effective": "2025",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Rabat-Salé-Kénitra",
+          "Rabat-Sale-Kenitra",
+          "الرباط سلا القنيطرة"
+        ],
+        "cities": [
+          "Rabat",
+          "الرباط"
+        ]
+      }
+    },
+    {
+      "id": "MA-FES",
+      "country": "MA",
+      "region": "페스",
+      "regionEn": "FES",
+      "population": 1191905,
+      "lat": 34.03313,
+      "lng": -5.00028,
+      "radiusKm": 12,
+      "currency": "MAD",
+      "symbol": "DH",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 71.43,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Nuit 20:00-06:00 +50%",
+          "startHour": 20,
+          "endHour": 6,
+          "percent": 50
+        }
+      ],
+      "note": "페스 택시 요금(참고용)입니다(2025 기준). 기본 2디르함, km당 2.80디르함입니다. 20~6시 50% 추가. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 페스 프티 택시(소형 시내 택시)의 참고 요금입니다(2025년 여행 안내 자료). 공식 고시는 찾지 못했습니다. 공항에서는 정액 요금을 받습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://moroccotravelandtourism.com/petit-taxi-morocco/",
+      "effective": "2025",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Fès-Meknès",
+          "Fez-Meknes",
+          "فاس مكناس"
+        ],
+        "cities": [
+          "Fes",
+          "فاس",
+          "Fès",
+          "Fez"
+        ]
+      }
+    },
+    {
+      "id": "MA-TANGIER",
+      "country": "MA",
+      "region": "탕헤르",
+      "regionEn": "TANGIER",
+      "population": 1034860,
+      "lat": 35.76727,
+      "lng": -5.79975,
+      "radiusKm": 12,
+      "currency": "MAD",
+      "symbol": "DH",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 62.5,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "minFare": 7,
+      "surcharges": [
+        {
+          "name": "Nuit 20:00-06:00 +50%",
+          "startHour": 20,
+          "endHour": 6,
+          "percent": 50
+        }
+      ],
+      "note": "탕헤르 택시 요금(참고용)입니다(2025 기준). 기본 2.50디르함, km당 3.20디르함, 최저 7디르함입니다. 20~6시 50% 추가. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 탕헤르 프티 택시(소형 시내 택시)의 참고 요금입니다(2025년 여행 안내 자료). 공식 고시는 찾지 못했습니다. 최소 요금 7디르함은 이용자 제보 값입니다. 공항에서는 정액 요금을 받습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://moroccotravelandtourism.com/petit-taxi-morocco/",
+      "effective": "2025",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Tanger-Tetouan-Al Hoceima",
+          "Tangier-Tetouan-Al Hoceima",
+          "طنجة تطوان الحسيمة"
+        ],
+        "cities": [
+          "Tangier",
+          "طنجة",
+          "Tanger"
+        ]
+      }
     },
     {
       "id": "TN-TUNIS",
