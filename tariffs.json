@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 40,
+  "version": 41,
   "updated": "2026-12-18",
   "countries": [
     {
@@ -89915,6 +89915,709 @@
       }
     },
     {
+      "id": "MX-GUADALAJARA",
+      "country": "MX",
+      "region": "과달라하라",
+      "regionEn": "GUADALAJARA",
+      "population": 1385629,
+      "lat": 20.6774,
+      "lng": -103.3475,
+      "radiusKm": 22,
+      "currency": "MXN",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 8.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 77.52,
+          "fare": 0.5
+        }
+      ],
+      "timeUnitSec": 13.17,
+      "timeFare": 0.5,
+      "slowSpeedKmh": 21.19,
+      "surcharges": [
+        {
+          "name": "NOCTURNA",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 10.23,
+          "baseFare": 9.68
+        }
+      ],
+      "note": "과달라하라 광역권(사포판·틀라케파케·토날라 포함) 노란 택시의 공식 미터 요금입니다: 낮 기본 8.50페소 + km당 6.45페소 + 대기 1시간 136.65페소, 밤(22시~6시) 기본 9.68페소 + km당 7.11페소 + 대기 1시간 171.10페소. 2011년에 정한 뒤 오르지 않은 값이라 미터기를 켜지 않고 더 비싸게 부르는 기사가 많습니다. 타기 전에 미터기를 켜는지, 얼마인지 확인하세요.",
+      "source": "https://www.informador.mx/jalisco/Taxis-viejos-siguen-operando-en-Guadalajara-y-cobran-lo-que-quieren-20241103-0033.html",
+      "effective": "2011",
+      "verified": "2026-12-18",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Jalisco"
+        ],
+        "cities": [
+          "Guadalajara",
+          "Zapopan",
+          "Tlaquepaque",
+          "San Pedro Tlaquepaque",
+          "Tonalá",
+          "Tlajomulco de Zúñiga",
+          "El Salto"
+        ],
+        "exclude": [
+          "San Pedro"
+        ]
+      }
+    },
+    {
+      "id": "MX-QUERETARO",
+      "country": "MX",
+      "region": "케레타로",
+      "regionEn": "SANTIAGO DE QUERETARO",
+      "population": 1594212,
+      "lat": 20.5881,
+      "lng": -100.3881,
+      "radiusKm": 18,
+      "currency": "MXN",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 25,
+      "baseDistanceM": 1500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 67.93,
+          "fare": 0.5
+        }
+      ],
+      "timeUnitSec": 12.22,
+      "timeFare": 0.5,
+      "slowSpeedKmh": 20.01,
+      "surcharges": [],
+      "note": "케레타로 노란 택시 요금(참고용)입니다: 최소 25페소(1.5km 포함), 그 뒤 km당 7페소 남짓. km당 7.36페소와 대기 요금(45초마다 1.84페소)은 2020년 주 관보에 실린 같은 도시의 다른 택시 요금에서 가져온 값입니다. 교통당국은 인상을 승인한 적이 없다고 하지만, 밤이나 주말에는 미터기 없이 더 받는 경우가 있습니다.",
+      "source": "https://queretaro.quadratin.com.mx/usar-taxi-tras-salida-al-antro-puede-costar-hasta-el-doble-que-uber/",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Querétaro",
+          "Querétaro de Arteaga"
+        ],
+        "cities": [
+          "Querétaro",
+          "Santiago de Querétaro",
+          "Corregidora",
+          "El Pueblito",
+          "El Marqués",
+          "Huimilpan"
+        ]
+      }
+    },
+    {
+      "id": "MX-CIUDADVALLES",
+      "country": "MX",
+      "region": "시우다드바예스",
+      "regionEn": "CIUDAD VALLES",
+      "population": 124644,
+      "lat": 21.9963,
+      "lng": -99.0109,
+      "radiusKm": 10,
+      "currency": "MXN",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 18.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 250,
+          "fare": 2.1
+        }
+      ],
+      "timeUnitSec": 39,
+      "timeFare": 2.1,
+      "slowSpeedKmh": 23.08,
+      "surcharges": [
+        {
+          "name": "NOCTURNA",
+          "startHour": 21,
+          "endHour": 6,
+          "baseFare": 24.4
+        }
+      ],
+      "note": "시우다드바예스 택시의 2026년 공식 요금입니다: 낮 기본 18.50페소, 밤(21시~6시) 기본 24.40페소, 250m 또는 39초마다 2.10페소(km당 8.40페소). 전화나 앱으로 부르면 기본요금이 낮 24.40·밤 29페소입니다. 2026년 5월 기준으로 미터기를 단 택시는 일부뿐이라, 미터기가 없으면 타기 전에 값을 정하세요.",
+      "source": "https://elecuanime.com/san-luis-potosi/huasteca-potosina/ciudad-valles/cuanto-costara-el-taxi-en-ciudad-valles-en-2026/",
+      "effective": "2026-01-16",
+      "verified": "2026-12-18",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "San Luis Potosí",
+          "San Luis Potosi"
+        ],
+        "cities": [
+          "Ciudad Valles"
+        ]
+      }
+    },
+    {
+      "id": "MX-CHIAPAS",
+      "country": "MX",
+      "region": "치아파스주(툭스틀라구티에레스)",
+      "regionEn": "TUXTLA",
+      "population": 604147,
+      "lat": 16.7597,
+      "lng": -93.1131,
+      "radiusKm": 70,
+      "currency": "MXN",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 25,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": 5000,
+          "unitM": 50.81,
+          "fare": 0.5
+        },
+        {
+          "uptoM": null,
+          "unitM": 66.67,
+          "fare": 0.5
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "치아파스주 전체(툭스틀라·타파출라·산크리스토발 등)에 적용되는 공식 택시 요금입니다(주 관보 2024년 6월 26일): 처음 2km까지 25페소, 5km까지 km당 9.84페소, 그 뒤 km당 7.50페소. 미터기가 거의 없어 실제로는 부르는 값이 더 높을 수 있습니다. 예를 들어 타파출라 콜택시 조합은 2026년부터 3km까지 50페소를 받습니다. 공항 택시 요금은 따로 있습니다.",
+      "source": "https://www.cuartopoder.mx/chiapas/taxis-tambien-incrementaran-sus-costos/496588",
+      "effective": "2024-06-26",
+      "verified": "2026-12-18",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Chiapas"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "MX-VILLAHERMOSA",
+      "country": "MX",
+      "region": "비야에르모사",
+      "regionEn": "VILLAHERMOSA",
+      "population": 353577,
+      "lat": 17.9862,
+      "lng": -92.9393,
+      "radiusKm": 15,
+      "currency": "MXN",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 40,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 71.43,
+          "fare": 0.5
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "타바스코주 정부의 공식 택시 앱 MOVI 요금입니다(2026년 9월): 처음 3km까지 40페소, 그 뒤 km당 7페소(앱 이용료 2페소 별도). 길에서 잡는 택시는 2026년 8월 5일부터 구역별 정액 요금으로 1구역 40페소부터 5구역 60페소까지입니다.",
+      "source": "https://eltabasqueno.com/movi-tabasco-app-taxi/",
+      "effective": "2026-09-21",
+      "verified": "2026-12-18",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Tabasco"
+        ],
+        "cities": [
+          "Villahermosa",
+          "Centro"
+        ]
+      }
+    },
+    {
+      "id": "MX-VERACRUZ",
+      "country": "MX",
+      "region": "베라크루스",
+      "regionEn": "VERACRUZ",
+      "population": 428323,
+      "lat": 19.1809,
+      "lng": -96.1429,
+      "radiusKm": 12,
+      "currency": "MXN",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 41.5,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 333.33,
+          "fare": 0.5
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "베라크루스 택시는 미터가 아니라 구역별 정액 요금입니다: 공식 구역 요금 41.5 / 45.5 / 52페소(가까운 구역부터). 2025년 7월 22일 시행된 주 정부 관보 요금입니다. 앱은 구역 지도를 갖고 있지 않아 3km까지 41.5페소, 그 뒤 km당 1.5페소로 어림합니다. 시내에서는 52페소가 가장 비싼 공식 요금이니, 그보다 높게 나오면 구역 요금을 기준으로 보세요.",
+      "source": "https://lasillarota.com/veracruz/estado/2025/7/21/oficial-estas-son-las-tarifas-de-taxi-autorizadas-en-municipios-de-veracruz-546632.html",
+      "effective": "2025-07-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Veracruz",
+          "Veracruz de Ignacio de la Llave"
+        ],
+        "cities": [
+          "Veracruz",
+          "Boca del Río",
+          "Boca del Rio"
+        ]
+      }
+    },
+    {
+      "id": "MX-XALAPA",
+      "country": "MX",
+      "region": "할라파",
+      "regionEn": "XALAPA DE ENRIQUEZ",
+      "population": 424755,
+      "lat": 19.5312,
+      "lng": -96.9159,
+      "radiusKm": 10,
+      "currency": "MXN",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 27,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 172.41,
+          "fare": 0.5
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "할라파 택시는 미터가 아니라 구역별 정액 요금입니다: 공식 구역 요금 27 / 33 / 40 / 50페소(가까운 구역부터). 2025년 7월 22일 시행된 주 정부 관보 요금입니다. 앱은 구역 지도를 갖고 있지 않아 2km까지 27페소, 그 뒤 km당 2.9페소로 어림합니다. 시내에서는 50페소가 가장 비싼 공식 요금이니, 그보다 높게 나오면 구역 요금을 기준으로 보세요.",
+      "source": "https://lasillarota.com/veracruz/estado/2025/7/21/oficial-estas-son-las-tarifas-de-taxi-autorizadas-en-municipios-de-veracruz-546632.html",
+      "effective": "2025-07-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Veracruz",
+          "Veracruz de Ignacio de la Llave"
+        ],
+        "cities": [
+          "Xalapa",
+          "Xalapa de Enríquez",
+          "Xalapa-Enríquez",
+          "Jalapa"
+        ]
+      }
+    },
+    {
+      "id": "MX-COATZACOALCOS",
+      "country": "MX",
+      "region": "코아트사코알코스",
+      "regionEn": "COATZACOALCOS",
+      "population": 310698,
+      "lat": 18.149,
+      "lng": -94.4447,
+      "radiusKm": 12,
+      "currency": "MXN",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 27,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 200,
+          "fare": 0.5
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "코아트사코알코스 택시는 미터가 아니라 구역별 정액 요금입니다: 공식 구역 요금 27 / 29.5 / 32 / 35.3 / 38.5 / 41.5 / 44 / 47.5페소(가까운 구역부터). 2025년 7월 22일 시행된 주 정부 관보 요금입니다. 앱은 구역 지도를 갖고 있지 않아 2km까지 27페소, 그 뒤 km당 2.5페소로 어림합니다. 시내에서는 47.5페소가 가장 비싼 공식 요금이니, 그보다 높게 나오면 구역 요금을 기준으로 보세요.",
+      "source": "https://lasillarota.com/veracruz/estado/2025/7/21/oficial-estas-son-las-tarifas-de-taxi-autorizadas-en-municipios-de-veracruz-546632.html",
+      "effective": "2025-07-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Veracruz",
+          "Veracruz de Ignacio de la Llave"
+        ],
+        "cities": [
+          "Coatzacoalcos"
+        ]
+      }
+    },
+    {
+      "id": "MX-CORDOBA",
+      "country": "MX",
+      "region": "코르도바",
+      "regionEn": "CORDOBA",
+      "population": 204721,
+      "lat": 18.8842,
+      "lng": -96.9256,
+      "radiusKm": 8,
+      "currency": "MXN",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 33,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 500,
+          "fare": 0.5
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "코르도바 택시는 미터가 아니라 구역별 정액 요금입니다: 공식 구역 요금 33 / 38페소(가까운 구역부터). 2025년 7월 22일 시행된 주 정부 관보 요금입니다. 앱은 구역 지도를 갖고 있지 않아 3km까지 33페소, 그 뒤 km당 1페소로 어림합니다. 시내에서는 38페소가 가장 비싼 공식 요금이니, 그보다 높게 나오면 구역 요금을 기준으로 보세요.",
+      "source": "https://lasillarota.com/veracruz/estado/2025/7/21/oficial-estas-son-las-tarifas-de-taxi-autorizadas-en-municipios-de-veracruz-546632.html",
+      "effective": "2025-07-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Veracruz",
+          "Veracruz de Ignacio de la Llave"
+        ],
+        "cities": [
+          "Córdoba"
+        ]
+      }
+    },
+    {
+      "id": "MX-ORIZABA",
+      "country": "MX",
+      "region": "오리사바",
+      "regionEn": "ORIZABA",
+      "population": 123182,
+      "lat": 18.8519,
+      "lng": -97.0996,
+      "radiusKm": 8,
+      "currency": "MXN",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 33,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 500,
+          "fare": 0.5
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "오리사바 택시는 미터가 아니라 구역별 정액 요금입니다: 공식 구역 요금 33 / 38페소(가까운 구역부터). 2025년 7월 22일 시행된 주 정부 관보 요금입니다. 앱은 구역 지도를 갖고 있지 않아 3km까지 33페소, 그 뒤 km당 1페소로 어림합니다. 시내에서는 38페소가 가장 비싼 공식 요금이니, 그보다 높게 나오면 구역 요금을 기준으로 보세요.",
+      "source": "https://lasillarota.com/veracruz/estado/2025/7/21/oficial-estas-son-las-tarifas-de-taxi-autorizadas-en-municipios-de-veracruz-546632.html",
+      "effective": "2025-07-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Veracruz",
+          "Veracruz de Ignacio de la Llave"
+        ],
+        "cities": [
+          "Orizaba",
+          "Río Blanco",
+          "Ixtaczoquitlán"
+        ]
+      }
+    },
+    {
+      "id": "MX-MINATITLAN",
+      "country": "MX",
+      "region": "미나티틀란",
+      "regionEn": "MINATITLAN",
+      "population": 112046,
+      "lat": 18.0001,
+      "lng": -94.5569,
+      "radiusKm": 8,
+      "currency": "MXN",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 27,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 333.33,
+          "fare": 0.5
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "미나티틀란 택시는 미터가 아니라 구역별 정액 요금입니다: 공식 구역 요금 27 / 30 / 33 / 38페소(가까운 구역부터). 2025년 7월 22일 시행된 주 정부 관보 요금입니다. 앱은 구역 지도를 갖고 있지 않아 2km까지 27페소, 그 뒤 km당 1.5페소로 어림합니다. 시내에서는 38페소가 가장 비싼 공식 요금이니, 그보다 높게 나오면 구역 요금을 기준으로 보세요.",
+      "source": "https://lasillarota.com/veracruz/estado/2025/7/21/oficial-estas-son-las-tarifas-de-taxi-autorizadas-en-municipios-de-veracruz-546632.html",
+      "effective": "2025-07-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Veracruz",
+          "Veracruz de Ignacio de la Llave"
+        ],
+        "cities": [
+          "Minatitlán"
+        ]
+      }
+    },
+    {
+      "id": "MX-PAPANTLA",
+      "country": "MX",
+      "region": "파판틀라",
+      "regionEn": "PAPANTLA DE OLARTE",
+      "population": 53546,
+      "lat": 20.4465,
+      "lng": -97.3249,
+      "radiusKm": 7,
+      "currency": "MXN",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 28,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 200,
+          "fare": 0.5
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "파판틀라 택시는 미터가 아니라 구역별 정액 요금입니다: 공식 구역 요금 28 / 38 / 42페소(가까운 구역부터). 2025년 7월 22일 시행된 주 정부 관보 요금입니다. 앱은 구역 지도를 갖고 있지 않아 2km까지 28페소, 그 뒤 km당 2.5페소로 어림합니다. 시내에서는 42페소가 가장 비싼 공식 요금이니, 그보다 높게 나오면 구역 요금을 기준으로 보세요.",
+      "source": "https://lasillarota.com/veracruz/estado/2025/7/21/oficial-estas-son-las-tarifas-de-taxi-autorizadas-en-municipios-de-veracruz-546632.html",
+      "effective": "2025-07-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Veracruz",
+          "Veracruz de Ignacio de la Llave"
+        ],
+        "cities": [
+          "Papantla",
+          "Papantla de Olarte"
+        ]
+      }
+    },
+    {
+      "id": "MX-CAMPECHE",
+      "country": "MX",
+      "region": "캄페체",
+      "regionEn": "CAMPECHE",
+      "population": 220389,
+      "lat": 19.8407,
+      "lng": -90.5168,
+      "radiusKm": 12,
+      "currency": "MXN",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 40,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 166.67,
+          "fare": 0.5
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "캄페체 택시는 미터가 아니라 구역별 정액 요금입니다: 공식 구역 요금 40 / 50 / 60페소(가까운 구역부터). 앱은 구역 지도를 갖고 있지 않아 3km까지 40페소, 그 뒤 km당 3페소로 어림합니다. 시내에서는 60페소가 가장 비싼 공식 요금이니, 그보다 높게 나오면 구역 요금을 기준으로 보세요. 밤에는 최고 70페소까지 받을 수 있습니다.",
+      "source": "https://www.lajornadamaya.mx/campeche/238272/conoce-las-nuevas-tarifas-de-taxi-en-la-capital-de-campeche",
+      "effective": "2024-10",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Campeche"
+        ],
+        "cities": [
+          "San Francisco de Campeche",
+          "Campeche"
+        ]
+      }
+    },
+    {
+      "id": "MX-COLIMA",
+      "country": "MX",
+      "region": "콜리마·비야데알바레스",
+      "regionEn": "COLIMA",
+      "population": 146965,
+      "lat": 19.2447,
+      "lng": -103.7127,
+      "radiusKm": 9,
+      "currency": "MXN",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 40,
+      "baseDistanceM": 1500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 106.38,
+          "fare": 0.5
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "콜리마·비야데알바레스 택시는 구역(cuadrante) 요금입니다: 기본 40페소에 구역을 하나 넘을 때마다 7페소가 붙습니다(2026년 9월 22일 주 요금위원회 승인). 가장 먼 곳도 103페소를 넘지 않습니다. 구역 지도가 공개되지 않아 앱은 구역 하나를 약 1.5km로 보고 km당 4.7페소로 어림합니다. 타기 전에 값을 확인하세요.",
+      "source": "https://enredcolima.com.mx/comision-mixta-de-tarifas-aprueba-por-unanimidad-actualizacion-tarifa-de-taxi/",
+      "effective": "2026-09-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Colima"
+        ],
+        "cities": [
+          "Colima",
+          "Villa de Álvarez",
+          "Ciudad de Villa de Álvarez"
+        ]
+      }
+    },
+    {
+      "id": "MX-MANZANILLO",
+      "country": "MX",
+      "region": "만사니요",
+      "regionEn": "MANZANILLO",
+      "population": 159853,
+      "lat": 19.1169,
+      "lng": -104.3421,
+      "radiusKm": 15,
+      "currency": "MXN",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 40,
+      "baseDistanceM": 1500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 83.33,
+          "fare": 0.5
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "만사니요 택시는 구역(cuadrante) 요금입니다: 기본 40페소에 구역을 하나 넘을 때마다 9페소가 붙습니다(2026년 9월 22일 주 요금위원회 승인). 구역 지도가 공개되지 않아 앱은 구역 하나를 약 1.5km로 보고 km당 6페소로 어림합니다. 타기 전에 값을 확인하세요.",
+      "source": "https://enredcolima.com.mx/comision-mixta-de-tarifas-aprueba-por-unanimidad-actualizacion-tarifa-de-taxi/",
+      "effective": "2026-09-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Colima"
+        ],
+        "cities": [
+          "Manzanillo"
+        ]
+      }
+    },
+    {
+      "id": "MX-TECOMAN",
+      "country": "MX",
+      "region": "테코만",
+      "regionEn": "TECOMAN",
+      "population": 85689,
+      "lat": 18.9161,
+      "lng": -103.8771,
+      "radiusKm": 8,
+      "currency": "MXN",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 40,
+      "baseDistanceM": 1500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 151.52,
+          "fare": 0.5
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "테코만 택시는 구역(cuadrante) 요금입니다: 기본 40페소에 구역을 하나 넘을 때마다 5페소가 붙습니다(2026년 9월 22일 주 요금위원회 승인). 구역 지도가 공개되지 않아 앱은 구역 하나를 약 1.5km로 보고 km당 3.3페소로 어림합니다. 타기 전에 값을 확인하세요.",
+      "source": "https://enredcolima.com.mx/comision-mixta-de-tarifas-aprueba-por-unanimidad-actualizacion-tarifa-de-taxi/",
+      "effective": "2026-09-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Colima"
+        ],
+        "cities": [
+          "Tecomán",
+          "Tecoman"
+        ]
+      }
+    },
+    {
+      "id": "MX-CHIHUAHUA",
+      "country": "MX",
+      "region": "치와와",
+      "regionEn": "CHIHUAHUA",
+      "population": 925762,
+      "lat": 28.6353,
+      "lng": -106.0889,
+      "radiusKm": 20,
+      "currency": "MXN",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 50,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 35.71,
+          "fare": 0.5
+        }
+      ],
+      "timeUnitSec": 10,
+      "timeFare": 0.5,
+      "slowSpeedKmh": 12.86,
+      "surcharges": [],
+      "note": "치와와시 택시의 공식 요금표를 찾지 못해 이용자 제보 평균을 참고값으로 씁니다: 기본 50페소 + km당 14페소, 대기 1시간 180페소. 실제와 다를 수 있으니 타기 전에 값을 확인하세요.",
+      "source": "https://www.numbeo.com/taxi-fare/in/Chihuahua",
+      "effective": "2026-12-18",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Chihuahua"
+        ],
+        "cities": [
+          "Chihuahua"
+        ]
+      }
+    },
+    {
       "id": "BR-SAOPAULO",
       "country": "BR",
       "region": "상파울루",
@@ -100364,6 +101067,678 @@
       "radiusKm": 30
     },
     {
+      "id": "KZ-ASTANA",
+      "country": "KZ",
+      "region": "아스타나",
+      "regionEn": "ASTANA",
+      "population": 1544142,
+      "lat": 51.1801,
+      "lng": 71.446,
+      "radiusKm": 25,
+      "currency": "KZT",
+      "symbol": "₸",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 400,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 8.93,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 2.31,
+      "timeFare": 1,
+      "slowSpeedKmh": 13.92,
+      "minFare": 400,
+      "surcharges": [],
+      "note": "카자흐스탄은 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 아스타나 '이코노미' 최대 요금을 참고값으로 씁니다: 처음 1km 400텡게, 이후 km당 60텡게 + 분당 26텡게. 거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다. 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://taxi.yandex.kz/ru_kz/astana/tariff/",
+      "effective": "2026-12-18",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Astana",
+          "Nur-Sultan",
+          "Нур-Султан",
+          "Астана"
+        ]
+      }
+    },
+    {
+      "id": "KZ-SHYMKENT",
+      "country": "KZ",
+      "region": "심켄트",
+      "regionEn": "SHYMKENT",
+      "population": 1200000,
+      "lat": 42.3099,
+      "lng": 69.6004,
+      "radiusKm": 22,
+      "currency": "KZT",
+      "symbol": "₸",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 310,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 8.93,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 2.31,
+      "timeFare": 1,
+      "slowSpeedKmh": 13.92,
+      "minFare": 310,
+      "surcharges": [],
+      "note": "카자흐스탄은 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 심켄트 '이코노미' 최대 요금을 참고값으로 씁니다: 처음 1km 310텡게, 이후 km당 60텡게 + 분당 26텡게(분당 요금은 이 도시 값을 확인하지 못해 아스타나 값을 썼습니다). 거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다. 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://www.nur.kz/society/2312583-skolko-stoit-poezdka-na-taksi-v-gorodah-kazahstana/",
+      "effective": "2025-11",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Shymkent",
+          "Шымкент",
+          "Чимкент"
+        ]
+      }
+    },
+    {
+      "id": "KZ-AKTOBE",
+      "country": "KZ",
+      "region": "악토베",
+      "regionEn": "AKTOBE",
+      "population": 500757,
+      "lat": 50.2797,
+      "lng": 57.2072,
+      "radiusKm": 15,
+      "currency": "KZT",
+      "symbol": "₸",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 270,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 8.93,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 2.31,
+      "timeFare": 1,
+      "slowSpeedKmh": 13.92,
+      "minFare": 270,
+      "surcharges": [],
+      "note": "카자흐스탄은 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 악토베 '이코노미' 최대 요금을 참고값으로 씁니다: 처음 1km 270텡게, 이후 km당 60텡게 + 분당 26텡게(분당 요금은 이 도시 값을 확인하지 못해 아스타나 값을 썼습니다). 거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다. 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://www.nur.kz/society/2312583-skolko-stoit-poezdka-na-taksi-v-gorodah-kazahstana/",
+      "effective": "2025-11",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Aktobe",
+          "Aqtobe",
+          "Актобе",
+          "Ақтөбе"
+        ]
+      }
+    },
+    {
+      "id": "KZ-KARAGANDA",
+      "country": "KZ",
+      "region": "카라간다",
+      "regionEn": "KARAGANDY",
+      "population": 497777,
+      "lat": 49.8019,
+      "lng": 73.1021,
+      "radiusKm": 15,
+      "currency": "KZT",
+      "symbol": "₸",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 320,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 8.2,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 2.31,
+      "timeFare": 1,
+      "slowSpeedKmh": 12.78,
+      "minFare": 320,
+      "surcharges": [],
+      "note": "카자흐스탄은 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 카라간다 '이코노미' 최대 요금을 참고값으로 씁니다: 처음 1km 320텡게, 이후 km당 70텡게 + 분당 26텡게(분당 요금은 이 도시 값을 확인하지 못해 아스타나 값을 썼습니다). 거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다. 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://www.nur.kz/society/2312583-skolko-stoit-poezdka-na-taksi-v-gorodah-kazahstana/",
+      "effective": "2025-11",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Karagandy",
+          "Karaganda",
+          "Qaraghandy",
+          "Караганда",
+          "Қарағанды"
+        ]
+      }
+    },
+    {
+      "id": "KZ-PAVLODAR",
+      "country": "KZ",
+      "region": "파블로다르",
+      "regionEn": "PAVLODAR",
+      "population": 329002,
+      "lat": 52.276,
+      "lng": 76.9688,
+      "radiusKm": 15,
+      "currency": "KZT",
+      "symbol": "₸",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 290,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 8.62,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 2.31,
+      "timeFare": 1,
+      "slowSpeedKmh": 13.43,
+      "minFare": 290,
+      "surcharges": [],
+      "note": "카자흐스탄은 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 파블로다르 '이코노미' 최대 요금을 참고값으로 씁니다: 처음 1km 290텡게, 이후 km당 64텡게 + 분당 26텡게(분당 요금은 이 도시 값을 확인하지 못해 아스타나 값을 썼습니다). 거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다. 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://www.nur.kz/society/2312583-skolko-stoit-poezdka-na-taksi-v-gorodah-kazahstana/",
+      "effective": "2025-11",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Pavlodar",
+          "Павлодар"
+        ]
+      }
+    },
+    {
+      "id": "KZ-OSKEMEN",
+      "country": "KZ",
+      "region": "외스케멘(우스티카메노고르스크)",
+      "regionEn": "UST-KAMENOGORSK",
+      "population": 319067,
+      "lat": 49.9714,
+      "lng": 82.6059,
+      "radiusKm": 15,
+      "currency": "KZT",
+      "symbol": "₸",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 370,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 8,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 2.31,
+      "timeFare": 1,
+      "slowSpeedKmh": 12.47,
+      "minFare": 370,
+      "surcharges": [],
+      "note": "카자흐스탄은 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 외스케멘(우스티카메노고르스크) '이코노미' 최대 요금을 참고값으로 씁니다: 처음 1km 370텡게, 이후 km당 73텡게 + 분당 26텡게(분당 요금은 이 도시 값을 확인하지 못해 아스타나 값을 썼습니다). 거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다. 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://www.nur.kz/society/2312583-skolko-stoit-poezdka-na-taksi-v-gorodah-kazahstana/",
+      "effective": "2025-11",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Ust-Kamenogorsk",
+          "Oskemen",
+          "Öskemen",
+          "Усть-Каменогорск",
+          "Өскемен"
+        ]
+      }
+    },
+    {
+      "id": "KZ-PETROPAVL",
+      "country": "KZ",
+      "region": "페트로파블",
+      "regionEn": "PETROPAVL",
+      "population": 200920,
+      "lat": 54.8734,
+      "lng": 69.1506,
+      "radiusKm": 10,
+      "currency": "KZT",
+      "symbol": "₸",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 280,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 8.2,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 2.31,
+      "timeFare": 1,
+      "slowSpeedKmh": 12.78,
+      "minFare": 280,
+      "surcharges": [],
+      "note": "카자흐스탄은 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 페트로파블 '이코노미' 최대 요금을 참고값으로 씁니다: 처음 1km 280텡게, 이후 km당 70텡게 + 분당 26텡게(분당 요금은 이 도시 값을 확인하지 못해 아스타나 값을 썼습니다). 거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다. 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://www.nur.kz/society/2312583-skolko-stoit-poezdka-na-taksi-v-gorodah-kazahstana/",
+      "effective": "2025-11",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Petropavl",
+          "Petropavlovsk",
+          "Петропавловск",
+          "Петропавл"
+        ]
+      }
+    },
+    {
+      "id": "KZ-TALDYKORGAN",
+      "country": "KZ",
+      "region": "탈디코르간",
+      "regionEn": "TALDYKORGAN",
+      "population": 116558,
+      "lat": 45.0156,
+      "lng": 78.3739,
+      "radiusKm": 10,
+      "currency": "KZT",
+      "symbol": "₸",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 285,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 8.62,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 2.31,
+      "timeFare": 1,
+      "slowSpeedKmh": 13.43,
+      "minFare": 285,
+      "surcharges": [],
+      "note": "카자흐스탄은 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 탈디코르간 '이코노미' 최대 요금을 참고값으로 씁니다: 처음 1km 285텡게, 이후 km당 64텡게 + 분당 26텡게(분당 요금은 이 도시 값을 확인하지 못해 아스타나 값을 썼습니다). 거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다. 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://www.nur.kz/society/2312583-skolko-stoit-poezdka-na-taksi-v-gorodah-kazahstana/",
+      "effective": "2025-11",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Taldykorgan",
+          "Taldyqorghan",
+          "Талдыкорган",
+          "Талдықорған"
+        ]
+      }
+    },
+    {
+      "id": "KZ-ORAL",
+      "country": "KZ",
+      "region": "오랄(우랄스크)",
+      "regionEn": "ORAL",
+      "population": 330000,
+      "lat": 51.246,
+      "lng": 51.4256,
+      "radiusKm": 15,
+      "currency": "KZT",
+      "symbol": "₸",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 300,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 8.62,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 2.31,
+      "timeFare": 1,
+      "slowSpeedKmh": 13.43,
+      "minFare": 300,
+      "surcharges": [],
+      "note": "카자흐스탄은 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 오랄(우랄스크) '이코노미' 최대 요금을 참고값으로 씁니다: 처음 1km 300텡게, 이후 km당 64텡게 + 분당 26텡게(분당 요금은 이 도시 값을 확인하지 못해 아스타나 값을 썼습니다). 거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다. 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://www.nur.kz/society/2312583-skolko-stoit-poezdka-na-taksi-v-gorodah-kazahstana/",
+      "effective": "2025-11",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Oral",
+          "Uralsk",
+          "Уральск",
+          "Орал"
+        ]
+      }
+    },
+    {
+      "id": "KZ-SEMEY",
+      "country": "KZ",
+      "region": "세메이",
+      "regionEn": "SEMEY",
+      "population": 292780,
+      "lat": 50.4206,
+      "lng": 80.2502,
+      "radiusKm": 15,
+      "currency": "KZT",
+      "symbol": "₸",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 300,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 8.55,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 2.31,
+      "timeFare": 1,
+      "slowSpeedKmh": 13.32,
+      "minFare": 300,
+      "surcharges": [],
+      "note": "카자흐스탄은 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 세메이 '이코노미' 최대 요금을 참고값으로 씁니다: 처음 1km 300텡게, 이후 km당 65텡게 + 분당 26텡게(분당 요금은 이 도시 값을 확인하지 못해 아스타나 값을 썼습니다). 거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다. 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://www.nur.kz/society/2312583-skolko-stoit-poezdka-na-taksi-v-gorodah-kazahstana/",
+      "effective": "2025-11",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Semey",
+          "Semipalatinsk",
+          "Семей"
+        ]
+      }
+    },
+    {
+      "id": "KZ-ATYRAU",
+      "country": "KZ",
+      "region": "아티라우",
+      "regionEn": "ATYRAU",
+      "population": 290700,
+      "lat": 47.1048,
+      "lng": 51.8843,
+      "radiusKm": 15,
+      "currency": "KZT",
+      "symbol": "₸",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 320,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 9.17,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 2.31,
+      "timeFare": 1,
+      "slowSpeedKmh": 14.29,
+      "minFare": 320,
+      "surcharges": [],
+      "note": "카자흐스탄은 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 아티라우 '이코노미' 최대 요금을 참고값으로 씁니다: 처음 1km 320텡게, 이후 km당 57텡게 + 분당 26텡게(분당 요금은 이 도시 값을 확인하지 못해 아스타나 값을 썼습니다). 거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다. 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://www.nur.kz/society/2312583-skolko-stoit-poezdka-na-taksi-v-gorodah-kazahstana/",
+      "effective": "2025-11",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Atyrau",
+          "Атырау"
+        ]
+      }
+    },
+    {
+      "id": "KZ-ZHEZKAZGAN",
+      "country": "KZ",
+      "region": "제즈카즈간",
+      "regionEn": "ZHEZQAZGHAN",
+      "population": 104357,
+      "lat": 47.7941,
+      "lng": 67.7063,
+      "radiusKm": 8,
+      "currency": "KZT",
+      "symbol": "₸",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 370,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 9.8,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 2.31,
+      "timeFare": 1,
+      "slowSpeedKmh": 15.27,
+      "minFare": 370,
+      "surcharges": [],
+      "note": "카자흐스탄은 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 제즈카즈간 '이코노미' 최대 요금을 참고값으로 씁니다: 처음 1km 370텡게, 이후 km당 50텡게 + 분당 26텡게(분당 요금은 이 도시 값을 확인하지 못해 아스타나 값을 썼습니다). 거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다. 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://www.nur.kz/society/2312583-skolko-stoit-poezdka-na-taksi-v-gorodah-kazahstana/",
+      "effective": "2025-11",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Zhezqazghan",
+          "Zhezkazgan",
+          "Жезказган",
+          "Жезқазған"
+        ]
+      }
+    },
+    {
+      "id": "KZ-KOKSHETAU",
+      "country": "KZ",
+      "region": "콕셰타우",
+      "regionEn": "KOKSHETAU",
+      "population": 150649,
+      "lat": 53.2841,
+      "lng": 69.3936,
+      "radiusKm": 10,
+      "currency": "KZT",
+      "symbol": "₸",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 350,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 9.09,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 2.31,
+      "timeFare": 1,
+      "slowSpeedKmh": 14.17,
+      "minFare": 350,
+      "surcharges": [],
+      "note": "카자흐스탄은 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 콕셰타우 '이코노미' 최대 요금을 참고값으로 씁니다: 처음 1km 350텡게, 이후 km당 58텡게 + 분당 26텡게(분당 요금은 이 도시 값을 확인하지 못해 아스타나 값을 썼습니다). 거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다. 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://www.nur.kz/society/2312583-skolko-stoit-poezdka-na-taksi-v-gorodah-kazahstana/",
+      "effective": "2025-11",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Kokshetau",
+          "Кокшетау",
+          "Көкшетау"
+        ]
+      }
+    },
+    {
+      "id": "KZ-TARAZ",
+      "country": "KZ",
+      "region": "타라즈",
+      "regionEn": "TARAZ",
+      "population": 358153,
+      "lat": 42.898,
+      "lng": 71.3733,
+      "radiusKm": 15,
+      "currency": "KZT",
+      "symbol": "₸",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 220,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 8.93,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 2.31,
+      "timeFare": 1,
+      "slowSpeedKmh": 13.92,
+      "minFare": 220,
+      "surcharges": [],
+      "note": "카자흐스탄은 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 타라즈 '이코노미' 최대 요금을 참고값으로 씁니다: 처음 1km 220텡게, 이후 km당 60텡게 + 분당 26텡게(분당 요금은 이 도시 값을 확인하지 못해 아스타나 값을 썼습니다). 거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다. 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://www.nur.kz/society/2312583-skolko-stoit-poezdka-na-taksi-v-gorodah-kazahstana/",
+      "effective": "2025-11",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Taraz",
+          "Тараз"
+        ]
+      }
+    },
+    {
+      "id": "KZ-EKIBASTUZ",
+      "country": "KZ",
+      "region": "에키바스투즈",
+      "regionEn": "EKIBASTUZ",
+      "population": 121470,
+      "lat": 51.7237,
+      "lng": 75.3229,
+      "radiusKm": 10,
+      "currency": "KZT",
+      "symbol": "₸",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 240,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 8.55,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 2.31,
+      "timeFare": 1,
+      "slowSpeedKmh": 13.32,
+      "minFare": 240,
+      "surcharges": [],
+      "note": "카자흐스탄은 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 에키바스투즈 '이코노미' 최대 요금을 참고값으로 씁니다: 처음 1km 240텡게, 이후 km당 65텡게 + 분당 26텡게(분당 요금은 이 도시 값을 확인하지 못해 아스타나 값을 썼습니다). 거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다. 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://www.nur.kz/society/2312583-skolko-stoit-poezdka-na-taksi-v-gorodah-kazahstana/",
+      "effective": "2025-11",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Ekibastuz",
+          "Экибастуз",
+          "Екібастұз"
+        ]
+      }
+    },
+    {
+      "id": "KZ-KYZYLORDA",
+      "country": "KZ",
+      "region": "키질로르다",
+      "regionEn": "KYZYLORDA",
+      "population": 354800,
+      "lat": 44.8528,
+      "lng": 65.5092,
+      "radiusKm": 15,
+      "currency": "KZT",
+      "symbol": "₸",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 240,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 8.93,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 2.31,
+      "timeFare": 1,
+      "slowSpeedKmh": 13.92,
+      "minFare": 240,
+      "surcharges": [],
+      "note": "카자흐스탄은 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 키질로르다 '이코노미' 최대 요금을 참고값으로 씁니다: 처음 1km 240텡게, 이후 km당 60텡게 + 분당 26텡게(분당 요금은 이 도시 값을 확인하지 못해 아스타나 값을 썼습니다). 거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다. 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://www.nur.kz/society/2312583-skolko-stoit-poezdka-na-taksi-v-gorodah-kazahstana/",
+      "effective": "2025-11",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Kyzylorda",
+          "Qyzylorda",
+          "Кызылорда",
+          "Қызылорда"
+        ]
+      }
+    },
+    {
+      "id": "KZ-TURKISTAN",
+      "country": "KZ",
+      "region": "투르키스탄",
+      "regionEn": "TURKISTAN",
+      "population": 227098,
+      "lat": 43.2946,
+      "lng": 68.2569,
+      "radiusKm": 12,
+      "currency": "KZT",
+      "symbol": "₸",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 240,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 9.35,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 2.31,
+      "timeFare": 1,
+      "slowSpeedKmh": 14.57,
+      "minFare": 240,
+      "surcharges": [],
+      "note": "카자흐스탄은 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 투르키스탄 '이코노미' 최대 요금을 참고값으로 씁니다: 처음 1km 240텡게, 이후 km당 55텡게 + 분당 26텡게(분당 요금은 이 도시 값을 확인하지 못해 아스타나 값을 썼습니다). 거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다. 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://www.nur.kz/society/2312583-skolko-stoit-poezdka-na-taksi-v-gorodah-kazahstana/",
+      "effective": "2025-11",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Turkistan",
+          "Turkestan",
+          "Түркістан",
+          "Туркестан"
+        ]
+      }
+    },
+    {
       "id": "UZ-TASHKENT",
       "country": "UZ",
       "currency": "UZS",
@@ -102637,6 +104012,44 @@
       "radiusKm": 20
     },
     {
+      "id": "GE-BATUMI",
+      "country": "GE",
+      "region": "바투미",
+      "regionEn": "BATUMI",
+      "population": 235668,
+      "lat": 41.6408,
+      "lng": 41.6306,
+      "radiusKm": 12,
+      "currency": "GEL",
+      "symbol": "₾",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 58.82,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 11.61,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 18.24,
+      "surcharges": [],
+      "note": "조지아는 법으로 정한 택시 요금이 없습니다. 바투미는 이용자 제보 평균을 참고값으로 씁니다: 기본 2라리 + km당 1.70라리, 대기 1시간 31라리. Bolt 같은 앱은 이보다 쌀 수 있고, 길에서 잡는 택시는 미터기가 없으니 타기 전에 값을 정하세요.",
+      "source": "https://www.numbeo.com/taxi-fare/in/Batumi",
+      "effective": "2026-12-18",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Batumi",
+          "ბათუმი",
+          "Батуми"
+        ]
+      }
+    },
+    {
       "id": "AM-YEREVAN",
       "country": "AM",
       "currency": "AMD",
@@ -104473,6 +105886,48 @@
       "radiusKm": 25
     },
     {
+      "id": "BO-COCHABAMBA",
+      "country": "BO",
+      "region": "코차밤바",
+      "regionEn": "COCHABAMBA",
+      "population": 841276,
+      "lat": -17.3819,
+      "lng": -66.1599,
+      "radiusKm": 14,
+      "currency": "BOB",
+      "symbol": "Bs",
+      "symbolAfter": false,
+      "decimals": 2,
+      "baseFare": 20,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 37.04,
+          "fare": 0.5
+        }
+      ],
+      "timeUnitSec": 45,
+      "timeFare": 0.5,
+      "slowSpeedKmh": 2.96,
+      "surcharges": [],
+      "note": "코차밤바에는 거리로 정한 공식 택시 요금을 찾지 못해 이용자 제보 평균을 참고값으로 씁니다: 기본 20볼리비아노 + km당 13.5볼리비아노, 대기 1시간 40볼리비아노. 미터기가 거의 없으니 타기 전에 값을 정하세요.",
+      "source": "https://www.numbeo.com/taxi-fare/in/Cochabamba",
+      "effective": "2026-12-18",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Cochabamba",
+          "Departamento de Cochabamba"
+        ],
+        "cities": [
+          "Cochabamba",
+          "Sacaba",
+          "Quillacollo"
+        ]
+      }
+    },
+    {
       "id": "PY-ASUNCION",
       "country": "PY",
       "currency": "PYG",
@@ -105504,6 +106959,154 @@
       "radiusKm": 40
     },
     {
+      "id": "PK-LAHORE",
+      "country": "PK",
+      "region": "라호르",
+      "regionEn": "LAHORE",
+      "population": 13004135,
+      "lat": 31.558,
+      "lng": 74.3507,
+      "radiusKm": 25,
+      "currency": "PKR",
+      "symbol": "Rs",
+      "symbolAfter": false,
+      "decimals": 0,
+      "baseFare": 250,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 50,
+          "fare": 10
+        }
+      ],
+      "timeUnitSec": 72,
+      "timeFare": 10,
+      "slowSpeedKmh": 2.5,
+      "surcharges": [],
+      "note": "라호르에는 지금 쓰이는 공식 택시 요금표가 없고, 타기 전에 값을 정하거나 앱(Yango·inDrive 등) 요금을 씁니다. 이용자 제보 평균을 참고값으로 씁니다: 기본 250루피 + km당 200루피, 대기 1시간 500루피. 실제와 다를 수 있습니다.",
+      "source": "https://www.numbeo.com/taxi-fare/in/Lahore",
+      "effective": "2026-12-18",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Lahore",
+          "لاہور"
+        ]
+      }
+    },
+    {
+      "id": "PK-ISLAMABAD",
+      "country": "PK",
+      "region": "이슬라마바드",
+      "regionEn": "ISLAMABAD",
+      "population": 601600,
+      "lat": 33.7215,
+      "lng": 73.0433,
+      "radiusKm": 16,
+      "currency": "PKR",
+      "symbol": "Rs",
+      "symbolAfter": false,
+      "decimals": 0,
+      "baseFare": 350,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 45.45,
+          "fare": 10
+        }
+      ],
+      "timeUnitSec": 80,
+      "timeFare": 10,
+      "slowSpeedKmh": 2.05,
+      "surcharges": [],
+      "note": "이슬라마바드에는 지금 쓰이는 공식 택시 요금표가 없고, 타기 전에 값을 정하거나 앱(Yango·inDrive 등) 요금을 씁니다. 이용자 제보 평균을 참고값으로 씁니다: 기본 350루피 + km당 220루피, 대기 1시간 450루피. 실제와 다를 수 있습니다.",
+      "source": "https://www.numbeo.com/taxi-fare/in/Islamabad",
+      "effective": "2026-12-18",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Islamabad",
+          "اسلام آباد"
+        ]
+      }
+    },
+    {
+      "id": "PK-RAWALPINDI",
+      "country": "PK",
+      "region": "라왈핀디",
+      "regionEn": "RAWALPINDI",
+      "population": 3357612,
+      "lat": 33.5973,
+      "lng": 73.0479,
+      "radiusKm": 9,
+      "currency": "PKR",
+      "symbol": "Rs",
+      "symbolAfter": false,
+      "decimals": 0,
+      "baseFare": 250,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 101.52,
+          "fare": 10
+        }
+      ],
+      "timeUnitSec": 42.35,
+      "timeFare": 10,
+      "slowSpeedKmh": 8.63,
+      "surcharges": [],
+      "note": "라왈핀디에는 지금 쓰이는 공식 택시 요금표가 없고, 타기 전에 값을 정하거나 앱(Yango·inDrive 등) 요금을 씁니다. 이용자 제보 평균을 참고값으로 씁니다: 기본 250루피 + km당 98.5루피, 대기 1시간 850루피. 실제와 다를 수 있습니다.",
+      "source": "https://www.numbeo.com/taxi-fare/in/Rawalpindi",
+      "effective": "2026-12-18",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Rawalpindi",
+          "راولپنڈی"
+        ]
+      }
+    },
+    {
+      "id": "PK-PESHAWAR",
+      "country": "PK",
+      "region": "페샤와르",
+      "regionEn": "PESHAWAR",
+      "population": 4758762,
+      "lat": 34.008,
+      "lng": 71.5785,
+      "radiusKm": 15,
+      "currency": "PKR",
+      "symbol": "Rs",
+      "symbolAfter": false,
+      "decimals": 0,
+      "baseFare": 300,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 50,
+          "fare": 10
+        }
+      ],
+      "timeUnitSec": 90,
+      "timeFare": 10,
+      "slowSpeedKmh": 2,
+      "surcharges": [],
+      "note": "페샤와르에는 지금 쓰이는 공식 택시 요금표가 없고, 타기 전에 값을 정하거나 앱(Yango·inDrive 등) 요금을 씁니다. 이용자 제보 평균을 참고값으로 씁니다: 기본 300루피 + km당 200루피, 대기 1시간 400루피. 실제와 다를 수 있습니다.",
+      "source": "https://www.numbeo.com/taxi-fare/in/Peshawar",
+      "effective": "2026-12-18",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Peshawar",
+          "پشاور"
+        ]
+      }
+    },
+    {
       "id": "AF-KABUL",
       "country": "AF",
       "currency": "AFN",
@@ -105681,6 +107284,58 @@
           "Isfahan",
           "Esfahan",
           "اصفهان"
+        ]
+      }
+    },
+    {
+      "id": "IR-SHIRAZ",
+      "country": "IR",
+      "region": "시라즈",
+      "regionEn": "SHIRAZ",
+      "population": 1249942,
+      "lat": 29.6103,
+      "lng": 52.5311,
+      "radiusKm": 20,
+      "currency": "IRR",
+      "symbol": "ریال",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 450000,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 52.63,
+          "fare": 5000
+        }
+      ],
+      "timeUnitSec": 10,
+      "timeFare": 5000,
+      "slowSpeedKmh": 18.95,
+      "surcharges": [
+        {
+          "name": "SHAB",
+          "startHour": 22.5,
+          "endHour": 6,
+          "percent": 20
+        }
+      ],
+      "note": "시라즈 시의회가 승인한 이란력 1405년(2026년 3월~2027년 3월) 콜택시·터미널 택시 요금입니다: 기본 450,000리알, km당 95,000리알, 대기 1분당 30,000리알, 밤(22시 30분~6시) 20% 할증. 공항·기차역 택시는 기본 750,000리알입니다. 기사에는 km·대기 요금 단위가 토만으로 잘못 적혀 있어, 지난 두 해 요금과 비교해 리알로 바로잡았습니다. 합승 택시는 한 번에 150,000리알입니다.",
+      "source": "https://www.mehrnews.com/news/6825950/",
+      "effective": "2026-03-21",
+      "verified": "2026-12-18",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Fars",
+          "Fars Province",
+          "استان فارس",
+          "فارس"
+        ],
+        "cities": [
+          "Shiraz",
+          "Shīrāz",
+          "شیراز"
         ]
       }
     },
