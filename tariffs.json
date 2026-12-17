@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": 39,
-  "updated": "2026-12-17",
+  "version": 40,
+  "updated": "2026-12-18",
   "countries": [
     {
       "code": "KR",
@@ -83948,6 +83948,297 @@
       }
     },
     {
+      "id": "DK-AARHUS",
+      "country": "DK",
+      "region": "오르후스",
+      "regionEn": "AARHUS",
+      "population": 285273,
+      "lat": 56.1567,
+      "lng": 10.2108,
+      "radiusKm": 18,
+      "currency": "DKK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 45,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 49.31,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 8.7,
+      "timeFare": 1,
+      "slowSpeedKmh": 20.4,
+      "surcharges": [
+        {
+          "name": "AFTEN/NAT",
+          "startHour": 18,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "percent": 12.72,
+          "baseFare": 49
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 18,
+          "endHour": 24,
+          "days": [
+            5
+          ],
+          "percent": 12.72,
+          "baseFare": 49
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "percent": 12.72,
+          "baseFare": 49
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 12.72,
+          "baseFare": 49
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1
+          ],
+          "percent": 12.72,
+          "baseFare": 49
+        }
+      ],
+      "note": "오르후스 택시 회사 AarhusTaxa가 공개한 요금입니다: 주간(월~금 06~18시) 기본 45kr + 12kr/km + 분당 6.9kr, 저녁·밤·주말 기본 49kr + 13.5kr/km + 분당 7.8kr. 거리와 시간이 함께 붙는 요금이라 평균 속도를 가정한 근사값이고, 덴마크는 회사마다 요금이 다릅니다(정부는 상한만 정함). 공휴일·성탄절 요금은 반영하지 않았습니다.",
+      "source": "https://aarhustaxa.dk/praktisk-info/priser",
+      "verified": "2026-12-18",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Central Jutland",
+          "Central Denmark Region",
+          "Midtjylland",
+          "Region Midtjylland"
+        ],
+        "cities": [
+          "Aarhus",
+          "Århus",
+          "Arhus"
+        ]
+      }
+    },
+    {
+      "id": "DK-ODENSE",
+      "country": "DK",
+      "region": "오덴세",
+      "regionEn": "ODENSE",
+      "population": 180863,
+      "lat": 55.3959,
+      "lng": 10.3883,
+      "radiusKm": 15,
+      "currency": "DKK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 44,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 46.3,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 8.37,
+      "timeFare": 1,
+      "slowSpeedKmh": 19.91,
+      "surcharges": [
+        {
+          "name": "AFTEN/NAT",
+          "startHour": 18,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "percent": 12.04,
+          "baseFare": 53
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 18,
+          "endHour": 24,
+          "days": [
+            5
+          ],
+          "percent": 12.04,
+          "baseFare": 53
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "percent": 12.04,
+          "baseFare": 53
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 12.04,
+          "baseFare": 53
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1
+          ],
+          "percent": 12.04,
+          "baseFare": 53
+        }
+      ],
+      "note": "오덴세 택시 회사 Taxa Syd가 공개한 요금입니다: 주간(월~금 06~18시) 기본 44kr + 13kr/km + 분당 7.17kr, 저녁·밤·주말 기본 53kr + 15.28kr/km + 분당 7.43kr. 거리와 시간이 함께 붙는 요금이라 평균 속도를 가정한 근사값이고, 덴마크는 회사마다 요금이 다릅니다(정부는 상한만 정함). 공휴일·성탄절 요금은 반영하지 않았습니다.",
+      "source": "https://taxasyd.dk/taxa-odense/",
+      "verified": "2026-12-18",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "South Denmark",
+          "Region of Southern Denmark",
+          "Syddanmark",
+          "Region Syddanmark"
+        ],
+        "cities": [
+          "Odense",
+          "Odense Kommune"
+        ]
+      }
+    },
+    {
+      "id": "DK-AALBORG",
+      "country": "DK",
+      "region": "올보르",
+      "regionEn": "AALBORG",
+      "population": 142937,
+      "lat": 57.048,
+      "lng": 9.9187,
+      "radiusKm": 15,
+      "currency": "DKK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 49,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 44.44,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 8,
+      "timeFare": 1,
+      "slowSpeedKmh": 20,
+      "surcharges": [
+        {
+          "name": "AFTEN/NAT",
+          "startHour": 18,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "percent": 15.56,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 18,
+          "endHour": 24,
+          "days": [
+            5
+          ],
+          "percent": 15.56,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "percent": 15.56,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 15.56,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1
+          ],
+          "percent": 15.56,
+          "baseFare": 59
+        }
+      ],
+      "note": "올보르 택시 회사 CT Biler Taxa가 공개한 요금입니다: 주간(월~금 06~18시) 기본 49kr + 13.5kr/km + 분당 7.5kr, 저녁·밤·주말 기본 59kr + 17kr/km + 분당 7.5kr. 거리와 시간이 함께 붙는 요금이라 평균 속도를 가정한 근사값이고, 덴마크는 회사마다 요금이 다릅니다(정부는 상한만 정함). 공휴일·성탄절 요금은 반영하지 않았습니다.",
+      "source": "https://ctbilertaxa.dk/priser/",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "North Denmark",
+          "North Denmark Region",
+          "Nordjylland",
+          "Region Nordjylland"
+        ],
+        "cities": [
+          "Aalborg",
+          "Ålborg"
+        ]
+      }
+    },
+    {
       "id": "FI-HELSINKI",
       "country": "FI",
       "region": "헬싱키",
@@ -99567,12 +99858,12 @@
         {
           "uptoM": null,
           "unitM": 100,
-          "fare": 0.1
+          "fare": 0.14
         }
       ],
-      "timeUnitSec": 60,
-      "timeFare": 0.18,
-      "slowSpeedKmh": 6,
+      "timeUnitSec": 46.67,
+      "timeFare": 0.14,
+      "slowSpeedKmh": 7.71,
       "surcharges": [
         {
           "name": "NIGHT",
@@ -99581,13 +99872,105 @@
           "baseFare": 3
         }
       ],
-      "note": "피지 경쟁소비자위원회(FCCC)가 정한 비티레부섬 일반 택시 미터 요금: 기본요금 낮 2달러·밤(21시~6시) 3달러, 100m마다 10센트(km당 1달러), 대기 1분당 18센트. 2026년 7~9월 임시 인상(100m당 14센트)이 끝나고 10월 1일부터 원래 요금으로 돌아갔습니다. 바깥 섬은 기본요금이 2.30/3.30달러이고, 공항 택시(나디 공항 기본 5달러)는 반영하지 못했습니다.",
-      "source": "https://fijisun.com.fj/living/transport/taxi-association-disappointed-over-return-to-normal-fare-from-september-30",
-      "effective": "2026-10-01",
-      "verified": "2026-11-23",
-      "confidence": "medium",
+      "note": "피지 경쟁소비자위원회(FCCC)가 정한 비티레부섬 일반 택시 미터 요금입니다: 기본요금 낮 2.00달러·밤(21시~6시) 3.00달러, 100m마다 14센트(km당 1.40달러), 대기 1분당 18센트. 100m당 14센트는 2026년 7월부터의 임시 인상분으로 2027년 3월 31일까지 연장됐습니다. 공항 택시(나디 공항은 기본 5달러, 100m당 21센트)는 반영하지 못했습니다.",
+      "source": "https://fijisun.com.fj/living/transport/temporary-taxi-fare-adjustment-to-remain-until-march-2027",
+      "effective": "2026-07-01",
+      "verified": "2026-12-18",
+      "confidence": "high",
       "match": {
         "country": true
+      }
+    },
+    {
+      "id": "FJ-LABASA",
+      "country": "FJ",
+      "region": "바누아레부(람바사)",
+      "regionEn": "LABASA",
+      "population": 28000,
+      "lat": -16.4332,
+      "lng": 179.3645,
+      "radiusKm": 130,
+      "currency": "FJD",
+      "symbol": "FJ$",
+      "symbolAfter": false,
+      "decimals": 2,
+      "baseFare": 2.3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.14
+        }
+      ],
+      "timeUnitSec": 46.67,
+      "timeFare": 0.14,
+      "slowSpeedKmh": 7.71,
+      "surcharges": [
+        {
+          "name": "NIGHT",
+          "startHour": 21,
+          "endHour": 6,
+          "baseFare": 3.3
+        }
+      ],
+      "note": "피지 경쟁소비자위원회(FCCC)가 정한 바누아레부·타베우니섬 일반 택시 미터 요금입니다: 기본요금 낮 2.30달러·밤(21시~6시) 3.30달러, 100m마다 14센트(km당 1.40달러), 대기 1분당 18센트. 100m당 14센트는 2026년 7월부터의 임시 인상분으로 2027년 3월 31일까지 연장됐습니다. 공항 택시(나디 공항은 기본 5달러, 100m당 21센트)는 반영하지 못했습니다.",
+      "source": "https://fijisun.com.fj/living/transport/temporary-taxi-fare-adjustment-to-remain-until-march-2027",
+      "effective": "2026-07-01",
+      "verified": "2026-12-18",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Northern",
+          "Northern Division"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "FJ-LEVUKA",
+      "country": "FJ",
+      "region": "오발라우·칸다부(레부카)",
+      "regionEn": "LEVUKA",
+      "population": 8400,
+      "lat": -18.0667,
+      "lng": 179.3167,
+      "radiusKm": 15,
+      "currency": "FJD",
+      "symbol": "FJ$",
+      "symbolAfter": false,
+      "decimals": 2,
+      "baseFare": 2.3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.14
+        }
+      ],
+      "timeUnitSec": 46.67,
+      "timeFare": 0.14,
+      "slowSpeedKmh": 7.71,
+      "surcharges": [
+        {
+          "name": "NIGHT",
+          "startHour": 21,
+          "endHour": 6,
+          "baseFare": 3.3
+        }
+      ],
+      "note": "피지 경쟁소비자위원회(FCCC)가 정한 오발라우·칸다부섬 일반 택시 미터 요금입니다: 기본요금 낮 2.30달러·밤(21시~6시) 3.30달러, 100m마다 14센트(km당 1.40달러), 대기 1분당 18센트. 100m당 14센트는 2026년 7월부터의 임시 인상분으로 2027년 3월 31일까지 연장됐습니다. 공항 택시(나디 공항은 기본 5달러, 100m당 21센트)는 반영하지 못했습니다.",
+      "source": "https://fijisun.com.fj/living/transport/temporary-taxi-fare-adjustment-to-remain-until-march-2027",
+      "effective": "2026-07-01",
+      "verified": "2026-12-18",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Eastern",
+          "Eastern Division"
+        ],
+        "wholeRegion": true
       }
     },
     {
@@ -100012,6 +100395,474 @@
       "lat": 41.2995,
       "lng": 69.2401,
       "radiusKm": 30
+    },
+    {
+      "id": "UZ-SAMARKAND",
+      "country": "UZ",
+      "region": "사마르칸트",
+      "regionEn": "SAMARKAND",
+      "population": 595200,
+      "lat": 39.6546,
+      "lng": 66.9644,
+      "radiusKm": 15,
+      "currency": "UZS",
+      "symbol": "so'm",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 4100,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 26.04,
+          "fare": 50
+        }
+      ],
+      "timeUnitSec": 6.67,
+      "timeFare": 50,
+      "slowSpeedKmh": 14.05,
+      "minFare": 4100,
+      "surcharges": [],
+      "note": "우즈베키스탄은 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 사마르칸트 최대 요금을 참고값으로 씁니다: 최소 4,100숨(1km·2분 포함), 이후 km당 1,020숨 + 분당 450숨(거리·시간 동시 부과라 시속 30km로 어림해 계산). 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://taxi.yandex.uz/samarkand/tariff",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Samarkand",
+          "Samarqand",
+          "Самарканд"
+        ]
+      }
+    },
+    {
+      "id": "UZ-ANDIJAN",
+      "country": "UZ",
+      "region": "안디잔",
+      "regionEn": "ANDIJON",
+      "population": 747800,
+      "lat": 40.7834,
+      "lng": 72.3507,
+      "radiusKm": 15,
+      "currency": "UZS",
+      "symbol": "so'm",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 3500,
+      "baseDistanceM": 1100,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 32.68,
+          "fare": 50
+        }
+      ],
+      "timeUnitSec": 12.5,
+      "timeFare": 50,
+      "slowSpeedKmh": 9.41,
+      "minFare": 3500,
+      "surcharges": [],
+      "note": "우즈베키스탄은 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 안디잔 최대 요금을 참고값으로 씁니다: 최소 3,500숨(1.1km·3.5분 포함), 이후 km당 1,050숨 + 분당 240숨(거리·시간 동시 부과라 시속 30km로 어림해 계산). 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://taxi.yandex.uz/andijan/tariff",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Andijon",
+          "Andijan",
+          "Андижан",
+          "Андижон"
+        ]
+      }
+    },
+    {
+      "id": "UZ-NAMANGAN",
+      "country": "UZ",
+      "region": "나망간",
+      "regionEn": "NAMANGAN",
+      "population": 713220,
+      "lat": 40.9983,
+      "lng": 71.6726,
+      "radiusKm": 15,
+      "currency": "UZS",
+      "symbol": "so'm",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 4500,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 32.89,
+          "fare": 50
+        }
+      ],
+      "timeUnitSec": 9.68,
+      "timeFare": 50,
+      "slowSpeedKmh": 12.23,
+      "minFare": 4500,
+      "surcharges": [],
+      "note": "우즈베키스탄은 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 나망간 최대 요금을 참고값으로 씁니다: 최소 4,500숨(1km·2.5분 포함), 이후 km당 900숨 + 분당 310숨(거리·시간 동시 부과라 시속 30km로 어림해 계산). 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://taxi.yandex.uz/namangan/tariff",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Namangan",
+          "Наманган"
+        ]
+      }
+    },
+    {
+      "id": "UZ-NUKUS",
+      "country": "UZ",
+      "region": "누쿠스",
+      "regionEn": "NUKUS",
+      "population": 332500,
+      "lat": 42.4586,
+      "lng": 59.6058,
+      "radiusKm": 15,
+      "currency": "UZS",
+      "symbol": "so'm",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 4000,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 35.71,
+          "fare": 50
+        }
+      ],
+      "timeUnitSec": 15,
+      "timeFare": 50,
+      "slowSpeedKmh": 8.57,
+      "minFare": 4000,
+      "surcharges": [],
+      "note": "우즈베키스탄은 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 누쿠스 최대 요금을 참고값으로 씁니다: 최소 4,000숨(1km·3분 포함), 이후 km당 1,000숨 + 분당 200숨(거리·시간 동시 부과라 시속 30km로 어림해 계산). 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://taxi.yandex.uz/nukus/tariff",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Nukus",
+          "Nókis",
+          "Нукус"
+        ]
+      }
+    },
+    {
+      "id": "UZ-FERGANA",
+      "country": "UZ",
+      "region": "페르가나",
+      "regionEn": "FERGANA",
+      "population": 299200,
+      "lat": 40.3842,
+      "lng": 71.7843,
+      "radiusKm": 8,
+      "currency": "UZS",
+      "symbol": "so'm",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 4000,
+      "baseDistanceM": 1500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 50
+        }
+      ],
+      "timeUnitSec": 10,
+      "timeFare": 50,
+      "slowSpeedKmh": 12,
+      "minFare": 4000,
+      "surcharges": [],
+      "note": "우즈베키스탄은 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 페르가나 최대 요금을 참고값으로 씁니다: 최소 4,000숨(1.5km·4분 포함), 이후 km당 900숨 + 분당 300숨(거리·시간 동시 부과라 시속 30km로 어림해 계산). 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://taxi.yandex.uz/fergana/tariff",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Fergana",
+          "Farg'ona",
+          "Farg‘ona",
+          "Fargʻona",
+          "Фергана",
+          "Фарғона"
+        ]
+      }
+    },
+    {
+      "id": "UZ-BUKHARA",
+      "country": "UZ",
+      "region": "부하라",
+      "regionEn": "BUKHARA",
+      "population": 280187,
+      "lat": 39.7703,
+      "lng": 64.4307,
+      "radiusKm": 15,
+      "currency": "UZS",
+      "symbol": "so'm",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 3700,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 34.72,
+          "fare": 50
+        }
+      ],
+      "timeUnitSec": 11.11,
+      "timeFare": 50,
+      "slowSpeedKmh": 11.25,
+      "minFare": 3700,
+      "surcharges": [],
+      "note": "우즈베키스탄은 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 부하라 최대 요금을 참고값으로 씁니다: 최소 3,700숨(1km·3분 포함), 이후 km당 900숨 + 분당 270숨(거리·시간 동시 부과라 시속 30km로 어림해 계산). 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://taxi.yandex.uz/bukhara/tariff",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Bukhara",
+          "Buxoro",
+          "Бухара",
+          "Бухоро"
+        ]
+      }
+    },
+    {
+      "id": "UZ-QARSHI",
+      "country": "UZ",
+      "region": "카르시",
+      "regionEn": "QARSHI",
+      "population": 278300,
+      "lat": 38.8606,
+      "lng": 65.7891,
+      "radiusKm": 15,
+      "currency": "UZS",
+      "symbol": "so'm",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 3200,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 34.01,
+          "fare": 50
+        }
+      ],
+      "timeUnitSec": 14.29,
+      "timeFare": 50,
+      "slowSpeedKmh": 8.57,
+      "minFare": 3200,
+      "surcharges": [],
+      "note": "우즈베키스탄은 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 카르시 최대 요금을 참고값으로 씁니다: 최소 3,200숨(1km·3분 포함), 이후 km당 1,050숨 + 분당 210숨(거리·시간 동시 부과라 시속 30km로 어림해 계산). 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://taxi.yandex.uz/karshi/tariff",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Qarshi",
+          "Karshi",
+          "Карши",
+          "Қарши"
+        ]
+      }
+    },
+    {
+      "id": "UZ-KOKAND",
+      "country": "UZ",
+      "region": "코칸트",
+      "regionEn": "QO QON",
+      "population": 259700,
+      "lat": 40.5286,
+      "lng": 70.9425,
+      "radiusKm": 15,
+      "currency": "UZS",
+      "symbol": "so'm",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 4800,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 38.46,
+          "fare": 50
+        }
+      ],
+      "timeUnitSec": 15,
+      "timeFare": 50,
+      "slowSpeedKmh": 9.23,
+      "minFare": 4800,
+      "surcharges": [],
+      "note": "우즈베키스탄은 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 코칸트 최대 요금을 참고값으로 씁니다: 최소 4,800숨(2km·4분 포함), 이후 km당 900숨 + 분당 200숨(거리·시간 동시 부과라 시속 30km로 어림해 계산). 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://taxi.yandex.uz/kokand/tariff",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Qo‘qon",
+          "Kokand",
+          "Qo'qon",
+          "Qoʻqon",
+          "Коканд",
+          "Қўқон"
+        ]
+      }
+    },
+    {
+      "id": "UZ-NAVOIY",
+      "country": "UZ",
+      "region": "나보이",
+      "regionEn": "NAVOIY",
+      "population": 144158,
+      "lat": 40.0844,
+      "lng": 65.3792,
+      "radiusKm": 15,
+      "currency": "UZS",
+      "symbol": "so'm",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 3300,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 44.25,
+          "fare": 50
+        }
+      ],
+      "timeUnitSec": 21.43,
+      "timeFare": 50,
+      "slowSpeedKmh": 7.43,
+      "minFare": 3300,
+      "surcharges": [],
+      "note": "우즈베키스탄은 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 나보이 최대 요금을 참고값으로 씁니다: 최소 3,300숨(1km·3분 포함), 이후 km당 850숨 + 분당 140숨(거리·시간 동시 부과라 시속 30km로 어림해 계산). 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://taxi.yandex.uz/navoi/tariff",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Navoiy",
+          "Navoi",
+          "Навои",
+          "Навоий"
+        ]
+      }
+    },
+    {
+      "id": "UZ-TERMEZ",
+      "country": "UZ",
+      "region": "테르메스",
+      "regionEn": "TERMEZ",
+      "population": 140400,
+      "lat": 37.2242,
+      "lng": 67.2783,
+      "radiusKm": 15,
+      "currency": "UZS",
+      "symbol": "so'm",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 2700,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 28.74,
+          "fare": 50
+        }
+      ],
+      "timeUnitSec": 25,
+      "timeFare": 50,
+      "slowSpeedKmh": 4.14,
+      "minFare": 2700,
+      "surcharges": [],
+      "note": "우즈베키스탄은 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 테르메스 최대 요금을 참고값으로 씁니다: 최소 2,700숨(1km·3분 포함), 이후 km당 1,500숨 + 분당 120숨(거리·시간 동시 부과라 시속 30km로 어림해 계산). 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://taxi.yandex.uz/termez/tariff",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Termez",
+          "Termiz",
+          "Термез",
+          "Термиз"
+        ]
+      }
+    },
+    {
+      "id": "UZ-JIZZAKH",
+      "country": "UZ",
+      "region": "지자흐",
+      "regionEn": "JIZZAX",
+      "population": 179200,
+      "lat": 40.1335,
+      "lng": 67.8296,
+      "radiusKm": 15,
+      "currency": "UZS",
+      "symbol": "so'm",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 2100,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 30.3,
+          "fare": 50
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 50,
+      "slowSpeedKmh": 9.09,
+      "minFare": 2100,
+      "surcharges": [],
+      "note": "우즈베키스탄은 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 지자흐 최대 요금을 참고값으로 씁니다: 최소 2,100숨(1km·3분 포함), 이후 km당 1,150숨 + 분당 250숨(거리·시간 동시 부과라 시속 30km로 어림해 계산). 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://taxi.yandex.uz/jizzakh/tariff",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Jizzax",
+          "Jizzakh",
+          "Джизак",
+          "Жиззах"
+        ]
+      }
+    },
+    {
+      "id": "UZ-GULISTAN",
+      "country": "UZ",
+      "region": "굴리스탄",
+      "regionEn": "GULISTON",
+      "population": 90398,
+      "lat": 40.4954,
+      "lng": 68.7754,
+      "radiusKm": 15,
+      "currency": "UZS",
+      "symbol": "so'm",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 4000,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 40.65,
+          "fare": 50
+        }
+      ],
+      "timeUnitSec": 15.79,
+      "timeFare": 50,
+      "slowSpeedKmh": 9.27,
+      "minFare": 4000,
+      "surcharges": [],
+      "note": "우즈베키스탄은 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 굴리스탄 최대 요금을 참고값으로 씁니다: 최소 4,000숨(1km·3분 포함), 이후 km당 850숨 + 분당 190숨(거리·시간 동시 부과라 시속 30km로 어림해 계산). 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://taxi.yandex.uz/gulistan/tariff",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Guliston",
+          "Gulistan",
+          "Гулистан",
+          "Гулистон"
+        ]
+      }
     },
     {
       "id": "KG-BISHKEK",
@@ -101241,6 +102092,516 @@
       "lat": 53.9006,
       "lng": 27.559,
       "radiusKm": 25
+    },
+    {
+      "id": "BY-GOMEL",
+      "country": "BY",
+      "region": "호멜",
+      "regionEn": "HOMYEL",
+      "population": 501193,
+      "lat": 52.4345,
+      "lng": 30.9754,
+      "radiusKm": 15,
+      "currency": "BYN",
+      "symbol": "р.",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.7,
+      "baseDistanceM": 1500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 10.87,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 13.04,
+      "minFare": 2.7,
+      "surcharges": [],
+      "note": "벨라루스는 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 호멜 최대 요금을 참고값으로 씁니다: 최소 2.7루블(1.5km·3분 포함), 이후 km당 0.52루블 + 분당 0.2루블(거리·시간 동시 부과라 시속 30km로 어림해 계산). 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://taxi.yandex.by/gomel/tariff",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Homyel'",
+          "Homyel",
+          "Gomel",
+          "Гомель"
+        ]
+      }
+    },
+    {
+      "id": "BY-GRODNO",
+      "country": "BY",
+      "region": "흐로드나",
+      "regionEn": "HRODNA",
+      "population": 363718,
+      "lat": 53.6758,
+      "lng": 23.8289,
+      "radiusKm": 15,
+      "currency": "BYN",
+      "symbol": "р.",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.6,
+      "baseDistanceM": 1500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 12.2,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 4,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 10.98,
+      "minFare": 2.6,
+      "surcharges": [],
+      "note": "벨라루스는 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 흐로드나 최대 요금을 참고값으로 씁니다: 최소 2.6루블(1.5km·3분 포함), 이후 km당 0.52루블 + 분당 0.15루블(거리·시간 동시 부과라 시속 30km로 어림해 계산). 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://taxi.yandex.by/grodno/tariff",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Hrodna",
+          "Grodno",
+          "Гродно",
+          "Гродна"
+        ]
+      }
+    },
+    {
+      "id": "BY-VITEBSK",
+      "country": "BY",
+      "region": "비쳅스크",
+      "regionEn": "VICIEBSK",
+      "population": 358927,
+      "lat": 55.1904,
+      "lng": 30.2049,
+      "radiusKm": 15,
+      "currency": "BYN",
+      "symbol": "р.",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.6,
+      "baseDistanceM": 1500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 10,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 12,
+      "minFare": 2.6,
+      "surcharges": [],
+      "note": "벨라루스는 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 비쳅스크 최대 요금을 참고값으로 씁니다: 최소 2.6루블(1.5km·3분 포함), 이후 km당 0.6루블 + 분당 0.2루블(거리·시간 동시 부과라 시속 30km로 어림해 계산). 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://taxi.yandex.by/vitebsk/tariff",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Viciebsk",
+          "Vitebsk",
+          "Vitsebsk",
+          "Витебск",
+          "Віцебск"
+        ]
+      }
+    },
+    {
+      "id": "BY-MOGILEV",
+      "country": "BY",
+      "region": "마힐료우",
+      "regionEn": "MAHILIOU",
+      "population": 352896,
+      "lat": 53.9088,
+      "lng": 30.3404,
+      "radiusKm": 15,
+      "currency": "BYN",
+      "symbol": "р.",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.8,
+      "baseDistanceM": 1500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 10.31,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 12.37,
+      "minFare": 2.8,
+      "surcharges": [],
+      "note": "벨라루스는 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 마힐료우 최대 요금을 참고값으로 씁니다: 최소 2.8루블(1.5km·3분 포함), 이후 km당 0.57루블 + 분당 0.2루블(거리·시간 동시 부과라 시속 30km로 어림해 계산). 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://taxi.yandex.by/mogilev/tariff",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Mahilioŭ",
+          "Mogilev",
+          "Mahilyow",
+          "Могилёв",
+          "Могилев",
+          "Магілёў"
+        ]
+      }
+    },
+    {
+      "id": "BY-BREST",
+      "country": "BY",
+      "region": "브레스트",
+      "regionEn": "BREST",
+      "population": 347138,
+      "lat": 52.1089,
+      "lng": 23.7175,
+      "radiusKm": 15,
+      "currency": "BYN",
+      "symbol": "р.",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.8,
+      "baseDistanceM": 1500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 10,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 2.4,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 15,
+      "minFare": 2.8,
+      "surcharges": [],
+      "note": "벨라루스는 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 브레스트 최대 요금을 참고값으로 씁니다: 최소 2.8루블(1.5km·3분 포함), 이후 km당 0.5루블 + 분당 0.25루블(거리·시간 동시 부과라 시속 30km로 어림해 계산). 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://taxi.yandex.by/brest/tariff",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Brest",
+          "Брест",
+          "Brèst",
+          "Брэст"
+        ]
+      }
+    },
+    {
+      "id": "BY-BOBRUISK",
+      "country": "BY",
+      "region": "바브루이스크",
+      "regionEn": "BOBRUYSK",
+      "population": 205502,
+      "lat": 53.1468,
+      "lng": 29.2055,
+      "radiusKm": 15,
+      "currency": "BYN",
+      "symbol": "р.",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.5,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 10.42,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3.33,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 11.26,
+      "minFare": 2.5,
+      "surcharges": [],
+      "note": "벨라루스는 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 바브루이스크 최대 요금을 참고값으로 씁니다: 최소 2.5루블(1km·3분 포함), 이후 km당 0.6루블 + 분당 0.18루블(거리·시간 동시 부과라 시속 30km로 어림해 계산). 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://taxi.yandex.by/bobruisk/tariff",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Bobruysk",
+          "Babruysk",
+          "Bobruisk",
+          "Бобруйск",
+          "Бабруйск"
+        ],
+        "exclude": [
+          "Bobr"
+        ]
+      }
+    },
+    {
+      "id": "BY-BORISOV",
+      "country": "BY",
+      "region": "바리사우",
+      "regionEn": "BARYSAW",
+      "population": 133700,
+      "lat": 54.2279,
+      "lng": 28.505,
+      "radiusKm": 15,
+      "currency": "BYN",
+      "symbol": "р.",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.5,
+      "baseDistanceM": 1500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 10,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 12,
+      "minFare": 2.5,
+      "surcharges": [],
+      "note": "벨라루스는 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 바리사우 최대 요금을 참고값으로 씁니다: 최소 2.5루블(1.5km·4분 포함), 이후 km당 0.6루블 + 분당 0.2루블(거리·시간 동시 부과라 시속 30km로 어림해 계산). 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://taxi.yandex.by/borisov/tariff",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Barysaw",
+          "Borisov",
+          "Борисов",
+          "Барысаў"
+        ]
+      }
+    },
+    {
+      "id": "BY-PINSK",
+      "country": "BY",
+      "region": "핀스크",
+      "regionEn": "PINSK",
+      "population": 123283,
+      "lat": 52.1215,
+      "lng": 26.0673,
+      "radiusKm": 15,
+      "currency": "BYN",
+      "symbol": "р.",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.6,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 10,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 12,
+      "minFare": 2.6,
+      "surcharges": [],
+      "note": "벨라루스는 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 핀스크 최대 요금을 참고값으로 씁니다: 최소 2.6루블(1km·2분 포함), 이후 km당 0.6루블 + 분당 0.2루블(거리·시간 동시 부과라 시속 30km로 어림해 계산). 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://taxi.yandex.by/pinsk/tariff",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Pinsk",
+          "Пинск",
+          "Пінск"
+        ]
+      }
+    },
+    {
+      "id": "BY-ORSHA",
+      "country": "BY",
+      "region": "오르샤",
+      "regionEn": "ORSHA",
+      "population": 101662,
+      "lat": 54.5136,
+      "lng": 30.4036,
+      "radiusKm": 15,
+      "currency": "BYN",
+      "symbol": "р.",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.3,
+      "baseDistanceM": 1500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 10.53,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 12.64,
+      "minFare": 2.3,
+      "surcharges": [],
+      "note": "벨라루스는 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 오르샤 최대 요금을 참고값으로 씁니다: 최소 2.3루블(1.5km·3분 포함), 이후 km당 0.55루블 + 분당 0.2루블(거리·시간 동시 부과라 시속 30km로 어림해 계산). 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://taxi.yandex.by/orsha/tariff",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Orsha",
+          "Орша",
+          "Ворша"
+        ]
+      }
+    },
+    {
+      "id": "BY-MOZYR",
+      "country": "BY",
+      "region": "마지르",
+      "regionEn": "MAZYR",
+      "population": 104517,
+      "lat": 52.0416,
+      "lng": 29.2163,
+      "radiusKm": 15,
+      "currency": "BYN",
+      "symbol": "р.",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.2,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 11.49,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3.33,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 12.42,
+      "minFare": 2.2,
+      "surcharges": [],
+      "note": "벨라루스는 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 마지르 최대 요금을 참고값으로 씁니다: 최소 2.2루블(1km·2분 포함), 이후 km당 0.51루블 + 분당 0.18루블(거리·시간 동시 부과라 시속 30km로 어림해 계산). 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://taxi.yandex.by/mozyr/tariff",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Mazyr",
+          "Mozyr",
+          "Мозырь",
+          "Мазыр"
+        ]
+      }
+    },
+    {
+      "id": "BY-LIDA",
+      "country": "BY",
+      "region": "리다",
+      "regionEn": "LIDA",
+      "population": 103262,
+      "lat": 53.8833,
+      "lng": 25.2997,
+      "radiusKm": 15,
+      "currency": "BYN",
+      "symbol": "р.",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 12.5,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 4,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 11.25,
+      "minFare": 2,
+      "surcharges": [],
+      "note": "벨라루스는 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 리다 최대 요금을 참고값으로 씁니다: 최소 2루블(1km·3분 포함), 이후 km당 0.5루블 + 분당 0.15루블(거리·시간 동시 부과라 시속 30km로 어림해 계산). 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://taxi.yandex.by/lida/tariff",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Lida",
+          "Лида",
+          "Ліда"
+        ]
+      }
+    },
+    {
+      "id": "BY-POLOTSK",
+      "country": "BY",
+      "region": "폴라츠크",
+      "regionEn": "POLATSK",
+      "population": 81000,
+      "lat": 55.4879,
+      "lng": 28.7856,
+      "radiusKm": 7,
+      "currency": "BYN",
+      "symbol": "р.",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.3,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 11.36,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3.16,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 12.94,
+      "minFare": 2.3,
+      "surcharges": [],
+      "note": "벨라루스는 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 폴라츠크 최대 요금을 참고값으로 씁니다: 최소 2.3루블(1km·2분 포함), 이후 km당 0.5루블 + 분당 0.19루블(거리·시간 동시 부과라 시속 30km로 어림해 계산). 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://taxi.yandex.by/polotsk/tariff",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Polatsk",
+          "Polotsk",
+          "Полоцк",
+          "Полацк"
+        ]
+      }
+    },
+    {
+      "id": "BY-ZHLOBIN",
+      "country": "BY",
+      "region": "즐로빈",
+      "regionEn": "ZHLOBIN",
+      "population": 76304,
+      "lat": 52.8926,
+      "lng": 30.024,
+      "radiusKm": 15,
+      "currency": "BYN",
+      "symbol": "р.",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.6,
+      "baseDistanceM": 1500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 9.09,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 2.4,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 13.64,
+      "minFare": 2.6,
+      "surcharges": [],
+      "note": "벨라루스는 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 즐로빈 최대 요금을 참고값으로 씁니다: 최소 2.6루블(1.5km·3분 포함), 이후 km당 0.6루블 + 분당 0.25루블(거리·시간 동시 부과라 시속 30km로 어림해 계산). 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://taxi.yandex.by/zhlobin/tariff",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Zhlobin",
+          "Жлобин",
+          "Жлобін"
+        ]
+      }
     },
     {
       "id": "GE-TBILISI",
@@ -104275,6 +105636,53 @@
       "lat": 35.6892,
       "lng": 51.389,
       "radiusKm": 40
+    },
+    {
+      "id": "IR-ISFAHAN",
+      "country": "IR",
+      "region": "이스파한",
+      "regionEn": "ISFAHAN",
+      "population": 1547164,
+      "lat": 32.6525,
+      "lng": 51.6746,
+      "radiusKm": 20,
+      "currency": "IRR",
+      "symbol": "ریال",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 800000,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 156.25,
+          "fare": 10000
+        }
+      ],
+      "timeUnitSec": 18.75,
+      "timeFare": 10000,
+      "slowSpeedKmh": 30,
+      "surcharges": [],
+      "note": "이스파한 시의회가 승인해 2026년 4월에 시행된 전화·대절 택시 요금입니다: 처음 3km까지 800,000리알, 그 뒤 1분마다 32,000리알. 그 뒤 요금이 거리가 아니라 시간으로만 붙어, 앱은 시속 30km로 달린다고 보고 km당 64,000리알로 어림합니다. 합승 택시 노선 요금은 따로 있습니다. 이란에서는 흔히 토만(=10리알)으로 말합니다.",
+      "source": "https://www.iribnews.ir/fa/news/5755761/",
+      "effective": "2026-04-05",
+      "verified": "2026-12-18",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Isfahan",
+          "Isfahan Province",
+          "Esfahan",
+          "Eşfahān",
+          "استان اصفهان",
+          "اصفهان"
+        ],
+        "cities": [
+          "Isfahan",
+          "Esfahan",
+          "اصفهان"
+        ]
+      }
     },
     {
       "id": "IQ-BAGHDAD",
