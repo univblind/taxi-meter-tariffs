@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 137,
+  "version": 138,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -69643,6 +69643,187 @@
         ],
         "cities": [
           "Pirmasens"
+        ]
+      }
+    },
+    {
+      "id": "DE-LK-BOEBLINGEN",
+      "country": "DE",
+      "region": "뵈블링겐 군(뵈블링겐·진델핑겐·레온베르크)",
+      "regionEn": "LANDKREIS BOBLINGEN",
+      "population": 394000,
+      "lat": 48.68212,
+      "lng": 9.01171,
+      "radiusKm": 14,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 35.71,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 10.91,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 11.78,
+      "surcharges": [
+        {
+          "name": "Nacht 22-5",
+          "startHour": 22,
+          "endHour": 5,
+          "baseFare": 5
+        },
+        {
+          "name": "Sonn- und Feiertag",
+          "startHour": 5,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "baseFare": 5
+        }
+      ],
+      "note": "뵈블링겐 군(뵈블링겐·진델핑겐·레온베르크) 택시 요금입니다(2023-01-02 기준). 기본 3.90유로, km당 2.80유로, 대기 시간당 33유로입니다. 22~5시 기본 5유로 / 일요일 5~22시 기본 5유로. 뵈블링겐 군청이 정한 택시 요금입니다(2023년 1월 2일 시행): 평일 5~22시는 기본 3.90유로, 밤 22~5시와 일요일·공휴일은 5유로. 손님을 태우고 가는 거리는 km당 2.80유로, 대기 시간당 33유로입니다. 전화로 부르면 오는 거리에도 km당 1.90유로가 붙습니다. 5명 이상이 타는 대형 택시는 기본 11.90유로(밤 13.10유로)입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.lrabb.de/site/LRA-BB-Internet-2025/get/params_E446509921/24378041/Amtliche%20Bekanntmachung%20vom%2008.12.2022%20Rechtsverordnung%20Taxen%20.pdf",
+      "effective": "2023-01-02",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Baden-Wurttemberg",
+          "Baden-Württemberg"
+        ],
+        "cities": [
+          "Böblingen",
+          "Sindelfingen",
+          "Leonberg",
+          "Herrenberg",
+          "Holzgerlingen",
+          "Weil der Stadt",
+          "Renningen",
+          "Rutesheim",
+          "Schönaich",
+          "Gärtringen",
+          "Magstadt"
+        ],
+        "exclude": [
+          "Gerlingen",
+          "Berg"
+        ]
+      }
+    },
+    {
+      "id": "DE-BADHOMBURG",
+      "country": "DE",
+      "region": "바트홈부르크",
+      "regionEn": "BAD HOMBURG VOR DER HOHE",
+      "population": 54000,
+      "lat": 50.22683,
+      "lng": 8.61816,
+      "radiusKm": 5,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 50,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 10.29,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 17.49,
+      "surcharges": [
+        {
+          "name": "Nacht 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 5
+        },
+        {
+          "name": "Sonn- und Feiertag",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 5
+        }
+      ],
+      "note": "바트홈부르크 택시 요금입니다(2023-02-01 기준). 기본 3.30유로, km당 2유로, 대기 시간당 35유로입니다. 22~6시 km당 2.10유로 / 일요일 6~22시 km당 2.10유로. 바트홈부르크 시가 정한 택시 요금입니다(2023년 2월 1일 시행): 기본 3.30유로, 월~토 6~22시는 km당 2유로, 밤 22~6시와 일요일·공휴일은 km당 2.10유로, 대기 시간당 35유로. 부르러 오는 거리에는 요금이 붙지 않습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://app.bad-homburg.de/pdf-dokumente/announcements/generated/coo.1000.7700.9.185146.pdf",
+      "effective": "2023-02-01",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Hessen",
+          "Hesse"
+        ],
+        "cities": [
+          "Bad Homburg vor der Höhe",
+          "Bad Homburg",
+          "Bad Homburg v. d. Höhe"
+        ]
+      }
+    },
+    {
+      "id": "DE-DESSAU",
+      "country": "DE",
+      "region": "데사우로슬라우",
+      "regionEn": "DESSAU-ROSSLAU",
+      "population": 79000,
+      "lat": 51.83864,
+      "lng": 12.24555,
+      "radiusKm": 9,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 2000,
+          "unitM": 40,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 52.63,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 13.33,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 10.8,
+      "surcharges": [],
+      "note": "데사우로슬라우 택시 요금입니다(2017-08-01 기준). 기본 3.50유로, 2km까지 km당 2.50유로, 그 뒤 km당 1.90유로, 대기 시간당 27유로입니다. 데사우로슬라우 시가 정한 택시 요금입니다(2017년 8월 1일 시행, 그 뒤의 새 조례는 찾지 못했습니다): 기본 3.50유로, 2km까지 km당 2.50유로, 그 뒤 1.90유로, 대기 시간당 27유로. 트렁크에 짐을 실으면 1유로, 카드로 내면 1유로, 5명 이상이 타는 대형 택시는 5유로가 더 붙습니다. 오래된 요금이라 지금은 더 올랐을 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://verwaltung.dessau-rosslau.de/fileadmin/Verwaltungsportal_Dessau-Rosslau/Stadt_Buerger/Buergerservice/Stadtrecht/Taxenordnung/24.03.2022_taxenordnung_2017.pdf",
+      "effective": "2017-08-01",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Saxony-Anhalt",
+          "Sachsen-Anhalt"
+        ],
+        "cities": [
+          "Dessau-Roßlau",
+          "Dessau",
+          "Roßlau"
+        ],
+        "exclude": [
+          "Roßla"
         ]
       }
     },
