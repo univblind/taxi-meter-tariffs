@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 47,
+  "version": 48,
   "updated": "2026-12-19",
   "countries": [
     {
@@ -35331,12 +35331,12 @@
     {
       "id": "IN-KOLKATA",
       "country": "IN",
-      "region": "콜카타",
+      "region": "서벵골주(콜카타·실리구리)",
       "regionEn": "KOLKATA",
       "population": 15000000,
       "lat": 22.5726,
       "lng": 88.3639,
-      "radiusKm": 30,
+      "radiusKm": 45,
       "currency": "INR",
       "symbol": "₹",
       "decimals": 0,
@@ -35353,27 +35353,18 @@
       "timeFare": 2,
       "slowSpeedKmh": 5.45,
       "surcharges": [],
-      "note": "서벵골 주정부 교통부 고시 콜카타 일반 미터 택시 요금 (No. 2529-WT/3M-47/2008 Pt., 2018-06-11 시행). 처음 2km 30루피, 이후 200m마다 3루피, 대기 2분 12초마다 2루피. 에어컨 택시는 25% 더 받고 짐 1개 5루피는 별도입니다. 2024년부터 노조가 승인 없이 기본 50루피를 받는 사례가 있습니다.",
+      "note": "서벵골 주정부 교통부가 콜카타와 그 밖의 모든 지역에 고시한 일반 미터 택시 요금 (No. 2529-WT/3M-47/2008 Pt., 2018-06-11 시행). 처음 2km 30루피, 이후 200m마다 3루피, 대기 2분 12초마다 2루피. 에어컨 택시는 25% 더 받고 짐 1개 5루피는 별도입니다. 2024년부터 노조가 승인 없이 기본 50루피를 받는 사례가 있습니다.",
       "source": "https://wbxpress.com/taxi-fares-2018/",
       "effective": "2018-06-11",
-      "verified": "2026-11-22",
+      "verified": "2026-12-19",
       "confidence": "high",
       "match": {
         "regions": [
           "West Bengal",
           "পশ্চিমবঙ্গ"
         ],
-        "cities": [
-          "Kolkata",
-          "কলকাতা",
-          "Howrah",
-          "হাওড়া",
-          "Bidhannagar",
-          "বিধাননগর",
-          "New Town",
-          "নিউ টাউন"
-        ],
-        "exclude": []
+        "exclude": [],
+        "wholeRegion": true
       }
     },
     {
@@ -36325,6 +36316,82 @@
           "Jammu and Kashmīr",
           "जम्मू और कश्मीर",
           "जम्मू कश्मीर"
+        ],
+        "wholeRegion": true,
+        "exclude": [
+          "Kolkata",
+          "কলকাতা",
+          "Howrah",
+          "হাওড়া",
+          "Bidhannagar",
+          "বিধাননগর",
+          "New Town",
+          "নিউ টাউন",
+          "Ahmedabad",
+          "અમદાવાદ",
+          "Pune",
+          "पुणे",
+          "Pimpri-Chinchwad",
+          "पिंपरी-चिंचवड",
+          "Aurangabad",
+          "Chhatrapati Sambhajinagar",
+          "Sambhajinagar",
+          "औरंगाबाद",
+          "छत्रपती संभाजीनगर",
+          "Nagpur",
+          "नागपूर",
+          "Nashik",
+          "नाशिक",
+          "Indore",
+          "इंदौर",
+          "Lucknow",
+          "लखनऊ"
+        ]
+      }
+    },
+    {
+      "id": "IN-UTTARAKHAND",
+      "country": "IN",
+      "region": "우타라칸드주(데라둔·하리드와르)",
+      "regionEn": "DEHRADUN",
+      "population": 522081,
+      "lat": 30.32443,
+      "lng": 78.03392,
+      "radiusKm": 40,
+      "currency": "INR",
+      "symbol": "₹",
+      "decimals": 0,
+      "baseFare": 60,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 55.56,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Night 22:00-05:00 +50%",
+          "startHour": 22,
+          "endHour": 5,
+          "percent": 50
+        }
+      ],
+      "note": "우타라칸드주(데라둔·하리드와르) 택시 요금입니다(2022-07 기준). 기본 60루피(2000m 포함), km당 18루피입니다. 22~5시 50% 추가. 우타라칸드 주 교통청(STA)이 2022년 7월에 정한 오토릭샤 요금입니다(첫 2km 60루피, 그 뒤 km당 18루피). 그 뒤 새 요금은 찾지 못했습니다. 미터가 달리지 않은 차가 많아 실제로는 흥정하는 일이 흔합니다. 산악 지역과 택시는 요금이 다릅니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://pioneeredge.in/?p=104794",
+      "effective": "2022-07",
+      "verified": "2026-12-19",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Uttarakhand",
+          "Uttaranchal",
+          "उत्तराखण्ड",
+          "उत्तराखंड"
         ],
         "wholeRegion": true,
         "exclude": [
