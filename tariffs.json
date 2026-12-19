@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 129,
+  "version": 130,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -80171,19 +80171,35 @@
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 73.1,
+          "unitM": 66.67,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 12,
+      "timeUnitSec": 16.36,
       "timeFare": 0.1,
-      "slowSpeedKmh": 21.93,
+      "slowSpeedKmh": 14.67,
       "minFare": 6.2,
-      "surcharges": [],
-      "note": "페르모시 택시의 참고 요금입니다. 이탈리아 교통규제청에 등록된 기본요금·최저요금과 표준 주행 가격 두 가지로 거꾸로 계산한 값입니다(2008년 요금). 기본 3.10유로, km당 약 1.37유로, 정차 시간당 약 30유로, 최저 6.20유로입니다. 2008년 요금이 마지막으로 등록된 것이라 지금은 더 비쌀 수 있습니다. 밤·휴일 추가금은 금액을 확인하지 못해 넣지 않았으니 그 시간에는 실제 요금이 더 나올 수 있습니다.",
-      "source": "https://bdt.autorita-trasporti.it/wp-content/uploads/dcat/D34-Prezzo-TAXI-corsa-standard-lunga-breve-2024-v2.csv",
+      "surcharges": [
+        {
+          "name": "NOTTURNO",
+          "startHour": 22,
+          "endHour": 7,
+          "baseFare": 4.65
+        },
+        {
+          "name": "FESTIVO",
+          "startHour": 7,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "baseFare": 4.65
+        }
+      ],
+      "note": "페르모 시의 현행 택시 요금입니다(2026년 10월 이탈리아 교통규제청 의견서에서 확인): 기본 3.10유로, km당 1.50유로, 대기 시간당 22유로, 최저 6.20유로. 밤 22~7시와 공휴일은 기본 4.65유로(최저 9.30유로)입니다. 짐은 1개당 0.65유로입니다. 시가 약 39% 인상안(기본 4.30유로, km당 2.10유로, 최저 8.60유로)을 냈는데, 시행됐는지는 확인하지 못했습니다.",
+      "source": "https://www.autorita-trasporti.it/wp-content/uploads/2026/10/Parere-n.-73_2026_signed.pdf",
       "effective": "2008",
-      "confidence": "low",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Marche",
@@ -80196,7 +80212,8 @@
           "Monteleone di Fermo",
           "Ponzano di Fermo"
         ]
-      }
+      },
+      "verified": "2026-12-20"
     },
     {
       "id": "IT-MONTECATINITERME",
@@ -81692,8 +81709,21 @@
       "timeUnitSec": 21.18,
       "timeFare": 0.1,
       "slowSpeedKmh": 25.89,
-      "surcharges": [],
-      "note": "오리스타노시 택시의 참고 요금입니다. 이탈리아 교통규제청에 등록된 기본요금과 표준 주행 가격 두 가지로 거꾸로 계산한 값입니다(1996년 요금). 기본 2.58유로, km당 약 0.66유로, 정차 시간당 약 17유로입니다. 1996년 요금이 마지막으로 등록된 것이라 지금은 더 비쌀 수 있습니다. 밤·휴일 추가금은 금액을 확인하지 못해 넣지 않았으니 그 시간에는 실제 요금이 더 나올 수 있습니다.",
+      "surcharges": [
+        {
+          "name": "NOTTURNO 21-24",
+          "startHour": 21,
+          "endHour": 24,
+          "percent": 30
+        },
+        {
+          "name": "NOTTURNO 0-6",
+          "startHour": 0,
+          "endHour": 6,
+          "percent": 100
+        }
+      ],
+      "note": "오리스타노시 택시의 참고 요금입니다. 이탈리아 교통규제청에 등록된 기본요금과 표준 주행 가격 두 가지로 거꾸로 계산한 값입니다(1996년 요금). 기본 2.58유로, km당 약 0.66유로, 정차 시간당 약 17유로입니다. 1996년 요금이 마지막으로 등록된 것이라 지금은 더 비쌀 수 있습니다. 공휴일 추가금은 확인하지 못했습니다. 2026년 11월 교통규제청이 시의 인상안에 찬성 의견을 냈습니다. 인상안이 시행되면 5km를 타고 5분 정차하는 표준 주행이 7.31유로에서 13.08유로로 오릅니다(시행 여부는 확인하지 못했습니다). 현재 밤 21~24시는 30%, 0~6시는 100%가 더 붙습니다.",
       "source": "https://bdt.autorita-trasporti.it/wp-content/uploads/dcat/D34-Prezzo-TAXI-corsa-standard-lunga-breve-2024-v2.csv",
       "effective": "1996",
       "confidence": "low",
@@ -81705,7 +81735,8 @@
         "cities": [
           "Oristano"
         ]
-      }
+      },
+      "verified": "2026-12-20"
     },
     {
       "id": "IT-VIBOVALENTIA",
