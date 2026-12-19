@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 58,
+  "version": 59,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -91202,6 +91202,138 @@
         ],
         "exclude": [
           "Detroit Beach"
+        ]
+      }
+    },
+    {
+      "id": "US-CLEVELAND",
+      "country": "US",
+      "region": "클리블랜드",
+      "regionEn": "CLEVELAND",
+      "population": 365379,
+      "lat": 41.4995,
+      "lng": -81.69541,
+      "radiusKm": 14,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 2.75,
+      "baseDistanceM": 201.2,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 201.15,
+          "fare": 0.28
+        }
+      ],
+      "timeUnitSec": 56,
+      "timeFare": 0.28,
+      "slowSpeedKmh": 12.93,
+      "surcharges": [],
+      "note": "클리블랜드 택시 요금(참고용)입니다(2023-07 기준). 기본 2.75달러(201.2m 포함), km당 1.39달러, 대기 시간당 18달러입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 시 조례 사이트를 직접 읽지 못해, 민간 요금 안내 사이트(2023년 7월 기준)의 값을 넣었습니다. 시 조례를 인용한 검색 결과와 숫자가 같습니다(기본 2.75달러, 1/8마일마다 0.28달러, 대기 시간당 18달러). 클리블랜드 공항에서 타면 3달러가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.taxifarefinder.com/info.php?city=Cleveland",
+      "effective": "2023-07",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Ohio"
+        ],
+        "cities": [
+          "Cleveland",
+          "Lakewood",
+          "Cleveland Heights",
+          "East Cleveland",
+          "Shaker Heights",
+          "Brooklyn"
+        ]
+      }
+    },
+    {
+      "id": "US-CINCINNATI",
+      "country": "US",
+      "region": "신시내티",
+      "regionEn": "CINCINNATI",
+      "population": 311097,
+      "lat": 39.103,
+      "lng": -84.512,
+      "radiusKm": 14,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 201.13,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 0.25,
+      "slowSpeedKmh": 24.14,
+      "surcharges": [],
+      "note": "신시내티 택시 요금(참고용)입니다(2024-03 기준). 기본 4달러, km당 1.24달러, 대기 시간당 30달러입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 시 조례를 직접 읽지 못해, 민간 요금 안내 사이트(2024년 3월 기준)의 값을 넣었습니다(기본 4달러, 마일당 2달러, 대기 분당 0.50달러). 2012년 시 인상안 기사와 숫자가 같습니다. 신시내티 공항은 켄터키주에 있어 요금이 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.taxifarefinder.com/info.php?city=Cincinnati-OH",
+      "effective": "2024-03",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Ohio"
+        ],
+        "cities": [
+          "Cincinnati",
+          "Norwood",
+          "St. Bernard",
+          "Cheviot"
+        ]
+      }
+    },
+    {
+      "id": "US-TUCSON",
+      "country": "US",
+      "region": "투손",
+      "regionEn": "TUCSON",
+      "population": 542629,
+      "lat": 32.22174,
+      "lng": -110.92648,
+      "radiusKm": 18,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 2.95,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 71.53,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 7.5,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 34.33,
+      "surcharges": [],
+      "note": "투손 택시 요금(참고용)입니다(2021-04 기준). 기본 2.95달러, km당 1.40달러, 대기 시간당 48달러입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 애리조나주는 택시 요금을 정하지 않아, 투손의 VIP Taxi 회사가 공개한 요금을 넣었습니다(2021년 4월: 기본 2.95달러, 마일당 2.25달러, 대기 분당 0.80달러). 그 뒤 올랐을 수 있습니다. 공항에서 타는 계약 택시는 기본 5.50달러, 최소 12달러로 알려져 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://viptaxi.com/?p=7076",
+      "effective": "2021-04",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Arizona"
+        ],
+        "cities": [
+          "Tucson",
+          "South Tucson",
+          "Oro Valley",
+          "Marana",
+          "Catalina Foothills",
+          "Casas Adobes",
+          "Sahuarita",
+          "Flowing Wells"
+        ],
+        "exclude": [
+          "Valle"
         ]
       }
     },
