@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 55,
+  "version": 56,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -90971,6 +90971,45 @@
         ],
         "exclude": [
           "El Cerrito Corona"
+        ]
+      }
+    },
+    {
+      "id": "US-MINNEAPOLIS",
+      "country": "US",
+      "region": "미니애폴리스",
+      "regionEn": "MINNEAPOLIS",
+      "population": 410939,
+      "lat": 44.97997,
+      "lng": -93.26384,
+      "radiusKm": 12,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 2.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 321.89,
+          "fare": 0.628
+        }
+      ],
+      "timeUnitSec": 94.2,
+      "timeFare": 0.628,
+      "slowSpeedKmh": 12.3,
+      "surcharges": [],
+      "note": "미니애폴리스 택시 요금입니다(2024 기준). 기본 2.50달러, km당 1.95달러, 대기 시간당 24달러입니다. 토론토시의 2024년 공식 비교 자료에 실린 미니애폴리스 택시 요금입니다: 기본 2.50달러, 1/5마일마다 0.628달러(마일당 3.14달러). 시가 해마다 조정하므로 지금은 조금 다를 수 있습니다. 대기 요금(분당 0.40달러)은 민간 자료 값입니다. 공항에서 타면 4달러가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.toronto.ca/legdocs/mmis/2024/ex/bgrd/backgroundfile-251319.pdf",
+      "effective": "2024",
+      "verified": "2026-12-20",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Minnesota"
+        ],
+        "cities": [
+          "Minneapolis"
         ]
       }
     },
