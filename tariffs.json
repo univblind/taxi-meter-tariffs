@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 110,
+  "version": 111,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -47810,6 +47810,161 @@
           "St Asaph",
           "Rhuddlan",
           "Corwen"
+        ]
+      }
+    },
+    {
+      "id": "GB-HEREFORDSHIRE",
+      "country": "GB",
+      "region": "헤리퍼드셔(헤리퍼드)",
+      "regionEn": "HEREFORDSHIRE",
+      "population": 187000,
+      "lat": 52.05684,
+      "lng": -2.71482,
+      "radiusKm": 18,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 921,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 57.5,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 18.2,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 11.37,
+      "surcharges": [],
+      "note": "헤리퍼드셔(헤리퍼드) 택시 요금입니다(2024-02-21 기준). 기본 3.50파운드(921m 포함), km당 1.74파운드, 대기 시간당 19.78파운드입니다. 헤리퍼드셔 의회의 택시 최고 요금입니다(2024년 2월 21일부터): 처음 921m 3.50파운드, 그 뒤 57.5m마다 0.10파운드(km당 약 1.74파운드), 대기 18.2초마다 0.10파운드. 심야와 공휴일은 1.5배, 성탄절·새해·부활절 기간은 2배인데, 심야가 몇 시부터인지 확인하지 못해 자동으로 더하지 않습니다. 3명째 승객부터 1명당 0.50파운드가 붙습니다. 2027년에 기본 3.70파운드, 54m마다 0.10파운드로 올리는 안이 의견 수렴 중입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://dmnews.co.uk/herefordshire-consults-on-proposed-2027-hackney-carriage-fare-changes/",
+      "effective": "2024-02-21",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England",
+          "Herefordshire"
+        ],
+        "cities": [
+          "Hereford",
+          "Leominster",
+          "Ross-on-Wye",
+          "Ledbury",
+          "Bromyard",
+          "Kington"
+        ],
+        "exclude": [
+          "Workington",
+          "Walkington",
+          "Ruskington",
+          "Packington",
+          "Oakington",
+          "Luckington",
+          "Lockington",
+          "High Bickington",
+          "Heckington",
+          "Ford",
+          "Eckington",
+          "Bulkington",
+          "Beckington",
+          "Kington Langley",
+          "Uckington",
+          "Cockington"
+        ]
+      }
+    },
+    {
+      "id": "GB-SEVENOAKS",
+      "country": "GB",
+      "region": "세븐오크스(켄트)",
+      "regionEn": "SEVENOAKS",
+      "population": 121000,
+      "lat": 51.27241,
+      "lng": 0.1909,
+      "radiusKm": 9,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4.2,
+      "baseDistanceM": 805,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.94,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "세븐오크스(켄트) 택시 요금입니다(2022-05-01 기준). 기본 4.20파운드(805m 포함), km당 1.86파운드입니다. 세븐오크스 지구 의회의 택시 요금표입니다(2022년 5월 1일부터): 처음 805m 4.20파운드, 그 뒤 161m마다 0.30파운드(km당 약 1.86파운드). 2026년 11월에 요금 조정 검토가 시작됐지만 새 요금은 아직 정해지지 않았습니다. 대기 요금과 밤 할증은 확인하지 못해 넣지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://dmnews.co.uk/sevenoaks-licensing-committee-to-consider-hackney-carriage-fare-tariff-changes/",
+      "effective": "2022-05-01",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England",
+          "Kent"
+        ],
+        "cities": [
+          "Sevenoaks",
+          "Swanley",
+          "Edenbridge",
+          "Westerham"
+        ],
+        "exclude": [
+          "Bridge"
+        ]
+      }
+    },
+    {
+      "id": "GB-CASTLEPOINT",
+      "country": "GB",
+      "region": "캐슬포인트(캔비아일랜드·벤플리트)",
+      "regionEn": "CASTLE POINT",
+      "population": 90000,
+      "lat": 51.52168,
+      "lng": 0.57959,
+      "radiusKm": 5,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 2.9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 149.7,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "캐슬포인트(캔비아일랜드·벤플리트) 택시 요금(참고용)입니다(2024-01-01 기준). 기본 2.90파운드, km당 1.34파운드입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 캐슬포인트 의회가 의견 수렴 자료에 실은 현행(2024년) 낮 요금 예시에서 계산한 참고용 요금입니다: 2마일 7.20파운드, 6마일 15.80파운드, 10마일 24.40파운드로, 약 2.90파운드에 1마일당 2.15파운드(km당 약 1.34파운드)가 붙는 셈입니다. 실제 기본요금과 간격은 확인하지 못해 짧은 거리는 조금 다를 수 있습니다. 약 10% 인상안(2마일 8파운드)이 의견 수렴 중이고, 저녁·밤·성탄절에는 더 비쌉니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://dmnews.co.uk/castle-point-consults-on-proposed-10-2-hackney-carriage-fare-increase/",
+      "effective": "2024-01-01",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "England",
+          "Essex"
+        ],
+        "cities": [
+          "Canvey Island",
+          "South Benfleet",
+          "Benfleet",
+          "Thundersley"
+        ],
+        "exclude": [
+          "Leigh",
+          "Fleet"
         ]
       }
     },
