@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 86,
+  "version": 87,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -88237,7 +88237,11 @@
           "Pomerania"
         ],
         "cities": [
-          "Gdańsk"
+          "Gdańsk",
+          "Gdynia",
+          "Rumia",
+          "Reda",
+          "Wejherowo"
         ],
         "exclude": [
           "Starogard Gdański",
@@ -88489,6 +88493,189 @@
         ],
         "cities": [
           "Lublin"
+        ]
+      }
+    },
+    {
+      "id": "PL-CHORZOW",
+      "country": "PL",
+      "region": "호주프",
+      "regionEn": "CHORZOW",
+      "population": 113000,
+      "lat": 50.30582,
+      "lng": 18.9742,
+      "radiusKm": 5,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 15,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 50
+        }
+      ],
+      "note": "호주프 택시 요금입니다(2022-05 기준). 기본 9즈워티, km당 4즈워티, 대기 시간당 60즈워티입니다. 22~6시 km당 6즈워티 / 일요일 6~22시 km당 6즈워티. 호주프 시의회가 정한 택시 최고 요금입니다(2022년 4월 결의: 기본 9즈워티, km당 4즈워티, 밤·일요일·공휴일 6즈워티, 대기 시간당 60즈워티). 밤 시간(22~6시)은 폴란드의 일반 기준으로 넣었습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.tubachorzowa.pl/artykul/12329,nowe-maksymalne-ceny-za-przewozy-taksowkami-w-chorzowie",
+      "effective": "2022-05",
+      "verified": "2026-12-21",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Silesia",
+          "Silesian Voivodeship",
+          "Śląskie",
+          "Województwo śląskie"
+        ],
+        "cities": [
+          "Chorzów",
+          "Chorzow"
+        ]
+      }
+    },
+    {
+      "id": "PL-SOPOT",
+      "country": "PL",
+      "region": "소포트",
+      "regionEn": "SOPOT",
+      "population": 35000,
+      "lat": 54.4418,
+      "lng": 18.56003,
+      "radiusKm": 4,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 13,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 20,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 12,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 40
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 40
+        }
+      ],
+      "note": "소포트 택시 요금입니다(2023 기준). 기본 13즈워티, km당 5즈워티, 대기 시간당 60즈워티입니다. 22~6시 km당 7즈워티 / 일요일 6~22시 km당 7즈워티. 소포트 시의회가 2023년에 정한 택시 최고 요금입니다(기본 13즈워티, km당 5즈워티, 밤·일요일·공휴일 7즈워티, 대기 시간당 60즈워티). 2025년 전문 보고서의 표에서 확인했습니다. 밤 시간(22~6시)은 폴란드의 일반 기준으로 넣었습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://raportorium.pl/wp-content/uploads/2025/09/Raport-ZDG-TOR-Maksymalne-stawki-w-przewozach-taksowkami-vpopr.pdf",
+      "effective": "2023",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Pomerania",
+          "Pomeranian Voivodeship",
+          "Pomorskie",
+          "Województwo pomorskie"
+        ],
+        "cities": [
+          "Sopot"
+        ]
+      }
+    },
+    {
+      "id": "PL-RZESZOW",
+      "country": "PL",
+      "region": "제슈프",
+      "regionEn": "RZESZOW",
+      "population": 198000,
+      "lat": 50.04132,
+      "lng": 21.99901,
+      "radiusKm": 10,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 13.33,
+      "minFare": 15,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 50
+        }
+      ],
+      "note": "제슈프 택시 요금입니다(2026-12-20 기준). 기본 9즈워티, km당 3즈워티, 대기 시간당 40즈워티, 최저 15즈워티입니다. 22~6시 km당 4.50즈워티 / 일요일 6~22시 km당 4.50즈워티. 제슈프 택시 회사 Radio Taxi 19 191이 공개한 요금입니다(기본 9즈워티, km당 3즈워티, 밤 22~6시와 일요일·공휴일 4.50즈워티, 대기 시간당 40즈워티, 최소 15즈워티). 회사마다 다를 수 있습니다. 시의회가 2024년 10월부터 최고 요금을 정해 두었고, 보도된 상한은 기본 10즈워티에 km당 4.50즈워티(밤 6즈워티)입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.taxi19191rzeszow.pl/cennik",
+      "effective": "2026-12-20",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Subcarpathia",
+          "Subcarpathian Voivodeship",
+          "Podkarpackie",
+          "Województwo podkarpackie"
+        ],
+        "cities": [
+          "Rzeszów",
+          "Rzeszow"
+        ],
+        "exclude": [
+          "Krzeszów"
         ]
       }
     },
