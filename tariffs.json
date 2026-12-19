@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 79,
+  "version": 80,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -94218,6 +94218,89 @@
           "Sault Ste. Marie",
           "Sault Sainte Marie",
           "Sault Ste Marie"
+        ]
+      }
+    },
+    {
+      "id": "CA-MEDICINEHAT",
+      "country": "CA",
+      "region": "메디신햇",
+      "regionEn": "MEDICINE HAT",
+      "population": 63000,
+      "lat": 50.03928,
+      "lng": -110.67661,
+      "radiusKm": 10,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 21.05,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 17.1,
+      "surcharges": [],
+      "note": "메디신햇 택시 요금입니다(2022-10-04 기준). 기본 4캐나다 달러, km당 2캐나다 달러, 대기 시간당 34.20캐나다 달러입니다. 메디신햇시 조례(4617호, 2022년 10월 4일 개정)가 정한 택시 요금 상한입니다(1~4명: 기본 최대 4달러, 100m마다 0.20달러, 대기 분당 0.57달러, 세금 포함). 5명 이상이 타는 밴은 기본 최대 8달러입니다. 시 밖으로 나가는 구간은 기사와 정한 값입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.medicinehat.ca/media/w1ynrbmy/4617.pdf",
+      "effective": "2022-10-04",
+      "verified": "2026-12-20",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Alberta",
+          "AB"
+        ],
+        "cities": [
+          "Medicine Hat",
+          "Redcliff"
+        ]
+      }
+    },
+    {
+      "id": "CA-FORTMCMURRAY",
+      "country": "CA",
+      "region": "포트맥머리",
+      "regionEn": "FORT MCMURRAY",
+      "population": 68000,
+      "lat": 56.72676,
+      "lng": -111.38103,
+      "radiusKm": 15,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 52,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 52,
+          "fare": 0.15
+        }
+      ],
+      "timeUnitSec": 15,
+      "timeFare": 0.15,
+      "slowSpeedKmh": 12.48,
+      "surcharges": [],
+      "note": "포트맥머리 택시 요금입니다(2022 기준). 기본 5캐나다 달러(52m 포함), km당 2.88캐나다 달러, 대기 시간당 36캐나다 달러입니다. 우드버펄로 지방자치단체 조례(22/006호)가 정한 미터 요금 상한입니다(처음 52m 5달러, 그 뒤 52m마다 0.15달러, 대기 분당 0.60달러). 기사는 미터 대신 정액을 받을 수도 있는데, 그때는 타기 전에 값을 알려야 합니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.rmwb.ca/media/kjskhry3/bylaw-2022006-vehicle-for-hire-bylaw.pdf",
+      "effective": "2022",
+      "verified": "2026-12-20",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Alberta",
+          "AB"
+        ],
+        "cities": [
+          "Fort McMurray",
+          "Wood Buffalo",
+          "Regional Municipality of Wood Buffalo"
         ]
       }
     },
