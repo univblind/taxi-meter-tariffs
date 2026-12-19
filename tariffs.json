@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 123,
+  "version": 124,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -90267,6 +90267,254 @@
         ],
         "exclude": [
           "Linares de la Sierra"
+        ]
+      }
+    },
+    {
+      "id": "ES-ARRECIFE",
+      "country": "ES",
+      "region": "아레시페(란사로테)",
+      "regionEn": "ARRECIFE",
+      "population": 65000,
+      "lat": 28.96302,
+      "lng": -13.54769,
+      "radiusKm": 4,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.05,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 62.5,
+          "fare": 0.05
+        }
+      ],
+      "timeUnitSec": 11.25,
+      "timeFare": 0.05,
+      "slowSpeedKmh": 20,
+      "surcharges": [
+        {
+          "name": "Nocturna 22-06",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 15,
+          "baseFare": 3.65
+        },
+        {
+          "name": "Festivo (domingo)",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "baseFare": 3.15
+        }
+      ],
+      "note": "아레시페(란사로테) 택시 요금입니다(2025-05-27 기준). 기본 3.05유로(1000m 포함), km당 0.80유로, 대기 시간당 16유로입니다. 22~6시 기본 3.65유로, km당 0.92유로 / 일요일 6~22시 기본 3.15유로. 카나리아 정부가 승인한 아레시페 시내 택시 요금입니다(2025년 5월 27일 시행): 낮 6~22시는 처음 1km 3.05유로, 그 뒤 km당 0.80유로, 대기 시간당 16유로. 밤 22~6시는 기본 3.65유로, km당 0.92유로, 일요일·공휴일은 기본 3.15유로입니다. 전화 호출 0.50유로, 로스마르몰레스 부두 출입 1.20유로가 더 붙습니다. 시내를 벗어나면 시외 요금이 적용됩니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://sede.gobiernodecanarias.org/boc/boc-a-2025-103-1920.pdf",
+      "effective": "2025-05-27",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Canary Islands",
+          "Canarias",
+          "Islas Canarias"
+        ],
+        "cities": [
+          "Arrecife"
+        ]
+      }
+    },
+    {
+      "id": "ES-SANTALUCIA",
+      "country": "ES",
+      "region": "산타루시아데티라하나(베신다리오)",
+      "regionEn": "SANTA LUCIA DE TIRAJANA",
+      "population": 75000,
+      "lat": 27.84628,
+      "lng": -15.44627,
+      "radiusKm": 5,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 1032,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 62.5,
+          "fare": 0.05
+        }
+      ],
+      "timeUnitSec": 11.34,
+      "timeFare": 0.05,
+      "slowSpeedKmh": 19.84,
+      "surcharges": [
+        {
+          "name": "Nocturna 22-06",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 6.25,
+          "baseFare": 3.5
+        },
+        {
+          "name": "Festivo (domingo)",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "baseFare": 3.5
+        }
+      ],
+      "note": "산타루시아데티라하나(베신다리오) 택시 요금입니다(2024-07-05 기준). 기본 3유로(1032m 포함), km당 0.80유로, 대기 시간당 15.87유로입니다. 22~6시 기본 3.50유로, km당 0.85유로 / 일요일 6~22시 기본 3.50유로. 카나리아 정부가 승인한 산타루시아데티라하나(베신다리오) 시내 택시 요금입니다(2024년 7월 5일 시행): 낮 6~22시는 처음 약 1km 3유로, 그 뒤 km당 0.80유로, 대기 시간당 15.87유로. 밤 22~6시와 공휴일은 기본 3.50유로이고 밤에는 km당 0.85유로입니다. 전화 호출은 0.50유로가 더 붙습니다. 시내를 벗어나면 시외 요금이 적용됩니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://sede.gobiernodecanarias.org/boc/boc-a-2024-130-2149.pdf",
+      "effective": "2024-07-05",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Canary Islands",
+          "Canarias",
+          "Islas Canarias"
+        ],
+        "cities": [
+          "Santa Lucía de Tirajana",
+          "Santa Lucía",
+          "Vecindario",
+          "Sardina",
+          "El Doctoral"
+        ]
+      }
+    },
+    {
+      "id": "ES-PUERTOROSARIO",
+      "country": "ES",
+      "region": "푸에르토델로사리오(푸에르테벤투라)",
+      "regionEn": "PUERTO DEL ROSARIO",
+      "population": 43000,
+      "lat": 28.50038,
+      "lng": -13.86272,
+      "radiusKm": 5,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.7,
+      "baseDistanceM": 1017,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 71.43,
+          "fare": 0.05
+        }
+      ],
+      "timeUnitSec": 11.76,
+      "timeFare": 0.05,
+      "slowSpeedKmh": 21.87,
+      "surcharges": [
+        {
+          "name": "Nocturna 22-06",
+          "startHour": 22,
+          "endHour": 6,
+          "baseFare": 3.5
+        },
+        {
+          "name": "Festivo (domingo)",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "baseFare": 3.5
+        }
+      ],
+      "note": "푸에르토델로사리오(푸에르테벤투라) 택시 요금입니다(2024-01-24 기준). 기본 2.70유로(1017m 포함), km당 0.70유로, 대기 시간당 15.30유로입니다. 22~6시 기본 3.50유로 / 일요일 6~22시 기본 3.50유로. 카나리아 정부가 승인한 푸에르토델로사리오 시내 택시 요금입니다(2024년 1월 24일 시행): 낮 6~22시는 처음 약 1km 2.70유로, 밤 22~6시와 공휴일은 3.50유로. 그 뒤 km당 0.70유로, 대기 시간당 15.30유로는 밤낮이 같습니다. 전화 호출은 0.50유로가 더 붙습니다. 시내를 벗어나면 시외 요금이 적용됩니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://sede.gobiernodecanarias.org/boc/boc-a-2024-016-372.pdf",
+      "effective": "2024-01-24",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Canary Islands",
+          "Canarias",
+          "Islas Canarias"
+        ],
+        "cities": [
+          "Puerto del Rosario"
+        ]
+      }
+    },
+    {
+      "id": "ES-MASPALOMAS",
+      "country": "ES",
+      "region": "마스팔로마스·플라야델잉글레스(산바르톨로메데티라하나)",
+      "regionEn": "SAN BARTOLOME DE TIRAJANA  MASPALOMAS",
+      "population": 54000,
+      "lat": 27.76056,
+      "lng": -15.58602,
+      "radiusKm": 8,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.4,
+      "baseDistanceM": 1032,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 71.43,
+          "fare": 0.05
+        }
+      ],
+      "timeUnitSec": 12.41,
+      "timeFare": 0.05,
+      "slowSpeedKmh": 20.72,
+      "surcharges": [
+        {
+          "name": "Nocturna 22-06",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 7.14,
+          "baseFare": 3
+        },
+        {
+          "name": "Festivo (domingo)",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "baseFare": 3
+        }
+      ],
+      "note": "마스팔로마스·플라야델잉글레스(산바르톨로메데티라하나) 택시 요금입니다(2020-11-05 기준). 기본 2.40유로(1032m 포함), km당 0.70유로, 대기 시간당 14.50유로입니다. 22~6시 기본 3유로, km당 0.75유로 / 일요일 6~22시 기본 3유로. 카나리아 정부가 승인한 산바르톨로메데티라하나(마스팔로마스·플라야델잉글레스) 시내 택시 요금입니다(2020년 11월 고시, 그 뒤의 새 고시는 찾지 못해 지금은 더 올랐을 수 있습니다): 낮 6~22시는 처음 약 1km 2.40유로, 그 뒤 km당 0.70유로, 대기 시간당 14.50유로. 밤 22~6시와 공휴일은 기본 3유로이고 밤에는 km당 0.75유로입니다. 전화 호출 0.50유로, 짐 0.40유로가 더 붙습니다. 시내를 벗어나면 시외 요금이 적용됩니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://sede.gobiernodecanarias.org/boc/boc-a-2020-226-4057.pdf",
+      "effective": "2020-11-05",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Canary Islands",
+          "Canarias",
+          "Islas Canarias"
+        ],
+        "cities": [
+          "San Bartolomé de Tirajana",
+          "Maspalomas",
+          "Playa del Inglés",
+          "San Fernando",
+          "San Agustín",
+          "Meloneras",
+          "El Tablero"
+        ],
+        "exclude": [
+          "San Bartolomé"
         ]
       }
     },
