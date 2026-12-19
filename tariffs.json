@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 102,
+  "version": 103,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -19330,8 +19330,8 @@
         "unit": "city"
       },
       "review": {
-        "on": "2026-12-31",
-        "why": "경남의 일부 군(의령·창녕·남해·하동·거창)이 2026년 안에 요금을 조정할 예정이라 아직 요금표가 없습니다."
+        "on": "2027-01-31",
+        "why": "경남의 일부 군(의령·창녕·거창)이 요금을 조정할 예정이라 아직 요금표가 없습니다."
       },
       "population": 3200000
     },
@@ -19403,10 +19403,158 @@
         }
       ],
       "review": {
-        "on": "2026-12-31",
-        "why": "경남의 일부 군(의령·창녕·남해·하동·거창)이 2026년 안에 요금을 조정할 예정이라 아직 요금표가 없습니다."
+        "on": "2027-01-31",
+        "why": "경남의 일부 군(의령·창녕·거창)이 요금을 조정할 예정이라 아직 요금표가 없습니다."
       },
       "population": 3200000
+    },
+    {
+      "id": "KR-GN-NAMHAE",
+      "country": "KR",
+      "region": "경남 남해",
+      "regionEn": "NAMHAE",
+      "match": {
+        "regions": [
+          "경상남도",
+          "Gyeongsangnam-do",
+          "South Gyeongsang"
+        ],
+        "cities": [
+          "남해군",
+          "Namhae"
+        ]
+      },
+      "lat": 34.8377,
+      "lng": 127.8924,
+      "radiusKm": 12,
+      "currency": "KRW",
+      "symbol": "₩",
+      "decimals": 0,
+      "baseFare": 4700,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 133,
+          "fare": 150
+        }
+      ],
+      "timeUnitSec": 34,
+      "timeFare": 150,
+      "slowSpeedKmh": 15,
+      "surcharges": [
+        {
+          "name": "심야",
+          "startHour": 0,
+          "endHour": 4,
+          "percent": 20
+        }
+      ],
+      "note": "경상남도 남해 중형택시 요금. 현재 기본 2km 4,700원, 133m당 150원, 시속 15km 이하 34초당 150원, 심야 할증 0~4시 20%. 2027-01-01부터 기본 5,500원, 128m당 150원, 30초당 150원, 심야 할증 22~4시 20%로 오릅니다(남해군 2026-12-18 발표). 사업구역 밖으로 나가면 그 구간에 시계외 할증 30%가 붙습니다. 거리·시간 단가 150원은 군 지역 복합할증이 이미 들어간 값입니다. 유료도로 통행료는 승객이 실비로 냅니다.",
+      "verified": "2026-12-20",
+      "source": "https://www.viva100.com/article/20261218500204",
+      "confidence": "medium",
+      "outOfArea": {
+        "percent": 30,
+        "unit": "city"
+      },
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "baseFare": 5500,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 128,
+                "fare": 150
+              }
+            ],
+            "timeUnitSec": 30,
+            "surcharges": [
+              {
+                "name": "심야",
+                "startHour": 22,
+                "endHour": 4,
+                "percent": 20
+              }
+            ],
+            "source": "https://www.viva100.com/article/20261218500204"
+          }
+        }
+      ],
+      "population": 40000,
+      "effective": "2023"
+    },
+    {
+      "id": "KR-GN-HADONG",
+      "country": "KR",
+      "region": "경남 하동",
+      "regionEn": "HADONG",
+      "match": {
+        "regions": [
+          "경상남도",
+          "Gyeongsangnam-do",
+          "South Gyeongsang"
+        ],
+        "cities": [
+          "하동군",
+          "Hadong"
+        ]
+      },
+      "lat": 35.0674,
+      "lng": 127.7513,
+      "radiusKm": 12,
+      "currency": "KRW",
+      "symbol": "₩",
+      "decimals": 0,
+      "baseFare": 5000,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 130,
+          "fare": 150
+        }
+      ],
+      "timeUnitSec": 31,
+      "timeFare": 150,
+      "slowSpeedKmh": 15,
+      "surcharges": [
+        {
+          "name": "심야",
+          "startHour": 0,
+          "endHour": 4,
+          "percent": 20
+        }
+      ],
+      "note": "경상남도 하동 중형택시 요금. 현재 기본 2km 5,000원이고, 2027-01-01부터 기본 5,500원(도 기본운임 4,600원 + 하동군 복합할증), 2km를 넘으면 128m당 150원, 시속 15km 이하 30초당 150원으로 오릅니다(하동군 발표). 지금의 거리·시간 단가는 기사에 없어 2023년 경남 군 지역 기준(130m·31초당 150원)으로 넣었습니다. 심야 할증 20%, 시계외 할증 30%는 그대로인데, 심야 시간대는 기사에 없어 0~4시로 넣었습니다. 거리·시간 단가 150원은 군 지역 복합할증이 이미 들어간 값입니다.",
+      "verified": "2026-12-20",
+      "source": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2503201",
+      "confidence": "medium",
+      "outOfArea": {
+        "percent": 30,
+        "unit": "city"
+      },
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "baseFare": 5500,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 128,
+                "fare": 150
+              }
+            ],
+            "timeUnitSec": 30,
+            "source": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2503201"
+          }
+        }
+      ],
+      "population": 41000,
+      "effective": "2023"
     },
     {
       "id": "KR-GB-POHANG",
