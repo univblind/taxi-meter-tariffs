@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 66,
+  "version": 67,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -34522,6 +34522,65 @@
           "Nghe An Province"
         ],
         "wholeRegion": true
+      }
+    },
+    {
+      "id": "VN-LONGXUYEN",
+      "country": "VN",
+      "region": "롱쑤옌·락자(안장성)",
+      "regionEn": "LONG XUYEN",
+      "population": 286140,
+      "lat": 10.38639,
+      "lng": 105.43518,
+      "radiusKm": 14,
+      "currency": "VND",
+      "symbol": "₫",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 0,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 20000,
+          "unitM": 8.33,
+          "fare": 100
+        },
+        {
+          "uptoM": null,
+          "unitM": 11.76,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "롱쑤옌·락자(안장성) 택시 요금(참고용)입니다(2026 기준). 기본 0동, 20km까지 km당 12,000동, 그 뒤 km당 8,500동입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 롱쑤옌의 현지 택시 회사 두 곳이 공개한 참고 요금입니다(km당 12,000동, 20km를 넘는 구간은 8,500동). 회사에 따라 기본요금 10,000~15,000동이 따로 붙을 수 있습니다. 락자·쩌우독도 비슷한 수준입니다. 대기 요금은 확인하지 못해 넣지 않았습니다. 장거리 구간은 정액으로 받는 일이 많습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.taxilongxuyen.net/blog/so-sanh-taxi-dien-long-xuyen",
+      "effective": "2026",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "An Giang",
+          "Tỉnh An Giang",
+          "An Giang Province",
+          "Kien Giang",
+          "Kiên Giang",
+          "Tỉnh Kiên Giang",
+          "Kien Giang Province"
+        ],
+        "cities": [
+          "Long Xuyen",
+          "Long Xuyên",
+          "Thành phố Long Xuyên",
+          "Rach Gia",
+          "Rạch Giá",
+          "Thành phố Rạch Giá",
+          "Chau Doc",
+          "Châu Đốc",
+          "Ha Tien",
+          "Hà Tiên"
+        ]
       }
     },
     {
