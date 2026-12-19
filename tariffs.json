@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 121,
+  "version": 122,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -89746,7 +89746,9 @@
         ],
         "cities": [
           "Roquetas de Mar",
-          "Aguadulce"
+          "Aguadulce",
+          "Vícar",
+          "Vicar"
         ]
       }
     },
@@ -89879,6 +89881,129 @@
         "cities": [
           "Úbeda",
           "Ubeda"
+        ]
+      }
+    },
+    {
+      "id": "ES-MAIRENA",
+      "country": "ES",
+      "region": "마이레나델알하라페",
+      "regionEn": "MAIRENA DEL ALJARAFE",
+      "population": 47000,
+      "lat": 37.34461,
+      "lng": -6.06391,
+      "radiusKm": 3,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.41,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 7.87,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.74,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 16.28,
+      "minFare": 5.17,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 (noche)",
+          "startHour": 21,
+          "endHour": 7,
+          "percent": 24.41,
+          "baseFare": 1.72
+        },
+        {
+          "name": "Tarifa 2 (sábados, domingos y festivos)",
+          "startHour": 7,
+          "endHour": 21,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 24.41,
+          "baseFare": 1.72
+        }
+      ],
+      "note": "마이레나델알하라페 택시 요금입니다(2026-01-22 기준). 기본 1.41유로, km당 1.27유로, 대기 시간당 20.74유로, 최저 5.17유로입니다. 21~7시 기본 1.72유로, km당 1.58유로 / 일·토요일 7~21시 기본 1.72유로, km당 1.58유로. 안달루시아 자치정부가 승인한 마이레나델알하라페(세비야 근교) 시내 택시 요금입니다(2026년 1월 22일 결정): 평일 7~21시는 기본 1.41유로, km당 1.27유로, 대기 시간당 20.74유로, 최저 5.17유로. 밤 21~7시와 주말·공휴일은 기본 1.72유로, km당 1.58유로, 최저 5.75유로입니다. 전화로 부르면 기본요금 대신 3.30유로가 적용됩니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.juntadeandalucia.es/boja/2026/45/BOJA26-045-00002-963-01_00332187.pdf",
+      "effective": "2026-01-22",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Andalusia",
+          "Andalucía"
+        ],
+        "cities": [
+          "Mairena del Aljarafe"
+        ]
+      }
+    },
+    {
+      "id": "ES-MEDINASIDONIA",
+      "country": "ES",
+      "region": "메디나시도니아",
+      "regionEn": "MEDINA SIDONIA",
+      "population": 12000,
+      "lat": 36.45695,
+      "lng": -5.92717,
+      "radiusKm": 5,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 12.5,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 2.65,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 16.98,
+      "minFare": 3.01,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 (noche)",
+          "startHour": 22,
+          "endHour": 7,
+          "percent": 18.75,
+          "baseFare": 2.38
+        },
+        {
+          "name": "Tarifa 2 (sábados, domingos y festivos)",
+          "startHour": 7,
+          "endHour": 22,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 18.75,
+          "baseFare": 2.38
+        }
+      ],
+      "note": "메디나시도니아 택시 요금입니다(2026-06-19 기준). 기본 2유로, km당 0.80유로, 대기 시간당 13.57유로, 최저 3.01유로입니다. 22~7시 기본 2.38유로, km당 0.95유로 / 일·토요일 7~22시 기본 2.38유로, km당 0.95유로. 안달루시아 자치정부가 승인한 메디나시도니아 시내 택시 요금입니다(2026년 6월 19일 결정): 평일 7~22시는 기본 2유로, km당 0.80유로, 대기 시간당 13.57유로, 최저 3.01유로. 그 밖의 시간(밤·주말로 넣었습니다)은 기본 2.38유로, km당 0.95유로, 최저 3.62유로이고, 축제 등에는 더 비싼 요금(기본 2.85유로)이 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.juntadeandalucia.es/boja/2026/131/BOJA26-131-00002-8509-01_00339741.pdf",
+      "effective": "2026-06-19",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Andalusia",
+          "Andalucía"
+        ],
+        "cities": [
+          "Medina Sidonia",
+          "Medina-Sidonia"
         ]
       }
     },
