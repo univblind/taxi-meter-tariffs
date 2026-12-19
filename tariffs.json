@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 72,
+  "version": 73,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -105917,6 +105917,60 @@
           "Bagmati Province",
           "Bagmati",
           "बागमती प्रदेश"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "NP-POKHARA",
+      "country": "NP",
+      "region": "포카라(간다키주)",
+      "regionEn": "POKHARA",
+      "population": 600000,
+      "lat": 28.2096,
+      "lng": 83.9856,
+      "radiusKm": 25,
+      "currency": "NPR",
+      "symbol": "Rs",
+      "symbolAfter": false,
+      "decimals": 0,
+      "baseFare": 80,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 15000,
+          "unitM": 200,
+          "fare": 11
+        },
+        {
+          "uptoM": null,
+          "unitM": 255.81,
+          "fare": 11
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Night",
+          "startHour": 21,
+          "endHour": 4,
+          "percent": 54.55
+        }
+      ],
+      "note": "포카라(간다키주) 택시 요금입니다(2026-05-06 기준). 기본 80네팔 루피, 15km까지 km당 55네팔 루피, 그 뒤 km당 43네팔 루피입니다. 21~4시 km당 85네팔 루피. 간다키주 정부가 정한 휘발유 미터 택시 요금입니다(2026년 5월 6일부터: 기본 80루피, 200m마다 11루피, 15km를 넘으면 km당 43루피, 밤에는 200m마다 17루피). 밤 시간대는 기사에 나오지 않아 카트만두와 같은 밤 9시~새벽 4시로 넣었습니다. 대기 요금은 확인하지 못해 넣지 않았습니다. 포카라 공항에서 타는 택시는 200m마다 12루피입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.ratopati.com/story/561357/car-rental-has-increased-in-gandaki-how-much-has-it-increased",
+      "effective": "2026-05-06",
+      "verified": "2026-12-20",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Gandaki Province",
+          "Gandaki",
+          "Gandaki Pradesh",
+          "गण्डकी प्रदेश",
+          "गण्डकी"
         ],
         "wholeRegion": true
       }
