@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 138,
+  "version": 139,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -69824,6 +69824,313 @@
         ],
         "exclude": [
           "Roßla"
+        ]
+      }
+    },
+    {
+      "id": "DE-KREIS-OSTHOLSTEIN",
+      "country": "DE",
+      "region": "오스트홀슈타인 군(팀멘도르퍼슈트란트·페마른·오이틴)",
+      "regionEn": "KREIS OSTHOLSTEIN",
+      "population": 203000,
+      "lat": 54.13756,
+      "lng": 10.61814,
+      "radiusKm": 25,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 3000,
+          "unitM": 38.46,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 41.67,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 15.38,
+      "surcharges": [
+        {
+          "name": "Nacht 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 9.94,
+          "baseFare": 4.6
+        },
+        {
+          "name": "Sonn- und Feiertag",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 9.94,
+          "baseFare": 4.6
+        }
+      ],
+      "note": "오스트홀슈타인 군(팀멘도르퍼슈트란트·페마른·오이틴) 택시 요금입니다(2024-08-01 기준). 기본 4.40유로, 3km까지 km당 2.60유로, 그 뒤 km당 2.40유로, 대기 시간당 40유로입니다. 22~6시 기본 4.60유로, 3km까지 km당 2.90유로, 그 뒤 km당 2.60유로 / 일요일 6~22시 기본 4.60유로, 3km까지 km당 2.90유로, 그 뒤 km당 2.60유로. 오스트홀슈타인 군이 정한 택시 요금입니다(2024년 8월 1일 시행, 군 안에서는 정해진 값 그대로 받음): 월~토 6~22시는 기본 4.40유로, 3km까지 km당 2.60유로, 그 뒤 2.40유로. 밤 22~6시와 일요일·공휴일은 기본 4.60유로, 3km까지 km당 2.90유로, 그 뒤 2.60유로. 대기 시간당 40유로입니다. 차고지 마을로 돌아가지 않는 방향으로 부르면 오는 거리 요금이 붙을 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.kreis-oh.de/media/custom/3906_1264_1.PDF",
+      "effective": "2024-08-01",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Schleswig-Holstein"
+        ],
+        "cities": [
+          "Eutin",
+          "Bad Schwartau",
+          "Neustadt in Holstein",
+          "Timmendorfer Strand",
+          "Scharbeutz",
+          "Heiligenhafen",
+          "Fehmarn",
+          "Burg auf Fehmarn",
+          "Oldenburg in Holstein",
+          "Grömitz",
+          "Malente",
+          "Ratekau",
+          "Stockelsdorf",
+          "Ahrensbök"
+        ],
+        "exclude": [
+          "Burg"
+        ]
+      }
+    },
+    {
+      "id": "DE-KREIS-STORMARN",
+      "country": "DE",
+      "region": "슈토르마른 군(아렌스부르크·바트올데슬로·라인베크)",
+      "regionEn": "KREIS STORMARN",
+      "population": 246000,
+      "lat": 53.67429,
+      "lng": 10.23721,
+      "radiusKm": 16,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 50,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 10,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 18,
+      "surcharges": [],
+      "note": "슈토르마른 군(아렌스부르크·바트올데슬로·라인베크) 택시 요금입니다(2018-01-01 기준). 기본 3유로, km당 2유로, 대기 시간당 36유로입니다. 슈토르마른 군이 정한 택시 요금입니다(2018년 1월 1일 시행, 그 뒤의 새 조례는 찾지 못해 지금은 더 올랐을 수 있습니다): 기본 3유로, km당 2유로, 대기 시간당 36유로. 5명 이상이 큰 차에 타면 km당 약 2.45유로입니다. 차고지 마을로 돌아가지 않는 방향으로 부르면 오는 거리에 km당 1유로가 붙을 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.kreis-stormarn.de/files/aktuelles/bekanntmachungen/2017/Befoerderungsentgelte2018.pdf",
+      "effective": "2018-01-01",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Schleswig-Holstein"
+        ],
+        "cities": [
+          "Ahrensburg",
+          "Bad Oldesloe",
+          "Reinbek",
+          "Glinde",
+          "Bargteheide",
+          "Reinfeld",
+          "Großhansdorf",
+          "Barsbüttel",
+          "Oststeinbek",
+          "Trittau"
+        ],
+        "exclude": [
+          "Heide",
+          "Einfeld",
+          "Büttel",
+          "Burg"
+        ]
+      }
+    },
+    {
+      "id": "DE-LK-OSTERHOLZ",
+      "country": "DE",
+      "region": "오스터홀츠 군(오스터홀츠샤름베크·릴리엔탈·보르프스베데)",
+      "regionEn": "LANDKREIS OSTERHOLZ",
+      "population": 116000,
+      "lat": 53.22777,
+      "lng": 8.79518,
+      "radiusKm": 14,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 6.7,
+      "baseDistanceM": 800,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 35.71,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 9.47,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 13.58,
+      "minFare": 6.7,
+      "surcharges": [],
+      "note": "오스터홀츠 군(오스터홀츠샤름베크·릴리엔탈·보르프스베데) 택시 요금입니다(2025-02-01 기준). 기본 6.70유로(800m 포함), km당 2.80유로, 대기 시간당 38유로, 최저 6.70유로입니다. 오스터홀츠 군이 정한 택시 요금입니다(2025년 2월 1일 시행): 처음 800m 6.70유로, 그 뒤 km당 2.80유로, 대기 시간당 38유로. 밤 요금은 따로 없습니다. 5명 이상이 타는 대형 택시를 부르면 7.50유로가 더 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.landkreis-osterholz.de/downloads/datei/YzNiZTAzZTE5MzcxYWI2OFpkeExKRXFGOTBFNkcvTmxBOUtKaGw5RHQ2WXB4T2JicXpDM0Nlb2VGVXJ1ejFqdUdoa1BJYUIyRS9CVWRndmZtNEpoSmlPQ2ZySUZiNGhBdlRiNkFqUW0wWnZiWkE0VEZQWkpmdkNUMVlRYXJGcWd1SCtJRVpZWHVHSlM2c2FSYjhWOVZ2d0FNM3A2MEFRTFNiZ2llUmkyS3EvamhmTVdqcVkrRFdvdlN0RkhoUGMzVHNRUms4bXZiSFpjdEhKUHpRVjhCdEZyVW9sWUlud0FJRTNqUGc9PQ",
+      "effective": "2025-02-01",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Lower Saxony",
+          "Niedersachsen"
+        ],
+        "cities": [
+          "Osterholz-Scharmbeck",
+          "Lilienthal",
+          "Ritterhude",
+          "Schwanewede",
+          "Worpswede",
+          "Grasberg",
+          "Hambergen"
+        ],
+        "exclude": [
+          "Bergen"
+        ]
+      }
+    },
+    {
+      "id": "DE-LK-ALZEY-WORMS",
+      "country": "DE",
+      "region": "알차이보름스 군(알차이·뵈르슈타트)",
+      "regionEn": "LANDKREIS ALZEY-WORMS",
+      "population": 131000,
+      "lat": 49.74657,
+      "lng": 8.11513,
+      "radiusKm": 14,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 65.22,
+          "fare": 0.15
+        }
+      ],
+      "timeUnitSec": 15.43,
+      "timeFare": 0.15,
+      "slowSpeedKmh": 15.22,
+      "surcharges": [
+        {
+          "name": "Nachttarif 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 8.7
+        }
+      ],
+      "note": "알차이보름스 군(알차이·뵈르슈타트) 택시 요금입니다(2024-04-01 기준). 기본 3.60유로, km당 2.30유로, 대기 시간당 35유로입니다. 22~6시 km당 2.50유로. 알차이보름스 군이 정한 택시 요금입니다(2024년 4월 1일 시행): 기본 3.60유로, km당 2.30유로(밤 22~6시는 2.50유로), 대기 시간당 35유로. 전화로 부르면 오는 거리에 km당 1.50유로가 붙을 수 있습니다. 개와 50kg까지의 짐은 추가금이 없습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.kreis-alzey-worms.de/fileadmin/Politik/Satzungen_Richtlinien/Abteilung_3/Rechtsverordnung_ueber_die_Festsetzung_der_Befoerderungsentgelte_und_Befoerderungsbedingungen_fuer_den_Gelegenheitsverkehr_und_Taxen_im_Landkreis_Alzey-Worms.pdf",
+      "effective": "2024-04-01",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Rheinland-Pfalz",
+          "Rhineland-Palatinate"
+        ],
+        "cities": [
+          "Alzey",
+          "Wörrstadt",
+          "Osthofen",
+          "Saulheim",
+          "Westhofen",
+          "Eich",
+          "Wöllstein"
+        ],
+        "exclude": [
+          "Speicher",
+          "Sefferweich",
+          "Schweich",
+          "Schleich",
+          "Reichweiler",
+          "Reichenberg",
+          "Reichenbach-Steegen",
+          "Reichenbach",
+          "Reich",
+          "Offenbach an der Queich",
+          "Neichen",
+          "Malbergweich",
+          "Geichlingen",
+          "Eichenbach",
+          "Eichen",
+          "Eichelhardt",
+          "Oberehe-Stroheich"
+        ]
+      }
+    },
+    {
+      "id": "DE-SPEYER",
+      "country": "DE",
+      "region": "슈파이어",
+      "regionEn": "SPEYER",
+      "population": 51000,
+      "lat": 49.31724,
+      "lng": 8.4312,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 3000,
+          "unitM": 38.46,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 41.67,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12.86,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 10.77,
+      "surcharges": [],
+      "note": "슈파이어 택시 요금입니다(2023-04-01 기준). 기본 4유로, 3km까지 km당 2.60유로, 그 뒤 km당 2.40유로, 대기 시간당 28유로입니다. 슈파이어 시가 정한 택시 요금입니다(2023년 4월 1일 시행): 기본 4유로, 3km까지 km당 2.60유로, 그 뒤 2.40유로, 대기 시간당 28유로. 밤 요금은 따로 없습니다. 5명 이상이 타는 대형 택시는 5유로가 더 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.speyer.de/de/rathaus/verwaltung/ortsrechtssammlung/4.1.2-rvo-taxenverkehr-2023.pdf?cid=3n31",
+      "effective": "2023-04-01",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Rheinland-Pfalz",
+          "Rhineland-Palatinate"
+        ],
+        "cities": [
+          "Speyer"
+        ],
+        "exclude": [
+          "Hochspeyer"
         ]
       }
     },
