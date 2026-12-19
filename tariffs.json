@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 89,
+  "version": 90,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -67497,6 +67497,140 @@
           "Vorarlberg"
         ],
         "wholeRegion": true
+      }
+    },
+    {
+      "id": "AT-STPOELTEN",
+      "country": "AT",
+      "region": "장크트푈텐",
+      "regionEn": "ST  POLTEN",
+      "population": 60000,
+      "lat": 48.2047,
+      "lng": 15.6256,
+      "radiusKm": 8,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 141.98,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 35,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 14.6,
+      "surcharges": [],
+      "note": "장크트푈텐 택시 요금입니다(2024-07-01 기준). 기본 4.90유로, km당 2.11유로, 대기 시간당 30.86유로입니다. 니더외스터라이히 주지사가 정한 장크트푈텐 택시 법정 요금입니다(2024-07-01 시행): 기본 4.9유로, 142m마다 0.3유로, 대기 35초마다 0.3유로. 25kg이 넘는 짐은 추가 요금이 있습니다. 시 경계를 넘어가면 거리 요금이 1.8~2배로 올라가는데 반영하지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.wko.at/noe/transport-verkehr/befoerderungsgewerbe-personenkraftwagen/taxitarife-st-poelten.pdf",
+      "effective": "2024-07-01",
+      "verified": "2026-12-21",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Lower Austria",
+          "Niederösterreich"
+        ],
+        "cities": [
+          "St. Pölten",
+          "Sankt Pölten",
+          "St. Polten",
+          "Sankt Polten"
+        ]
+      }
+    },
+    {
+      "id": "AT-BADEN",
+      "country": "AT",
+      "region": "바덴",
+      "regionEn": "BADEN BEI WIEN",
+      "population": 26000,
+      "lat": 48.00543,
+      "lng": 16.23264,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 141.98,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 35,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 14.6,
+      "surcharges": [],
+      "note": "바덴 택시 요금입니다(2024-07-01 기준). 기본 4.90유로, km당 2.11유로, 대기 시간당 30.86유로입니다. 니더외스터라이히 주지사가 정한 바덴 지구(바덴·트라이스키르헨·바트푀슬라우 등) 택시 법정 요금입니다(2024-07-01 시행): 기본 4.9유로, 142m마다 0.3유로, 대기 35초마다 0.3유로. 25kg이 넘는 짐은 추가 요금이 있습니다. 시 경계를 넘어가면 거리 요금이 1.8~2배로 올라가는데 반영하지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.wko.at/noe/transport-verkehr/befoerderungsgewerbe-personenkraftwagen/taxitarif-baden.pdf",
+      "effective": "2024-07-01",
+      "verified": "2026-12-21",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Lower Austria",
+          "Niederösterreich"
+        ],
+        "cities": [
+          "Baden",
+          "Baden bei Wien",
+          "Traiskirchen",
+          "Bad Vöslau",
+          "Ebreichsdorf",
+          "Berndorf",
+          "Kottingbrunn",
+          "Pfaffstätten"
+        ]
+      }
+    },
+    {
+      "id": "AT-WRNEUSTADT",
+      "country": "AT",
+      "region": "비너노이슈타트",
+      "regionEn": "WIENER NEUSTADT",
+      "population": 48000,
+      "lat": 47.80485,
+      "lng": 16.23196,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 127.96,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 22.5,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 20.47,
+      "surcharges": [],
+      "note": "비너노이슈타트 택시 요금입니다(2023-03-01 기준). 기본 4.30유로, km당 1.56유로, 대기 시간당 32유로입니다. 니더외스터라이히 주지사가 정한 비너노이슈타트 택시 법정 요금입니다(2023-03-01 시행): 기본 4.3유로, 128m마다 0.2유로, 대기 22.5초마다 0.2유로. 25kg이 넘는 짐은 추가 요금이 있습니다. 시 경계를 넘어가면 거리 요금이 1.8~2배로 올라가는데 반영하지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.wko.at/noe/transport-verkehr/befoerderungsgewerbe-personenkraftwagen/taxitarife-wr-neustadt.pdf",
+      "effective": "2023-03-01",
+      "verified": "2026-12-21",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Lower Austria",
+          "Niederösterreich"
+        ],
+        "cities": [
+          "Wiener Neustadt",
+          "Wr. Neustadt"
+        ]
       }
     },
     {
