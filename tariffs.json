@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 46,
+  "version": 47,
   "updated": "2026-12-19",
   "countries": [
     {
@@ -36256,6 +36256,75 @@
           "Pondicherry",
           "புதுச்சேரி",
           "पुदुच्चेरी"
+        ],
+        "wholeRegion": true,
+        "exclude": [
+          "Kolkata",
+          "কলকাতা",
+          "Howrah",
+          "হাওড়া",
+          "Bidhannagar",
+          "বিধাননগর",
+          "New Town",
+          "নিউ টাউন",
+          "Ahmedabad",
+          "અમદાવાદ",
+          "Pune",
+          "पुणे",
+          "Pimpri-Chinchwad",
+          "पिंपरी-चिंचवड",
+          "Aurangabad",
+          "Chhatrapati Sambhajinagar",
+          "Sambhajinagar",
+          "औरंगाबाद",
+          "छत्रपती संभाजीनगर",
+          "Nagpur",
+          "नागपूर",
+          "Nashik",
+          "नाशिक",
+          "Indore",
+          "इंदौर",
+          "Lucknow",
+          "लखनऊ"
+        ]
+      }
+    },
+    {
+      "id": "IN-JAMMUKASHMIR",
+      "country": "IN",
+      "region": "잠무카슈미르(스리나가르·잠무)",
+      "regionEn": "SRINAGAR",
+      "population": 1206419,
+      "lat": 34.08565,
+      "lng": 74.80555,
+      "radiusKm": 40,
+      "currency": "INR",
+      "symbol": "₹",
+      "decimals": 0,
+      "baseFare": 25,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 50,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "잠무카슈미르(스리나가르·잠무) 택시 요금(참고용)입니다(2026-04-29 기준). 기본 25루피(1000m 포함), km당 20루피입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 잠무카슈미르 정부가 2026년 4월에 고시한 전기 오토릭샤 요금입니다(첫 1km 25루피, 그 뒤 km당 20루피). 휘발유 오토릭샤와 택시는 같은 때 18% 올랐지만 금액을 확인하지 못해, 실제 요금은 이와 다를 수 있습니다. 미터 없이 흥정하는 일이 많습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://kashmirreader.com/2026/04/30/jk-govt-clears-18-transport-fare-hike-across-ut/",
+      "effective": "2026-04-29",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Jammu and Kashmir",
+          "Jammu & Kashmir",
+          "Jammu and Kashmīr",
+          "जम्मू और कश्मीर",
+          "जम्मू कश्मीर"
         ],
         "wholeRegion": true,
         "exclude": [
@@ -90171,6 +90240,45 @@
         "cities": [
           "Little Rock",
           "North Little Rock"
+        ]
+      }
+    },
+    {
+      "id": "US-LINCOLN",
+      "country": "US",
+      "region": "링컨",
+      "regionEn": "LINCOLN",
+      "population": 295178,
+      "lat": 40.8,
+      "lng": -96.66696,
+      "radiusKm": 14,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 2.9,
+      "baseDistanceM": 146.3,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 146.31,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 20,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 26.34,
+      "surcharges": [],
+      "note": "링컨 택시 요금입니다(2020-03-15 기준). 기본 2.90달러(146.3m 포함), km당 1.37달러, 대기 시간당 36달러입니다. 네브래스카주 공공서비스위원회가 승인한 링컨의 Capital Cab 회사 요금입니다(2020년 3월): 기본 2.90달러, 1/11마일마다 0.20달러, 대기 분당 0.60달러. 시 밖으로 나가면 마일당 2.50달러입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://psc.nebraska.gov/sites/psc.nebraska.gov/files/doc/B-1999%20Mike%27s%20Capital%20Cab%2C%20LLC%20-%20Rate%20Sheet.pdf",
+      "effective": "2020-03-15",
+      "verified": "2026-12-19",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Nebraska"
+        ],
+        "cities": [
+          "Lincoln"
         ]
       }
     },
