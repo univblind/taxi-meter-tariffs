@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 139,
+  "version": 140,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -70131,6 +70131,116 @@
         ],
         "exclude": [
           "Hochspeyer"
+        ]
+      }
+    },
+    {
+      "id": "DE-LK-UELZEN",
+      "country": "DE",
+      "region": "윌첸 군(윌첸·바트베벤젠)",
+      "regionEn": "LANDKREIS UELZEN",
+      "population": 93000,
+      "lat": 52.96572,
+      "lng": 10.56111,
+      "radiusKm": 16,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 40,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 12,
+      "surcharges": [],
+      "note": "윌첸 군(윌첸·바트베벤젠) 택시 요금입니다(2024-01-01 기준). 기본 4유로, km당 2.50유로, 대기 시간당 30유로입니다. 윌첸 군이 정한 택시 요금입니다(2024년부터 적용되는 조례 전문): 기본 4유로, km당 2.50유로, 대기 시간당 30유로. 밤 요금은 따로 없고, 짐과 동물은 추가금이 없습니다. 차고지에서 5km 넘게 떨어진 곳으로 부르면 구역마다 6.25유로의 호출 추가금이 붙을 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.landkreis-uelzen.de/Portaldata/2/Resources/landkreis_uelzen/amt_36/gewerblicher_kraftverkehr/Taxenordnung_ab_2024_Volltext.pdf",
+      "effective": "2024-01-01",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Lower Saxony",
+          "Niedersachsen"
+        ],
+        "cities": [
+          "Uelzen",
+          "Bad Bevensen",
+          "Bienenbüttel",
+          "Ebstorf",
+          "Bad Bodenteich",
+          "Suderburg"
+        ],
+        "exclude": [
+          "Elze",
+          "Burg"
+        ]
+      }
+    },
+    {
+      "id": "DE-LK-HEIDENHEIM",
+      "country": "DE",
+      "region": "하이덴하임 군(하이덴하임·깅엔)",
+      "regionEn": "LANDKREIS HEIDENHEIM",
+      "population": 134000,
+      "lat": 48.67798,
+      "lng": 10.15162,
+      "radiusKm": 12,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 34.48,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 8.18,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 15.17,
+      "minFare": 4,
+      "surcharges": [
+        {
+          "name": "Nachttarif 21-5",
+          "startHour": 21,
+          "endHour": 5,
+          "baseFare": 4.2
+        }
+      ],
+      "note": "하이덴하임 군(하이덴하임·깅엔) 택시 요금입니다(2024-10-01 기준). 기본 3.90유로, km당 2.90유로, 대기 시간당 44유로, 최저 4유로입니다. 21~5시 기본 4.20유로. 하이덴하임 군청이 정한 택시 요금입니다(2024년 10월 1일 시행): 낮 5~21시는 기본 3.90유로, 밤 21~5시는 4.20유로. 손님을 태우고 가는 거리는 km당 2.90유로, 대기 시간당 44유로입니다. 차고지 마을 밖으로 부르면 오는 거리에 km당 1.70유로가 붙을 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://landkreis-heidenheim.de/site/LRA-HDH-Internet/get/documents_E-704265123/lra-hdh/LRA_HDH_Bibliothek_Internet/%C3%96ffentliche%20Bekanntmachungen/Rechtsverordnungen/Rechtsverordnung%20des%20Landratsamtes%20Heidenheim%20%C3%BCber%20die%20Festsetzung%20der%20Bef%C3%B6rderungsentgelte%20f%C3%BCr%20den%20Gelegenheitsverkehr%20mit%20Taxen%20im%20Landkreis%20Heidenheim%20%28Taxitarif-Verordnung%29%20vom%2022.07.2024,%20ver%C3%B6ffentlicht%20am%2013.08.2024%20%28PDF%29.pdf",
+      "effective": "2024-10-01",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Baden-Wurttemberg",
+          "Baden-Württemberg"
+        ],
+        "cities": [
+          "Heidenheim an der Brenz",
+          "Heidenheim",
+          "Giengen an der Brenz",
+          "Giengen",
+          "Herbrechtingen",
+          "Niederstotzingen",
+          "Königsbronn",
+          "Gerstetten"
+        ],
+        "exclude": [
+          "Stetten",
+          "Engen"
         ]
       }
     },
