@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 114,
+  "version": 115,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -48314,6 +48314,133 @@
           "Mere",
           "Ford",
           "Dorchester on Thames"
+        ]
+      }
+    },
+    {
+      "id": "GB-LOWESTOFT",
+      "country": "GB",
+      "region": "로스토프트(이스트서퍽 북부)",
+      "regionEn": "EAST SUFFOLK  NORTH  - LOWESTOFT",
+      "population": 120000,
+      "lat": 52.4752,
+      "lng": 1.7516,
+      "radiusKm": 12,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 805,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 114.29,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 45,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 9.14,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 23-07",
+          "startHour": 23,
+          "endHour": 7,
+          "percent": 17.89,
+          "baseFare": 4.4
+        },
+        {
+          "name": "Tariff 2 Sunday",
+          "startHour": 7,
+          "endHour": 23,
+          "days": [
+            0
+          ],
+          "percent": 17.89,
+          "baseFare": 4.4
+        }
+      ],
+      "note": "로스토프트(이스트서퍽 북부) 택시 요금입니다(2026-12-20 기준). 기본 4파운드(805m 포함), km당 1.75파운드, 대기 시간당 16파운드입니다. 23~7시 기본 4.40파운드, km당 2.06파운드 / 일요일 7~23시 기본 4.40파운드, km당 2.06파운드. 이스트서퍽 의회 홈페이지의 북부 구역(로스토프트 쪽) 택시 요금표입니다: 7~23시는 처음 805m 4파운드, 그 뒤 114m 또는 45초마다 0.20파운드(km당 약 1.75파운드). 밤 23~7시와 일요일·공휴일은 처음 640m 4.40파운드, 그 뒤 97m 또는 30초마다 0.20파운드입니다. 5명째 승객부터 1명당 0.80파운드가 붙고, 성탄절·새해에는 기본 7파운드입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.eastsuffolk.gov.uk/licensing/taxi-and-private-hire-licensing/taxi-and-private-hire-licence-fees-and-fare-tariffs",
+      "effective": "2026-12-20",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England",
+          "Suffolk"
+        ],
+        "cities": [
+          "Lowestoft",
+          "Beccles",
+          "Bungay",
+          "Halesworth",
+          "Southwold",
+          "Oulton Broad",
+          "Kessingland"
+        ],
+        "exclude": [
+          "Worth",
+          "Toft",
+          "Hale"
+        ]
+      }
+    },
+    {
+      "id": "GB-FELIXSTOWE",
+      "country": "GB",
+      "region": "펠릭스토(이스트서퍽 남부)",
+      "regionEn": "EAST SUFFOLK  SOUTH  - FELIXSTOWE",
+      "population": 125000,
+      "lat": 51.9617,
+      "lng": 1.3511,
+      "radiusKm": 12,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.8,
+      "baseDistanceM": 640,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 182.82,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 25,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 26.33,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 22:30-05:30",
+          "startHour": 22.5,
+          "endHour": 5.5,
+          "percent": 11.06,
+          "baseFare": 4.5
+        }
+      ],
+      "note": "펠릭스토(이스트서퍽 남부) 택시 요금입니다(2026-12-20 기준). 기본 3.80파운드(640m 포함), km당 1.09파운드, 대기 시간당 28.80파운드입니다. 22.5~5.5시 기본 4.50파운드, km당 1.22파운드. 이스트서퍽 의회 홈페이지의 남부 구역(펠릭스토·우드브리지 쪽) 택시 요금표입니다: 5시 30분~22시 30분은 처음 640m 3.80파운드, 그 뒤 183m 또는 25초마다 0.20파운드(km당 약 1.09파운드). 밤 22시 30분~5시 30분은 처음 640m 4.50파운드, 그 뒤 165m 또는 25초마다 0.20파운드입니다. 4명째 승객부터 1명당 0.30파운드, 공휴일은 50%, 성탄절·새해 첫날은 100%가 더 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.eastsuffolk.gov.uk/licensing/taxi-and-private-hire-licensing/taxi-and-private-hire-licence-fees-and-fare-tariffs",
+      "effective": "2026-12-20",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England",
+          "Suffolk"
+        ],
+        "cities": [
+          "Felixstowe",
+          "Woodbridge",
+          "Leiston",
+          "Saxmundham",
+          "Aldeburgh",
+          "Framlingham",
+          "Kesgrave",
+          "Martlesham"
+        ],
+        "exclude": [
+          "Bridge"
         ]
       }
     },
