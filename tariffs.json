@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 57,
+  "version": 58,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -91054,6 +91054,154 @@
         "cities": [
           "Spokane",
           "Spokane Valley"
+        ]
+      }
+    },
+    {
+      "id": "US-KANSASCITY",
+      "country": "US",
+      "region": "캔자스시티",
+      "regionEn": "KANSAS CITY",
+      "population": 508090,
+      "lat": 39.09973,
+      "lng": -94.57857,
+      "radiusKm": 20,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 2.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.92,
+          "fare": 0.21
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "캔자스시티 택시 요금(참고용)입니다. 기본 2.50달러, km당 1.31달러입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 시 공식 요금표를 읽지 못해, 민간 요금 안내 사이트 두 곳에서 일치하는 값을 넣었습니다(기본 2.50달러, 마일당 약 2.10달러). 대기 요금은 자료마다 달라(시간당 21~40달러) 넣지 않았으니 막히는 길에서는 실제 요금이 더 나옵니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.taxifarefinder.com/info.php?city=KC",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Missouri",
+          "Kansas"
+        ],
+        "cities": [
+          "Kansas City",
+          "Independence",
+          "Overland Park",
+          "Olathe",
+          "Lee's Summit",
+          "Shawnee",
+          "Blue Springs",
+          "Lenexa",
+          "Leawood",
+          "Gladstone",
+          "Raytown"
+        ],
+        "exclude": [
+          "Arkansas City",
+          "Summit",
+          "Park City",
+          "Overland"
+        ]
+      }
+    },
+    {
+      "id": "US-MILWAUKEE",
+      "country": "US",
+      "region": "밀워키",
+      "regionEn": "MILWAUKEE",
+      "population": 563305,
+      "lat": 43.0389,
+      "lng": -87.90647,
+      "radiusKm": 15,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 2.75,
+      "baseDistanceM": 160.9,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.98,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 42.86,
+      "timeFare": 0.25,
+      "slowSpeedKmh": 13.52,
+      "surcharges": [],
+      "note": "밀워키 택시 요금(참고용)입니다. 기본 2.75달러(160.9m 포함), km당 1.55달러, 대기 시간당 21달러입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 시 공식 요금표를 읽지 못해, 민간 요금 안내 사이트 두 곳에서 일치하는 값을 넣었습니다(기본 2.75달러, 1/10마일마다 0.25달러, 대기 분당 0.35달러). 회사마다 다를 수 있습니다. 공항에서 타면 1달러가 붙고 최소 10달러이며, 승객이 한 명 늘 때마다 1달러가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.taxifarefinder.com/info.php?city=Milwaukee",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Wisconsin"
+        ],
+        "cities": [
+          "Milwaukee",
+          "Wauwatosa",
+          "West Allis",
+          "Greenfield",
+          "Shorewood",
+          "Whitefish Bay",
+          "Glendale",
+          "Cudahy",
+          "St. Francis",
+          "South Milwaukee"
+        ],
+        "exclude": [
+          "Dale",
+          "Shorewood Hills"
+        ]
+      }
+    },
+    {
+      "id": "US-DETROIT",
+      "country": "US",
+      "region": "디트로이트",
+      "regionEn": "DETROIT",
+      "population": 645705,
+      "lat": 42.33143,
+      "lng": -83.04575,
+      "radiusKm": 16,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 2.5,
+      "baseDistanceM": 201.2,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 201.21,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 45,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 16.1,
+      "surcharges": [],
+      "note": "디트로이트 택시 요금(참고용)입니다(2024-03 기준). 기본 2.50달러(201.2m 포함), km당 0.99달러, 대기 시간당 16달러입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 시 공식 요금표를 읽지 못해, 민간 요금 안내 사이트(2024년 3월 기준)와 지역 기사에서 일치하는 값을 넣었습니다(기본 2.50달러, 마일당 1.60달러). 오래 바뀌지 않은 요금이라 실제로는 미터 대신 정액을 부르는 일이 있습니다. 유류 할증 2달러가 붙을 수 있고, 공항 택시는 최소 18달러일 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.taxifarefinder.com/info.php?city=Detroit",
+      "effective": "2024-03",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Michigan"
+        ],
+        "cities": [
+          "Detroit",
+          "Hamtramck",
+          "Highland Park",
+          "Dearborn"
+        ],
+        "exclude": [
+          "Detroit Beach"
         ]
       }
     },
