@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 117,
+  "version": 118,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -68457,6 +68457,354 @@
         "cities": [
           "Gießen",
           "Giessen"
+        ]
+      }
+    },
+    {
+      "id": "DE-HANAU",
+      "country": "DE",
+      "region": "하나우",
+      "regionEn": "HANAU",
+      "population": 101000,
+      "lat": 50.13423,
+      "lng": 8.91418,
+      "radiusKm": 8,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 43.48,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 17.39,
+      "surcharges": [],
+      "note": "하나우 택시 요금(참고용)입니다(2023-02-01 기준). 기본 4유로, km당 2.30유로, 대기 시간당 40유로입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 하나우 택시 요금의 참고용 값입니다. 요금 안내 사이트 두 곳이 같은 낮 요금을 싣고 있습니다(2023년 2월부터): 기본 4유로, km당 2.30유로(밤낮 같음), 대기 시간당 40유로. 대형 택시는 7유로가 더 붙습니다. 조례 원문은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.taxi-rechner.de/taxitarif-hanau/135",
+      "effective": "2023-02-01",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Hessen",
+          "Hesse"
+        ],
+        "cities": [
+          "Hanau",
+          "Maintal",
+          "Bruchköbel"
+        ]
+      }
+    },
+    {
+      "id": "DE-ESSLINGEN",
+      "country": "DE",
+      "region": "에슬링겐",
+      "regionEn": "ESSLINGEN",
+      "population": 95000,
+      "lat": 48.73961,
+      "lng": 9.30473,
+      "radiusKm": 10,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.2,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 4000,
+          "unitM": 33.33,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 40,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 9.47,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 12.67,
+      "surcharges": [],
+      "note": "에슬링겐 택시 요금(참고용)입니다(2022-10-01 기준). 기본 4.20유로, 4km까지 km당 3유로, 그 뒤 km당 2.50유로, 대기 시간당 38유로입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 에슬링겐 택시 요금의 참고용 값입니다. 요금 안내 사이트 두 곳이 같은 낮 요금을 싣고 있습니다(2022년 10월부터): 기본 4.20유로, 4km까지 km당 3유로, 그 뒤 2.50유로, 대기 시간당 38유로. 2022년 요금이라 그사이 바뀌었을 수 있습니다. 조례 원문은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.taxi-rechner.de/taxitarif-esslingen/120",
+      "effective": "2022-10-01",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Baden-Württemberg"
+        ],
+        "cities": [
+          "Esslingen",
+          "Esslingen am Neckar",
+          "Ostfildern",
+          "Nürtingen",
+          "Kirchheim unter Teck",
+          "Filderstadt",
+          "Leinfelden-Echterdingen"
+        ]
+      }
+    },
+    {
+      "id": "DE-WILHELMSHAVEN",
+      "country": "DE",
+      "region": "빌헬름스하펜",
+      "regionEn": "WILHELMSHAVEN",
+      "population": 76000,
+      "lat": 53.52998,
+      "lng": 8.11253,
+      "radiusKm": 8,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 5.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 37.04,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 14.82,
+      "surcharges": [
+        {
+          "name": "Nachttarif 22-06",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 3.7
+        },
+        {
+          "name": "Nachttarif Sonntag",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 3.7
+        }
+      ],
+      "note": "빌헬름스하펜 택시 요금(참고용)입니다(2024-06-01 기준). 기본 5.50유로, km당 2.70유로, 대기 시간당 40유로입니다. 22~6시 km당 2.80유로 / 일요일 6~22시 km당 2.80유로. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 빌헬름스하펜 택시 요금의 참고용 값입니다. 요금 안내 사이트 두 곳이 같은 낮 요금을 싣고 있습니다(2024년 6월부터): 기본 5.50유로, km당 2.70유로, 대기 시간당 40유로. 밤 22~6시와 일요일은 km당 2.80유로입니다(밤 기본요금은 두 사이트가 달라 낮 기본요금을 그대로 썼습니다). 조례 원문은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.taxi-rechner.de/taxitarif-wilhelmshaven/137",
+      "effective": "2024-06-01",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Niedersachsen",
+          "Lower Saxony"
+        ],
+        "cities": [
+          "Wilhelmshaven"
+        ]
+      }
+    },
+    {
+      "id": "DE-WORMS",
+      "country": "DE",
+      "region": "보름스",
+      "regionEn": "WORMS",
+      "population": 84000,
+      "lat": 49.63278,
+      "lng": 8.35916,
+      "radiusKm": 8,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 40,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 10,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 14.4,
+      "surcharges": [],
+      "note": "보름스 택시 요금(참고용)입니다(2022-08-01 기준). 기본 3.90유로, km당 2.50유로, 대기 시간당 36유로입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 보름스 택시 요금의 참고용 값입니다. 요금 안내 사이트 두 곳이 같은 낮 요금을 싣고 있습니다(2022년 8월부터): 기본 3.90유로, km당 2.50유로(밤낮 같음), 대기 시간당 36유로. 2022년 요금이라 그사이 바뀌었을 수 있습니다. 조례 원문은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.taxi-rechner.de/taxitarif-worms/141",
+      "effective": "2022-08-01",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Rheinland-Pfalz",
+          "Rhineland-Palatinate"
+        ],
+        "cities": [
+          "Worms"
+        ]
+      }
+    },
+    {
+      "id": "DE-MARBURG",
+      "country": "DE",
+      "region": "마르부르크",
+      "regionEn": "MARBURG",
+      "population": 77000,
+      "lat": 50.80904,
+      "lng": 8.77069,
+      "radiusKm": 8,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 1000,
+          "unitM": 33.33,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 40,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 10,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 12,
+      "surcharges": [],
+      "note": "마르부르크 택시 요금(참고용)입니다(2025-02-01 기준). 기본 3.70유로, 1km까지 km당 3유로, 그 뒤 km당 2.50유로, 대기 시간당 36유로입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 마르부르크 택시 요금의 참고용 값입니다. 요금 안내 사이트 두 곳이 같은 낮 요금을 싣고 있습니다(2025년 2월부터): 기본 3.70유로, 첫 1km 3유로, 그 뒤 km당 2.50유로(밤낮 같음), 대기 시간당 36유로. 대형 택시는 7유로가 더 붙습니다. 조례 원문은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.taxi-rechner.de/taxitarif-marburg/93",
+      "effective": "2025-02-01",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Hessen",
+          "Hesse"
+        ],
+        "cities": [
+          "Marburg",
+          "Marburg an der Lahn"
+        ]
+      }
+    },
+    {
+      "id": "DE-LUENEBURG",
+      "country": "DE",
+      "region": "뤼네부르크",
+      "regionEn": "LUNEBURG",
+      "population": 78000,
+      "lat": 53.2509,
+      "lng": 10.41409,
+      "radiusKm": 8,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 8.57,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 14,
+      "surcharges": [
+        {
+          "name": "Nachttarif 23-06",
+          "startHour": 23,
+          "endHour": 6,
+          "baseFare": 6.8
+        }
+      ],
+      "note": "뤼네부르크 택시 요금(참고용)입니다(2026-04-01 기준). 기본 4.90유로, km당 3유로, 대기 시간당 42유로입니다. 23~6시 기본 6.80유로. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 뤼네부르크 택시 요금의 참고용 값입니다. 요금 안내 사이트 두 곳이 같은 낮 요금을 싣고 있습니다(2026년 4월부터): 기본 4.90유로(밤 23~6시는 6.80유로), km당 3유로, 대기 시간당 42유로. 대형 택시는 7유로가 더 붙습니다. 조례 원문은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.taxi-rechner.de/taxitarif-luneburg/103",
+      "effective": "2026-04-01",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Niedersachsen",
+          "Lower Saxony"
+        ],
+        "cities": [
+          "Lüneburg",
+          "Lueneburg"
+        ],
+        "exclude": [
+          "Burg"
+        ]
+      }
+    },
+    {
+      "id": "DE-CELLE",
+      "country": "DE",
+      "region": "첼레",
+      "regionEn": "CELLE",
+      "population": 70000,
+      "lat": 52.62264,
+      "lng": 10.08047,
+      "radiusKm": 8,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 3000,
+          "unitM": 33.33,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 38.46,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 13.33,
+      "surcharges": [
+        {
+          "name": "Nachttarif 22-06",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 7.18,
+          "baseFare": 5.5
+        },
+        {
+          "name": "Nachttarif Sonntag",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 7.18,
+          "baseFare": 5.5
+        }
+      ],
+      "note": "첼레 택시 요금(참고용)입니다(2025-02-01 기준). 기본 5유로, 3km까지 km당 3유로, 그 뒤 km당 2.60유로, 대기 시간당 40유로입니다. 22~6시 기본 5.50유로, 3km까지 km당 3.20유로, 그 뒤 km당 2.80유로 / 일요일 6~22시 기본 5.50유로, 3km까지 km당 3.20유로, 그 뒤 km당 2.80유로. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 첼레 택시 요금의 참고용 값입니다. 요금 안내 사이트 두 곳이 같은 낮 요금을 싣고 있습니다(2025년 2월부터): 기본 5유로, 3km까지 km당 3유로, 그 뒤 2.60유로, 대기 시간당 40유로. 밤 22~6시와 일요일은 기본 5.50유로, km당 3.20유로·2.80유로입니다. 조례 원문은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.taxi-rechner.de/taxitarif-celle/99",
+      "effective": "2025-02-01",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Niedersachsen",
+          "Lower Saxony"
+        ],
+        "cities": [
+          "Celle"
         ]
       }
     },
