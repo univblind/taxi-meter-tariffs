@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 95,
+  "version": 96,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -46742,6 +46742,150 @@
           "Bourn",
           "Beaminster",
           "Axminster"
+        ]
+      }
+    },
+    {
+      "id": "GB-RENFREWSHIRE",
+      "country": "GB",
+      "region": "렌프루셔(페이즐리·글래스고 공항)",
+      "regionEn": "RENFREWSHIRE",
+      "population": 180000,
+      "lat": 55.84566,
+      "lng": -4.42393,
+      "radiusKm": 10,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4.8,
+      "baseDistanceM": 805,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 208.48,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 72,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 10.42,
+      "surcharges": [
+        {
+          "name": "After midnight Sun-Thu +£2.20",
+          "startHour": 0,
+          "endHour": 5,
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "flat": 2.2
+        },
+        {
+          "name": "After midnight Fri-Sat +£2.70",
+          "startHour": 0,
+          "endHour": 5,
+          "days": [
+            5,
+            6
+          ],
+          "flat": 2.7
+        }
+      ],
+      "note": "렌프루셔(페이즐리·글래스고 공항) 택시 요금입니다(2026-10-12 기준). 기본 4.80파운드(805m 포함), km당 1.44파운드, 대기 시간당 15파운드입니다. 일·월·화·수·목요일 0~5시 2.20파운드 추가 / 금·토요일 0~5시 2.70파운드 추가. 렌프루셔 의회가 정한 택시 요금입니다(2026년 10월 12일 시행): 반 마일(약 805m)까지 4.80파운드, 그 뒤 208m마다 0.30파운드(km당 약 1.44파운드), 대기 2분마다 0.50파운드. 자정~새벽 5시에 타면 2.20파운드(금·토요일 2.70파운드)가 더 붙습니다. 5명 이상이 타면 요금의 3분의 1이 더 붙고, 글래스고 공항에서는 공항이 정한 승하차 요금이 따로 붙습니다. 렌프루셔 밖으로 나가는 요금은 타기 전에 기사와 정합니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://publicnoticeportal.uk/notice/statutory/6ab39804e0a8f1d37d57b1df",
+      "effective": "2026-10-12",
+      "verified": "2026-12-21",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Scotland",
+          "Renfrewshire"
+        ],
+        "cities": [
+          "Paisley",
+          "Renfrew",
+          "Johnstone",
+          "Erskine",
+          "Linwood",
+          "Glasgow Airport",
+          "Bishopton",
+          "Houston",
+          "Bridge of Weir",
+          "Elderslie"
+        ]
+      }
+    },
+    {
+      "id": "GB-NORTHAYRSHIRE",
+      "country": "GB",
+      "region": "노스에어셔(어바인·킬위닝·라그스)",
+      "regionEn": "NORTH AYRSHIRE",
+      "population": 135000,
+      "lat": 55.6116,
+      "lng": -4.66964,
+      "radiusKm": 14,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 1207,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 69.98,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 20,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 12.6,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 00-07",
+          "startHour": 0,
+          "endHour": 7,
+          "percent": 30.44,
+          "baseFare": 4.5
+        },
+        {
+          "name": "Tariff 2 Sunday",
+          "startHour": 7,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 30.44,
+          "baseFare": 4.5
+        }
+      ],
+      "note": "노스에어셔(어바인·킬위닝·라그스) 택시 요금입니다(2026-05-04 기준). 기본 4파운드(1207m 포함), km당 1.43파운드, 대기 시간당 18파운드입니다. 0~7시 기본 4.50파운드, km당 1.86파운드 / 일요일 7~24시 기본 4.50파운드, km당 1.86파운드. 노스에어셔 의회가 정한 택시 최고 요금입니다(2026년 5월 4일 시행): 처음 3/4마일(약 1.2km) 4파운드, 그 뒤 1마일당 2.30파운드(km당 약 1.43파운드), 대기 20초마다 0.10파운드. 자정~아침 7시와 일요일·공휴일은 처음 3/4마일 4.50파운드, 그 뒤 1마일당 3파운드입니다. 5명 이상이 타거나 노스에어셔 안의 다른 구역으로 가면 50%가 더 붙습니다. 공고문에서 파운드 기호가 깨져 있어 숫자를 문맥으로 읽었습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://publicnoticeportal.uk/notice/statutory/69e8b824d37626e0dc54b6a0",
+      "effective": "2026-05-04",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Scotland",
+          "North Ayrshire"
+        ],
+        "cities": [
+          "Irvine",
+          "Kilwinning",
+          "Saltcoats",
+          "Ardrossan",
+          "Stevenston",
+          "Largs",
+          "Kilbirnie",
+          "Beith",
+          "Dalry",
+          "West Kilbride",
+          "Brodick"
+        ],
+        "exclude": [
+          "New Stevenston"
         ]
       }
     },
