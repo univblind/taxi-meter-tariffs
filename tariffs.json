@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 76,
+  "version": 77,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -86674,7 +86674,9 @@
       "confidence": "high",
       "match": {
         "regions": [
-          "Oslo"
+          "Oslo",
+          "Oslo fylke",
+          "Oslo County"
         ],
         "exclude": [
           "Lillestrøm",
@@ -86684,6 +86686,10 @@
           "Sandvika",
           "Ski",
           "Moss"
+        ],
+        "wholeRegion": true,
+        "cities": [
+          "Oslo"
         ]
       }
     },
@@ -86805,6 +86811,98 @@
           "Bjørnafjorden",
           "Os",
           "Voss"
+        ]
+      }
+    },
+    {
+      "id": "NO-MAKSPRIS",
+      "country": "NO",
+      "region": "노르웨이(오슬로·베르겐 밖)",
+      "regionEn": "NORWAY (OUTSIDE OSLO, BERGEN)",
+      "population": 217000,
+      "lat": 63.4305,
+      "lng": 10.3951,
+      "radiusKm": 40,
+      "currency": "NOK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 62,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 10000,
+          "unitM": 76.34,
+          "fare": 1
+        },
+        {
+          "uptoM": null,
+          "unitM": 43.86,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 6.62,
+      "timeFare": 1,
+      "slowSpeedKmh": 20,
+      "minFare": 137,
+      "surcharges": [
+        {
+          "name": "Natt 00-06 +35%",
+          "startHour": 0,
+          "endHour": 6,
+          "percent": 35
+        },
+        {
+          "name": "Lørdag 15-24 +35%",
+          "startHour": 15,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "percent": 35
+        },
+        {
+          "name": "Søndag +35%",
+          "startHour": 6,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 35
+        },
+        {
+          "name": "Lørdag 06-15 +30%",
+          "startHour": 6,
+          "endHour": 15,
+          "days": [
+            6
+          ],
+          "percent": 30
+        },
+        {
+          "name": "Kveld man-fre 18-24 +21%",
+          "startHour": 18,
+          "endHour": 24,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "percent": 21
+        }
+      ],
+      "note": "노르웨이 경쟁청이 정한 택시 최고 요금입니다(2026년 12월 1일 시행: 길·승강장에서 탈 때 기본 62크로네, 10km까지 km당 13.10크로네, 그 뒤 km당 22.80크로네, 여기에 탄 시간만큼 시간당 544크로네가 함께 붙고, 최저 137크로네). 평일 저녁 21%, 밤·주말 30~35%, 공휴일 45%가 더 붙습니다. 이 상한은 인구 2만 명 미만이거나 인구 밀도가 낮은 지역에 적용됩니다. 트론헤임·스타방에르 같은 큰 도시는 회사가 값을 자유롭게 정하므로 이보다 비쌀 수 있어, 그런 곳에서는 참고용으로만 보세요. 예약하면 기본요금이 104크로네까지 올라갑니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://lovdata.no/dokument/SF/forskrift/2010-09-30-1307",
+      "effective": "2026-12-01",
+      "verified": "2026-12-20",
+      "confidence": "medium",
+      "match": {
+        "country": true,
+        "exclude": [
+          "Strömstad",
+          "Karesuando"
         ]
       }
     },
