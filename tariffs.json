@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 93,
+  "version": 94,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -45146,9 +45146,9 @@
           "baseFare": 3.5
         }
       ],
-      "note": "울버햄프턴 택시 요금입니다. 기본 3.30파운드(402.3m 포함), km당 1.24파운드, 대기 시간당 12파운드입니다. 22~6시 기본 3.50파운드, km당 1.37파운드. 기본 3.50파운드, 1마일당 2.20파운드로 올리는 안이 2026년 10월 공고됐습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "note": "울버햄프턴 택시 요금입니다. 기본 3.30파운드(402.3m 포함), km당 1.24파운드, 대기 시간당 12파운드입니다. 22~6시 기본 3.50파운드, km당 1.37파운드. 기본 3.50파운드(첫 1/4마일), 그 뒤 1마일당 2.20파운드(금·토요일 밤과 공휴일 2.60파운드)로 올리는 안이 2026년 10월 29일 공고됐고 반대 의견을 11월 14일까지 받았습니다. 시행됐다면 실제 요금이 10% 남짓 더 나옵니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
       "source": "https://wolverhampton.moderngov.co.uk/mgConvert2PDF.aspx?ID=196203",
-      "verified": "2026-12-17",
+      "verified": "2026-12-20",
       "confidence": "high",
       "match": {
         "regions": [
@@ -46591,6 +46591,82 @@
         ],
         "exclude": [
           "Hurst"
+        ]
+      }
+    },
+    {
+      "id": "GB-NORTHTYNESIDE",
+      "country": "GB",
+      "region": "노스타인사이드(노스실즈·월젠드·휘틀리베이)",
+      "regionEn": "NORTH TYNESIDE",
+      "population": 210000,
+      "lat": 55.01646,
+      "lng": -1.49,
+      "radiusKm": 8,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 2.75,
+      "baseDistanceM": 147,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 147.49,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 46.8,
+      "timeFare": 0.25,
+      "slowSpeedKmh": 11.35,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 22-07",
+          "startHour": 22,
+          "endHour": 7,
+          "percent": 14.81,
+          "baseFare": 3.5
+        },
+        {
+          "name": "Tariff 2 Sunday",
+          "startHour": 7,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 14.81,
+          "baseFare": 3.5
+        }
+      ],
+      "note": "노스타인사이드(노스실즈·월젠드·휘틀리베이) 택시 요금입니다(2026-10-19 기준). 기본 2.75파운드(147m 포함), km당 1.70파운드, 대기 시간당 19.23파운드입니다. 22~7시 기본 3.50파운드, km당 1.95파운드 / 일요일 7~22시 기본 3.50파운드, km당 1.95파운드. 노스타인사이드 의회가 2026년 10월 5일 공고한 택시 요금표입니다: 처음 147m 2.75파운드, 그 뒤 147m마다 0.25파운드(km당 약 1.70파운드), 대기 46.8초마다 0.25파운드. 밤 22~7시와 일요일·공휴일은 처음 128m 3.50파운드, 그 뒤 128m마다 0.25파운드입니다. 셋째 승객부터 1명당 0.60파운드, 차 밖에 싣는 짐은 0.50파운드가 붙습니다. 반대 의견 접수 기간(14일)이 있는 변경 공고라, 시행이 늦어졌을 가능성이 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://publicnoticeportal.uk/notice/traffic-and-roads/6ac3b4f7cd26c5ad9215cc06",
+      "effective": "2026-10-19",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England",
+          "Tyne and Wear",
+          "North Tyneside"
+        ],
+        "cities": [
+          "North Shields",
+          "Wallsend",
+          "Whitley Bay",
+          "Tynemouth",
+          "Killingworth",
+          "Longbenton",
+          "Forest Hall",
+          "Cullercoats",
+          "Monkseaton",
+          "Shiremoor"
+        ],
+        "exclude": [
+          "Worth",
+          "Wall",
+          "Send",
+          "Seaton",
+          "Eaton",
+          "Whitley"
         ]
       }
     },
