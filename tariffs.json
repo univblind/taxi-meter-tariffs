@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 83,
+  "version": 84,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -109659,6 +109659,266 @@
       "lat": 45.815,
       "lng": 15.9819,
       "radiusKm": 20
+    },
+    {
+      "id": "HR-SPLIT",
+      "country": "HR",
+      "region": "스플리트",
+      "regionEn": "SPLIT",
+      "population": 150000,
+      "lat": 43.50891,
+      "lng": 16.43915,
+      "radiusKm": 12,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 5,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 2,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 10,
+      "minFare": 4,
+      "surcharges": [],
+      "note": "스플리트 택시 요금(참고용)입니다(2026-12-20 기준). 기본 4유로(2000m 포함), km당 2유로, 최저 4유로입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 크로아티아는 법으로 정한 택시 요금이 없어, 전국 규모 택시 회사 Wizi(옛 Cammeo)가 스플리트 페이지에 올린 요금을 참고 요금으로 씁니다: 2 km까지 4.00 유로, 그 뒤 km당 1.40 유로 + 주행 1분당 0.30 유로, 최소 4.00 유로, 대기는 요청할 때만 분당 0.50 유로. 주행 분당 요금은 평균 시속 30km로 환산해 km 요금에 합쳤습니다. 다른 회사나 Uber·Bolt 요금은 이와 다릅니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://wizi.hr/gradovi/split/",
+      "effective": "2026-12-20",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Split-Dalmatia",
+          "Split-Dalmatia County",
+          "Splitsko-dalmatinska županija"
+        ],
+        "cities": [
+          "Split",
+          "Solin",
+          "Kaštela",
+          "Podstrana"
+        ]
+      }
+    },
+    {
+      "id": "HR-RIJEKA",
+      "country": "HR",
+      "region": "리예카",
+      "regionEn": "RIJEKA",
+      "population": 108000,
+      "lat": 45.32673,
+      "lng": 14.44241,
+      "radiusKm": 10,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 7,
+      "baseDistanceM": 5000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 7.14,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "minFare": 7,
+      "surcharges": [],
+      "note": "리예카 택시 요금(참고용)입니다(2026-12-20 기준). 기본 7유로(5000m 포함), km당 1.40유로, 최저 7유로입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 크로아티아는 법으로 정한 택시 요금이 없어, 전국 규모 택시 회사 Wizi(옛 Cammeo)가 리예카 페이지에 올린 요금을 참고 요금으로 씁니다: 5 km까지 7.00 유로, 그 뒤 km당 1.40 유로, 최소 7.00 유로. 다른 회사나 Uber·Bolt 요금은 이와 다릅니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://wizi.hr/gradovi/rijeka/",
+      "effective": "2026-12-20",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Primorje-Gorski Kotar",
+          "Primorje-Gorski Kotar County",
+          "Primorsko-goranska županija"
+        ],
+        "cities": [
+          "Rijeka",
+          "Kastav",
+          "Viškovo",
+          "Kostrena"
+        ]
+      }
+    },
+    {
+      "id": "HR-OSIJEK",
+      "country": "HR",
+      "region": "오시예크",
+      "regionEn": "OSIJEK",
+      "population": 76000,
+      "lat": 45.55111,
+      "lng": 18.69389,
+      "radiusKm": 10,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 5.5,
+      "baseDistanceM": 5000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 8.33,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "minFare": 5.5,
+      "surcharges": [],
+      "note": "오시예크 택시 요금(참고용)입니다(2026-12-20 기준). 기본 5.50유로(5000m 포함), km당 1.20유로, 최저 5.50유로입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 크로아티아는 법으로 정한 택시 요금이 없어, 전국 규모 택시 회사 Wizi(옛 Cammeo)가 오시예크 페이지에 올린 요금을 참고 요금으로 씁니다: 5 km까지 5.50 유로, 그 뒤 km당 1.20 유로, 최소 5.50 유로. 다른 회사나 Uber·Bolt 요금은 이와 다릅니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://wizi.hr/gradovi/osijek/",
+      "effective": "2026-12-20",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "County of Osijek-Baranja",
+          "Osijek-Baranja",
+          "Osijek-Baranja County",
+          "Osječko-baranjska županija"
+        ],
+        "cities": [
+          "Osijek"
+        ]
+      }
+    },
+    {
+      "id": "HR-ZADAR",
+      "country": "HR",
+      "region": "자다르",
+      "regionEn": "ZADAR",
+      "population": 67000,
+      "lat": 44.11972,
+      "lng": 15.24222,
+      "radiusKm": 10,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 4000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 10,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "minFare": 5,
+      "surcharges": [],
+      "note": "자다르 택시 요금(참고용)입니다(2026-12-20 기준). 기본 5유로(4000m 포함), km당 1유로, 최저 5유로입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 크로아티아는 법으로 정한 택시 요금이 없어, 전국 규모 택시 회사 Wizi(옛 Cammeo)가 자다르 페이지에 올린 요금을 참고 요금으로 씁니다: 4 km까지 5.00 유로, 그 뒤 시내 km당 1.00 유로, 최소 5.00 유로. 다른 회사나 Uber·Bolt 요금은 이와 다릅니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://wizi.hr/gradovi/zadar/",
+      "effective": "2026-12-20",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Zadar",
+          "Zadar County",
+          "Zadarska županija"
+        ],
+        "cities": [
+          "Zadar"
+        ]
+      }
+    },
+    {
+      "id": "HR-PULA",
+      "country": "HR",
+      "region": "풀라",
+      "regionEn": "PULA",
+      "population": 52000,
+      "lat": 44.86833,
+      "lng": 13.84806,
+      "radiusKm": 10,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 6.94,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 8.57,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 10,
+      "minFare": 7,
+      "surcharges": [],
+      "note": "풀라 택시 요금(참고용)입니다(2026-12-20 기준). 기본 2.50유로, km당 1.44유로, 최저 7유로입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 크로아티아는 법으로 정한 택시 요금이 없어, 전국 규모 택시 회사 Wizi(옛 Cammeo)가 풀라 페이지에 올린 요금을 참고 요금으로 씁니다: 기본 2.50 유로, 시내 km당 1.30 유로 + 주행 1분당 0.07 유로, 최소 7.00 유로. 주행 분당 요금은 평균 시속 30km로 환산해 km 요금에 합쳤습니다. 다른 회사나 Uber·Bolt 요금은 이와 다릅니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://wizi.hr/gradovi/pula/",
+      "effective": "2026-12-20",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Istria",
+          "Istria County",
+          "Istarska županija"
+        ],
+        "cities": [
+          "Pula",
+          "Pola"
+        ]
+      }
+    },
+    {
+      "id": "HR-DUBROVNIK",
+      "country": "HR",
+      "region": "두브로브니크",
+      "regionEn": "DUBROVNIK",
+      "population": 41000,
+      "lat": 42.64807,
+      "lng": 18.09216,
+      "radiusKm": 10,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.5,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 6.67,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "minFare": 4.5,
+      "surcharges": [],
+      "note": "두브로브니크 택시 요금(참고용)입니다(2026-12-20 기준). 기본 4.50유로(3000m 포함), km당 1.50유로, 최저 4.50유로입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 크로아티아는 법으로 정한 택시 요금이 없어, 전국 규모 택시 회사 Wizi(옛 Cammeo)가 두브로브니크 페이지에 올린 요금을 참고 요금으로 씁니다: 3 km까지 4.50 유로, 그 뒤 시내 km당 1.50 유로, 최소 4.50 유로. 다른 회사나 Uber·Bolt 요금은 이와 다릅니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://wizi.hr/gradovi/dubrovnik/",
+      "effective": "2026-12-20",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Dubrovnik-Neretva",
+          "Dubrovnik-Neretva County",
+          "Dubrovačko-neretvanska županija"
+        ],
+        "cities": [
+          "Dubrovnik"
+        ]
+      }
     },
     {
       "id": "SI-LJUBLJANA",
