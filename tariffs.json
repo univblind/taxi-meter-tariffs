@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 62,
+  "version": 63,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -93392,6 +93392,47 @@
         ],
         "cities": [
           "Brantford"
+        ]
+      }
+    },
+    {
+      "id": "CA-SAULTSTEMARIE",
+      "country": "CA",
+      "region": "수세인트마리",
+      "regionEn": "SAULT STE  MARIE",
+      "population": 72051,
+      "lat": 46.51677,
+      "lng": -84.33325,
+      "radiusKm": 10,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.9,
+      "baseDistanceM": 100,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 8,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 15,
+      "surcharges": [],
+      "note": "수세인트마리 택시 요금입니다(2018-07 기준). 기본 3.90캐나다 달러(100m 포함), km당 3캐나다 달러, 대기 시간당 45캐나다 달러입니다. 시 조례의 요금표입니다(2018년 개정분, 2025년 10월 게시본). 거리 요금은 \"1/15~1/30km마다 0.10캐나다달러\" 범위로 정해져 있어 km당 1.50~3.00캐나다달러인데, 앱에는 가장 높은 값(km당 3캐나다달러)을 넣었습니다. 회사에 따라 이보다 적게 나올 수 있습니다. 세금 포함 요금입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://saultstemarie.ca/wp-content/uploads/2025/10/Taxi-By-law.pdf",
+      "effective": "2018-07",
+      "verified": "2026-12-20",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Ontario"
+        ],
+        "cities": [
+          "Sault Ste. Marie",
+          "Sault Sainte Marie",
+          "Sault Ste Marie"
         ]
       }
     },
