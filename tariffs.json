@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 53,
+  "version": 54,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -90767,6 +90767,118 @@
           "Chattanooga",
           "East Ridge",
           "Red Bank"
+        ]
+      }
+    },
+    {
+      "id": "US-COLUMBUS-OH",
+      "country": "US",
+      "region": "콜럼버스(오하이오)",
+      "regionEn": "COLUMBUS",
+      "population": 913175,
+      "lat": 39.96118,
+      "lng": -82.99879,
+      "radiusKm": 18,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 178.8,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 357.71,
+          "fare": 0.45
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 0.45,
+      "slowSpeedKmh": 21.46,
+      "surcharges": [],
+      "note": "콜럼버스(오하이오) 택시 요금(참고용)입니다. 기본 3달러(178.8m 포함), km당 1.26달러, 대기 시간당 27달러입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 콜럼버스 택시 회사가 공개한 미터 요금입니다(날짜 없음): 기본 3달러(첫 1/9마일 포함), 2/9마일마다 0.45달러, 대기 1분당 0.45달러. 2025년에 거리 요금이 조금 올랐을 수 있습니다. 공항에서 타면 3달러가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://columbustaxiservice.com/pricing",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Ohio"
+        ],
+        "cities": [
+          "Columbus",
+          "Dublin",
+          "Westerville",
+          "Gahanna",
+          "Hilliard",
+          "Grove City",
+          "Reynoldsburg",
+          "Upper Arlington",
+          "Bexley",
+          "Worthington",
+          "Whitehall",
+          "Grandview Heights"
+        ],
+        "exclude": [
+          "Cherry Grove",
+          "Coal Grove",
+          "Grandview",
+          "Pleasant Grove",
+          "Anna",
+          "Arlington",
+          "Columbus Grove"
+        ]
+      }
+    },
+    {
+      "id": "US-RICHMOND-VA",
+      "country": "US",
+      "region": "리치먼드(버지니아)",
+      "regionEn": "RICHMOND",
+      "population": 226610,
+      "lat": 37.55376,
+      "lng": -77.46026,
+      "radiusKm": 16,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 2.5,
+      "baseDistanceM": 321.9,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 321.96,
+          "fare": 0.5
+        }
+      ],
+      "timeUnitSec": 80,
+      "timeFare": 0.5,
+      "slowSpeedKmh": 14.49,
+      "surcharges": [
+        {
+          "name": "Night 21:00-06:00 +1.00",
+          "startHour": 21,
+          "endHour": 6,
+          "flat": 1
+        }
+      ],
+      "note": "리치먼드(버지니아) 택시 요금입니다(2026-02 기준). 기본 2.50달러(321.9m 포함), km당 1.55달러, 대기 시간당 22.50달러입니다. 21~6시 1달러 추가. 시 조례의 요금을 택시 회사가 정리해 공개한 값입니다(2026년 2월 갱신). 승객이 한 명 늘 때마다 1달러가 붙고, 리치먼드 공항에서 타면 5달러가 붙으며 최소 15달러입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.richmondairporttaxi.com/richmond-va-taxi-rates",
+      "effective": "2026-02",
+      "verified": "2026-12-20",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Virginia"
+        ],
+        "cities": [
+          "Richmond",
+          "Glen Allen",
+          "Mechanicsville",
+          "Midlothian",
+          "Short Pump",
+          "Tuckahoe",
+          "Highland Springs",
+          "Sandston",
+          "Bon Air",
+          "Lakeside"
         ]
       }
     },
