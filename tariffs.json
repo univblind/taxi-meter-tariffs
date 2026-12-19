@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 74,
+  "version": 75,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -32015,6 +32015,94 @@
           "Trang",
           "ตรัง",
           "Changwat Trang"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "TH-CHIANGMAI",
+      "country": "TH",
+      "region": "치앙마이",
+      "regionEn": "CHIANG MAI",
+      "population": 127000,
+      "lat": 18.79038,
+      "lng": 98.98468,
+      "radiusKm": 20,
+      "currency": "THB",
+      "symbol": "฿",
+      "decimals": 0,
+      "baseFare": 40,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": 10000,
+          "unitM": 166.67,
+          "fare": 1
+        },
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 1,
+      "slowSpeedKmh": 6,
+      "surcharges": [],
+      "note": "치앙마이 택시 요금입니다(2014-09-17 기준). 기본 40밧(2000m 포함), 10km까지 km당 6밧, 그 뒤 km당 10밧, 대기 시간당 60밧입니다. 치앙마이 미터 택시의 법정 요금입니다(교통부 고시, 2014년 9월 17일 시행: 처음 2km 40밧, 10km까지 km당 6밧, 그 뒤 km당 10밧, 시속 6km 아래로 막히면 분당 1밧). 그 뒤 바뀐 고시는 찾지 못했습니다. 실제로는 미터를 켜지 않고 값을 부르는 택시가 많으니, 타기 전에 미터를 켜 달라고 하거나 값을 정하세요. 전화·앱 호출은 50밧이 더 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.reviewchiangmai.com/taxi-meter/",
+      "effective": "2014-09-17",
+      "verified": "2026-12-20",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Chiang Mai",
+          "เชียงใหม่",
+          "Changwat Chiang Mai"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "TH-KHONKAEN",
+      "country": "TH",
+      "region": "콘깬",
+      "regionEn": "KHON KAEN",
+      "population": 114000,
+      "lat": 16.44671,
+      "lng": 102.833,
+      "radiusKm": 20,
+      "currency": "THB",
+      "symbol": "฿",
+      "decimals": 0,
+      "baseFare": 40,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": 10000,
+          "unitM": 166.67,
+          "fare": 1
+        },
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 1,
+      "slowSpeedKmh": 6,
+      "surcharges": [],
+      "note": "콘깬 택시 요금입니다(2014-09-17 기준). 기본 40밧(2000m 포함), 10km까지 km당 6밧, 그 뒤 km당 10밧, 대기 시간당 60밧입니다. 콘깬 미터 택시의 법정 요금입니다(교통부 고시, 2014년 9월 17일 시행: 처음 2km 40밧, 10km까지 km당 6밧, 그 뒤 km당 10밧, 시속 6km 아래로 막히면 분당 1밧). 그 뒤 바뀐 고시는 찾지 못했습니다. 미터를 켜지 않는 택시도 있으니 타기 전에 확인하세요. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.reviewchiangmai.com/taxi-meter/",
+      "effective": "2014-09-17",
+      "verified": "2026-12-20",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Khon Kaen",
+          "ขอนแก่น",
+          "Changwat Khon Kaen"
         ],
         "wholeRegion": true
       }
