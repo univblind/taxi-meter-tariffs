@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 145,
+  "version": 146,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -70539,6 +70539,139 @@
           "Scheid",
           "Lich",
           "Acht"
+        ]
+      }
+    },
+    {
+      "id": "DE-LK-DIEPHOLZ",
+      "country": "DE",
+      "region": "디프홀츠 군(디프홀츠·쥐케·슈투어·바이에)",
+      "regionEn": "LANDKREIS DIEPHOLZ",
+      "population": 220000,
+      "lat": 52.75,
+      "lng": 8.6,
+      "radiusKm": 15,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 8,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 35.71,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 14.28,
+      "surcharges": [
+        {
+          "name": "Nachtzuschlag 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "baseFare": 9
+        }
+      ],
+      "note": "디프홀츠 군(디프홀츠·쥐케·슈투어·바이에) 택시 요금입니다(2025-03-01 기준). 기본 8유로(1000m 포함), km당 2.80유로, 대기 시간당 40유로입니다. 22~6시 기본 9유로. 디프홀츠 군이 정한 택시 요금입니다(2025년 3월 1일 시행, 군 관보 원문 확인): 기본 8유로(첫 1km 포함), 그 뒤 km당 2.80유로, 대기 시간당 40유로. 밤 22~6시에는 한 번 1유로가 더 붙습니다. 5번째 손님부터는 한 번 7.50유로, 자전거는 1대에 5유로가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.diepholz.de/downloads/datei/Njc3ZmI0Y2YwMmE4YzI4ZDBaamhzbzM0WWp1RXc1SmpvQ05FQ0s3amxNeTM0emQ2ZktZNStGVGhxUTVuK0xib1lTNTdOM2dGN1d6eXlsTGY2TVZYaEFUekkyWE1VblpTdWJhWU1ab1FiS2RibnQrcjEwVFc2ZFU5N2VlaVdXU0pkY2ZDT2JyaWhzSGRSbnBU",
+      "effective": "2025-03-01",
+      "verified": "2026-12-23",
+      "confidence": "high",
+      "match": {
+        "regions": [],
+        "cities": [
+          "Diepholz",
+          "Syke",
+          "Stuhr",
+          "Weyhe",
+          "Bassum",
+          "Sulingen",
+          "Twistringen",
+          "Barnstorf",
+          "Bruchhausen-Vilsen",
+          "Lemförde",
+          "Wagenfeld",
+          "Rehden",
+          "Schwaförden",
+          "Siedenburg"
+        ],
+        "exclude": [
+          "Weyher",
+          "Twist",
+          "Herxheimweyher",
+          "Hausen",
+          "Burg",
+          "Bruch",
+          "Bruchhausen",
+          "Ringe"
+        ]
+      }
+    },
+    {
+      "id": "DE-LK-HOLZMINDEN",
+      "country": "DE",
+      "region": "홀츠민덴 군(홀츠민덴·슈타트올덴도르프·보덴베르더)",
+      "regionEn": "LANDKREIS HOLZMINDEN",
+      "population": 70000,
+      "lat": 51.83,
+      "lng": 9.45,
+      "radiusKm": 10,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 37.04,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 9.47,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 14.08,
+      "surcharges": [
+        {
+          "name": "Nachttarif 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 7.41,
+          "baseFare": 5.3
+        }
+      ],
+      "note": "홀츠민덴 군(홀츠민덴·슈타트올덴도르프·보덴베르더) 택시 요금입니다(2023-03-01 기준). 기본 4.30유로, km당 2.70유로, 대기 시간당 38.01유로입니다. 22~6시 기본 5.30유로, km당 2.90유로. 홀츠민덴 군이 정한 택시 요금입니다(2023년 3월 1일 시행, 군 조례 원문 확인): 낮에는 기본 4.30유로, km당 2.70유로. 밤 22~6시에는 기본 5.30유로, km당 2.90유로. 대기는 시간당 약 38유로입니다. 타는 곳과 내리는 곳이 모두 택시 차고지 마을 밖이면 오는 거리도 같은 요금으로 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.landkreis-holzminden.de/downloads/datei/MGQ4ODdiZjllZGRiYzg0NDlncGVNK2R3MDNMSlRHeHlMVzZydEs1UEdndWhEWHNmYm5jWWU1WUw2ZFRXci92c1kyQjFCVXV4bFBDRHRLaGhRc3B4allqa2VVdXZhUm9DZDFRSUVpeEtFVVhQNERiZERUQ2c4OXkyZzlEekJveCszaVQ5YlZQUVpCekNTT3JiNW5qTWc2UjBuQnlpa0NndzdFMGVmUT09",
+      "effective": "2023-03-01",
+      "verified": "2026-12-23",
+      "confidence": "high",
+      "match": {
+        "regions": [],
+        "cities": [
+          "Holzminden",
+          "Stadtoldendorf",
+          "Eschershausen",
+          "Bodenwerder",
+          "Delligsen",
+          "Boffzen",
+          "Bevern",
+          "Polle"
+        ],
+        "exclude": [
+          "Werder",
+          "Polleben",
+          "Oldendorf",
+          "Minden",
+          "Hausen",
+          "Esche",
+          "Esch",
+          "Ershausen",
+          "Boden",
+          "Apollensdorf"
         ]
       }
     },
