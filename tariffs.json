@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 101,
+  "version": 102,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -20758,6 +20758,76 @@
         "unit": "city"
       },
       "population": 1590000
+    },
+    {
+      "id": "KR-CB-OKCHEON",
+      "country": "KR",
+      "region": "충북 보은·옥천·영동",
+      "regionEn": "OKCHEON",
+      "match": {
+        "regions": [
+          "충청북도",
+          "Chungcheongbuk-do",
+          "North Chungcheong"
+        ],
+        "cities": [
+          "보은군",
+          "옥천군",
+          "영동군",
+          "Boeun",
+          "Okcheon",
+          "Yeongdong"
+        ]
+      },
+      "lat": 36.3064,
+      "lng": 127.5714,
+      "radiusKm": 15,
+      "currency": "KRW",
+      "symbol": "₩",
+      "decimals": 0,
+      "baseFare": 4700,
+      "baseDistanceM": 900,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 79,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 19,
+      "timeFare": 100,
+      "slowSpeedKmh": 15,
+      "surcharges": [
+        {
+          "name": "심야",
+          "startHour": 22,
+          "endHour": 23,
+          "percent": 20
+        },
+        {
+          "name": "심야",
+          "startHour": 23,
+          "endHour": 2,
+          "percent": 40
+        },
+        {
+          "name": "심야",
+          "startHour": 2,
+          "endHour": 4,
+          "percent": 20
+        }
+      ],
+      "note": "충청북도 보은·옥천·영동 중형택시 요금 (2026-12-19 0시 시행, 세 군이 같은 요금). 기본 900m 4,700원, 79m당 100원, 시속 15km 이하 19초당 100원(종전 4,000원, 81m·20초). 심야 할증 22~23시 20%, 23~2시 40%, 2~4시 20%. 사업구역 밖으로 나가면 그 구간에 시계외 할증 20%가 붙습니다. 호출료 1회 1,000원. 거리·시간 단가(79m·19초)는 군 지역 복합할증이 이미 들어간 값이라 따로 더 얹지 않습니다.",
+      "verified": "2026-12-20",
+      "source": "https://www.cctoday.co.kr/news/articleView.html?idxno=2241616",
+      "effective": "2026-12-19",
+      "confidence": "high",
+      "outOfArea": {
+        "percent": 20,
+        "unit": "city"
+      },
+      "population": 125000,
+      "source2": "https://www.gukjenews.com/news/articleView.html?idxno=3775173"
     },
     {
       "id": "KR-CN-CHEONAN",
