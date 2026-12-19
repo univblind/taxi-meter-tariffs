@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": 50,
-  "updated": "2026-12-19",
+  "version": 51,
+  "updated": "2026-12-20",
   "countries": [
     {
       "code": "KR",
@@ -42281,17 +42281,17 @@
       "symbol": "£",
       "decimals": 2,
       "baseFare": 3,
-      "baseDistanceM": 160.89999999999998,
+      "baseDistanceM": 146.3,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 160.94,
+          "unitM": 146.3,
           "fare": 0.3
         }
       ],
-      "timeUnitSec": 54,
+      "timeUnitSec": 36,
       "timeFare": 0.3,
-      "slowSpeedKmh": 20,
+      "slowSpeedKmh": 14.63,
       "surcharges": [
         {
           "name": "Tariff 3 late night 00:00-06:00",
@@ -42323,10 +42323,10 @@
           "baseFare": 4
         }
       ],
-      "note": "브라이턴 택시 요금입니다(2024-03-01 기준). 기본 3파운드(160.89999999999998m 포함), km당 1.86파운드, 대기 시간당 20파운드입니다. 월·화·수·목·금·토요일 21~24시 기본 4파운드 / 일요일 6~24시 기본 4파운드 / 0~6시 기본 5파운드. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.brighton-hove.gov.uk/travel-and-road-safety/travel-transport-and-road-safety/brighton-hove-city-council-maximum-hackney-carriage-fares",
-      "effective": "2024-03-01",
-      "verified": "2026-12-16",
+      "note": "브라이턴 택시 요금입니다(2026-12-15 기준). 기본 3파운드(146.3m 포함), km당 2.05파운드(1마일당 3.30파운드), 대기 시간당 30파운드입니다. 월·화·수·목·금·토요일 21~24시 기본 4파운드 / 일요일 6~24시 기본 4파운드 / 0~6시 기본 5파운드. 2026년 12월 15일부터 거리 요금이 10%, 대기 요금이 50% 올랐고 기본요금은 그대로입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.phtm.co.uk/news/9613/phtm-news/brighton-and-hove-taxi-fares-finally-rise-after-long-delay",
+      "effective": "2026-12-15",
+      "verified": "2026-12-20",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -90572,6 +90572,48 @@
       }
     },
     {
+      "id": "US-CHATTANOOGA",
+      "country": "US",
+      "region": "채터누가",
+      "regionEn": "CHATTANOOGA",
+      "population": 181099,
+      "lat": 35.04563,
+      "lng": -85.30968,
+      "radiusKm": 14,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.98,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 0.25,
+      "slowSpeedKmh": 19.32,
+      "minFare": 10,
+      "surcharges": [],
+      "note": "채터누가 택시 요금입니다(2026-06 기준). 기본 5달러, km당 1.55달러, 대기 시간당 30달러, 최저 10달러입니다. 2026년 6월 시의회가 확정한 새 요금입니다(15년 만의 인상): 기본 5달러, 마일당 2.50달러, 대기 분당 0.50달러, 최소 요금 10달러. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.chattanoogan.com/2026/6/16/520060/City-Council-Passes-Taxi-Rate-Increase.aspx",
+      "effective": "2026-06",
+      "verified": "2026-12-19",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Tennessee"
+        ],
+        "cities": [
+          "Chattanooga",
+          "East Ridge",
+          "Red Bank"
+        ]
+      }
+    },
+    {
       "id": "CA-TORONTO",
       "country": "CA",
       "region": "토론토",
@@ -92442,6 +92484,48 @@
         ],
         "cities": [
           "Red Deer"
+        ]
+      }
+    },
+    {
+      "id": "CA-SAINTJOHN",
+      "country": "CA",
+      "region": "세인트존(뉴브런즈윅)",
+      "regionEn": "SAINT JOHN",
+      "population": 69895,
+      "lat": 45.27271,
+      "lng": -66.06766,
+      "radiusKm": 14,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 54.05,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 7.25,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 26.84,
+      "surcharges": [],
+      "note": "세인트존(뉴브런즈윅) 택시 요금입니다(2026-12 기준). 기본 5캐나다 달러, km당 1.85캐나다 달러, 대기 시간당 49.68캐나다 달러입니다. 2026년 12월 14일 시의회가 승인한 요금입니다: 기본 5캐나다달러, km당 1.85캐나다달러(전에는 1.65), 대기 10초당 13.8센트. 승객이 한 명 늘 때마다 1캐나다달러가 붙습니다. 승인 직후라 미터기를 아직 고치지 않은 택시는 km당 1.65캐나다달러를 받을 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://yoursaintjohn.ca/saint-john-increases-taxi-rates-for-the-first-time-in-four-years",
+      "effective": "2026-12",
+      "verified": "2026-12-19",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "New Brunswick",
+          "Nouveau-Brunswick"
+        ],
+        "cities": [
+          "Saint John",
+          "Rothesay",
+          "Quispamsis"
         ]
       }
     },
