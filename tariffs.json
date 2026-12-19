@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 59,
+  "version": 60,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -91334,6 +91334,55 @@
         ],
         "exclude": [
           "Valle"
+        ]
+      }
+    },
+    {
+      "id": "US-OKLAHOMACITY",
+      "country": "US",
+      "region": "오클라호마시티",
+      "regionEn": "OKLAHOMA CITY",
+      "population": 681054,
+      "lat": 35.46756,
+      "lng": -97.51643,
+      "radiusKm": 22,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 2.75,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 80.45,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "오클라호마시티 택시 요금(참고용)입니다(2024-03 기준). 기본 2.75달러, km당 1.24달러입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 시 공식 요금표를 찾지 못해, 민간 요금 안내 사이트(2024년 3월 기준)에 실린 Yellow Cab 회사 요금을 넣었습니다(기본 2.75달러, 마일당 2달러). 다른 회사(Castle Cab)는 기본 3달러, 마일당 2.25달러입니다. 대기 요금은 자료마다 달라(시간당 15~30달러) 넣지 않았으니 막히는 길에서는 실제 요금이 더 나옵니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.taxifarefinder.com/info.php?city=Oklahoma-City-OK",
+      "effective": "2024-03",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Oklahoma"
+        ],
+        "cities": [
+          "Oklahoma City",
+          "Edmond",
+          "Norman",
+          "Moore",
+          "Midwest City",
+          "Del City",
+          "Yukon",
+          "Bethany"
+        ],
+        "exclude": [
+          "Lahoma",
+          "Mooreland"
         ]
       }
     },
