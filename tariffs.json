@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 132,
+  "version": 133,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -70743,6 +70743,152 @@
           "Steiermark"
         ],
         "regionDefault": true
+      }
+    },
+    {
+      "id": "AT-ZELLAMSEE",
+      "country": "AT",
+      "region": "첼암제·카프룬·잘펠덴·장크트요한·할라인",
+      "regionEn": "ZELL AM SEE   KAPRUN   SAALFELDEN   ST  JOHANN   HALLEIN",
+      "population": 110000,
+      "lat": 47.32556,
+      "lng": 12.79444,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 7.6,
+      "baseDistanceM": 1350,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 97.78,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 23.34,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 15.08,
+      "surcharges": [
+        {
+          "name": "Nacht 21-6",
+          "startHour": 21,
+          "endHour": 6,
+          "baseFare": 8.8
+        },
+        {
+          "name": "Sonn- und Feiertag",
+          "startHour": 6,
+          "endHour": 21,
+          "days": [
+            0
+          ],
+          "baseFare": 8.8
+        }
+      ],
+      "note": "첼암제·카프룬·잘펠덴·장크트요한·할라인 택시 요금입니다(2024-12-06 기준). 기본 7.60유로(1350m 포함), km당 3.07유로, 대기 시간당 46.27유로입니다. 21~6시 기본 8.80유로 / 일요일 6~21시 기본 8.80유로. 잘츠부르크 주지사가 2024년 12월 5일 정한 택시 요금입니다(첼암제·카프룬·잘펠덴·마이스호펜·브루크·미터질·장크트요한·비쇼프스호펜·슈바르자흐·알텐마르크트·할라인): 평일 6~21시는 처음 1,350m 7.60유로, 밤 21~6시와 일요일·공휴일은 8.80유로. 그 뒤 약 98m마다 0.30유로(km당 약 3.07유로), 대기 약 23초마다 0.30유로입니다. 5명째 승객부터 1명당 3.70유로가 붙고, 산장 등 지정된 산길 목적지와 체인 장착 때도 추가금이 있습니다. 요금 구역이나 주 경계를 벗어나는 구간은 미터 요금이 적용되지 않습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.salzburg.gv.at/fileadmin/Dateien/Verkehr/Verkehrsunternehmen/Taxitarif_VO_St._Johann__Bischofshofen__Schwarzach__St._Veit_im_Pongau__Altenmarkt__Goldegg__Mittersill__Hallein__Saalfelden__Zell_am_See__Kaprun__Maishofen_und_Bruck_2024.pdf",
+      "effective": "2024-12-06",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Salzburg",
+          "Land Salzburg"
+        ],
+        "cities": [
+          "Zell am See",
+          "Kaprun",
+          "Saalfelden",
+          "Saalfelden am Steinernen Meer",
+          "Maishofen",
+          "Bruck an der Großglocknerstraße",
+          "Bruck an der Glocknerstraße",
+          "Mittersill",
+          "St. Johann im Pongau",
+          "Sankt Johann im Pongau",
+          "Bischofshofen",
+          "Schwarzach im Pongau",
+          "St. Veit im Pongau",
+          "Sankt Veit im Pongau",
+          "Altenmarkt im Pongau",
+          "Goldegg",
+          "Hallein"
+        ],
+        "exclude": [
+          "Puch bei Hallein"
+        ]
+      }
+    },
+    {
+      "id": "AT-GASTEIN",
+      "country": "AT",
+      "region": "바트가슈타인·잘바흐힌터글렘·플라하우·바그라인",
+      "regionEn": "BAD GASTEIN   SAALBACH-HINTERGLEMM   FLACHAU   WAGRAIN",
+      "population": 25000,
+      "lat": 47.11547,
+      "lng": 13.13467,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 8.8,
+      "baseDistanceM": 500,
+      "distanceTiers": [
+        {
+          "uptoM": 1500,
+          "unitM": 61.17,
+          "fare": 0.3
+        },
+        {
+          "uptoM": null,
+          "unitM": 97.78,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 20.85,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 10.56,
+      "surcharges": [
+        {
+          "name": "Nacht 21-6",
+          "startHour": 21,
+          "endHour": 6,
+          "baseFare": 9.8
+        },
+        {
+          "name": "Sonn- und Feiertag",
+          "startHour": 6,
+          "endHour": 21,
+          "days": [
+            0
+          ],
+          "baseFare": 9.8
+        }
+      ],
+      "note": "바트가슈타인·잘바흐힌터글렘·플라하우·바그라인 택시 요금입니다(2024-12-06 기준). 기본 8.80유로(500m 포함), 1.5km까지 km당 4.90유로, 그 뒤 km당 3.07유로, 대기 시간당 51.80유로입니다. 21~6시 기본 9.80유로 / 일요일 6~21시 기본 9.80유로. 잘츠부르크 주지사가 2024년 12월 5일 정한 택시 요금입니다(바트가슈타인·바트호프가슈타인·도르프가슈타인·잘바흐힌터글렘·플라하우·바그라인): 평일 6~21시는 처음 500m 8.80유로, 밤 21~6시와 일요일·공휴일은 9.80유로. 그 뒤 1.5km까지는 약 61m마다 0.30유로(km당 약 4.90유로), 그다음부터 약 98m마다 0.30유로(km당 약 3.07유로), 대기 약 21초마다 0.30유로입니다. 추가금은 한 건당 3.70유로입니다(5명 이상, 체인 장착, 산길 목적지 등). 요금 구역을 벗어나는 구간은 미터 요금이 적용되지 않습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.salzburg.gv.at/fileadmin/Dateien/Verkehr/Verkehrsunternehmen/Taxitarif_VO_Gastein_Saalbach_Wagrain_Flachau_2024.pdf",
+      "effective": "2024-12-06",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Salzburg",
+          "Land Salzburg"
+        ],
+        "cities": [
+          "Bad Gastein",
+          "Badgastein",
+          "Bad Hofgastein",
+          "Dorfgastein",
+          "Saalbach-Hinterglemm",
+          "Saalbach",
+          "Hinterglemm",
+          "Flachau",
+          "Wagrain"
+        ]
       }
     },
     {
