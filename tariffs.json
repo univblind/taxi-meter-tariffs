@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 126,
+  "version": 127,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -81746,6 +81746,121 @@
         ],
         "exclude": [
           "Bova"
+        ]
+      }
+    },
+    {
+      "id": "IT-AMALFI",
+      "country": "IT",
+      "region": "아말피",
+      "regionEn": "AMALFI",
+      "population": 5000,
+      "lat": 40.634,
+      "lng": 14.60269,
+      "radiusKm": 3,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.63
+        }
+      ],
+      "timeUnitSec": 75.6,
+      "timeFare": 0.63,
+      "slowSpeedKmh": 4.76,
+      "surcharges": [
+        {
+          "name": "Supplemento notturno",
+          "startHour": 22,
+          "endHour": 6,
+          "flat": 5
+        },
+        {
+          "name": "Supplemento festivo",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "flat": 4
+        }
+      ],
+      "note": "아말피 택시 요금입니다(2023-03-21 기준). 기본 6유로, km당 6.30유로, 대기 시간당 30유로입니다. 22~6시 5유로 추가 / 일요일 6~22시 4유로 추가. 아말피 시가 2023년 3월에 정한 택시 요금입니다. 미터 요금은 기본 6유로, 100m마다 0.63유로(km당 6.30유로), 대기 분당 0.50유로이고, 밤에는 5유로, 공휴일에는 4유로가 더 붙습니다(밤 시간은 문서에 없어 22~6시로 넣었습니다). 다만 실제로는 구간별 정액 요금을 받는 경우가 많습니다(4명까지 기준): 시내 20~45유로, 라벨로 70유로, 마이오리 60유로, 프라이아노 80유로, 포시타노 120유로, 살레르노역·소렌토·폼페이 170유로. 타기 전에 정액인지 미터인지 확인하세요. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://archivio.comune.amalfi.sa.it/wp-content/uploads/2023/04/Delibera-G.C.-n.-33-Adeguamento-tariffe.pdf",
+      "effective": "2023-03-21",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Campania"
+        ],
+        "cities": [
+          "Amalfi",
+          "Atrani"
+        ]
+      }
+    },
+    {
+      "id": "IT-SESTRILEVANTE",
+      "country": "IT",
+      "region": "세스트리레반테",
+      "regionEn": "SESTRI LEVANTE",
+      "population": 18000,
+      "lat": 44.27322,
+      "lng": 9.39697,
+      "radiusKm": 5,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 45.45,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12.86,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 12.72,
+      "minFare": 9,
+      "surcharges": [
+        {
+          "name": "Servizio notturno 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "flat": 2.5
+        },
+        {
+          "name": "Servizio festivo 6-22",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "flat": 2.5
+        }
+      ],
+      "note": "세스트리레반테 택시 요금입니다(2026-04-22 기준). 기본 5유로, km당 2.20유로, 대기 시간당 28유로, 최저 9유로입니다. 22~6시 2.50유로 추가 / 일요일 6~22시 2.50유로 추가. 세스트리레반테 시가 2026년 4월 22일 승인한 택시 요금입니다: 기본 5유로, km당 2.20유로, 대기 시간당 28유로, 최저 9유로. 밤 22~6시와 공휴일 낮에는 2.50유로가 더 붙습니다. 큰 짐은 1개당 1유로, 작은 반려동물은 2유로입니다. 시 밖으로 나가면 km당 2.30유로이고, 제노바 시내 100유로·제노바 공항 130유로 같은 정액 요금이 따로 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.lavocedigenova.it/fileadmin/archivio/lavocedigenova/2026/05/TARIFFE_TAXI_sestri_levante.pdf",
+      "effective": "2026-04-22",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Liguria"
+        ],
+        "cities": [
+          "Sestri Levante",
+          "Riva Trigoso"
         ]
       }
     },
