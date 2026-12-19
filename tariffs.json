@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 99,
+  "version": 100,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -19582,6 +19582,105 @@
       "effective": "2026-01-09",
       "confidence": "medium",
       "population": 2520000
+    },
+    {
+      "id": "KR-GB-GORYEONG",
+      "country": "KR",
+      "region": "경북 고령",
+      "regionEn": "GORYEONG",
+      "match": {
+        "regions": [
+          "경상북도",
+          "Gyeongsangbuk-do",
+          "North Gyeongsang"
+        ],
+        "cities": [
+          "고령군",
+          "Goryeong"
+        ]
+      },
+      "lat": 35.7262,
+      "lng": 128.2629,
+      "radiusKm": 12,
+      "currency": "KRW",
+      "symbol": "₩",
+      "decimals": 0,
+      "baseFare": 4500,
+      "baseDistanceM": 1700,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 128,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 100,
+      "slowSpeedKmh": 15,
+      "surcharges": [
+        {
+          "name": "심야",
+          "startHour": 23,
+          "endHour": 4,
+          "percent": 20
+        }
+      ],
+      "note": "경상북도 고령 중형택시 요금. 경북도청 공공요금 가격표(2026년 12월)에 고령군 택시 기본요금이 4,500원으로 실려 있습니다. 거리·시간 요금은 2025년 12월 조정된 경북도 기준(기본 1.7km, 128m당 100원, 30초당 100원)으로 넣었고, 고령군의 정확한 시행일은 확인하지 못했습니다. 심야 할증 23~4시 20%. 2023년 고시 기준 복합할증 63%, 시계외 할증 20%, 호출료 1,000원인데, 읍·면 구간의 복합할증은 계산에 반영하지 않았습니다.",
+      "verified": "2026-12-20",
+      "source": "https://www.gb.go.kr/mulga/page/13507/13407.do",
+      "effective": "2026-01",
+      "confidence": "medium",
+      "population": 33000,
+      "source2": "https://www.asiae.co.kr/en/article/2023081611404522780"
+    },
+    {
+      "id": "KR-GB-YEONGYANG",
+      "country": "KR",
+      "region": "경북 영양",
+      "regionEn": "YEONGYANG",
+      "match": {
+        "regions": [
+          "경상북도",
+          "Gyeongsangbuk-do",
+          "North Gyeongsang"
+        ],
+        "cities": [
+          "영양군",
+          "Yeongyang"
+        ]
+      },
+      "lat": 36.6667,
+      "lng": 129.1125,
+      "radiusKm": 12,
+      "currency": "KRW",
+      "symbol": "₩",
+      "decimals": 0,
+      "baseFare": 4500,
+      "baseDistanceM": 1700,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 128,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 100,
+      "slowSpeedKmh": 15,
+      "surcharges": [
+        {
+          "name": "심야",
+          "startHour": 23,
+          "endHour": 4,
+          "percent": 20
+        }
+      ],
+      "note": "경상북도 영양 중형택시 요금. 경북도청 공공요금 가격표(2026년 12월)에 영양군 택시 기본요금이 4,500원으로 실려 있습니다. 거리·시간 요금은 2025년 12월 조정된 경북도 기준(기본 1.7km, 128m당 100원, 30초당 100원)으로 넣었고, 영양군의 정확한 시행일과 복합할증률은 확인하지 못했습니다. 심야 할증 23~4시 20%(도 기준). 읍·면 구간의 복합할증은 계산에 반영하지 않았습니다.",
+      "verified": "2026-12-20",
+      "source": "https://www.gb.go.kr/mulga/page/13507/13407.do",
+      "effective": "2026-01",
+      "confidence": "medium",
+      "population": 16000
     },
     {
       "id": "KR-GB-GUMI",
