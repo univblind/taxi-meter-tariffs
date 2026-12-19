@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 65,
+  "version": 66,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -34475,6 +34475,51 @@
           "Lâm Đồng",
           "Tỉnh Lâm Đồng",
           "Lam Dong Province"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "VN-VINH",
+      "country": "VN",
+      "region": "빈(응에안성)",
+      "regionEn": "VINH",
+      "population": 790000,
+      "lat": 18.67337,
+      "lng": 105.69232,
+      "radiusKm": 14,
+      "currency": "VND",
+      "symbol": "₫",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 9000,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 30000,
+          "unitM": 9.09,
+          "fare": 100
+        },
+        {
+          "uptoM": null,
+          "unitM": 8.33,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 7.2,
+      "timeFare": 100,
+      "slowSpeedKmh": 4.55,
+      "surcharges": [],
+      "note": "빈(응에안성) 택시 요금(참고용)입니다(2025-11 기준). 기본 9,000동, 30km까지 km당 11,000동, 그 뒤 km당 12,000동, 대기 시간당 50,000동입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 빈의 택시 회사 Taxi Vinh의 참고 요금입니다(여행 안내 자료: 기본 9,000동, km당 11,000동, 대기 시간당 50,000동). 회사마다 달라서 4인승 기준 km당 10,000~16,000동 사이이고, 마이린(Mai Linh)은 더 비쌉니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://mia.vn/cam-nang-du-lich/taxi-vinh-12548",
+      "effective": "2025-11",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Nghe An",
+          "Nghệ An",
+          "Tỉnh Nghệ An",
+          "Nghe An Province"
         ],
         "wholeRegion": true
       }
