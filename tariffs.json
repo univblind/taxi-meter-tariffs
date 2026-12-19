@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 90,
+  "version": 91,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -67588,6 +67588,13 @@
           "Berndorf",
           "Kottingbrunn",
           "Pfaffstätten"
+        ],
+        "exclude": [
+          "Unterolberndorf",
+          "Oberndorf an der Melk",
+          "Oberndorf in der Ebene",
+          "Gries bei Oberndorf",
+          "Alberndorf"
         ]
       }
     },
@@ -67631,6 +67638,161 @@
           "Wiener Neustadt",
           "Wr. Neustadt"
         ]
+      }
+    },
+    {
+      "id": "AT-KREMS",
+      "country": "AT",
+      "region": "크렘스",
+      "regionEn": "KREMS AN DER DONAU",
+      "population": 25000,
+      "lat": 48.40921,
+      "lng": 15.61415,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 141.98,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 35,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 14.6,
+      "surcharges": [],
+      "note": "크렘스 택시 요금입니다(2024-07-01 기준). 기본 4.90유로, km당 2.11유로, 대기 시간당 30.86유로입니다. 니더외스터라이히 주지사가 정한 크렘스 택시 법정 요금입니다(2024-07-01 시행): 기본 4.9유로, 142m마다 0.3유로, 대기 35초마다 0.3유로. 25kg이 넘는 짐은 추가 요금이 있습니다. 시 경계를 넘어가면 거리 요금이 1.8~2배로 올라가는데 반영하지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.wko.at/noe/transport-verkehr/befoerderungsgewerbe-personenkraftwagen/taxitarif-krems.pdf",
+      "effective": "2024-07-01",
+      "verified": "2026-12-21",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Lower Austria",
+          "Niederösterreich"
+        ],
+        "cities": [
+          "Krems an der Donau",
+          "Krems",
+          "Stein an der Donau"
+        ]
+      }
+    },
+    {
+      "id": "AT-SCHWECHAT",
+      "country": "AT",
+      "region": "슈베하트(빈 공항)",
+      "regionEn": "SCHWECHAT",
+      "population": 20000,
+      "lat": 48.11028,
+      "lng": 16.56972,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 5000,
+          "unitM": 125,
+          "fare": 0.2
+        },
+        {
+          "uptoM": null,
+          "unitM": 80.65,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 19,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 23.68,
+      "surcharges": [],
+      "note": "슈베하트(빈 공항) 택시 요금입니다(2023-09-01 기준). 기본 4.60유로, 5km까지 km당 1.60유로, 그 뒤 km당 2.48유로, 대기 시간당 37.89유로입니다. 니더외스터라이히 주지사가 정한 슈베하트(빈 국제공항이 있는 곳) 택시 법정 요금입니다(2023년 9월 1일 시행): 기본 4.60유로, 125m마다 0.20유로(km당 1.60유로), 대기 19초마다 0.20유로. 슈베하트 시 경계를 벗어나면 거리 요금이 1.55배(km당 2.48유로)가 됩니다. 앱은 공항에서 약 5km 지점부터 높은 요금을 적용해 어림합니다. 빈에서 공항으로 가는 빈 택시는 빈 요금을 받습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.wko.at/noe/transport-verkehr/befoerderungsgewerbe-personenkraftwagen/taxitarife-schwechat.pdf",
+      "effective": "2023-09-01",
+      "verified": "2026-12-21",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Lower Austria",
+          "Niederösterreich",
+          "Vienna",
+          "Wien"
+        ],
+        "cities": [
+          "Schwechat",
+          "Schwechat (Vienna Airport)",
+          "Mannswörth",
+          "Flughafen Wien",
+          "Vienna International Airport"
+        ]
+      }
+    },
+    {
+      "id": "AT-STEIERMARK",
+      "country": "AT",
+      "region": "슈타이어마르크주(그라츠 밖)",
+      "regionEn": "STYRIA",
+      "population": 800000,
+      "lat": 47.3833,
+      "lng": 15.0942,
+      "radiusKm": 80,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 5000,
+          "unitM": 34.48,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 35.71,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 10.59,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 11.72,
+      "surcharges": [
+        {
+          "name": "Nacht 20-06",
+          "startHour": 20,
+          "endHour": 6,
+          "percent": 6.9
+        },
+        {
+          "name": "Sonn- und Feiertag",
+          "startHour": 6,
+          "endHour": 20,
+          "days": [
+            0
+          ],
+          "percent": 6.9
+        }
+      ],
+      "note": "슈타이어마르크주(그라츠 밖) 택시 요금입니다(2025-01-01 기준). 기본 5유로, 5km까지 km당 2.90유로, 그 뒤 km당 2.80유로, 대기 시간당 34유로입니다. 20~6시 5km까지 km당 3.30유로, 그 뒤 km당 2.80유로 / 일요일 6~20시 5km까지 km당 3.30유로, 그 뒤 km당 2.80유로. 슈타이어마르크주 전체(그라츠와 그 주변 제외)에 적용되는 택시 법정 요금입니다(2025년 1월 1일 시행): 기본 5유로, 5km까지 km당 2.90유로, 그 뒤 2.80유로, 대기 시간당 34유로. 밤 20~6시와 일요일·공휴일에는 5km까지 km당 3.30유로입니다. 5명 이상이 타면 2.70유로가 더 붙고, 택시가 다른 지역에서 오면 오는 거리만큼 추가 요금이 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.wko.at/stmk/transport-verkehr/befoerderungsgewerbe-personenkraftwagen/taxitarife-fuer-die-gesamte-steiermark",
+      "effective": "2025-01-01",
+      "verified": "2026-12-21",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Styria",
+          "Steiermark"
+        ],
+        "regionDefault": true
       }
     },
     {
