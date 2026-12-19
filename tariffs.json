@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 105,
+  "version": 106,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -19209,8 +19209,8 @@
         "unit": "city"
       },
       "review": {
-        "on": "2026-12-31",
-        "why": "경남의 일부 군(의령·창녕·남해·하동·거창)이 2026년 안에 요금을 조정할 예정이라 아직 요금표가 없습니다."
+        "on": "2027-01-31",
+        "why": "경남의 일부 군(의령·창녕·거창)이 요금을 조정할 예정이라 아직 요금표가 없습니다."
       },
       "population": 3200000
     },
@@ -19267,8 +19267,8 @@
         "percentWhenSurcharged": 30
       },
       "review": {
-        "on": "2026-12-31",
-        "why": "경남의 일부 군(의령·창녕·남해·하동·거창)이 2026년 안에 요금을 조정할 예정이라 아직 요금표가 없습니다."
+        "on": "2027-01-31",
+        "why": "경남의 일부 군(의령·창녕·거창)이 요금을 조정할 예정이라 아직 요금표가 없습니다."
       },
       "population": 3200000
     },
@@ -47373,6 +47373,58 @@
           "Darley",
           "Bourne",
           "Bourn"
+        ]
+      }
+    },
+    {
+      "id": "GB-STIRLING",
+      "country": "GB",
+      "region": "스털링",
+      "regionEn": "STIRLING",
+      "population": 93000,
+      "lat": 56.11652,
+      "lng": -3.9369,
+      "radiusKm": 10,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.9,
+      "baseDistanceM": 805,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 68.4,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 20,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 12.31,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 23-07",
+          "startHour": 23,
+          "endHour": 7,
+          "percent": 25.1,
+          "baseFare": 4.6
+        }
+      ],
+      "note": "스털링 택시 요금입니다(2026-12-23 기준). 기본 3.90파운드(805m 포함), km당 1.46파운드, 대기 시간당 18파운드입니다. 23~7시 기본 4.60파운드, km당 1.83파운드. 스털링 의회가 승인한 택시 요금입니다(2026년 12월 23일 시행): 반 마일(약 805m)까지 3.90파운드, 그 뒤 68m마다 0.10파운드(km당 약 1.46파운드), 대기는 3분까지 무료이고 그 뒤 분당 0.30파운드. 밤 요금은 기본 4.60파운드에 55m마다 0.10파운드인데, 적용 시간은 기사에 없어 종전 요금표대로 23~7시로 넣었습니다. 12월 22일까지는 기본이 3.50파운드(밤 4.10파운드)로 조금 쌉니다. 5명 이상이 타면 기본 6.20파운드이고, 성탄절·새해 전야에는 더 비싼 요금이 적용됩니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://dmnews.co.uk/stirling-council-opens-representations-on-proposed-taxi-fare-tariff-changes/",
+      "effective": "2026-12-23",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Scotland",
+          "Stirling"
+        ],
+        "cities": [
+          "Stirling",
+          "Bridge of Allan",
+          "Dunblane",
+          "Bannockburn",
+          "Callander"
         ]
       }
     },
