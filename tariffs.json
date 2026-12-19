@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 91,
+  "version": 92,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -46397,6 +46397,65 @@
           "Ford",
           "Bridge",
           "Rock"
+        ]
+      }
+    },
+    {
+      "id": "GB-BRIDGEND",
+      "country": "GB",
+      "region": "브리젠드",
+      "regionEn": "BRIDGEND",
+      "population": 145000,
+      "lat": 51.50583,
+      "lng": -3.57722,
+      "radiusKm": 10,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4.6,
+      "baseDistanceM": 1609,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 73.15,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 18.18,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 14.49,
+      "surcharges": [
+        {
+          "name": "Tariff 2 (20:00-06:00)",
+          "startHour": 20,
+          "endHour": 6,
+          "percent": 9.07,
+          "baseFare": 5.5
+        }
+      ],
+      "note": "브리젠드 택시 요금입니다(2026-10-01 기준). 기본 4.60파운드(1609m 포함), km당 1.37파운드, 대기 시간당 19.80파운드입니다. 20~6시 기본 5.50파운드, km당 1.49파운드. 브리젠드 카운티 의회의 택시 요금표입니다(2026년 10월 1일 공고 기준): 첫 1마일 4.60파운드, 그 뒤 1마일당 2.20파운드, 대기 분당 0.33파운드. 밤 20~6시와 공휴일은 첫 1마일 5.50파운드, 그 뒤 1마일당 2.40파운드입니다. 같은 공고에 인상안(첫 1마일 5.15파운드, 그 뒤 1마일당 2.50파운드, 밤 6.15파운드)이 실려 있는데, 시행됐는지 확인하지 못했습니다. 시행됐다면 실제 요금이 10% 남짓 더 나옵니다. 5명 이상이 타면 더 비싼 요금이 적용됩니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://publicnoticeportal.uk/notice/statutory/6abe39c9c2d555cf01b904e7",
+      "effective": "2026-10-01",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Wales",
+          "Cymru",
+          "Bridgend",
+          "Bridgend County Borough",
+          "Pen-y-bont ar Ogwr"
+        ],
+        "cities": [
+          "Bridgend",
+          "Pen-y-bont ar Ogwr",
+          "Porthcawl",
+          "Maesteg",
+          "Pencoed",
+          "Pyle"
+        ],
+        "exclude": [
+          "Penybont"
         ]
       }
     },
