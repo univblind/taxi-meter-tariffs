@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 71,
+  "version": 72,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -111202,6 +111202,335 @@
       "lat": -34.9011,
       "lng": -56.1645,
       "radiusKm": 25
+    },
+    {
+      "id": "UY-MALDONADO",
+      "country": "UY",
+      "region": "말도나도(푼타델에스테)",
+      "regionEn": "MALDONADO",
+      "population": 102000,
+      "lat": -34.9,
+      "lng": -54.95,
+      "radiusKm": 25,
+      "currency": "UYU",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 2,
+      "baseFare": 90.45,
+      "baseDistanceM": 700,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 140,
+          "fare": 13
+        }
+      ],
+      "timeUnitSec": 66.8,
+      "timeFare": 13,
+      "slowSpeedKmh": 7.54,
+      "surcharges": [
+        {
+          "name": "Nocturno 22-06 +20%",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 20
+        },
+        {
+          "name": "Domingos y feriados +20%",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 20
+        }
+      ],
+      "note": "말도나도(푼타델에스테) 택시 요금입니다(2026-07-05 기준). 기본 90.45우루과이 페소(700m 포함), km당 92.86우루과이 페소, 대기 시간당 700.58우루과이 페소입니다. 22~6시 20% 추가 / 일요일 6~22시 20% 추가. 우루과이 정부가 2026년 6월 30일 정한 택시 최고 요금입니다(결정 111/2026). 밤 22~6시와 일요일·공휴일에는 최대 20%가 더 붙습니다. 큰 여행 가방은 둘째부터 1개당 약 30페소가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://impo.com.uy/bases/resoluciones/111-2026",
+      "effective": "2026-07-05",
+      "verified": "2026-12-20",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Maldonado",
+          "Maldonado Department",
+          "Departamento de Maldonado"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "UY-CANELONES",
+      "country": "UY",
+      "region": "카넬로네스·콜로니아·산호세",
+      "regionEn": "CIUDAD DE LA COSTA",
+      "population": 520000,
+      "lat": -34.81,
+      "lng": -55.95,
+      "radiusKm": 40,
+      "currency": "UYU",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 2,
+      "baseFare": 81.11,
+      "baseDistanceM": 700,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 140,
+          "fare": 11.67
+        }
+      ],
+      "timeUnitSec": 66.91,
+      "timeFare": 11.67,
+      "slowSpeedKmh": 7.53,
+      "surcharges": [
+        {
+          "name": "Nocturno 22-06 +20%",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 20
+        },
+        {
+          "name": "Domingos y feriados +20%",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 20
+        }
+      ],
+      "note": "카넬로네스·콜로니아·산호세 택시 요금입니다(2026-07-05 기준). 기본 81.11우루과이 페소(700m 포함), km당 83.36우루과이 페소, 대기 시간당 627.89우루과이 페소입니다. 22~6시 20% 추가 / 일요일 6~22시 20% 추가. 우루과이 정부가 2026년 6월 30일 정한 택시 최고 요금입니다(결정 111/2026). 밤 22~6시와 일요일·공휴일에는 최대 20%가 더 붙습니다. 큰 여행 가방은 둘째부터 1개당 약 30페소가 붙습니다. 카라스코 국제공항에서 타는 택시는 별도 요금(기본 75.26페소, 110m마다 12.60페소)입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://impo.com.uy/bases/resoluciones/111-2026",
+      "effective": "2026-07-05",
+      "verified": "2026-12-20",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Canelones",
+          "Canelones Department",
+          "Departamento de Canelones",
+          "Colonia",
+          "Colonia Department",
+          "Departamento de Colonia",
+          "San José",
+          "San José Department",
+          "Departamento de San José",
+          "San Jose",
+          "San Jose Department"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "UY-SALTO",
+      "country": "UY",
+      "region": "살토",
+      "regionEn": "SALTO",
+      "population": 114000,
+      "lat": -31.38333,
+      "lng": -57.96667,
+      "radiusKm": 25,
+      "currency": "UYU",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 2,
+      "baseFare": 99.63,
+      "baseDistanceM": 250,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 5.76
+        }
+      ],
+      "timeUnitSec": 33.22,
+      "timeFare": 5.76,
+      "slowSpeedKmh": 10.84,
+      "surcharges": [
+        {
+          "name": "Nocturno 22-06 +20%",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 20
+        },
+        {
+          "name": "Domingos y feriados +20%",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 20
+        }
+      ],
+      "note": "살토 택시 요금입니다(2026-07-05 기준). 기본 99.63우루과이 페소(250m 포함), km당 57.60우루과이 페소, 대기 시간당 624.27우루과이 페소입니다. 22~6시 20% 추가 / 일요일 6~22시 20% 추가. 우루과이 정부가 2026년 6월 30일 정한 택시 최고 요금입니다(결정 111/2026). 밤 22~6시와 일요일·공휴일에는 최대 20%가 더 붙습니다. 큰 여행 가방은 둘째부터 1개당 약 30페소가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://impo.com.uy/bases/resoluciones/111-2026",
+      "effective": "2026-07-05",
+      "verified": "2026-12-20",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Salto",
+          "Salto Department",
+          "Departamento de Salto"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "UY-TACUAREMBO",
+      "country": "UY",
+      "region": "타쿠아렘보",
+      "regionEn": "TACUAREMBO",
+      "population": 54755,
+      "lat": -31.71694,
+      "lng": -55.98111,
+      "radiusKm": 25,
+      "currency": "UYU",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 2,
+      "baseFare": 85.47,
+      "baseDistanceM": 700,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 140,
+          "fare": 9.56
+        }
+      ],
+      "timeUnitSec": 52.29,
+      "timeFare": 9.56,
+      "slowSpeedKmh": 9.64,
+      "surcharges": [
+        {
+          "name": "Nocturno 22-06 +20%",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 20
+        },
+        {
+          "name": "Domingos y feriados +20%",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 20
+        }
+      ],
+      "note": "타쿠아렘보 택시 요금입니다(2026-07-05 기준). 기본 85.47우루과이 페소(700m 포함), km당 68.29우루과이 페소, 대기 시간당 658.17우루과이 페소입니다. 22~6시 20% 추가 / 일요일 6~22시 20% 추가. 우루과이 정부가 2026년 6월 30일 정한 택시 최고 요금입니다(결정 111/2026). 밤 22~6시와 일요일·공휴일에는 최대 20%가 더 붙습니다. 큰 여행 가방은 둘째부터 1개당 약 30페소가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://impo.com.uy/bases/resoluciones/111-2026",
+      "effective": "2026-07-05",
+      "verified": "2026-12-20",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Tacuarembó",
+          "Tacuarembó Department",
+          "Departamento de Tacuarembó",
+          "Tacuarembo",
+          "Tacuarembo Department"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "UY-INTERIOR",
+      "country": "UY",
+      "region": "우루과이 그 밖의 주(파이산두·리베라 등)",
+      "regionEn": "PAYSANDU",
+      "population": 78868,
+      "lat": -32.3214,
+      "lng": -58.0756,
+      "radiusKm": 60,
+      "currency": "UYU",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 2,
+      "baseFare": 71.57,
+      "baseDistanceM": 250,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 4.19
+        }
+      ],
+      "timeUnitSec": 23.63,
+      "timeFare": 4.19,
+      "slowSpeedKmh": 15.23,
+      "surcharges": [
+        {
+          "name": "Nocturno 22-06 +20%",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 20
+        },
+        {
+          "name": "Domingos y feriados +20%",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 20
+        }
+      ],
+      "note": "우루과이 그 밖의 주(파이산두·리베라 등) 택시 요금입니다(2026-07-05 기준). 기본 71.57우루과이 페소(250m 포함), km당 41.90우루과이 페소, 대기 시간당 638.36우루과이 페소입니다. 22~6시 20% 추가 / 일요일 6~22시 20% 추가. 우루과이 정부가 2026년 6월 30일 정한 택시 최고 요금입니다(결정 111/2026). 밤 22~6시와 일요일·공휴일에는 최대 20%가 더 붙습니다. 큰 여행 가방은 둘째부터 1개당 약 30페소가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://impo.com.uy/bases/resoluciones/111-2026",
+      "effective": "2026-07-05",
+      "verified": "2026-12-20",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Artigas",
+          "Artigas Department",
+          "Departamento de Artigas",
+          "Cerro Largo",
+          "Cerro Largo Department",
+          "Departamento de Cerro Largo",
+          "Durazno",
+          "Durazno Department",
+          "Departamento de Durazno",
+          "Flores",
+          "Flores Department",
+          "Departamento de Flores",
+          "Florida",
+          "Florida Department",
+          "Departamento de Florida",
+          "Lavalleja",
+          "Lavalleja Department",
+          "Departamento de Lavalleja",
+          "Paysandú",
+          "Paysandú Department",
+          "Departamento de Paysandú",
+          "Paysandu",
+          "Paysandu Department",
+          "Departamento de Paysandu",
+          "Río Negro",
+          "Río Negro Department",
+          "Departamento de Río Negro",
+          "Rio Negro",
+          "Rio Negro Department",
+          "Departamento de Rio Negro",
+          "Rivera",
+          "Rivera Department",
+          "Departamento de Rivera",
+          "Rocha",
+          "Rocha Department",
+          "Departamento de Rocha",
+          "Soriano",
+          "Soriano Department",
+          "Departamento de Soriano",
+          "Treinta y Tres",
+          "Treinta y Tres Department",
+          "Departamento de Treinta y Tres"
+        ],
+        "wholeRegion": true
+      }
     },
     {
       "id": "EC-QUITO",
