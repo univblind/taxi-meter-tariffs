@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 133,
+  "version": 134,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -70888,6 +70888,70 @@
           "Hinterglemm",
           "Flachau",
           "Wagrain"
+        ]
+      }
+    },
+    {
+      "id": "AT-WELS",
+      "country": "AT",
+      "region": "벨스",
+      "regionEn": "WELS",
+      "population": 64000,
+      "lat": 48.16542,
+      "lng": 14.03664,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 6.4,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": 5000,
+          "unitM": 116.01,
+          "fare": 0.2
+        },
+        {
+          "uptoM": null,
+          "unitM": 133.96,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 24,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 17.4,
+      "surcharges": [
+        {
+          "name": "Nachttarif 21-6",
+          "startHour": 21,
+          "endHour": 6,
+          "percent": 10.14,
+          "baseFare": 7.2
+        },
+        {
+          "name": "Sonn- und Feiertag",
+          "startHour": 6,
+          "endHour": 21,
+          "days": [
+            0
+          ],
+          "percent": 10.14,
+          "baseFare": 7.2
+        }
+      ],
+      "note": "벨스 택시 요금입니다(2022-06-13 기준). 기본 6.40유로(1000m 포함), 5km까지 km당 1.72유로, 그 뒤 km당 1.49유로, 대기 시간당 30유로입니다. 21~6시 기본 7.20유로, 5km까지 km당 1.91유로, 그 뒤 km당 1.64유로 / 일요일 6~21시 기본 7.20유로, 5km까지 km당 1.91유로, 그 뒤 km당 1.64유로. 오버외스터라이히 주지사가 정한 벨스 시내 택시 요금입니다: 평일 6~21시는 처음 1km 6.40유로(전화로 부르면 7.10유로), 그 뒤 5km까지 116m마다 0.20유로(km당 약 1.72유로), 5km를 넘으면 134m마다 0.20유로, 대기 시간당 30유로. 밤 21~6시와 일요일·공휴일은 처음 1km 7.20유로(전화 호출 7.90유로), 105m마다 0.20유로(km당 약 1.90유로), 대기 시간당 33유로입니다. 벨스 안에서 타고 내리는 경우에 적용됩니다. 2022년 6월 13일 시행분이며, 같은 주의 린츠는 2025년에 요금이 올랐기 때문에 벨스도 그사이 올랐을 수 있습니다(새 요금령은 찾지 못했습니다). 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://land-oberoesterreich.gv.at/Mediendateien/Formulare/Dokumente%20SVD%20Abt_Verk/Tarifverordnung_Wels.pdf",
+      "effective": "2022-06-13",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Oberösterreich",
+          "Upper Austria"
+        ],
+        "cities": [
+          "Wels"
         ]
       }
     },
