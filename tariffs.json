@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 131,
+  "version": 132,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -82409,6 +82409,63 @@
         ],
         "cities": [
           "Montalcino"
+        ]
+      }
+    },
+    {
+      "id": "IT-MARSCIANO",
+      "country": "IT",
+      "region": "마르시아노(움브리아)",
+      "regionEn": "MARSCIANO",
+      "population": 18000,
+      "lat": 42.90987,
+      "lng": 12.3378,
+      "radiusKm": 5,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.07,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 83.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 16.07,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 18.67,
+      "minFare": 5.4,
+      "surcharges": [
+        {
+          "name": "Notturno 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "flat": 2.5
+        },
+        {
+          "name": "Festivo",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "flat": 0.8
+        }
+      ],
+      "note": "마르시아노(움브리아) 택시 요금입니다(2026-01-01 기준). 기본 3.07유로, km당 1.20유로, 대기 시간당 22.40유로, 최저 5.40유로입니다. 22~6시 2.50유로 추가 / 일요일 6~22시 0.80유로 추가. 마르시아노 시의 2026년 택시 요금표입니다: 기본 3.07유로, 시내 km당 1.20유로, 대기 시간당 22.40유로, 최저 5.40유로. 밤 22~6시는 2.50유로, 공휴일은 0.80유로가 더 붙습니다. 4명째 승객부터 1명당 0.80유로, 짐은 0.80유로입니다. 정액 요금: 움브리아 공항 54유로, 페루자 폰티베제역 47유로, 테르니역 85유로. 시 밖은 km당 1.60유로입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://cloud.municipiumapp.it/s3/3886/allegati/tariffe-taxi-2026-ita-eng.pdf",
+      "effective": "2026-01-01",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Umbria"
+        ],
+        "cities": [
+          "Marsciano"
         ]
       }
     },
