@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 94,
+  "version": 95,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -46667,6 +46667,81 @@
           "Seaton",
           "Eaton",
           "Whitley"
+        ]
+      }
+    },
+    {
+      "id": "GB-SWALE",
+      "country": "GB",
+      "region": "스웨일(시팅본·시어니스·패버셤)",
+      "regionEn": "SWALE",
+      "population": 150000,
+      "lat": 51.34128,
+      "lng": 0.73282,
+      "radiusKm": 12,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.4,
+      "baseDistanceM": 200,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 57.6,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 17.14,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 12.1,
+      "surcharges": [
+        {
+          "name": "Night 23-06 +50%",
+          "startHour": 23,
+          "endHour": 6,
+          "percent": 50
+        }
+      ],
+      "note": "스웨일(시팅본·시어니스·패버셤) 택시 요금입니다(2026-06-19 기준). 기본 3.40파운드(200m 포함), km당 1.74파운드, 대기 시간당 21파운드입니다. 23~6시 50% 추가. 스웨일 의회가 정한 택시 최고 요금입니다(2026년 6월 19일 시행 공고): 처음 200m 3.40파운드, 그 뒤 57.6m마다 0.10파운드(km당 약 1.74파운드), 대기 분당 0.35파운드. 밤 23~6시와 공휴일은 50%가 더 붙고, 성탄절·새해에는 거리 요금이 두 배입니다. 5명 이상이 타면 50%가 더 붙습니다. 공고에 따르면 2마일(약 3.2km)을 가면 8.70파운드입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://publicnoticeportal.uk/notice/other/6a199f5a4b1a8416d01a5bd3",
+      "effective": "2026-06-19",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England",
+          "Kent"
+        ],
+        "cities": [
+          "Sittingbourne",
+          "Sheerness",
+          "Faversham",
+          "Minster",
+          "Minster on Sea",
+          "Queenborough",
+          "Swale",
+          "Leysdown-on-Sea",
+          "Milton Regis"
+        ],
+        "exclude": [
+          "Yetminster",
+          "Wimborne Minster",
+          "Warminster",
+          "Upminster",
+          "Sturminster Newton",
+          "Sturminster Marshall",
+          "Minster Lovell",
+          "Minsterley",
+          "Leominster",
+          "Kidderminster",
+          "Iwerne Minster",
+          "Ilton",
+          "Exminster",
+          "Charminster",
+          "Bourne",
+          "Bourn",
+          "Beaminster",
+          "Axminster"
         ]
       }
     },
