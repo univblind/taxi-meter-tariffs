@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": 43,
-  "updated": "2026-12-18",
+  "version": 44,
+  "updated": "2026-12-19",
   "countries": [
     {
       "code": "KR",
@@ -29428,10 +29428,10 @@
           "flat": 20
         }
       ],
-      "note": "타이베이·신베이(및 지룽) 공통 미터 택시 요금으로, 2023년 4월 1일 시행분입니다. 춘절 기간(2026년은 2월 11~22일)에는 1회당 30대만달러가 추가되지만 앱에서는 반영하지 못하며, 고속도로 통행료와 단수이·루이팡·우라이 지역 가산금도 반영하지 않았습니다.",
-      "source": "https://www.businesstoday.com.tw/article/category/183030/post/202609210033/",
+      "note": "타이베이·신베이·지룽 공통 미터 택시 요금입니다. 2027년 4월 1일부터 기본요금이 85에서 100대만달러로, 밤(23~6시) 추가금이 20에서 30대만달러로 오릅니다(거리·대기 요금은 그대로). 춘절 기간에는 1회당 추가금이 붙지만(2027년은 2월 1일부터 50대만달러) 앱에서는 반영하지 못하며, 고속도로 통행료와 단수이·루이팡·우라이 지역 가산금도 반영하지 않았습니다.",
+      "source": "https://www.thenewslens.com/article/271621",
       "effective": "2023-04-01",
-      "verified": "2026-11-21",
+      "verified": "2026-12-19",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -29455,11 +29455,23 @@
           "Hsinchu"
         ]
       },
-      "review": {
-        "on": "2027-01-15",
-        "why": "기본요금 인상 요청이 심의 중입니다. 결과를 확인하세요."
-      },
-      "population": 7000000
+      "population": 7000000,
+      "upcoming": [
+        {
+          "effective": "2027-04-01",
+          "set": {
+            "baseFare": 100,
+            "surcharges": [
+              {
+                "name": "夜間加成",
+                "startHour": 23,
+                "endHour": 6,
+                "flat": 30
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "TW-KAOHSIUNG",
@@ -29783,11 +29795,18 @@
       "timeUnitSec": 60,
       "timeFare": 5,
       "slowSpeedKmh": 12,
-      "surcharges": [],
-      "note": "장화 택시 요금입니다(2024-01-01 기준). 기본 85대만 달러(1250m 포함), km당 25대만 달러, 대기 시간당 300대만 달러입니다. 밤 요금은 찾지 못해 반영하지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "surcharges": [
+        {
+          "name": "夜間加成 23-06",
+          "startHour": 23,
+          "endHour": 6,
+          "flat": 20
+        }
+      ],
+      "note": "장화 택시 요금입니다(2024-01-01 기준). 기본 85대만 달러(1250m 포함), km당 25대만 달러, 대기 시간당 300대만 달러입니다. 23~6시 1회 20대만 달러 추가(택시 호출 회사 LINE GO가 정리한 2026년 10월 현행 표). 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
       "source": "https://news.ltn.com.tw/news/life/breakingnews/4733263",
       "effective": "2024-01-01",
-      "verified": "2026-12-16",
+      "verified": "2026-12-19",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -29820,14 +29839,21 @@
           "fare": 5
         }
       ],
-      "timeUnitSec": 150,
+      "timeUnitSec": 100,
       "timeFare": 5,
-      "slowSpeedKmh": 4.8,
-      "surcharges": [],
-      "note": "핑둥 택시 요금입니다(2021-05-01 기준). 기본 100대만 달러(1000m 포함), km당 25대만 달러, 대기 시간당 120대만 달러입니다. 밤 요금은 찾지 못해 반영하지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "slowSpeedKmh": 7.2,
+      "surcharges": [
+        {
+          "name": "夜間加成 23-06",
+          "startHour": 23,
+          "endHour": 6,
+          "percent": 20
+        }
+      ],
+      "note": "핑둥 택시 요금입니다(2021-05-01 기준). 기본 100대만 달러(1000m 포함), km당 25대만 달러, 대기 시간당 180대만 달러입니다. 23~6시 20% 추가. 대기 요금과 밤 할증은 택시 호출 회사 LINE GO가 정리한 2026년 10월 현행 표(https://www.linego.me/news/426)를 따랐습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
       "source": "https://news.ltn.com.tw/news/life/paper/1446114",
       "effective": "2021-05-01",
-      "verified": "2026-12-16",
+      "verified": "2026-12-19",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -29980,6 +30006,204 @@
           "Kinmen",
           "金門縣",
           "金门县"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "TW-YILAN",
+      "country": "TW",
+      "region": "이란",
+      "regionEn": "YILAN",
+      "population": 450000,
+      "lat": 24.757,
+      "lng": 121.753,
+      "radiusKm": 25,
+      "currency": "TWD",
+      "symbol": "NT$",
+      "decimals": 0,
+      "baseFare": 120,
+      "baseDistanceM": 1500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 250,
+          "fare": 5
+        }
+      ],
+      "timeUnitSec": 120,
+      "timeFare": 5,
+      "slowSpeedKmh": 7.5,
+      "surcharges": [
+        {
+          "name": "Night 23-06",
+          "startHour": 23,
+          "endHour": 6,
+          "percent": 25,
+          "baseFare": 120
+        }
+      ],
+      "note": "이란 택시 요금입니다(2026 기준). 기본 120대만 달러(1500m 포함), km당 20대만 달러, 대기 시간당 150대만 달러입니다. 23~6시 km당 25대만 달러. 이란현이 공고한 요금입니다(택시 호출 회사 LINE GO가 정리한 2026년 10월 현행 표). 밤(23~6시)에는 기본요금에 들어 있는 거리가 1.25km로 줄고 200m마다 5대만달러입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.linego.me/news/426",
+      "effective": "2026",
+      "verified": "2026-12-19",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Yilan County",
+          "Yilan",
+          "宜蘭縣",
+          "宜兰县"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "TW-HUALIEN",
+      "country": "TW",
+      "region": "화롄",
+      "regionEn": "HUALIEN",
+      "population": 320000,
+      "lat": 23.977,
+      "lng": 121.604,
+      "radiusKm": 25,
+      "currency": "TWD",
+      "symbol": "NT$",
+      "decimals": 0,
+      "baseFare": 100,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 230,
+          "fare": 5
+        }
+      ],
+      "timeUnitSec": 120,
+      "timeFare": 5,
+      "slowSpeedKmh": 6.9,
+      "surcharges": [
+        {
+          "name": "Night 22-06 +20%",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 20
+        }
+      ],
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "baseFare": 120,
+            "note": "화롄 택시 요금입니다(2027-01-01 기준). 기본 120대만 달러(1000m 포함), km당 21.74대만 달러, 대기 시간당 150대만 달러입니다. 22~6시 20% 추가. 화롄현이 공고한 요금입니다. 2027년 1월 1일부터 기본요금이 100에서 120대만달러로 오릅니다(나머지는 그대로). 미터기를 아직 고치지 않은 택시는 예전 요금을 받습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다."
+          }
+        }
+      ],
+      "note": "화롄 택시 요금입니다(2006 기준). 기본 100대만 달러(1000m 포함), km당 21.74대만 달러, 대기 시간당 150대만 달러입니다. 22~6시 20% 추가. 화롄현이 공고한 요금입니다. 2027년 1월 1일부터 기본요금이 100에서 120대만달러로 오릅니다(나머지는 그대로). 미터기를 아직 고치지 않은 택시는 예전 요금을 받습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.ctee.com.tw/news/20260910701437-431401",
+      "effective": "2006",
+      "verified": "2026-12-19",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Hualien County",
+          "Hualien",
+          "花蓮縣",
+          "花莲县"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "TW-YUNLIN",
+      "country": "TW",
+      "region": "윈린(더우류)",
+      "regionEn": "DOULIU",
+      "population": 660000,
+      "lat": 23.709,
+      "lng": 120.543,
+      "radiusKm": 25,
+      "currency": "TWD",
+      "symbol": "NT$",
+      "decimals": 0,
+      "baseFare": 100,
+      "baseDistanceM": 1250,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 200,
+          "fare": 5
+        }
+      ],
+      "timeUnitSec": 100,
+      "timeFare": 5,
+      "slowSpeedKmh": 7.2,
+      "surcharges": [
+        {
+          "name": "Night 22-06",
+          "startHour": 22,
+          "endHour": 6,
+          "baseFare": 120
+        }
+      ],
+      "note": "윈린(더우류) 택시 요금입니다(2026-11-15 기준). 기본 100대만 달러(1250m 포함), km당 25대만 달러, 대기 시간당 180대만 달러입니다. 22~6시 기본 120대만 달러. 윈린현이 공고한 요금입니다(LINE GO가 정리한 표). 2026년 11월 15일부터 200m마다 5대만달러입니다. 밤(22~6시)에는 기본요금이 120대만달러입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.linego.me/news/426",
+      "effective": "2026-11-15",
+      "verified": "2026-12-19",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Yunlin County",
+          "Yunlin",
+          "雲林縣",
+          "云林县"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "TW-NANTOU",
+      "country": "TW",
+      "region": "난터우",
+      "regionEn": "NANTOU",
+      "population": 470000,
+      "lat": 23.909,
+      "lng": 120.684,
+      "radiusKm": 25,
+      "currency": "TWD",
+      "symbol": "NT$",
+      "decimals": 0,
+      "baseFare": 100,
+      "baseDistanceM": 1850,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 200,
+          "fare": 5
+        }
+      ],
+      "timeUnitSec": 100,
+      "timeFare": 5,
+      "slowSpeedKmh": 7.2,
+      "surcharges": [
+        {
+          "name": "Night +20 (hours assumed 23-06)",
+          "startHour": 23,
+          "endHour": 6,
+          "flat": 20
+        }
+      ],
+      "note": "난터우 택시 요금입니다(2026 기준). 기본 100대만 달러(1850m 포함), km당 25대만 달러, 대기 시간당 180대만 달러입니다. 23~6시 20대만 달러 추가. 난터우현이 공고한 요금입니다(LINE GO가 정리한 표). 밤에는 1회에 20대만달러가 붙는데, 시간은 자료에 없어 23~6시로 가정했습니다. 르웨탄(日月潭)·칭징 같은 관광지는 미터 대신 정액으로 받는 일이 많습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.linego.me/news/426",
+      "effective": "2026",
+      "verified": "2026-12-19",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Nantou County",
+          "Nantou",
+          "南投縣",
+          "南投县"
         ],
         "wholeRegion": true
       }
@@ -34875,6 +35099,90 @@
         "cities": [
           "Banjarbaru",
           "Kota Banjarbaru"
+        ]
+      }
+    },
+    {
+      "id": "ID-SEMARANG",
+      "country": "ID",
+      "region": "스마랑",
+      "regionEn": "SEMARANG",
+      "population": 1695000,
+      "lat": -6.99306,
+      "lng": 110.42083,
+      "radiusKm": 14,
+      "currency": "IDR",
+      "symbol": "Rp",
+      "decimals": 0,
+      "baseFare": 6600,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 22.22,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 7.2,
+      "timeFare": 100,
+      "slowSpeedKmh": 11.11,
+      "minFare": 25000,
+      "surcharges": [],
+      "note": "스마랑 택시 요금(참고용)입니다(2022-09 기준). 기본 6,600루피아, km당 4,500루피아, 대기 시간당 50,000루피아, 최저 25,000루피아입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 2022년 9월 운송업 협회가 밝힌 요금 범위의 아래쪽 값입니다(기본 6,600, km당 4,500루피아). 위쪽 한도는 기본 9,000, km당 9,000루피아라서 회사에 따라 더 나올 수 있습니다. 최소 요금 25,000루피아는 블루버드 회사 기준입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://betanews.id/2022/09/imbas-kenaikan-harga-bbm-ini-tarif-baru-angkot-di-kota-semarang.html",
+      "effective": "2022-09",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Central Java",
+          "Jawa Tengah"
+        ],
+        "cities": [
+          "Semarang"
+        ]
+      }
+    },
+    {
+      "id": "ID-YOGYAKARTA",
+      "country": "ID",
+      "region": "욕야카르타",
+      "regionEn": "YOGYAKARTA",
+      "population": 376000,
+      "lat": -7.80139,
+      "lng": 110.36472,
+      "radiusKm": 14,
+      "currency": "IDR",
+      "symbol": "Rp",
+      "decimals": 0,
+      "baseFare": 6650,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 8,
+      "timeFare": 100,
+      "slowSpeedKmh": 11.25,
+      "minFare": 25000,
+      "surcharges": [],
+      "note": "욕야카르타 택시 요금(참고용)입니다(2015-01 기준). 기본 6,650루피아, km당 4,000루피아, 대기 시간당 45,000루피아, 최저 25,000루피아입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 2015년에 합의된 오래된 요금입니다(기본 6,650, km당 4,000루피아). 2022년에 인상이 추진됐지만 새 숫자를 찾지 못해 실제로는 더 나올 수 있습니다. 최소 요금 25,000루피아는 블루버드 회사 기준입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.jogjaland.net/tarif-angkutan-di-jogja-akhirnya-turun/",
+      "effective": "2015-01",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Special Region of Yogyakarta",
+          "Yogyakarta",
+          "Daerah Istimewa Yogyakarta"
+        ],
+        "cities": [
+          "Yogyakarta",
+          "Sleman",
+          "Bantul",
+          "Depok"
         ]
       }
     },
@@ -89550,6 +89858,279 @@
       }
     },
     {
+      "id": "US-DENVER",
+      "country": "US",
+      "region": "덴버",
+      "regionEn": "DENVER",
+      "population": 729019,
+      "lat": 39.73915,
+      "lng": -104.9847,
+      "radiusKm": 35,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 57.47,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 15,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 13.79,
+      "surcharges": [],
+      "note": "덴버 택시 요금입니다(2019 기준). 기본 3.50달러, km당 1.74달러, 대기 시간당 24달러입니다. 콜로라도주 공공요금위원회가 정한 최고 요금입니다(기본 3.50달러, 마일당 2.80달러). 회사에 따라 더 쌀 수 있습니다. 승객이 한 명 늘 때마다 1달러가 붙습니다. 덴버 공항에서는 구역별 정액 요금(도심 66달러, 테크센터 74달러, 볼더 109달러)에 공항 출입료가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.law.cornell.edu/regulations/colorado/4-CCR-723-6-6804",
+      "effective": "2019",
+      "verified": "2026-12-19",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Colorado"
+        ],
+        "cities": [
+          "Denver",
+          "Aurora",
+          "Lakewood",
+          "Arvada",
+          "Westminster",
+          "Thornton",
+          "Centennial",
+          "Littleton",
+          "Englewood",
+          "Broomfield",
+          "Boulder",
+          "Commerce City",
+          "Wheat Ridge",
+          "Golden",
+          "Highlands Ranch",
+          "Parker",
+          "Castle Rock",
+          "Northglenn",
+          "Brighton"
+        ],
+        "exclude": [
+          "Lake City"
+        ]
+      }
+    },
+    {
+      "id": "US-COLORADOSPRINGS",
+      "country": "US",
+      "region": "콜로라도스프링스",
+      "regionEn": "COLORADO SPRINGS",
+      "population": 457568,
+      "lat": 38.83388,
+      "lng": -104.82136,
+      "radiusKm": 20,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 57.47,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 15,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 13.79,
+      "surcharges": [],
+      "note": "콜로라도스프링스 택시 요금입니다(2019 기준). 기본 3.50달러, km당 1.74달러, 대기 시간당 24달러입니다. 콜로라도주 공공요금위원회가 정한 최고 요금입니다(기본 3.50달러, 마일당 2.80달러). 회사에 따라 더 쌀 수 있습니다. 승객이 한 명 늘 때마다 1달러가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.law.cornell.edu/regulations/colorado/4-CCR-723-6-6804",
+      "effective": "2019",
+      "verified": "2026-12-19",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Colorado"
+        ],
+        "cities": [
+          "Colorado Springs",
+          "Fountain",
+          "Security-Widefield",
+          "Manitou Springs"
+        ],
+        "exclude": [
+          "Colorado City"
+        ]
+      }
+    },
+    {
+      "id": "US-RENO",
+      "country": "US",
+      "region": "리노",
+      "regionEn": "RENO",
+      "population": 264165,
+      "lat": 39.52963,
+      "lng": -119.8138,
+      "radiusKm": 15,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 178.82,
+          "fare": 0.38
+        }
+      ],
+      "timeUnitSec": 45.6,
+      "timeFare": 0.38,
+      "slowSpeedKmh": 14.12,
+      "surcharges": [],
+      "note": "리노 택시 요금입니다(2023-01-23 기준). 기본 3.50달러, km당 2.13달러, 대기 시간당 30달러입니다. 네바다주 교통당국이 승인한 Whittlesea Checker Taxi 회사의 요금입니다(2023년 1월). 다른 회사는 조금 다를 수 있습니다. 공항 출발은 공항 이용료, 카드 결제는 3달러가 붙고, 3% 운송 부담금이 더해집니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://nta.nv.gov/uploadedFiles/ntanvgov/content/Carriers/Tariffs/T_to/Whittlesea_Taxi_Platinum_Series_2118-tar.pdf",
+      "effective": "2023-01-23",
+      "verified": "2026-12-19",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Nevada"
+        ],
+        "cities": [
+          "Reno",
+          "Sparks"
+        ]
+      }
+    },
+    {
+      "id": "US-LONGBEACH",
+      "country": "US",
+      "region": "롱비치",
+      "regionEn": "LONG BEACH",
+      "population": 474140,
+      "lat": 33.76696,
+      "lng": -118.18923,
+      "radiusKm": 8,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.1,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 162.6,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 33.63,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 17.41,
+      "surcharges": [],
+      "note": "롱비치 택시 요금입니다. 기본 3.10달러, km당 1.85달러, 대기 시간당 32.11달러입니다. 롱비치 옐로캡 회사가 공개한 요금입니다. 롱비치 공항에서는 시가 정한 2달러가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://rideyellow.com/?p=2225",
+      "verified": "2026-12-19",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "California"
+        ],
+        "cities": [
+          "Long Beach",
+          "Signal Hill",
+          "Lakewood"
+        ]
+      }
+    },
+    {
+      "id": "US-SACRAMENTO",
+      "country": "US",
+      "region": "새크라멘토",
+      "regionEn": "SACRAMENTO",
+      "population": 525041,
+      "lat": 38.58157,
+      "lng": -121.4944,
+      "radiusKm": 22,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 53.65,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12.86,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 15.02,
+      "surcharges": [],
+      "note": "새크라멘토 택시 요금입니다. 기본 4달러, km당 1.86달러, 대기 시간당 28달러입니다. 새크라멘토 공항이 안내하는 계약 택시(SITOA) 요금입니다: 기본 4달러, 마일당 3달러, 대기 시간당 28달러. 공항과 도심 왕복은 70달러 정액이 있습니다. 시내의 다른 회사는 조금 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://flysmf.gov/to-and-from/taxis",
+      "verified": "2026-12-19",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "California"
+        ],
+        "cities": [
+          "Sacramento",
+          "West Sacramento",
+          "Elk Grove",
+          "Rancho Cordova",
+          "Citrus Heights",
+          "Roseville",
+          "Folsom",
+          "Carmichael",
+          "Arden-Arcade"
+        ],
+        "exclude": [
+          "Citrus"
+        ]
+      }
+    },
+    {
+      "id": "US-LITTLEROCK",
+      "country": "US",
+      "region": "리틀록",
+      "regionEn": "LITTLE ROCK",
+      "population": 202591,
+      "lat": 34.74648,
+      "lng": -92.28959,
+      "radiusKm": 14,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.25,
+      "baseDistanceM": 201.2,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 201.13,
+          "fare": 0.32
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "리틀록 택시 요금(참고용)입니다(2024-08-06 기준). 기본 3.25달러(201.2m 포함), km당 1.59달러입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 시 조례 개정안(2024년 8월)의 요금입니다: 기본 3.25달러(첫 1/8마일 포함), 1/8마일마다 0.32달러. 같은 날 시 문서에 0.33달러로 적힌 곳도 있어 조금 다를 수 있습니다. 대기 요금은 확인하지 못해 넣지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://littlerock.gov/city-administration/board-of-directors/meeting-agenda/AGENDA%20-%20WEB%20-%208-6-2024/O%20-%20Taxi%20Fare%20Rates.pdf",
+      "effective": "2024-08-06",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Arkansas"
+        ],
+        "cities": [
+          "Little Rock",
+          "North Little Rock"
+        ]
+      }
+    },
+    {
       "id": "CA-TORONTO",
       "country": "CA",
       "region": "토론토",
@@ -96717,6 +97298,67 @@
         ],
         "exclude": [
           "Santarém Novo"
+        ]
+      }
+    },
+    {
+      "id": "BR-DIVINOPOLIS",
+      "country": "BR",
+      "region": "디비노폴리스",
+      "regionEn": "DIVINOPOLIS",
+      "population": 231091,
+      "lat": -20.13889,
+      "lng": -44.88389,
+      "radiusKm": 12,
+      "currency": "BRL",
+      "symbol": "R$",
+      "decimals": 2,
+      "baseFare": 5.4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 19.05,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 10.47,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 6.55,
+      "surcharges": [
+        {
+          "name": "Bandeira 2",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 22.48
+        },
+        {
+          "name": "Bandeira 2 (domingo/feriado)",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 22.48
+        }
+      ],
+      "note": "디비노폴리스 택시 요금입니다(2026-11-11 기준). 기본 5.40헤알, km당 5.25헤알, 대기 시간당 34.40헤알입니다. 22~6시 km당 6.43헤알 / 일요일 6~22시 km당 6.43헤알. 2026년 11월 11일 공포된 시 결정(17.655호) 요금입니다. 반데이라 2 시간은 기사에 없어 밤 22~6시와 일요일로 가정했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://portalgerais.com/taxi-em-divinopolis-fica-mais-caro-veja-os-novos-valores-das-tarifas",
+      "effective": "2026-11-11",
+      "verified": "2026-12-19",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Minas Gerais",
+          "State of Minas Gerais",
+          "MG"
+        ],
+        "cities": [
+          "Divinópolis",
+          "Divinopolis"
+        ],
+        "exclude": [
+          "Divino"
         ]
       }
     },
