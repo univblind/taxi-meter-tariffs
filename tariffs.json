@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 142,
+  "version": 143,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -70311,6 +70311,125 @@
           "Wies",
           "Hausen",
           "Erbach"
+        ]
+      }
+    },
+    {
+      "id": "DE-ZWEIBRUECKEN",
+      "country": "DE",
+      "region": "츠바이브뤼켄",
+      "regionEn": "ZWEIBRUCKEN",
+      "population": 34000,
+      "lat": 49.249,
+      "lng": 7.361,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 40,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 10,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 14.4,
+      "surcharges": [],
+      "note": "츠바이브뤼켄 택시 요금입니다(2025-01-15 기준). 기본 4유로, km당 2.50유로, 대기 시간당 36유로입니다. 츠바이브뤼켄 시가 정한 택시 요금입니다(2025년 1월 15일 시행, 시 조례 원문 확인): 기본 4유로, km당 2.50유로, 대기 시간당 36유로. 밤 할증과 짐 추가금은 받을 수 없습니다. 대형 택시는 5번째 손님부터 한 번 7유로가 붙습니다. 시 밖으로 가는 요금은 타기 전에 따로 정할 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://zweibruecken.de/de/verwaltung/aemter/rechtsamt/ortsrecht-satzungen/satzung-3.1.2-taxi-tarifordnung.pdf?cid=1p8a",
+      "effective": "2025-01-15",
+      "verified": "2026-12-23",
+      "confidence": "high",
+      "match": {
+        "regions": [],
+        "cities": [
+          "Zweibrücken",
+          "Zweibrucken"
+        ],
+        "exclude": [
+          "Brücken",
+          "Brück"
+        ]
+      }
+    },
+    {
+      "id": "DE-MAIN-KINZIG-KREIS",
+      "country": "DE",
+      "region": "마인킨치히 군(겔른하우젠·니더라우·슐뤼히테른)",
+      "regionEn": "MAIN-KINZIG-KREIS",
+      "population": 320000,
+      "lat": 50.202,
+      "lng": 9.19,
+      "radiusKm": 14,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 43.48,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 17.39,
+      "surcharges": [],
+      "note": "마인킨치히 군(겔른하우젠·니더라우·슐뤼히테른) 택시 요금입니다(2025-06-11 기준). 기본 4유로, km당 2.30유로, 대기 시간당 40유로입니다. 마인킨치히 군의 택시 요금입니다. 이 군은 마을별로 조례를 두는데, 원문을 확인한 브라흐탈(2025년 6월)·니더라우(2022년 10월)·하나우(2023년 2월)가 모두 같은 값입니다: 기본 4유로, km당 2.30유로(밤낮 같음), 대기 시간당 40유로. 부른 대형 택시는 7유로가 더 붙습니다. 겔른하우젠 등 다른 마을의 조례는 하나씩 확인하지 못해 같은 값으로 계산합니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.mkk.de/media/resources/pdf/mkk_de_1/aktuelles_1/bekanntmachungen_1/2025_1/2025-06-11_Brachttal_TaxiVO.pdf",
+      "effective": "2025-06-11",
+      "verified": "2026-12-23",
+      "confidence": "medium",
+      "match": {
+        "regions": [],
+        "cities": [
+          "Gelnhausen",
+          "Nidderau",
+          "Schlüchtern",
+          "Bad Orb",
+          "Wächtersbach",
+          "Bad Soden-Salmünster",
+          "Brachttal",
+          "Steinau an der Straße",
+          "Freigericht",
+          "Gründau",
+          "Linsengericht",
+          "Birstein",
+          "Biebergemünd",
+          "Hasselroth",
+          "Schöneck",
+          "Hammersbach",
+          "Ronneburg",
+          "Sinntal",
+          "Flörsbachtal",
+          "Jossgrund"
+        ],
+        "exclude": [
+          "Uchte",
+          "Steinau",
+          "Steina",
+          "Sinn",
+          "Sengerich",
+          "Schönecken",
+          "Salm",
+          "Roth",
+          "Munster",
+          "Hausen",
+          "Hassel",
+          "Hamm",
+          "Gemünd",
+          "Burg",
+          "Berge",
+          "Berg",
+          "Acht"
         ]
       }
     },
