@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 148,
+  "version": 149,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -61368,7 +61368,7 @@
       "timeFare": 0.1,
       "slowSpeedKmh": 7.9,
       "surcharges": [],
-      "note": "괴팅겐 택시 요금(참고용)입니다(2026-11-01 기준). 기본 5.80유로, 3km까지 km당 3.80유로, 그 뒤 km당 2.70유로, 대기 시간당 30유로입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "note": "괴팅겐 택시 요금(참고용)입니다(2026-11-01 기준). 기본 5.80유로, 3km까지 km당 3.80유로, 그 뒤 km당 2.70유로, 대기 시간당 30유로입니다. 이 요금은 괴팅겐 시와 괴팅겐 군(두더슈타트·한뮌덴·오스터로데 등)에 함께 적용됩니다. 2026년 11월 인상분은 기사로만 확인했고 조례 원문은 2022년판만 읽어, 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
       "source": "https://www.volksstimme.de/panorama/wo-taxifahren-in-niedersachsen-teurer-wird-4292444",
       "effective": "2026-11-01",
       "confidence": "low",
@@ -61378,7 +61378,18 @@
           "Niedersachsen"
         ],
         "cities": [
-          "Göttingen"
+          "Göttingen",
+          "Duderstadt",
+          "Hann. Münden",
+          "Hannoversch Münden",
+          "Osterode am Harz",
+          "Herzberg am Harz",
+          "Bad Lauterberg im Harz",
+          "Bad Sachsa",
+          "Bovenden",
+          "Rosdorf",
+          "Adelebsen",
+          "Dransfeld"
         ]
       }
     },
@@ -70657,8 +70668,7 @@
           "Eschershausen",
           "Bodenwerder",
           "Delligsen",
-          "Boffzen",
-          "Polle"
+          "Boffzen"
         ],
         "exclude": [
           "Werder",
@@ -71018,6 +71028,114 @@
           "Berg",
           "Elbe",
           "Wittenberg"
+        ]
+      }
+    },
+    {
+      "id": "DE-LK-EICHSFELD",
+      "country": "DE",
+      "region": "아이히스펠트 군(하일리겐슈타트·라이네펠데보르비스)",
+      "regionEn": "LANDKREIS EICHSFELD",
+      "population": 100000,
+      "lat": 51.385,
+      "lng": 10.22,
+      "radiusKm": 12,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 4000,
+          "unitM": 28.57,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 32.26,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 8,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 12.86,
+      "surcharges": [
+        {
+          "name": "Nacht 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 3.23
+        },
+        {
+          "name": "Sonn- und Feiertage (holidays)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 3.23
+        }
+      ],
+      "note": "아이히스펠트 군(하일리겐슈타트·라이네펠데보르비스) 택시 요금입니다(2026-01-01 기준). 기본 5유로, 4km까지 km당 3.50유로, 그 뒤 km당 3.10유로, 대기 시간당 45유로입니다. 22~6시 3km까지 km당 3.50유로, 4km까지 km당 3.70유로, 그 뒤 km당 3.30유로 / 일요일 하루 종일 3km까지 km당 3.50유로, 4km까지 km당 3.70유로, 그 뒤 km당 3.30유로. 아이히스펠트 군이 정한 택시 요금입니다(2026년 1월 1일 시행, 군 관보 원문 확인): 기본 5유로, 4km까지 km당 3.50유로, 그 뒤 km당 3.10유로, 대기 시간당 45유로. 밤 22~6시와 일요일·공휴일에는 4번째 km부터 km당 0.20유로가 더 붙습니다. 5명 이상 타는 대형 택시는 기본 8유로, km당 3.60유로(4km 뒤 3.20유로)입니다. 타는 곳과 내리는 곳이 모두 택시 차고지 마을 밖이면 오는 거리에도 km당 3.10유로가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.kreis-eic.de/aktuelles/amtsblatt/amtsblaetter-details/amtsblatt-fuer-den-landkreis-eichsfeld-nr-08-2026?pdf=46",
+      "effective": "2026-01-01",
+      "verified": "2026-12-23",
+      "confidence": "high",
+      "match": {
+        "regions": [],
+        "cities": [
+          "Heilbad Heiligenstadt",
+          "Heiligenstadt",
+          "Leinefelde-Worbis",
+          "Leinefelde",
+          "Worbis",
+          "Dingelstädt",
+          "Niederorschel",
+          "Teistungen",
+          "Küllstedt",
+          "Arenshausen",
+          "Am Ohmberg"
+        ],
+        "exclude": [
+          "Üdersdorf",
+          "Süderstapel",
+          "Süderlügum",
+          "Süderhöft",
+          "Süderheistedt",
+          "Süderhastedt",
+          "Süderhackstedt",
+          "Südergellersen",
+          "Süderfahrenstedt",
+          "Süderende",
+          "Süderdeich",
+          "Süderbrarup",
+          "Süderau",
+          "Staudernheim",
+          "Rüdersdorf",
+          "Rudersberg",
+          "Puderbach",
+          "Plüderhausen",
+          "Ostrhauderfehn",
+          "Orbis",
+          "Nudersdorf",
+          "Mudershausen",
+          "Mudersbach",
+          "Lüdershagen",
+          "Lüdersfeld",
+          "Lüdersdorf",
+          "Lüdersburg",
+          "Lüderitz",
+          "Lüder",
+          "Hausen",
+          "Guderhandviertel",
+          "Großenlüder",
+          "Felde",
+          "Berg",
+          "Bad Suderode",
+          "Auderath",
+          "Süderdorf"
         ]
       }
     },
