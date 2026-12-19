@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 81,
+  "version": 82,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -109754,6 +109754,53 @@
       "lat": 43.8563,
       "lng": 18.4131,
       "radiusKm": 15
+    },
+    {
+      "id": "BA-BANJALUKA",
+      "country": "BA",
+      "region": "바냐루카",
+      "regionEn": "BANJA LUKA",
+      "population": 221000,
+      "lat": 44.77842,
+      "lng": 17.19386,
+      "radiusKm": 10,
+      "currency": "BAM",
+      "symbol": "KM",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 50,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "minFare": 7,
+      "surcharges": [],
+      "note": "바냐루카 택시 요금입니다(2026-10 기준). 기본 3마르카, km당 2마르카, 최저 7마르카입니다. 바냐루카의 모든 택시 협회가 합의한 요금입니다(2026년 10월: 기본 3마르카, km당 2마르카, 최소 7마르카). 시가 정한 요금은 아니며 협회 합의 값입니다. 대기 요금은 확인하지 못해 넣지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.klix.ba/biznis/ekonomija/minimalna-cijena-voznje-taksijem-u-banjoj-luci-sada-iznosi-7-km/261013087",
+      "effective": "2026-10",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Republika Srpska",
+          "Republic of Srpska",
+          "Srpska",
+          "Република Српска"
+        ],
+        "cities": [
+          "Banja Luka",
+          "Banjaluka",
+          "Бања Лука",
+          "Бањалука"
+        ]
+      }
     },
     {
       "id": "MK-SKOPJE",
