@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 136,
+  "version": 137,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -69365,6 +69365,284 @@
         "exclude": [
           "Bühlerzell",
           "Bühlertann"
+        ]
+      }
+    },
+    {
+      "id": "DE-LK-AURICH",
+      "country": "DE",
+      "region": "아우리히 군(아우리히·노르덴·노르트다이히)",
+      "regionEn": "LANDKREIS AURICH  FESTLAND",
+      "population": 185000,
+      "lat": 53.47084,
+      "lng": 7.48356,
+      "radiusKm": 18,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 6.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 37.04,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 7.83,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 17.03,
+      "surcharges": [
+        {
+          "name": "Nacht",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 7.41,
+          "baseFare": 7.6
+        },
+        {
+          "name": "Sonn- und Feiertag",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 7.41,
+          "baseFare": 7.6
+        }
+      ],
+      "note": "아우리히 군(아우리히·노르덴·노르트다이히) 택시 요금입니다(2026-08-10 기준). 기본 6.50유로, km당 2.70유로, 대기 시간당 46유로입니다. 22~6시 기본 7.60유로, km당 2.90유로 / 일요일 6~22시 기본 7.60유로, km당 2.90유로. 아우리히 군이 정한 본토 지역 택시 요금입니다(2026년 8월 10일 시행): 평일 6~22시는 기본 6.50유로, km당 2.70유로. 밤 22~6시와 일요일·공휴일은 기본 7.60유로, km당 2.90유로. 대기 시간당 46유로입니다. 6인승 이상 큰 차는 기본 9유로(밤 10유로)에 km당 3.20유로(밤 3.30유로)입니다. 자전거 5유로, 개 2.50유로, 20kg 넘는 짐 2.50유로가 더 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.landkreis-aurich.de/wp-content/uploads/2026/06/Amtsblatt_Nr._28_vom_26.06.2026.pdf",
+      "effective": "2026-08-10",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Lower Saxony",
+          "Niedersachsen"
+        ],
+        "cities": [
+          "Aurich",
+          "Norden",
+          "Norddeich",
+          "Wiesmoor",
+          "Südbrookmerland",
+          "Ihlow",
+          "Großefehn",
+          "Krummhörn",
+          "Greetsiel",
+          "Hage",
+          "Marienhafe"
+        ],
+        "exclude": [
+          "Stadthagen",
+          "Sachsenhagen",
+          "Pollhagen",
+          "Nordenham",
+          "Nienhagen",
+          "Marienhagen",
+          "Lauenhagen",
+          "Langenhagen",
+          "Isernhagen Farster Bauerschaft",
+          "Hoyerhagen",
+          "Hodenhagen",
+          "Hagen im Bremischen",
+          "Hagenburg",
+          "Hagen",
+          "Auhagen",
+          "Altenhagen Eins",
+          "Isernhagen-Süd"
+        ]
+      }
+    },
+    {
+      "id": "DE-NORDERNEY",
+      "country": "DE",
+      "region": "노르더나이 섬",
+      "regionEn": "NORDERNEY",
+      "population": 6200,
+      "lat": 53.70828,
+      "lng": 7.15819,
+      "radiusKm": 8,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 7.4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 37.04,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 8,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 16.67,
+      "surcharges": [],
+      "note": "노르더나이 섬 택시 요금입니다(2026-08-10 기준). 기본 7.40유로, km당 2.70유로, 대기 시간당 45유로입니다. 아우리히 군이 정한 노르더나이 섬 택시 요금입니다(2026년 8월 10일 시행): 기본 7.40유로, km당 2.70유로(차 크기와 관계없이 같음), 대기 시간당 45유로. 20kg 넘는 짐과 개는 각각 2.50유로가 더 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.landkreis-aurich.de/wp-content/uploads/2026/06/Amtsblatt_Nr._28_vom_26.06.2026.pdf",
+      "effective": "2026-08-10",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Lower Saxony",
+          "Niedersachsen"
+        ],
+        "cities": [
+          "Norderney"
+        ]
+      }
+    },
+    {
+      "id": "DE-LINGEN",
+      "country": "DE",
+      "region": "링겐(엠스)",
+      "regionEn": "LINGEN  EMS",
+      "population": 56000,
+      "lat": 52.52143,
+      "lng": 7.31845,
+      "radiusKm": 8,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 37.04,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 14.82,
+      "minFare": 6,
+      "surcharges": [
+        {
+          "name": "Nacht",
+          "startHour": 21,
+          "endHour": 6,
+          "percent": 7.41,
+          "baseFare": 6.6
+        },
+        {
+          "name": "Sonn- und Feiertag",
+          "startHour": 6,
+          "endHour": 21,
+          "days": [
+            0
+          ],
+          "percent": 7.41,
+          "baseFare": 6.6
+        }
+      ],
+      "note": "링겐(엠스) 택시 요금입니다(2022-09-01 기준). 기본 6유로, km당 2.70유로, 대기 시간당 40유로, 최저 6유로입니다. 21~6시 기본 6.60유로, km당 2.90유로 / 일요일 6~21시 기본 6.60유로, km당 2.90유로. 링겐 시가 정한 택시 요금입니다(2022년 9월 1일 시행): 평일 6~21시는 기본 6유로, km당 2.70유로. 밤 21~6시와 일요일·공휴일은 기본 6.60유로, km당 2.90유로. 대기 시간당 40유로이고, 부르러 오는 거리에는 요금이 붙지 않습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.lingen.de/pdf_files/verkehr-strassen-gewaesser-bauwesen/verordnung-ueber-die-befoerderungsentgelte-fuer-taxen_2794_2.pdf",
+      "effective": "2022-09-01",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Lower Saxony",
+          "Niedersachsen"
+        ],
+        "cities": [
+          "Lingen",
+          "Lingen (Ems)"
+        ],
+        "exclude": [
+          "Wathlingen",
+          "Twieflingen",
+          "Süpplingenburg",
+          "Süpplingen",
+          "Sulingen",
+          "Söllingen",
+          "Seulingen",
+          "Remlingen",
+          "Rehlingen",
+          "Rätzlingen",
+          "Langlingen",
+          "Kneitlingen",
+          "Klingenthal",
+          "Hemslingen",
+          "Heeslingen",
+          "Eicklingen",
+          "Dötlingen",
+          "Cremlingen",
+          "Brietlingen",
+          "Anderlingen",
+          "Häuslingen"
+        ]
+      }
+    },
+    {
+      "id": "DE-PIRMASENS",
+      "country": "DE",
+      "region": "피르마젠스",
+      "regionEn": "PIRMASENS",
+      "population": 40000,
+      "lat": 49.20145,
+      "lng": 7.60529,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 3000,
+          "unitM": 80,
+          "fare": 0.2
+        },
+        {
+          "uptoM": null,
+          "unitM": 86.96,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 21.18,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 13.6,
+      "minFare": 3.9,
+      "surcharges": [
+        {
+          "name": "Nacht",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 4,
+          "baseFare": 4.2
+        },
+        {
+          "name": "Sonn- und Feiertag",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 4,
+          "baseFare": 4.2
+        }
+      ],
+      "note": "피르마젠스 택시 요금입니다(2026-05-01 기준). 기본 3.90유로, 3km까지 km당 2.50유로, 그 뒤 km당 2.30유로, 대기 시간당 34유로, 최저 3.90유로입니다. 22~6시 기본 4.20유로, 3km까지 km당 2.70유로, 그 뒤 km당 2.30유로 / 일요일 6~22시 기본 4.20유로, 3km까지 km당 2.70유로, 그 뒤 km당 2.30유로. 피르마젠스 시가 정한 택시 요금입니다(2026년 5월 1일 시행): 월~토 6~22시는 기본 3.90유로, 3km까지 km당 2.50유로. 밤 22~6시와 일요일·공휴일은 기본 4.20유로, 3km까지 km당 2.70유로. 4km째부터는 언제나 km당 2.30유로이고, 낮 대기는 시간당 34유로입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.pirmasens.de/downloads/ortsrecht/taxen-befoerderungsentgelte-rvo-2026.pdf?cid=2gaa",
+      "effective": "2026-05-01",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Rheinland-Pfalz",
+          "Rhineland-Palatinate"
+        ],
+        "cities": [
+          "Pirmasens"
         ]
       }
     },
