@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 87,
+  "version": 88,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -88672,10 +88672,82 @@
         ],
         "cities": [
           "Rzeszów",
-          "Rzeszow"
+          "Rzeszow",
+          "Przemyśl",
+          "Przemysl",
+          "Krosno",
+          "Jarosław",
+          "Jaroslaw",
+          "Mielec",
+          "Stalowa Wola",
+          "Tarnobrzeg",
+          "Dębica",
+          "Debica",
+          "Jasło",
+          "Jaslo",
+          "Łańcut"
         ],
         "exclude": [
           "Krzeszów"
+        ]
+      }
+    },
+    {
+      "id": "PL-SANOK",
+      "country": "PL",
+      "region": "사노크",
+      "regionEn": "SANOK",
+      "population": 37000,
+      "lat": 49.55573,
+      "lng": 22.2056,
+      "radiusKm": 6,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 12,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 16.67,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 7.2,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 8.34,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 100
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 100
+        }
+      ],
+      "note": "사노크 택시 요금입니다(2023-04-26 기준). 기본 12즈워티, km당 6즈워티, 대기 시간당 50즈워티입니다. 22~6시 km당 12즈워티 / 일요일 6~22시 km당 12즈워티. 사노크 시의회가 정한 택시 최고 요금입니다(2023년 3월 30일 결의, 주 관보 게재): 기본 12즈워티, km당 6즈워티, 밤 22~6시와 일요일·공휴일 12즈워티, 대기 시간당 50즈워티. 시 외곽 2구역은 km당 8즈워티(밤 16즈워티)인데 반영하지 않았습니다. 상한이므로 실제로는 더 쌀 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://edziennik.rzeszow.uw.gov.pl/WDU_R/2023/2047/akt.pdf",
+      "effective": "2023-04-26",
+      "verified": "2026-12-21",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Subcarpathia",
+          "Subcarpathian Voivodeship",
+          "Podkarpackie",
+          "Województwo podkarpackie"
+        ],
+        "cities": [
+          "Sanok"
         ]
       }
     },
