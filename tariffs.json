@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 56,
+  "version": 57,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -91010,6 +91010,50 @@
         ],
         "cities": [
           "Minneapolis"
+        ]
+      }
+    },
+    {
+      "id": "US-SPOKANE",
+      "country": "US",
+      "region": "스포캔",
+      "regionEn": "SPOKANE",
+      "population": 228989,
+      "lat": 47.65966,
+      "lng": -117.42908,
+      "radiusKm": 14,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.2,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 1609,
+          "unitM": 20.63,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 34.99,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 8.37,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 8.87,
+      "surcharges": [],
+      "note": "스포캔 택시 요금입니다. 기본 3.20달러, 1.609km까지 km당 4.85달러, 그 뒤 km당 2.86달러, 대기 시간당 43달러입니다. 스포캔의 United Cabs 회사가 공개한 미터 요금입니다: 기본 3.20달러, 첫 1마일 7.80달러, 그 뒤 마일당 4.60달러, 대기 시간당 43달러. 다른 회사는 조금 다릅니다(기본 1.80달러, 마일당 5.20달러인 곳도 있음). 공항을 오가면 5달러가 붙고, 시내 최소 요금은 15달러입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.unitedcabspokane.com/",
+      "verified": "2026-12-20",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Washington"
+        ],
+        "cities": [
+          "Spokane",
+          "Spokane Valley"
         ]
       }
     },
