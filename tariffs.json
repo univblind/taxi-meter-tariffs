@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 106,
+  "version": 107,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -47425,6 +47425,125 @@
           "Dunblane",
           "Bannockburn",
           "Callander"
+        ]
+      }
+    },
+    {
+      "id": "GB-ARGYLLBUTE",
+      "country": "GB",
+      "region": "아가일앤드뷰트(오반·헬렌스버러·더눈)",
+      "regionEn": "ARGYLL AND BUTE",
+      "population": 86000,
+      "lat": 56.41535,
+      "lng": -5.47184,
+      "radiusKm": 25,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.99,
+      "baseDistanceM": 786,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.89,
+          "fare": 0.26
+        }
+      ],
+      "timeUnitSec": 33.19,
+      "timeFare": 0.26,
+      "slowSpeedKmh": 17.45,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 22-07",
+          "startHour": 22,
+          "endHour": 7,
+          "percent": 17.33,
+          "baseFare": 4.78
+        }
+      ],
+      "note": "아가일앤드뷰트(오반·헬렌스버러·더눈) 택시 요금입니다(2026-10-22 기준). 기본 3.99파운드(786m 포함), km당 1.62파운드, 대기 시간당 28.20파운드입니다. 22~7시 기본 4.78파운드, km당 1.90파운드. 아가일앤드뷰트 의회가 정한 택시 최고 요금입니다(2026년 10월 22일 시행): 처음 786m 3.99파운드, 그 뒤 161m마다 0.26파운드(km당 약 1.62파운드), 대기 분당 0.47파운드. 밤 22~7시와 지정 공휴일은 처음 786m 4.78파운드, 그 뒤 137m마다 0.26파운드입니다. 전화 예약은 0.42파운드가 더 붙고, 배를 타는 구간의 뱃삯은 승객이 냅니다. 5명 이상이 타면 더 비싼 요금이 적용됩니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://dmnews.co.uk/argyll-and-bute-maximum-taxi-fares-rise-from-22-october/",
+      "effective": "2026-10-22",
+      "verified": "2026-12-21",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Scotland",
+          "Argyll and Bute"
+        ],
+        "cities": [
+          "Oban",
+          "Helensburgh",
+          "Dunoon",
+          "Campbeltown",
+          "Rothesay",
+          "Lochgilphead",
+          "Inveraray",
+          "Tobermory",
+          "Tarbert"
+        ],
+        "exclude": [
+          "Rothes"
+        ]
+      }
+    },
+    {
+      "id": "GB-GWYNEDD",
+      "country": "GB",
+      "region": "귀네드(뱅거·카나번·스노도니아)",
+      "regionEn": "GWYNEDD",
+      "population": 117000,
+      "lat": 53.22739,
+      "lng": -4.12926,
+      "radiusKm": 25,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 1609,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.94,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 9.66,
+      "minFare": 4,
+      "surcharges": [
+        {
+          "name": "Late night 22-07 +50%",
+          "startHour": 22,
+          "endHour": 7,
+          "percent": 50
+        }
+      ],
+      "note": "귀네드(뱅거·카나번·스노도니아) 택시 요금입니다(2026-10-01 기준). 기본 3파운드(1609m 포함), km당 1.86파운드, 대기 시간당 18파운드, 최저 4파운드입니다. 22~7시 50% 추가. 귀네드 의회가 정한 택시 최고 요금입니다(2026년 10월 1일 시행): 1마일까지는 최대 4파운드, 1마일을 넘으면 첫 1마일 3파운드에 0.1마일(약 161m)마다 0.30파운드가 붙습니다(1마일당 3파운드). 대기는 분당 0.30파운드, 밤 22~7시는 50%가 더 붙습니다. 추가 승객 1명당 0.40파운드, 동물은 1.20파운드입니다. 상한이므로 회사에 따라 더 쌀 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://dmnews.co.uk/gwynedd-hackney-carriage-maximum-fares-take-effect-from-1-october/",
+      "effective": "2026-10-01",
+      "verified": "2026-12-21",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Wales",
+          "Cymru",
+          "Gwynedd"
+        ],
+        "cities": [
+          "Bangor",
+          "Caernarfon",
+          "Porthmadog",
+          "Pwllheli",
+          "Blaenau Ffestiniog",
+          "Bethesda",
+          "Dolgellau",
+          "Tywyn",
+          "Barmouth",
+          "Llanberis",
+          "Criccieth",
+          "Bala"
         ]
       }
     },
