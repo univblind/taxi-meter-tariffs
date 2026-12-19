@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 120,
+  "version": 121,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -89620,6 +89620,265 @@
         ],
         "cities": [
           "Requena"
+        ]
+      }
+    },
+    {
+      "id": "ES-ELPUERTO",
+      "country": "ES",
+      "region": "엘푸에르토데산타마리아",
+      "regionEn": "EL PUERTO DE SANTA MARIA",
+      "population": 89000,
+      "lat": 36.59389,
+      "lng": -6.23298,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 10.99,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.65,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 23.98,
+      "minFare": 4.42,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 (noche)",
+          "startHour": 21,
+          "endHour": 7,
+          "percent": 26.37,
+          "baseFare": 2
+        },
+        {
+          "name": "Tarifa 2 (sábados, domingos y festivos)",
+          "startHour": 7,
+          "endHour": 21,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 26.37,
+          "baseFare": 2
+        }
+      ],
+      "note": "엘푸에르토데산타마리아 택시 요금입니다(2025-11-07 기준). 기본 1.60유로, km당 0.91유로, 대기 시간당 21.82유로, 최저 4.42유로입니다. 21~7시 기본 2유로, km당 1.15유로 / 일·토요일 7~21시 기본 2유로, km당 1.15유로. 안달루시아 자치정부가 승인한 엘푸에르토데산타마리아 시내 택시 요금입니다(2025년 11월 7일 결정): 평일 7~21시는 기본 1.60유로, km당 0.91유로, 대기 시간당 21.82유로, 최저 4.42유로. 밤 21~7시와 주말·공휴일은 기본 2유로, km당 1.15유로, 최저 5.52유로입니다. 축제 기간과 토요일·공휴일 새벽 1~7시에는 더 비싼 요금(기본 2.31유로, km당 1.32유로)이 적용됩니다. 큰 짐과 반려동물은 추가금이 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.juntadeandalucia.es/boja/2026/10/BOJA26-010-00002-15423-01_00329020.pdf",
+      "effective": "2025-11-07",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Andalusia",
+          "Andalucía"
+        ],
+        "cities": [
+          "El Puerto de Santa María",
+          "Puerto de Santa María"
+        ],
+        "exclude": [
+          "María"
+        ]
+      }
+    },
+    {
+      "id": "ES-ROQUETAS",
+      "country": "ES",
+      "region": "로케타스데마르",
+      "regionEn": "ROQUETAS DE MAR",
+      "population": 105000,
+      "lat": 36.76419,
+      "lng": -2.61475,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.11,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 9.9,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.76,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 20.25,
+      "minFare": 4.65,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 (noche)",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 19.8,
+          "baseFare": 2.53
+        },
+        {
+          "name": "Tarifa 2 (sábados, domingos y festivos)",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 19.8,
+          "baseFare": 2.53
+        }
+      ],
+      "note": "로케타스데마르 택시 요금입니다(2026-08-14 기준). 기본 2.11유로, km당 1.01유로, 대기 시간당 20.49유로, 최저 4.65유로입니다. 22~6시 기본 2.53유로, km당 1.21유로 / 일·토요일 6~22시 기본 2.53유로, km당 1.21유로. 안달루시아 자치정부가 승인한 로케타스데마르 택시 요금입니다(2026년 10월 19일 관보): 월~금 6~22시는 기본 2.11유로, km당 1.01유로, 대기 시간당 20.49유로, 최저 4.65유로. 밤 22~6시와 주말·공휴일은 기본 2.53유로, km당 1.21유로, 최저 5.60유로입니다. 짐 1개당 1.12유로, 전화·앱 호출 0.50유로, 5번째 승객 1유로, 반려동물 2.50유로가 더 붙을 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.juntadeandalucia.es/boja/2026/202/BOJA26-202-00002-11303-01_00342534.pdf",
+      "effective": "2026-08-14",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Andalusia",
+          "Andalucía"
+        ],
+        "cities": [
+          "Roquetas de Mar",
+          "Aguadulce"
+        ]
+      }
+    },
+    {
+      "id": "ES-FUENGIROLA",
+      "country": "ES",
+      "region": "푸엔히롤라·미하스·베날마데나",
+      "regionEn": "FUENGIROLA   MIJAS   BENALMADENA",
+      "population": 250000,
+      "lat": 36.5396,
+      "lng": -4.62473,
+      "radiusKm": 9,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.31,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 10,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.79,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 20.11,
+      "minFare": 4.83,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 (noche)",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 20,
+          "baseFare": 3.97
+        },
+        {
+          "name": "Tarifa 2 (sábados, domingos y festivos)",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 20,
+          "baseFare": 3.97
+        }
+      ],
+      "note": "푸엔히롤라·미하스·베날마데나 택시 요금입니다(2026-09-11 기준). 기본 3.31유로, km당 1유로, 대기 시간당 20.11유로, 최저 4.83유로입니다. 22~6시 기본 3.97유로, km당 1.20유로 / 일·토요일 6~22시 기본 3.97유로, km당 1.20유로. 안달루시아 자치정부가 승인한 푸엔히롤라·미하스·베날마데나의 택시 요금입니다(세 도시의 2026년 고시 금액이 같습니다): 월~금 6~22시는 기본 3.31유로, km당 1유로, 대기 시간당 20.11유로, 최저 4.83유로(푸엔히롤라는 4.87유로). 밤 22~6시와 주말·공휴일은 기본 3.97유로, km당 1.20유로, 최저 6.30유로입니다. 여행 가방이 3개 이상이면 1.20유로, 5명 이상이 타면 2유로가 더 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.juntadeandalucia.es/boja/2026/192/BOJA26-192-00002-12186-01_00343416.pdf",
+      "effective": "2026-09-11",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Andalusia",
+          "Andalucía"
+        ],
+        "cities": [
+          "Fuengirola",
+          "Mijas",
+          "Benalmádena",
+          "Benalmadena",
+          "Arroyo de la Miel",
+          "La Cala de Mijas",
+          "Las Lagunas de Mijas"
+        ],
+        "exclude": [
+          "Cala"
+        ]
+      }
+    },
+    {
+      "id": "ES-UBEDA",
+      "country": "ES",
+      "region": "우베다",
+      "regionEn": "UBEDA",
+      "population": 34000,
+      "lat": 38.01328,
+      "lng": -3.37051,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.75,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 10.31,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.5,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 24.74,
+      "minFare": 4.44,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 (noche)",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 24.74,
+          "baseFare": 2.13
+        },
+        {
+          "name": "Tarifa 2 (sábados, domingos y festivos)",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 24.74,
+          "baseFare": 2.13
+        }
+      ],
+      "note": "우베다 택시 요금입니다(2026-03-11 기준). 기본 1.75유로, km당 0.97유로, 대기 시간당 23.99유로, 최저 4.44유로입니다. 22~6시 기본 2.13유로, km당 1.21유로 / 일·토요일 6~22시 기본 2.13유로, km당 1.21유로. 안달루시아 자치정부가 승인한 우베다 택시 요금입니다(2026년 3월 11일 결정): 평일 6~22시는 기본 1.75유로, km당 0.97유로, 대기 시간당 23.99유로, 최저 4.44유로. 밤 22~6시와 주말·공휴일은 기본 2.13유로, km당 1.21유로, 최저 5.46유로입니다. 시가지 밖으로 나가면 km당 1.96유로(최저 8.20유로)가 적용됩니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.juntadeandalucia.es/boja/2026/56/BOJA26-056-00002-3562-01_00334783.pdf",
+      "effective": "2026-03-11",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Andalusia",
+          "Andalucía"
+        ],
+        "cities": [
+          "Úbeda",
+          "Ubeda"
         ]
       }
     },
