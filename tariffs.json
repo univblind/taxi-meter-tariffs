@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 124,
+  "version": 125,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -90515,6 +90515,127 @@
         ],
         "exclude": [
           "San Bartolomé"
+        ]
+      }
+    },
+    {
+      "id": "ES-TEGUISE",
+      "country": "ES",
+      "region": "테기세·코스타테기세(란사로테)",
+      "regionEn": "TEGUISE  COSTA TEGUISE",
+      "population": 23000,
+      "lat": 28.99776,
+      "lng": -13.49207,
+      "radiusKm": 5,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.05,
+      "baseDistanceM": 1032,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 59.52,
+          "fare": 0.05
+        }
+      ],
+      "timeUnitSec": 10.32,
+      "timeFare": 0.05,
+      "slowSpeedKmh": 20.76,
+      "surcharges": [
+        {
+          "name": "Nocturna 22-06",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 7.14,
+          "baseFare": 3.7
+        },
+        {
+          "name": "Festivo (domingo)",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "baseFare": 3.75
+        }
+      ],
+      "note": "테기세·코스타테기세(란사로테) 택시 요금입니다(2025-12-16 기준). 기본 3.05유로(1032m 포함), km당 0.84유로, 대기 시간당 17.45유로입니다. 22~6시 기본 3.70유로, km당 0.90유로 / 일요일 6~22시 기본 3.75유로. 카나리아 정부가 승인한 테기세(코스타테기세) 시내 택시 요금입니다(2025년 12월 16일 시행): 낮 6~22시는 기본 3.05유로, km당 0.84유로, 대기 시간당 17.45유로. 밤 22~6시는 기본 3.70유로, km당 0.90유로, 일요일·공휴일은 기본 3.75유로입니다. 시내를 벗어나면 시외 요금이 적용됩니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://sede.gobiernodecanarias.org/boc/boc-a-2025-247-4246.pdf",
+      "effective": "2025-12-16",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Canary Islands",
+          "Canarias",
+          "Islas Canarias"
+        ],
+        "cities": [
+          "Teguise",
+          "Costa Teguise",
+          "Caleta de Famara"
+        ]
+      }
+    },
+    {
+      "id": "ES-INGENIO",
+      "country": "ES",
+      "region": "인헤니오(그란카나리아)",
+      "regionEn": "INGENIO",
+      "population": 32000,
+      "lat": 27.92086,
+      "lng": -15.43474,
+      "radiusKm": 3,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 1032,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 58.82,
+          "fare": 0.05
+        }
+      ],
+      "timeUnitSec": 10.32,
+      "timeFare": 0.05,
+      "slowSpeedKmh": 20.52,
+      "surcharges": [
+        {
+          "name": "Nocturna 22-06",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 8.24,
+          "baseFare": 3.4
+        },
+        {
+          "name": "Festivo (domingo)",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "baseFare": 3.4
+        }
+      ],
+      "note": "인헤니오(그란카나리아) 택시 요금입니다(2025-11-08 기준). 기본 3유로(1032m 포함), km당 0.85유로, 대기 시간당 17.45유로입니다. 22~6시 기본 3.40유로, km당 0.92유로 / 일요일 6~22시 기본 3.40유로. 카나리아 정부가 승인한 인헤니오(그란카나리아 공항 옆) 시내 택시 요금입니다(2025년 11월 8일 시행): 낮 6~22시는 기본 3유로, km당 0.85유로, 대기 시간당 17.45유로. 밤 22~6시와 공휴일은 기본 3.40유로이고 밤에는 km당 0.92유로입니다. 전화 호출은 0.50유로가 더 붙습니다. 시내를 벗어나면 시외 요금이 적용됩니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://sede.gobiernodecanarias.org/boc/boc-a-2025-222-3779.pdf",
+      "effective": "2025-11-08",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Canary Islands",
+          "Canarias",
+          "Islas Canarias"
+        ],
+        "cities": [
+          "Ingenio",
+          "Carrizal"
         ]
       }
     },
