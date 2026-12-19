@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 69,
+  "version": 70,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -108814,6 +108814,119 @@
           "Niš",
           "Nis",
           "Ниш"
+        ]
+      }
+    },
+    {
+      "id": "RS-CACAK",
+      "country": "RS",
+      "region": "차차크",
+      "regionEn": "CACAK",
+      "population": 117072,
+      "lat": 43.89139,
+      "lng": 20.34972,
+      "radiusKm": 9,
+      "currency": "RSD",
+      "symbol": "din",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 170,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 62.5,
+          "fare": 5
+        }
+      ],
+      "timeUnitSec": 22.56,
+      "timeFare": 5,
+      "slowSpeedKmh": 9.97,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 noć 22-06",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 6.25
+        },
+        {
+          "name": "Tarifa 2 nedelja i praznici",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 6.25
+        }
+      ],
+      "note": "차차크 택시 요금입니다(2025-11-01 기준). 기본 170디나르, km당 80디나르, 대기 시간당 798디나르입니다. 22~6시 km당 85디나르 / 일요일 6~22시 km당 85디나르. 차차크시가 정한 요금입니다(2025년 11월 1일부터: 기본 170디나르, km당 80디나르, 밤 22~6시와 일요일·공휴일 85디나르, 대기 분당 13.3디나르). 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://biznis.kurir.rs/novcanik/9784921/poskupljuje-taksi-u-cacku",
+      "effective": "2025-11-01",
+      "verified": "2026-12-20",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Moravica",
+          "Moravički okrug",
+          "Central Serbia",
+          "Serbia"
+        ],
+        "cities": [
+          "Čačak",
+          "Cacak",
+          "Чачак"
+        ]
+      }
+    },
+    {
+      "id": "RS-UZICE",
+      "country": "RS",
+      "region": "우지체",
+      "regionEn": "UZICE",
+      "population": 59747,
+      "lat": 43.85861,
+      "lng": 19.84878,
+      "radiusKm": 7,
+      "currency": "RSD",
+      "symbol": "din",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 250,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 52.63,
+          "fare": 5
+        }
+      ],
+      "timeUnitSec": 20,
+      "timeFare": 5,
+      "slowSpeedKmh": 9.47,
+      "surcharges": [
+        {
+          "name": "Noć 23-05",
+          "startHour": 23,
+          "endHour": 5,
+          "baseFare": 270
+        }
+      ],
+      "note": "우지체 택시 요금입니다(2025-12 기준). 기본 250디나르(1000m 포함), km당 95디나르, 대기 시간당 900디나르입니다. 23~5시 기본 270디나르. 우지체시가 정한 요금입니다(2025년 12월: 첫 1km 포함 기본 250디나르, 그 뒤 km당 95디나르, 대기 분당 15디나르). 밤 23~5시에는 기본 270디나르입니다. 세보이노 방면은 8km까지 630디나르 정액입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://biznis.kurir.rs/novcanik/9850844/uzice-cena-taksi-voznje",
+      "effective": "2025-12",
+      "verified": "2026-12-20",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Zlatibor",
+          "Zlatiborski okrug",
+          "Central Serbia",
+          "Serbia"
+        ],
+        "cities": [
+          "Užice",
+          "Uzice",
+          "Ужице"
         ]
       }
     },
