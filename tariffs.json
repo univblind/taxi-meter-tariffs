@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 108,
+  "version": 109,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -47610,6 +47610,59 @@
         ],
         "exclude": [
           "Acomb"
+        ]
+      }
+    },
+    {
+      "id": "GB-NWLEICS",
+      "country": "GB",
+      "region": "노스웨스트레스터셔(콜빌·애슈비)",
+      "regionEn": "NORTH WEST LEICESTERSHIRE",
+      "population": 105000,
+      "lat": 52.72464,
+      "lng": -1.37024,
+      "radiusKm": 10,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 1609,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.9,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "노스웨스트레스터셔(콜빌·애슈비) 택시 요금입니다(2022-03-28 기준). 기본 4파운드(1609m 포함), km당 1.24파운드입니다. 노스웨스트레스터셔 지구 의회의 택시 요금표입니다: 첫 1마일까지 4파운드, 그 뒤 0.1마일(약 161m)마다 0.20파운드라 2마일이면 6파운드입니다. 2026년 11월 의회가 첫 1마일 요금을 5파운드로 올리기로 원칙적으로 정했지만(2마일 7파운드), 공고와 이의 절차가 남아 아직 시행되지 않았습니다. 대기 요금과 밤 요금은 확인하지 못해 넣지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://dmnews.co.uk/north-west-leicestershire-committee-approves-first-mile-fare-rise-in-principle/",
+      "effective": "2022-03-28",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England",
+          "Leicestershire"
+        ],
+        "cities": [
+          "Coalville",
+          "Ashby-de-la-Zouch",
+          "Ashby de la Zouch",
+          "Castle Donington",
+          "Ibstock",
+          "Measham",
+          "Kegworth",
+          "Whitwick"
+        ],
+        "exclude": [
+          "Worth",
+          "Wick",
+          "Stock",
+          "Donington"
         ]
       }
     },
