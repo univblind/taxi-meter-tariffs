@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 107,
+  "version": 108,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -47544,6 +47544,72 @@
           "Llanberis",
           "Criccieth",
           "Bala"
+        ]
+      }
+    },
+    {
+      "id": "GB-TORBAY",
+      "country": "GB",
+      "region": "토베이(토키·페인턴·브릭섬)",
+      "regionEn": "TORBAY",
+      "population": 139000,
+      "lat": 50.46192,
+      "lng": -3.52531,
+      "radiusKm": 8,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.9,
+      "baseDistanceM": 430,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 132.63,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 15.92,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 23-06",
+          "startHour": 23,
+          "endHour": 6,
+          "percent": 25.07,
+          "baseFare": 4.5
+        },
+        {
+          "name": "Tariff 2 Sunday",
+          "startHour": 6,
+          "endHour": 23,
+          "days": [
+            0
+          ],
+          "percent": 25.07,
+          "baseFare": 4.5
+        }
+      ],
+      "note": "토베이(토키·페인턴·브릭섬) 택시 요금입니다(2024-10-07 기준). 기본 3.90파운드(430m 포함), km당 1.51파운드, 대기 시간당 24파운드입니다. 23~6시 기본 4.50파운드, km당 1.89파운드 / 일요일 6~23시 기본 4.50파운드, km당 1.89파운드. 토베이 의회의 택시 요금표입니다(2024년 10월 7일부터): 처음 430m 3.90파운드, 그 뒤 133m마다 0.20파운드(km당 약 1.51파운드), 대기 30초마다 0.20파운드. 밤·일요일·공휴일은 기본 4.50파운드에 133m마다 0.25파운드입니다(밤 시간은 기사에 없어 23~6시로 넣었습니다). 2026년 8월에 기본요금을 0.60파운드씩 올리는 안(낮 4.50파운드, 밤 5.10파운드)이 공고됐고 10월 1일 시행 예정이었는데, 실제로 시행됐는지 확인하지 못했습니다. 시행됐다면 한 번 탈 때 0.60파운드가 더 나옵니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.taxi-point.co.uk/post/torbay-council-propose-higher-hackney-carriage-fares-including-60p-increase-to-daytime-and-night-tim",
+      "effective": "2024-10-07",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England",
+          "Devon",
+          "Torbay"
+        ],
+        "cities": [
+          "Torquay",
+          "Paignton",
+          "Brixham",
+          "Torbay",
+          "Babbacombe"
+        ],
+        "exclude": [
+          "Acomb"
         ]
       }
     },
