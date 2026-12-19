@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 45,
+  "version": 46,
   "updated": "2026-12-19",
   "countries": [
     {
@@ -36208,6 +36208,82 @@
           "उत्तर प्रदेश"
         ],
         "cities": [
+          "Lucknow",
+          "लखनऊ"
+        ]
+      }
+    },
+    {
+      "id": "IN-PUDUCHERRY",
+      "country": "IN",
+      "region": "푸두체리",
+      "regionEn": "PUDUCHERRY",
+      "population": 657209,
+      "lat": 11.93381,
+      "lng": 79.82979,
+      "radiusKm": 20,
+      "currency": "INR",
+      "symbol": "₹",
+      "decimals": 0,
+      "baseFare": 35,
+      "baseDistanceM": 1800,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 1.8
+        }
+      ],
+      "timeUnitSec": 108,
+      "timeFare": 1.8,
+      "slowSpeedKmh": 3.33,
+      "surcharges": [
+        {
+          "name": "Night 22:00-05:00 +50%",
+          "startHour": 22,
+          "endHour": 5,
+          "percent": 50
+        }
+      ],
+      "note": "푸두체리 택시 요금입니다(2016-12-15 기준). 기본 35루피(1800m 포함), km당 18루피, 대기 시간당 60루피입니다. 22~5시 50% 추가. 푸두체리 정부가 고시한 오토릭샤 공식 요금입니다(2016년 12월 15일 시행, 그 뒤 새 고시는 찾지 못함). 역·터미널의 선불 창구에서 타면 20%가 더 붙습니다. 실제로는 미터 없이 흥정하는 일이 많습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://transport.py.gov.in/sites/default/files/notification-auto.pdf",
+      "effective": "2016-12-15",
+      "verified": "2026-12-19",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Puducherry",
+          "Pondicherry",
+          "புதுச்சேரி",
+          "पुदुच्चेरी"
+        ],
+        "wholeRegion": true,
+        "exclude": [
+          "Kolkata",
+          "কলকাতা",
+          "Howrah",
+          "হাওড়া",
+          "Bidhannagar",
+          "বিধাননগর",
+          "New Town",
+          "নিউ টাউন",
+          "Ahmedabad",
+          "અમદાવાદ",
+          "Pune",
+          "पुणे",
+          "Pimpri-Chinchwad",
+          "पिंपरी-चिंचवड",
+          "Aurangabad",
+          "Chhatrapati Sambhajinagar",
+          "Sambhajinagar",
+          "औरंगाबाद",
+          "छत्रपती संभाजीनगर",
+          "Nagpur",
+          "नागपूर",
+          "Nashik",
+          "नाशिक",
+          "Indore",
+          "इंदौर",
           "Lucknow",
           "लखनऊ"
         ]
