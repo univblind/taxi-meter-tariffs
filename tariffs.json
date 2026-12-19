@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 134,
+  "version": 135,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -69064,6 +69064,88 @@
         ],
         "cities": [
           "Delmenhorst"
+        ]
+      }
+    },
+    {
+      "id": "DE-LK-CLOPPENBURG",
+      "country": "DE",
+      "region": "클로펜부르크 군",
+      "regionEn": "LANDKREIS CLOPPENBURG",
+      "population": 176000,
+      "lat": 52.84754,
+      "lng": 8.045,
+      "radiusKm": 20,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 6.4,
+      "baseDistanceM": 750,
+      "distanceTiers": [
+        {
+          "uptoM": 10000,
+          "unitM": 35.71,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 41.67,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 14.28,
+      "minFare": 6.4,
+      "surcharges": [
+        {
+          "name": "Tarif II Nacht 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "baseFare": 7.6
+        },
+        {
+          "name": "Tarif II Sonn- und Feiertag",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "baseFare": 7.6
+        }
+      ],
+      "note": "클로펜부르크 군 택시 요금입니다(2023-12-01 기준). 기본 6.40유로(750m 포함), 10km까지 km당 2.80유로, 그 뒤 km당 2.40유로, 대기 시간당 40유로, 최저 6.40유로입니다. 22~6시 기본 7.60유로 / 일요일 6~22시 기본 7.60유로. 클로펜부르크 군이 정한 택시 요금입니다(2023년 12월 1일 시행): 월~토 6~22시는 처음 750m 6.40유로, 밤 22~6시와 일요일·공휴일은 처음 850m 7.60유로. 그 뒤 km당 2.80유로(10km를 넘으면 2.40유로), 대기 시간당 40유로입니다. 대형 택시는 기본 11.40유로(밤 12.70유로)에 km당 3.10유로입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.lkclp.de/uploads/client/pms/files/taxitarifverordnung_12_2023.pdf",
+      "effective": "2023-12-01",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Lower Saxony",
+          "Niedersachsen"
+        ],
+        "cities": [
+          "Cloppenburg",
+          "Landkreis Cloppenburg",
+          "Friesoythe",
+          "Löningen",
+          "Garrel",
+          "Emstek",
+          "Barßel",
+          "Saterland",
+          "Bösel",
+          "Cappeln",
+          "Lastrup",
+          "Molbergen",
+          "Lindern"
+        ],
+        "exclude": [
+          "Ostercappeln",
+          "Cappel",
+          "Bergen",
+          "Appel",
+          "Burg"
         ]
       }
     },
