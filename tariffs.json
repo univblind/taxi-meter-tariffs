@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 103,
+  "version": 104,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -22038,6 +22038,63 @@
         "why": "전남 택시 기본요금 500원 인상이 의결되어 시·군별 고시가 2026년 11~12월에 예정되어 있습니다."
       },
       "population": 1780000
+    },
+    {
+      "id": "KR-JN-GURYE",
+      "country": "KR",
+      "region": "전남 구례",
+      "regionEn": "GURYE",
+      "match": {
+        "regions": [
+          "전라남도",
+          "Jeollanam-do",
+          "South Jeolla"
+        ],
+        "cities": [
+          "구례군",
+          "Gurye"
+        ]
+      },
+      "lat": 35.2025,
+      "lng": 127.4629,
+      "radiusKm": 12,
+      "currency": "KRW",
+      "symbol": "₩",
+      "decimals": 0,
+      "baseFare": 5000,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 130,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 100,
+      "slowSpeedKmh": 15,
+      "surcharges": [
+        {
+          "name": "심야",
+          "startHour": 0,
+          "endHour": 4,
+          "percent": 20
+        }
+      ],
+      "note": "전라남도 구례 중형택시 요금(참고용). 지역 신문(2025년 3월)에 따르면 2km까지 기본요금이 5,000원입니다(2023년 10월 4,000원에서 인상). 거리·시간 단가와 복합할증은 군 고시를 확인하지 못해 전남 기준(130m·30초당 100원, 심야 0~4시 20%)으로 넣었으므로, 읍·면 구간에서는 실제 요금이 더 나올 수 있습니다. 전남은 2026년 말~2027년 초에 기본요금 4,800원(1.7km) 기준으로 요금 조정을 추진 중이라 곧 바뀔 수 있습니다.",
+      "verified": "2026-12-20",
+      "source": "https://www.bongseongnews.com/news/articleView.html?idxno=122",
+      "effective": "2023-10",
+      "confidence": "low",
+      "outOfArea": {
+        "percent": 20,
+        "unit": "city"
+      },
+      "review": {
+        "on": "2027-01-31",
+        "why": "전남 22개 시·군이 2026년 11~12월에 택시 요금 조정안(기본 4,800원, 1.7km)을 시군별로 확정할 예정입니다."
+      },
+      "population": 24000
     },
     {
       "id": "KR-JN-SUNCHEON",
