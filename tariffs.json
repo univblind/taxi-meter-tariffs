@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 78,
+  "version": 79,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -66503,6 +66503,70 @@
       "radiusKm": 10
     },
     {
+      "id": "BE-WALLONIA",
+      "country": "BE",
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.1,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 52.63,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 8.57,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 22.11,
+      "minFare": 10.2,
+      "surcharges": [
+        {
+          "name": "NUIT",
+          "startHour": 22,
+          "endHour": 6,
+          "flat": 5.1
+        }
+      ],
+      "note": "왈롱 지역 정부령(2024-05-16) 제19조가 정한 정류장 택시(taxi de station) 요금 범위를 2026년 1월 1일 물가연동으로 환산한 상한: 기본 3.10유로, km당 최대 1.90유로, 대기 분당 최대 0.70유로, 야간(22~6시 승차) 최대 5.10유로 추가, 최소요금 최대 10.20유로. 나뮈르·몽스·투르네 등 각 시가 이 범위 안에서 정한 실제 요금은 이보다 낮을 수 있습니다.",
+      "source": "https://wallex.wallonie.be/fr/contents/acts/106/106292.html",
+      "effective": "2026-01-01",
+      "verified": "2026-12-20",
+      "confidence": "medium",
+      "region": "왈롱 지역(나뮈르·몽스 등)",
+      "regionEn": "WALLONIA",
+      "match": {
+        "regions": [
+          "Wallonia",
+          "Wallonie",
+          "Walloon Region",
+          "Région wallonne",
+          "Namur",
+          "Province of Namur",
+          "Province de Namur",
+          "Hainaut",
+          "Province of Hainaut",
+          "Province de Hainaut",
+          "Walloon Brabant",
+          "Brabant wallon",
+          "Province du Brabant wallon",
+          "Luxembourg",
+          "Province of Luxembourg",
+          "Province de Luxembourg",
+          "Liège",
+          "Province of Liège",
+          "Province de Liège"
+        ],
+        "regionDefault": true
+      },
+      "lat": 50.4669,
+      "lng": 4.8675,
+      "radiusKm": 60,
+      "population": 111000
+    },
+    {
       "id": "BE-CHARLEROI",
       "country": "BE",
       "region": "샤를루아",
@@ -92115,6 +92179,49 @@
         ],
         "exclude": [
           "Lake Saint Louis"
+        ]
+      }
+    },
+    {
+      "id": "US-ANCHORAGE",
+      "country": "US",
+      "region": "앵커리지",
+      "regionEn": "ANCHORAGE",
+      "population": 290000,
+      "lat": 61.21806,
+      "lng": -149.90028,
+      "radiusKm": 25,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 6,
+      "baseDistanceM": 161,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.94,
+          "fare": 0.6
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "앵커리지 택시 요금입니다(2026-02-17 기준). 기본 6달러(161m 포함), km당 3.73달러입니다. 앵커리지 시의회가 2026년 2월 정한 택시 요금 상한입니다(기본 6달러, 그 뒤 0.1마일마다 0.60달러 = 1마일당 6달러). 상한이므로 회사에 따라 이보다 쌀 수 있습니다(그 전 상한은 기본 3달러, 1마일당 3달러였습니다). 대기 요금은 확인하지 못해 넣지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.adn.com/alaska-news/anchorage/2026/02/24/anchorage-taxi-measure-passes-adding-new-safety-measures-and-potentially-higher-prices/",
+      "effective": "2026-02-17",
+      "verified": "2026-12-20",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Alaska",
+          "AK"
+        ],
+        "cities": [
+          "Anchorage",
+          "Eagle River",
+          "Girdwood",
+          "Joint Base Elmendorf-Richardson"
         ]
       }
     },
