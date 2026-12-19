@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 88,
+  "version": 89,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -66958,6 +66958,70 @@
         ],
         "cities": [
           "Winterthur"
+        ]
+      }
+    },
+    {
+      "id": "CH-LUGANO",
+      "country": "CH",
+      "region": "루가노",
+      "regionEn": "LUGANO",
+      "population": 63000,
+      "lat": 46.01008,
+      "lng": 8.96004,
+      "radiusKm": 8,
+      "currency": "CHF",
+      "symbol": "CHF",
+      "decimals": 2,
+      "baseFare": 6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 21.74,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 5.54,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 14.13,
+      "minFare": 18,
+      "surcharges": [
+        {
+          "name": "Notte 22-06",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 13.04
+        },
+        {
+          "name": "Festivi",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 13.04
+        }
+      ],
+      "note": "루가노 택시 요금입니다(2026-12-20 기준). 기본 6프랑, km당 4.60프랑, 대기 시간당 65프랑, 최저 18프랑입니다. 22~6시 km당 5.20프랑 / 일요일 6~22시 km당 5.20프랑. 루가노시가 승인한 택시(시 허가 표지가 있는 50대) 요금입니다: 기본 6프랑, 편도 km당 4.60프랑, 밤 22~6시와 공휴일 5.20프랑, 대기 시간당 65프랑, 최소 18프랑. 왕복으로 타면 km당 2.60프랑으로 더 쌉니다. 짐은 1개당 1.50프랑, 카드 결제는 2.5%가 더 붙습니다. 시 허가가 없는 택시는 값을 자유롭게 정하니 타기 전에 물어보세요. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.lugano.ch/en/vivere-lugano/muoversi-lugano/trasporti-pubblici/taxi.html",
+      "effective": "2026-12-20",
+      "verified": "2026-12-21",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Ticino",
+          "Canton Ticino",
+          "Tessin"
+        ],
+        "cities": [
+          "Lugano",
+          "Paradiso",
+          "Massagno",
+          "Viganello",
+          "Pregassona",
+          "Breganzona",
+          "Castagnola"
         ]
       }
     },
