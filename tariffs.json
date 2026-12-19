@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 146,
+  "version": 147,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -70658,7 +70658,6 @@
           "Bodenwerder",
           "Delligsen",
           "Boffzen",
-          "Bevern",
           "Polle"
         ],
         "exclude": [
@@ -70672,6 +70671,109 @@
           "Ershausen",
           "Boden",
           "Apollensdorf"
+        ]
+      }
+    },
+    {
+      "id": "DE-LK-MAERKISCH-ODERLAND",
+      "country": "DE",
+      "region": "메르키슈오더란트 군(슈트라우스베르크·젤로·바트프라이엔발데)",
+      "regionEn": "LANDKREIS MARKISCH-ODERLAND",
+      "population": 200000,
+      "lat": 52.58,
+      "lng": 13.88,
+      "radiusKm": 12,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 41.67,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 10,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 15,
+      "surcharges": [],
+      "note": "메르키슈오더란트 군(슈트라우스베르크·젤로·바트프라이엔발데) 택시 요금입니다(2022-12-01 기준). 기본 4.50유로, km당 2.40유로, 대기 시간당 36유로입니다. 메르키슈오더란트 군이 정한 택시 요금입니다(2022년 12월 1일 시행, 군 관보 원문 확인): 기본 4.50유로, km당 2.40유로(밤낮 같음), 대기 시간당 36유로(멈춘 뒤 1분이 지나면 계산). 5번째 손님부터는 7.50유로가 붙고, 유모차·짐·개는 무료입니다. 타는 곳과 내리는 곳이 모두 택시 차고지 마을 밖이면 오는 거리에 km당 1.10유로가 따로 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.maerkisch-oderland.de/_Resources/Persistent/f/1/7/f/f17fdbe2ffd8f047afe266c8443ee04db45e396e/amtsblatt_nr._362022_vom_03.11.2022.pdf",
+      "effective": "2022-12-01",
+      "verified": "2026-12-23",
+      "confidence": "high",
+      "match": {
+        "regions": [],
+        "cities": [
+          "Strausberg",
+          "Seelow",
+          "Bad Freienwalde",
+          "Bad Freienwalde (Oder)",
+          "Neuenhagen bei Berlin",
+          "Hoppegarten",
+          "Rüdersdorf bei Berlin",
+          "Petershagen/Eggersdorf",
+          "Fredersdorf-Vogelsdorf",
+          "Müncheberg",
+          "Wriezen",
+          "Altlandsberg",
+          "Neuhardenberg",
+          "Letschin",
+          "Buckow (Märkische Schweiz)"
+        ],
+        "exclude": [
+          "Wald",
+          "Üdersdorf",
+          "Uder",
+          "Rüdersdorf",
+          "Landsberg",
+          "Hagen",
+          "Gersdorf",
+          "Esch",
+          "Elsdorf",
+          "Eggersdorf",
+          "Berg"
+        ]
+      }
+    },
+    {
+      "id": "DE-CUXHAVEN",
+      "country": "DE",
+      "region": "쿡스하펜",
+      "regionEn": "CUXHAVEN",
+      "population": 48000,
+      "lat": 53.87,
+      "lng": 8.7,
+      "radiusKm": 8,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 40,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 10,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 14.4,
+      "surcharges": [],
+      "note": "쿡스하펜 택시 요금입니다(2022-09-01 기준). 기본 4.50유로, km당 2.50유로, 대기 시간당 36유로입니다. 쿡스하펜 시가 정한 택시 요금입니다(2022년 9월 1일 시행, 시 조례 원문 확인): 기본 4.50유로, km당 2.50유로(밤낮 같음), 대기 시간당 36유로. 자전거는 1.50유로가 붙습니다. 시 밖으로 가는 요금은 타기 전에 따로 정할 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.cuxhaven.de/_Resources/Persistent/4/a/5/c/4a5c37a1c35a9c0a26fe185da345d1b74987597c/Taxen-Tarifordnung%20ab%2001.09.2022%20-_.pdf",
+      "effective": "2022-09-01",
+      "verified": "2026-12-23",
+      "confidence": "high",
+      "match": {
+        "regions": [],
+        "cities": [
+          "Cuxhaven"
         ]
       }
     },
