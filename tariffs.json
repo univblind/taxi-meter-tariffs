@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 60,
+  "version": 61,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -91383,6 +91383,60 @@
         "exclude": [
           "Lahoma",
           "Mooreland"
+        ]
+      }
+    },
+    {
+      "id": "US-STLOUIS",
+      "country": "US",
+      "region": "세인트루이스",
+      "regionEn": "ST  LOUIS",
+      "population": 279695,
+      "lat": 38.62727,
+      "lng": -90.19789,
+      "radiusKm": 20,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4.5,
+      "baseDistanceM": 160.9,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.94,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 27,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 21.46,
+      "surcharges": [],
+      "note": "세인트루이스 택시 요금입니다. 기본 4.50달러(160.9m 포함), km당 1.86달러, 대기 시간당 40달러입니다. 세인트루이스의 대표 회사 County Cab(Yellow Cab)이 공개한 현재 요금입니다: 기본 4.50달러(첫 1/10마일), 마일당 3달러, 대기 시간당 40달러. 다른 회사는 조금 다를 수 있습니다. 승객이 한 명 늘 때마다 1달러가 붙고, 램버트 공항에서 타면 추가 요금이 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://countycab.com/rates",
+      "verified": "2026-12-20",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Missouri"
+        ],
+        "cities": [
+          "St. Louis",
+          "Saint Louis",
+          "Clayton",
+          "University City",
+          "Florissant",
+          "Chesterfield",
+          "Kirkwood",
+          "Webster Groves",
+          "Maryland Heights",
+          "Ballwin",
+          "Creve Coeur",
+          "Hazelwood",
+          "Ferguson",
+          "Maplewood"
+        ],
+        "exclude": [
+          "Lake Saint Louis"
         ]
       }
     },
