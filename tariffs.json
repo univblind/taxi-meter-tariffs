@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 51,
+  "version": 52,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -45962,6 +45962,163 @@
           "Buckie",
           "Lossiemouth",
           "Moray"
+        ]
+      }
+    },
+    {
+      "id": "GB-FALKIRK",
+      "country": "GB",
+      "region": "폴커크",
+      "regionEn": "FALKIRK",
+      "population": 158400,
+      "lat": 56.0021,
+      "lng": -3.78535,
+      "radiusKm": 12,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 804.7,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 156.37,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 57.01,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 9.87,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 21:00-06:00 +25%",
+          "startHour": 21,
+          "endHour": 6,
+          "percent": 25,
+          "baseFare": 3.75
+        }
+      ],
+      "note": "폴커크 택시 요금입니다(2023-12-01 기준). 기본 3파운드(804.7m 포함), km당 1.28파운드, 대기 시간당 12.63파운드입니다. 21~6시 기본 3.75파운드, 25% 추가. 공휴일에도 밤 요금을 받고, 성탄절·새해 기간에는 두 배입니다. 예약하면 0.50파운드, 5명 이상이 큰 차를 타면 5파운드가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.falkirk.gov.uk/transport-licensing/taxi-fare-setting",
+      "effective": "2023-12-01",
+      "verified": "2026-12-20",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Scotland"
+        ],
+        "cities": [
+          "Falkirk",
+          "Grangemouth",
+          "Larbert",
+          "Stenhousemuir",
+          "Denny",
+          "Polmont",
+          "Bonnybridge",
+          "Bo'ness"
+        ],
+        "exclude": [
+          "Forgandenny"
+        ]
+      }
+    },
+    {
+      "id": "GB-STEVENAGE",
+      "country": "GB",
+      "region": "스티버니지",
+      "regionEn": "STEVENAGE",
+      "population": 89500,
+      "lat": 51.90224,
+      "lng": -0.20256,
+      "radiusKm": 10,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.9,
+      "baseDistanceM": 482.8,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 201.21,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 23:00-06:00 +50%",
+          "startHour": 23,
+          "endHour": 6,
+          "percent": 50
+        }
+      ],
+      "note": "스티버니지 택시 요금입니다. 기본 3.90파운드(482.8m 포함), km당 1.49파운드입니다. 23~6시 50% 추가. 밤과 공휴일에는 1.5배, 성탄절·새해에는 두 배입니다. 기본요금을 4.10파운드로 올리는 안이 2026년에 협의 중이라 이미 올랐을 수 있습니다. 대기 요금은 확인하지 못해 넣지 않았습니다. 짐과 둘째 승객부터 0.20파운드씩(최대 2파운드) 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.stevenage.gov.uk/documents/taxis/taxi-fares-and-tariff-review-2026.pdf",
+      "verified": "2026-12-20",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Stevenage"
+        ]
+      }
+    },
+    {
+      "id": "GB-NEWFOREST",
+      "country": "GB",
+      "region": "뉴포리스트(토턴·뉴밀턴·리밍턴)",
+      "regionEn": "TOTTON",
+      "population": 175800,
+      "lat": 50.91877,
+      "lng": -1.49037,
+      "radiusKm": 16,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 2.6,
+      "baseDistanceM": 777.2,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 130.75,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 50,
+      "timeFare": 0.25,
+      "slowSpeedKmh": 9.41,
+      "surcharges": [],
+      "note": "뉴포리스트(토턴·뉴밀턴·리밍턴) 택시 요금입니다. 기본 2.60파운드(777.2m 포함), km당 1.91파운드, 대기 시간당 18파운드입니다. 밤과 공휴일에는 기본 3파운드부터인데 시간을 확인하지 못해 자동으로 더하지 않았습니다. 기본 3파운드, 143야드마다 0.27파운드로 올리는 안이 2026년 11월 위원회를 통과했지만 아직 시행 전입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://dmnews.co.uk/new-forest-committee-approves-revised-maximum-hackney-carriage-fare-table/",
+      "verified": "2026-12-20",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Totton",
+          "New Milton",
+          "Lymington",
+          "Ringwood",
+          "Hythe",
+          "Fordingbridge",
+          "Lyndhurst",
+          "Brockenhurst",
+          "Marchwood",
+          "Fawley"
+        ],
+        "exclude": [
+          "March",
+          "Ilton",
+          "Hurst",
+          "Ford",
+          "Bridge",
+          "Rock"
         ]
       }
     },
