@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 127,
+  "version": 128,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -81861,6 +81861,124 @@
         "cities": [
           "Sestri Levante",
           "Riva Trigoso"
+        ]
+      }
+    },
+    {
+      "id": "IT-ORVIETO",
+      "country": "IT",
+      "region": "오르비에토",
+      "regionEn": "ORVIETO",
+      "population": 19000,
+      "lat": 42.71856,
+      "lng": 12.11074,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.8,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 50,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 15.65,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 11.5,
+      "minFare": 10,
+      "surcharges": [
+        {
+          "name": "Notturno 22-6 +50%",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50
+        },
+        {
+          "name": "Festivo",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "flat": 1
+        }
+      ],
+      "note": "오르비에토 택시 요금입니다(2012-02-28 기준). 기본 3.80유로, km당 2유로, 대기 시간당 23유로, 최저 10유로입니다. 22~6시 50% 추가 / 일요일 6~22시 1유로 추가. 오르비에토의 현행 택시 요금입니다(2012년 시 결정, 2026년 5월 이탈리아 교통규제청 의견서에서 확인): 기본 3.80유로, km당 2유로, 대기 시간당 23유로, 최저 10유로. 밤 22~6시는 50%가 더 붙고, 공휴일은 1유로가 더 붙습니다. 4명째 승객부터 1명당 0.70유로, 큰 짐은 1유로입니다. 시가 약 24% 인상안(기본 4.70유로, km당 2.45유로, 최저 12.40유로)을 냈는데, 시행됐는지는 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.autorita-trasporti.it/wp-content/uploads/2026/05/Parere-n.-38_2026_signed.pdf",
+      "effective": "2012-02-28",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Umbria"
+        ],
+        "cities": [
+          "Orvieto",
+          "Orvieto Scalo"
+        ]
+      }
+    },
+    {
+      "id": "IT-ERBA",
+      "country": "IT",
+      "region": "에르바(코모 호수 근처)",
+      "regionEn": "ERBA",
+      "population": 16000,
+      "lat": 45.80923,
+      "lng": 9.22615,
+      "radiusKm": 4,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 15,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 24,
+      "surcharges": [
+        {
+          "name": "Notturno",
+          "startHour": 22,
+          "endHour": 6,
+          "baseFare": 6
+        },
+        {
+          "name": "Festivo diurno",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "baseFare": 6
+        }
+      ],
+      "note": "에르바(코모 호수 근처) 택시 요금입니다(2015-04-23 기준). 기본 3.50유로, km당 1유로, 대기 시간당 24유로입니다. 22~6시 기본 6유로 / 일요일 6~22시 기본 6유로. 에르바의 현행 택시 요금입니다(2015년 시 결정, 2026년 이탈리아 교통규제청 의견서에서 확인): 평일 낮 6~22시는 기본 3.50유로, 밤과 공휴일은 6유로. km당 1유로, 대기 시간당 24유로입니다. 시 밖으로 나가 빈 차로 돌아오는 경우에는 미터 금액의 두 배를 받습니다. 정액 요금: 말펜사 공항 120유로, 리나테 공항 100유로, 밀라노 중앙역 80유로, 벨라조 60유로. 시가 인상안(기본 5유로, km당 1.15유로, 정액 15% 인상)을 냈는데, 시행됐는지는 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.autorita-trasporti.it/wp-content/uploads/2026/01/Parere-n.-2_2026_signed.pdf",
+      "effective": "2015-04-23",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Lombardia",
+          "Lombardy"
+        ],
+        "cities": [
+          "Erba"
+        ],
+        "exclude": [
+          "Manerba del Garda"
         ]
       }
     },
