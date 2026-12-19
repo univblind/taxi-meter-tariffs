@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 112,
+  "version": 113,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -48083,6 +48083,73 @@
         ],
         "exclude": [
           "Worcester Park"
+        ]
+      }
+    },
+    {
+      "id": "GB-NORTHYORKSHIRE",
+      "country": "GB",
+      "region": "노스요크셔(해러게이트·스카버러·휘트비)",
+      "regionEn": "NORTH YORKSHIRE",
+      "population": 620000,
+      "lat": 54.1,
+      "lng": -1.35,
+      "radiusKm": 25,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 486,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 138.12,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 33.9,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 14.67,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 22-07",
+          "startHour": 22,
+          "endHour": 7,
+          "percent": 42.06
+        }
+      ],
+      "note": "노스요크셔(해러게이트·스카버러·휘트비) 택시 요금입니다(2026-08-01 기준). 기본 4파운드(486m 포함), km당 1.45파운드, 대기 시간당 21.24파운드입니다. 22~7시 km당 2.06파운드. 노스요크셔 의회가 정한 택시 최고 요금입니다(2026년 8월 1일 시행): 낮 7~22시는 1마일당 2.33파운드(km당 약 1.45파운드), 대기 시간당 21.24파운드. 밤 22~7시와 공휴일은 1마일당 3.31파운드, 대기 시간당 30.35파운드이고, 성탄절·새해 기간은 1마일당 4.41파운드입니다. 기본요금 4파운드는 2025년 기사에서 확인했고, 기본요금에 포함되는 거리(약 490m)는 보도된 3마일 요금에서 계산한 값이라 짧은 거리는 조금 다를 수 있습니다. 요크 시는 요금표가 따로 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.thisisthecoast.co.uk/news/local-news/maximum-taxi-fares-will-rise-five-percent-in-august-in-scarborough-whitby-and-filey/",
+      "effective": "2026-08-01",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England",
+          "North Yorkshire"
+        ],
+        "cities": [
+          "Harrogate",
+          "Scarborough",
+          "Whitby",
+          "Skipton",
+          "Northallerton",
+          "Selby",
+          "Ripon",
+          "Malton",
+          "Knaresborough",
+          "Filey",
+          "Thirsk",
+          "Pickering",
+          "Catterick",
+          "Tadcaster",
+          "Settle",
+          "Helmsley"
+        ],
+        "exclude": [
+          "Alton",
+          "Chelmsley Wood",
+          "Allerton"
         ]
       }
     },
