@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 52,
+  "version": 53,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -94596,7 +94596,7 @@
       "note": "쿠리치바 일반(convencional) 택시 요금으로 2026년 1월 1일부터 시행 중입니다(기본 5.40헤알, km당 4.06헤알, 정차 시간당 33.43헤알, 시 법령 2652/2025). 평일 20시~06시, 토요일 13시 이후, 일요일·공휴일은 km당 5.00헤알인 '반데이라 2'가 적용됩니다. 고급(executivo) 택시 요금, 짐 추가금(초과 짐 1개당 1km 요금), 시 밖으로 나가는 운행의 귀환 요금(최대 30%), 연말 종일 반데이라 2는 반영하지 않았습니다.",
       "source": "https://www.normasbrasil.com.br/norma/decreto-2652-2025-curitiba_488327.html",
       "effective": "2026-01-01",
-      "verified": "2026-11-22",
+      "verified": "2026-12-20",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -94619,7 +94619,55 @@
           "Fazenda Rio Grande",
           "Piraquara"
         ]
-      }
+      },
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "baseFare": 6.5,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 23.42,
+                "fare": 0.1
+              }
+            ],
+            "timeUnitSec": 10.24,
+            "slowSpeedKmh": 8.23,
+            "surcharges": [
+              {
+                "name": "Bandeira II",
+                "startHour": 20,
+                "endHour": 6,
+                "percent": 23.19,
+                "baseFare": 6.5
+              },
+              {
+                "name": "Bandeira II (sábado)",
+                "startHour": 13,
+                "endHour": 24,
+                "days": [
+                  6
+                ],
+                "percent": 23.19,
+                "baseFare": 6.5
+              },
+              {
+                "name": "Bandeira II (domingo/feriado)",
+                "startHour": 0,
+                "endHour": 24,
+                "days": [
+                  0
+                ],
+                "percent": 23.19,
+                "baseFare": 6.5
+              }
+            ],
+            "source": "https://www.orlandogonzalez.com.br/2026/12/decreto-fixa-novos-valores-para-taxi-em.html",
+            "note": "쿠리치바 일반 택시 요금입니다(2027-01-01 기준, 시 결정 2154/2026호). 기본 6.50헤알, km당 4.27헤알, 대기 시간당 35.15헤알입니다. 반데이라 2(밤·주말·공휴일·연말)에는 km당 5.26헤알입니다. 고급(executivo) 택시는 기본 8헤알, km당 5.69헤알로 더 비쌉니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다."
+          }
+        }
+      ]
     },
     {
       "id": "BR-CAMPOGRANDE",
