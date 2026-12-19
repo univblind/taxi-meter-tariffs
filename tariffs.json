@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 128,
+  "version": 129,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -81979,6 +81979,176 @@
         ],
         "exclude": [
           "Manerba del Garda"
+        ]
+      }
+    },
+    {
+      "id": "IT-FOLIGNO",
+      "country": "IT",
+      "region": "폴리뇨",
+      "regionEn": "FOLIGNO",
+      "population": 56000,
+      "lat": 42.95488,
+      "lng": 12.70268,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 5.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 50,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 15.34,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 11.73,
+      "minFare": 10,
+      "surcharges": [
+        {
+          "name": "Supplemento notturno 21-6",
+          "startHour": 21,
+          "endHour": 6,
+          "flat": 3.9
+        },
+        {
+          "name": "Supplemento festivo",
+          "startHour": 6,
+          "endHour": 21,
+          "days": [
+            0
+          ],
+          "flat": 2.35
+        }
+      ],
+      "note": "폴리뇨 택시 요금(참고용)입니다(2024-04-04 기준). 기본 5.50유로, km당 2유로, 대기 시간당 23.47유로, 최저 10유로입니다. 21~6시 3.90유로 추가 / 일요일 6~21시 2.35유로 추가. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 폴리뇨 택시 요금의 참고용 값입니다. 2024년 4월 이탈리아 교통규제청 의견서에 실린 시의 인상안입니다(실제로 그대로 시행됐는지는 확인하지 못했습니다): 기본 5.50유로, km당 2유로, 대기 시간당 23.47유로, 최저 10유로(처음 2km 포함). 밤 21~6시는 3.90유로, 공휴일은 2.35유로가 더 붙습니다. 그 전(2001년) 요금은 기본 3.62유로, km당 1.45유로, 최저 6.20유로였습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.autorita-trasporti.it/wp-content/uploads/2024/04/Parere-n.-15_2024_signed.pdf",
+      "effective": "2024-04-04",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Umbria"
+        ],
+        "cities": [
+          "Foligno",
+          "Spello"
+        ]
+      }
+    },
+    {
+      "id": "IT-TAGGIA",
+      "country": "IT",
+      "region": "타자·아르마디타자(리구리아)",
+      "regionEn": "TAGGIA  ARMA DI TAGGIA",
+      "population": 14000,
+      "lat": 43.83683,
+      "lng": 7.85155,
+      "radiusKm": 4,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 45.45,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 14.4,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 11.36,
+      "minFare": 10,
+      "surcharges": [
+        {
+          "name": "Supplemento notturno 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "flat": 2
+        },
+        {
+          "name": "Supplemento festivo",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "flat": 2
+        }
+      ],
+      "note": "타자·아르마디타자(리구리아) 택시 요금(참고용)입니다(2024-02-01 기준). 기본 5유로, km당 2.20유로, 대기 시간당 25유로, 최저 10유로입니다. 22~6시 2유로 추가 / 일요일 6~22시 2유로 추가. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 타자(아르마디타자) 택시 요금의 참고용 값입니다. 2024년 이탈리아 교통규제청 의견서에 실린 시의 인상안입니다(실제로 그대로 시행됐는지는 확인하지 못했습니다): 기본 5유로, km당 2.20유로, 대기 시간당 25유로, 최저 10유로. 밤 22~6시와 공휴일은 2유로가 더 붙고, 짐은 1개당 2유로입니다. 그 전(2009년) 요금은 기본 4유로, km당 1.90유로, 최저 7유로였습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.autorita-trasporti.it/wp-content/uploads/2024/02/Parere-n.-4_2024_signed.pdf",
+      "effective": "2024-02-01",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Liguria"
+        ],
+        "cities": [
+          "Taggia",
+          "Arma di Taggia"
+        ]
+      }
+    },
+    {
+      "id": "IT-GUBBIO",
+      "country": "IT",
+      "region": "구비오",
+      "regionEn": "GUBBIO",
+      "population": 31000,
+      "lat": 43.35097,
+      "lng": 12.57728,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.8,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 45.66,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 15.89,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 10.34,
+      "minFare": 10.65,
+      "surcharges": [
+        {
+          "name": "Supplemento notturno",
+          "startHour": 22,
+          "endHour": 6,
+          "flat": 4.65
+        },
+        {
+          "name": "Supplemento festivo",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "flat": 3.98
+        }
+      ],
+      "note": "구비오 택시 요금(참고용)입니다(2023-12-21 기준). 기본 4.80유로, km당 2.19유로, 대기 시간당 22.65유로, 최저 10.65유로입니다. 22~6시 4.65유로 추가 / 일요일 6~22시 3.98유로 추가. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 구비오 택시 요금의 참고용 값입니다. 2023년 12월 이탈리아 교통규제청 의견서에 실린 시의 인상안입니다(실제로 그대로 시행됐는지는 확인하지 못했습니다): 기본 4.80유로, 시내 km당 2.19유로, 대기 시간당 22.65유로, 최저 10.65유로. 밤에는 4.65유로, 공휴일에는 3.98유로가 더 붙습니다. 그 전(2012년) 요금은 기본 3.60유로, km당 1.65유로, 최저 8유로였습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.autorita-trasporti.it/wp-content/uploads/2023/12/Parere-n.-33_2023_signed.pdf",
+      "effective": "2023-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Umbria"
+        ],
+        "cities": [
+          "Gubbio"
         ]
       }
     },
