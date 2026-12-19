@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 54,
+  "version": 55,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -90879,6 +90879,98 @@
           "Sandston",
           "Bon Air",
           "Lakeside"
+        ]
+      }
+    },
+    {
+      "id": "US-PORTLAND-OR",
+      "country": "US",
+      "region": "포틀랜드(오리건)",
+      "regionEn": "PORTLAND",
+      "population": 652503,
+      "lat": 45.52345,
+      "lng": -122.67621,
+      "radiusKm": 18,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.8,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 45.98,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 8,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 20.69,
+      "surcharges": [],
+      "note": "포틀랜드(오리건) 택시 요금입니다. 기본 3.80달러, km당 2.18달러, 대기 시간당 45달러입니다. 포틀랜드는 시가 미터 요금을 정하지 않아, 대표 회사 Radio Cab이 공개한 요금을 넣었습니다: 기본 3.80달러, 마일당 3.50달러, 대기 분당 0.75달러. 다른 회사(PDX Yellow Cab)는 기본 4달러, 대기 시간당 30달러로 조금 다릅니다. 승객이 한 명 늘 때마다 1달러, 공항에서 타면 4.50달러가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.radiocab.net/services-radio-cab/",
+      "verified": "2026-12-20",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Oregon"
+        ],
+        "cities": [
+          "Portland",
+          "Beaverton",
+          "Gresham",
+          "Hillsboro",
+          "Lake Oswego",
+          "Tigard",
+          "Milwaukie",
+          "Tualatin",
+          "Oregon City",
+          "Happy Valley"
+        ]
+      }
+    },
+    {
+      "id": "US-BERKELEY",
+      "country": "US",
+      "region": "버클리",
+      "regionEn": "BERKELEY",
+      "population": 120763,
+      "lat": 37.87159,
+      "lng": -122.27275,
+      "radiusKm": 5,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.94,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 36,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 16.09,
+      "surcharges": [],
+      "note": "버클리 택시 요금입니다. 기본 3.40달러, km당 1.86달러, 대기 시간당 30달러입니다. 버클리 옐로캡 회사가 공개한 미터 요금입니다: 기본 3.40달러, 마일당 3달러, 대기 시간당 30달러. 다른 회사는 조금 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://berkeleyyellowcab.com/",
+      "verified": "2026-12-20",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "California"
+        ],
+        "cities": [
+          "Berkeley",
+          "Albany",
+          "El Cerrito",
+          "Emeryville",
+          "Kensington"
+        ],
+        "exclude": [
+          "El Cerrito Corona"
         ]
       }
     },
