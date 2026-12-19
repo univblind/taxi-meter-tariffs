@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 118,
+  "version": 119,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -68805,6 +68805,265 @@
         ],
         "cities": [
           "Celle"
+        ]
+      }
+    },
+    {
+      "id": "DE-NORDERSTEDT",
+      "country": "DE",
+      "region": "노르더슈테트(제게베르크 군)",
+      "regionEn": "NORDERSTEDT  KREIS SEGEBERG",
+      "population": 84000,
+      "lat": 53.6859,
+      "lng": 9.98041,
+      "radiusKm": 10,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 3000,
+          "unitM": 37.04,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 41.67,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 14.82,
+      "surcharges": [
+        {
+          "name": "Nachttarif 22-06",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 7.87
+        },
+        {
+          "name": "Nachttarif Sonntag",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 7.87
+        }
+      ],
+      "note": "노르더슈테트(제게베르크 군) 택시 요금(참고용)입니다(2025-05-01 기준). 기본 4.40유로, 3km까지 km당 2.70유로, 그 뒤 km당 2.40유로, 대기 시간당 40유로입니다. 22~6시 3km까지 km당 2.90유로, 그 뒤 km당 2.60유로 / 일요일 6~22시 3km까지 km당 2.90유로, 그 뒤 km당 2.60유로. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 노르더슈테트(제게베르크 군) 택시 요금의 참고용 값입니다. 요금 안내 사이트 두 곳이 같은 낮 요금을 싣고 있습니다(2025년 5월부터): 기본 4.40유로, 3km까지 km당 2.70유로, 그 뒤 2.40유로. 밤 22~6시와 일요일은 km당 2.90유로·2.60유로입니다. 대기 요금은 두 사이트가 달라(시간당 45유로와 40유로) 40유로로 넣었습니다. 조례 원문은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.taxi-rechner.de/taxitarif-segeberg/149",
+      "effective": "2025-05-01",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Schleswig-Holstein"
+        ],
+        "cities": [
+          "Norderstedt",
+          "Bad Segeberg",
+          "Henstedt-Ulzburg",
+          "Kaltenkirchen"
+        ],
+        "exclude": [
+          "Burg"
+        ]
+      }
+    },
+    {
+      "id": "DE-VILLINGEN",
+      "country": "DE",
+      "region": "필링겐슈베닝겐(슈바르츠발트바르 군)",
+      "regionEn": "VILLINGEN-SCHWENNINGEN  SCHWARZWALD-BAAR-KREIS",
+      "population": 89000,
+      "lat": 48.06226,
+      "lng": 8.49358,
+      "radiusKm": 12,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 5000,
+          "unitM": 32.26,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 38.46,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 9.47,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 12.26,
+      "surcharges": [
+        {
+          "name": "Nachttarif 22-06",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 9.31
+        },
+        {
+          "name": "Nachttarif Sonntag",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 9.31
+        }
+      ],
+      "note": "필링겐슈베닝겐(슈바르츠발트바르 군) 택시 요금(참고용)입니다(2023-06-01 기준). 기본 5유로, 5km까지 km당 3.10유로, 그 뒤 km당 2.60유로, 대기 시간당 38유로입니다. 22~6시 5km까지 km당 3.20유로, 그 뒤 km당 3유로 / 일요일 6~22시 5km까지 km당 3.20유로, 그 뒤 km당 3유로. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 필링겐슈베닝겐(슈바르츠발트바르 군) 택시 요금의 참고용 값입니다. 요금 안내 사이트 두 곳이 같은 낮 요금을 싣고 있습니다(2023년 6월부터): 기본 5유로, 5km까지 km당 3.10유로, 그 뒤 2.60유로, 대기 시간당 38유로. 밤 22~6시와 일요일은 km당 3.20유로·3유로입니다. 대형 택시는 8.50유로가 더 붙습니다. 조례 원문은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.taxi-rechner.de/taxitarif-schwarzwald-baar/140",
+      "effective": "2023-06-01",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Baden-Württemberg"
+        ],
+        "cities": [
+          "Villingen-Schwenningen",
+          "Donaueschingen",
+          "Bad Dürrheim",
+          "St. Georgen im Schwarzwald",
+          "Triberg"
+        ],
+        "exclude": [
+          "Wald",
+          "Illingen",
+          "Berg"
+        ]
+      }
+    },
+    {
+      "id": "DE-NEUMUENSTER",
+      "country": "DE",
+      "region": "노이뮌스터",
+      "regionEn": "NEUMUNSTER",
+      "population": 80000,
+      "lat": 54.07477,
+      "lng": 9.98195,
+      "radiusKm": 8,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 6000,
+          "unitM": 43.48,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 52.63,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 10,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 15.65,
+      "surcharges": [
+        {
+          "name": "Nachttarif 22-06",
+          "startHour": 22,
+          "endHour": 6,
+          "baseFare": 5.6
+        },
+        {
+          "name": "Nachttarif Sonntag",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "baseFare": 5.6
+        }
+      ],
+      "note": "노이뮌스터 택시 요금(참고용)입니다(2025-05-01 기준). 기본 4.60유로, 6km까지 km당 2.30유로, 그 뒤 km당 1.90유로, 대기 시간당 36유로입니다. 22~6시 기본 5.60유로 / 일요일 6~22시 기본 5.60유로. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 노이뮌스터 택시 요금의 참고용 값입니다. 요금 안내 사이트 두 곳이 같은 낮 요금을 싣고 있습니다(2025년 5월부터): 기본 4.60유로(밤 22~6시와 일요일은 5.60유로), 6km까지 km당 2.30유로, 그 뒤 1.90유로, 대기 시간당 36유로. 조례 원문은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.taxi-rechner.de/taxitarif-neumunster/21",
+      "effective": "2025-05-01",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Schleswig-Holstein"
+        ],
+        "cities": [
+          "Neumünster",
+          "Neumuenster"
+        ]
+      }
+    },
+    {
+      "id": "DE-DELMENHORST",
+      "country": "DE",
+      "region": "델멘호르스트",
+      "regionEn": "DELMENHORST",
+      "population": 78000,
+      "lat": 53.0511,
+      "lng": 8.63091,
+      "radiusKm": 8,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 10000,
+          "unitM": 34.48,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 38.46,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 8.57,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 14.48,
+      "surcharges": [
+        {
+          "name": "Nachttarif 22-06",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 3.65,
+          "baseFare": 4.9
+        },
+        {
+          "name": "Nachttarif Sonntag",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 3.65,
+          "baseFare": 4.9
+        }
+      ],
+      "note": "델멘호르스트 택시 요금(참고용)입니다(2022-10-01 기준). 기본 4.60유로, 10km까지 km당 2.90유로, 그 뒤 km당 2.60유로, 대기 시간당 42유로입니다. 22~6시 기본 4.90유로, 10km까지 km당 3유로, 그 뒤 km당 2.70유로 / 일요일 6~22시 기본 4.90유로, 10km까지 km당 3유로, 그 뒤 km당 2.70유로. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 델멘호르스트 택시 요금의 참고용 값입니다. 요금 안내 사이트 두 곳이 같은 낮 요금을 싣고 있습니다(2022년 10월부터): 기본 4.60유로, 10km까지 km당 2.90유로, 그 뒤 2.60유로, 대기 시간당 42유로. 밤 22~6시와 일요일은 기본 4.90유로, km당 3유로·2.70유로입니다. 2022년 요금이라 그사이 바뀌었을 수 있습니다. 조례 원문은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.taxi-rechner.de/taxitarif-delmenhorst/122",
+      "effective": "2022-10-01",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Niedersachsen",
+          "Lower Saxony"
+        ],
+        "cities": [
+          "Delmenhorst"
         ]
       }
     },
