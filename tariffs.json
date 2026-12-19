@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 49,
+  "version": 50,
   "updated": "2026-12-19",
   "countries": [
     {
@@ -90512,6 +90512,62 @@
           "Adelphi",
           "Chillum",
           "Langley Park"
+        ]
+      }
+    },
+    {
+      "id": "US-HOWARDCOUNTY",
+      "country": "US",
+      "region": "하워드 카운티(컬럼비아·엘리콧시티)",
+      "regionEn": "COLUMBIA",
+      "population": 332317,
+      "lat": 39.24038,
+      "lng": -76.83942,
+      "radiusKm": 12,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 1.9,
+      "baseDistanceM": 603.5,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 201.1,
+          "fare": 0.22
+        }
+      ],
+      "timeUnitSec": 44,
+      "timeFare": 0.22,
+      "slowSpeedKmh": 16.45,
+      "surcharges": [
+        {
+          "name": "Night 21:00-05:00 +2.00",
+          "startHour": 21,
+          "endHour": 5,
+          "flat": 2
+        }
+      ],
+      "note": "하워드 카운티(컬럼비아·엘리콧시티) 택시 요금입니다(2019-07-01 기준). 기본 1.90달러(603.5m 포함), km당 1.09달러, 대기 시간당 18달러입니다. 21~5시 2달러 추가. 하워드 카운티 의회가 정한 공식 요금표입니다(2019년 7월 시행, 그 뒤 새 표는 찾지 못함). 매 승차마다 유류 할증 0.50달러, 승객이 한 명 늘 때마다 1.50달러, 짐 1개당 1달러, 카운티 경계를 넘으면 2.50달러가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://howardcountymd.gov/resource/fy20-taxi-fee",
+      "effective": "2019-07-01",
+      "verified": "2026-12-19",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Maryland"
+        ],
+        "cities": [
+          "Columbia",
+          "Ellicott City",
+          "Elkridge",
+          "Savage",
+          "North Laurel",
+          "Fulton",
+          "Clarksville",
+          "Jessup"
+        ],
+        "exclude": [
+          "Laurel"
         ]
       }
     },
