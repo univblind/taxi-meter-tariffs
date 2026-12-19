@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 68,
+  "version": 69,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -108752,6 +108752,68 @@
         "cities": [
           "Kragujevac",
           "Крагујевац"
+        ]
+      }
+    },
+    {
+      "id": "RS-NIS",
+      "country": "RS",
+      "region": "니시",
+      "regionEn": "NIS",
+      "population": 250000,
+      "lat": 43.32472,
+      "lng": 21.90333,
+      "radiusKm": 10,
+      "currency": "RSD",
+      "symbol": "din",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 190,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 71.43,
+          "fare": 5
+        }
+      ],
+      "timeUnitSec": 20,
+      "timeFare": 5,
+      "slowSpeedKmh": 12.86,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 noć 22-06",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 14.29
+        },
+        {
+          "name": "Tarifa 2 nedelja i praznici",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 14.29
+        }
+      ],
+      "note": "니시 택시 요금입니다(2025-04-21 기준). 기본 190디나르, km당 70디나르, 대기 시간당 900디나르입니다. 22~6시 km당 80디나르 / 일요일 6~22시 km당 80디나르. 니시 시의회가 정한 요금입니다(2025년 4월 21일부터: 기본 190디나르, km당 70디나르, 밤 22~6시와 일요일·공휴일 80디나르, 대기 시간당 900디나르). 시 밖으로 나가면 km당 120디나르입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://biznis.kurir.rs/novcanik/9643506/poskupljuje-taksi-prevoz-u-nisu-za-sve-tarife-pocetnu-cenu-i-voznju-po-kilometru",
+      "effective": "2025-04-21",
+      "verified": "2026-12-20",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Nišava",
+          "Nisava",
+          "Nišavski okrug",
+          "Central Serbia",
+          "Serbia"
+        ],
+        "cities": [
+          "Niš",
+          "Nis",
+          "Ниш"
         ]
       }
     },
