@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 97,
+  "version": 98,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -46944,6 +46944,77 @@
         "exclude": [
           "Stow",
           "Leven"
+        ]
+      }
+    },
+    {
+      "id": "GB-DERBYSHIREDALES",
+      "country": "GB",
+      "region": "더비셔데일스(매틀록·베이크웰)",
+      "regionEn": "DERBYSHIRE DALES",
+      "population": 71000,
+      "lat": 53.1387,
+      "lng": -1.5556,
+      "radiusKm": 14,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 1609,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 67.07,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 20,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 12.07,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 23-07",
+          "startHour": 23,
+          "endHour": 7,
+          "percent": 25.02,
+          "baseFare": 5
+        },
+        {
+          "name": "Tariff 2 Sunday",
+          "startHour": 7,
+          "endHour": 23,
+          "days": [
+            0
+          ],
+          "percent": 25.02,
+          "baseFare": 5
+        }
+      ],
+      "note": "더비셔데일스(매틀록·베이크웰) 택시 요금입니다(2026-10-01 기준). 기본 4파운드(1609m 포함), km당 1.49파운드, 대기 시간당 18파운드입니다. 23~7시 기본 5파운드, km당 1.86파운드 / 일요일 7~23시 기본 5파운드, km당 1.86파운드. 더비셔데일스 지구 의회의 택시 최고 요금표입니다(2026년 10월 1일 공고 기준): 첫 1마일 4파운드, 그 뒤 1마일당 2.40파운드, 대기 시간당 18파운드. 밤 23~7시와 일요일·공휴일은 첫 1마일 5파운드, 그 뒤 1마일당 3파운드입니다. 같은 공고에 인상안(첫 1마일 5파운드, 그 뒤 1마일당 2.50파운드, 밤·일요일 6파운드와 3.10파운드)이 실려 있고 10월 16일 시행 예정이었는데, 실제로 시행됐는지 확인하지 못했습니다. 시행됐다면 짧은 거리에서 1파운드쯤 더 나옵니다. 5명 이상이 타면 한 단계 비싼 요금이 적용됩니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://publicnoticeportal.uk/notice/statutory/6abe6d2e3e74f8cfa48472b5",
+      "effective": "2026-10-01",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England",
+          "Derbyshire"
+        ],
+        "cities": [
+          "Matlock",
+          "Bakewell",
+          "Ashbourne",
+          "Wirksworth",
+          "Matlock Bath",
+          "Darley Dale",
+          "Hathersage",
+          "Tideswell"
+        ],
+        "exclude": [
+          "Worth",
+          "Darley",
+          "Bourne",
+          "Bourn"
         ]
       }
     },
