@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 119,
+  "version": 120,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -89558,6 +89558,68 @@
           "Hondarribia",
           "Fuenterrabía",
           "Fuenterrabia"
+        ]
+      }
+    },
+    {
+      "id": "ES-REQUENA",
+      "country": "ES",
+      "region": "레케나",
+      "regionEn": "REQUENA",
+      "population": 21000,
+      "lat": 39.48834,
+      "lng": -1.10044,
+      "radiusKm": 8,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.65,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 6.71,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.59,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 15.19,
+      "minFare": 5.6,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 (noche)",
+          "startHour": 21,
+          "endHour": 7,
+          "percent": 12.08,
+          "baseFare": 4.2
+        },
+        {
+          "name": "Tarifa 2 (sábados, domingos y festivos)",
+          "startHour": 7,
+          "endHour": 21,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 12.08,
+          "baseFare": 4.2
+        }
+      ],
+      "note": "레케나 택시 요금입니다(2025-12-30 기준). 기본 3.65유로, km당 1.49유로, 대기 시간당 22.61유로, 최저 5.60유로입니다. 21~7시 기본 4.20유로, km당 1.67유로 / 일·토요일 7~21시 기본 4.20유로, km당 1.67유로. 발렌시아 자치정부가 고시한 레케나 지역 시내 택시 요금입니다(2025년 12월 30일 관보): 기본 3.65유로, km당 1.49유로, 대기 시간당 22.61유로, 최저 요금 5.60유로. 밤과 주말·공휴일은 기본 4.20유로, km당 1.67유로, 최저 6.75유로입니다(적용 시간은 이 고시에 없어 발렌시아의 다른 지역과 같은 밤 21~7시·주말로 넣었습니다). 전화나 앱으로 부르면 오는 거리 요금이 최대 4.40~5.40유로 붙을 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://dogv.gva.es/datos/2025/12/30/pdf/2025_52521_es.pdf",
+      "effective": "2025-12-30",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Valencian Community",
+          "Comunidad Valenciana",
+          "Comunitat Valenciana"
+        ],
+        "cities": [
+          "Requena"
         ]
       }
     },
