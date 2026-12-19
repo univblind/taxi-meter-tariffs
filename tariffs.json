@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 98,
+  "version": 99,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -67640,6 +67640,71 @@
           "Pregassona",
           "Breganzona",
           "Castagnola"
+        ]
+      }
+    },
+    {
+      "id": "CH-LUZERN",
+      "country": "CH",
+      "region": "루체른",
+      "regionEn": "LUCERNE",
+      "population": 82000,
+      "lat": 47.05048,
+      "lng": 8.30635,
+      "radiusKm": 8,
+      "currency": "CHF",
+      "symbol": "CHF",
+      "decimals": 2,
+      "baseFare": 6.6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 5,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 18,
+      "surcharges": [
+        {
+          "name": "Taxe 2 Nacht 20-06",
+          "startHour": 20,
+          "endHour": 6,
+          "percent": 5
+        },
+        {
+          "name": "Taxe 2 Sa/So",
+          "startHour": 6,
+          "endHour": 20,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 5
+        }
+      ],
+      "note": "루체른 택시 요금입니다(2022-02-01 기준). 기본 6.60프랑, km당 4프랑, 대기 시간당 72프랑입니다. 20~6시 km당 4.20프랑 / 일·토요일 6~20시 km당 4.20프랑. 루체른시가 정한 택시 요금 상한입니다(2022년 2월 1일 시행): 기본 6.60프랑, 평일 낮 6~20시 km당 4프랑, 평일 밤 20~6시와 토·일요일·공휴일 km당 4.20프랑, 대기 시간당 72프랑. 5명 이상이 타면 km당 4.50프랑입니다. 상한이므로 더 싸게 받거나 정액으로 합의할 수 있습니다. 그 뒤 바뀐 고시는 찾지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.stadtluzern.ch/_doc/3511573",
+      "effective": "2022-02-01",
+      "verified": "2026-12-21",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Lucerne",
+          "Luzern",
+          "Canton of Lucerne",
+          "Kanton Luzern"
+        ],
+        "cities": [
+          "Lucerne",
+          "Luzern",
+          "Kriens",
+          "Emmen",
+          "Ebikon",
+          "Horw",
+          "Littau"
         ]
       }
     },
