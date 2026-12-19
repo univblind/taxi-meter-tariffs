@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 130,
+  "version": 131,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -82180,6 +82180,235 @@
         ],
         "cities": [
           "Gubbio"
+        ]
+      }
+    },
+    {
+      "id": "IT-QUARTU",
+      "country": "IT",
+      "region": "콰르투산텔레나(칼리아리 옆)",
+      "regionEn": "QUARTU SANT ELENA",
+      "population": 69000,
+      "lat": 39.24195,
+      "lng": 9.18393,
+      "radiusKm": 4,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 90.91,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 13.85,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 23.63,
+      "minFare": 6,
+      "surcharges": [
+        {
+          "name": "Supplemento notturno 22-7",
+          "startHour": 22,
+          "endHour": 7,
+          "flat": 3
+        },
+        {
+          "name": "Supplemento festivo",
+          "startHour": 7,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "flat": 3
+        }
+      ],
+      "note": "콰르투산텔레나(칼리아리 옆) 택시 요금입니다(2026-11-01 기준). 기본 3유로, km당 1.10유로, 대기 시간당 26유로, 최저 6유로입니다. 22~7시 3유로 추가 / 일요일 7~22시 3유로 추가. 콰르투산텔레나의 현행 택시 요금입니다(2026년 이탈리아 교통규제청 의견서에서 확인): 기본 3유로, 시내 km당 1.10유로, 대기 시간당 26유로, 최저 6유로. 밤 22~7시와 공휴일은 3유로가 더 붙습니다. 공항에서 타면 최저 17유로입니다. 시가 인상안(기본 3.20유로·여름 4.50유로, km당 1.30유로)을 냈는데, 시행됐는지는 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.autorita-trasporti.it/wp-content/uploads/2026/11/Parere-n.-77_2026_signed.pdf",
+      "effective": "2026-11-01",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Sardinia",
+          "Sardegna"
+        ],
+        "cities": [
+          "Quartu Sant'Elena",
+          "Quartu Sant’Elena",
+          "Quartu Sant Elena"
+        ]
+      }
+    },
+    {
+      "id": "IT-GRAGNANO",
+      "country": "IT",
+      "region": "그라냐노(나폴리 근교)",
+      "regionEn": "GRAGNANO",
+      "population": 28000,
+      "lat": 40.68907,
+      "lng": 14.52036,
+      "radiusKm": 3,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.55,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 50,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 24,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 7.5,
+      "surcharges": [
+        {
+          "name": "Notturno 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "baseFare": 4.55
+        },
+        {
+          "name": "Festivo diurno",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "baseFare": 4.05
+        }
+      ],
+      "note": "그라냐노(나폴리 근교) 택시 요금입니다(2026-07-01 기준). 기본 2.55유로, km당 2유로, 대기 시간당 15유로입니다. 22~6시 기본 4.55유로 / 일요일 6~22시 기본 4.05유로. 그라냐노의 현행 택시 요금입니다(2026년 이탈리아 교통규제청 의견서에서 확인): 평일 낮 기본 2.55유로, 공휴일 낮 4.05유로, 밤 22~6시 4.55유로. km당 2유로, 대기 시간당 15유로입니다. 시가 큰 폭의 인상안(기본 4유로·밤 7.50유로, km당 2.50유로, 최저 5유로)을 냈는데, 시행됐는지는 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.autorita-trasporti.it/wp-content/uploads/2026/07/Parere-n.-48_2026_signed.pdf",
+      "effective": "2026-07-01",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Campania"
+        ],
+        "cities": [
+          "Gragnano"
+        ]
+      }
+    },
+    {
+      "id": "IT-CASTELLAMMARE",
+      "country": "IT",
+      "region": "카스텔람마레디스타비아",
+      "regionEn": "CASTELLAMMARE DI STABIA",
+      "population": 64000,
+      "lat": 40.70211,
+      "lng": 14.48685,
+      "radiusKm": 3,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 6,
+      "surcharges": [
+        {
+          "name": "Supplemento notturno 22-7",
+          "startHour": 22,
+          "endHour": 7,
+          "flat": 3
+        },
+        {
+          "name": "Supplemento festivo",
+          "startHour": 7,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "flat": 2
+        }
+      ],
+      "note": "카스텔람마레디스타비아 택시 요금(참고용)입니다(2009-11-18 기준). 기본 3.50유로, km당 2유로, 대기 시간당 12유로입니다. 22~7시 3유로 추가 / 일요일 7~22시 2유로 추가. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 카스텔람마레디스타비아 택시 요금의 참고용 값입니다. 2024년 1월 이탈리아 교통규제청 의견서에 실린 당시 현행 요금(2009년 시 결정)입니다: 기본 3.50유로, km당 2유로, 대기 시간당 12유로, 밤 22~7시 3유로·공휴일 2유로 추가. 시가 2024년에 크게 올리는 안(기본 5유로·밤 7유로, km당 4유로)을 냈는데 어떻게 시행됐는지 확인하지 못했습니다. 실제 요금은 이보다 꽤 비쌀 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.autorita-trasporti.it/wp-content/uploads/2024/01/Parere-n.-3_2024_signed.pdf",
+      "effective": "2009-11-18",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Campania"
+        ],
+        "cities": [
+          "Castellammare di Stabia"
+        ]
+      }
+    },
+    {
+      "id": "IT-MONTALCINO",
+      "country": "IT",
+      "region": "몬탈치노",
+      "regionEn": "MONTALCINO",
+      "population": 5800,
+      "lat": 43.05865,
+      "lng": 11.48915,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 66.67,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 18,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 13.33,
+      "minFare": 7,
+      "surcharges": [
+        {
+          "name": "Festivo",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "baseFare": 6,
+          "flat": 2
+        },
+        {
+          "name": "Supplemento notturno 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "flat": 3
+        }
+      ],
+      "note": "몬탈치노 택시 요금(참고용)입니다(2026-03-19 기준). 기본 5유로, km당 1.50유로, 대기 시간당 20유로, 최저 7유로입니다. 22~6시 3유로 추가 / 일요일 6~22시 기본 6유로, 2유로 추가. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 몬탈치노 택시 요금의 참고용 값입니다. 시가 새 택시 면허 3대를 내면서 제안한 요금 체계로, 2026년 3월 이탈리아 교통규제청 의견서에 실려 있습니다(최종 확정본은 확인하지 못했습니다): 기본 5유로(공휴일 6유로), 시내 km당 1.50유로, 대기 시간당 20유로, 최저 7유로. 밤 22~6시는 3유로, 공휴일은 2유로가 더 붙습니다. 시 밖은 km당 1.70유로입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.autorita-trasporti.it/wp-content/uploads/2026/03/Parere-n.-19_2026_signed.pdf",
+      "effective": "2026-03-19",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Tuscany",
+          "Toscana"
+        ],
+        "cities": [
+          "Montalcino"
         ]
       }
     },
