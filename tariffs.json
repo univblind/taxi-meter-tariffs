@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 147,
+  "version": 148,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -70774,6 +70774,250 @@
         "regions": [],
         "cities": [
           "Cuxhaven"
+        ]
+      }
+    },
+    {
+      "id": "DE-LK-BARNIM",
+      "country": "DE",
+      "region": "바르님 군(에버스발데·베르나우·반들리츠)",
+      "regionEn": "LANDKREIS BARNIM",
+      "population": 190000,
+      "lat": 52.76,
+      "lng": 13.7,
+      "radiusKm": 14,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 6000,
+          "unitM": 38.46,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 47.62,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 11.54,
+      "surcharges": [
+        {
+          "name": "Nachtzeit 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 12.91,
+          "baseFare": 5.5
+        },
+        {
+          "name": "Sonn- und Feiertage (holidays)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "baseFare": 5.5
+        }
+      ],
+      "note": "바르님 군(에버스발데·베르나우·반들리츠) 택시 요금입니다(2022-11-01 기준). 기본 4.50유로, 6km까지 km당 2.60유로, 그 뒤 km당 2.10유로, 대기 시간당 30유로입니다. 22~6시 기본 5.50유로, 6km까지 km당 2.90유로, 그 뒤 km당 2.40유로 / 일요일 하루 종일 기본 5.50유로. 바르님 군이 정한 택시 요금입니다(2022년 11월 1일 시행, 군 관보 원문 확인): 낮에는 기본 4.50유로, 6km까지 km당 2.60유로, 그 뒤 km당 2.10유로. 밤 22~6시에는 기본 5.50유로에 km당 0.30유로가 더 붙고, 일요일·공휴일에는 기본이 5.50유로입니다. 대기는 시간당 30유로입니다. 불러서 오는 거리 요금과 짐 추가금은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://opus4.kobv.de/opus4-slbp/files/17699/20221017-Nr_15.pdf",
+      "effective": "2022-11-01",
+      "verified": "2026-12-23",
+      "confidence": "high",
+      "match": {
+        "regions": [],
+        "cities": [
+          "Eberswalde",
+          "Bernau bei Berlin",
+          "Bernau",
+          "Panketal",
+          "Wandlitz",
+          "Ahrensfelde",
+          "Werneuchen",
+          "Biesenthal",
+          "Joachimsthal",
+          "Schorfheide",
+          "Oderberg"
+        ],
+        "exclude": [
+          "Wald",
+          "Thal",
+          "Obernau",
+          "Heide",
+          "Felde",
+          "Döbritz",
+          "Berg",
+          "Achim"
+        ]
+      }
+    },
+    {
+      "id": "DE-LK-HAVELLAND",
+      "country": "DE",
+      "region": "하펠란트 군(팔켄제·라테노·나우엔)",
+      "regionEn": "LANDKREIS HAVELLAND",
+      "population": 170000,
+      "lat": 52.61,
+      "lng": 12.88,
+      "radiusKm": 14,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 10000,
+          "unitM": 40,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 50,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 10.91,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 13.2,
+      "surcharges": [
+        {
+          "name": "Nacht 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 9.5
+        },
+        {
+          "name": "Sonn- und Feiertage (holidays)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 9.5
+        }
+      ],
+      "note": "하펠란트 군(팔켄제·라테노·나우엔) 택시 요금입니다(2023-03-01 기준). 기본 3.90유로, 10km까지 km당 2.50유로, 그 뒤 km당 2유로, 대기 시간당 33유로입니다. 22~6시 10km까지 km당 2.60유로, 그 뒤 km당 2.30유로 / 일요일 하루 종일 10km까지 km당 2.60유로, 그 뒤 km당 2.30유로. 하펠란트 군이 정한 택시 요금입니다(2023년 3월 1일 시행, 군 관보 원문 확인): 기본 3.90유로, 낮에는 10km까지 km당 2.50유로, 그 뒤 km당 2유로. 밤 22~6시와 일요일·공휴일에는 10km까지 km당 2.60유로, 그 뒤 2.30유로. 대기는 시간당 33유로입니다. 5번째 손님부터 한 사람에 1.90유로, 반려동물은 한 번 1.90유로가 붙습니다. 다른 마을에서 불러 오면 오는 거리에 km당 1.60유로가 따로 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://opus4.kobv.de/opus4-slbp/files/17713/Amtsblatt_41_2022.pdf",
+      "effective": "2023-03-01",
+      "verified": "2026-12-23",
+      "confidence": "high",
+      "match": {
+        "regions": [],
+        "cities": [
+          "Falkensee",
+          "Rathenow",
+          "Nauen",
+          "Premnitz",
+          "Dallgow-Döberitz",
+          "Brieselang",
+          "Wustermark",
+          "Schönwalde-Glien",
+          "Ketzin/Havel",
+          "Ketzin",
+          "Friesack",
+          "Rhinow",
+          "Milower Land"
+        ],
+        "exclude": [
+          "Wust",
+          "Wald",
+          "Schönwalde",
+          "Schönwald",
+          "Riesa",
+          "Nitz",
+          "Nauendorf",
+          "Auen",
+          "Alken"
+        ]
+      }
+    },
+    {
+      "id": "DE-LK-PRIGNITZ",
+      "country": "DE",
+      "region": "프리그니츠 군(비텐베르게·페를레베르크·프리츠발크)",
+      "regionEn": "LANDKREIS PRIGNITZ",
+      "population": 76000,
+      "lat": 53.07,
+      "lng": 11.86,
+      "radiusKm": 14,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.1,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 5000,
+          "unitM": 43.48,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 47.62,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 10,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 15.65,
+      "surcharges": [
+        {
+          "name": "Nachttarif 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 9.11
+        },
+        {
+          "name": "Sonn- und Feiertage (holidays)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 9.11
+        }
+      ],
+      "note": "프리그니츠 군(비텐베르게·페를레베르크·프리츠발크) 택시 요금입니다(2023-10-01 기준). 기본 4.10유로, 5km까지 km당 2.30유로, 그 뒤 km당 2.10유로, 대기 시간당 36유로입니다. 22~6시 5km까지 km당 2.50유로, 그 뒤 km당 2.30유로 / 일요일 하루 종일 5km까지 km당 2.50유로, 그 뒤 km당 2.30유로. 프리그니츠 군이 정한 택시 요금입니다(2023년 10월 1일 시행, 군 관보 원문 확인): 기본 4.10유로, 낮에는 5km까지 km당 2.30유로, 그 뒤 km당 2.10유로. 밤 22~6시와 일요일·공휴일에는 5km까지 km당 2.50유로, 그 뒤 2.30유로. 대기는 시간당 36유로(멈춘 뒤 1분이 지나면 계산)입니다. 트렁크 짐은 1개에 0.50유로, 동물은 0.50유로, 5명 이상 대형 택시는 한 번 6유로가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://m.landkreis-prignitz.de/globalcontent/documents/amtsblatt/2023_amtsblatt/Amtsblatt-2023_53_vom-29.09.2023.pdf",
+      "effective": "2023-10-01",
+      "verified": "2026-12-23",
+      "confidence": "high",
+      "match": {
+        "regions": [],
+        "cities": [
+          "Wittenberge",
+          "Perleberg",
+          "Pritzwalk",
+          "Karstädt",
+          "Bad Wilsnack",
+          "Meyenburg",
+          "Putlitz",
+          "Lenzen (Elbe)",
+          "Lenzen",
+          "Plattenburg",
+          "Groß Pankow (Prignitz)"
+        ],
+        "exclude": [
+          "Wittenbergen",
+          "Platten",
+          "Perl",
+          "Nitz",
+          "Nack",
+          "Enzen",
+          "Burg",
+          "Berge",
+          "Berg",
+          "Elbe",
+          "Wittenberg"
         ]
       }
     },
