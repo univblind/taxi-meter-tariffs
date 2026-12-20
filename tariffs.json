@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 220,
+  "version": 221,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -105758,10 +105758,10 @@
       "timeFare": 0,
       "slowSpeedKmh": 0,
       "surcharges": [],
-      "note": "포트워스 택시 요금(참고용)입니다(2016-09-26 기준). 기본 2.25달러, 마일당 1.80달러입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.fortworthtexas.gov/files/assets/public/tpw/documents/rates.pdf",
+      "note": "포트워스 시가 안내하는 택시 요금입니다(시 요금 안내서). 기본 2.25달러, 그 뒤 1/9마일(약 179m)마다 0.20달러(마일당 1.80달러)이고, 길이 막혀 서 있는 시간에도 같은 단위로 0.20달러씩 오릅니다(시간 단위는 안내서에 없어 계산에 넣지 않음). 승객이 한 명 늘 때마다 2달러가 붙고, 휘발유 값이 갤런당 2달러를 넘으면 0.50달러 단위의 유류 할증이 승차마다 붙습니다(갤런당 2.01~2.50달러면 0.50달러, 2.51~3.00달러면 1달러, 3.01~3.50달러면 1.50달러). 시내 중심가에서 DFW 공항까지는 40달러 정액을 받을 수 있습니다. 추가금은 반영하지 않았습니다.",
+      "source": "https://fortworthtexas.gov/files/assets/public/v/2/tpw/documents/rates.pdf",
       "effective": "2016-09-26",
-      "confidence": "low",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Texas"
@@ -105769,7 +105769,9 @@
         "cities": [
           "Fort Worth"
         ]
-      }
+      },
+      "source2": "https://www.fortworthtexas.gov/files/assets/public/tpw/documents/rates.pdf",
+      "verified": "2026-12-20"
     },
     {
       "id": "US-CAMBRIDGE-MA",
