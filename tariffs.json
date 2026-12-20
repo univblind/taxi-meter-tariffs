@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 187,
+  "version": 188,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -52844,6 +52844,260 @@
           "Hale",
           "Bridge",
           "New Mill"
+        ]
+      }
+    },
+    {
+      "id": "GB-EASTLEIGH",
+      "country": "GB",
+      "region": "이스틀리(챈들러스퍼드·헤지엔드)",
+      "regionEn": "EASTLEIGH  CHANDLER S FORD  HEDGE END",
+      "population": 137000,
+      "lat": 50.967,
+      "lng": -1.353,
+      "radiusKm": 4,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.4,
+      "baseDistanceM": 124,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 146.31,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 34.29,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 15.36,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 23-07",
+          "startHour": 23,
+          "endHour": 7,
+          "percent": 43.16,
+          "baseFare": 3.5
+        },
+        {
+          "name": "Tariff 2 Sunday",
+          "startHour": 7,
+          "endHour": 23,
+          "days": [
+            0
+          ],
+          "percent": 43.16,
+          "baseFare": 3.5
+        }
+      ],
+      "note": "이스틀리(챈들러스퍼드·헤지엔드) 택시 요금입니다(2025-01-01 기준). 기본 3.40파운드(124m 포함), km당 1.37파운드, 대기 시간당 21파운드입니다. 23~7시 기본 3.50파운드, km당 1.96파운드 / 일요일 7~23시 기본 3.50파운드, km당 1.96파운드. 이스틀리 의회가 정한 택시 최고 요금입니다(2025년 1월 1일 요금표, 의회 사이트 확인): 낮(7~23시)에는 처음 13분의 1마일(약 124m)까지 3.40파운드, 그 뒤 11분의 1마일(약 146m)마다 0.20파운드(마일당 2.20파운드, km당 약 1.37파운드), 대기 1분마다 0.35파운드 — 의회 예시로 1마일 5.80파운드, 2마일 8.40파운드. 밤 23~7시와 일요일·공휴일에는 기본 3.50파운드, 9분의 1마일(약 179m)마다 0.35파운드(마일당 3.15파운드). 5명 이상이면 한 사람에 2파운드씩 붙고, 카드 수수료는 받을 수 없습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.eastleigh.gov.uk/media/15093/20250101-eastleigh-hackney-carriage-table-of-fares-v2.pdf",
+      "effective": "2025-01-01",
+      "verified": "2026-12-24",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Eastleigh",
+          "Chandler's Ford",
+          "Chandlers Ford",
+          "Hedge End",
+          "Bishopstoke",
+          "Fair Oak"
+        ],
+        "exclude": [
+          "Stoke",
+          "Leigh",
+          "Ford"
+        ]
+      }
+    },
+    {
+      "id": "GB-EASTHANTS",
+      "country": "GB",
+      "region": "이스트햄프셔(올턴·피터스필드·보던)",
+      "regionEn": "EAST HAMPSHIRE  ALTON  PETERSFIELD  BORDON",
+      "population": 127000,
+      "lat": 51.149,
+      "lng": -0.975,
+      "radiusKm": 5,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 483,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.9,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 40,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 14.48,
+      "surcharges": [
+        {
+          "name": "Rate 2 night 23-06 +50%",
+          "startHour": 23,
+          "endHour": 6,
+          "percent": 50
+        },
+        {
+          "name": "Sunday 06-23 +£1",
+          "startHour": 6,
+          "endHour": 23,
+          "days": [
+            0
+          ],
+          "flat": 1
+        }
+      ],
+      "note": "이스트햄프셔(올턴·피터스필드·보던) 택시 요금입니다(2022-09-01 기준). 기본 4파운드(483m 포함), km당 1.24파운드, 대기 시간당 18파운드입니다. 23~6시 50% 추가 / 일요일 6~23시 1파운드 추가. 이스트햄프셔 의회가 정한 택시 요금입니다(2022년 9월 1일 시행 요금표, 의회 사이트 확인): 낮(6~23시)에는 처음 528야드(약 483m)까지 4파운드, 그 뒤 176야드마다 또는 40초마다 0.20파운드 — 첫 1마일 5.40파운드, 그 뒤 1마일마다 2파운드(km당 약 1.24파운드). 밤 23~6시와 공휴일에는 50%가 더 붙고, 일요일 낮에는 1파운드가 더 붙습니다. 두 번째 승객부터 한 사람에 0.30파운드, 미리 부르면 3파운드, 기름값이 리터당 1.50파운드를 넘으면 유류 할증 0.50파운드가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.easthants.gov.uk/media/7367/download",
+      "effective": "2022-09-01",
+      "verified": "2026-12-24",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Petersfield",
+          "Bordon",
+          "Whitehill",
+          "Liphook",
+          "Horndean",
+          "Four Marks",
+          "Liss"
+        ],
+        "exclude": [
+          "West Walton",
+          "Walton upon Trent",
+          "Walton-on-Thames",
+          "Walton",
+          "Mark",
+          "Hook",
+          "Hill",
+          "Halton",
+          "East Halton",
+          "Dalton",
+          "Baltonsborough",
+          "Chalton"
+        ]
+      }
+    },
+    {
+      "id": "GB-WEALDEN",
+      "country": "GB",
+      "region": "윌든(헤일셤·크로버러·억필드)",
+      "regionEn": "WEALDEN  HAILSHAM  CROWBOROUGH  UCKFIELD",
+      "population": 163000,
+      "lat": 50.862,
+      "lng": 0.258,
+      "radiusKm": 4,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.7,
+      "baseDistanceM": 58,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 57.5,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 15,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 13.8,
+      "surcharges": [
+        {
+          "name": "Rate 2 night 00-06",
+          "startHour": 0,
+          "endHour": 6,
+          "percent": 49.97,
+          "baseFare": 4.6
+        }
+      ],
+      "note": "윌든(헤일셤·크로버러·억필드) 택시 요금입니다(2026-09-07 기준). 기본 3.70파운드(58m 포함), km당 1.74파운드, 대기 시간당 24파운드입니다. 0~6시 기본 4.60파운드, km당 2.61파운드. 윌든 의회가 2026년 9월 7일 이후 시행한다고 공고한 택시 최고 요금입니다(법정 공고 확인 — 확정 요금 카드는 열어 보지 못해 참고용): 낮(6~24시)에는 처음 62.9야드(약 58m)까지 3.70파운드, 그 뒤 62.9야드마다 0.10파운드(km당 약 1.74파운드), 대기 15초마다 0.10파운드. 자정~6시와 공휴일에는 기본 4.60파운드, 62.9야드마다 0.15파운드. 미리 부른 택시는 기사 재량으로 10파운드까지 더 받을 수 있고, 5인승 이상 차는 거리 요금이 더 비쌉니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://publicnoticeportal.uk/notice/traffic-and-roads/6a0f9cf6c849bbea79b3f3a2",
+      "effective": "2026-09-07",
+      "verified": "2026-12-24",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Hailsham",
+          "Crowborough",
+          "Uckfield",
+          "Heathfield",
+          "Polegate",
+          "Pevensey",
+          "Wadhurst"
+        ]
+      }
+    },
+    {
+      "id": "GB-ROTHER",
+      "country": "GB",
+      "region": "로더(벡스힐·라이·배틀)",
+      "regionEn": "ROTHER  BEXHILL-ON-SEA  RYE  BATTLE",
+      "population": 94000,
+      "lat": 50.842,
+      "lng": 0.47,
+      "radiusKm": 4,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.7,
+      "baseDistanceM": 115,
+      "distanceTiers": [
+        {
+          "uptoM": 1609,
+          "unitM": 114.94,
+          "fare": 0.2
+        },
+        {
+          "uptoM": null,
+          "unitM": 139.86,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 27.7,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 14.94,
+      "surcharges": [
+        {
+          "name": "Night 00-06",
+          "startHour": 0,
+          "endHour": 6,
+          "percent": 49.97,
+          "baseFare": 5.3
+        }
+      ],
+      "note": "로더(벡스힐·라이·배틀) 택시 요금입니다(2026-10-05 기준). 기본 3.70파운드(115m 포함), 1.609km까지 km당 1.74파운드, 그 뒤 km당 1.43파운드, 대기 시간당 25.99파운드입니다. 0~6시 기본 5.30파운드, 1.609km까지 km당 2.61파운드, 그 뒤 km당 2.14파운드. 로더 의회가 2026년 10월 5일 이후 시행한다고 공고한 택시 최고 요금입니다(법정 공고 확인 — 확정 요금 카드는 열어 보지 못해 참고용): 낮(6~24시)에는 처음 125.7야드(약 115m)까지 3.70파운드, 1마일까지는 125.7야드마다, 그 뒤로는 153야드(약 140m)마다 0.20파운드, 대기 약 28초마다 0.20파운드. 자정~6시와 공휴일에는 기본 5.30파운드에 0.30파운드씩 오릅니다. 두 번째 승객부터 한 사람에 0.40파운드, 개 0.30파운드가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://publicnoticeportal.uk/notice/planning/6a50376343a418d8d802cd8c",
+      "effective": "2026-10-05",
+      "verified": "2026-12-24",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Bexhill-on-Sea",
+          "Bexhill",
+          "Rye",
+          "Battle"
+        ],
+        "exclude": [
+          "Hill",
+          "Battlesden"
         ]
       }
     },
