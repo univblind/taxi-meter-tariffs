@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 228,
+  "version": 229,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -55557,6 +55557,72 @@
           "Wick",
           "Stockton",
           "Stock"
+        ]
+      }
+    },
+    {
+      "id": "GB-ARUN",
+      "country": "GB",
+      "region": "아런(보그너레지스·리틀햄프턴)",
+      "regionEn": "ARUN  BOGNOR REGIS  LITTLEHAMPTON",
+      "population": 165000,
+      "lat": 50.805,
+      "lng": -0.615,
+      "radiusKm": 9,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 805,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 53.65,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 18,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 10.73,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 00:00-06:00 (+50%)",
+          "startHour": 0,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 7.5
+        }
+      ],
+      "note": "아런(보그너레지스·리틀햄프턴) 택시 요금입니다(2026-04-01 기준). 기본 5파운드(805m 포함), km당 1.86파운드, 대기 시간당 20파운드입니다. 0~6시 기본 7.50파운드, km당 2.80파운드. 아런 의회의 택시 최고 요금표입니다(2026년 4월 1일~2027년 3월 31일 요금 카드). 처음 879.99야드(약 805m)까지 5파운드, 그 뒤 58.66야드(약 54m)마다 0.10파운드(첫 1마일 6.50파운드, 그 뒤 마일당 3파운드), 대기 18초마다 0.10파운드(시간당 20파운드). 0~6시에는 요금이 50% 더 붙고, 공휴일과 성탄 전야·섣달그믐 18시 이후에도 50%, 성탄절·박싱데이·새해 첫날은 2배입니다(공휴일 할증은 반영하지 않음). 5명 이상이 타는 대형차는 기본 5.75파운드에 58.66야드마다 0.15파운드입니다. 승객이 한 명 늘 때마다, 개와 차 밖에 싣는 짐마다 0.20파운드가 붙고, 미리 부르면 예약비가 4파운드까지 붙을 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.arun.gov.uk/taxi-fare-card",
+      "effective": "2026-04-01",
+      "verified": "2026-12-25",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Bognor Regis",
+          "Littlehampton",
+          "Arundel",
+          "Rustington",
+          "East Preston",
+          "Angmering",
+          "Felpham",
+          "Middleton-on-Sea",
+          "Pagham",
+          "Yapton",
+          "Aldwick",
+          "Ferring"
+        ],
+        "exclude": [
+          "Wick",
+          "Spaldwick",
+          "Middleton",
+          "Hampton",
+          "Eton",
+          "Eston"
         ]
       }
     },
