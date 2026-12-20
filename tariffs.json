@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 245,
+  "version": 246,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -109762,6 +109762,127 @@
         ],
         "exclude": [
           "Falls City"
+        ]
+      }
+    },
+    {
+      "id": "US-TRENTON",
+      "country": "US",
+      "region": "트렌턴",
+      "regionEn": "TRENTON",
+      "population": 90000,
+      "lat": 40.2171,
+      "lng": -74.7429,
+      "radiusKm": 5,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.94,
+          "fare": 0.15
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "트렌턴 택시 요금입니다(2010-06-17 기준). 기본 4달러, km당 0.93달러입니다. 트렌턴 시(뉴저지) 조례(2010년 6월 개정)가 정한 택시 요금입니다. 기본 4달러에 0.1마일(약 161m)마다 0.15달러(마일당 1.50달러)씩 오르고, 시 안에서는 최대 9.50달러로 묶여 있습니다 — 앱의 계산이 9.50달러를 넘어도 시 안에서는 9.50달러까지만 내면 됩니다. 추가 승객 1명에 1.50달러, 승객이 내려서 기다리게 한 시간은 1분에 0.50달러가 붙습니다(반영하지 않음). 시 밖으로 가는 요금은 타기 전에 합의하는 정액입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://ecode360.com/9133373",
+      "effective": "2010-06-17",
+      "verified": "2026-12-26",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "New Jersey",
+          "NJ"
+        ],
+        "cities": [
+          "Trenton"
+        ]
+      }
+    },
+    {
+      "id": "US-IRVINGTON-NJ",
+      "country": "US",
+      "region": "어빙턴(뉴저지)",
+      "regionEn": "IRVINGTON  NEW JERSEY",
+      "population": 61000,
+      "lat": 40.7323,
+      "lng": -74.2349,
+      "radiusKm": 3,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.15,
+      "baseDistanceM": 201,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 201.18,
+          "fare": 0.75
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 0.75,
+      "slowSpeedKmh": 12.07,
+      "minFare": 5.5,
+      "surcharges": [],
+      "note": "어빙턴(뉴저지) 택시 요금입니다(2025-10-14 기준). 기본 3.15달러(201m 포함), km당 3.73달러, 대기 시간당 45달러, 최저 5.50달러입니다. 어빙턴 타운십(뉴저지) 조례(제582-23조, 2025년 10월 14일 개정)가 정한 택시 최고 요금입니다. 처음 8분의 1마일(약 201m)까지 3.15달러, 그 뒤 8분의 1마일마다 0.75달러(마일당 6달러), 대기 1분마다 0.75달러, 최저 요금 5.50달러. 어빙턴 밖 뉴저지 안으로 가면 미터 요금에 3달러가 더 붙고, 뉴저지 밖으로 가면 미터 요금의 1.5배입니다(반영하지 않음). 65세 이상은 10% 할인됩니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://ecode360.com/30539673",
+      "effective": "2025-10-14",
+      "verified": "2026-12-26",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "New Jersey",
+          "NJ"
+        ],
+        "cities": [
+          "Irvington"
+        ]
+      }
+    },
+    {
+      "id": "US-CLIFTON-NJ",
+      "country": "US",
+      "region": "클리프턴(뉴저지)",
+      "regionEn": "CLIFTON  NEW JERSEY",
+      "population": 90000,
+      "lat": 40.8584,
+      "lng": -74.1638,
+      "radiusKm": 4,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.75,
+      "baseDistanceM": 1609,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 321.75,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 75,
+      "timeFare": 0.25,
+      "slowSpeedKmh": 15.44,
+      "surcharges": [],
+      "note": "클리프턴(뉴저지) 택시 요금입니다(2026-12-20 기준). 기본 3.75달러(1609m 포함), km당 0.78달러, 대기 시간당 12달러입니다. 클리프턴 시(뉴저지) 조례(제413-29조)가 정한 택시 최고 요금입니다. 처음 1마일(약 1.6km)까지 3.75달러, 그 뒤 5분의 1마일마다 0.25달러(마일당 1.25달러), 대기 1분마다 0.20달러. 세 번째 승객부터 1명에 0.25달러가 붙습니다. 시 법전에 실린 현행 조문이지만 정해진 날짜가 표시돼 있지 않고 오래된 요금으로 보여 참고용입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://ecode360.com/8519925",
+      "effective": "2026-12-20",
+      "verified": "2026-12-26",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "New Jersey",
+          "NJ"
+        ],
+        "cities": [
+          "Clifton"
         ]
       }
     },
