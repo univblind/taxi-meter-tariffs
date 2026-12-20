@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 266,
+  "version": 267,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -57690,6 +57690,71 @@
           "Bedlington",
           "Althorne",
           "Chilthorne Domer"
+        ]
+      }
+    },
+    {
+      "id": "GB-WEYMOUTH",
+      "country": "GB",
+      "region": "웨이머스·포틀랜드",
+      "regionEn": "WEYMOUTH AND PORTLAND",
+      "population": 66000,
+      "lat": 50.6144,
+      "lng": -2.4577,
+      "radiusKm": 7,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.1,
+      "baseDistanceM": 207,
+      "distanceTiers": [
+        {
+          "uptoM": 1609,
+          "unitM": 50.08,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 64.39,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 20,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 9.01,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 23:00-07:00",
+          "startHour": 23,
+          "endHour": 7,
+          "percent": 9.38,
+          "baseFare": 3.7
+        }
+      ],
+      "note": "웨이머스·포틀랜드 택시 요금입니다(2025-01-01 기준). 기본 3.10파운드(207m 포함), 1.609km까지 km당 2.00파운드, 그 뒤 km당 1.55파운드, 대기 시간당 18파운드입니다. 23~7시 기본 3.70파운드, 1.609km까지 km당 2.13파운드, 그 뒤 km당 1.74파운드. 도싯 의회의 웨이머스·포틀랜드 구역 택시 요금표입니다(2025년 요금 카드). 07~23시: 처음 226.4야드(약 207m)까지 3.10파운드, 1마일까지는 54.77야드(약 50m)마다, 그 뒤로는 70.4야드(약 64m)마다 0.10파운드(첫 1마일 5.90파운드, 그 뒤 마일당 2.50파운드), 대기 20초마다 0.10파운드. 23~07시는 시작 3.70파운드, 첫 1마일 6.70파운드, 그 뒤 마일당 2.80파운드입니다. 짐·자전거·동물 하나에 0.20파운드가 붙고, 5~8명이 타면 1.5배, 공휴일은 50%, 성탄절·새해 첫날은 100%가 더 붙습니다(반영하지 않음). 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.dorsetcouncil.gov.uk/documents/d/guest/weymouth-2025-tariff",
+      "effective": "2025-01-01",
+      "verified": "2026-12-26",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England",
+          "Dorset"
+        ],
+        "cities": [
+          "Weymouth",
+          "Portland",
+          "Fortuneswell",
+          "Wyke Regis",
+          "Isle of Portland"
+        ],
+        "exclude": [
+          "Bristol",
+          "South Gloucestershire",
+          "Steeple Aston",
+          "Easton on the Hill",
+          "Aston",
+          "Easton-in-Gordano"
         ]
       }
     },
