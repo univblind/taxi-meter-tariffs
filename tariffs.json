@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 286,
+  "version": 287,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -58462,7 +58462,71 @@
         "exclude": [
           "Hatfield",
           "Hatfield Heath",
-          "Hatfield Broad Oak"
+          "Hatfield Broad Oak",
+          "Otley"
+        ]
+      }
+    },
+    {
+      "id": "GB-BOSTON",
+      "country": "GB",
+      "region": "보스턴(링컨셔)",
+      "regionEn": "BOSTON",
+      "population": 70000,
+      "lat": 52.976,
+      "lng": -0.026,
+      "radiusKm": 10,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.4,
+      "baseDistanceM": 366,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 173.71,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 10.42,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 21:00-07:30",
+          "startHour": 21,
+          "endHour": 7.5,
+          "percent": 49.97,
+          "baseFare": 5.1
+        },
+        {
+          "name": "Tariff 2 Sunday",
+          "startHour": 7.5,
+          "endHour": 21,
+          "days": [
+            0
+          ],
+          "percent": 49.97,
+          "baseFare": 5.1
+        }
+      ],
+      "note": "보스턴(링컨셔) 택시 요금입니다(2026-11-05 기준). 기본 3.40파운드(366m 포함), km당 1.73파운드, 대기 시간당 18파운드입니다. 21~7.5시 기본 5.10파운드, km당 2.59파운드 / 일요일 7.5~21시 기본 5.10파운드, km당 2.59파운드. 보스턴(링컨셔) 의회의 택시 최고 요금표입니다(2026년 11월 5일 시행, 의회 표 확인). 07:30~21:00: 처음 400야드(약 366m)까지 3.40파운드, 그 뒤 190야드(약 174m)마다 0.30파운드, 대기 1분마다 0.30파운드. 21:00~07:30과 일요일·공휴일은 처음 5.10파운드에 190야드마다 0.45파운드, 대기 1분마다 0.45파운드입니다(공휴일은 반영하지 않음). 5명 이상이 타면 한 단계 높은 요금이고, 미리 예약하면 최대 10파운드의 예약 요금이 붙을 수 있습니다(미리 알려야 함). 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.boston.gov.uk/media/21446/Hackney-Carriage-Tariff-Sheet/pdf/Hackney_Carriage_tariff.pdf",
+      "effective": "2026-11-05",
+      "verified": "2026-12-26",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Boston",
+          "Wyberton",
+          "Fishtoft"
+        ],
+        "exclude": [
+          "Boston Spa",
+          "Toft"
         ]
       }
     },
