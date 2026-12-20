@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 204,
+  "version": 205,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -54730,6 +54730,78 @@
         "cities": [
           "Peterborough",
           "City of Peterborough"
+        ]
+      }
+    },
+    {
+      "id": "GB-MILTONKEYNES",
+      "country": "GB",
+      "region": "밀턴킨스",
+      "regionEn": "MILTON KEYNES",
+      "population": 264000,
+      "lat": 52.041,
+      "lng": -0.759,
+      "radiusKm": 7,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.78,
+      "baseDistanceM": 201,
+      "distanceTiers": [
+        {
+          "uptoM": 3218,
+          "unitM": 39.87,
+          "fare": 0.05
+        },
+        {
+          "uptoM": null,
+          "unitM": 31.95,
+          "fare": 0.05
+        }
+      ],
+      "timeUnitSec": 7.94,
+      "timeFare": 0.05,
+      "slowSpeedKmh": 18.08,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 22-06",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 12.71,
+          "baseFare": 4.62
+        },
+        {
+          "name": "Tariff 2 Sunday",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 12.71,
+          "baseFare": 4.62
+        }
+      ],
+      "note": "밀턴킨스 택시 요금(참고용)입니다(2025-04-01 기준). 기본 3.78파운드(201m 포함), 3.218km까지 km당 1.25파운드, 그 뒤 km당 1.57파운드, 대기 시간당 22.68파운드입니다. 22~6시 기본 4.62파운드, 3.218km까지 km당 1.44파운드, 그 뒤 km당 1.74파운드 / 일요일 6~22시 기본 4.62파운드, 3.218km까지 km당 1.44파운드, 그 뒤 km당 1.74파운드. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 공식 요금표를 그대로 옮긴 값이 아니라 참고용 어림값입니다. 시의회의 2022년 요금표(낮 처음 201m까지 3.60파운드, 2마일까지 201m마다 0.24파운드, 그 뒤 161m마다 0.24파운드)에 2025년 4월 1일의 5% 인상을 곱했습니다: 낮(월~토 6~22시) 기본 약 3.78파운드, 2마일까지 km당 약 1.25파운드, 그 뒤 km당 약 1.57파운드. 밤 22~6시와 일요일·공휴일에는 기본 약 4.62파운드, km당 약 1.43~1.74파운드. 세 번째 승객부터 한 사람에 0.46파운드가 붙고, 5명 이상이 타면 별도 요금(기본 6파운드)이 적용됩니다. 실제 미터 요금과 조금 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.milton-keynes.gov.uk/sites/default/files/2022-06/Taxi%20licensing%20Fare%20Variation.docx",
+      "effective": "2025-04-01",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Milton Keynes",
+          "Bletchley",
+          "Newport Pagnell",
+          "Wolverton",
+          "Stony Stratford",
+          "City of Milton Keynes"
+        ],
+        "exclude": [
+          "Stratford",
+          "Newport",
+          "Ilton",
+          "Ford"
         ]
       }
     },
