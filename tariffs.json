@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 285,
+  "version": 286,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -58397,6 +58397,72 @@
         "exclude": [
           "Send",
           "Fleet"
+        ]
+      }
+    },
+    {
+      "id": "GB-BRAINTREE",
+      "country": "GB",
+      "region": "브레인트리",
+      "regionEn": "BRAINTREE",
+      "population": 157000,
+      "lat": 51.878,
+      "lng": 0.553,
+      "radiusKm": 14,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 483,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.9,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 27.27,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 21.24,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 23:00-06:00 (+50%)",
+          "startHour": 23,
+          "endHour": 6,
+          "percent": 50
+        },
+        {
+          "name": "Tariff 2 Sunday (+50%)",
+          "startHour": 6,
+          "endHour": 23,
+          "days": [
+            0
+          ],
+          "percent": 50
+        }
+      ],
+      "note": "브레인트리 택시 요금입니다(2025-07-01 기준). 기본 4파운드(483m 포함), km당 1.24파운드, 대기 시간당 26.40파운드입니다. 23~6시 50% 추가 / 일요일 6~23시 50% 추가. 브레인트리 지구 의회(브레인트리·위덤·홀스테드)의 택시 최고 요금입니다(2025년 7월 인상, 의회 페이지 확인). 처음 482.8m(0.3마일)까지 4파운드, 그 뒤 160.93m(0.1마일)마다 0.20파운드(마일당 2파운드), 대기 1분마다 0.44파운드. 23~06시와 일요일·공휴일은 50%가 더 붙습니다(공휴일은 반영하지 않음). 5명 이상이 타면 50%가 더 붙고, 성탄절·새해 밤은 2배입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.braintree.gov.uk/licensing/taxi-private-hire-licensing-information/5",
+      "effective": "2025-07-01",
+      "verified": "2026-12-26",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Braintree",
+          "Great Notley",
+          "Coggeshall",
+          "Earls Colne",
+          "Sible Hedingham",
+          "Hatfield Peverel",
+          "Bocking"
+        ],
+        "exclude": [
+          "Hatfield",
+          "Hatfield Heath",
+          "Hatfield Broad Oak"
         ]
       }
     },
