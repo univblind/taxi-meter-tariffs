@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 210,
+  "version": 211,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -55357,6 +55357,122 @@
           "Horley",
           "Chorley",
           "Iver"
+        ]
+      }
+    },
+    {
+      "id": "GB-HINCKLEY",
+      "country": "GB",
+      "region": "힝클리앤보즈워스(힝클리)",
+      "regionEn": "HINCKLEY AND BOSWORTH  HINCKLEY",
+      "population": 114000,
+      "lat": 52.541,
+      "lng": -1.373,
+      "radiusKm": 4,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.4,
+      "baseDistanceM": 805,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.94,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 75,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 7.73,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 22:30-06",
+          "startHour": 22.5,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 5.1
+        }
+      ],
+      "note": "힝클리앤보즈워스(힝클리) 택시 요금입니다(2024-10-11 기준). 기본 3.40파운드(805m 포함), km당 1.86파운드, 대기 시간당 14.40파운드입니다. 22.5~6시 기본 5.10파운드, km당 2.80파운드. 힝클리앤보즈워스 의회의 택시 요금표입니다(2024년 7월 위원회가 승인 권고한 인상안, 2024년 10월 11일 시행으로 보임 — 의회 요금 페이지를 열지 못해 참고용): 낮(6시~22시 30분)에는 처음 880야드(약 805m)까지 3.40파운드, 그 뒤 176야드(약 161m)마다 0.30파운드(km당 약 1.86파운드) — 1마일 4.90파운드, 2마일 7.90파운드. 밤 22시 30분~6시에는 1.5배(기본 5.10파운드, 176야드마다 0.45파운드), 성탄절·새해에는 2배입니다. 대기 요금(1분에 0.24파운드)과 시간대는 이전 요금표 기준이라 달라졌을 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://moderngov.hinckley-bosworth.gov.uk/documents/g2439/Printed%20minutes%20Thursday%2018-Jul-2024%2018.30%20Licensing%20Committee.pdf?T=1",
+      "effective": "2024-10-11",
+      "verified": "2026-12-25",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Hinckley",
+          "Earl Shilton",
+          "Barwell",
+          "Market Bosworth",
+          "Hinckley and Bosworth"
+        ],
+        "exclude": [
+          "Worth",
+          "Mark",
+          "Ilton",
+          "Hilton"
+        ]
+      }
+    },
+    {
+      "id": "GB-STOCKTON",
+      "country": "GB",
+      "region": "스톡턴온티스",
+      "regionEn": "STOCKTON-ON-TEES",
+      "population": 197000,
+      "lat": 54.57,
+      "lng": -1.318,
+      "radiusKm": 4,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 805,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 109.77,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 20,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 19.76,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 22-06",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50.05,
+          "baseFare": 3.8
+        }
+      ],
+      "note": "스톡턴온티스 택시 요금입니다(2023 기준). 기본 3.50파운드(805m 포함), km당 0.91파운드, 대기 시간당 18파운드입니다. 22~6시 기본 3.80파운드, km당 1.37파운드. 스톡턴온티스 의회의 택시 요금표입니다(2023년 8월 위원회에 올라온 인상안 — 의회의 현행 요금 페이지를 열지 못해 참고용이지만 검색 요약의 값과 같음): 처음 0.5마일(약 805m)까지 3.50파운드, 그 뒤 120야드(약 110m)마다 0.10파운드(km당 약 0.91파운드), 대기 30초마다 0.15파운드. 밤 22~6시와 공휴일에는 기본 3.80파운드, 120야드마다 0.15파운드. 5명 이상이 타면 기본 4.50파운드(밤 4.80파운드)이고, 트렁크에 짐을 실으면 0.30파운드가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://moderngov.stockton.gov.uk/documents/g1256/Public%20reports%20pack%2008th-Aug-2023%2010.00%20General%20Licensing%20Committee.pdf?T=10",
+      "effective": "2023",
+      "verified": "2026-12-25",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Stockton-on-Tees",
+          "Stockton on Tees",
+          "Thornaby",
+          "Thornaby-on-Tees",
+          "Billingham",
+          "Ingleby Barwick"
+        ],
+        "exclude": [
+          "Stockton on the Forest",
+          "Stockton Heath",
+          "Wick",
+          "Stockton",
+          "Stock"
         ]
       }
     },
