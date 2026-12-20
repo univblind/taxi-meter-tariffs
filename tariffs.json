@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 175,
+  "version": 176,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -46836,7 +46836,7 @@
       "currency": "GBP",
       "symbol": "£",
       "decimals": 2,
-      "baseFare": 3.9,
+      "baseFare": 4.1,
       "baseDistanceM": 482.8,
       "distanceTiers": [
         {
@@ -46845,21 +46845,22 @@
           "fare": 0.3
         }
       ],
-      "timeUnitSec": 3600,
-      "timeFare": 0,
-      "slowSpeedKmh": 0,
+      "timeUnitSec": 60,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 12.1,
       "surcharges": [
         {
-          "name": "Tariff 2 night 23:00-06:00 +50%",
+          "name": "Tariff 2 night 23-06",
           "startHour": 23,
           "endHour": 6,
-          "percent": 50
+          "percent": 50,
+          "baseFare": 6.15
         }
       ],
-      "note": "스티버니지 택시 요금입니다. 기본 3.90파운드(482.8m 포함), km당 1.49파운드입니다. 23~6시 50% 추가. 밤과 공휴일에는 1.5배, 성탄절·새해에는 두 배입니다. 기본요금을 4.10파운드로 올리는 안이 2026년에 협의 중이라 이미 올랐을 수 있습니다. 대기 요금은 확인하지 못해 넣지 않았습니다. 짐과 둘째 승객부터 0.20파운드씩(최대 2파운드) 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.stevenage.gov.uk/documents/taxis/taxi-fares-and-tariff-review-2026.pdf",
+      "note": "스티버니지 의회가 정한 택시 최고 요금입니다(의회 사이트의 현행 요금 안내, 2026년 12월 확인): 낮(6~23시)에는 처음 528야드(약 483m)까지 4.10파운드, 그 뒤 220야드마다 0.30파운드(마일당 2.40파운드, km당 약 1.49파운드), 대기 1분마다 0.30파운드. 밤 23~6시와 공휴일에는 기본 6.15파운드, 220야드마다 0.45파운드. 성탄절 등에는 기본 8.20파운드입니다. 짐과 둘째 승객부터 0.20파운드씩 붙고(추가금은 모두 합쳐 2.20파운드까지), 경유 값이 리터당 179.7펜스를 넘으면 유류 할증 0.40파운드가 붙습니다.",
+      "source": "https://www.stevenage.gov.uk/transport-roads-and-footpaths/passenger-transport/passenger-fare-guide",
       "verified": "2026-12-20",
-      "confidence": "medium",
+      "confidence": "high",
       "match": {
         "regions": [
           "England"
@@ -51046,6 +51047,148 @@
         ],
         "exclude": [
           "Worth"
+        ]
+      }
+    },
+    {
+      "id": "GB-HARLOW",
+      "country": "GB",
+      "region": "할로",
+      "regionEn": "HARLOW",
+      "population": 93000,
+      "lat": 51.772,
+      "lng": 0.102,
+      "radiusKm": 4,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 1609,
+          "unitM": 123.76,
+          "fare": 0.2
+        },
+        {
+          "uptoM": 3219,
+          "unitM": 178.89,
+          "fare": 0.2
+        },
+        {
+          "uptoM": null,
+          "unitM": 196.27,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 43.9,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 10.15,
+      "surcharges": [
+        {
+          "name": "Rate 2 night 20-06",
+          "startHour": 20,
+          "endHour": 6,
+          "percent": 14.83,
+          "baseFare": 4
+        },
+        {
+          "name": "Rate 2 Sunday",
+          "startHour": 6,
+          "endHour": 20,
+          "days": [
+            0
+          ],
+          "percent": 14.83,
+          "baseFare": 4
+        }
+      ],
+      "note": "할로 택시 요금입니다(2024-08-02 기준). 기본 3.60파운드, 1.609km까지 km당 1.62파운드, 3.219km까지 km당 1.12파운드, 그 뒤 km당 1.02파운드, 대기 시간당 16.40파운드입니다. 20~6시 기본 4파운드, 1.609km까지 km당 1.74파운드, 그 뒤 km당 1.24파운드 / 일요일 6~20시 기본 4파운드, 1.609km까지 km당 1.74파운드, 그 뒤 km당 1.24파운드. 할로 의회가 정한 택시 요금입니다(2024년 8월 2일 시행 요금표, 의회 사이트 확인). 의회가 마일 단위 요금만 공개해 중간 값은 어림입니다: 낮(월~토 6~20시, 할로 안)에는 최저 3.60파운드, 1마일 6.20파운드, 2마일 8파운드, 5마일 12.80파운드. 저녁 20시~아침 6시와 일요일·공휴일에는 최저 4파운드, 1마일 6.80파운드, 5마일 14.80파운드. 할로 밖으로 나가면 더 비싼 요금(1마일 6.80파운드, 5마일 19.40파운드)이 적용됩니다. 어른 두 번째부터 한 사람에 0.20파운드가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.harlow.gov.uk/sites/default/files/documents/Hackney%20carriage%20tariffs_0.pdf",
+      "effective": "2024-08-02",
+      "verified": "2026-12-23",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Harlow"
+        ]
+      }
+    },
+    {
+      "id": "GB-HART",
+      "country": "GB",
+      "region": "하트(플리트·예이틀리)",
+      "regionEn": "HART  FLEET  YATELEY",
+      "population": 100000,
+      "lat": 51.283,
+      "lng": -0.842,
+      "radiusKm": 5,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.4,
+      "baseDistanceM": 644,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.94,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 45,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 12.88,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 23-07",
+          "startHour": 23,
+          "endHour": 7,
+          "percent": 50,
+          "baseFare": 4.2
+        },
+        {
+          "name": "Tariff 2 Sunday",
+          "startHour": 7,
+          "endHour": 23,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 4.2
+        }
+      ],
+      "note": "하트(플리트·예이틀리) 택시 요금입니다(2022-08-02 기준). 기본 3.40파운드(644m 포함), km당 1.86파운드, 대기 시간당 24파운드입니다. 23~7시 기본 4.20파운드, km당 2.80파운드 / 일요일 7~23시 기본 4.20파운드, km당 2.80파운드. 하트 의회가 정한 택시 요금입니다(2022년 승인, 의회 사이트 요금표 확인): 낮(7~23시)에는 처음 0.4마일(약 644m)까지 3.40파운드, 그 뒤 0.1마일(약 161m)마다 0.30파운드(km당 약 1.86파운드), 대기 45초마다 0.30파운드. 밤 23~7시와 일요일·공휴일에는 기본 4.20파운드, 0.1마일마다 0.45파운드. 전화 등으로 미리 부르면 1.25파운드, 다섯 번째 승객부터 한 사람에 1.25파운드가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.hart.gov.uk/sites/default/files/2023-05/Hackney%20Carriage%20Approved%20Fares.pdf",
+      "effective": "2022-08-02",
+      "verified": "2026-12-23",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Yateley",
+          "Hartley Wintney",
+          "Odiham",
+          "Church Crookham"
+        ],
+        "exclude": [
+          "Yate",
+          "Wainfleet All Saints",
+          "Swinefleet",
+          "Southfleet",
+          "Shalfleet",
+          "Saltfleet",
+          "Kirkby Fleetham",
+          "Hartley",
+          "Fleetwood",
+          "Crook",
+          "Church",
+          "Broomfleet",
+          "West Byfleet"
         ]
       }
     },
