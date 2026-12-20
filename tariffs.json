@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 320,
+  "version": 321,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -109209,9 +109209,9 @@
       "timeFare": 0.7,
       "slowSpeedKmh": 19.31,
       "surcharges": [],
-      "note": "인디애나폴리스 택시 요금(참고용)입니다. 기본 3달러, 마일당 2달러, 대기 시간당 24달러입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://wheelchairtravel.org/indianapolis/taxis",
-      "confidence": "low",
+      "note": "인디애나폴리스 시 조례(996-89조)가 정한 택시 최고 요금입니다(시 조례 원문 확인). 5분의 1마일마다 0.40달러(마일당 2달러), 대기 1분마다 0.40달러(시간당 24달러)를 넘지 못합니다. 이 한도는 1996년부터 그대로입니다. 탈 때 받는 기본요금은 조례에 상한이 없고 회사가 시에 신고한 금액을 받는데, 여기서는 3달러로 넣었습니다. 승객이 늘면 1명에 0.65달러까지 붙습니다(반영하지 않음).",
+      "source": "https://library.municode.com/in/indianapolis_-_marion_county/codes/code_of_ordinances?nodeId=TITIVBUCORELI_CH996PUVEHI_ARTVIIFA_S996-89PEMATAFA",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Indiana"
@@ -109219,7 +109219,10 @@
         "cities": [
           "Indianapolis"
         ]
-      }
+      },
+      "source2": "https://wheelchairtravel.org/indianapolis/taxis",
+      "effective": "2019",
+      "verified": "2026-12-21"
     },
     {
       "id": "US-MEMPHIS",
@@ -110066,21 +110069,21 @@
       "symbol": "$",
       "decimals": 2,
       "baseFare": 3,
-      "baseDistanceM": 178.8,
+      "baseDistanceM": 178.82,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 357.71,
-          "fare": 0.45
+          "unitM": 357.63,
+          "fare": 0.5
         }
       ],
       "timeUnitSec": 60,
-      "timeFare": 0.45,
+      "timeFare": 0.5,
       "slowSpeedKmh": 21.46,
       "surcharges": [],
-      "note": "콜럼버스(오하이오) 택시 요금(참고용)입니다. 기본 3달러(178.8m 포함), km당 1.26달러, 대기 시간당 27달러입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 콜럼버스 택시 회사가 공개한 미터 요금입니다(날짜 없음): 기본 3달러(첫 1/9마일 포함), 2/9마일마다 0.45달러, 대기 1분당 0.45달러. 2025년에 거리 요금이 조금 올랐을 수 있습니다. 공항에서 타면 3달러가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://columbustaxiservice.com/pricing",
-      "confidence": "low",
+      "note": "컬럼버스(오하이오) 시 조례(591.04조)가 정한 택시 최고 요금입니다(2025년 9월 8일 개정된 현행 조문, 시 조례 원문 확인). 처음 9분의 1마일(약 179m)까지 3달러, 그 뒤 9분의 2마일마다 0.50달러(마일당 2.25달러), 대기 1분마다 0.50달러(시간당 30달러). 카운티 밖으로 가는 길은 미터가 아니라 합의 요금이고 편도 1마일에 2.25달러를 넘지 못합니다. 공항에서 타면 붙는 추가금과 짐 요금은 반영하지 않았습니다.",
+      "source": "https://library.municode.com/oh/columbus/codes/code_of_ordinances?nodeId=TIT5BURELICO_CH591TA_591.04FARASC",
+      "confidence": "high",
       "match": {
         "regions": [
           "Ohio"
@@ -110108,7 +110111,10 @@
           "Arlington",
           "Columbus Grove"
         ]
-      }
+      },
+      "source2": "https://columbustaxiservice.com/pricing",
+      "effective": "2025-09-08",
+      "verified": "2026-12-21"
     },
     {
       "id": "US-RICHMOND-VA",
