@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 181,
+  "version": 182,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -52131,6 +52131,204 @@
           "Over",
           "Alton",
           "Acton"
+        ]
+      }
+    },
+    {
+      "id": "GB-COTSWOLD",
+      "country": "GB",
+      "region": "코츠월드(사이런세스터)",
+      "regionEn": "COTSWOLD  CIRENCESTER",
+      "population": 91000,
+      "lat": 51.719,
+      "lng": -1.968,
+      "radiusKm": 6,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 1289,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 64.02,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 20,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 11.52,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 21-07",
+          "startHour": 21,
+          "endHour": 7,
+          "percent": 75.03,
+          "baseFare": 4.5
+        },
+        {
+          "name": "Tariff 2 Sunday",
+          "startHour": 7,
+          "endHour": 21,
+          "days": [
+            0
+          ],
+          "percent": 75.03,
+          "baseFare": 4.5
+        }
+      ],
+      "note": "코츠월드(사이런세스터) 택시 요금입니다(2022-09-06 기준). 기본 4파운드(1289m 포함), km당 1.56파운드, 대기 시간당 18파운드입니다. 21~7시 기본 4.50파운드, km당 2.73파운드 / 일요일 7~21시 기본 4.50파운드, km당 2.73파운드. 코츠월드 의회가 정한 택시 요금입니다(2022년 9월 6일 요금표, 의회 사이트 확인): 낮(월~토 7~21시)에는 처음 1,410야드(약 1.29km)까지 4파운드, 그 뒤 70야드(약 64m)마다 0.10파운드(km당 약 1.56파운드), 대기 1분마다 0.30파운드. 밤 21~7시와 일요일·공휴일에는 기본 4.50파운드, 60야드마다 0.15파운드(km당 약 2.73파운드). 세 번째 승객부터 한 사람에 0.15파운드, 자전거·유모차 0.30파운드가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.cotswold.gov.uk/media/a44drsg0/table-of-fares-2022.pdf",
+      "effective": "2022-09-06",
+      "verified": "2026-12-24",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Cirencester",
+          "Tetbury",
+          "Moreton-in-Marsh",
+          "Bourton-on-the-Water",
+          "Stow-on-the-Wold",
+          "Fairford",
+          "Chipping Campden"
+        ],
+        "exclude": [
+          "Moreton",
+          "Ford",
+          "Eton",
+          "Chipping",
+          "Bourton"
+        ]
+      }
+    },
+    {
+      "id": "GB-MALVERNHILLS",
+      "country": "GB",
+      "region": "몰번힐스(그레이트몰번)",
+      "regionEn": "MALVERN HILLS  GREAT MALVERN",
+      "population": 81000,
+      "lat": 52.112,
+      "lng": -2.325,
+      "radiusKm": 6,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 1610,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 134.19,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 50,
+      "timeFare": 0.25,
+      "slowSpeedKmh": 9.66,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 00-07",
+          "startHour": 0,
+          "endHour": 7,
+          "percent": 50.03,
+          "baseFare": 7.5
+        },
+        {
+          "name": "Tariff 2 Sunday",
+          "startHour": 7,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 50.03,
+          "baseFare": 7.5
+        }
+      ],
+      "note": "몰번힐스(그레이트몰번) 택시 요금입니다(2026-08-22 기준). 기본 5파운드(1610m 포함), km당 1.86파운드, 대기 시간당 18파운드입니다. 0~7시 기본 7.50파운드, km당 2.80파운드 / 일요일 7~24시 기본 7.50파운드, km당 2.80파운드. 몰번힐스 의회가 2026년 8월 7일 공고한 택시 요금표입니다(이의가 없으면 8월 22일부터 시행 — 확정본은 찾지 못해 참고용): 처음 1마일(1,610m)까지 5파운드, 그 뒤 약 134m마다 0.25파운드(마일당 3파운드, km당 약 1.86파운드), 대기 1분마다 0.30파운드. 자정~7시와 일요일·공휴일에는 처음 1마일 7.50파운드, 마일당 4.50파운드입니다. 세 번째 승객부터 한 사람에 0.20파운드가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://publicnoticeportal.uk/notice/statutory/6a79a562feada6e2c808f5bf",
+      "effective": "2026-08-22",
+      "verified": "2026-12-24",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Great Malvern",
+          "Malvern",
+          "Malvern Link",
+          "Tenbury Wells",
+          "Upton upon Severn"
+        ],
+        "exclude": [
+          "Wells",
+          "Upton"
+        ]
+      }
+    },
+    {
+      "id": "GB-FORESTOFDEAN",
+      "country": "GB",
+      "region": "포리스트오브딘(신더퍼드·리드니·콜퍼드)",
+      "regionEn": "FOREST OF DEAN  CINDERFORD  LYDNEY  COLEFORD",
+      "population": 87000,
+      "lat": 51.79,
+      "lng": -2.55,
+      "radiusKm": 9,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 2.88,
+      "baseDistanceM": 805,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.92,
+          "fare": 0.35
+        }
+      ],
+      "timeUnitSec": 56.76,
+      "timeFare": 0.35,
+      "slowSpeedKmh": 10.21,
+      "surcharges": [
+        {
+          "name": "Rate 2 night 23-07",
+          "startHour": 23,
+          "endHour": 7,
+          "percent": 5.7,
+          "baseFare": 3.64
+        },
+        {
+          "name": "Rate 2 Sunday",
+          "startHour": 7,
+          "endHour": 23,
+          "days": [
+            0
+          ],
+          "percent": 5.7,
+          "baseFare": 3.64
+        }
+      ],
+      "note": "포리스트오브딘(신더퍼드·리드니·콜퍼드) 택시 요금입니다(2022-09-30 기준). 기본 2.88파운드(805m 포함), km당 2.18파운드, 대기 시간당 22.20파운드입니다. 23~7시 기본 3.64파운드, km당 2.30파운드 / 일요일 7~23시 기본 3.64파운드, km당 2.30파운드. 포리스트오브딘 의회가 정한 택시 요금입니다(2022년 9월 30일 요금표, 의회 사이트 확인): 낮(월~토 7~23시)에는 처음 0.5마일(약 805m)까지 2.88파운드, 그 뒤 0.1마일(약 161m)마다 0.35파운드(마일당 3.50파운드, km당 약 2.17파운드), 대기 1분마다 0.37파운드. 밤 23~7시와 일요일·공휴일에는 기본 3.64파운드, 0.1마일마다 0.37파운드. 두 번째 승객부터 한 사람에 0.29파운드가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.fdean.gov.uk/media/ur0lxspi/foddc-tariff-card-30-9-22.pdf",
+      "effective": "2022-09-30",
+      "verified": "2026-12-24",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Cinderford",
+          "Lydney",
+          "Newent",
+          "Mitcheldean"
+        ],
+        "exclude": [
+          "Ford"
         ]
       }
     },
