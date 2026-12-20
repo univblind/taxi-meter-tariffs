@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 209,
+  "version": 210,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -55295,6 +55295,68 @@
           "Kirkby",
           "Bere Alston",
           "Appleby Magna"
+        ]
+      }
+    },
+    {
+      "id": "GB-THREERIVERS",
+      "country": "GB",
+      "region": "스리리버스(리크먼즈워스·애버츠랭글리)",
+      "regionEn": "THREE RIVERS  RICKMANSWORTH  ABBOTS LANGLEY",
+      "population": 94000,
+      "lat": 51.64,
+      "lng": -0.473,
+      "radiusKm": 4,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 1015,
+      "distanceTiers": [
+        {
+          "uptoM": 2030,
+          "unitM": 90.01,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 50,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 20,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 16.2,
+      "surcharges": [
+        {
+          "name": "Night start fare 21:30-06",
+          "startHour": 21.5,
+          "endHour": 6,
+          "baseFare": 4.5
+        }
+      ],
+      "note": "스리리버스(리크먼즈워스·애버츠랭글리) 택시 요금입니다(2023 기준). 기본 4파운드(1015m 포함), 2.03km까지 km당 1.11파운드, 그 뒤 km당 2파운드, 대기 시간당 18파운드입니다. 21.5~6시 기본 4.50파운드. 스리리버스 의회의 택시 요금표입니다(2023년 10월 위원회에 올라와 승인 권고된 인상안 — 시행일과 이후 변경 여부를 확인하지 못해 참고용): 처음 1,015m까지 4파운드, 2,030m까지는 90m마다 0.10파운드(km당 약 1.11파운드), 그 뒤로는 50m마다 0.10파운드(km당 2파운드), 대기 20초마다 0.10파운드. 밤 21시 30분~6시에는 기본요금이 4.50파운드입니다. 공휴일에는 0.50파운드가 붙고 성탄절에는 2배입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://moderngov.threerivers.gov.uk/documents/s5539/Appendix%204%20Proposed%20Hackney%20Carriage%20Table%20of%20Fares%202023.pdf",
+      "effective": "2023",
+      "verified": "2026-12-25",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Rickmansworth",
+          "Abbots Langley",
+          "Chorleywood",
+          "Croxley Green",
+          "South Oxhey",
+          "Three Rivers"
+        ],
+        "exclude": [
+          "Worth",
+          "Horley",
+          "Chorley",
+          "Iver"
         ]
       }
     },
