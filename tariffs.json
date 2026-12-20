@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 171,
+  "version": 172,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -50431,6 +50431,180 @@
           "Hill",
           "Ford",
           "Church"
+        ]
+      }
+    },
+    {
+      "id": "GB-GUILDFORD",
+      "country": "GB",
+      "region": "길퍼드",
+      "regionEn": "GUILDFORD",
+      "population": 143000,
+      "lat": 51.236,
+      "lng": -0.57,
+      "radiusKm": 7,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 91,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 90.54,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 17,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 19.17,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 23-07",
+          "startHour": 23,
+          "endHour": 7,
+          "percent": 50.02,
+          "baseFare": 3.5
+        },
+        {
+          "name": "Tariff 1 Sunday",
+          "startHour": 7,
+          "endHour": 23,
+          "days": [
+            0
+          ],
+          "baseFare": 4
+        }
+      ],
+      "note": "길퍼드 택시 요금입니다(2022-07-13 기준). 기본 3파운드(91m 포함), km당 2.21파운드, 대기 시간당 42.35파운드입니다. 23~7시 기본 3.50파운드, km당 3.31파운드 / 일요일 7~23시 기본 4파운드. 길퍼드 의회가 정한 택시 최고 요금입니다(2022년 7월 13일 시행, 의회 사이트에 현행으로 실려 있음): 낮(7~23시)에는 처음 99야드(약 91m)까지 3파운드(일요일 4파운드), 그 뒤 99야드마다 또는 17초마다 0.20파운드 — 첫 1마일 6.36파운드, 그 뒤 1마일마다 3.56파운드(km당 약 2.21파운드). 밤 23~7시와 공휴일에는 기본 3.50파운드, 99야드마다 0.30파운드(첫 1마일 8.54파운드). 두 번째 승객부터 한 사람에 0.50파운드가 붙고, 짐과 카드 결제는 무료입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.guildford.gov.uk/article/25191/Taxi-fares-in-Guildford",
+      "effective": "2022-07-13",
+      "verified": "2026-12-23",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Guildford",
+          "East Horsley",
+          "West Horsley",
+          "Shalford"
+        ],
+        "exclude": [
+          "Horsley",
+          "Ford",
+          "Alford"
+        ]
+      }
+    },
+    {
+      "id": "GB-BRACKNELLFOREST",
+      "country": "GB",
+      "region": "브랙널포리스트(브랙널·샌드허스트)",
+      "regionEn": "BRACKNELL FOREST  BRACKNELL  SANDHURST",
+      "population": 125000,
+      "lat": 51.416,
+      "lng": -0.75,
+      "radiusKm": 7,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.2,
+      "baseDistanceM": 379,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 123.46,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 40,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 11.11,
+      "surcharges": [
+        {
+          "name": "Night 23-07",
+          "startHour": 23,
+          "endHour": 7,
+          "percent": 50,
+          "baseFare": 4.8
+        }
+      ],
+      "note": "브랙널포리스트(브랙널·샌드허스트) 택시 요금입니다(2026-12-20 기준). 기본 3.20파운드(379m 포함), km당 1.62파운드, 대기 시간당 18파운드입니다. 23~7시 기본 4.80파운드, km당 2.43파운드. 브랙널포리스트 의회가 정한 택시 요금입니다(의회 사이트의 현행 요금표, 2026년 12월 확인): 낮(7~23시)에는 처음 415야드(약 379m)까지 3.20파운드, 그 뒤 135야드(약 123m)마다 0.20파운드(km당 약 1.62파운드), 대기 40초마다 0.20파운드. 밤 23~7시와 공휴일에는 기본 4.80파운드, 135야드마다 0.30파운드. 5명 이상 타면 미터 요금에 50%가 더 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.bracknell-forest.gov.uk/roads-parking-and-transport/travel-and-public-transport/taxis",
+      "effective": "2026-12-20",
+      "verified": "2026-12-23",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Bracknell",
+          "Sandhurst",
+          "Crowthorne",
+          "Binfield",
+          "Warfield"
+        ],
+        "exclude": [
+          "Thorne"
+        ]
+      }
+    },
+    {
+      "id": "GB-WOKINGHAM",
+      "country": "GB",
+      "region": "워킹엄",
+      "regionEn": "WOKINGHAM",
+      "population": 177000,
+      "lat": 51.411,
+      "lng": -0.834,
+      "radiusKm": 7,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 402,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 109.71,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 13.17,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 22:30-06",
+          "startHour": 22.5,
+          "endHour": 6,
+          "percent": 49.97,
+          "baseFare": 4.5
+        }
+      ],
+      "note": "워킹엄 택시 요금입니다(2022-04-04 기준). 기본 3파운드(402m 포함), km당 1.82파운드, 대기 시간당 24파운드입니다. 22.5~6시 기본 4.50파운드, km당 2.73파운드. 워킹엄 의회가 정한 택시 최고 요금입니다(2022년 4월 4일 시행 요금표, 의회 사이트 파일 확인 — 그 뒤 바뀌었는지는 확인하지 못함): 낮(6시~22시 30분)에는 처음 440야드(약 402m)까지 3파운드, 그 뒤 120야드마다 또는 30초마다 0.20파운드(km당 약 1.82파운드). 밤 22시 30분~6시와 공휴일에는 기본 4.50파운드, 120야드마다 0.30파운드. 5명째 승객부터 한 사람에 2파운드가 붙습니다(미터에 안 나옴). 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.wokingham.gov.uk/sites/wokingham/files/2023-06/Hackney%20carriage%20fares.pdf",
+      "effective": "2022-04-04",
+      "verified": "2026-12-23",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Wokingham",
+          "Woodley",
+          "Earley",
+          "Winnersh"
+        ],
+        "exclude": [
+          "Kingham",
+          "Ford",
+          "Bearley",
+          "Woking"
         ]
       }
     },
