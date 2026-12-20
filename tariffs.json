@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 277,
+  "version": 278,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -44289,26 +44289,18 @@
           "fare": 0.2
         }
       ],
-      "timeUnitSec": 30,
-      "timeFare": 0.2,
+      "timeUnitSec": 60,
+      "timeFare": 0.4,
       "slowSpeedKmh": 20,
       "surcharges": [
         {
-          "name": "Tariff 2 night 22:00-07:00 Mon-Sat",
+          "name": "Tariff 2 night 22:00-07:00",
           "startHour": 22,
           "endHour": 7,
-          "days": [
-            1,
-            2,
-            3,
-            4,
-            5,
-            6
-          ],
           "baseFare": 2.8
         },
         {
-          "name": "Tariff 2 Sunday and bank holidays",
+          "name": "Tariff 2 Sunday",
           "startHour": 7,
           "endHour": 22,
           "days": [
@@ -44317,11 +44309,11 @@
           "baseFare": 2.8
         }
       ],
-      "note": "프레스턴 택시 요금입니다(2026-10-01 기준). 기본 2.20파운드(347.47m 포함), 4.0234km까지 km당 1.51파운드, 그 뒤 km당 1.68파운드, 대기 시간당 24파운드입니다. 월·화·수·목·금·토요일 22~7시 기본 2.80파운드, 0.3475km까지 km당 0파운드, 그 뒤 km당 1.68파운드 / 일요일 7~22시 기본 2.80파운드, 0.3475km까지 km당 0파운드, 그 뒤 km당 1.68파운드. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://publicnoticeportal.uk/notice/traffic-and-roads/6a8e2d80164bd86dcebcdebf",
+      "note": "프레스턴 시의회의 택시 최고 요금표입니다(2026년 10월 1일 시행, 의회 페이지 확인). 월~토 07~22시: 처음 380야드(약 347m)까지 2.20파운드, 그 뒤 145야드(약 133m)마다 0.20파운드, 2.5마일을 넘으면 130야드(약 119m)마다 0.20파운드, 대기 1분마다 0.40파운드. 밤 22~07시와 일요일·공휴일은 시작 요금이 2.80파운드입니다(공휴일은 반영하지 않음). 두 번째 승객부터 1명에 0.20파운드가 붙고, 성탄절·새해 연휴는 시작 4.40파운드에 거리 요금 2배입니다.",
+      "source": "https://www.preston.gov.uk/article/1537/Hackney-carriage-taxi-fares-and-ranks",
       "effective": "2026-10-01",
-      "verified": "2026-12-16",
-      "confidence": "medium",
+      "verified": "2026-12-21",
+      "confidence": "high",
       "match": {
         "regions": [
           "England"
@@ -44334,7 +44326,8 @@
           "Long Preston",
           "Eston"
         ]
-      }
+      },
+      "source2": "https://publicnoticeportal.uk/notice/traffic-and-roads/6a8e2d80164bd86dcebcdebf"
     },
     {
       "id": "GB-COLCHESTER",
@@ -47436,7 +47429,7 @@
         }
       ],
       "note": "호셤 지구 택시 요금입니다(2026-11-13 기준). 기본 4.40파운드(710m 포함), km당 1.61파운드, 대기 시간당 24파운드입니다. 23~7시 기본 6.40파운드, km당 2.42파운드. 호셤 지구 의회가 정한 택시 최고 요금입니다(2026년 11월 13일 시행 공고): 처음 710m 4.40파운드, 그 뒤 124m마다 0.20파운드, 대기 30초마다 0.20파운드. 밤 23~7시와 공휴일은 처음 710m 6.40파운드, 그 뒤 124m마다 0.30파운드입니다. 5명 이상이 타는 큰 차는 더 비싸고, 성탄절·새해에는 낮 요금의 두 배입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://publicnoticeportal.uk/notice/other/6ae29bff16d9897504a97891",
+      "source": "https://www.horsham.gov.uk/council-democracy-and-elections/consultations/consultations/fixing-of-fares-for-hackney-carriages-2026",
       "effective": "2026-11-13",
       "verified": "2026-12-21",
       "confidence": "medium",
@@ -47457,7 +47450,8 @@
         "exclude": [
           "Hurst"
         ]
-      }
+      },
+      "source2": "https://publicnoticeportal.uk/notice/other/6ae29bff16d9897504a97891"
     },
     {
       "id": "GB-NORTHTYNESIDE",
