@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": 254,
-  "updated": "2026-12-20",
+  "version": 255,
+  "updated": "2026-12-21",
   "countries": [
     {
       "code": "KR",
@@ -37166,6 +37166,55 @@
           "इंदौर",
           "Lucknow",
           "लखनऊ"
+        ]
+      }
+    },
+    {
+      "id": "IN-MYSURU",
+      "country": "IN",
+      "region": "마이수루(오토릭샤)",
+      "regionEn": "MYSURU  AUTO-RICKSHAW",
+      "population": 1200000,
+      "lat": 12.2958,
+      "lng": 76.6394,
+      "radiusKm": 12,
+      "currency": "INR",
+      "symbol": "₹",
+      "decimals": 0,
+      "baseFare": 36,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 55.56,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 90,
+      "timeFare": 1,
+      "slowSpeedKmh": 2.22,
+      "surcharges": [
+        {
+          "name": "Night 22:00-05:00 (one-and-a-half fare)",
+          "startHour": 22,
+          "endHour": 5,
+          "percent": 50
+        }
+      ],
+      "note": "마이수루(오토릭샤) 택시 요금입니다(2026-01-01 기준). 기본 36루피(2000m 포함), km당 18루피, 대기 시간당 40루피입니다. 22~5시 50% 추가. 마이수루에서는 길에서 잡는 탈것이 주로 오토릭샤라, 마이수루 지역 교통 당국(RTA)이 정한 오토릭샤 요금을 씁니다(2026년 1월 1일 시행). 처음 2km까지 36루피(승객 3명까지), 그 뒤 1km마다 18루피, 대기는 처음 5분 무료 뒤 15분마다 10루피. 밤 10시~새벽 5시는 1.5배입니다. 짐은 20kg까지 무료, 그 뒤 20kg마다 10루피입니다. 택시(승용차)는 카르나타카 주 통일 요금(처음 4km 100루피, km당 24루피)을 따릅니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://starofmysore.com/auto-fares-hiked-in-mysuru-district/amp",
+      "effective": "2026-01-01",
+      "verified": "2026-12-26",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Karnataka",
+          "ಕರ್ನಾಟಕ"
+        ],
+        "cities": [
+          "Mysuru",
+          "Mysore",
+          "ಮೈಸೂರು"
         ]
       }
     },
