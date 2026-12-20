@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 199,
+  "version": 200,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -54050,6 +54050,406 @@
           "Hill",
           "Ford",
           "Bridge"
+        ]
+      }
+    },
+    {
+      "id": "GB-NORTHCORNWALL",
+      "country": "GB",
+      "region": "콘월 노스콘월 구역(보드민·뷰드·론서스턴)",
+      "regionEn": "CORNWALL   NORTH CORNWALL ZONE  BODMIN  BUDE  LAUNCESTON",
+      "population": 90000,
+      "lat": 50.471,
+      "lng": -4.724,
+      "radiusKm": 4,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4.2,
+      "baseDistanceM": 322,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.94,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 19.31,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 19-07",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 33.32,
+          "baseFare": 5
+        },
+        {
+          "name": "Tariff 2 Sunday",
+          "startHour": 7,
+          "endHour": 19,
+          "days": [
+            0
+          ],
+          "percent": 33.32,
+          "baseFare": 5
+        }
+      ],
+      "note": "콘월 노스콘월 구역(보드민·뷰드·론서스턴) 택시 요금입니다(2022-11-30 기준). 기본 4.20파운드(322m 포함), km당 1.86파운드, 대기 시간당 36파운드입니다. 19~7시 기본 5파운드, km당 2.49파운드 / 일요일 7~19시 기본 5파운드, km당 2.49파운드. 콘월 의회의 노스콘월 구역 택시 최고 요금입니다(2022년 11월 30일 요금표, 의회 사이트의 현행 문서 확인): 낮(월~토 7~19시)에는 처음 352야드(약 322m)까지 4.20파운드, 그 뒤 176야드(0.1마일, 약 161m)마다 0.30파운드(km당 약 1.86파운드), 대기 1분에 0.60파운드. 밤 19~7시와 일요일에는 기본 5파운드, 176야드마다 0.40파운드. 공휴일에는 기본 6.20파운드, 5명 이상이 타면 더 비싼 요금이 적용됩니다. 예약하면 예약비가 붙을 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.cornwall.gov.uk/media/ydsehxmc/ncdc-table-of-fares-30-november-22-final.docx",
+      "effective": "2022-11-30",
+      "verified": "2026-12-24",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Bodmin",
+          "Bude",
+          "Launceston",
+          "Wadebridge",
+          "Padstow",
+          "Camelford",
+          "Tintagel",
+          "Bude-Stratton"
+        ],
+        "exclude": [
+          "Ford",
+          "Eston",
+          "Elford",
+          "Bridge",
+          "Stratton"
+        ]
+      }
+    },
+    {
+      "id": "GB-CARADON",
+      "country": "GB",
+      "region": "콘월 캐러던 구역(리스커드·솔태시·루)",
+      "regionEn": "CORNWALL   CARADON ZONE  LISKEARD  SALTASH  LOOE",
+      "population": 90000,
+      "lat": 50.455,
+      "lng": -4.465,
+      "radiusKm": 4,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4.2,
+      "baseDistanceM": 322,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.94,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 19.31,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 19-07",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 33.32,
+          "baseFare": 4.8
+        },
+        {
+          "name": "Tariff 2 Sunday",
+          "startHour": 7,
+          "endHour": 19,
+          "days": [
+            0
+          ],
+          "percent": 33.32,
+          "baseFare": 4.8
+        }
+      ],
+      "note": "콘월 캐러던 구역(리스커드·솔태시·루) 택시 요금입니다(2023-04-06 기준). 기본 4.20파운드(322m 포함), km당 1.86파운드, 대기 시간당 36파운드입니다. 19~7시 기본 4.80파운드, km당 2.49파운드 / 일요일 7~19시 기본 4.80파운드, km당 2.49파운드. 콘월 의회의 캐러던 구역 택시 최고 요금입니다(2023년 4월 6일 시행, 의회 사이트의 현행 문서 확인): 낮(월~토 7~19시)에는 처음 352야드(약 322m)까지 4.20파운드, 그 뒤 176야드(0.1마일, 약 161m)마다 0.30파운드(km당 약 1.86파운드), 대기 1분에 0.60파운드. 밤 19~7시와 일요일에는 기본 4.80파운드, 176야드마다 0.40파운드. 공휴일에는 기본 5.70파운드, 5명 이상이 타면 더 비싼 요금이 적용됩니다. 테이마 다리 통행료는 따로 냅니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.cornwall.gov.uk/media/ib0lp5js/caradon-tariff-effective-06-april-2023.docx",
+      "effective": "2023-04-06",
+      "verified": "2026-12-24",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Liskeard",
+          "Saltash",
+          "Torpoint",
+          "Looe",
+          "Callington",
+          "Calstock",
+          "Gunnislake"
+        ],
+        "exclude": [
+          "Stock",
+          "Allington"
+        ]
+      }
+    },
+    {
+      "id": "GB-CARRICK",
+      "country": "GB",
+      "region": "콘월 캐릭 구역(트루로·팰머스)",
+      "regionEn": "CORNWALL   CARRICK ZONE  TRURO  FALMOUTH",
+      "population": 95000,
+      "lat": 50.263,
+      "lng": -5.051,
+      "radiusKm": 4,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.8,
+      "baseDistanceM": 1006,
+      "distanceTiers": [
+        {
+          "uptoM": 4545,
+          "unitM": 82.3,
+          "fare": 0.2
+        },
+        {
+          "uptoM": null,
+          "unitM": 98.77,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 25,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 11.85,
+      "surcharges": [
+        {
+          "name": "Night 23-07",
+          "startHour": 23,
+          "endHour": 7,
+          "percent": 19.68,
+          "baseFare": 4.8
+        }
+      ],
+      "note": "콘월 캐릭 구역(트루로·팰머스) 택시 요금입니다(2024-04-01 기준). 기본 3.80파운드(1006m 포함), 4.545km까지 km당 2.43파운드, 그 뒤 km당 2.03파운드, 대기 시간당 28.80파운드입니다. 23~7시 기본 4.80파운드, 4.462km까지 km당 2.43파운드, 그 뒤 km당 2.82파운드. 콘월 의회의 캐릭 구역 택시 최고 요금입니다(2024년 4월 1일 시행, 의회 사이트의 현행 문서 확인): 낮(7~23시)에는 처음 1,100야드(약 1km)까지 3.80파운드, 그 뒤 90야드(약 82m)마다 0.20파운드(km당 약 2.43파운드), 4,970야드(약 4.5km)를 넘으면 108야드마다 0.20파운드(km당 약 2.03파운드), 대기 25초마다 0.20파운드. 밤 23~7시에는 기본 4.80파운드, 180야드마다 0.40파운드, 대기 27초마다 0.40파운드. 5명 이상이 타면 더 비싼 요금이 적용되고, 성탄절·새해에는 50%까지 더 받을 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.cornwall.gov.uk/media/wgmcstgk/fare-card-carrick-zone-1-april-2024.docx",
+      "effective": "2024-04-01",
+      "verified": "2026-12-24",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Truro",
+          "Falmouth",
+          "Penryn",
+          "Perranporth",
+          "St Agnes",
+          "St Mawes",
+          "Mylor Bridge"
+        ],
+        "exclude": [
+          "Bridge"
+        ]
+      }
+    },
+    {
+      "id": "GB-RESTORMEL",
+      "country": "GB",
+      "region": "콘월 레스토멀 구역(세인트오스텔·뉴키)",
+      "regionEn": "CORNWALL   RESTORMEL ZONE  ST AUSTELL  NEWQUAY",
+      "population": 105000,
+      "lat": 50.338,
+      "lng": -4.795,
+      "radiusKm": 4,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4.2,
+      "baseDistanceM": 805,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.94,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 31.3,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 18.51,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 23-07",
+          "startHour": 23,
+          "endHour": 7,
+          "percent": 26.66,
+          "baseFare": 5.7
+        },
+        {
+          "name": "Tariff 2 Sunday",
+          "startHour": 7,
+          "endHour": 23,
+          "days": [
+            0
+          ],
+          "percent": 26.66,
+          "baseFare": 5.7
+        }
+      ],
+      "note": "콘월 레스토멀 구역(세인트오스텔·뉴키) 택시 요금입니다(2026-07-22 기준). 기본 4.20파운드(805m 포함), km당 1.86파운드, 대기 시간당 34.50파운드입니다. 23~7시 기본 5.70파운드, km당 2.36파운드 / 일요일 7~23시 기본 5.70파운드, km당 2.36파운드. 콘월 의회의 레스토멀 구역 택시 최고 요금입니다(2026년 7월 22일 시행, 의회 사이트 확인): 낮(7~23시)에는 처음 0.5마일(약 805m)까지 4.20파운드, 그 뒤 0.1마일(약 161m)마다 0.30파운드(km당 약 1.86파운드), 대기 2분마다 1.15파운드. 밤 23~7시와 일요일·공휴일에는 기본 5.70파운드, 0.1마일마다 0.38파운드. 두 번째 승객부터 한 사람에 0.60파운드, 짐 하나에 0.60파운드가 붙고, 예약하면 예약비가 붙을 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.cornwall.gov.uk/media/d0shfvcw/22-july-2026-fare-card-restormel-zone.docx",
+      "effective": "2026-07-22",
+      "verified": "2026-12-24",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "St Austell",
+          "Saint Austell",
+          "Newquay",
+          "Fowey",
+          "Lostwithiel",
+          "Par",
+          "St Blazey",
+          "Mevagissey",
+          "St Columb Major"
+        ]
+      }
+    },
+    {
+      "id": "GB-PENWITH",
+      "country": "GB",
+      "region": "콘월 펜위스 구역(펜잰스·세인트아이브스·헤일)",
+      "regionEn": "CORNWALL   PENWITH ZONE  PENZANCE  ST IVES  HAYLE",
+      "population": 65000,
+      "lat": 50.119,
+      "lng": -5.537,
+      "radiusKm": 4,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 447,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 89.41,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 24,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 13.41,
+      "surcharges": [
+        {
+          "name": "Tariff 3 night 03-06",
+          "startHour": 3,
+          "endHour": 6,
+          "percent": 100,
+          "baseFare": 7
+        },
+        {
+          "name": "Tariff 2 night 23-03",
+          "startHour": 23,
+          "endHour": 3,
+          "percent": 49.98,
+          "baseFare": 5
+        },
+        {
+          "name": "Tariff 2 early 06-08",
+          "startHour": 6,
+          "endHour": 8,
+          "percent": 49.98,
+          "baseFare": 5
+        },
+        {
+          "name": "Tariff 4 Sunday 08-23",
+          "startHour": 8,
+          "endHour": 23,
+          "days": [
+            0
+          ],
+          "baseFare": 4.5
+        }
+      ],
+      "note": "콘월 펜위스 구역(펜잰스·세인트아이브스·헤일) 택시 요금입니다(2026-12-09 기준). 기본 4파운드(447m 포함), km당 2.24파운드, 대기 시간당 30파운드입니다. 23~3시 기본 5파운드, km당 3.36파운드 / 3~6시 기본 7파운드, km당 4.47파운드 / 6~8시 기본 5파운드, km당 3.36파운드 / 일요일 8~23시 기본 4.50파운드, km당 2.24파운드. 콘월 의회의 펜위스 구역 택시 요금표입니다(2026년 12월 9일 발행 — 파일 이름이 \"수정 요금안\"이라 확정 여부를 확인하지 못해 참고용): 낮(8~23시)에는 처음 5/18마일(약 447m)까지 4파운드, 그 뒤 1/18마일(약 89m)마다 0.20파운드(km당 약 2.24파운드), 대기 1분에 0.50파운드. 밤 23~3시와 6~8시, 공휴일에는 기본 5파운드, 1/18마일마다 0.30파운드. 새벽 3~6시에는 기본 7파운드, 0.40파운드. 일요일 낮에는 기본 4.50파운드. 두 번째 승객부터 한 사람에 0.50파운드가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.cornwall.gov.uk/media/2i4jcsmh/penwith-amended-proposed-fare-tariff.docx",
+      "effective": "2026-12-09",
+      "verified": "2026-12-24",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Penzance",
+          "Hayle",
+          "St Just",
+          "Marazion",
+          "Newlyn",
+          "Carbis Bay"
+        ]
+      }
+    },
+    {
+      "id": "GB-AMBERVALLEY",
+      "country": "GB",
+      "region": "앰버밸리(리플리·벨퍼·앨프리턴·히너)",
+      "regionEn": "AMBER VALLEY  RIPLEY  BELPER  ALFRETON  HEANOR",
+      "population": 126000,
+      "lat": 53.05,
+      "lng": -1.407,
+      "radiusKm": 4,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 1609,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.95,
+          "fare": 0.23
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 0.23,
+      "slowSpeedKmh": 9.66,
+      "surcharges": [
+        {
+          "name": "Tariff 3 night 01-06 +50%",
+          "startHour": 1,
+          "endHour": 6,
+          "percent": 50
+        },
+        {
+          "name": "Tariff 2 night 22-01 +25%",
+          "startHour": 22,
+          "endHour": 1,
+          "percent": 25
+        }
+      ],
+      "note": "앰버밸리(리플리·벨퍼·앨프리턴·히너) 택시 요금입니다(2022-09-14 기준). 기본 3.50파운드(1609m 포함), km당 1.43파운드, 대기 시간당 13.80파운드입니다. 22~1시 25% 추가 / 1~6시 50% 추가. 앰버밸리 의회가 정한 택시 최고 요금입니다(2022년 9월 14일 요금표, 의회 사이트의 현행 문서 확인): 처음 1마일(약 1.6km)까지 3.50파운드, 그 뒤 0.1마일(약 161m)마다 0.23파운드(km당 약 1.43파운드), 대기 1분에 0.23파운드. 밤 22~1시에는 25%, 새벽 1~6시에는 50% 비쌉니다. 공휴일에는 100% 비싸고, 5명 이상이 타면 50% 할증 요금부터 시작합니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://info.ambervalley.gov.uk/docarc/docviewer.aspx?docguid=19820b4f828240e191752ce615be0d97",
+      "effective": "2022-09-14",
+      "verified": "2026-12-24",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Belper",
+          "Alfreton",
+          "Heanor",
+          "Somercotes",
+          "Codnor",
+          "Amber Valley"
+        ],
+        "exclude": [
+          "North Somercotes",
+          "Eton"
         ]
       }
     },
