@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 202,
+  "version": 203,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -54626,6 +54626,57 @@
         "cities": [
           "Burnley",
           "Padiham"
+        ]
+      }
+    },
+    {
+      "id": "GB-OADBYWIGSTON",
+      "country": "GB",
+      "region": "오드비앤위그스턴",
+      "regionEn": "OADBY AND WIGSTON",
+      "population": 58000,
+      "lat": 52.586,
+      "lng": -1.105,
+      "radiusKm": 4,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 1609,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 178.89,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 56,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 11.5,
+      "surcharges": [
+        {
+          "name": "Night 00-06",
+          "startHour": 0,
+          "endHour": 6,
+          "percent": 5.61,
+          "baseFare": 5
+        }
+      ],
+      "note": "오드비앤위그스턴 택시 요금입니다(2025-11 기준). 기본 4파운드(1609m 포함), km당 1.68파운드, 대기 시간당 19.29파운드입니다. 0~6시 기본 5파운드, km당 1.77파운드. 오드비앤위그스턴 의회가 정한 택시 최고 요금입니다(2025년 11월 채택된 택시 정책의 요금표 부록, 의회 사이트 확인): 낮(6시~자정)에는 처음 1마일(약 1.6km)까지 4파운드, 그 뒤 195.6야드(약 179m)마다 또는 56초마다 0.30파운드(km당 약 1.68파운드) — 의회 예시로 2마일 6.70파운드, 5마일 14.80파운드. 자정~6시와 공휴일에는 처음 1마일 5파운드, 247야드마다 0.40파운드. 5명 이상이 타면 50% 비싸고, 개는 한 마리에 1파운드(안내견 무료), 그 밖의 추가 요금은 없습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.oadby-wigston.gov.uk/files/documents/hackney_carriage_and_private_hire_licensing_policy1/Hackney%20&%20PH%20Policy%20V5.1%20December%202023.pdf",
+      "effective": "2025-11",
+      "verified": "2026-12-24",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Wigston",
+          "Oadby",
+          "South Wigston",
+          "Wigston Magna",
+          "Oadby and Wigston"
         ]
       }
     },
