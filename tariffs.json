@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 300,
+  "version": 301,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -112744,6 +112744,53 @@
         ],
         "exclude": [
           "Salem"
+        ]
+      }
+    },
+    {
+      "id": "US-MOBILE",
+      "country": "US",
+      "region": "모빌",
+      "regionEn": "MOBILE",
+      "population": 183000,
+      "lat": 30.6954,
+      "lng": -88.0399,
+      "radiusKm": 14,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 2.5,
+      "baseDistanceM": 268,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 268.14,
+          "fare": 0.34
+        }
+      ],
+      "timeUnitSec": 51,
+      "timeFare": 0.34,
+      "slowSpeedKmh": 18.93,
+      "surcharges": [
+        {
+          "name": "Night 21:00-05:00 surcharge",
+          "startHour": 21,
+          "endHour": 5,
+          "flat": 0.25
+        }
+      ],
+      "note": "모빌 택시 요금입니다(2015-07-14 기준). 기본 2.50달러(268m 포함), km당 1.27달러, 대기 시간당 24달러입니다. 21~5시 0.25달러 추가. 모빌(앨라배마) 시 조례(59-8조)에 적힌 택시 최고 요금입니다(2015년 7월 14일 개정된 현행 조문, 시 조례 원문 확인). 처음 6분의 1마일(약 268m)까지 2.50달러, 그 뒤 6분의 1마일마다 0.34달러(마일당 2.04달러), 대기 시간당 24달러. 밤 9시~새벽 5시에는 0.25달러가 더 붙을 수 있고, 세 번째 승객부터 1명에 0.50달러가 붙습니다(반영하지 않음). 조례에 휘발유 값에 따라 해마다 요금을 조정할 수 있다는 조항이 있어, 실제 요금은 이보다 조금 높을 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://library.municode.com/al/mobile/codes/code_of_ordinances?nodeId=COMOALVOII_CH59VEHI_ARTIINGE_S59-8RAFA",
+      "effective": "2015-07-14",
+      "verified": "2026-12-27",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Alabama",
+          "AL"
+        ],
+        "cities": [
+          "Mobile"
         ]
       }
     },
