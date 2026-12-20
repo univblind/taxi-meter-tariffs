@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 162,
+  "version": 163,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -48966,6 +48966,141 @@
       }
     },
     {
+      "id": "GB-MIDLOTHIAN",
+      "country": "GB",
+      "region": "미들로디언(달키스·페니퀵·보니리그)",
+      "regionEn": "MIDLOTHIAN",
+      "population": 97000,
+      "lat": 55.875,
+      "lng": -3.1,
+      "radiusKm": 9,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 339,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 168.26,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 10.1,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 18-06",
+          "startHour": 18,
+          "endHour": 6,
+          "baseFare": 4.5
+        },
+        {
+          "name": "Tariff 2 Saturday",
+          "startHour": 6,
+          "endHour": 18,
+          "days": [
+            6
+          ],
+          "baseFare": 4.5
+        },
+        {
+          "name": "Tariff 2 Sunday",
+          "startHour": 6,
+          "endHour": 18,
+          "days": [
+            0
+          ],
+          "baseFare": 4.5
+        }
+      ],
+      "note": "미들로디언(달키스·페니퀵·보니리그) 택시 요금입니다(2025-11-11 기준). 기본 3.50파운드(339m 포함), km당 1.78파운드, 대기 시간당 18파운드입니다. 18~6시 기본 4.50파운드 / 토요일 6~18시 기본 4.50파운드 / 일요일 6~18시 기본 4.50파운드. 미들로디언 의회가 정한 택시 최고 요금입니다(2025년 11월 11일 시행 요금표 원문 확인): 평일 낮(6~18시)에는 처음 339m까지 3.50파운드, 그 뒤 168.3m마다 0.30파운드(km당 약 1.78파운드), 대기 60초마다 0.30파운드. 평일 저녁 6시~아침 6시와 주말(금요일 18시~월요일 6시)에는 기본이 4.50파운드입니다. 세 번째 손님부터 한 사람에 0.20파운드, 예약 호출은 0.60파운드가 붙습니다. 2026년에 기본요금을 3.60·4.65파운드로 올리는 안이 의견 수렴 중입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://midlothiancouncil.citizenspace.com/health-and-safety/setting-fares-for-taxis/supporting_documents/table-of-fares-for-taxis-from-11-november-2025pdf",
+      "effective": "2025-11-11",
+      "verified": "2026-12-23",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Scotland"
+        ],
+        "cities": [
+          "Dalkeith",
+          "Penicuik",
+          "Bonnyrigg",
+          "Loanhead",
+          "Gorebridge",
+          "Newtongrange",
+          "Roslin",
+          "Bilston",
+          "Lasswade",
+          "Rosewell",
+          "Danderhall",
+          "Pathhead"
+        ],
+        "exclude": [
+          "Keith"
+        ]
+      }
+    },
+    {
+      "id": "GB-EASTAYRSHIRE",
+      "country": "GB",
+      "region": "이스트에어셔(킬마녹·컴녹)",
+      "regionEn": "EAST AYRSHIRE  KILMARNOCK",
+      "population": 120000,
+      "lat": 55.611,
+      "lng": -4.496,
+      "radiusKm": 10,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4.5,
+      "baseDistanceM": 1207,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 118.88,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 0.25,
+      "slowSpeedKmh": 14.27,
+      "surcharges": [
+        {
+          "name": "Night surcharge 23-06 (+2.00)",
+          "startHour": 23,
+          "endHour": 6,
+          "flat": 2
+        }
+      ],
+      "note": "이스트에어셔(킬마녹·컴녹) 택시 요금입니다(2025-10-14 기준). 기본 4.50파운드(1207m 포함), km당 2.10파운드, 대기 시간당 30파운드입니다. 23~6시 2파운드 추가. 이스트에어셔 의회가 정한 택시 최고 요금입니다(2025년 10월 14일 시행, 의회 사이트 확인): 처음 1,320야드(약 1.2km)까지 4.50파운드, 그 뒤 130야드마다 0.25파운드(km당 약 2.10파운드). 대기는 처음 5분 뒤부터 5분마다 2.50파운드입니다. 밤 23~6시에는 2파운드가 더 붙고, 5번째 손님부터 한 사람에 3파운드, 호출은 1파운드입니다. 5마일을 넘는 거리는 따로 정할 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.east-ayrshire.gov.uk/LawAndLicensing/ApplyForALicence/TransportLicences/TaxiFareSetting.aspx",
+      "effective": "2025-10-14",
+      "verified": "2026-12-23",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Scotland"
+        ],
+        "cities": [
+          "Kilmarnock",
+          "Cumnock",
+          "Stewarton",
+          "Galston",
+          "Auchinleck",
+          "Mauchline",
+          "Hurlford",
+          "Darvel",
+          "Newmilns",
+          "Kilmaurs",
+          "New Cumnock",
+          "Dalmellington"
+        ]
+      }
+    },
+    {
       "id": "IE-DUBLIN",
       "country": "IE",
       "region": "더블린",
@@ -95736,7 +95871,8 @@
           "Otwock",
           "Łomianki",
           "Nowy Dwór Mazowiecki (Modlin Airport)",
-          "Wolanów"
+          "Wolanów",
+          "Wola Rębkowska"
         ]
       }
     },
