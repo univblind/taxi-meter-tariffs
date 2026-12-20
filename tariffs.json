@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 237,
+  "version": 238,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -108653,6 +108653,188 @@
           "Eagle River",
           "Girdwood",
           "Joint Base Elmendorf-Richardson"
+        ]
+      }
+    },
+    {
+      "id": "US-BATONROUGE",
+      "country": "US",
+      "region": "배턴루지",
+      "regionEn": "BATON ROUGE",
+      "population": 225000,
+      "lat": 30.4515,
+      "lng": -91.1871,
+      "radiusKm": 18,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 402,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 402.25,
+          "fare": 0.5
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 0.5,
+      "slowSpeedKmh": 24.14,
+      "surcharges": [
+        {
+          "name": "Hazardous fee 00:00-05:00 ($1.50 per trip)",
+          "startHour": 0,
+          "endHour": 5,
+          "flat": 1.5
+        }
+      ],
+      "note": "배턴루지 택시 요금입니다(2026-12-20 기준). 기본 4달러(402m 포함), km당 1.24달러, 대기 시간당 30달러입니다. 0~5시 1.50달러 추가. 배턴루지 시(택시 관리 위원회)가 정한 택시 최고 요금입니다(시 사이트의 현행 표, 날짜 표시 없음). 처음 4분의 1마일(약 402m) 0.40달러에 매번 붙는 연료·보험 할증 3.60달러를 더해 4달러에서 시작하고, 그 뒤 4분의 1마일마다 0.50달러(마일당 2달러), 신호·정체로 서 있는 시간은 1분에 0.50달러(시간당 30달러)입니다. 자정~새벽 5시에는 한 번에 1.50달러가 더 붙습니다. 승객이 1명이든 5명이든 요금은 같습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.brla.gov/1949/Baton-Rouge-Taxicab-Rates",
+      "effective": "2026-12-20",
+      "verified": "2026-12-25",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Louisiana",
+          "LA"
+        ],
+        "cities": [
+          "Baton Rouge",
+          "Baker",
+          "Zachary",
+          "Central",
+          "Shenandoah",
+          "Merrydale"
+        ]
+      }
+    },
+    {
+      "id": "US-MCALLEN",
+      "country": "US",
+      "region": "매캘런",
+      "regionEn": "MCALLEN",
+      "population": 145000,
+      "lat": 26.2034,
+      "lng": -98.23,
+      "radiusKm": 15,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 7,
+      "baseDistanceM": 322,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 321.96,
+          "fare": 0.5
+        }
+      ],
+      "timeUnitSec": 72,
+      "timeFare": 0.5,
+      "slowSpeedKmh": 16.1,
+      "surcharges": [],
+      "note": "매캘런 택시 요금입니다(2026-12-20 기준). 기본 7달러(322m 포함), km당 1.55달러, 대기 시간당 25달러입니다. 매캘런 시 조례(제114-109조)가 정한 택시 요금입니다. 시작 요금 7달러(처음 5분의 1마일, 약 322m 포함), 그 뒤 5분의 1마일마다 0.50달러(마일당 2.50달러), 대기 시간당 25달러. 같은 곳에서 같은 곳으로 가는 승객 2명까지는 한 요금이고, 세 번째 승객부터 1명에 1달러가 붙습니다. 공항 출발 요금은 공항과의 계약에 따라 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://ecode360.com/43411689",
+      "effective": "2026-12-20",
+      "verified": "2026-12-25",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Texas",
+          "TX"
+        ],
+        "cities": [
+          "McAllen"
+        ],
+        "exclude": [
+          "Allen"
+        ]
+      }
+    },
+    {
+      "id": "US-ALBANY-GA",
+      "country": "US",
+      "region": "올버니(조지아)",
+      "regionEn": "ALBANY  GEORGIA",
+      "population": 68000,
+      "lat": 31.5785,
+      "lng": -84.1557,
+      "radiusKm": 12,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 2.15,
+      "baseDistanceM": 179,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 178.83,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 52.94,
+      "timeFare": 0.25,
+      "slowSpeedKmh": 12.16,
+      "surcharges": [],
+      "note": "올버니(조지아) 택시 요금입니다(2008-06-25 기준). 기본 2.15달러(179m 포함), km당 1.40달러, 대기 시간당 17달러입니다. 올버니 시(조지아주) 조례가 정한 택시 최고 요금입니다(2008년 조례, 지금도 시 법전에 실린 현행 조문). 처음 9분의 1마일(약 179m)까지 2.15달러, 그 뒤 9분의 1마일마다 0.25달러(마일당 2.25달러), 대기 시간당 17달러. 시가 연료 할증(예: 한 번에 1.25달러)을 허용할 수 있게 돼 있는데 지금 적용 중인지는 확인하지 못했습니다(참고). 공항~시내 호텔은 첫 승객 15달러, 추가 1명에 6달러의 정액입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://ecode360.com/50394591",
+      "effective": "2008-06-25",
+      "verified": "2026-12-25",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Georgia",
+          "GA"
+        ],
+        "cities": [
+          "Albany"
+        ]
+      }
+    },
+    {
+      "id": "US-TROY-NY",
+      "country": "US",
+      "region": "트로이(뉴욕주)",
+      "regionEn": "TROY  NEW YORK",
+      "population": 51000,
+      "lat": 42.7284,
+      "lng": -73.6918,
+      "radiusKm": 6,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 805,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.9,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 40,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 14.48,
+      "surcharges": [
+        {
+          "name": "Evening surcharge after 18:00 ($1)",
+          "startHour": 18,
+          "endHour": 6,
+          "flat": 1
+        }
+      ],
+      "note": "트로이(뉴욕주) 택시 요금입니다(2026-12-20 기준). 기본 4달러(805m 포함), km당 1.24달러, 대기 시간당 18달러입니다. 18~6시 1달러 추가. 트로이 시(뉴욕주) 조례(제260-8조)가 정한 택시 요금입니다. 처음 반 마일(약 805m)까지 4달러, 그 뒤 0.1마일마다 0.20달러(마일당 2달러), 정체로 서 있는 시간은 1분에 0.30달러. 저녁 6시 이후에는 1달러가 더 붙습니다(끝나는 시각이 조례에 없어 앱은 다음 날 6시까지로 계산합니다). 18세 이상 추가 승객 1명에 1달러, 공휴일에도 1달러가 붙습니다(반영하지 않음). 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://ecode360.com/11132922",
+      "effective": "2026-12-20",
+      "verified": "2026-12-25",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "New York",
+          "NY"
+        ],
+        "cities": [
+          "Troy"
         ]
       }
     },
