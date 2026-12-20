@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 200,
+  "version": 201,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -54450,6 +54450,130 @@
         "exclude": [
           "North Somercotes",
           "Eton"
+        ]
+      }
+    },
+    {
+      "id": "GB-MOLEVALLEY",
+      "country": "GB",
+      "region": "몰밸리(도킹·레더헤드)",
+      "regionEn": "MOLE VALLEY  DORKING  LEATHERHEAD",
+      "population": 87000,
+      "lat": 51.232,
+      "lng": -0.333,
+      "radiusKm": 4,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.9,
+      "baseDistanceM": 805,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 128.96,
+          "fare": 0.22
+        }
+      ],
+      "timeUnitSec": 32.21,
+      "timeFare": 0.22,
+      "slowSpeedKmh": 14.41,
+      "surcharges": [
+        {
+          "name": "Rate 2 night 23-07:30 x1.5",
+          "startHour": 23,
+          "endHour": 7.5,
+          "percent": 50
+        },
+        {
+          "name": "Rate 2 Sunday x1.5",
+          "startHour": 7.5,
+          "endHour": 23,
+          "days": [
+            0
+          ],
+          "percent": 50
+        }
+      ],
+      "note": "몰밸리(도킹·레더헤드) 택시 요금입니다(2026 기준). 기본 3.90파운드(805m 포함), km당 1.71파운드, 대기 시간당 24.59파운드입니다. 23~7.5시 50% 추가 / 일요일 7.5~23시 50% 추가. 몰밸리 의회의 현행 택시 요금입니다(의회 사이트 확인, 시행일은 페이지에 없음): 처음 0.5마일(880야드, 약 805m)까지 3.90파운드, 그 뒤 141야드(약 129m)마다 0.22파운드(km당 약 1.71파운드), 대기 41초마다 0.28파운드. 의회 예시로 1마일 5.44파운드, 2마일 8.08파운드, 5마일 16.44파운드입니다. 밤 23시~7시 30분과 일요일·공휴일에는 1.5배(성탄절·새해 전날 저녁부터는 2배). 세 번째 승객부터 한 사람에 0.35파운드, 데리러 오는 예약에는 1파운드가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.molevalley.gov.uk/taxis-and-private-hire-vehicles/",
+      "effective": "2026",
+      "verified": "2026-12-24",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Dorking",
+          "Leatherhead",
+          "Ashtead",
+          "Bookham",
+          "Great Bookham",
+          "Fetcham",
+          "Mole Valley"
+        ]
+      }
+    },
+    {
+      "id": "GB-STAFFSMOORLANDS",
+      "country": "GB",
+      "region": "스태퍼드셔무어랜즈(리크·비덜프)",
+      "regionEn": "STAFFORDSHIRE MOORLANDS  LEEK  BIDDULPH  CHEADLE",
+      "population": 96000,
+      "lat": 53.106,
+      "lng": -2.024,
+      "radiusKm": 4,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 2.8,
+      "baseDistanceM": 644,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.94,
+          "fare": 0.15
+        }
+      ],
+      "timeUnitSec": 36,
+      "timeFare": 0.15,
+      "slowSpeedKmh": 16.09,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 00-08",
+          "startHour": 0,
+          "endHour": 8,
+          "percent": 66.63,
+          "baseFare": 3.8
+        },
+        {
+          "name": "Tariff 2 Sunday",
+          "startHour": 8,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 66.63,
+          "baseFare": 3.8
+        }
+      ],
+      "note": "스태퍼드셔무어랜즈(리크·비덜프) 택시 요금입니다(2013-02-23 기준). 기본 2.80파운드(644m 포함), km당 0.93파운드, 대기 시간당 15파운드입니다. 0~8시 기본 3.80파운드, km당 1.55파운드 / 일요일 8~24시 기본 3.80파운드, km당 1.55파운드. 스태퍼드셔무어랜즈 의회의 택시 최고 요금입니다(2013년 2월 23일부터의 요금표 — 의회 사이트에 지금도 현행 요금표로 걸려 있고 2024년 전국 비교표의 2마일 5.20파운드와 맞지만, 오래된 표라 참고용): 낮(월~토 8시~자정)에는 처음 704야드(0.4마일, 약 644m)까지 2.80파운드, 그 뒤 176야드(0.1마일, 약 161m)마다 0.15파운드(km당 약 0.93파운드), 대기 1분에 0.25파운드. 자정~8시와 일요일·공휴일에는 기본 3.80파운드, 176야드마다 0.25파운드, 대기 1분에 0.50파운드. 5명 이상이 타면 25%가 더 붙을 수 있고, 짐·동물 요금은 받지 않습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.staffsmoorlands.gov.uk/media/3450/Tariff-of-Charges-for-Hackney-Carriage-Vehicles/pdf/2kSMDC_Hackney_Carriage_Tarrifs_2015.pdf",
+      "effective": "2013-02-23",
+      "verified": "2026-12-24",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Leek",
+          "Biddulph",
+          "Staffordshire Moorlands",
+          "Werrington"
+        ],
+        "exclude": [
+          "Leek Wootton"
         ]
       }
     },
