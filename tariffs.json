@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 289,
+  "version": 290,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -58655,6 +58655,73 @@
           "Droitwich",
           "Droitwich Spa",
           "Pershore"
+        ]
+      }
+    },
+    {
+      "id": "GB-ANGUS",
+      "country": "GB",
+      "region": "앵거스",
+      "regionEn": "ANGUS",
+      "population": 116000,
+      "lat": 56.67,
+      "lng": -2.9,
+      "radiusKm": 25,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4.7,
+      "baseDistanceM": 1442,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 65.15,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 15,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 15.64,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 18:00-06:00",
+          "startHour": 18,
+          "endHour": 6,
+          "percent": 11.92,
+          "baseFare": 5.2
+        },
+        {
+          "name": "Tariff 2 Saturday and Sunday",
+          "startHour": 6,
+          "endHour": 18,
+          "days": [
+            6,
+            0
+          ],
+          "percent": 11.92,
+          "baseFare": 5.2
+        }
+      ],
+      "note": "앵거스 택시 요금입니다(2026-03-06 기준). 기본 4.70파운드(1442m 포함), km당 1.54파운드, 대기 시간당 24파운드입니다. 18~6시 기본 5.20파운드, km당 1.72파운드 / 토·일요일 6~18시 기본 5.20파운드, km당 1.72파운드. 앵거스 의회(아브로스·포퍼·몬트로즈·카누스티 등)의 택시 요금표입니다(의회 페이지의 현행 표, 2026년 3월 6일 시행 — 2026-12-21 확인). 평일 06~18시: 처음 1,577야드(약 1.44km)까지 4.70파운드, 그 뒤 71.25야드(약 65m)마다 0.10파운드, 대기 15초마다 0.10파운드(시간당 24파운드). 평일 18~06시와 주말은 처음 1,197야드 5.20파운드에 63.65야드마다 0.10파운드입니다(앱은 시작 거리가 짧아지는 것을 반영하지 못해 0.60파운드쯤 낮게 나올 수 있습니다). 5명 이상이 큰 차에 타면 한 단계 높은 요금이고, 성탄절·새해 연휴는 더 비쌉니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.angus.gov.uk/directories/licence_and_permit_applications/taxi_fare_scales",
+      "effective": "2026-03-06",
+      "verified": "2026-12-27",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Scotland"
+        ],
+        "subregions": [
+          "Angus"
+        ],
+        "cities": [
+          "Arbroath",
+          "Forfar",
+          "Montrose",
+          "Carnoustie",
+          "Brechin",
+          "Kirriemuir",
+          "Monifieth"
         ]
       }
     },
