@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 256,
+  "version": 257,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -57021,6 +57021,310 @@
           "Bloxham",
           "Adderbury",
           "Cherwell"
+        ]
+      }
+    },
+    {
+      "id": "GB-BASILDON",
+      "country": "GB",
+      "region": "배질던(빌러리케이·윅퍼드)",
+      "regionEn": "BASILDON  BILLERICAY  WICKFORD",
+      "population": 188000,
+      "lat": 51.576,
+      "lng": 0.489,
+      "radiusKm": 7,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.8,
+      "baseDistanceM": 145,
+      "distanceTiers": [
+        {
+          "uptoM": 4105,
+          "unitM": 165.02,
+          "fare": 0.2
+        },
+        {
+          "uptoM": null,
+          "unitM": 149.48,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 45,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 13.2,
+      "surcharges": [
+        {
+          "name": "Rate 3 night 00:00-06:00",
+          "startHour": 0,
+          "endHour": 6,
+          "baseFare": 6.8
+        },
+        {
+          "name": "Rate 2 evening 20:00-24:00",
+          "startHour": 20,
+          "endHour": 24,
+          "baseFare": 5.8
+        },
+        {
+          "name": "Rate 2 Sunday and public holidays 06:00-24:00",
+          "startHour": 6,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "baseFare": 5.8
+        }
+      ],
+      "note": "배질던(빌러리케이·윅퍼드) 택시 요금입니다(2026-05-11 기준). 기본 3.80파운드(145m 포함), 4.105km까지 km당 1.21파운드, 그 뒤 km당 1.34파운드, 대기 시간당 16파운드입니다. 0~6시 기본 6.80파운드, 4.105km까지 km당 1.21파운드, 그 뒤 km당 1.34파운드 / 20~24시 기본 5.80파운드, 4.105km까지 km당 1.21파운드, 그 뒤 km당 1.34파운드 / 일요일 6~24시 기본 5.80파운드, 4.105km까지 km당 1.21파운드, 그 뒤 km당 1.34파운드. 배질던 의회의 택시 최고 요금표입니다(2026년 5월 11일자 요금 카드). 06~20시: 처음 145m 또는 2분까지 3.80파운드, 그 뒤 165m 또는 45초마다 0.20파운드(요금이 8.60파운드가 된 뒤로는 149.5m마다 0.20파운드). 20~24시와 일요일·공휴일 06~24시는 시작 5.80파운드, 0~6시는 시작 6.80파운드입니다. 세 번째·네 번째 승객 1명에 0.40파운드, 짐 최대 0.40파운드가 붙고, 5~8명이 타는 대형차는 시작 5.70파운드에 단위마다 0.30파운드입니다. 성탄절·새해 연휴는 2배입니다(반영하지 않음). 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.basildon.gov.uk/media/7545/Basildon-Council-Authorised-Fares-for-Hackney-Carriage-September-2023/pdf/Final_tariff_card_2023.pdf?m=1695719412740",
+      "effective": "2026-05-11",
+      "verified": "2026-12-26",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Basildon",
+          "Billericay",
+          "Wickford",
+          "Laindon",
+          "Pitsea"
+        ],
+        "exclude": [
+          "Wick",
+          "Ford",
+          "Upper Basildon",
+          "Ickford"
+        ]
+      }
+    },
+    {
+      "id": "GB-WYRE",
+      "country": "GB",
+      "region": "와이어(플리트우드·폴턴르필드)",
+      "regionEn": "WYRE  FLEETWOOD  POULTON-LE-FYLDE",
+      "population": 112000,
+      "lat": 53.9,
+      "lng": -2.99,
+      "radiusKm": 8,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.1,
+      "baseDistanceM": 140,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 139.96,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 35,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 14.4,
+      "surcharges": [
+        {
+          "name": "Tariff 3 night 00:00-06:00 (Tariff 2 + 60p)",
+          "startHour": 0,
+          "endHour": 6,
+          "percent": 27.22,
+          "baseFare": 3.9
+        },
+        {
+          "name": "Tariff 2 evening 21:00-24:00",
+          "startHour": 21,
+          "endHour": 24,
+          "percent": 27.22,
+          "baseFare": 3.3
+        },
+        {
+          "name": "Tariff 2 Friday 19:00-21:00",
+          "startHour": 19,
+          "endHour": 21,
+          "days": [
+            5
+          ],
+          "percent": 27.22,
+          "baseFare": 3.3
+        },
+        {
+          "name": "Tariff 2 Saturday and Sunday 06:00-21:00",
+          "startHour": 6,
+          "endHour": 21,
+          "days": [
+            6,
+            0
+          ],
+          "percent": 27.22,
+          "baseFare": 3.3
+        },
+        {
+          "name": "Tariff 2 weekday early morning 06:00-07:00",
+          "startHour": 6,
+          "endHour": 7,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "percent": 27.22,
+          "baseFare": 3.3
+        }
+      ],
+      "note": "와이어(플리트우드·폴턴르필드) 택시 요금입니다(2023-07-17 기준). 기본 3.10파운드(140m 포함), km당 1.43파운드, 대기 시간당 20.57파운드입니다. 0~6시 기본 3.90파운드, km당 1.82파운드 / 21~24시 기본 3.30파운드, km당 1.82파운드 / 금요일 19~21시 기본 3.30파운드, km당 1.82파운드 / 토·일요일 6~21시 기본 3.30파운드, km당 1.82파운드 / 월·화·수·목·금요일 6~7시 기본 3.30파운드, km당 1.82파운드. 와이어 의회의 택시 최고 요금표입니다(2023년 7월 17일 시행). 평일 낮: 처음 140m까지 3.10파운드, 그 뒤 140m마다 0.20파운드(km당 약 1.43파운드), 대기 35초마다 0.20파운드. 저녁 21시 이후(금요일은 19시부터)와 토·일요일 낮, 평일 06~07시는 시작 3.30파운드에 110m마다 0.20파운드(km당 약 1.82파운드). 0~6시는 여기에 0.60파운드가 더 붙습니다. 두 번째 승객부터 1명에 0.40파운드, 차 밖 짐·개 각 0.40파운드가 붙고, 경유 값이 리터당 1.80파운드 이상이면 한 번에 0.40파운드의 연료 할증이 붙을 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.wyre.gov.uk/downloads/file/390/hackney-carriage-tariffs-long-version",
+      "effective": "2023-07-17",
+      "verified": "2026-12-26",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Fleetwood",
+          "Thornton-Cleveleys",
+          "Cleveleys",
+          "Poulton-le-Fylde",
+          "Garstang",
+          "Preesall",
+          "Knott End-on-Sea",
+          "Wyre"
+        ],
+        "exclude": [
+          "Thornton",
+          "Prees",
+          "Fleet",
+          "Endon",
+          "Wyre Forest",
+          "Worcestershire"
+        ]
+      }
+    },
+    {
+      "id": "GB-ROSSENDALE",
+      "country": "GB",
+      "region": "로센데일(로튼스털·베이컵)",
+      "regionEn": "ROSSENDALE  RAWTENSTALL  BACUP",
+      "population": 71000,
+      "lat": 53.7,
+      "lng": -2.28,
+      "radiusKm": 6,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 1609,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 321.72,
+          "fare": 0.6
+        }
+      ],
+      "timeUnitSec": 90,
+      "timeFare": 0.6,
+      "slowSpeedKmh": 12.87,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 00:00-06:00 (+50%)",
+          "startHour": 0,
+          "endHour": 6,
+          "percent": 50
+        },
+        {
+          "name": "Tariff 2 Sunday and statutory holidays (+50%)",
+          "startHour": 6,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 50
+        }
+      ],
+      "note": "로센데일(로튼스털·베이컵) 택시 요금입니다(2023-08-15 기준). 기본 3.50파운드(1609m 포함), km당 1.87파운드, 대기 시간당 24파운드입니다. 0~6시 50% 추가 / 일요일 6~24시 50% 추가. 로센데일 의회의 택시 최고 요금표입니다(2023년 8월 15일 시행). 처음 1마일(1609m)까지 3.50파운드, 그 뒤 321.8m(5분의 1마일)마다 0.60파운드(마일당 3파운드), 대기 1분마다 0.40파운드. 0~6시와 일요일·공휴일에는 50%가 더 붙습니다. 두 번째 승객부터 1명에 0.10파운드(다섯 번째부터 0.50파운드), 차 밖 짐 0.20파운드가 붙고, 성탄절·새해 연휴는 2배입니다. 로센데일 밖으로 가는 요금은 타기 전에 합의합니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.rossendale.gov.uk/downloads/file/13853/table-of-fares-for-hackney-carriages",
+      "effective": "2023-08-15",
+      "verified": "2026-12-26",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Rawtenstall",
+          "Bacup",
+          "Haslingden",
+          "Whitworth",
+          "Waterfoot",
+          "Helmshore",
+          "Rossendale"
+        ],
+        "exclude": [
+          "Worth",
+          "Send",
+          "County Durham",
+          "Durham",
+          "Spennymoor",
+          "East Renfrewshire",
+          "Scotland"
+        ]
+      }
+    },
+    {
+      "id": "GB-NUNEATON",
+      "country": "GB",
+      "region": "너니턴앤베드워스",
+      "regionEn": "NUNEATON AND BEDWORTH",
+      "population": 134000,
+      "lat": 52.52,
+      "lng": -1.468,
+      "radiusKm": 6,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.75,
+      "baseDistanceM": 805,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 184.64,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 0.25,
+      "slowSpeedKmh": 11.08,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 00:00-06:00 and bank holidays",
+          "startHour": 0,
+          "endHour": 6,
+          "percent": 39.96,
+          "baseFare": 4.75
+        }
+      ],
+      "note": "너니턴앤베드워스 택시 요금입니다(2023-04-01 기준). 기본 3.75파운드(805m 포함), km당 1.35파운드, 대기 시간당 15파운드입니다. 0~6시 기본 4.75파운드, km당 1.90파운드. 너니턴앤베드워스 의회의 택시 최고 요금표입니다(2023년 4월자, 의회 사이트의 현행 표). 처음 880야드(약 805m) 또는 4분 21초까지 3.75파운드, 그 뒤 202야드(약 185m)마다 0.25파운드(1마일 4.75파운드, 2마일 7파운드), 대기 1분마다 0.25파운드. 0~6시와 공휴일은 시작 4.75파운드에 202야드마다 0.35파운드입니다(공휴일은 반영하지 않음). 두 번째 승객부터 1명에 0.50파운드, 기사가 싣는 짐 하나에 0.30파운드가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.nuneatonandbedworth.gov.uk/downloads/file/1370/fare-table",
+      "effective": "2023-04-01",
+      "verified": "2026-12-26",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Nuneaton",
+          "Bedworth",
+          "Bulkington"
+        ],
+        "exclude": [
+          "Worth",
+          "Edworth",
+          "Eaton"
         ]
       }
     },
