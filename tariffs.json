@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 258,
+  "version": 259,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -57401,6 +57401,72 @@
         "exclude": [
           "Hampton",
           "Charlton"
+        ]
+      }
+    },
+    {
+      "id": "GB-SCOTBORDERS",
+      "country": "GB",
+      "region": "스코티시보더스(갤러실스·호익)",
+      "regionEn": "SCOTTISH BORDERS  GALASHIELS  HAWICK",
+      "population": 116000,
+      "lat": 55.55,
+      "lng": -2.75,
+      "radiusKm": 35,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 88,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 139.66,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 55,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 9.14,
+      "surcharges": [
+        {
+          "name": "Unsocial hours 22:00-06:00 (+25%)",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 25.14,
+          "baseFare": 3.7
+        }
+      ],
+      "note": "스코티시보더스(갤러실스·호익) 택시 요금입니다(2025-06-29 기준). 기본 3파운드(88m 포함), km당 1.43파운드, 대기 시간당 13.09파운드입니다. 22~6시 기본 3.70파운드, km당 1.79파운드. 스코티시보더스 의회의 택시 최고 요금표입니다(2025년 6월 29일 시행). 06~22시(승객 1~4명): 시작 3파운드(처음 96.78야드, 약 88m 포함), 그 뒤 152.76야드(약 140m)마다 0.20파운드(km당 약 1.43파운드), 대기는 95초 뒤부터 55초마다 0.20파운드. 22~06시는 시작 3.70파운드에 122야드(약 112m)마다 0.20파운드입니다. 5~8명이 타면 시작 4.50파운드(밤 5.50파운드)에 단위마다 0.30파운드이고, 성탄절·새해 연휴에는 더 높은 요금이 적용됩니다(반영하지 않음). 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.scotborders.gov.uk/downloads/file/468/current_taxi_tariffs",
+      "effective": "2025-06-29",
+      "verified": "2026-12-26",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Scotland"
+        ],
+        "cities": [
+          "Galashiels",
+          "Hawick",
+          "Peebles",
+          "Kelso",
+          "Selkirk",
+          "Jedburgh",
+          "Melrose",
+          "Eyemouth",
+          "Duns",
+          "Innerleithen",
+          "Coldstream",
+          "Lauder"
+        ],
+        "subregions": [
+          "Scottish Borders",
+          "The Scottish Borders"
+        ],
+        "exclude": [
+          "Melrose Park",
+          "Kelso, Washington"
         ]
       }
     },
