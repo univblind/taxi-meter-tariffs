@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 269,
+  "version": 270,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -48229,20 +48229,37 @@
       "baseDistanceM": 805,
       "distanceTiers": [
         {
+          "uptoM": 1610,
+          "unitM": 134.14,
+          "fare": 0.2
+        },
+        {
+          "uptoM": 3230,
+          "unitM": 270.02,
+          "fare": 0.3
+        },
+        {
           "uptoM": null,
-          "unitM": 75.41,
+          "unitM": 107.26,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 24,
-      "timeFare": 0.1,
+      "timeUnitSec": 60,
+      "timeFare": 0.25,
       "slowSpeedKmh": 11.31,
-      "surcharges": [],
-      "note": "이스트킬브라이드(사우스래너크셔) 택시 요금입니다(2026-11-05 기준). 기본 4.30파운드(805m 포함), km당 1.33파운드, 대기 시간당 15파운드입니다. 사우스래너크셔 의회가 이스트킬브라이드 구역에 정한 택시 요금입니다(2026년 11월 5일 시행): 처음 805m 4.30파운드, 2마일(약 3.2km) 평균 7.50파운드, 대기 분당 0.25파운드. 거리 요금의 간격은 공고 기사에 없어 2마일 요금에서 계산했습니다(km당 약 1.33파운드). 밤·축제 기간 요금은 따로 있지만 금액을 확인하지 못했습니다. 해밀턴 등 다른 구역은 요금이 조금 다릅니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://dmnews.co.uk/south-lanarkshire-approves-revised-east-kilbride-taxi-fares-from-5-november/",
+      "surcharges": [
+        {
+          "name": "Night 22:00-05:00 surcharge",
+          "startHour": 22,
+          "endHour": 5,
+          "flat": 0.8
+        }
+      ],
+      "note": "사우스래너크셔 의회의 이스트킬브라이드 구역 택시 요금표입니다(2026년 11월 5일 시행, 의회 페이지 확인). 처음 880야드(약 805m)까지 4.30파운드, 그 뒤 146.7야드마다 0.20파운드를 여섯 번, 이어서 295.3야드마다 0.30파운드를 여섯 번, 그 뒤로는 117.3야드마다 0.10파운드(2마일 약 7.50파운드), 대기 1분마다 0.25파운드. 밤 10시~새벽 5시에 타면 0.80파운드가 더 붙고, 금·토요일 밤에는 0.40파운드가 또 붙을 수 있습니다(뒤의 것은 반영하지 않음). 구역 밖으로 가면 3분의 1 할증, 성탄절·새해 연휴는 절반 할증입니다.",
+      "source": "https://www.southlanarkshire.gov.uk/taxiprivate-hire-car-licences-1/taxi-fare-review/3",
       "effective": "2026-11-05",
       "verified": "2026-12-21",
-      "confidence": "medium",
+      "confidence": "high",
       "match": {
         "regions": [
           "Scotland",
@@ -48251,7 +48268,8 @@
         "cities": [
           "East Kilbride"
         ]
-      }
+      },
+      "source2": "https://dmnews.co.uk/south-lanarkshire-approves-revised-east-kilbride-taxi-fares-from-5-november/"
     },
     {
       "id": "GB-DENBIGHSHIRE",
@@ -49561,9 +49579,9 @@
         }
       ],
       "note": "해밀턴(사우스래너크셔 해밀턴 구역) 택시 요금입니다(2025-09-26 기준). 기본 3.80파운드(805m 포함), km당 0.99파운드, 대기 시간당 15파운드입니다. 22~5시 1.30파운드 추가. 사우스래너크셔 의회가 정한 해밀턴 구역 택시 최고 요금입니다(2025년 9월 26일부터, 2026년 의회 공고에서 \"변경 없음\"으로 다시 확인): 처음 880야드(약 805m)까지 3.80파운드, 그 뒤 220야드마다 0.20파운드(km당 약 0.99파운드), 대기 1분마다 0.25파운드. 밤 22~5시에 타면 1.30파운드가 더 붙습니다. 해밀턴 구역 밖으로 가는 요금은 미리 따로 정합니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://publicnoticeportal.uk/notice/statutory/6a4f62f8fb7311c744cd0d46",
-      "effective": "2025-09-26",
-      "verified": "2026-12-23",
+      "source": "https://www.southlanarkshire.gov.uk/taxiprivate-hire-car-licences-1/taxi-fare-review/4",
+      "effective": "2026-11-05",
+      "verified": "2026-12-21",
       "confidence": "high",
       "match": {
         "regions": [
@@ -49594,31 +49612,31 @@
       "currency": "GBP",
       "symbol": "£",
       "decimals": 2,
-      "baseFare": 3.5,
+      "baseFare": 4,
       "baseDistanceM": 1609,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 80.45,
+          "unitM": 80.47,
           "fare": 0.13
         }
       ],
-      "timeUnitSec": 28.89,
-      "timeFare": 0.13,
+      "timeUnitSec": 60,
+      "timeFare": 0.3,
       "slowSpeedKmh": 10.02,
       "surcharges": [
         {
-          "name": "Night surcharge 00-07 (+1/3)",
+          "name": "Night 00:00-07:00 (+1/3)",
           "startHour": 0,
           "endHour": 7,
           "percent": 33.3
         }
       ],
-      "note": "래너크(사우스래너크셔 클라이즈데일 구역) 택시 요금입니다(2026-07-01 기준). 기본 3.50파운드(1609m 포함), km당 1.62파운드, 대기 시간당 16.20파운드입니다. 0~7시 33.3% 추가. 사우스래너크셔 의회가 정한 클라이즈데일 구역(래너크·칼루크 등) 택시 최고 요금입니다(2026년 의회 공고 기준 현행 값): 처음 1마일까지 3.50파운드, 그 뒤 88야드마다 0.13파운드(km당 약 1.62파운드), 대기 1분마다 0.27파운드. 자정~아침 7시에는 3분의 1이 더 붙습니다. 처음 1마일을 4파운드로, 대기를 분당 0.30파운드로 올리는 안이 2026년에 공고됐는데 시행 여부는 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://publicnoticeportal.uk/notice/statutory/6a4f9d516ffe32c0171eb551",
-      "effective": "2026-07-01",
-      "verified": "2026-12-23",
-      "confidence": "medium",
+      "note": "사우스래너크셔 의회의 클라이즈데일 구역(래너크·칼루크·비거) 택시 요금표입니다(2026년 11월 5일 시행, 의회 페이지 확인). 처음 1마일까지 4파운드, 그 뒤 88야드(약 80m)마다 0.13파운드(2마일 약 6.60파운드), 대기 1분마다 0.30파운드. 자정~7시에는 3분의 1이 더 붙습니다. 집 등으로 부르면 최대 10파운드의 호출 요금이 붙을 수 있고(미리 동의 필요), 세 번째 승객부터 1명에 0.15파운드, 스코틀랜드 공휴일에는 0.50파운드가 붙습니다(반영하지 않음).",
+      "source": "https://www.southlanarkshire.gov.uk/taxiprivate-hire-car-licences-1/taxi-fare-review/2",
+      "effective": "2026-11-05",
+      "verified": "2026-12-21",
+      "confidence": "high",
       "match": {
         "regions": [
           "Scotland"
@@ -49636,7 +49654,8 @@
         "exclude": [
           "Castle Douglas"
         ]
-      }
+      },
+      "source2": "https://publicnoticeportal.uk/notice/statutory/6a4f9d516ffe32c0171eb551"
     },
     {
       "id": "GB-CONWY",
@@ -57818,6 +57837,60 @@
           "Easton on the Hill",
           "Aston",
           "Easton-in-Gordano"
+        ]
+      }
+    },
+    {
+      "id": "GB-RUTHERGLEN",
+      "country": "GB",
+      "region": "캠버슬랭·러더글렌",
+      "regionEn": "CAMBUSLANG AND RUTHERGLEN",
+      "population": 62000,
+      "lat": 55.823,
+      "lng": -4.19,
+      "radiusKm": 4,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4.4,
+      "baseDistanceM": 805,
+      "distanceTiers": [
+        {
+          "uptoM": 3216,
+          "unitM": 89.29,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 120.77,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 20,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 16.07,
+      "surcharges": [
+        {
+          "name": "Night 22:00-05:00 surcharge",
+          "startHour": 22,
+          "endHour": 5,
+          "flat": 1.5
+        }
+      ],
+      "note": "캠버슬랭·러더글렌 택시 요금입니다(2026-11-05 기준). 기본 4.40파운드(805m 포함), 3.216km까지 km당 1.12파운드, 그 뒤 km당 0.83파운드, 대기 시간당 18파운드입니다. 22~5시 1.50파운드 추가. 사우스래너크셔 의회의 캠버슬랭·러더글렌 구역 택시 요금표입니다(2026년 11월 5일 시행). 처음 880야드(약 805m)까지 4.40파운드, 그 뒤 293야드(약 268m)마다 0.30파운드를 아홉 번까지, 그 뒤로는 264야드(약 241m)마다 0.20파운드(2마일 약 7.10파운드), 대기 1분마다 0.30파운드. 밤 10시~새벽 5시에 타면 1.50파운드가 더 붙습니다. 세 번째 승객부터 1명에 0.10파운드가 붙고, 성탄절·새해 연휴는 3분의 1 할증입니다(반영하지 않음). 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.southlanarkshire.gov.uk/taxiprivate-hire-car-licences-1/taxi-fare-review",
+      "effective": "2026-11-05",
+      "verified": "2026-12-26",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Scotland"
+        ],
+        "cities": [
+          "Rutherglen",
+          "Cambuslang",
+          "Burnside",
+          "Halfway"
         ]
       }
     },
