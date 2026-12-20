@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 170,
+  "version": 171,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -50297,6 +50297,140 @@
         ],
         "exclude": [
           "Chester"
+        ]
+      }
+    },
+    {
+      "id": "GB-SHROPSHIRE",
+      "country": "GB",
+      "region": "슈롭셔(슈루즈베리·오즈웨스트리·러들로)",
+      "regionEn": "SHROPSHIRE  SHREWSBURY  OSWESTRY  LUDLOW",
+      "population": 323000,
+      "lat": 52.62,
+      "lng": -2.75,
+      "radiusKm": 25,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 6,
+      "baseDistanceM": 1609,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.9,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 40,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 14.48,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 23-07",
+          "startHour": 23,
+          "endHour": 7,
+          "percent": 49.96,
+          "baseFare": 6.5
+        },
+        {
+          "name": "Tariff 2 Sunday",
+          "startHour": 7,
+          "endHour": 23,
+          "days": [
+            0
+          ],
+          "percent": 49.96,
+          "baseFare": 6.5
+        }
+      ],
+      "note": "슈롭셔(슈루즈베리·오즈웨스트리·러들로) 택시 요금입니다(2024-10-17 기준). 기본 6파운드(1609m 포함), km당 1.24파운드, 대기 시간당 18파운드입니다. 23~7시 기본 6.50파운드, km당 1.86파운드 / 일요일 7~23시 기본 6.50파운드, km당 1.86파운드. 슈롭셔 의회가 정한 택시 최고 요금입니다(2024년 10월 17일부터, 의회 문서의 요금표 원문 확인): 월~토 낮(7~23시)에는 처음 1마일까지 6파운드, 그 뒤 176야드마다 0.20파운드(마일당 2파운드, km당 약 1.24파운드), 대기 30초마다 0.15파운드. 밤 23~7시와 일요일·공휴일에는 처음 1마일 6.50파운드, 그 뒤 176야드마다 0.30파운드(마일당 3파운드), 대기 30초마다 0.25파운드. 5명 이상 타는 승합 택시는 더 비쌉니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://next.shropshire.gov.uk/media/wr5jxcsu/meter-calibration-certificate.pdf",
+      "effective": "2024-10-17",
+      "verified": "2026-12-23",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Shrewsbury",
+          "Oswestry",
+          "Bridgnorth",
+          "Ludlow",
+          "Market Drayton",
+          "Church Stretton",
+          "Shifnal",
+          "Much Wenlock",
+          "Bishop's Castle",
+          "Craven Arms",
+          "Broseley",
+          "Albrighton",
+          "Cleobury Mortimer",
+          "Bayston Hill"
+        ],
+        "exclude": [
+          "Stretton",
+          "Mark",
+          "Hill",
+          "Etton",
+          "Church"
+        ]
+      }
+    },
+    {
+      "id": "GB-RUGBY",
+      "country": "GB",
+      "region": "럭비",
+      "regionEn": "RUGBY",
+      "population": 78000,
+      "lat": 52.37,
+      "lng": -1.262,
+      "radiusKm": 7,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 402,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.9,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 39.24,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 14.76,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 00-06",
+          "startHour": 0,
+          "endHour": 6,
+          "percent": 49.96,
+          "baseFare": 5.1
+        }
+      ],
+      "note": "럭비 택시 요금입니다(2022-03-01 기준). 기본 3.50파운드(402m 포함), km당 1.24파운드, 대기 시간당 18.35파운드입니다. 0~6시 기본 5.10파운드, km당 1.86파운드. 럭비 의회가 정한 택시 최고 요금입니다(2022년 3월 1일 시행, 의회 사이트에 현행으로 실려 있음): 낮(6~24시)에는 처음 440야드(약 402m)까지 3.50파운드, 그 뒤 176야드마다 0.20파운드(km당 약 1.24파운드), 대기 약 39초마다 0.20파운드. 자정~아침 6시와 공휴일에는 기본 5.10파운드, 176야드마다 0.30파운드입니다. 시 밖으로 나가도 같은 요금표로 계산합니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.rugby.gov.uk/w/hackney-carriage-fares",
+      "effective": "2022-03-01",
+      "verified": "2026-12-23",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Rugby",
+          "Dunchurch",
+          "Bilton",
+          "Hillmorton",
+          "Long Lawford"
+        ],
+        "exclude": [
+          "Ilton",
+          "Hill",
+          "Ford",
+          "Church"
         ]
       }
     },
