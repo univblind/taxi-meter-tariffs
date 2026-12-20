@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 280,
+  "version": 281,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -43002,7 +43002,8 @@
           "Livingston",
           "Broxburn",
           "Dunfermline",
-          "Innerleithen"
+          "Innerleithen",
+          "North Queensferry"
         ]
       }
     },
@@ -58098,6 +58099,82 @@
           "Wroughton",
           "Stratton St Margaret",
           "Blunsdon"
+        ]
+      }
+    },
+    {
+      "id": "GB-FIFE",
+      "country": "GB",
+      "region": "파이프",
+      "regionEn": "FIFE",
+      "population": 257000,
+      "lat": 56.2,
+      "lng": -3.15,
+      "radiusKm": 32,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.78,
+      "baseDistanceM": 549,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 137.17,
+          "fare": 0.21
+        }
+      ],
+      "timeUnitSec": 50.4,
+      "timeFare": 0.21,
+      "slowSpeedKmh": 9.8,
+      "surcharges": [
+        {
+          "name": "Stage 2 night 22:00-06:00",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 33.31,
+          "baseFare": 4.95
+        }
+      ],
+      "note": "파이프 택시 요금입니다(2026-05-25 기준). 기본 3.78파운드(549m 포함), km당 1.53파운드, 대기 시간당 15파운드입니다. 22~6시 기본 4.95파운드, km당 2.04파운드. 파이프 의회(던펌린·커콜디·글렌로시스·세인트앤드루스 등)의 택시 요금판입니다(2026년 5월 25일 시행, 의회 문서 확인). 06~22시: 처음 600야드(약 549m)까지 3.78파운드, 그 뒤 150야드(약 137m)마다 0.21파운드, 대기 48초마다 0.20파운드(시간당 15파운드). 22~06시에 타거나 파이프 밖으로 나가면 처음 4.95파운드에 150야드마다 0.28파운드입니다. 성탄절·새해 연휴는 50%가 더 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.fife.gov.uk/__data/assets/file/0022/42628/Fare-Scales-notice-2026.pdf",
+      "effective": "2026-05-25",
+      "verified": "2026-12-26",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Scotland"
+        ],
+        "subregions": [
+          "Fife"
+        ],
+        "cities": [
+          "Dunfermline",
+          "Kirkcaldy",
+          "Glenrothes",
+          "St Andrews",
+          "Saint Andrews",
+          "Rosyth",
+          "Leven",
+          "Methil",
+          "Cowdenbeath",
+          "Buckhaven",
+          "Inverkeithing",
+          "Burntisland",
+          "Dalgety Bay",
+          "Cupar",
+          "Lochgelly",
+          "Kelty",
+          "Anstruther",
+          "Tayport",
+          "Kincardine",
+          "Cardenden",
+          "Ballingry",
+          "Kennoway",
+          "Newport-on-Tay",
+          "Leuchars",
+          "Kinghorn",
+          "Aberdour",
+          "North Queensferry"
         ]
       }
     },
