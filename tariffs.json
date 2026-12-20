@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 161,
+  "version": 162,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -43905,7 +43905,7 @@
       "symbol": "£",
       "decimals": 2,
       "baseFare": 4,
-      "baseDistanceM": 91.39999999999999,
+      "baseDistanceM": 91.4,
       "distanceTiers": [
         {
           "uptoM": null,
@@ -43913,14 +43913,21 @@
           "fare": 0.2
         }
       ],
-      "timeUnitSec": 3600,
-      "timeFare": 0,
+      "timeUnitSec": 60,
+      "timeFare": 0.3,
       "slowSpeedKmh": 0,
-      "surcharges": [],
-      "note": "뉴포트 택시 요금(참고용)입니다(2022-09-01 기준). 기본 4파운드(91.39999999999999m 포함), km당 1.29파운드입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://newport.gov.uk/business/licences-and-permits/road-transport-and-street-works/taxi-licensing",
-      "effective": "2022-09-01",
-      "confidence": "low",
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 23-06",
+          "startHour": 23,
+          "endHour": 6,
+          "baseFare": 5
+        }
+      ],
+      "note": "뉴포트 시의회가 정한 택시 최고 요금입니다(2026년 10월 5일 시행, 시의 법정 공고 원문 확인): 처음 100야드(약 91m)까지 4파운드, 그 뒤 170야드마다 0.20파운드(km당 약 1.29파운드), 대기 60초마다 0.30파운드. 밤 23~6시에는 기본이 5파운드입니다. 공휴일에는 한 번 3파운드, 성탄절·새해 전후에는 7파운드가 더 붙습니다. 5번째 손님부터 한 사람에 2파운드, 동물은 2파운드이고 짐·유모차·휠체어는 무료입니다. 공고 뒤 확정본은 확인하지 못했습니다.",
+      "source": "https://publicnoticeportal.uk/notice/statutory/6aad06ef1cc05b4bc7aa6ee7",
+      "effective": "2026-10-05",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Wales"
@@ -43928,7 +43935,8 @@
         "cities": [
           "Newport"
         ]
-      }
+      },
+      "verified": "2026-12-20"
     },
     {
       "id": "GB-BRADFORD",
