@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 268,
+  "version": 269,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -47005,15 +47005,45 @@
           "fare": 0.35
         }
       ],
-      "timeUnitSec": 3600,
-      "timeFare": 0,
+      "timeUnitSec": 16.36,
+      "timeFare": 0.1,
       "slowSpeedKmh": 0,
-      "surcharges": [],
-      "note": "머리(엘긴) 택시 요금입니다(2026-11-30 기준). 기본 4파운드(1609m 포함), km당 2.18파운드입니다. 대기 요금과 밤·공휴일 할증은 확인하지 못해 넣지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://newsroom.moray.gov.uk/news/maximum-moray-taxi-fares-to-increase-from-november",
+      "surcharges": [
+        {
+          "name": "Night 00:00-07:00 surcharge",
+          "startHour": 0,
+          "endHour": 7,
+          "flat": 1.87
+        },
+        {
+          "name": "Evening 19:00-24:00 surcharge (Mon-Sat)",
+          "startHour": 19,
+          "endHour": 24,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "flat": 1.1
+        },
+        {
+          "name": "Sunday and bank holidays 07:00-24:00 surcharge",
+          "startHour": 7,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "flat": 1.65
+        }
+      ],
+      "note": "머리 의회의 택시 최고 요금표입니다(2026년 11월 10일자 공고, 11월 30일 시행). 처음 1마일(1760야드)까지 4파운드, 그 뒤 0.1마일(176야드)마다 0.35파운드(마일당 3.50파운드), 대기 시간당 22파운드(손님에게 도착을 알린 뒤 5분부터). 한 번 탈 때 붙는 할증: 월~토 19~24시 1.10파운드, 0~7시 1.87파운드, 일요일·공휴일 07~24시 1.65파운드(하나만 적용). 5명 이상이 타면 50%, 예약하면 0.55파운드가 더 붙고, 성탄절·새해 연휴는 50% 할증에 최저 7.10파운드입니다(반영하지 않음). 머리 밖으로 가는 요금은 타기 전에 합의합니다.",
+      "source": "https://www.moray.gov.uk/media/bs1jma41/file161733.pdf",
       "effective": "2026-11-30",
-      "verified": "2026-12-18",
-      "confidence": "medium",
+      "verified": "2026-12-21",
+      "confidence": "high",
       "match": {
         "regions": [
           "Scotland"
@@ -47025,7 +47055,8 @@
           "Lossiemouth",
           "Moray"
         ]
-      }
+      },
+      "source2": "https://newsroom.moray.gov.uk/news/maximum-moray-taxi-fares-to-increase-from-november"
     },
     {
       "id": "GB-FALKIRK",
@@ -48131,8 +48162,8 @@
       "timeFare": 0,
       "slowSpeedKmh": 0,
       "surcharges": [],
-      "note": "노스래너크셔(머더웰·코트브리지·컴버놀드) 택시 요금입니다(2026-11-23 기준). 기본 3파운드(805m 포함), km당 1.19파운드입니다. 노스래너크셔 의회의 택시 최고 요금입니다: 처음 805m 3파운드, 그 뒤 84m마다 0.10파운드(km당 약 1.19파운드). 2026년 11월에 처음 752m 3.40파운드, 79m마다 0.10파운드로 올리는 안(약 9.3% 인상)이 공고됐지만 아직 시행 전입니다. 대기 요금과 밤 요금은 확인하지 못해 넣지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://dmnews.co.uk/north-lanarkshire-publishes-proposed-taxi-fare-scale-after-committee-approval/",
+      "note": "노스래너크셔(머더웰·코트브리지·컴버놀드) 의회의 택시 최고 요금입니다. 2026년 말까지: 처음 805m 3파운드, 그 뒤 84m마다 0.10파운드(2024년 5월 1일 시행 요금, 대기 요금은 확인하지 못해 넣지 않음). **2027년 1월 1일부터**(2026년 11월 18일 위원회 확정, 의회 공고): 처음 822야드(약 752m)까지 3.40파운드, 그 뒤 86야드(약 79m)마다 0.10파운드, 대기 30초마다 0.10파운드, 0~5시에는 한 번에 1파운드가 더 붙습니다. 성탄절·새해 연휴는 미터 요금의 1.5배, 5명 이상을 태우는 대형차는 1파운드가 붙습니다(반영하지 않음). 앱은 날짜에 맞춰 새 요금으로 자동으로 바뀝니다.",
+      "source": "https://www.northlanarkshire.gov.uk/sites/default/files/2026-11/Public%20Notice%20-%20Proposed%20Taxi%20Fare%20Tariff.pdf",
       "effective": "2026-11-23",
       "verified": "2026-12-21",
       "confidence": "medium",
@@ -48152,7 +48183,35 @@
           "Shotts",
           "Viewpark"
         ]
-      }
+      },
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "baseFare": 3.4,
+            "baseDistanceM": 752,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 78.64,
+                "fare": 0.1
+              }
+            ],
+            "timeFare": 0.1,
+            "timeUnitSec": 30,
+            "surcharges": [
+              {
+                "name": "Night 00:00-05:00 (+£1.00 per hire)",
+                "startHour": 0,
+                "endHour": 5,
+                "flat": 1
+              }
+            ],
+            "source": "https://www.northlanarkshire.gov.uk/sites/default/files/2026-11/Public%20Notice%20-%20Proposed%20Taxi%20Fare%20Tariff.pdf"
+          }
+        }
+      ],
+      "source2": "https://dmnews.co.uk/north-lanarkshire-publishes-proposed-taxi-fare-scale-after-committee-approval/"
     },
     {
       "id": "GB-EASTKILBRIDE",
