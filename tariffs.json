@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 198,
+  "version": 199,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -53935,6 +53935,121 @@
           "Rishton",
           "Clayton-le-Moors",
           "Hyndburn"
+        ]
+      }
+    },
+    {
+      "id": "GB-WARWICK",
+      "country": "GB",
+      "region": "워릭(레밍턴스파·워릭·케닐워스)",
+      "regionEn": "WARWICK DISTRICT  LEAMINGTON SPA  WARWICK  KENILWORTH",
+      "population": 148000,
+      "lat": 52.289,
+      "lng": -1.536,
+      "radiusKm": 4,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4.4,
+      "baseDistanceM": 1127,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.98,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 50,
+      "timeFare": 0.25,
+      "slowSpeedKmh": 11.59,
+      "surcharges": [
+        {
+          "name": "Tariff 2 evening 22-06",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 60.01,
+          "baseFare": 6.65
+        }
+      ],
+      "note": "워릭(레밍턴스파·워릭·케닐워스) 택시 요금입니다(2024-04-01 기준). 기본 4.40파운드(1127m 포함), km당 1.55파운드, 대기 시간당 18파운드입니다. 22~6시 기본 6.65파운드, km당 2.49파운드. 워릭 의회가 정한 택시 최고 요금입니다(2024년 4월 요금표, 의회 사이트 확인): 낮(6~22시)에는 처음 0.7마일(약 1.1km)까지 4.40파운드, 그 뒤 0.1마일(약 161m)마다 0.25파운드(km당 약 1.55파운드), 대기 30초에 0.15파운드. 밤 22~6시와 공휴일에는 기본 6.65파운드, 0.1마일마다 0.40파운드, 대기 30초에 0.20파운드. 5명 이상이 타면 한 단계 높은 요금이 적용됩니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.warwickdc.gov.uk/download/downloads/id/2058/hackney_carriage_fare_card.pdf",
+      "effective": "2024-04-01",
+      "verified": "2026-12-24",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Royal Leamington Spa",
+          "Leamington Spa",
+          "Leamington",
+          "Warwick",
+          "Kenilworth",
+          "Whitnash"
+        ],
+        "exclude": [
+          "Worth",
+          "Wick"
+        ]
+      }
+    },
+    {
+      "id": "GB-TONBRIDGEMALLING",
+      "country": "GB",
+      "region": "톤브리지앤몰링(톤브리지)",
+      "regionEn": "TONBRIDGE AND MALLING  TONBRIDGE",
+      "population": 132000,
+      "lat": 51.195,
+      "lng": 0.274,
+      "radiusKm": 4,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 1073,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 107.3,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 24,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 16.1,
+      "surcharges": [
+        {
+          "name": "Night 23:30-06 +50%",
+          "startHour": 23.5,
+          "endHour": 6,
+          "percent": 50
+        }
+      ],
+      "note": "톤브리지앤몰링(톤브리지) 택시 요금입니다(2025 기준). 기본 5파운드(1073m 포함), km당 1.86파운드, 대기 시간당 30파운드입니다. 23.5~6시 50% 추가. 톤브리지앤몰링 의회의 현행 택시 요금표입니다(의회 사이트 확인, 시행일은 페이지에 없음): 처음 2/3마일(3,520피트, 약 1.07km)까지 5파운드, 그 뒤 352피트(약 107m)마다 0.20파운드(km당 약 1.86파운드), 대기 24초마다 0.20파운드. 밤 23시 30분~6시와 공휴일에는 50% 비싸고(성탄절 100%), 5명 이상이 타도 50% 비쌉니다. 카드 결제 수수료는 받을 수 없습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.tmbc.gov.uk/licensing/taxi-fare-chart",
+      "effective": "2025",
+      "verified": "2026-12-24",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Tonbridge",
+          "West Malling",
+          "Snodland",
+          "Aylesford",
+          "Kings Hill",
+          "Borough Green",
+          "Tonbridge and Malling"
+        ],
+        "exclude": [
+          "Wisborough Green",
+          "Sutton Bridge",
+          "Hill",
+          "Ford",
+          "Bridge"
         ]
       }
     },
