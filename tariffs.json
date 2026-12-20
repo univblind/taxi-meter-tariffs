@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 230,
+  "version": 231,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -43895,7 +43895,7 @@
       "slowSpeedKmh": 20,
       "surcharges": [
         {
-          "name": "Tariff 3 night 22:00-05:00 and bank holidays (inferred)",
+          "name": "Tariff 3 night 22:00-05:00 and bank holidays",
           "startHour": 22,
           "endHour": 5,
           "percent": 30.77,
@@ -43927,10 +43927,10 @@
           "baseFare": 3.5
         }
       ],
-      "note": "카디프 택시 요금(참고용)입니다(2022-09-01 기준). 기본 3.50파운드(228.6m 포함), km당 1.29파운드, 대기 시간당 27파운드입니다. 월·화·수·목·금요일 20~22시 km당 1.46파운드 / 토·일요일 5~22시 km당 1.46파운드 / 22~5시 km당 1.68파운드. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.cardiff.gov.uk/article/4821/Hackney-carriages",
+      "note": "카디프 시의회의 택시 요금표입니다(의회 사이트의 현행 표, 2022년 9월 인상분). 평일 05~20시: 처음 250야드(약 229m)까지 3.50파운드, 그 뒤 170야드(약 155m)마다 0.20파운드, 대기 40초마다 0.30파운드. 평일 20~22시와 토·일요일 05~22시는 150야드마다 0.20파운드(대기 35초마다 0.30파운드), 매일 22~05시와 공휴일은 130야드마다 0.20파운드(대기 30초마다 0.30파운드)입니다. 5명째 승객부터 1명에 1파운드, 성탄절·새해 연휴에는 3파운드가 붙습니다(반영하지 않음). 카디프 안에서는 반드시 미터를 써야 합니다.",
+      "source": "https://www.cardiff.gov.uk/hackneycarriages",
       "effective": "2022-09-01",
-      "confidence": "low",
+      "confidence": "high",
       "match": {
         "regions": [
           "Wales"
@@ -43938,7 +43938,8 @@
         "cities": [
           "Cardiff"
         ]
-      }
+      },
+      "verified": "2026-12-20"
     },
     {
       "id": "GB-ABERDEEN",
@@ -44905,18 +44906,35 @@
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 83.82,
-          "fare": 0.1
+          "unitM": 100.58,
+          "fare": 0.12
         }
       ],
-      "timeUnitSec": 3600,
-      "timeFare": 0,
-      "slowSpeedKmh": 0,
-      "surcharges": [],
-      "note": "샌드웰 택시 요금(참고용)입니다(2022-05-10 기준). 기본 5파운드(1609.34m 포함), km당 1.19파운드입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.taxi-point.co.uk/post/rising-cabbie-costs-three-more-taxi-licensing-authorities-announce-rise-in-tariffs",
-      "effective": "2022-05-10",
-      "confidence": "low",
+      "timeUnitSec": 27,
+      "timeFare": 0.12,
+      "slowSpeedKmh": 13.41,
+      "surcharges": [
+        {
+          "name": "Mileage tariff 2 (22:00-06:00)",
+          "startHour": 22,
+          "endHour": 6,
+          "baseFare": 5.8,
+          "percent": 50
+        },
+        {
+          "name": "Sundays and bank holidays 06:00-22:00",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "flat": 0.5
+        }
+      ],
+      "note": "샌드웰(웨스트브로미치·올드버리·스메딕) 의회의 택시 요금표입니다(2022년 5월 19일 시행, 의회 사이트의 현행 요금 카드). 06~22시: 처음 1마일(약 1.6km)까지 5파운드, 그 뒤 110야드(약 101m)마다 0.12파운드(마일당 1.92파운드), 대기 시간당 16파운드. 22~06시: 처음 1마일 5.80파운드, 110야드마다 0.18파운드(마일당 2.88파운드), 대기 시간당 24파운드. 일요일·공휴일 06~22시에는 0.50파운드가 붙습니다. 5명째 승객부터(7살 넘는 사람)는 밤 요금이 적용되고, 성탄 전야·성탄절·박싱데이와 새해 전야 18시~새해 첫날 6시는 낮 요금의 2배입니다(반영하지 않음).",
+      "source": "https://www.sandwell.gov.uk/taxi-private-hire/hackney-carriage-fare-card-location-taxi-ranks",
+      "effective": "2022-05-19",
+      "confidence": "high",
       "match": {
         "regions": [
           "England"
@@ -44939,7 +44957,8 @@
           "Bury",
           "Bridge"
         ]
-      }
+      },
+      "verified": "2026-12-20"
     },
     {
       "id": "GB-SUNDERLAND",
@@ -45576,46 +45595,30 @@
       "currency": "GBP",
       "symbol": "£",
       "decimals": 2,
-      "baseFare": 3.4,
-      "baseDistanceM": 228.6,
+      "baseFare": 6,
+      "baseDistanceM": 2139.7,
       "distanceTiers": [
         {
-          "uptoM": 1325.9,
-          "unitM": 274.32,
-          "fare": 0.4
-        },
-        {
-          "uptoM": 5897.9,
-          "unitM": 182.88,
-          "fare": 0.2
-        },
-        {
           "uptoM": null,
-          "unitM": 121.62,
-          "fare": 0.2
+          "unitM": 178.31,
+          "fare": 0.3
         }
       ],
-      "timeUnitSec": 60,
-      "timeFare": 0.2,
-      "slowSpeedKmh": 10.97,
+      "timeUnitSec": 72,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 8.92,
       "surcharges": [
         {
-          "name": "Rate 2 (22:00-24:00)",
-          "startHour": 22,
-          "endHour": 24,
-          "baseFare": 3.8
-        },
-        {
-          "name": "Rate 3 (00:00-05:00)",
-          "startHour": 0,
+          "name": "Fare rate 2 (21:00-05:00)",
+          "startHour": 21,
           "endHour": 5,
-          "baseFare": 5.4
+          "baseFare": 8
         }
       ],
-      "note": "슬라우 의회의 택시 최고 요금표입니다(2022년 11월 시행, 의회의 2025년 7월 위원회 보고서가 현행 요금으로 확인). 05~22시: 처음 250야드(약 229m)까지 3.40파운드, 그 뒤 요금이 5파운드가 될 때까지 300야드마다 0.40파운드, 10파운드가 될 때까지 200야드마다 0.20파운드, 그 뒤로는 133야드마다 0.20파운드입니다(2마일 약 7.20파운드). 대기는 1분에 0.20파운드. 22~24시는 기본 3.80파운드, 0~5시는 기본 5.40파운드입니다. 어른 4명이 타면 0.40파운드, 큰 짐 하나에 0.40파운드가 붙고, 5명 이상(대형차)과 성탄절·새해 요금은 더 높습니다(반영하지 않음). 택시 업계가 2025년 2월 인상을 요청해 2025년 7월 위원회에서 다뤘는데 결과를 확인하지 못했으므로, 실제 요금이 이보다 높을 수 있습니다.",
-      "source": "https://civico.net/slough/documents/74231774/download",
-      "effective": "2022-11-09",
-      "confidence": "medium",
+      "note": "슬라우 의회의 택시 최고 요금표입니다(의회 사이트의 현행 표 — 2025년 7월 위원회가 다룬 새 요금 체계). 05~21시: 처음 2340야드(약 2.14km) 또는 864초까지 6파운드, 그 뒤 195야드(약 178m) 또는 72초마다 0.30파운드(km당 약 1.68파운드, 대기 시간당 15파운드). 21~05시는 시작 요금이 8파운드이고 그 뒤 요금은 같습니다. 어른 4명이 타면 0.40파운드, 20kg 넘는 큰 짐 하나에 0.60파운드, 자전거·반려동물은 2파운드가 붙습니다. 어른 5명 이상이 대형차에 타면 시작 7.50파운드(밤 9파운드)에 195야드마다 0.40파운드이고, 성탄절·새해 연휴에는 더 높은 요금이 따로 있습니다(반영하지 않음). 슬라우 밖으로 가는 요금은 타기 전에 정할 수 있습니다.",
+      "source": "https://www.slough.gov.uk/licences-permits/taxi-information/2",
+      "effective": "2025",
+      "confidence": "high",
       "match": {
         "regions": [
           "England"
