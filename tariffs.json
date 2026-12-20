@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 216,
+  "version": 217,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -44406,10 +44406,10 @@
           "baseFare": 3.6
         }
       ],
-      "note": "더비 택시 요금(참고용)입니다(2023-01-03 기준). 기본 3.20파운드, km당 1.24파운드, 대기 시간당 12파운드입니다. 일·월·화·수·목요일 22~6시 기본 3.60파운드, 1.6093km까지 km당 1.24파운드, 그 뒤 km당 1.37파운드 / 금·토요일 18~22시 기본 3.60파운드, 1.6093km까지 km당 1.24파운드, 그 뒤 km당 1.37파운드 / 금·토요일 22~6시 기본 3.80파운드, 1.6093km까지 km당 1.24파운드, 그 뒤 km당 1.49파운드. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "note": "더비 시의회의 택시 요금표입니다(2023-01-03 기준). 기본 3.20파운드, km당 1.24파운드, 대기 시간당 12파운드입니다. 일·월·화·수·목요일 22~6시 기본 3.60파운드, 1.6093km까지 km당 1.24파운드, 그 뒤 km당 1.37파운드 / 금·토요일 18~22시 기본 3.60파운드, 1.6093km까지 km당 1.24파운드, 그 뒤 km당 1.37파운드 / 금·토요일 22~6시 기본 3.80파운드, 1.6093km까지 km당 1.24파운드, 그 뒤 km당 1.49파운드. 시의회 사이트에 실린 현행 요금표와 같은 값입니다(2026-12-20 확인). 5명 이상이 타면 기본요금이 2파운드 더 높고, 성탄절·새해 연휴 요금은 따로 있습니다(반영하지 않음). 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
       "source": "https://www.derby.gov.uk/media/derbycitycouncil/contentassets/documents/licences/taxis/hackney-carriage-fare-table.pdf",
       "effective": "2023-01-03",
-      "confidence": "low",
+      "confidence": "medium",
       "match": {
         "regions": [
           "England"
@@ -44423,7 +44423,8 @@
           "Staveley i Derbyshire",
           "Ripley i Derbyshire"
         ]
-      }
+      },
+      "verified": "2026-12-20"
     },
     {
       "id": "GB-SOUTHEND",
@@ -48226,23 +48227,50 @@
       "currency": "GBP",
       "symbol": "£",
       "decimals": 2,
-      "baseFare": 2.9,
-      "baseDistanceM": 0,
+      "baseFare": 3.4,
+      "baseDistanceM": 145,
       "distanceTiers": [
         {
+          "uptoM": 4269,
+          "unitM": 164.96,
+          "fare": 0.2
+        },
+        {
           "uptoM": null,
-          "unitM": 149.7,
+          "unitM": 149.6,
           "fare": 0.2
         }
       ],
-      "timeUnitSec": 3600,
-      "timeFare": 0,
-      "slowSpeedKmh": 0,
-      "surcharges": [],
-      "note": "캐슬포인트(캔비아일랜드·벤플리트) 택시 요금(참고용)입니다(2024-01-01 기준). 기본 2.90파운드, km당 1.34파운드입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 캐슬포인트 의회가 의견 수렴 자료에 실은 현행(2024년) 낮 요금 예시에서 계산한 참고용 요금입니다: 2마일 7.20파운드, 6마일 15.80파운드, 10마일 24.40파운드로, 약 2.90파운드에 1마일당 2.15파운드(km당 약 1.34파운드)가 붙는 셈입니다. 실제 기본요금과 간격은 확인하지 못해 짧은 거리는 조금 다를 수 있습니다. 약 10% 인상안(2마일 8파운드)이 의견 수렴 중이고, 저녁·밤·성탄절에는 더 비쌉니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://dmnews.co.uk/castle-point-consults-on-proposed-10-2-hackney-carriage-fare-increase/",
-      "effective": "2024-01-01",
-      "confidence": "low",
+      "timeUnitSec": 45,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 13.2,
+      "surcharges": [
+        {
+          "name": "Tariff 2 (20:00-24:00)",
+          "startHour": 20,
+          "endHour": 24,
+          "baseFare": 5.4
+        },
+        {
+          "name": "Tariff 2 (Sundays and public holidays)",
+          "startHour": 6,
+          "endHour": 20,
+          "days": [
+            0
+          ],
+          "baseFare": 5.4
+        },
+        {
+          "name": "Tariff 3 (00:00-06:00)",
+          "startHour": 0,
+          "endHour": 6,
+          "baseFare": 6.4
+        }
+      ],
+      "note": "캐슬포인트(캔비아일랜드·벤플리트) 의회의 택시 요금표입니다(2024년 4월). 06~20시: 처음 158.6야드(약 145m) 또는 2분까지 3.40파운드, 그 뒤 요금이 8.40파운드가 될 때까지 180.4야드(약 165m) 또는 45초마다 0.20파운드, 그 뒤로는 163.6야드(약 150m) 또는 33초마다 0.20파운드입니다(2마일 7.20파운드). 20~24시와 일요일·공휴일은 2파운드, 0~6시는 3파운드가 더 붙습니다. 두 번째 승객부터 1명에 0.40파운드, 짐 하나에 0.40파운드가 붙고, 5~8인승 대형차는 1.5배, 성탄절·새해 연휴는 2배입니다(반영하지 않음).",
+      "source": "https://www.castlepoint.gov.uk/documents/d/guest/taxi-fare-increase-fare-chart-2024-pdf",
+      "effective": "2024-04",
+      "confidence": "high",
       "match": {
         "regions": [
           "England",
@@ -48258,7 +48286,9 @@
           "Leigh",
           "Fleet"
         ]
-      }
+      },
+      "source2": "https://www.castlepoint.gov.uk/taxi-and-private-hire-information-for-the-public",
+      "verified": "2026-12-20"
     },
     {
       "id": "GB-ABERDEENSHIRE",
@@ -49969,22 +49999,47 @@
       "symbol": "£",
       "decimals": 2,
       "baseFare": 4.5,
-      "baseDistanceM": 1609,
+      "baseDistanceM": 1609.34,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 64.39,
-          "fare": 0.1
+          "unitM": 160.93,
+          "fare": 0.25
         }
       ],
-      "timeUnitSec": 20,
-      "timeFare": 0.1,
+      "timeUnitSec": 60,
+      "timeFare": 0.3,
       "slowSpeedKmh": 11.59,
-      "surcharges": [],
-      "note": "카마던셔(라넬리·카마던) 택시 요금(참고용)입니다(2023-01-01 기준). 기본 4.50파운드(1609m 포함), km당 1.55파운드, 대기 시간당 18파운드입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 카마던셔 택시 요금(참고용)입니다. 이웃 케레디기온 의회가 2026년에 정리한 비교표의 값입니다(카마던셔 2023년 요금): 처음 1마일까지 4.50파운드, 그 뒤 마일당 2.50파운드(km당 약 1.55파운드), 대기 분당 0.30파운드. 카마던셔 의회의 요금표 원문은 확인하지 못했고, 밤·공휴일 요금은 넣지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.ceredigion.llyw.cymru/your-council/consultations/closed-campaigns/proposed-taxi-fare-increase-in-ceredigion/",
-      "effective": "2023-01-01",
-      "confidence": "low",
+      "surcharges": [
+        {
+          "name": "Tariff 2 (20:00-24:00)",
+          "startHour": 20,
+          "endHour": 24,
+          "baseFare": 4.7,
+          "percent": 20
+        },
+        {
+          "name": "Tariff 2 (Sundays and bank holidays)",
+          "startHour": 6,
+          "endHour": 20,
+          "days": [
+            0
+          ],
+          "baseFare": 4.7,
+          "percent": 20
+        },
+        {
+          "name": "Tariff 3 (00:00-06:00)",
+          "startHour": 0,
+          "endHour": 6,
+          "baseFare": 5.15,
+          "percent": 40
+        }
+      ],
+      "note": "카마던셔(라넬리·카마던) 의회의 택시 최고 요금표입니다(2023년 1월 20일 시행, 2025년 4월 의회 서식에도 같은 값). 06~20시: 처음 1마일(약 1.6km)까지 4.50파운드, 그 뒤 0.1마일(약 161m)마다 0.25파운드(km당 약 1.55파운드), 대기 1분에 0.30파운드. 20~24시와 일요일·공휴일은 처음 1마일 4.70파운드에 0.1마일마다 0.30파운드, 0~6시는 5.15파운드에 0.1마일마다 0.35파운드(대기 1분 0.40파운드)입니다. 최고 요금이라 회사에 따라 더 쌀 수 있습니다. 5명째부터 1명에 1파운드, 영업소에서 4마일 넘게 떨어진 곳으로 부르면 예약비 5파운드가 붙을 수 있고, 성탄절·새해 첫날은 낮 요금의 2배입니다(반영하지 않음).",
+      "source": "https://www.carmarthenshire.gov.wales/media/1231063/table-of-fares-2023.pdf",
+      "effective": "2023-01-20",
+      "confidence": "high",
       "match": {
         "regions": [
           "Wales",
@@ -50003,7 +50058,9 @@
           "Whitland",
           "St Clears"
         ]
-      }
+      },
+      "source2": "https://www.carmarthenshire.gov.wales/media/sskmqbsu/application-for-a-grant-of-a-hackney-carriage-vehicle-licence-apr-25.pdf",
+      "verified": "2026-12-20"
     },
     {
       "id": "GB-PEMBROKESHIRE",
