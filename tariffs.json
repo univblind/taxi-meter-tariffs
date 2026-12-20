@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 178,
+  "version": 179,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -51490,6 +51490,208 @@
           "Mere",
           "Eston",
           "Ellesmere"
+        ]
+      }
+    },
+    {
+      "id": "GB-BROMSGROVE",
+      "country": "GB",
+      "region": "브롬스그로브",
+      "regionEn": "BROMSGROVE",
+      "population": 99000,
+      "lat": 52.335,
+      "lng": -2.058,
+      "radiusKm": 5,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 1609,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.9,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 40,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 14.48,
+      "surcharges": [
+        {
+          "name": "Tariff Two night 00-06",
+          "startHour": 0,
+          "endHour": 6,
+          "percent": 49.96,
+          "baseFare": 7.5
+        }
+      ],
+      "note": "브롬스그로브 택시 요금입니다(2022-11-07 기준). 기본 5파운드(1609m 포함), km당 1.24파운드, 대기 시간당 18파운드입니다. 0~6시 기본 7.50파운드, km당 1.86파운드. 브롬스그로브 의회가 정한 택시 요금입니다(2022년 11월 7일 시행 요금표, 의회 사이트 확인 — 2023년에 다시 검토했고 결과는 확인하지 못해 참고용): 낮(6~24시, 4명까지)에는 처음 1마일까지 5파운드, 그 뒤 176야드마다 0.20파운드(마일당 2파운드, km당 약 1.24파운드), 대기 30초마다 0.15파운드. 자정~6시와 공휴일, 그리고 어른 5명 이상이 타면 처음 1마일 7.50파운드, 마일당 3파운드입니다. 개 한 마리에 1.50파운드가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.bromsgrove.gov.uk/media/g4apbgjh/bdc-table-of-fares-from-07112022.pdf",
+      "effective": "2022-11-07",
+      "verified": "2026-12-24",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Bromsgrove",
+          "Hagley",
+          "Alvechurch"
+        ],
+        "exclude": [
+          "Grove",
+          "Church"
+        ]
+      }
+    },
+    {
+      "id": "GB-WYREFOREST",
+      "country": "GB",
+      "region": "와이어포리스트(키더민스터·스타워포트·뷰들리)",
+      "regionEn": "WYRE FOREST  KIDDERMINSTER  STOURPORT  BEWDLEY",
+      "population": 102000,
+      "lat": 52.388,
+      "lng": -2.25,
+      "radiusKm": 6,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 805,
+      "distanceTiers": [
+        {
+          "uptoM": 1610,
+          "unitM": 115.05,
+          "fare": 0.12
+        },
+        {
+          "uptoM": null,
+          "unitM": 107.05,
+          "fare": 0.12
+        }
+      ],
+      "timeUnitSec": 18,
+      "timeFare": 0.12,
+      "slowSpeedKmh": 23.01,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 00-06",
+          "startHour": 0,
+          "endHour": 6,
+          "percent": 50.05,
+          "baseFare": 5.25
+        },
+        {
+          "name": "Tariff 2 Sunday",
+          "startHour": 6,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 50.05,
+          "baseFare": 5.25
+        }
+      ],
+      "note": "와이어포리스트(키더민스터·스타워포트·뷰들리) 택시 요금입니다(2022-04-01 기준). 기본 3.50파운드(805m 포함), 1.61km까지 km당 1.04파운드, 그 뒤 km당 1.12파운드, 대기 시간당 24파운드입니다. 0~6시 기본 5.25파운드, 1.61km까지 km당 1.57파운드, 그 뒤 km당 1.68파운드 / 일요일 6~24시 기본 5.25파운드, 1.61km까지 km당 1.57파운드, 그 뒤 km당 1.68파운드. 와이어포리스트 의회(키더민스터 일대)가 정한 택시 요금입니다(2022년 4월 1일 시행 — 의회 사이트에 현행으로 실려 있음): 낮(6~24시)에는 처음 805m(0.5마일)까지 3.50파운드, 그 뒤 1마일까지 115m마다, 1마일 넘어서는 107m마다 0.12파운드(km당 약 1.12파운드), 대기 30초마다 0.20파운드. 자정~6시와 일요일, 그리고 5명 이상이 타면 기본 5.25파운드에 0.18파운드씩 오릅니다. 승차장에서 먼 곳으로 미리 부르면 0.50파운드 이상이 더 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.wyreforestdc.gov.uk/media/hiwflhmn/wfdc-fare-tariff-april-2022.pdf",
+      "effective": "2022-04-01",
+      "verified": "2026-12-24",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Kidderminster",
+          "Stourport-on-Severn",
+          "Bewdley"
+        ]
+      }
+    },
+    {
+      "id": "GB-STROUD",
+      "country": "GB",
+      "region": "스트라우드(더슬리·네일즈워스)",
+      "regionEn": "STROUD  DURSLEY  NAILSWORTH",
+      "population": 121000,
+      "lat": 51.745,
+      "lng": -2.216,
+      "radiusKm": 6,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.7,
+      "baseDistanceM": 166,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 166.39,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 38,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 15.76,
+      "surcharges": [
+        {
+          "name": "Rate 3 night 00-06:30",
+          "startHour": 0,
+          "endHour": 6.5,
+          "percent": 28.12,
+          "baseFare": 4.8
+        },
+        {
+          "name": "Rate 2 evening 18-24",
+          "startHour": 18,
+          "endHour": 24,
+          "percent": 17.42,
+          "baseFare": 4.1
+        },
+        {
+          "name": "Rate 2 Sunday 07-18",
+          "startHour": 7,
+          "endHour": 18,
+          "days": [
+            0
+          ],
+          "percent": 17.42,
+          "baseFare": 4.1
+        },
+        {
+          "name": "Rate 2 Saturday 13-18",
+          "startHour": 13,
+          "endHour": 18,
+          "days": [
+            6
+          ],
+          "percent": 17.42,
+          "baseFare": 4.1
+        }
+      ],
+      "note": "스트라우드(더슬리·네일즈워스) 택시 요금입니다(2026-07-13 기준). 기본 3.70파운드(166m 포함), km당 1.80파운드, 대기 시간당 28.42파운드입니다. 0~6.5시 기본 4.80파운드, km당 2.31파운드 / 18~24시 기본 4.10파운드, km당 2.12파운드 / 일요일 7~18시 기본 4.10파운드, km당 2.12파운드 / 토요일 13~18시 기본 4.10파운드, km당 2.12파운드. 스트라우드 의회가 정한 택시 최고 요금입니다(2026년 7월 13일 시행, 의회 사이트 확인): 평일 낮(6시 30분~18시)과 토요일 오전에는 처음 182야드(약 166m)까지 3.70파운드, 그 뒤 182야드마다 0.30파운드(첫 1마일 약 6.30파운드, 이후 마일당 약 2.90파운드), 대기 38초마다 0.30파운드. 저녁 18~24시와 토요일 오후·일요일에는 기본 4.10파운드(첫 1마일 약 7.20파운드), 자정~새벽에는 기본 4.80파운드(첫 1마일 약 8.22파운드)입니다. 두 번째 승객부터 한 사람에 0.30파운드, 개 1.50파운드, 자전거 1.20파운드가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.stroud.gov.uk/business/licensing-permits/taxis-and-private-hire-licensing/taxi-fares",
+      "effective": "2026-07-13",
+      "verified": "2026-12-24",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Stroud",
+          "Dursley",
+          "Nailsworth",
+          "Wotton-under-Edge",
+          "Painswick",
+          "Minchinhampton"
+        ],
+        "exclude": [
+          "Worth",
+          "Hampton",
+          "Ailsworth",
+          "Wick"
         ]
       }
     },
