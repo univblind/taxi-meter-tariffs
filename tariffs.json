@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 232,
+  "version": 233,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -55974,6 +55974,360 @@
           "Hill",
           "Ford",
           "Fleet"
+        ]
+      }
+    },
+    {
+      "id": "GB-GREATYARMOUTH",
+      "country": "GB",
+      "region": "그레이트야머스",
+      "regionEn": "GREAT YARMOUTH",
+      "population": 100000,
+      "lat": 52.607,
+      "lng": 1.729,
+      "radiusKm": 8,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.2,
+      "baseDistanceM": 269,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 134.05,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 40,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 12.06,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 21:00-06:00 and public holidays",
+          "startHour": 21,
+          "endHour": 6,
+          "percent": 24.93,
+          "baseFare": 3.6
+        },
+        {
+          "name": "Tariff 3 Sunday 06:00-21:00",
+          "startHour": 6,
+          "endHour": 21,
+          "days": [
+            0
+          ],
+          "percent": 12.47,
+          "baseFare": 3.4
+        }
+      ],
+      "note": "그레이트야머스 택시 요금입니다(2025-02-08 기준). 기본 3.20파운드(269m 포함), km당 1.49파운드, 대기 시간당 18파운드입니다. 21~6시 기본 3.60파운드, km당 1.86파운드 / 일요일 6~21시 기본 3.40파운드, km당 1.68파운드. 그레이트야머스 의회의 택시 요금표입니다(2025년 2월 8일 시행). 06~21시: 처음 294야드(약 269m)까지 3.20파운드, 그 뒤 146.6야드(약 134m)마다 0.20파운드, 대기 40초마다 0.20파운드. 21~06시와 공휴일은 기본 3.60파운드에 176야드마다 0.30파운드, 일요일 06~21시는 기본 3.40파운드에 162.9야드마다 0.25파운드입니다. 두 번째 승객부터 1명에 0.40파운드, 차 밖에 싣는 짐 하나에 0.40파운드가 붙고, 성탄절·새해 연휴는 더 높은 요금이 따로 있습니다(반영하지 않음). 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.great-yarmouth.gov.uk/article/3258/What-are-the-current-taxi-licence-fees-and-hackney-carriage-fares",
+      "effective": "2025-02-08",
+      "verified": "2026-12-25",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Great Yarmouth",
+          "Gorleston-on-Sea",
+          "Gorleston",
+          "Caister-on-Sea",
+          "Hemsby",
+          "Hopton-on-Sea",
+          "Martham"
+        ],
+        "exclude": [
+          "Yarmouth",
+          "Yarm",
+          "Hopton",
+          "Eston"
+        ]
+      }
+    },
+    {
+      "id": "GB-UTTLESFORD",
+      "country": "GB",
+      "region": "어틀스퍼드(새프런월든·스탠스테드)",
+      "regionEn": "UTTLESFORD  SAFFRON WALDEN  STANSTED",
+      "population": 92000,
+      "lat": 51.93,
+      "lng": 0.27,
+      "radiusKm": 12,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 5.4,
+      "baseDistanceM": 1006,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 128.78,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 21.18,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 21.89,
+      "surcharges": [
+        {
+          "name": "Rate 2 night 22:30-07:00",
+          "startHour": 22.5,
+          "endHour": 7,
+          "percent": 50.03,
+          "baseFare": 6.75
+        },
+        {
+          "name": "Rate 2 Sunday all day",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 50.03,
+          "baseFare": 6.75
+        }
+      ],
+      "note": "어틀스퍼드(새프런월든·스탠스테드) 택시 요금입니다(2025-06-16 기준). 기본 5.40파운드(1006m 포함), km당 1.55파운드, 대기 시간당 34파운드입니다. 22.5~7시 기본 6.75파운드, km당 2.33파운드 / 일요일 하루 종일 기본 6.75파운드, km당 2.33파운드. 어틀스퍼드 의회의 택시 요금표입니다(2025년 6월 16일 시행). 월~토 07:00~22:30: 처음 1100야드(약 1km)까지 5.40파운드, 그 뒤 140.8야드(약 129m)마다 0.20파운드(마일당 2.50파운드), 대기 시간당 34파운드. 22:30~07:00, 일요일 하루 종일, 공휴일은 기본 6.75파운드에 140.8야드마다 0.30파운드(마일당 3.75파운드)입니다. 5~8명이 타는 대형차는 기본 7.65파운드(밤 9파운드)이고, 성탄절·새해 연휴는 기본 9파운드입니다(반영하지 않음). 스탠스테드 공항이 이 지역에 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.uttlesford.gov.uk/article/7055/Fares-for-hackney-carriage-vehicles",
+      "effective": "2025-06-16",
+      "verified": "2026-12-25",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Saffron Walden",
+          "Great Dunmow",
+          "Stansted Mountfitchet",
+          "London Stansted Airport",
+          "Stansted Airport",
+          "Thaxted",
+          "Takeley",
+          "Elsenham",
+          "Felsted",
+          "Uttlesford"
+        ],
+        "exclude": [
+          "Ford",
+          "Akeley",
+          "Tonbridge and Malling",
+          "Sevenoaks",
+          "Kent"
+        ]
+      }
+    },
+    {
+      "id": "GB-TUNBRIDGEWELLS",
+      "country": "GB",
+      "region": "턴브리지웰스",
+      "regionEn": "TUNBRIDGE WELLS",
+      "population": 116000,
+      "lat": 51.132,
+      "lng": 0.263,
+      "radiusKm": 7,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4.8,
+      "baseDistanceM": 1127,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 123.76,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 40,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 11.14,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 23:30-06:00 and public holidays",
+          "startHour": 23.5,
+          "endHour": 6,
+          "percent": 62.44,
+          "baseFare": 7.2
+        }
+      ],
+      "note": "턴브리지웰스 택시 요금입니다(2024-12-13 기준). 기본 4.80파운드(1127m 포함), km당 1.62파운드, 대기 시간당 18파운드입니다. 23.5~6시 기본 7.20파운드, km당 2.63파운드. 턴브리지웰스 의회의 택시 최고 요금표입니다(2024년 12월 13일 시행). 처음 0.7마일(1,232야드, 약 1.13km) 또는 서 있는 8분까지 4.80파운드, 그 뒤 마일당 약 2.60파운드(0.20파운드 단위), 대기 40초마다 0.20파운드. 23:30~06:00와 공휴일은 기본 7.20파운드에 마일당 약 4.20파운드입니다. 토요일과 일요일·월요일 새벽 6시 전에는 마일당 0.20파운드가 더 붙고, 5명째 승객부터는 3파운드, 성탄절·새해 첫날은 2배입니다(반영하지 않음). 의회 표의 낮 요금 단위 거리 표기(125야드)가 함께 적힌 마일당 금액과 맞지 않아, 마일당 금액에 맞춰 계산했습니다(참고). 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://tunbridgewells.gov.uk/licensing/taxis-and-private-hire/taxi-fares/hackney-carriage-fares",
+      "effective": "2024-12-13",
+      "verified": "2026-12-25",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Royal Tunbridge Wells",
+          "Tunbridge Wells",
+          "Southborough",
+          "Paddock Wood",
+          "Cranbrook",
+          "Pembury",
+          "Rusthall",
+          "Hawkhurst"
+        ],
+        "exclude": [
+          "Ridgewell",
+          "Bridge",
+          "East Devon",
+          "Devon",
+          "Somerset",
+          "Mendip",
+          "Powys",
+          "Norfolk",
+          "North Norfolk",
+          "Worcestershire",
+          "Malvern Hills"
+        ]
+      }
+    },
+    {
+      "id": "GB-BRECKLAND",
+      "country": "GB",
+      "region": "브레클랜드(셋퍼드·디어럼)",
+      "regionEn": "BRECKLAND  THETFORD  DEREHAM",
+      "population": 143000,
+      "lat": 52.56,
+      "lng": 0.86,
+      "radiusKm": 16,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 1609,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.94,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 48,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 12.07,
+      "surcharges": [
+        {
+          "name": "Tariff 3 night 23:30-06:00 and public holidays",
+          "startHour": 23.5,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 7.5
+        },
+        {
+          "name": "Tariff 2 Sunday 06:00-24:00",
+          "startHour": 6,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 33.32,
+          "baseFare": 6.5
+        }
+      ],
+      "note": "브레클랜드(셋퍼드·디어럼) 택시 요금입니다(2024-05-20 기준). 기본 5파운드(1609m 포함), km당 1.86파운드, 대기 시간당 22.50파운드입니다. 23.5~6시 기본 7.50파운드, km당 2.80파운드 / 일요일 6~24시 기본 6.50파운드, km당 2.49파운드. 브레클랜드 의회의 택시 최고 요금표입니다(의회 사이트의 현행 표, 2024년 5월 수정). 처음 1마일(약 1.6km) 또는 480초까지 5파운드, 그 뒤 176야드(약 161m) 또는 48초마다 0.30파운드(마일당 3파운드). 일요일 06~24시는 첫 1마일 6.50파운드에 176야드마다 0.40파운드, 23:30~06:00와 공휴일은 첫 1마일 7.50파운드에 176야드마다 0.45파운드입니다. 5명 이상이 타면 50%가 더 붙습니다(반영하지 않음). 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.breckland.gov.uk/article/19294/Hackney-Carriage-Table-of-Fares",
+      "effective": "2024-05-20",
+      "verified": "2026-12-25",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Thetford",
+          "Dereham",
+          "East Dereham",
+          "Attleborough",
+          "Swaffham",
+          "Watton",
+          "Breckland"
+        ],
+        "exclude": [
+          "Watton at Stone",
+          "Swaffham Prior",
+          "Swaffham Bulbeck",
+          "Ford",
+          "Nuneaton and Bedworth",
+          "Warwickshire",
+          "Hertfordshire",
+          "East Hertfordshire",
+          "East Riding of Yorkshire"
+        ]
+      }
+    },
+    {
+      "id": "GB-WELWYNHATFIELD",
+      "country": "GB",
+      "region": "웰윈해트필드(웰윈가든시티·해트필드)",
+      "regionEn": "WELWYN HATFIELD  WELWYN GARDEN CITY  HATFIELD",
+      "population": 120000,
+      "lat": 51.782,
+      "lng": -0.215,
+      "radiusKm": 6,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 480,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 136.99,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 16.44,
+      "surcharges": [
+        {
+          "name": "Night 23:00-07:00 (+50%)",
+          "startHour": 23,
+          "endHour": 7,
+          "percent": 50,
+          "baseFare": 4.5
+        },
+        {
+          "name": "Sunday 07:00-24:00 (+50%)",
+          "startHour": 7,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 4.5
+        }
+      ],
+      "note": "웰윈해트필드(웰윈가든시티·해트필드) 택시 요금입니다(2026-12-20 기준). 기본 3파운드(480m 포함), km당 1.46파운드, 대기 시간당 24파운드입니다. 23~7시 기본 4.50파운드, km당 2.19파운드 / 일요일 7~24시 기본 4.50파운드, km당 2.19파운드. 웰윈해트필드 의회의 택시 최고 요금표입니다(의회 사이트의 현행 표, 날짜 표시 없음). 처음 525야드(480m)까지 3파운드, 그 뒤 150야드(137m)마다 0.20파운드(km당 약 1.46파운드), 대기 1분마다 0.40파운드. 23~07시와 일요일 07~24시에는 50%가 더 붙습니다. 공휴일에도 50%, 성탄절·박싱데이는 100%가 붙습니다(반영하지 않음). 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.welhat.gov.uk/licencing/maximum-taxi-fares",
+      "effective": "2026-12-20",
+      "verified": "2026-12-25",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Welwyn Garden City",
+          "Welwyn",
+          "Hatfield",
+          "Brookmans Park",
+          "Welwyn Hatfield"
+        ],
+        "exclude": [
+          "Hatfield Peverel",
+          "Doncaster",
+          "Hatfield Heath",
+          "Hatfield Broad Oak",
+          "Hatfield Woodhouse",
+          "Uttlesford",
+          "Herefordshire",
+          "Braintree"
         ]
       }
     },
