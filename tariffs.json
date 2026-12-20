@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 197,
+  "version": 198,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -53883,6 +53883,58 @@
           "Balivanich",
           "Castlebay",
           "Lochboisdale"
+        ]
+      }
+    },
+    {
+      "id": "GB-HYNDBURN",
+      "country": "GB",
+      "region": "힌드번(애크링턴)",
+      "regionEn": "HYNDBURN  ACCRINGTON",
+      "population": 82000,
+      "lat": 53.753,
+      "lng": -2.364,
+      "radiusKm": 4,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4.5,
+      "baseDistanceM": 1609,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100.59,
+          "fare": 0.12
+        }
+      ],
+      "timeUnitSec": 24,
+      "timeFare": 0.12,
+      "slowSpeedKmh": 15.09,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 00-06",
+          "startHour": 0,
+          "endHour": 6,
+          "percent": 50.04,
+          "baseFare": 5
+        }
+      ],
+      "note": "힌드번(애크링턴) 택시 요금입니다(2022-04-15 기준). 기본 4.50파운드(1609m 포함), km당 1.19파운드, 대기 시간당 18파운드입니다. 0~6시 기본 5파운드, km당 1.79파운드. 힌드번 의회가 정한 택시 최고 요금입니다(2022년 4월 15일 시행, 의회 사이트의 현행 요금표 확인): 처음 1마일(1,760야드, 약 1.6km)까지 4.50파운드, 그 뒤 110야드(약 101m)마다 0.12파운드(km당 약 1.19파운드), 대기 1분에 0.30파운드. 자정~6시에는 처음 1마일 5파운드, 110야드마다 0.18파운드, 대기 1분에 0.45파운드. 트렁크를 쓰면 0.20파운드가 붙고, 성탄절·새해에는 더 비싼 요금이 적용됩니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.hyndburnbc.gov.uk/download-package/hackney-fares/",
+      "effective": "2022-04-15",
+      "verified": "2026-12-24",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Accrington",
+          "Oswaldtwistle",
+          "Great Harwood",
+          "Rishton",
+          "Clayton-le-Moors",
+          "Hyndburn"
         ]
       }
     },
