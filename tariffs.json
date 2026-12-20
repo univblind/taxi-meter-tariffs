@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 224,
+  "version": 225,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -68926,12 +68926,12 @@
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 80,
-          "fare": 0.2
+          "unitM": 40,
+          "fare": 0.1
         }
       ],
-      "timeUnitSec": 25.71,
-      "timeFare": 0.2,
+      "timeUnitSec": 12.86,
+      "timeFare": 0.1,
       "slowSpeedKmh": 11.2,
       "surcharges": [
         {
@@ -68941,10 +68941,10 @@
           "baseFare": 6
         }
       ],
-      "note": "힐데스하임 택시 요금(참고용)입니다(2022-09-29 기준). 기본 4유로, km당 2.50유로, 대기 시간당 28유로입니다. 23~6시 기본 6유로. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.taxi-rechner.de/taxitarif-hildesheim/49",
-      "effective": "2022-09-29",
-      "confidence": "low",
+      "note": "힐데스하임 택시 요금입니다(2022-05-26 기준). 기본 4유로, km당 2.50유로, 대기 시간당 28유로입니다. 23~6시 기본 6유로. 시 조례(2022년 5월 26일 시행) 원문의 값입니다. 23~6시에는 기본요금에 2유로가 더 붙어 6유로이고 km당 요금은 같습니다. 5명 이상이 타거나 휠체어 탑승 차량을 쓰면 7.50유로가 붙습니다(반영하지 않음).",
+      "source": "https://www.stadt-hildesheim.de/downloads/datei/MjZiNDhjOWUzNDQwM2MyNGZsQVpYNHNLZzBlMGNMeXdlQkV5U2NDUkgxa1JWQ3B1Um0zS1M4Q3d1Y3czaVJicXhNQnJaSEUxdjROVUdSLzZIMFNneDNpZ1BKVDFRL1FaVnliYWMzSTBvVUJ1N2xoc25qM2FmK014a0E0WnZGUE85Tnk0VDhDNU9oVGRHdnhhbnh2MVdNbm1hdk81M1N4b2lDOTZmZz09",
+      "effective": "2022-05-26",
+      "confidence": "high",
       "match": {
         "regions": [
           "Lower Saxony",
@@ -68953,7 +68953,9 @@
         "cities": [
           "Hildesheim"
         ]
-      }
+      },
+      "source2": "https://www.taxi-rechner.de/taxitarif-hildesheim/49",
+      "verified": "2026-12-20"
     },
     {
       "id": "DE-LK-AICHACH-FRIEDBERG",
@@ -75424,10 +75426,10 @@
       "timeFare": 0.1,
       "slowSpeedKmh": 13.85,
       "surcharges": [],
-      "note": "플렌스부르크 택시 요금(참고용)입니다(2025-05-01 기준). 기본 4.20유로, 2km까지 km당 2.60유로, 6km까지 km당 2.20유로, 그 뒤 km당 1.90유로, 대기 시간당 36유로입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 플렌스부르크 택시 요금의 참고용 값입니다. 서로 다른 요금 안내 사이트 두 곳이 같은 숫자를 싣고 있습니다(2025년 5월부터): 기본 4.20유로, 2km까지 km당 2.60유로, 6km까지 2.20유로, 그 뒤 1.90유로, 대기 시간당 36유로. 대형 택시는 10유로, 짐은 6.50유로가 더 붙을 수 있습니다. 시의 조례 원문은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.taxi-rechner.de/taxitarif-flensburg/114",
+      "note": "플렌스부르크 택시 요금입니다(2025-05-01 기준). 기본 4.20유로, 2km까지 km당 2.60유로, 6km까지 km당 2.20유로, 그 뒤 km당 1.90유로, 대기 시간당 36유로입니다. 시 조례 개정문(2025년 5월 1일 시행) 원문의 값입니다. 낮과 밤 요금이 같습니다. 5명 이상이 대형 택시에 타면 10유로가 붙습니다(반영하지 않음).",
+      "source": "https://www.flensburg.de/loadDocument.phtml?ObjSvrID=2306&ObjID=1193&ObjLa=1&Ext=PDF",
       "effective": "2025-05-01",
-      "confidence": "low",
+      "confidence": "high",
       "match": {
         "regions": [
           "Schleswig-Holstein"
@@ -75440,7 +75442,9 @@
         "exclude": [
           "Burg"
         ]
-      }
+      },
+      "source2": "https://www.taxi-rechner.de/taxitarif-flensburg/114",
+      "verified": "2026-12-20"
     },
     {
       "id": "DE-SCHWERIN",
@@ -75562,10 +75566,10 @@
           "baseFare": 3.5
         }
       ],
-      "note": "카이저슬라우테른 택시 요금(참고용)입니다(2022-09-01 기준). 기본 3.50유로, 3km까지 km당 2.30유로, 그 뒤 km당 2.10유로, 대기 시간당 35유로입니다. 22~6시 3km까지 km당 2.30유로, 그 뒤 km당 2.20유로 / 일요일 6~22시 3km까지 km당 2.30유로, 그 뒤 km당 2.20유로. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 카이저슬라우테른 택시 요금의 참고용 값입니다. 요금 안내 사이트 두 곳이 같은 숫자를 싣고 있습니다(2022년 9월부터): 기본 3.50유로, 3km까지 km당 2.30유로, 그 뒤 2.10유로(밤 22~6시와 일요일은 2.20유로), 대기 시간당 35유로. 대형 택시는 5.50유로가 더 붙습니다. 시의 조례 원문은 확인하지 못했고, 4년 넘은 요금이라 그사이 바뀌었을 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.taxi-rechner.de/taxitarif-kaiserslautern/73",
+      "note": "카이저슬라우테른 택시 요금입니다(2022-09-01 기준). 기본 3.50유로, 3km까지 km당 2.30유로, 그 뒤 km당 2.10유로, 대기 시간당 35유로입니다. 22~6시 3km까지 km당 2.30유로, 그 뒤 km당 2.20유로 / 일요일 6~22시 3km까지 km당 2.30유로, 그 뒤 km당 2.20유로. 시 조례(2022년 9월 1일 시행, 시 사이트의 현행본) 원문의 값입니다. 손님이 기다리게 할 때 의무 대기는 10분까지이고, 5명째 승객부터 대형 택시는 5.50유로, 아인지들러호프 지역 안에서 부르면 6유로가 붙습니다(반영하지 않음).",
+      "source": "https://www.kaiserslautern.de/mb/themen/stadtverwaltung/ortsrecht/3_81_taxentarifordnung_ab_01.09.2022.pdf",
       "effective": "2022-09-01",
-      "confidence": "low",
+      "confidence": "high",
       "match": {
         "regions": [
           "Rheinland-Pfalz",
@@ -75574,7 +75578,9 @@
         "cities": [
           "Kaiserslautern"
         ]
-      }
+      },
+      "source2": "https://www.taxi-rechner.de/taxitarif-kaiserslautern/73",
+      "verified": "2026-12-20"
     },
     {
       "id": "DE-GIESSEN",
