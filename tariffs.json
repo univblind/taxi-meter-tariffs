@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 195,
+  "version": 196,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -53701,6 +53701,125 @@
         "exclude": [
           "Eston",
           "Stratton"
+        ]
+      }
+    },
+    {
+      "id": "GB-SPELTHORNE",
+      "country": "GB",
+      "region": "스펠손(스테인스·선버리)",
+      "regionEn": "SPELTHORNE  STAINES-UPON-THAMES  SUNBURY",
+      "population": 103000,
+      "lat": 51.431,
+      "lng": -0.511,
+      "radiusKm": 4,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.7,
+      "baseDistanceM": 110,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 109.71,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 21,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 18.81,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 22-06",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 20,
+          "baseFare": 5
+        }
+      ],
+      "note": "스펠손(스테인스·선버리) 택시 요금입니다(2025-11-24 기준). 기본 3.70파운드(110m 포함), km당 1.82파운드, 대기 시간당 34.29파운드입니다. 22~6시 기본 5파운드, 1.609km까지 km당 1.24파운드, 그 뒤 km당 2.49파운드. 스펠손 의회의 택시 최고 요금표입니다(2025년 11월 24일 시행 요금표 — 위원회에 올라온 권고안을 확인했고 최종 게시본은 열어 보지 못해 참고용): 낮(6~22시)에는 처음 120야드(약 110m)까지 3.70파운드, 그 뒤 120야드마다 또는 21초마다 0.20파운드 — 첫 1마일 6.43파운드, 그 뒤 1마일마다 2.93파운드(km당 약 1.82파운드). 밤 22~6시와 공휴일에는 기본 5파운드, 첫 1마일 7파운드, 그 뒤 1마일마다 4파운드입니다(밤 요금은 기본요금에 포함된 거리가 낮과 달라 앱에서는 어림으로 계산하며, 1마일쯤에서는 1파운드 남짓 높게, 5마일쯤에서는 조금 낮게 나올 수 있습니다). 두 번째 승객부터 한 사람에 0.30파운드, 바깥 짐 하나에 0.30파운드가 붙고 카드 결제는 무료입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://democracy.spelthorne.gov.uk/documents/s75425/Appendix%20F%20Recommended%20Table%20of%20Fares.html?CT=2",
+      "effective": "2025-11-24",
+      "verified": "2026-12-24",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Staines-upon-Thames",
+          "Staines",
+          "Sunbury-on-Thames",
+          "Sunbury",
+          "Shepperton",
+          "Stanwell"
+        ]
+      }
+    },
+    {
+      "id": "GB-TANDRIDGE",
+      "country": "GB",
+      "region": "탠드리지(케이터럼·옥스테드)",
+      "regionEn": "TANDRIDGE  CATERHAM  OXTED",
+      "population": 88000,
+      "lat": 51.282,
+      "lng": -0.079,
+      "radiusKm": 4,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 1609,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.94,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 9.66,
+      "surcharges": [
+        {
+          "name": "Rate 2 night 20:30-07",
+          "startHour": 20.5,
+          "endHour": 7,
+          "percent": 16.68,
+          "baseFare": 5.5
+        },
+        {
+          "name": "Rate 2 Sunday",
+          "startHour": 7,
+          "endHour": 20.5,
+          "days": [
+            0
+          ],
+          "percent": 16.68,
+          "baseFare": 5.5
+        }
+      ],
+      "note": "탠드리지(케이터럼·옥스테드) 택시 요금입니다(2023-12-01 기준). 기본 5파운드(1609m 포함), km당 1.86파운드, 대기 시간당 18파운드입니다. 20.5~7시 기본 5.50파운드, km당 2.18파운드 / 일요일 7~20.5시 기본 5.50파운드, km당 2.18파운드. 탠드리지 의회가 정한 택시 최고 요금입니다(2023년 12월 1일 시행, 의회 사이트 확인): 낮(월~토 7시~20시 30분)에는 처음 1마일까지 5파운드, 그 뒤 0.1마일(약 161m)마다 또는 1분마다 0.30파운드(마일당 3파운드, km당 약 1.86파운드). 밤 20시 30분~7시와 일요일·공휴일에는 처음 1마일 5.50파운드, 0.1마일마다 0.35파운드. 세 번째 승객부터 한 사람에 0.30파운드가 붙고, 5명 이상이면 한 단계 높은 요금이 적용됩니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://tandridge.gov.uk/Parking-streets-and-transport/Transport/Taxi-fares",
+      "effective": "2023-12-01",
+      "verified": "2026-12-24",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Caterham",
+          "Oxted",
+          "Warlingham",
+          "Lingfield",
+          "Godstone",
+          "Whyteleafe"
+        ],
+        "exclude": [
+          "Stone",
+          "Haslingfield",
+          "Boxted"
         ]
       }
     },
