@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 190,
+  "version": 191,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -53208,6 +53208,190 @@
         "exclude": [
           "Norton",
           "Ford"
+        ]
+      }
+    },
+    {
+      "id": "GB-BROXTOWE",
+      "country": "GB",
+      "region": "브록스토(비스턴·스테이플퍼드·이스트우드)",
+      "regionEn": "BROXTOWE  BEESTON  STAPLEFORD  EASTWOOD",
+      "population": 111000,
+      "lat": 52.927,
+      "lng": -1.215,
+      "radiusKm": 3,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 805,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 73.15,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 20,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 13.17,
+      "surcharges": [
+        {
+          "name": "Night 00-06 x1.25",
+          "startHour": 0,
+          "endHour": 6,
+          "percent": 25
+        }
+      ],
+      "note": "브록스토(비스턴·스테이플퍼드·이스트우드) 택시 요금입니다(2026-12-20 기준). 기본 3.50파운드(805m 포함), km당 1.37파운드, 대기 시간당 18파운드입니다. 0~6시 25% 추가. 브록스토 의회가 정한 택시 요금입니다(의회 사이트의 현행 요금, 2026년 12월 확인): 처음 880야드(약 805m)까지 3.50파운드, 그 뒤 80야드(약 73m)마다 0.10파운드(1마일 4.60파운드, 이후 마일당 2.20파운드, km당 약 1.37파운드), 대기 20초마다 0.10파운드. 자정~6시와 공휴일에는 1.25배, 5명 이상이 타면 1.5배입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.broxtowe.gov.uk/for-you/roads-parking-travel/using-taxis/current-taxi-fares",
+      "effective": "2026-12-20",
+      "verified": "2026-12-24",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Stapleford",
+          "Eastwood",
+          "Kimberley",
+          "Chilwell",
+          "Bramcote"
+        ],
+        "exclude": [
+          "Ford",
+          "Eston",
+          "Astwood"
+        ]
+      }
+    },
+    {
+      "id": "GB-RUSHCLIFFE",
+      "country": "GB",
+      "region": "러시클리프(웨스트브리지퍼드·빙엄)",
+      "regionEn": "RUSHCLIFFE  WEST BRIDGFORD  BINGHAM",
+      "population": 119000,
+      "lat": 52.93,
+      "lng": -1.127,
+      "radiusKm": 2,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 2,
+      "baseDistanceM": 112,
+      "distanceTiers": [
+        {
+          "uptoM": 1609,
+          "unitM": 78.83,
+          "fare": 0.2
+        },
+        {
+          "uptoM": null,
+          "unitM": 146.31,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 37.89,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 7.49,
+      "surcharges": [
+        {
+          "name": "Night 22-06",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 6.92,
+          "baseFare": 2
+        }
+      ],
+      "note": "러시클리프(웨스트브리지퍼드·빙엄) 택시 요금입니다(2022-08-12 기준). 기본 2파운드(112m 포함), 1.609km까지 km당 2.54파운드, 그 뒤 km당 1.37파운드, 대기 시간당 19파운드입니다. 22~6시 1.609km까지 km당 2.66파운드, 그 뒤 km당 1.49파운드. 러시클리프 의회가 정한 택시 요금입니다(2022년 8월 12일 시행 요금표, 의회 사이트 확인): 낮(6~22시)에는 처음 약 112m까지 2파운드, 1마일까지는 86.2야드(약 79m)마다, 그 뒤로는 160야드(약 146m)마다 0.20파운드, 대기 38초마다 0.20파운드. 밤 22~6시에는 같은 기본요금에 단위 거리가 조금 짧아져 5~10% 더 나옵니다. 공휴일에는 1파운드가 더 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.rushcliffe.gov.uk/media/fk5elubq/proposed-table-of-fares-07-2022.pdf",
+      "effective": "2022-08-12",
+      "verified": "2026-12-24",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "West Bridgford",
+          "Bingham",
+          "Radcliffe on Trent",
+          "Radcliffe-on-Trent",
+          "Cotgrave",
+          "Keyworth",
+          "Ruddington",
+          "East Leake"
+        ],
+        "exclude": [
+          "Worth",
+          "Ford",
+          "Cliffe"
+        ]
+      }
+    },
+    {
+      "id": "GB-NORTHKESTEVEN",
+      "country": "GB",
+      "region": "노스케스티븐(슬리퍼드·노스하이컴)",
+      "regionEn": "NORTH KESTEVEN  SLEAFORD  NORTH HYKEHAM",
+      "population": 118000,
+      "lat": 52.998,
+      "lng": -0.409,
+      "radiusKm": 5,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 161,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.9,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 40,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 14.48,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 23-07:30 +50%",
+          "startHour": 23,
+          "endHour": 7.5,
+          "percent": 50
+        },
+        {
+          "name": "Tariff 2 Sunday +50%",
+          "startHour": 7.5,
+          "endHour": 23,
+          "days": [
+            0
+          ],
+          "percent": 50
+        }
+      ],
+      "note": "노스케스티븐(슬리퍼드·노스하이컴) 택시 요금입니다(2025-04-07 기준). 기본 3.50파운드(161m 포함), km당 1.24파운드, 대기 시간당 18파운드입니다. 23~7.5시 50% 추가 / 일요일 7.5~23시 50% 추가. 노스케스티븐 의회가 정한 택시 최고 요금입니다(2025년 4월 7일 시행 요금표, 의회 사이트 확인): 낮(7시 30분~23시)에는 처음 0.1마일(약 161m)까지 3.50파운드, 그 뒤 0.1마일마다 0.20파운드(마일당 2파운드, km당 약 1.24파운드), 대기 40초마다 0.20파운드. 요금표에는 \"첫 1마일 4.80파운드\"라는 요약도 함께 적혀 있어 짧은 거리는 0.50파운드쯤 차이가 날 수 있습니다(참고용). 밤 23시~7시 30분과 일요일·공휴일에는 50%가 더 붙고, 다섯 번째 승객부터 한 사람에 1.50파운드가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.n-kesteven.gov.uk/sites/default/files/2023-09/Maximum%20Authorised%20Fare%20Scale%20For%20Hackney%20Carriages.pdf",
+      "effective": "2025-04-07",
+      "verified": "2026-12-24",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Sleaford",
+          "North Hykeham",
+          "Ruskington",
+          "Heckington",
+          "Bracebridge Heath"
+        ],
+        "exclude": [
+          "Ford",
+          "Eckington",
+          "Bridge",
+          "Addington"
         ]
       }
     },
