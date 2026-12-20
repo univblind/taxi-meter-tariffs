@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 217,
+  "version": 218,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -66933,10 +66933,10 @@
           "baseFare": 6.5
         }
       ],
-      "note": "프라이부르크 택시 요금(참고용)입니다(2023-05-01 기준). 기본 5유로, 3km까지 km당 3.50유로, 그 뒤 km당 2.50유로, 대기 시간당 50유로입니다. 22~6시 기본 6.50유로, 3km까지 km당 4유로, 그 뒤 km당 3유로 / 일요일 하루 종일 기본 6.50유로, 3km까지 km당 4유로, 그 뒤 km당 3유로. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.taxirechner.de/ort/freiburg-im-breisgau-79098.html",
+      "note": "프라이부르크 시의 택시 요금 조례에 따른 요금입니다(2023-05-01 기준). 기본 5유로, 3km까지 km당 3.50유로, 그 뒤 km당 2.50유로, 대기 시간당 50유로입니다. 22~6시 기본 6.50유로, 3km까지 km당 4유로, 그 뒤 km당 3유로 / 일요일 하루 종일 기본 6.50유로, 3km까지 km당 4유로, 그 뒤 km당 3유로. 시 조례(2023년 5월 1일 시행) 원문의 값입니다. 5명 이상이 타거나 대형 택시를 따로 부르면 요금이 더 높습니다(낮 기본 10유로, 3km까지 km당 4유로, 그 뒤 3유로; 밤·일요일·공휴일 기본 13유로, km당 5유로, 그 뒤 4유로). 시내에서는 부르는 곳까지 오는 요금이 없고, 고속도로 A5 서쪽에서 타고 내리는 운행에만 6유로가 붙습니다(반영하지 않음). 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.freiburg.de/site/freiburg-2024/get/documents_E-1139512868/freiburg/daten/ortsrecht/07%20Verkehr/OrtsR_07_02.pdf",
       "effective": "2023-05-01",
-      "confidence": "low",
+      "confidence": "high",
       "match": {
         "regions": [
           "Baden-Wurttemberg",
@@ -66946,7 +66946,9 @@
           "Freiburg im Breisgau",
           "Freiburg"
         ]
-      }
+      },
+      "source2": "https://www.taxirechner.de/ort/freiburg-im-breisgau-79098.html",
+      "verified": "2026-12-20"
     },
     {
       "id": "DE-MAINZ",
@@ -67095,10 +67097,10 @@
       "timeFare": 0.1,
       "slowSpeedKmh": 13.33,
       "surcharges": [],
-      "note": "뤼베크 택시 요금(참고용)입니다(2022-09-01 기준). 기본 4.10유로, 3km까지 km당 2.70유로, 그 뒤 km당 2.20유로, 대기 시간당 36유로입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.taxirechner.de/ort/luebeck-23552.html",
+      "note": "뤼베크 시의 택시 요금 조례에 따른 요금입니다(2022-09-01 기준). 기본 4.10유로, 3km까지 km당 2.70유로, 그 뒤 km당 2.20유로, 대기 시간당 36유로입니다. 시 조례(2022년 9월 1일 개정본) 원문의 값입니다. 낮과 밤 요금이 같고, 대기는 1분에 0.60유로입니다. 5명 이상이 타는 대형 택시는 6유로가 붙습니다(반영하지 않음). 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://bekanntmachungen.luebeck.de/ortsrecht/d/3-10/download",
       "effective": "2022-09-01",
-      "confidence": "low",
+      "confidence": "high",
       "match": {
         "regions": [
           "Schleswig-Holstein"
@@ -67106,7 +67108,9 @@
         "cities": [
           "Lübeck"
         ]
-      }
+      },
+      "source2": "https://www.taxirechner.de/ort/luebeck-23552.html",
+      "verified": "2026-12-20"
     },
     {
       "id": "DE-ROSTOCK",
@@ -68754,23 +68758,23 @@
       "distanceTiers": [
         {
           "uptoM": 2000,
-          "unitM": 58.82,
-          "fare": 0.2
+          "unitM": 30.3,
+          "fare": 0.1
         },
         {
           "uptoM": null,
-          "unitM": 86.96,
-          "fare": 0.2
+          "unitM": 45.45,
+          "fare": 0.1
         }
       ],
-      "timeUnitSec": 21.82,
-      "timeFare": 0.2,
-      "slowSpeedKmh": 9.7,
+      "timeUnitSec": 9,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 18.18,
       "surcharges": [],
-      "note": "하이델베르크 택시 요금(참고용)입니다(2022-08-01 기준). 기본 3.90유로, 2km까지 km당 3.40유로, 그 뒤 km당 2.30유로, 대기 시간당 33유로입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.taxi-rechner.de/taxitarif-heidelberg/84",
+      "note": "하이델베르크 시의 택시 요금 조례에 따른 요금입니다(2022-08-01 기준). 기본 3.90유로, 2km까지 km당 3.40유로, 그 뒤 km당 2.30유로, 대기 시간당 40유로입니다. 시 조례(2022년 5월 4일 제정, 2025년 4월 개정본) 원문의 값입니다. 낮과 밤 요금이 같습니다. 5명째 승객부터는 한 번에 7.50유로가 붙고, 전화나 앱으로 미리 부르면 미터 요금의 7.5% 아래에서 20% 위 사이로 정액 요금을 정할 수 있습니다(반영하지 않음). 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.heidelberg.de/site/Heidelberg2021/get/documents_E291541344/heidelberg/Objektdatenbank/30/PDF/30_pdf_ortsr_3-8_Taxientgeltverordnung.pdf",
       "effective": "2022-08-01",
-      "confidence": "low",
+      "confidence": "high",
       "match": {
         "regions": [
           "Baden-Wurttemberg",
@@ -68782,7 +68786,9 @@
         "exclude": [
           "Berg"
         ]
-      }
+      },
+      "source2": "https://www.taxi-rechner.de/taxitarif-heidelberg/84",
+      "verified": "2026-12-20"
     },
     {
       "id": "DE-KONSTANZ",
@@ -75301,34 +75307,25 @@
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 90.91,
-          "fare": 0.2
+          "unitM": 45.45,
+          "fare": 0.1
         }
       ],
-      "timeUnitSec": 18.46,
-      "timeFare": 0.2,
+      "timeUnitSec": 9.23,
+      "timeFare": 0.1,
       "slowSpeedKmh": 17.73,
       "surcharges": [
         {
-          "name": "Nacht/Sonn- und Feiertage",
+          "name": "Nachttarif 22-6",
           "startHour": 22,
           "endHour": 6,
           "percent": 4.55
-        },
-        {
-          "name": "Sonn- und Feiertage (holidays)",
-          "startHour": 0,
-          "endHour": 24,
-          "days": [
-            0
-          ],
-          "percent": 4.55
         }
       ],
-      "note": "오펜바흐 택시 요금(참고용)입니다(2022-11-01 기준). 기본 5유로, km당 2.20유로, 대기 시간당 39유로입니다. 22~6시 km당 2.30유로 / 일요일 하루 종일 km당 2.30유로. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "http://www.derinnenspiegel.de/taxitarife/uebersicht/hessen.php",
+      "note": "오펜바흐 시의 택시 요금 조례에 따른 요금입니다(2022년 11월 인상분). 기본 5유로, km당 2.20유로(45.45m마다 0.10유로), 대기 시간당 약 39유로(9.23초마다 0.10유로)입니다. 매일 22~6시에는 km당 2.30유로입니다(일요일·공휴일 낮은 평일 낮과 같음). 시 조례 원문의 값입니다. 시내에서는 부르는 곳까지 오는 요금이 없고, 5명 이상이 대형 택시에 타면 7유로와 추가 인원 요금이 붙습니다(반영하지 않음).",
+      "source": "https://www.offenbach.de/medien/bindata/of/stadtrecht-sicherheit-ordnung/3.012-Verordnung-ueber-die-Befoerderungsentgelte-fuer-den-Verkehr-mit-Taxen-Taxentarif.pdf",
       "effective": "2022-11-01",
-      "confidence": "low",
+      "confidence": "high",
       "match": {
         "regions": [
           "Hesse",
@@ -75338,7 +75335,9 @@
           "Offenbach am Main",
           "Offenbach"
         ]
-      }
+      },
+      "source2": "http://www.derinnenspiegel.de/taxitarife/uebersicht/hessen.php",
+      "verified": "2026-12-20"
     },
     {
       "id": "DE-WOLFSBURG",
