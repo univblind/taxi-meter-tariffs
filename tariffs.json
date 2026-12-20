@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 208,
+  "version": 209,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -42077,7 +42077,6 @@
           "Heathrow",
           "London Heathrow Airport",
           "Epsom",
-          "Ewell",
           "Epsom and Ewell"
         ],
         "exclude": [
@@ -46733,14 +46732,28 @@
           "Ilminster",
           "Shepton Mallet",
           "Highbridge",
-          "Wincanton"
+          "Wincanton",
+          "Wells",
+          "Cheddar",
+          "Watchet",
+          "Williton",
+          "Castle Cary",
+          "Dulverton"
         ],
         "exclude": [
           "Ocle Pychard",
           "Burnham",
           "Bridge",
           "Aston",
-          "Askham Richard"
+          "Askham Richard",
+          "Wells-next-the-Sea",
+          "Royal Tunbridge Wells",
+          "Tunbridge Wells",
+          "Builth Wells",
+          "Llandrindod Wells",
+          "Tenbury Wells",
+          "Llanwrtyd Wells",
+          "Wells next the Sea"
         ]
       }
     },
@@ -55224,6 +55237,64 @@
           "Humber",
           "Hepworth",
           "Barton"
+        ]
+      }
+    },
+    {
+      "id": "GB-EDEN",
+      "country": "GB",
+      "region": "이든 구역(펜리스·애플비)",
+      "regionEn": "WESTMORLAND AND FURNESS   EDEN ZONE  PENRITH  APPLEBY",
+      "population": 55000,
+      "lat": 54.664,
+      "lng": -2.752,
+      "radiusKm": 4,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.2,
+      "baseDistanceM": 1287,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.94,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 49.09,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 11.8,
+      "surcharges": [
+        {
+          "name": "Tariff Two night 23-06",
+          "startHour": 23,
+          "endHour": 6,
+          "percent": 33.32,
+          "baseFare": 4.3
+        }
+      ],
+      "note": "이든 구역(펜리스·애플비) 택시 요금입니다(2024-04-01 기준). 기본 3.20파운드(1287m 포함), km당 1.86파운드, 대기 시간당 22파운드입니다. 23~6시 기본 4.30파운드, km당 2.49파운드. 이든 구역(펜리스·애플비, 지금은 웨스트모얼랜드앤퍼니스 의회)의 택시 최고 요금입니다(2024년 4월 1일 시행, 의회 사이트의 조례 문서 확인): 낮(6~23시)에는 처음 0.8마일(약 1.3km)까지 3.20파운드, 그 뒤 0.1마일(약 161m)마다 0.30파운드(km당 약 1.86파운드), 대기 3분마다 1.10파운드. 밤 23~6시에는 기본 4.30파운드, 0.1마일마다 0.40파운드. 공휴일에는 기본 5.40파운드이고, 세 번째 승객부터 한 사람에 0.50파운드가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.eden.gov.uk/media/mgnpwlmb/hackney_carriage_byelaws_including_schedule_of_fares-april2024.pdf",
+      "effective": "2024-04-01",
+      "verified": "2026-12-25",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Penrith",
+          "Appleby-in-Westmorland",
+          "Appleby",
+          "Kirkby Stephen",
+          "Alston",
+          "Shap"
+        ],
+        "exclude": [
+          "Shapwick",
+          "Kirkby",
+          "Bere Alston",
+          "Appleby Magna"
         ]
       }
     },
