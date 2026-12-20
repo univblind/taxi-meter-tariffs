@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 262,
+  "version": 263,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -43339,7 +43339,7 @@
       "symbol": "£",
       "decimals": 2,
       "baseFare": 3.6,
-      "baseDistanceM": 0,
+      "baseDistanceM": 123,
       "distanceTiers": [
         {
           "uptoM": null,
@@ -43377,10 +43377,10 @@
           "baseFare": 3.6
         }
       ],
-      "note": "헐 택시 요금입니다. 기본 3.60파운드, 0.1189km까지 km당 0파운드, 그 뒤 km당 1.16파운드, 대기 시간당 15파운드입니다. 월·화·수·목요일 23.5~6시 0.0914km까지 km당 0파운드, 그 뒤 km당 1.42파운드 / 금·토·일요일 18~6시 0.0914km까지 km당 0파운드, 그 뒤 km당 1.42파운드. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "note": "헐 시의회의 택시 요금표입니다(의회 사이트의 현행 표, 2026-12-21 확인). 월~목 06:00~23:30, 금~일 06~18시: 처음 130야드(약 123m)까지 3.60파운드, 그 뒤 94야드(약 86m)마다 0.10파운드(km당 약 1.16파운드), 정차 시간당 15파운드. 월~목 23:30~06:00과 금~일 18~06시는 처음 100야드까지 3.60파운드에 77야드(약 70m)마다 0.10파운드(km당 약 1.42파운드)입니다. 두 번째 승객부터 1명에 0.20파운드, 큰 짐 0.20파운드, 공휴일에는 한 번에 1파운드가 붙습니다(반영하지 않음).",
       "source": "https://www.hull.gov.uk/licences-permits-registrations/hackney-carriage-fares",
-      "verified": "2026-12-16",
-      "confidence": "medium",
+      "verified": "2026-12-21",
+      "confidence": "high",
       "match": {
         "regions": [
           "England"
@@ -43396,7 +43396,8 @@
           "Maghull",
           "Hullavington"
         ]
-      }
+      },
+      "effective": "2026-12-21"
     },
     {
       "id": "GB-READING",
@@ -48042,12 +48043,19 @@
       "timeUnitSec": 3600,
       "timeFare": 0,
       "slowSpeedKmh": 0,
-      "surcharges": [],
-      "note": "노스웨스트레스터셔(콜빌·애슈비) 택시 요금입니다(2022-03-28 기준). 기본 4파운드(1609m 포함), km당 1.24파운드입니다. 노스웨스트레스터셔 지구 의회의 택시 요금표입니다: 첫 1마일까지 4파운드, 그 뒤 0.1마일(약 161m)마다 0.20파운드라 2마일이면 6파운드입니다. 2026년 11월 의회가 첫 1마일 요금을 5파운드로 올리기로 원칙적으로 정했지만(2마일 7파운드), 공고와 이의 절차가 남아 아직 시행되지 않았습니다. 대기 요금과 밤 요금은 확인하지 못해 넣지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://dmnews.co.uk/north-west-leicestershire-committee-approves-first-mile-fare-rise-in-principle/",
+      "surcharges": [
+        {
+          "name": "Night 00:00-06:00 and bank holidays (+33%)",
+          "startHour": 0,
+          "endHour": 6,
+          "percent": 33
+        }
+      ],
+      "note": "노스웨스트레스터셔 의회의 택시 요금표입니다(2022년 3월 28일 시행, 의회 사이트가 현행으로 안내). 처음 1마일(1.61km)까지 4파운드, 그 뒤 0.1마일(161m)마다 0.20파운드(마일당 2파운드). 0~6시와 공휴일에는 33%가 더 붙습니다(공휴일은 반영하지 않음). 대기 요금(1분 0.25파운드)은 승객이 기다려 달라고 한 경우에만 받고 신호·정체 시간에는 받지 않아, 앱에는 넣지 않았습니다. 5~8인승 차에 5명 이상이 타면 50%가 더 붙고, 개 1마리에 0.58파운드, 성탄절·새해 첫날은 2배입니다. 첫 1마일을 5파운드로 올리는 안이 원칙 승인됐다는 보도가 있어 요금이 바뀔 수 있습니다.",
+      "source": "https://www.nwleics.gov.uk/files/documents/hackney_carriage_fares/Fare%20Table%2028.03.2022.pdf",
       "effective": "2022-03-28",
       "verified": "2026-12-21",
-      "confidence": "medium",
+      "confidence": "high",
       "match": {
         "regions": [
           "England",
@@ -48069,7 +48077,8 @@
           "Stock",
           "Donington"
         ]
-      }
+      },
+      "source2": "https://dmnews.co.uk/north-west-leicestershire-committee-approves-first-mile-fare-rise-in-principle/"
     },
     {
       "id": "GB-NORTHLANARKSHIRE",
