@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 267,
+  "version": 268,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -45108,34 +45108,36 @@
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 149.04,
+          "unitM": 149.05,
           "fare": 0.2
         }
       ],
-      "timeUnitSec": 3600,
-      "timeFare": 0,
+      "timeUnitSec": 60,
+      "timeFare": 0.4,
       "slowSpeedKmh": 0,
       "surcharges": [
         {
-          "name": "Tariff 2 night 23:00-07:00 (start 3.60)",
+          "name": "Tariff Two night 23:00-07:00",
           "startHour": 23,
           "endHour": 7,
+          "percent": 31.4,
           "baseFare": 3.6
         },
         {
-          "name": "Tariff 2 Sunday (start 3.60)",
+          "name": "Tariff Two Sunday (all day)",
           "startHour": 7,
           "endHour": 23,
           "days": [
             0
           ],
+          "percent": 31.4,
           "baseFare": 3.6
         }
       ],
-      "note": "선덜랜드 택시 요금(참고용)입니다(2026-04-01 기준). 기본 3.20파운드(91.44m 포함), km당 1.34파운드입니다. 23~7시 기본 3.60파운드 / 일요일 7~23시 기본 3.60파운드. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://icm.sunderland.gov.uk/article/22803/Hackney-carriage-tariff",
+      "note": "선덜랜드 시의회의 택시 최고 요금표입니다(2026년 4월 1일 시행). 월~토 07~23시: 처음 100야드(91.44m)까지 3.20파운드, 그 뒤 149.05m(163야드)마다 0.20파운드(km당 약 1.34파운드), 대기 1분마다 0.40파운드. 월~토 23~07시와 일요일 하루 종일은 시작 3.60파운드에 113.39m(124야드)마다 0.20파운드(km당 약 1.76파운드)입니다. 세 번째 어른부터 1명에 0.40파운드, 짐·동물 각 0.40파운드, 호출 0.80파운드가 붙고, 공휴일과 성탄절·새해 연휴는 시작 4.60파운드입니다(반영하지 않음).",
+      "source": "https://www.sunderland.gov.uk/media/46279/Scale-of-Maximum-Fares-1-April-2026/pdf/oce11379_Hackney_Carriage_Scale_of_Fares_2026_Hi-Res.pdf",
       "effective": "2026-04-01",
-      "confidence": "low",
+      "confidence": "high",
       "match": {
         "regions": [
           "England"
@@ -45153,7 +45155,9 @@
           "Ashington",
           "Houghton"
         ]
-      }
+      },
+      "source2": "https://icm.sunderland.gov.uk/article/22803/Hackney-carriage-tariff",
+      "verified": "2026-12-21"
     },
     {
       "id": "GB-LUTON",
