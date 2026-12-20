@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 249,
+  "version": 250,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -108640,11 +108640,11 @@
       "timeFare": 0,
       "slowSpeedKmh": 0,
       "surcharges": [],
-      "note": "앵커리지 택시 요금입니다(2026-02-17 기준). 기본 6달러(161m 포함), km당 3.73달러입니다. 앵커리지 시의회가 2026년 2월 정한 택시 요금 상한입니다(기본 6달러, 그 뒤 0.1마일마다 0.60달러 = 1마일당 6달러). 상한이므로 회사에 따라 이보다 쌀 수 있습니다(그 전 상한은 기본 3달러, 1마일당 3달러였습니다). 대기 요금은 확인하지 못해 넣지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.adn.com/alaska-news/anchorage/2026/02/24/anchorage-taxi-measure-passes-adding-new-safety-measures-and-potentially-higher-prices/",
+      "note": "앵커리지 시 규정(R11.10.009, 2026년 2월 17일 조례 AO 2026-16(S)로 개정)이 정한 택시 요금 상한입니다. 처음 0.1마일(약 161m)까지 최대 6달러, 그 뒤 0.1마일마다 최대 0.60달러(마일당 6달러). 상한이므로 회사에 따라 이보다 쌀 수 있습니다. 시간 요금은 배차 회사가 정하는 값이라 넣지 않았습니다(거리와 시간은 번갈아 계산되고 동시에 붙지 않습니다). 휘발유 평균값이 갤런당 4달러를 넘으면 한 번에 0.50~3달러의 연료 할증이 붙을 수 있습니다.",
+      "source": "https://ecode360.com/48976647",
       "effective": "2026-02-17",
       "verified": "2026-12-20",
-      "confidence": "medium",
+      "confidence": "high",
       "match": {
         "regions": [
           "Alaska",
@@ -108656,7 +108656,8 @@
           "Girdwood",
           "Joint Base Elmendorf-Richardson"
         ]
-      }
+      },
+      "source2": "https://www.adn.com/alaska-news/anchorage/2026/02/24/anchorage-taxi-measure-passes-adding-new-safety-measures-and-potentially-higher-prices/"
     },
     {
       "id": "US-BATONROUGE",
@@ -110085,6 +110086,110 @@
         ],
         "cities": [
           "Poughkeepsie"
+        ]
+      }
+    },
+    {
+      "id": "US-KAUAI",
+      "country": "US",
+      "region": "카우아이",
+      "regionEn": "KAUA I",
+      "population": 73000,
+      "lat": 21.9811,
+      "lng": -159.3711,
+      "radiusKm": 30,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 161,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.94,
+          "fare": 0.45
+        }
+      ],
+      "timeUnitSec": 45,
+      "timeFare": 0.45,
+      "slowSpeedKmh": 12.88,
+      "surcharges": [],
+      "note": "카우아이 택시 요금입니다(2026-12-20 기준). 기본 3.50달러(161m 포함), km당 2.80달러, 대기 시간당 36달러입니다. 카우아이 카운티(하와이) 조례(제23-1.7조)가 정한 택시 요금입니다. 기본 3.50달러(처음 0.1마일, 약 161m 또는 45초 포함), 그 뒤 0.1마일마다 0.45달러(마일당 4.50달러), 대기 45초마다 0.45달러. 기사가 싣고 내리는 짐 하나에 1달러, 서핑보드·자전거처럼 큰 짐은 5달러가 붙을 수 있습니다(반영하지 않음). 관광 전세는 2시간 180달러의 별도 요금입니다. 현행 요금이 정해진 날짜를 확인하지 못해 참고용입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://ecode360.com/42677027",
+      "effective": "2026-12-20",
+      "verified": "2026-12-26",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Hawaii",
+          "HI"
+        ],
+        "cities": [
+          "Lihue",
+          "Līhu'e",
+          "Kapaa",
+          "Kapa'a",
+          "Princeville",
+          "Hanalei",
+          "Koloa",
+          "Poipu",
+          "Kalaheo",
+          "Hanapepe",
+          "Waimea",
+          "Kekaha",
+          "Kilauea",
+          "Wailua",
+          "Hanamaulu",
+          "Lawai",
+          "Eleele",
+          "Anahola",
+          "Puhi"
+        ],
+        "subregions": [
+          "Kauai County",
+          "Kaua'i County",
+          "Kauai"
+        ]
+      }
+    },
+    {
+      "id": "US-OLDTOWN-ME",
+      "country": "US",
+      "region": "올드타운(메인)",
+      "regionEn": "OLD TOWN  MAINE",
+      "population": 7500,
+      "lat": 44.9343,
+      "lng": -68.6453,
+      "radiusKm": 5,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.6,
+      "baseDistanceM": 268,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 268.22,
+          "fare": 0.6
+        }
+      ],
+      "timeUnitSec": 102.86,
+      "timeFare": 0.6,
+      "slowSpeedKmh": 9.39,
+      "surcharges": [],
+      "note": "올드타운(메인) 택시 요금입니다(2022-10-17 기준). 기본 3.60달러(268m 포함), km당 2.24달러, 대기 시간당 21달러입니다. 올드타운 시(메인주) 조례(제20-9조, 2022년 10월 17일 개정)가 정한 택시 최고 요금입니다. 처음 6분의 1마일(약 268m)까지 3.60달러, 그 뒤 6분의 1마일마다 0.60달러(마일당 3.60달러), 정체로 2분 넘게 시속 10마일 아래로 갈 때 1분에 최대 0.35달러. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://ecode360.com/36126101",
+      "effective": "2022-10-17",
+      "verified": "2026-12-26",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Maine",
+          "ME"
+        ],
+        "cities": [
+          "Old Town",
+          "Orono"
         ]
       }
     },
