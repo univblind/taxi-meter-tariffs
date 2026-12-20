@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 271,
+  "version": 272,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -45615,8 +45615,8 @@
           "fare": 0.2
         }
       ],
-      "timeUnitSec": 3600,
-      "timeFare": 0,
+      "timeUnitSec": 32,
+      "timeFare": 0.2,
       "slowSpeedKmh": 0,
       "surcharges": [
         {
@@ -45648,10 +45648,10 @@
           "baseFare": 3.2
         }
       ],
-      "note": "스완지 택시 요금입니다. 기본 2.80파운드(123.8m 포함), km당 1.62파운드입니다. 22~5시 기본 3.20파운드, km당 1.87파운드 / 금·토요일 18~22시 기본 3.20파운드, km당 1.87파운드 / 일요일 5~22시 기본 3.20파운드, km당 1.87파운드. 공휴일에도 밤 요금을 받습니다. 대기 요금은 확인하지 못해 넣지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "note": "스완지 시·카운티 의회의 택시 요금표입니다(의회 사이트의 현행 표, 2026년 6월 23일 수정 — 2026-12-21 확인). 월~목 05~22시, 금·토 05~18시: 시작 2.80파운드(처음 13분의 1마일, 약 124m 포함), 그 뒤 13분의 1마일마다 0.20파운드(마일당 2.60파운드), 대기 32초마다 0.20파운드. 월~목 22~05시, 금요일 18시~토요일 05시, 토요일 18시~월요일 05시와 공휴일은 시작 3.20파운드에 0.1마일(약 161m)마다 0.30파운드(마일당 3파운드), 대기 27초마다 0.20파운드입니다(공휴일은 반영하지 않음). 5명째 승객부터 1명에 1파운드가 붙고, 성탄절·새해 연휴는 50%가 더 붙습니다.",
       "source": "https://www.swansea.gov.uk/hackneycarriagetariffs",
-      "verified": "2026-12-17",
-      "confidence": "medium",
+      "verified": "2026-12-21",
+      "confidence": "high",
       "match": {
         "regions": [
           "Wales"
@@ -45659,7 +45659,8 @@
         "cities": [
           "Swansea"
         ]
-      }
+      },
+      "effective": "2026-06-23"
     },
     {
       "id": "GB-BOLTON",
@@ -47182,14 +47183,22 @@
           "fare": 0.25
         }
       ],
-      "timeUnitSec": 50,
-      "timeFare": 0.25,
+      "timeUnitSec": 60,
+      "timeFare": 0.3,
       "slowSpeedKmh": 9.41,
-      "surcharges": [],
-      "note": "뉴포리스트(토턴·뉴밀턴·리밍턴) 택시 요금입니다. 기본 2.60파운드(777.2m 포함), km당 1.91파운드, 대기 시간당 18파운드입니다. 밤과 공휴일에는 기본 3파운드부터인데 시간을 확인하지 못해 자동으로 더하지 않았습니다. 기본 3파운드, 143야드마다 0.27파운드로 올리는 안이 2026년 11월 위원회를 통과했지만 아직 시행 전입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://dmnews.co.uk/new-forest-committee-approves-revised-maximum-hackney-carriage-fare-table/",
-      "verified": "2026-12-20",
-      "confidence": "medium",
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 23:00-07:00 and public holidays",
+          "startHour": 23,
+          "endHour": 7,
+          "percent": 40,
+          "baseFare": 3
+        }
+      ],
+      "note": "뉴포리스트(토턴·뉴밀턴·리밍턴) 의회의 택시 최고 요금표입니다(2022년 6월 25일 시행, 의회 사이트가 현행으로 게시 — 2026-12-21 확인). 07~23시: 처음 850야드(약 777m)까지 2.60파운드, 그 뒤 143야드(약 131m)마다 0.25파운드(첫 1마일 4.19파운드), 대기 1분마다 0.30파운드. 23~07시와 공휴일은 시작 3파운드에 143야드마다 0.35파운드, 대기 1분마다 0.40파운드입니다(첫 1마일 5.23파운드; 공휴일은 반영하지 않음). 세 번째 승객부터 1명에 0.20파운드가 붙고, 성탄절·새해 연휴는 시작 4파운드입니다. 의회가 요금을 다시 검토 중이며(시작 3파운드, 143야드마다 0.27파운드 안), 바뀌면 갱신합니다.",
+      "source": "https://www.newforest.gov.uk/media/593/Taxi-Fares/pdf/Tariff_card_25_June_2022.pdf",
+      "verified": "2026-12-21",
+      "confidence": "high",
       "match": {
         "regions": [
           "England"
@@ -47217,7 +47226,9 @@
           "Folkestone and Hythe",
           "Folkestone & Hythe"
         ]
-      }
+      },
+      "source2": "https://dmnews.co.uk/new-forest-committee-approves-revised-maximum-hackney-carriage-fare-table/",
+      "effective": "2022-06-25"
     },
     {
       "id": "GB-BRIDGEND",
