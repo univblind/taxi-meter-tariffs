@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 316,
+  "version": 317,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -116812,27 +116812,17 @@
       "slowSpeedKmh": 12.6,
       "surcharges": [
         {
-          "name": "Tarifa II",
-          "startHour": 21,
-          "endHour": 6,
-          "percent": 20,
-          "baseFare": 6.3
-        },
-        {
-          "name": "Tarifa II (domingo/feriado)",
+          "name": "Tarifa II (dezembro, o dia todo)",
           "startHour": 0,
           "endHour": 24,
-          "days": [
-            0
-          ],
           "percent": 20,
           "baseFare": 6.3
         }
       ],
-      "note": "리우데자네이루 일반 노란 택시(Convencional) 요금으로 2026년 1월 2일부터 시행 중입니다(기본 6.30헤알, km당 3.85헤알, 정차 시간당 48.51헤알). 밤 21시~06시와 일요일·공휴일은 km당 4.62헤알(20% 할증)인 '타리파 II'가 적용됩니다. 큰 짐(개당 3.85헤알), 가파른 언덕 지역과 카니발 기간의 타리파 II 적용, 공항 정액 요금은 반영하지 않았습니다. 매년 1월 초에 요금이 조정되므로 2027년 1월에 다시 확인이 필요합니다.",
+      "note": "리우데자네이루 일반 노란 택시(Convencional) 요금입니다(기본 6.30헤알, 정차 시간당 48.51헤알). 2026년 12월 1일부터 31일 밤 21시까지는 시 교통국 결정(SMTR 3.973호)으로 온종일 할증 요금 '타리파 II'(km당 4.62헤알)를 받습니다. 평소에는 낮에 km당 3.85헤알이고, 밤 21시~06시와 일요일·공휴일에만 타리파 II 입니다. 큰 짐(개당 3.85헤알), 가파른 언덕 지역의 타리파 II 적용, 공항 정액 요금은 반영하지 않았습니다. 매년 1월 초에 요금이 조정되므로 2027년 1월에 다시 확인이 필요합니다.",
       "source": "https://www.normasbrasil.com.br/norma/resolucao-3893-2025-rio-de-janeiro_488787.html",
       "effective": "2026-01-02",
-      "verified": "2026-11-21",
+      "verified": "2026-12-21",
       "confidence": "high",
       "match": {
         "regions": [
@@ -116861,7 +116851,35 @@
           "Itaguaí"
         ]
       },
-      "population": 13700000
+      "population": 13700000,
+      "source2": "https://diariodorio.com/variedades/2026/12/03/corridas-de-taxi-no-rio-devem-ficar-mais-caras-de-1-a-31-de-dezembro-entenda-o-motivo.html",
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "surcharges": [
+              {
+                "name": "Tarifa II",
+                "startHour": 21,
+                "endHour": 6,
+                "percent": 20,
+                "baseFare": 6.3
+              },
+              {
+                "name": "Tarifa II (domingo/feriado)",
+                "startHour": 0,
+                "endHour": 24,
+                "days": [
+                  0
+                ],
+                "percent": 20,
+                "baseFare": 6.3
+              }
+            ],
+            "note": "리우데자네이루 일반 노란 택시(Convencional) 요금으로 2026년 1월 2일부터 시행 중입니다(기본 6.30헤알, km당 3.85헤알, 정차 시간당 48.51헤알). 밤 21시~06시와 일요일·공휴일은 km당 4.62헤알(20% 할증)인 '타리파 II'가 적용됩니다. 큰 짐(개당 3.85헤알), 가파른 언덕 지역과 카니발 기간의 타리파 II 적용, 공항 정액 요금은 반영하지 않았습니다. 매년 1월 초에 요금이 조정되므로 2027년 1월에 다시 확인이 필요합니다."
+          }
+        }
+      ]
     },
     {
       "id": "BR-BELOHORIZONTE",
@@ -116889,37 +116907,17 @@
       "slowSpeedKmh": 8.67,
       "surcharges": [
         {
-          "name": "Bandeira 2",
-          "startHour": 22,
-          "endHour": 6,
-          "percent": 20,
-          "baseFare": 5.4
-        },
-        {
-          "name": "Bandeira 2 (sábado)",
-          "startHour": 14,
-          "endHour": 24,
-          "days": [
-            6
-          ],
-          "percent": 20,
-          "baseFare": 5.4
-        },
-        {
-          "name": "Bandeira 2 (domingo/feriado)",
+          "name": "Bandeira 2 (dezembro, o dia todo)",
           "startHour": 0,
           "endHour": 24,
-          "days": [
-            0
-          ],
           "percent": 20,
           "baseFare": 5.4
         }
       ],
-      "note": "벨루오리존치 일반 택시 요금으로 2026년 8월 8일부터 시행 중입니다(기본 5.40헤알, km당 4.50헤알, 정차 시간당 39.00헤알). 평일 22시~06시, 토요일 14시 이후, 일요일·공휴일은 km당 5.40헤알인 '반데이라 2'가 적용됩니다. 60cm 넘는 짐(1.80헤알), 마트 카트(2.40헤알), 12월 한 달간 선택적으로 허용되는 종일 반데이라 2는 반영하지 않았습니다.",
+      "note": "벨루오리존치 일반 택시 요금입니다(2026년 8월 8일 시행: 기본 5.40헤알, 정차 시간당 39.00헤알). 2026년 12월 1일부터 31일까지는 시가 온종일 할증 요금 '반데이라 2'(km당 5.40헤알)를 허가했습니다. 기사가 선택할 수 있고, 타기 전에 손님에게 알려야 합니다. 그래서 낮에는 이보다 덜 나올 수 있습니다(평소 낮 요금은 km당 4.50헤알). 60cm 넘는 짐(1.80헤알), 마트 카트(2.40헤알)는 반영하지 않았습니다.",
       "source": "https://www.itatiaia.com.br/brasil/sudeste/mg/tarifa-de-taxi-ficara-mais-cara-em-bh-a-partir-deste-sabado-8-veja-valores/",
       "effective": "2026-08-08",
-      "verified": "2026-11-22",
+      "verified": "2026-12-21",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -116940,7 +116938,45 @@
           "Vespasiano",
           "Confins (CNF Airport)"
         ]
-      }
+      },
+      "source2": "https://www.em.com.br/gerais/2026/12/7547891-taxis-de-bh-ja-podem-cobrar-bandeira-2-em-qualquer-horario-este-mes.html",
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "surcharges": [
+              {
+                "name": "Bandeira 2",
+                "startHour": 22,
+                "endHour": 6,
+                "percent": 20,
+                "baseFare": 5.4
+              },
+              {
+                "name": "Bandeira 2 (sábado)",
+                "startHour": 14,
+                "endHour": 24,
+                "days": [
+                  6
+                ],
+                "percent": 20,
+                "baseFare": 5.4
+              },
+              {
+                "name": "Bandeira 2 (domingo/feriado)",
+                "startHour": 0,
+                "endHour": 24,
+                "days": [
+                  0
+                ],
+                "percent": 20,
+                "baseFare": 5.4
+              }
+            ],
+            "note": "벨루오리존치 일반 택시 요금으로 2026년 8월 8일부터 시행 중입니다(기본 5.40헤알, km당 4.50헤알, 정차 시간당 39.00헤알). 평일 22시~06시, 토요일 14시 이후, 일요일·공휴일은 km당 5.40헤알인 '반데이라 2'가 적용됩니다. 60cm 넘는 짐(1.80헤알), 마트 카트(2.40헤알), 12월 한 달간 선택적으로 허용되는 종일 반데이라 2는 반영하지 않았습니다."
+          }
+        }
+      ]
     },
     {
       "id": "BR-BRASILIA",
