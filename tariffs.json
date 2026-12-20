@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 292,
+  "version": 293,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -112354,6 +112354,54 @@
         ],
         "cities": [
           "Virginia Beach"
+        ]
+      }
+    },
+    {
+      "id": "US-NORFOLK",
+      "country": "US",
+      "region": "노퍽",
+      "regionEn": "NORFOLK",
+      "population": 238000,
+      "lat": 36.8508,
+      "lng": -76.2859,
+      "radiusKm": 9,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 6,
+      "baseDistanceM": 230,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 229.89,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 19,
+      "surcharges": [],
+      "note": "노퍽 택시 요금입니다(2021-09-28 기준). 기본 6달러(230m 포함), km당 1.31달러, 대기 시간당 18달러입니다. 노퍽(버지니아) 시 조례(34.1-60조)가 정한 택시 최고 요금입니다(2021년 9월 28일 개정, 시 조례 원문 확인). 처음 7분의 1마일(약 230m)까지 6달러, 그 뒤 7분의 1마일마다 0.30달러(마일당 2.10달러), 시속 12마일(약 19km) 아래로 가거나 서 있을 때는 1분마다 0.30달러. 승객 수와 상관없이 같은 요금이고, 기사가 실어 주는 짐은 1개에 0.50달러, 통행료는 손님이 냅니다(반영하지 않음). 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://library.municode.com/va/norfolk/codes/code_of_ordinances?nodeId=COCI_CH34.1PUVE_ARTIVFA_S34.1-60RAPRAX",
+      "effective": "2021-09-28",
+      "verified": "2026-12-27",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Virginia",
+          "VA"
+        ],
+        "cities": [
+          "Norfolk"
+        ],
+        "exclude": [
+          "Portsmouth",
+          "Chesapeake",
+          "Virginia Beach",
+          "Hampton",
+          "Newport News",
+          "Suffolk"
         ]
       }
     },
