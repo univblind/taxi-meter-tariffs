@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 279,
+  "version": 280,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -46856,7 +46856,23 @@
           "Daresbury",
           "Bredbury",
           "Didsbury",
-          "Glazebury"
+          "Glazebury",
+          "Westbury-on-Trym",
+          "Westbury on Trym",
+          "Aylesbury",
+          "Glastonbury",
+          "Wednesbury",
+          "Dewsbury",
+          "Finsbury",
+          "Bloomsbury",
+          "Sunbury",
+          "Pendlebury",
+          "Oldbury",
+          "Stourport",
+          "Astbury",
+          "Bibury",
+          "Welwyn",
+          "Yeadon"
         ]
       }
     },
@@ -57994,6 +58010,94 @@
           "Waddington",
           "Washingborough",
           "Nettleham"
+        ]
+      }
+    },
+    {
+      "id": "GB-WILTSHIRE",
+      "country": "GB",
+      "region": "윌트셔",
+      "regionEn": "WILTSHIRE",
+      "population": 311000,
+      "lat": 51.3492,
+      "lng": -1.9927,
+      "radiusKm": 38,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 161,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.98,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 50,
+      "timeFare": 0.25,
+      "slowSpeedKmh": 11.59,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 22:00-07:00",
+          "startHour": 22,
+          "endHour": 7,
+          "percent": 36.06,
+          "baseFare": 4.8
+        },
+        {
+          "name": "Tariff 2 Sunday",
+          "startHour": 7,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 36.06,
+          "baseFare": 4.8
+        }
+      ],
+      "note": "윌트셔 택시 요금입니다(2025-09-01 기준). 기본 3.50파운드(161m 포함), km당 1.55파운드, 대기 시간당 18파운드입니다. 22~7시 기본 4.80파운드, km당 2.11파운드 / 일요일 7~22시 기본 4.80파운드, km당 2.11파운드. 윌트셔 의회(솔즈베리·트로브리지·치프넘·디바이지스 등, 스윈던 제외)의 택시 최고 요금표입니다(2025년 9월 1일 시행, 의회 요금 카드 확인). 07~22시: 처음 176야드(0.1마일, 약 161m)까지 3.50파운드, 그 뒤 176야드마다 0.25파운드(마일당 2.50파운드), 대기 1분마다 0.30파운드. 22~07시와 일요일은 처음 4.80파운드에 176야드마다 0.34파운드, 대기 1분마다 0.40파운드입니다. 공휴일은 처음 5.30파운드에 176야드마다 0.40파운드이고(반영하지 않음), 5명 이상이 큰 차에 타면 한 단계 높은 요금입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.wiltshire.gov.uk/media/1124/Tariff-Card/pdf/Tariff-card.pdf",
+      "effective": "2025-09-01",
+      "verified": "2026-12-26",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "subregions": [
+          "Wiltshire"
+        ],
+        "cities": [
+          "Salisbury",
+          "Trowbridge",
+          "Chippenham",
+          "Devizes",
+          "Melksham",
+          "Warminster",
+          "Calne",
+          "Westbury",
+          "Amesbury",
+          "Marlborough",
+          "Royal Wootton Bassett",
+          "Corsham",
+          "Bradford-on-Avon",
+          "Tidworth",
+          "Malmesbury",
+          "Wilton",
+          "Ludgershall",
+          "Cricklade",
+          "Pewsey",
+          "Mere",
+          "Tisbury",
+          "Durrington"
+        ],
+        "exclude": [
+          "Swindon",
+          "Highworth",
+          "Wroughton",
+          "Stratton St Margaret",
+          "Blunsdon"
         ]
       }
     },
