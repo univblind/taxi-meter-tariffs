@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 229,
+  "version": 230,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -55623,6 +55623,82 @@
           "Hampton",
           "Eton",
           "Eston"
+        ]
+      }
+    },
+    {
+      "id": "GB-EASTRENFREWSHIRE",
+      "country": "GB",
+      "region": "이스트렌프루셔(뉴턴먼스·바헤드)",
+      "regionEn": "EAST RENFREWSHIRE  NEWTON MEARNS  BARRHEAD",
+      "population": 96000,
+      "lat": 55.782,
+      "lng": -4.33,
+      "radiusKm": 6,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4.8,
+      "baseDistanceM": 1073,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 137.17,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 33,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 14.96,
+      "surcharges": [
+        {
+          "name": "Tariff 3 Friday and Saturday nights 22:00-05:00",
+          "startHour": 22,
+          "endHour": 5,
+          "days": [
+            5,
+            6
+          ],
+          "baseFare": 7
+        },
+        {
+          "name": "Tariff 2 night 22:00-05:00",
+          "startHour": 22,
+          "endHour": 5,
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "baseFare": 5.8
+        }
+      ],
+      "note": "이스트렌프루셔(뉴턴먼스·바헤드) 택시 요금입니다(2026-08-10 기준). 기본 4.80파운드(1073m 포함), km당 1.46파운드, 대기 시간당 21.82파운드입니다. 금·토요일 22~5시 기본 7파운드, km당 1.46파운드 / 일·월·화·수·목요일 22~5시 기본 5.80파운드, km당 1.46파운드. 이스트렌프루셔 의회의 택시 최고 요금표입니다(2026년 8월 10일 시행). 05~22시: 처음 1173야드(약 1.07km) 또는 4분까지 4.80파운드, 그 뒤 150야드(약 137m) 또는 33초마다 0.20파운드(km당 약 1.46파운드). 22~05시는 기본 5.80파운드, 금·토요일 밤 22~05시는 기본 7파운드이고 그 뒤 요금은 같습니다. 5명 이상이 타면 요금의 50%가 더 붙고, 성탄절·새해 연휴에는 더 높은 요금이 따로 있습니다(반영하지 않음). 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://eastrenfrewshire.gov.uk/taxi-fares",
+      "effective": "2026-08-10",
+      "verified": "2026-12-25",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Scotland"
+        ],
+        "cities": [
+          "Newton Mearns",
+          "Barrhead",
+          "Giffnock",
+          "Clarkston",
+          "Thornliebank",
+          "Busby",
+          "Neilston",
+          "Eaglesham",
+          "Uplawmoor",
+          "Netherlee",
+          "Stamperland"
+        ],
+        "exclude": [
+          "North Lanarkshire"
         ]
       }
     },
