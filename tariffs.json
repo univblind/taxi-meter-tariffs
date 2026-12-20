@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 233,
+  "version": 234,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -56328,6 +56328,289 @@
           "Uttlesford",
           "Herefordshire",
           "Braintree"
+        ]
+      }
+    },
+    {
+      "id": "GB-FOLKESTONEHYTHE",
+      "country": "GB",
+      "region": "포크스턴앤하이드",
+      "regionEn": "FOLKESTONE   HYTHE",
+      "population": 110000,
+      "lat": 51.081,
+      "lng": 1.166,
+      "radiusKm": 9,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.4,
+      "baseDistanceM": 644,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.9,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 33,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 17.55,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 00:00-06:00",
+          "startHour": 0,
+          "endHour": 6,
+          "percent": 49.96,
+          "baseFare": 5.1
+        }
+      ],
+      "note": "포크스턴앤하이드 택시 요금입니다(2026-12-20 기준). 기본 3.40파운드(644m 포함), km당 1.24파운드, 대기 시간당 21.82파운드입니다. 0~6시 기본 5.10파운드, km당 1.86파운드. 포크스턴앤하이드 의회의 택시 최고 요금표입니다(의회 사이트의 현행 표, 날짜 표시 없음). 06~24시: 처음 704야드(약 644m)까지 3.40파운드, 그 뒤 176야드(약 161m)마다 0.20파운드(마일당 2파운드), 대기 33초마다 0.20파운드. 0~6시와 공휴일은 기본 5.10파운드에 176야드마다 0.30파운드입니다(공휴일은 반영하지 않음). 두 번째 승객부터 1명에 0.20파운드, 차 밖에 싣는 짐 하나에 0.20파운드가 붙고, 성탄절·새해 연휴는 기본 6.80파운드입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.folkestone-hythe.gov.uk/licensing/hackney-taxi-tariff",
+      "effective": "2026-12-20",
+      "verified": "2026-12-25",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Folkestone",
+          "Hythe",
+          "New Romney",
+          "Lydd",
+          "Hawkinge",
+          "Sandgate",
+          "Dymchurch"
+        ],
+        "exclude": [
+          "New Forest",
+          "Hampshire",
+          "Southampton",
+          "Devon",
+          "Exeter",
+          "Stone",
+          "Church"
+        ]
+      }
+    },
+    {
+      "id": "GB-SOUTHAYRSHIRE",
+      "country": "GB",
+      "region": "사우스에어셔(에어·프레스트윅·트룬)",
+      "regionEn": "SOUTH AYRSHIRE  AYR  PRESTWICK  TROON",
+      "population": 112000,
+      "lat": 55.47,
+      "lng": -4.62,
+      "radiusKm": 12,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 1006,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 114.94,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 37.89,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 10.92,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 00:00-06:00",
+          "startHour": 0,
+          "endHour": 6,
+          "baseFare": 5
+        }
+      ],
+      "note": "사우스에어셔(에어·프레스트윅·트룬) 택시 요금입니다(2025-04-23 기준). 기본 4파운드(1006m 포함), km당 1.74파운드, 대기 시간당 19파운드입니다. 0~6시 기본 5파운드, km당 1.74파운드. 사우스에어셔 의회의 택시 최고 요금표입니다(2025년 4월 23일 시행). 06~24시(승객 5명까지): 처음 1100야드(약 1km) 또는 대기 280초까지 4파운드, 그 뒤 125.7야드(약 115m) 또는 37.9초마다 0.20파운드(마일당 2.80파운드), 대기 시간당 19파운드. 0~6시는 기본 5파운드입니다. 6~8명이 타면 기본 6파운드(밤 7.50파운드)에 125.7야드마다 0.30파운드이고, 성탄절·새해 연휴에는 50%가 더 붙습니다(반영하지 않음). 프레스트윅 공항이 이 지역에 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.south-ayrshire.gov.uk/article/36364/Taxi-fares",
+      "effective": "2025-04-23",
+      "verified": "2026-12-25",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Scotland"
+        ],
+        "cities": [
+          "Ayr",
+          "Prestwick",
+          "Troon",
+          "Girvan",
+          "Maybole",
+          "Glasgow Prestwick Airport",
+          "South Ayrshire"
+        ],
+        "exclude": [
+          "North Ayrshire",
+          "East Ayrshire",
+          "Wick"
+        ]
+      }
+    },
+    {
+      "id": "GB-HARTLEPOOL",
+      "country": "GB",
+      "region": "하틀풀",
+      "regionEn": "HARTLEPOOL",
+      "population": 93000,
+      "lat": 54.686,
+      "lng": -1.213,
+      "radiusKm": 6,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.3,
+      "baseDistanceM": 120,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 240.1,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 40,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 21.61,
+      "surcharges": [
+        {
+          "name": "Tariff 3 night 00:00-07:00",
+          "startHour": 0,
+          "endHour": 7,
+          "percent": 100.12,
+          "baseFare": 4.3
+        },
+        {
+          "name": "Tariff 2 evening 18:00-24:00",
+          "startHour": 18,
+          "endHour": 24,
+          "percent": 50.06,
+          "baseFare": 3.3
+        },
+        {
+          "name": "Tariff 2 Sunday 07:00-24:00",
+          "startHour": 7,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 50.06,
+          "baseFare": 3.3
+        }
+      ],
+      "note": "하틀풀 택시 요금입니다(2026-12-20 기준). 기본 3.30파운드(120m 포함), km당 0.83파운드, 대기 시간당 18파운드입니다. 0~7시 기본 4.30파운드, km당 1.67파운드 / 18~24시 km당 1.25파운드 / 일요일 7~24시 km당 1.25파운드. 하틀풀 의회의 택시 요금표입니다(의회 사이트의 현행 표, 날짜 표시 없음). 월~토 07~18시: 처음 120m까지 3.30파운드(3파운드 + 0.30파운드), 그 뒤 240m마다 0.20파운드(km당 약 0.83파운드), 대기 1분마다 0.30파운드. 월~토 18~24시와 일요일 07~24시는 160m마다 0.20파운드(km당 1.25파운드), 0~7시는 기본 4.30파운드에 120m마다 0.20파운드(km당 약 1.67파운드)입니다. 5명 이상이 타면 최대 3파운드가 더 붙을 수 있고, 공휴일과 성탄절·새해 연휴는 더 높은 요금이 적용됩니다(반영하지 않음). 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.hartlepool.gov.uk/licences-permits/hackney-carriage-fares-hartlepool",
+      "effective": "2026-12-20",
+      "verified": "2026-12-25",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Hartlepool",
+          "Seaton Carew"
+        ],
+        "exclude": [
+          "Seaton",
+          "Pool",
+          "Eaton"
+        ]
+      }
+    },
+    {
+      "id": "GB-REDCARCLEVELAND",
+      "country": "GB",
+      "region": "레드카앤클리블랜드",
+      "regionEn": "REDCAR AND CLEVELAND",
+      "population": 137000,
+      "lat": 54.58,
+      "lng": -1.05,
+      "radiusKm": 9,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 1609,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.9,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 120,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 4.83,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 00:00-06:00 and bank holidays",
+          "startHour": 0,
+          "endHour": 6,
+          "percent": 24.94,
+          "baseFare": 4
+        }
+      ],
+      "note": "레드카앤클리블랜드 택시 요금입니다(2026-12-20 기준). 기본 3.50파운드(1609m 포함), km당 1.24파운드, 대기 시간당 6파운드입니다. 0~6시 기본 4파운드, km당 1.55파운드. 레드카앤클리블랜드 의회의 택시 최고 요금표입니다(의회 사이트의 현행 표, 날짜 표시 없음). 06~24시: 처음 1마일(약 1.6km)까지 3.50파운드, 그 뒤 0.1마일(약 161m)마다 0.20파운드(마일당 2파운드), 대기 1분마다 0.10파운드. 0~6시와 공휴일, 12월 24일·31일은 첫 1마일 4파운드에 0.1마일마다 0.25파운드입니다(공휴일은 반영하지 않음). 5명 이상이 타면 1파운드, 짐 하나에 0.05파운드가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.redcar-cleveland.gov.uk/licensing-and-permits/taxi-and-private-hire-licences/hackney-carriages",
+      "effective": "2026-12-20",
+      "verified": "2026-12-25",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Redcar",
+          "Saltburn-by-the-Sea",
+          "Saltburn",
+          "Guisborough",
+          "Marske-by-the-Sea",
+          "Eston",
+          "Loftus",
+          "Skelton-in-Cleveland",
+          "Brotton",
+          "Redcar and Cleveland"
+        ],
+        "exclude": [
+          "Westonzoyland",
+          "Weston upon Trent",
+          "Weston Underwood",
+          "Weston under Penyard",
+          "Weston Turville",
+          "Weston-super-Mare",
+          "Weston on the Green",
+          "Westoning",
+          "Weston",
+          "Thurlestone",
+          "Swardeston",
+          "Skelton",
+          "Preston Candover",
+          "Preston",
+          "Olveston",
+          "Long Preston",
+          "Hindolveston",
+          "Heston",
+          "Hail Weston",
+          "Great Eccleston",
+          "Elton",
+          "Eggleston",
+          "Edith Weston",
+          "Eccleston",
+          "Dodleston",
+          "Crigglestone",
+          "Copplestone",
+          "Collyweston",
+          "Bildeston",
+          "Biddestone",
+          "Beeston",
+          "Barlestone",
+          "Aylestone",
+          "Alveston",
+          "Addlestone",
+          "Neston"
         ]
       }
     },
