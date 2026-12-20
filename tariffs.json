@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 168,
+  "version": 169,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -50107,6 +50107,64 @@
           "Hurst",
           "Hill",
           "Uckfield"
+        ]
+      }
+    },
+    {
+      "id": "GB-BASSETLAW",
+      "country": "GB",
+      "region": "배싯로(워크솝·레트퍼드)",
+      "regionEn": "BASSETLAW  WORKSOP  RETFORD",
+      "population": 118000,
+      "lat": 53.31,
+      "lng": -1.03,
+      "radiusKm": 12,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4.4,
+      "baseDistanceM": 1609,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.92,
+          "fare": 0.21
+        }
+      ],
+      "timeUnitSec": 38.18,
+      "timeFare": 0.21,
+      "slowSpeedKmh": 15.17,
+      "surcharges": [
+        {
+          "name": "Tariff two night 00-07",
+          "startHour": 0,
+          "endHour": 7,
+          "baseFare": 5.1
+        }
+      ],
+      "note": "배싯로(워크솝·레트퍼드) 택시 요금입니다(2024-05-08 기준). 기본 4.40파운드(1609m 포함), km당 1.31파운드, 대기 시간당 19.80파운드입니다. 0~7시 기본 5.10파운드. 배싯로 의회가 정한 택시 최고 요금입니다(의회 사이트의 현행 요금표, 2024년 5월 8일 갱신): 낮(7~24시)에는 처음 1마일까지 4.40파운드, 그 뒤 10분의 1마일(약 161m)마다 0.21파운드(km당 약 1.30파운드), 대기 20초마다 0.11파운드. 자정~아침 7시와 공휴일에는 첫 1마일이 약 5.10파운드입니다. 짐은 1개에 0.10파운드, 동물은 1파운드이고, 5명 이상 타면 더 비쌉니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.bassetlaw.gov.uk/legal-and-licensing/hackney-carriage-and-private-hire-information/hackney-carriage-scale-of-fares",
+      "effective": "2024-05-08",
+      "verified": "2026-12-23",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Worksop",
+          "Retford",
+          "Harworth",
+          "Tuxford",
+          "Carlton in Lindrick",
+          "Bircotes",
+          "Misterton"
+        ],
+        "exclude": [
+          "Worth",
+          "Stretford",
+          "Ford",
+          "Carlton"
         ]
       }
     },
