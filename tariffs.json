@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 284,
+  "version": 285,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -58330,6 +58330,73 @@
           "Newtonmore",
           "Muir of Ord",
           "Drumnadrochit"
+        ]
+      }
+    },
+    {
+      "id": "GB-GRAVESHAM",
+      "country": "GB",
+      "region": "그레이브셤",
+      "regionEn": "GRAVESHAM",
+      "population": 107000,
+      "lat": 51.4419,
+      "lng": 0.3708,
+      "radiusKm": 7,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.4,
+      "baseDistanceM": 293,
+      "distanceTiers": [
+        {
+          "uptoM": 9656,
+          "unitM": 114.94,
+          "fare": 0.2
+        },
+        {
+          "uptoM": null,
+          "unitM": 100.6,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 40,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 10.34,
+      "surcharges": [
+        {
+          "name": "Rate 2 night 00:00-06:00 (+50%)",
+          "startHour": 0,
+          "endHour": 6,
+          "percent": 50
+        },
+        {
+          "name": "Rate 3 Sunday 06:00-24:00",
+          "startHour": 6,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "flat": 0.6
+        }
+      ],
+      "note": "그레이브셤 택시 요금입니다(2024-01-01 기준). 기본 3.40파운드(293m 포함), 9.656km까지 km당 1.74파운드, 그 뒤 km당 1.99파운드, 대기 시간당 18파운드입니다. 0~6시 50% 추가 / 일요일 6~24시 0.60파운드 추가. 그레이브셤 의회(그레이브젠드·노스플리트)의 택시 최고 요금표입니다(의회 사이트의 현행 표 — 2026-12-21 확인). 처음 320야드(약 293m)까지 3.40파운드, 그 뒤 125.71야드(약 115m)나 정차 40초마다 0.20파운드, 6마일을 넘으면 110야드마다 0.20파운드입니다. 자정~6시와 공휴일은 50%가 더 붙고, 일요일 6~24시는 0.60파운드가 더 붙습니다(공휴일은 반영하지 않음). 5명 이상이 타면 50%가 더 붙고, 성탄절·새해는 2배입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.gravesham.gov.uk/taxi-private-hire/general-information/2",
+      "effective": "2024-01-01",
+      "verified": "2026-12-26",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Gravesend",
+          "Northfleet",
+          "Meopham",
+          "Istead Rise"
+        ],
+        "exclude": [
+          "Send",
+          "Fleet"
         ]
       }
     },
