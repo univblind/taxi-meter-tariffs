@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 215,
+  "version": 216,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -45579,26 +45579,42 @@
       "baseDistanceM": 228.6,
       "distanceTiers": [
         {
+          "uptoM": 1325.9,
+          "unitM": 274.32,
+          "fare": 0.4
+        },
+        {
+          "uptoM": 5897.9,
+          "unitM": 182.88,
+          "fare": 0.2
+        },
+        {
           "uptoM": null,
-          "unitM": 138.12,
+          "unitM": 121.62,
           "fare": 0.2
         }
       ],
       "timeUnitSec": 60,
       "timeFare": 0.2,
-      "slowSpeedKmh": 8.29,
+      "slowSpeedKmh": 10.97,
       "surcharges": [
         {
-          "name": "Start 00:00-05:00",
+          "name": "Rate 2 (22:00-24:00)",
+          "startHour": 22,
+          "endHour": 24,
+          "baseFare": 3.8
+        },
+        {
+          "name": "Rate 3 (00:00-05:00)",
           "startHour": 0,
           "endHour": 5,
           "baseFare": 5.4
         }
       ],
-      "note": "슬라우 택시 요금(참고용)입니다(2022 기준). 기본 3.40파운드(228.6m 포함), km당 1.45파운드, 대기 시간당 12파운드입니다. 0~5시 기본 5.40파운드. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 2022년 요금이며 그 뒤 조금 오른 것으로 보입니다. 성인 4명째부터 1인당 0.40파운드가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.sloughobserver.co.uk/news/20009351.fuel-prices-force-slough-hackney-carraige-fares-spike/",
-      "effective": "2022",
-      "confidence": "low",
+      "note": "슬라우 의회의 택시 최고 요금표입니다(2022년 11월 시행, 의회의 2025년 7월 위원회 보고서가 현행 요금으로 확인). 05~22시: 처음 250야드(약 229m)까지 3.40파운드, 그 뒤 요금이 5파운드가 될 때까지 300야드마다 0.40파운드, 10파운드가 될 때까지 200야드마다 0.20파운드, 그 뒤로는 133야드마다 0.20파운드입니다(2마일 약 7.20파운드). 대기는 1분에 0.20파운드. 22~24시는 기본 3.80파운드, 0~5시는 기본 5.40파운드입니다. 어른 4명이 타면 0.40파운드, 큰 짐 하나에 0.40파운드가 붙고, 5명 이상(대형차)과 성탄절·새해 요금은 더 높습니다(반영하지 않음). 택시 업계가 2025년 2월 인상을 요청해 2025년 7월 위원회에서 다뤘는데 결과를 확인하지 못했으므로, 실제 요금이 이보다 높을 수 있습니다.",
+      "source": "https://civico.net/slough/documents/74231774/download",
+      "effective": "2022-11-09",
+      "confidence": "medium",
       "match": {
         "regions": [
           "England"
@@ -45606,7 +45622,9 @@
         "cities": [
           "Slough"
         ]
-      }
+      },
+      "source2": "https://civico.net/slough/documents/74231773/download",
+      "verified": "2026-12-20"
     },
     {
       "id": "GB-ROTHERHAM",
