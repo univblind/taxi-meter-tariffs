@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 252,
+  "version": 253,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -110251,6 +110251,49 @@
         "subregions": [
           "Hawaii County",
           "Hawai'i County"
+        ]
+      }
+    },
+    {
+      "id": "US-MANCHESTER-NH",
+      "country": "US",
+      "region": "맨체스터(뉴햄프셔)",
+      "regionEn": "MANCHESTER  NEW HAMPSHIRE",
+      "population": 115000,
+      "lat": 42.9956,
+      "lng": -71.4548,
+      "radiusKm": 7,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 268,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 268.24,
+          "fare": 0.5
+        }
+      ],
+      "timeUnitSec": 120,
+      "timeFare": 0.5,
+      "slowSpeedKmh": 8.05,
+      "surcharges": [],
+      "note": "맨체스터(뉴햄프셔) 택시 요금입니다(2022-05-17 기준). 기본 4달러(268m 포함), km당 1.86달러, 대기 시간당 15달러입니다. 맨체스터 시(뉴햄프셔) 조례(제118.33조, 2022년 5월 17일 개정)가 정한 택시 요금입니다. 처음 6분의 1마일(약 268m)까지 4달러, 그 뒤 6분의 1마일마다 0.50달러(마일당 3달러), 승객 요청으로 기다리는 시간 1분마다 0.25달러. 추가 승객 1명에 0.25달러, 손짐은 무료입니다. 맨체스터 공항을 오가는 요금은 미터가 아니라 공항 당국의 구역 정액표를 따릅니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://codelibrary.amlegal.com/codes/manchester/latest/manchester_nh/0-0-0-4923",
+      "effective": "2022-05-17",
+      "verified": "2026-12-26",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "New Hampshire",
+          "NH"
+        ],
+        "cities": [
+          "Manchester"
+        ],
+        "exclude": [
+          "Chester"
         ]
       }
     },
