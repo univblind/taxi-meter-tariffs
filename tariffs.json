@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 164,
+  "version": 165,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -49263,6 +49263,230 @@
         ],
         "exclude": [
           "Castle Douglas"
+        ]
+      }
+    },
+    {
+      "id": "GB-CONWY",
+      "country": "GB",
+      "region": "콘위(란디드노·콜윈베이)",
+      "regionEn": "CONWY COUNTY BOROUGH  LLANDUDNO",
+      "population": 115000,
+      "lat": 53.3,
+      "lng": -3.78,
+      "radiusKm": 12,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 1609,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 134.11,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 45,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 10.73,
+      "surcharges": [
+        {
+          "name": "Night 00-07 (+50%)",
+          "startHour": 0,
+          "endHour": 7,
+          "percent": 50
+        }
+      ],
+      "note": "콘위(란디드노·콜윈베이) 택시 요금입니다(2025-06-01 기준). 기본 4파운드(1609m 포함), km당 2.24파운드, 대기 시간당 24파운드입니다. 0~7시 50% 추가. 콘위 의회가 정한 택시 최고 요금입니다(2025년 6월 1일 시행 요금표 원문 확인): 처음 1마일까지 4파운드, 그 뒤 12분의 1마일(약 134m)마다 0.30파운드(km당 약 2.24파운드), 대기 1분마다 0.40파운드. 자정~아침 7시에 타면 50%가 더 붙고, 공휴일도 50%, 성탄절과 성금요일은 두 배입니다. 두 번째 손님부터 한 사람에 0.30파운드, 트렁크 짐 1개 0.30파운드, 동물 0.50파운드가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.conwy.gov.uk/cy/Business/Licenses-and-Permits/Taxi-Licensing/Assets-Taxis/documents/2025-Hackney-Carriage-Fare-Card.pdf",
+      "effective": "2025-06-01",
+      "verified": "2026-12-23",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Wales",
+          "Cymru"
+        ],
+        "cities": [
+          "Llandudno",
+          "Colwyn Bay",
+          "Conwy",
+          "Abergele",
+          "Llanrwst",
+          "Penmaenmawr",
+          "Llanfairfechan",
+          "Rhos-on-Sea",
+          "Old Colwyn",
+          "Deganwy",
+          "Llandudno Junction",
+          "Betws-y-Coed",
+          "Kinmel Bay"
+        ],
+        "exclude": [
+          "Llanfair",
+          "Betws"
+        ]
+      }
+    },
+    {
+      "id": "GB-RCT",
+      "country": "GB",
+      "region": "론다커논타프(폰티프리드·애버데어)",
+      "regionEn": "RHONDDA CYNON TAF  PONTYPRIDD",
+      "population": 240000,
+      "lat": 51.6,
+      "lng": -3.34,
+      "radiusKm": 12,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 1609,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 80.45,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 24,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 12.07,
+      "surcharges": [
+        {
+          "name": "Tariff 2 evening/night 18-08",
+          "startHour": 18,
+          "endHour": 8,
+          "percent": 24.94,
+          "baseFare": 4.5
+        },
+        {
+          "name": "Tariff 2 Sunday",
+          "startHour": 8,
+          "endHour": 18,
+          "days": [
+            0
+          ],
+          "percent": 24.94,
+          "baseFare": 4.5
+        }
+      ],
+      "note": "론다커논타프(폰티프리드·애버데어) 택시 요금입니다(2024-05-13 기준). 기본 4파운드(1609m 포함), km당 1.24파운드, 대기 시간당 15파운드입니다. 18~8시 기본 4.50파운드, km당 1.55파운드 / 일요일 8~18시 기본 4.50파운드, km당 1.55파운드. 론다커논타프 의회가 정한 택시 최고 요금입니다(2024년 5월 13일 시행, 의회 사이트 확인): 낮(8~18시)에는 처음 1마일까지 4파운드, 그 뒤 20분의 1마일(약 80m)마다 0.10파운드(km당 약 1.24파운드). 저녁 18시~아침 8시와 일요일·공휴일에는 처음 1마일 4.50파운드, 그 뒤 25분의 1마일마다 0.10파운드(km당 약 1.55파운드). 대기는 시간당 15파운드입니다. 5명 이상 타면 한 단계 높은 요금이 적용됩니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.rctcbc.gov.uk/EN/Business/LicencesandPermits/Taxilicences/Hackneycarriagetaxi.aspx",
+      "effective": "2024-05-13",
+      "verified": "2026-12-23",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Wales",
+          "Cymru"
+        ],
+        "cities": [
+          "Pontypridd",
+          "Aberdare",
+          "Tonypandy",
+          "Treorchy",
+          "Mountain Ash",
+          "Porth",
+          "Llantrisant",
+          "Talbot Green",
+          "Pontyclun",
+          "Ferndale",
+          "Tonyrefail",
+          "Rhondda",
+          "Treherbert",
+          "Church Village",
+          "Beddau",
+          "Hirwaun"
+        ],
+        "exclude": [
+          "Dale",
+          "Aberporth"
+        ]
+      }
+    },
+    {
+      "id": "GB-CAERPHILLY",
+      "country": "GB",
+      "region": "케어필리(블랙우드·바고드)",
+      "regionEn": "CAERPHILLY COUNTY BOROUGH",
+      "population": 180000,
+      "lat": 51.6,
+      "lng": -3.21,
+      "radiusKm": 10,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 805,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 73.15,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 15,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 17.56,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 19-07",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 9.07,
+          "baseFare": 4
+        },
+        {
+          "name": "Tariff 2 Saturday",
+          "startHour": 7,
+          "endHour": 19,
+          "days": [
+            6
+          ],
+          "percent": 9.07,
+          "baseFare": 4
+        },
+        {
+          "name": "Tariff 2 Sunday",
+          "startHour": 7,
+          "endHour": 19,
+          "days": [
+            0
+          ],
+          "percent": 9.07,
+          "baseFare": 4
+        }
+      ],
+      "note": "케어필리(블랙우드·바고드) 택시 요금입니다(2026-07-09 기준). 기본 3.50파운드(805m 포함), km당 1.37파운드, 대기 시간당 24파운드입니다. 19~7시 기본 4파운드, km당 1.49파운드 / 토요일 7~19시 기본 4파운드, km당 1.49파운드 / 일요일 7~19시 기본 4파운드, km당 1.49파운드. 케어필리 의회가 정한 택시 최고 요금입니다(2026년 7월 9일 의회 공고의 새 요금표): 평일 낮(7~19시)에는 처음 반 마일(약 805m)까지 3.50파운드, 그 뒤 22분의 1마일(약 73m)마다 0.10파운드(km당 약 1.37파운드). 평일 저녁·밤과 주말에는 처음 반 마일 4파운드, 그 뒤 24분의 1마일마다 0.10파운드. 대기는 30초마다 0.20파운드입니다. 공휴일과 5명 이상은 더 비쌉니다. 이전 요금표는 기본요금에 첫 1마일이 들어 있었고, 새 요금표의 시행 확정본은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://caerphilly.observer/wp-content/uploads/2026/07/CCBC-observer-july-9-2026.pdf",
+      "effective": "2026-07-09",
+      "verified": "2026-12-23",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Wales",
+          "Cymru"
+        ],
+        "cities": [
+          "Caerphilly",
+          "Blackwood",
+          "Bargoed",
+          "Ystrad Mynach",
+          "Risca",
+          "Rhymney",
+          "Bedwas",
+          "Abertridwr",
+          "Pontllanfraith",
+          "Abercarn",
+          "Crosskeys",
+          "New Tredegar",
+          "Hengoed",
+          "Nelson"
+        ],
+        "exclude": [
+          "Tredegar"
         ]
       }
     },
