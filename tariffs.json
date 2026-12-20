@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 297,
+  "version": 298,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -112608,6 +112608,51 @@
         ],
         "exclude": [
           "Saint Paul Park"
+        ]
+      }
+    },
+    {
+      "id": "US-HAMPTON-VA",
+      "country": "US",
+      "region": "햄프턴(버지니아)",
+      "regionEn": "HAMPTON",
+      "population": 137000,
+      "lat": 37.0299,
+      "lng": -76.3452,
+      "radiusKm": 8,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 230,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 229.96,
+          "fare": 0.35
+        }
+      ],
+      "timeUnitSec": 70,
+      "timeFare": 0.35,
+      "slowSpeedKmh": 16,
+      "surcharges": [],
+      "note": "햄프턴(버지니아) 택시 요금입니다(2022-06-08 기준). 기본 5달러(230m 포함), km당 1.52달러, 대기 시간당 18달러입니다. 햄프턴(버지니아) 시 조례(38-127·38-129조)가 정한 택시 요금입니다(2022년 6월 8일 개정, 시 조례 원문 확인). 처음 7분의 1마일(약 230m)까지 5달러, 그 뒤 7분의 1마일마다 0.35달러(마일당 2.45달러), 시속 10마일(약 16km) 아래로 가거나 서 있을 때는 1분마다 0.30달러. 어르신·장애인에게는 승인된 할인 요금이 적용될 수 있고, 트렁크·짐에는 따로 요금이 붙을 수 있습니다(반영하지 않음). 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://library.municode.com/va/hampton/codes/code_of_ordinances",
+      "effective": "2022-06-08",
+      "verified": "2026-12-27",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Virginia",
+          "VA"
+        ],
+        "cities": [
+          "Hampton"
+        ],
+        "exclude": [
+          "Hampton Roads",
+          "New Hampton",
+          "Hampton Sydney"
         ]
       }
     },
