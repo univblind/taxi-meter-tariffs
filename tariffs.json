@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 192,
+  "version": 193,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -53442,6 +53442,89 @@
         ],
         "exclude": [
           "Arlington"
+        ]
+      }
+    },
+    {
+      "id": "GB-FYLDE",
+      "country": "GB",
+      "region": "필드(리섬세인트앤스·커컴)",
+      "regionEn": "FYLDE  LYTHAM ST ANNES  KIRKHAM",
+      "population": 82000,
+      "lat": 53.745,
+      "lng": -3,
+      "radiusKm": 5,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.1,
+      "baseDistanceM": 217,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 161.03,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 40,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 14.49,
+      "surcharges": [
+        {
+          "name": "Tariff 3 night 00-06",
+          "startHour": 0,
+          "endHour": 6,
+          "percent": 30.92,
+          "baseFare": 3.7
+        },
+        {
+          "name": "Tariff 2 evening 21-24",
+          "startHour": 21,
+          "endHour": 24,
+          "percent": 28.1,
+          "baseFare": 3.3
+        },
+        {
+          "name": "Tariff 2 Saturday",
+          "startHour": 6,
+          "endHour": 21,
+          "days": [
+            6
+          ],
+          "percent": 28.1,
+          "baseFare": 3.3
+        },
+        {
+          "name": "Tariff 2 Sunday",
+          "startHour": 6,
+          "endHour": 21,
+          "days": [
+            0
+          ],
+          "percent": 28.1,
+          "baseFare": 3.3
+        }
+      ],
+      "note": "필드(리섬세인트앤스·커컴) 택시 요금입니다(2023-12-07 기준). 기본 3.10파운드(217m 포함), km당 1.24파운드, 대기 시간당 18파운드입니다. 0~6시 기본 3.70파운드, km당 1.63파운드 / 21~24시 기본 3.30파운드, km당 1.59파운드 / 토요일 6~21시 기본 3.30파운드, km당 1.59파운드 / 일요일 6~21시 기본 3.30파운드, km당 1.59파운드. 필드 의회가 정한 택시 최고 요금입니다(2023년 12월 7일 시행 요금표, 의회 사이트 확인): 평일 낮(6~21시)에는 처음 237야드(약 217m)까지 3.10파운드, 그 뒤 176야드(약 161m)마다 0.20파운드(km당 약 1.24파운드), 대기 40초마다 0.20파운드. 평일 저녁 21~24시와 토·일요일·공휴일에는 기본 3.30파운드에 약 126m마다 0.20파운드, 자정~6시에는 기본 3.70파운드에 123m마다 0.20파운드입니다. 두 번째 승객부터 한 사람에 0.40파운드, 짐 하나에 0.40파운드, 개 1파운드가 붙고, 5~8명이 타면 1.5배입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://new.fylde.gov.uk/wp-content/uploads/2024/08/2023-Fare-Table-Final-8-12-23-v2.pdf",
+      "effective": "2023-12-07",
+      "verified": "2026-12-24",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Lytham St Annes",
+          "Lytham St. Annes",
+          "Lytham",
+          "St Annes",
+          "Kirkham",
+          "Freckleton"
+        ],
+        "exclude": [
+          "Kirkhamgate",
+          "Eton"
         ]
       }
     },
