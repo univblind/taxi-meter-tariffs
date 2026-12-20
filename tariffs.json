@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 205,
+  "version": 206,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -54802,6 +54802,114 @@
           "Newport",
           "Ilton",
           "Ford"
+        ]
+      }
+    },
+    {
+      "id": "GB-ANGLESEY",
+      "country": "GB",
+      "region": "앵글시(홀리헤드·랑게프니)",
+      "regionEn": "ISLE OF ANGLESEY  HOLYHEAD  LLANGEFNI",
+      "population": 69000,
+      "lat": 53.309,
+      "lng": -4.633,
+      "radiusKm": 4,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 1609,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.92,
+          "fare": 0.28
+        }
+      ],
+      "timeUnitSec": 67.2,
+      "timeFare": 0.28,
+      "slowSpeedKmh": 8.62,
+      "surcharges": [
+        {
+          "name": "Night 00-07 +100%",
+          "startHour": 0,
+          "endHour": 7,
+          "percent": 100
+        }
+      ],
+      "note": "앵글시(홀리헤드·랑게프니) 택시 요금입니다(2026 기준). 기본 3.50파운드(1609m 포함), km당 1.74파운드, 대기 시간당 15파운드입니다. 0~7시 100% 추가. 앵글시 의회가 공고한 현행 택시 최고 요금입니다(의회 사이트 확인, 시행일은 문서에 없음): 처음 1마일(약 1.6km)까지 3.50파운드, 그 뒤 0.1마일(약 161m)마다 0.28파운드(km당 약 1.74파운드), 대기 1분에 0.25파운드. 자정~7시에는 2배(100% 할증), 공휴일에는 50%(12월 25·26일은 100%) 비쌉니다. 두 명 이상이 타면 0.40파운드, 동물 한 마리에 1.20파운드, 바깥 짐에 0.25파운드가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.anglesey.gov.wales/documents/Docs-en/Licensing/Taxi/Hackney-carriages-fares.pdf",
+      "effective": "2026",
+      "verified": "2026-12-25",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Wales",
+          "Cymru"
+        ],
+        "cities": [
+          "Holyhead",
+          "Caergybi",
+          "Llangefni",
+          "Amlwch",
+          "Menai Bridge",
+          "Porthaethwy",
+          "Beaumaris",
+          "Benllech",
+          "Isle of Anglesey",
+          "Ynys Môn",
+          "Anglesey"
+        ]
+      }
+    },
+    {
+      "id": "GB-MERTHYR",
+      "country": "GB",
+      "region": "머서티드빌",
+      "regionEn": "MERTHYR TYDFIL",
+      "population": 59000,
+      "lat": 51.748,
+      "lng": -3.378,
+      "radiusKm": 4,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 1609,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.9,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 9.65,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 23:30-06",
+          "startHour": 23.5,
+          "endHour": 6,
+          "percent": 35,
+          "baseFare": 5
+        }
+      ],
+      "note": "머서티드빌 택시 요금입니다(2026 기준). 기본 4파운드(1609m 포함), km당 1.24파운드, 대기 시간당 12파운드입니다. 23.5~6시 기본 5파운드, km당 1.68파운드. 머서티드빌 의회의 택시 요금표입니다(의회 위원회 문서의 \"개정 요금\" — 시행일 칸이 비어 있어 시행 시점을 확인하지 못했고, 의회 공지의 \"2마일 5.50→6파운드\" 인상과 맞는 표라 참고용): 낮(6시~23시 30분)에는 처음 1마일(약 1.6km)까지 4파운드, 그 뒤 0.1마일(약 161m)마다 0.20파운드(km당 약 1.24파운드), 대기 1분에 0.20파운드. 밤 23시 30분~6시에는 처음 1마일 5파운드, 0.1마일마다 0.27파운드, 대기 1분에 0.30파운드. 공휴일에는 기본 6.50파운드, 5명 이상이 타면 한 단계 높은 요금이 적용됩니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://democracy.merthyr.gov.uk/documents/s57455/Appendix%205.pdf",
+      "effective": "2026",
+      "verified": "2026-12-25",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Wales",
+          "Cymru"
+        ],
+        "cities": [
+          "Merthyr Tydfil",
+          "Merthyr Tudful",
+          "Treharris",
+          "Aberfan"
         ]
       }
     },
