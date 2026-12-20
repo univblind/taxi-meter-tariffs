@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 183,
+  "version": 184,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -52396,6 +52396,59 @@
           "Worth",
           "Church",
           "Rock"
+        ]
+      }
+    },
+    {
+      "id": "GB-CLACKMANNANSHIRE",
+      "country": "GB",
+      "region": "클래크매넌셔(알로아)",
+      "regionEn": "CLACKMANNANSHIRE  ALLOA",
+      "population": 52000,
+      "lat": 56.116,
+      "lng": -3.79,
+      "radiusKm": 5,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 537,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 134.41,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 37.5,
+      "timeFare": 0.25,
+      "slowSpeedKmh": 12.9,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 23-07",
+          "startHour": 23,
+          "endHour": 7,
+          "percent": 33.33
+        }
+      ],
+      "note": "클래크매넌셔(알로아) 택시 요금입니다(2026-12-20 기준). 기본 3.50파운드(537m 포함), km당 1.86파운드, 대기 시간당 24파운드입니다. 23~7시 33.33% 추가. 클래크매넌셔 의회가 정한 택시 요금입니다(의회 사이트의 현행 요금, 2026년 12월 확인): 처음 587야드(약 537m)까지 3.50파운드, 그 뒤 147야드(약 134m)마다 0.25파운드(km당 약 1.86파운드). 대기는 처음 3분은 무료, 그 뒤 1분마다 0.40파운드입니다. 밤 23~7시와 공휴일에는 3분의 1이 더 붙고, 연말연시에는 50%가 더 붙습니다. 추가 승객 한 사람에 0.25파운드, 트렁크 사용 0.25파운드가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.clacks.gov.uk/regulation/taxifares/",
+      "effective": "2026-12-20",
+      "verified": "2026-12-24",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Scotland"
+        ],
+        "cities": [
+          "Alloa",
+          "Tillicoultry",
+          "Tullibody",
+          "Clackmannan",
+          "Sauchie"
+        ],
+        "exclude": [
+          "Annan"
         ]
       }
     },
