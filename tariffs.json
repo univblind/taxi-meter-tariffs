@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 156,
+  "version": 157,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -104793,10 +104793,10 @@
       "timeFare": 0.1,
       "slowSpeedKmh": 5.82,
       "surcharges": [],
-      "note": "쿠이아바 택시 요금(참고용)입니다(2026-07-16 기준). 기본 6헤알, km당 4.30헤알, 대기 시간당 25헤알입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "note": "쿠이아바 시가 정한 택시 요금입니다(시 고시 제12245호, 2026년 7월 16일 — 고시 원문 확인): 기본 6헤알, 낮(반데이라 1)에는 km당 4.30헤알, 대기 시간당 25헤알. 밤·휴일(반데이라 2)에는 km당 6헤알인데, 고시에 적용 시간이 적혀 있지 않아 계산에는 넣지 않았습니다. 밤이나 휴일에는 실제 요금이 이보다 많이 나옵니다.",
       "source": "https://www.legisweb.com.br/legislacao/?id=498276",
       "effective": "2026-07-16",
-      "confidence": "low",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Mato Grosso",
@@ -104807,7 +104807,8 @@
         "cities": [
           "Cuiabá"
         ]
-      }
+      },
+      "verified": "2026-12-20"
     },
     {
       "id": "BR-FLORIANOPOLIS",
@@ -104873,8 +104874,33 @@
       "timeUnitSec": 17.14,
       "timeFare": 0.1,
       "slowSpeedKmh": 5.25,
-      "surcharges": [],
-      "note": "비토리아 택시 요금(참고용)입니다(2023-12-01 기준). 기본 6.20헤알, km당 4헤알, 대기 시간당 21헤알입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "surcharges": [
+        {
+          "name": "Bandeira 2 (noite 20-5)",
+          "startHour": 20,
+          "endHour": 5,
+          "percent": 20
+        },
+        {
+          "name": "Bandeira 2 (sábado 14-20)",
+          "startHour": 14,
+          "endHour": 20,
+          "days": [
+            6
+          ],
+          "percent": 20
+        },
+        {
+          "name": "Bandeira 2 (domingo)",
+          "startHour": 5,
+          "endHour": 20,
+          "days": [
+            0
+          ],
+          "percent": 20
+        }
+      ],
+      "note": "비토리아 택시 요금(참고용)입니다(2023년 12월 지역 신문 A Gazeta 가 시청 발표로 전한 값): 기본 6.20헤알, 낮(반데이라 1)에는 km당 4헤알, 대기 시간당 21헤알. 평일 밤 20~5시와 토요일 14시부터 월요일 5시까지(반데이라 2)는 km당 4.80헤알입니다. 12월에는 한 달 내내 반데이라 2가 적용됩니다. 2023년 값이라 그사이 올랐을 수 있습니다.",
       "source": "https://www.agazeta.com.br/es/gv/taxis-vao-circular-em-bandeira-2-durante-o-mes-de-dezembro-na-grande-vitoria-1123",
       "effective": "2023-12-01",
       "confidence": "low",
@@ -104914,8 +104940,33 @@
       "timeUnitSec": 15.4,
       "timeFare": 0.1,
       "slowSpeedKmh": 7.49,
-      "surcharges": [],
-      "note": "세하 택시 요금(참고용)입니다(2023-12-01 기준). 기본 5.50헤알, km당 3.12헤알, 대기 시간당 23.37헤알입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "surcharges": [
+        {
+          "name": "Bandeira 2 (noite 20-5)",
+          "startHour": 20,
+          "endHour": 5,
+          "percent": 24.04
+        },
+        {
+          "name": "Bandeira 2 (sábado 14-20)",
+          "startHour": 14,
+          "endHour": 20,
+          "days": [
+            6
+          ],
+          "percent": 24.04
+        },
+        {
+          "name": "Bandeira 2 (domingo)",
+          "startHour": 5,
+          "endHour": 20,
+          "days": [
+            0
+          ],
+          "percent": 24.04
+        }
+      ],
+      "note": "세하 택시 요금(참고용)입니다(2023년 12월 지역 신문 A Gazeta 가 시청 발표로 전한 값): 기본 5.50헤알, 낮(반데이라 1)에는 km당 3.12헤알, 대기 시간당 23.37헤알. 평일 밤 20~5시와 토요일 14시부터 월요일 5시까지(반데이라 2)는 km당 3.87헤알입니다. 12월에는 한 달 내내 반데이라 2가 적용됩니다. 2023년 값이라 그사이 올랐을 수 있습니다.",
       "source": "https://www.agazeta.com.br/es/gv/taxis-vao-circular-em-bandeira-2-durante-o-mes-de-dezembro-na-grande-vitoria-1123",
       "effective": "2023-12-01",
       "confidence": "low",
