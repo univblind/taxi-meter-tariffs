@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 231,
+  "version": 232,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -55702,6 +55702,278 @@
         ],
         "exclude": [
           "North Lanarkshire"
+        ]
+      }
+    },
+    {
+      "id": "GB-SOUTHRIBBLE",
+      "country": "GB",
+      "region": "사우스리블(레일랜드)",
+      "regionEn": "SOUTH RIBBLE  LEYLAND",
+      "population": 111000,
+      "lat": 53.692,
+      "lng": -2.697,
+      "radiusKm": 6,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 2.7,
+      "baseDistanceM": 322,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.9,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 9.65,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 00:00-06:00",
+          "startHour": 0,
+          "endHour": 6,
+          "percent": 24.94,
+          "baseFare": 3.5
+        }
+      ],
+      "note": "사우스리블(레일랜드) 택시 요금입니다(2026-12-20 기준). 기본 2.70파운드(322m 포함), km당 1.24파운드, 대기 시간당 12파운드입니다. 0~6시 기본 3.50파운드, km당 1.55파운드. 사우스리블 의회의 택시 최고 요금표입니다(의회 사이트의 현행 표, 날짜 표시 없음). 06~24시: 처음 0.2마일(약 322m)까지 2.70파운드, 그 뒤 0.1마일(약 161m)마다 0.20파운드(마일당 2파운드), 대기 30초마다 0.10파운드. 0~6시와 공휴일은 처음 0.2마일 3.50파운드에 0.1마일마다 0.25파운드입니다(공휴일은 반영하지 않음). 5명 이상이 타면 한 단계 높은 요금이 적용되고, 두 번째 승객부터와 짐 하나마다 0.20파운드, 개는 1파운드가 붙을 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://southribble.gov.uk/taxi-private-hire-1/hackney-carriage-tariff",
+      "effective": "2026-12-20",
+      "verified": "2026-12-25",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Leyland",
+          "Penwortham",
+          "Bamber Bridge",
+          "Lostock Hall",
+          "Walton-le-Dale",
+          "Longton",
+          "Farington",
+          "South Ribble"
+        ],
+        "exclude": [
+          "Worth",
+          "Walton",
+          "Stock",
+          "Bridge",
+          "Alton"
+        ]
+      }
+    },
+    {
+      "id": "GB-PENDLE",
+      "country": "GB",
+      "region": "펜들(넬슨·콜른)",
+      "regionEn": "PENDLE  NELSON  COLNE",
+      "population": 96000,
+      "lat": 53.846,
+      "lng": -2.2,
+      "radiusKm": 7,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 1609,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 80.45,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 20,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 14.48,
+      "surcharges": [
+        {
+          "name": "Tariff Two night 00:00-06:00",
+          "startHour": 0,
+          "endHour": 6,
+          "baseFare": 4
+        }
+      ],
+      "note": "펜들(넬슨·콜른) 택시 요금입니다(2026-12-20 기준). 기본 3.50파운드(1609m 포함), km당 1.24파운드, 대기 시간당 18파운드입니다. 0~6시 기본 4파운드, km당 1.24파운드. 펜들 의회의 택시 요금표입니다(의회 사이트의 현행 표, 날짜 표시 없음). 06~24시: 처음 1마일(약 1.6km)까지 3.50파운드, 그 뒤 1마일마다 2파운드, 대기 1분마다 0.30파운드. 0~6시는 처음 1마일 4파운드입니다. 요금표는 1마일 뒤 요금을 \"1마일 또는 그 일부마다 2파운드\"로 적고 있어, 실제 미터는 앱보다 최대 2파운드쯤 높게 나올 수 있습니다. 성탄절·새해 연휴에는 50%가 더 붙고, 반려동물은 2파운드입니다(반영하지 않음). 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.pendle.gov.uk/info/20066/taxi_and_hackney_carriage_licences/561/hackney_carriage_table_of_fares",
+      "effective": "2026-12-20",
+      "verified": "2026-12-25",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Nelson",
+          "Colne",
+          "Barnoldswick",
+          "Brierfield",
+          "Barrowford",
+          "Earby",
+          "Trawden",
+          "Pendle"
+        ],
+        "exclude": [
+          "Wick",
+          "Ford",
+          "Earls Colne",
+          "Arnold",
+          "Colne Engaine",
+          "Wakes Colne",
+          "White Colne",
+          "Braintree",
+          "Colchester",
+          "Pendlebury",
+          "Swinton and Pendlebury",
+          "Salford",
+          "Huntingdonshire",
+          "Cambridgeshire",
+          "Kirklees",
+          "Colne Valley",
+          "Calne"
+        ]
+      }
+    },
+    {
+      "id": "GB-SURREYHEATH",
+      "country": "GB",
+      "region": "서리히스(캠벌리)",
+      "regionEn": "SURREY HEATH  CAMBERLEY",
+      "population": 90000,
+      "lat": 51.337,
+      "lng": -0.744,
+      "radiusKm": 6,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.6,
+      "baseDistanceM": 1106,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100.6,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 32,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 11.32,
+      "surcharges": [
+        {
+          "name": "Tariff 3 night 23:00-07:00 and public holidays",
+          "startHour": 23,
+          "endHour": 7,
+          "percent": 50.05,
+          "baseFare": 3.9
+        },
+        {
+          "name": "Tariff 2 Sunday 07:00-23:00",
+          "startHour": 7,
+          "endHour": 23,
+          "days": [
+            0
+          ],
+          "percent": 25,
+          "baseFare": 3.8
+        }
+      ],
+      "note": "서리히스(캠벌리) 택시 요금입니다(2022-04-01 기준). 기본 3.60파운드(1106m 포함), km당 1.99파운드, 대기 시간당 22.50파운드입니다. 23~7시 기본 3.90파운드, km당 2.98파운드 / 일요일 7~23시 기본 3.80파운드, km당 2.49파운드. 서리히스 의회의 택시 최고 요금표입니다(2022년 4월 1일 시행, 의회 사이트의 현행 표). 월~토 07~23시: 처음 1210야드(약 1.1km)까지 3.60파운드, 그 뒤 110야드(약 101m) 또는 32초마다 0.20파운드(첫 1마일 4.60파운드, 그 뒤 마일당 3.20파운드). 일요일 07~23시는 880야드까지 3.80파운드에 88야드마다 0.20파운드, 23~07시와 공휴일은 660야드까지 3.90파운드에 110야드마다 0.30파운드입니다. 일요일·밤에는 기본거리가 더 짧아, 앱의 계산이 실제보다 1.50파운드쯤 낮게 나올 수 있습니다. 두 번째 승객부터와 차 밖 짐마다 0.20파운드, 예약하면 1파운드가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.surreyheath.gov.uk/licences-and-permits/taxis/hackney-carriage-taxis/hackney-carriage-additional-information/hackney-carriage-fare-chart",
+      "effective": "2022-04-01",
+      "verified": "2026-12-25",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Camberley",
+          "Frimley",
+          "Frimley Green",
+          "Bagshot",
+          "Lightwater",
+          "Windlesham",
+          "Chobham",
+          "Deepcut",
+          "Mytchett",
+          "Surrey Heath"
+        ],
+        "exclude": [
+          "Amberley",
+          "Camber"
+        ]
+      }
+    },
+    {
+      "id": "GB-WOKING",
+      "country": "GB",
+      "region": "워킹",
+      "regionEn": "WOKING",
+      "population": 104000,
+      "lat": 51.319,
+      "lng": -0.559,
+      "radiusKm": 5,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.1,
+      "baseDistanceM": 114,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 114.29,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 22,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 18.7,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 23:00-07:00 and public holidays",
+          "startHour": 23,
+          "endHour": 7,
+          "percent": 50,
+          "baseFare": 4
+        },
+        {
+          "name": "Tariff 1 Sunday 07:00-23:00",
+          "startHour": 7,
+          "endHour": 23,
+          "days": [
+            0
+          ],
+          "baseFare": 4
+        }
+      ],
+      "note": "워킹 택시 요금입니다(2022-12-15 기준). 기본 3.10파운드(114m 포함), km당 1.75파운드, 대기 시간당 32.73파운드입니다. 23~7시 기본 4파운드, km당 2.63파운드 / 일요일 7~23시 기본 4파운드, km당 1.75파운드. 워킹 의회의 택시 최고 요금표입니다(2022년 12월 15일 개정, 의회 사이트의 현행 표). 월~토 07~23시: 처음 125야드(약 114m) 또는 22초까지 3.10파운드, 그 뒤 125야드 또는 22초마다 0.20파운드(첫 1마일 5.72파운드, 그 뒤 마일당 2.82파운드). 일요일 07~23시는 시작 요금이 4파운드입니다. 23~07시와 공휴일은 시작 4파운드에 125야드마다 0.30파운드(첫 1마일 7.93파운드, 그 뒤 마일당 4.23파운드)입니다. 두 번째 승객부터 1명에 0.50파운드가 붙고, 짐과 안내견은 무료입니다. 성탄절·새해 연휴는 2배 요금입니다(반영하지 않음). 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.woking.gov.uk/business-licences-permits/licences-permits/taxi-private-hire-licences/taxi-private-hire-passengers/taxi-passenger-fares-charges",
+      "effective": "2022-12-15",
+      "verified": "2026-12-25",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Woking",
+          "Byfleet",
+          "West Byfleet",
+          "Knaphill",
+          "Horsell",
+          "Sheerwater",
+          "Old Woking",
+          "Pyrford"
+        ],
+        "exclude": [
+          "Kirkby Fleetham",
+          "Hill",
+          "Ford",
+          "Fleet"
         ]
       }
     },
