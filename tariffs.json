@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 234,
+  "version": 235,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -56611,6 +56611,161 @@
           "Alveston",
           "Addlestone",
           "Neston"
+        ]
+      }
+    },
+    {
+      "id": "GB-SOUTHTYNESIDE",
+      "country": "GB",
+      "region": "사우스타인사이드(사우스실즈·재로)",
+      "regionEn": "SOUTH TYNESIDE  SOUTH SHIELDS  JARROW",
+      "population": 148000,
+      "lat": 54.97,
+      "lng": -1.45,
+      "radiusKm": 6,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 2.4,
+      "baseDistanceM": 134,
+      "distanceTiers": [
+        {
+          "uptoM": 1609,
+          "unitM": 134.14,
+          "fare": 0.2
+        },
+        {
+          "uptoM": null,
+          "unitM": 169.35,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 16.1,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 22:00-07:00",
+          "startHour": 22,
+          "endHour": 7,
+          "percent": 13.12,
+          "baseFare": 2.6
+        },
+        {
+          "name": "Tariff 2 weekend evening 18:00-22:00 (Fri, Sat, Sun)",
+          "startHour": 18,
+          "endHour": 22,
+          "days": [
+            5,
+            6,
+            0
+          ],
+          "percent": 13.12,
+          "baseFare": 2.6
+        },
+        {
+          "name": "Tariff 2 Sunday 07:00-18:00",
+          "startHour": 7,
+          "endHour": 18,
+          "days": [
+            0
+          ],
+          "percent": 13.12,
+          "baseFare": 2.6
+        }
+      ],
+      "note": "사우스타인사이드(사우스실즈·재로) 택시 요금입니다(2026-12-20 기준). 기본 2.40파운드(134m 포함), 1.609km까지 km당 1.49파운드, 그 뒤 km당 1.18파운드, 대기 시간당 24파운드입니다. 22~7시 기본 2.60파운드, km당 1.49파운드 / 금·토·일요일 18~22시 기본 2.60파운드, km당 1.49파운드 / 일요일 7~18시 기본 2.60파운드, km당 1.49파운드. 사우스타인사이드 의회의 택시 요금표입니다(의회 사이트의 현행 표, 날짜 표시 없음). 07~22시: 처음 146.66야드(약 134m) 또는 30초까지 2.40파운드, 1마일까지는 146.66야드마다, 그 뒤로는 185.26야드(약 169m)마다 0.20파운드, 대기 30초마다 0.20파운드. 22~07시와 주말(금요일 18시~토요일 07시, 토요일 18시~월요일 07시)은 기본 2.60파운드에 146.66야드마다 0.20파운드입니다. 5명 이상이 타면 첫 1마일 8파운드(주말 9파운드)의 대형차 요금이 적용되고, 공휴일 전날 저녁과 성탄절·새해 연휴에도 높은 요금이 적용됩니다(반영하지 않음). 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.southtyneside.gov.uk/article/5949/Taxi-meters-and-charges",
+      "effective": "2026-12-20",
+      "verified": "2026-12-25",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "South Shields",
+          "Jarrow",
+          "Hebburn",
+          "Boldon",
+          "East Boldon",
+          "Boldon Colliery",
+          "Whitburn",
+          "Cleadon",
+          "South Tyneside"
+        ],
+        "exclude": [
+          "North Tyneside",
+          "Newbold on Stour"
+        ]
+      }
+    },
+    {
+      "id": "GB-PERTHKINROSS",
+      "country": "GB",
+      "region": "퍼스앤킨로스",
+      "regionEn": "PERTH AND KINROSS",
+      "population": 153000,
+      "lat": 56.396,
+      "lng": -3.437,
+      "radiusKm": 10,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.89,
+      "baseDistanceM": 805,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100.57,
+          "fare": 0.14
+        }
+      ],
+      "timeUnitSec": 32.31,
+      "timeFare": 0.14,
+      "slowSpeedKmh": 11.21,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 22:00-06:00",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 25,
+          "baseFare": 4.94
+        },
+        {
+          "name": "Tariff 2 Sunday",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 25,
+          "baseFare": 4.94
+        }
+      ],
+      "note": "퍼스앤킨로스 택시 요금입니다(2025-09-24 기준). 기본 3.89파운드(805m 포함), km당 1.39파운드, 대기 시간당 15.60파운드입니다. 22~6시 기본 4.94파운드, km당 1.74파운드 / 일요일 하루 종일 기본 4.94파운드, km당 1.74파운드. 퍼스앤킨로스 의회의 택시 요금표입니다(의회 사이트의 현행 표, 2025년 9월 수정). 월~토 06~22시: 처음 880야드(약 805m)까지 3.89파운드, 그 뒤 110야드(약 101m)마다 0.14파운드(마일당 2.24파운드), 대기 1분마다 0.26파운드. 22~06시와 일요일은 기본 4.94파운드에 88야드마다 0.14파운드(마일당 2.80파운드), 대기 1분마다 0.35파운드입니다. 5명 이상이 타면 한 단계 높은 요금이 적용되고, 성탄절·새해 연휴는 기본 5.85파운드입니다(반영하지 않음). 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.pkc.gov.uk/article/24825/Scale-of-taxi-fares",
+      "effective": "2025-09-24",
+      "verified": "2026-12-25",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Scotland"
+        ],
+        "cities": [
+          "Perth",
+          "Crieff",
+          "Blairgowrie",
+          "Blairgowrie and Rattray",
+          "Kinross",
+          "Pitlochry",
+          "Auchterarder",
+          "Scone",
+          "Aberfeldy",
+          "Perth and Kinross"
+        ],
+        "exclude": [
+          "Lairg"
         ]
       }
     },
