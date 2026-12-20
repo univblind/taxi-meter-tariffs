@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 273,
+  "version": 274,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -43653,31 +43653,36 @@
       "symbol": "£",
       "decimals": 2,
       "baseFare": 3.45,
-      "baseDistanceM": 687.8,
+      "baseDistanceM": 716.5,
       "distanceTiers": [
         {
+          "uptoM": 9656,
+          "unitM": 85.04,
+          "fare": 0.1
+        },
+        {
           "uptoM": null,
-          "unitM": 81.64,
+          "unitM": 51.91,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 3600,
-      "timeFare": 0,
+      "timeUnitSec": 30,
+      "timeFare": 0.1,
       "slowSpeedKmh": 0,
       "surcharges": [
         {
           "name": "Tariff 2 night 23:00-07:00",
           "startHour": 23,
           "endHour": 7,
-          "percent": 46.94,
+          "percent": 50,
           "baseFare": 3.95
         }
       ],
-      "note": "워링턴 택시 요금입니다(2026-06-18 기준). 기본 3.45파운드(687.8m 포함), km당 1.22파운드입니다. 23~7시 기본 3.95파운드, km당 1.80파운드. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://publicnoticeportal.uk/notice/planning/6a26ad412f1262f34fc319ba",
-      "effective": "2026-06-18",
-      "verified": "2026-12-16",
-      "confidence": "medium",
+      "note": "워링턴 의회의 택시 최고 요금표입니다(2026년 7월 9일 시행, 의회 페이지 확인). 07~23시: 처음 783.6야드(약 717m)까지 3.45파운드, 그 뒤 93야드(약 85m)마다 0.10파운드(첫 1마일 4.65파운드, 그 뒤 6마일까지 마일당 2파운드), 6마일을 넘으면 마일당 3.10파운드, 대기 30초마다 0.10파운드. 23~07시는 시작 3.95파운드에 93야드마다 0.15파운드, 대기 30초마다 0.15파운드입니다(6마일을 넘으면 마일당 3.30파운드인데 앱은 낮 요금의 1.5배로 계산해 조금 높게 나올 수 있습니다). 공휴일은 93야드마다 0.20파운드이고(반영하지 않음), 5명 이상이 타면 50%가 더 붙습니다.",
+      "source": "https://www.warrington.gov.uk/taxi-fares",
+      "effective": "2026-07-09",
+      "verified": "2026-12-21",
+      "confidence": "high",
       "match": {
         "regions": [
           "England"
@@ -43692,7 +43697,8 @@
         "exclude": [
           "Aberplymm"
         ]
-      }
+      },
+      "source2": "https://publicnoticeportal.uk/notice/planning/6a26ad412f1262f34fc319ba"
     },
     {
       "id": "GB-IPSWICH",
@@ -44083,22 +44089,49 @@
       "symbol": "£",
       "decimals": 2,
       "baseFare": 3,
-      "baseDistanceM": 749.8000000000001,
+      "baseDistanceM": 902.5,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 127.11,
+          "unitM": 133.96,
           "fare": 0.2
         }
       ],
-      "timeUnitSec": 3600,
-      "timeFare": 0,
+      "timeUnitSec": 26.4,
+      "timeFare": 0.2,
       "slowSpeedKmh": 0,
-      "surcharges": [],
-      "note": "애버딘 택시 요금(참고용)입니다(2025-01-31 기준). 기본 3파운드(749.8000000000001m 포함), km당 1.57파운드입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.aberdeencity.gov.uk/services/business-and-licensing/licences-and-permits/taxi-fares",
+      "surcharges": [
+        {
+          "name": "Weekend 02:00-05:00",
+          "startHour": 2,
+          "endHour": 5,
+          "days": [
+            6,
+            0
+          ],
+          "baseFare": 6
+        },
+        {
+          "name": "Night 20:00-08:00",
+          "startHour": 20,
+          "endHour": 8,
+          "baseFare": 5
+        },
+        {
+          "name": "Saturday and Sunday",
+          "startHour": 8,
+          "endHour": 20,
+          "days": [
+            6,
+            0
+          ],
+          "baseFare": 5
+        }
+      ],
+      "note": "애버딘 시의회의 택시 최고 요금표입니다(의회 사이트의 현행 표 — 2026-12-21 확인). 월~금 08~20시: 처음 987야드(약 903m)까지 3파운드, 그 뒤 146.5야드(약 134m)마다 0.20파운드, 대기 26.4초마다 0.20파운드. 월~금 20~08시와 토·일요일은 시작 요금이 5파운드, 토·일요일 02~05시는 6파운드입니다(거리 요금은 같음). 예약 호출과 기차역 승차는 1파운드씩 더 붙고, 공항 출입 요금은 따로 받습니다(반영하지 않음). 성탄절·새해 연휴는 시작 6파운드에 146.5야드마다 0.30파운드입니다.",
+      "source": "https://www.aberdeencity.gov.uk/Council-Services/business-and-investment/taxi-licences/information/taxi-fares/",
       "effective": "2025-01-31",
-      "confidence": "low",
+      "confidence": "high",
       "match": {
         "regions": [
           "Scotland"
@@ -44106,7 +44139,9 @@
         "cities": [
           "Aberdeen"
         ]
-      }
+      },
+      "source2": null,
+      "verified": "2026-12-21"
     },
     {
       "id": "GB-NEWPORT",
@@ -48423,19 +48458,26 @@
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 160.94,
+          "unitM": 160.93,
           "fare": 0.3
         }
       ],
-      "timeUnitSec": 3600,
-      "timeFare": 0,
+      "timeUnitSec": 60,
+      "timeFare": 0.5,
       "slowSpeedKmh": 0,
-      "surcharges": [],
-      "note": "세븐오크스(켄트) 택시 요금입니다(2022-05-01 기준). 기본 4.20파운드(805m 포함), km당 1.86파운드입니다. 세븐오크스 지구 의회의 택시 요금표입니다(2022년 5월 1일부터): 처음 805m 4.20파운드, 그 뒤 161m마다 0.30파운드(km당 약 1.86파운드). 2026년 11월에 요금 조정 검토가 시작됐지만 새 요금은 아직 정해지지 않았습니다. 대기 요금과 밤 할증은 확인하지 못해 넣지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://dmnews.co.uk/sevenoaks-licensing-committee-to-consider-hackney-carriage-fare-tariff-changes/",
+      "surcharges": [
+        {
+          "name": "Night 23:00-07:00 surcharge",
+          "startHour": 23,
+          "endHour": 7,
+          "flat": 2
+        }
+      ],
+      "note": "세븐오크스(켄트) 지구 의회의 택시 최고 요금표입니다(2022년 5월 1일 시행, 의회 페이지가 현행으로 게시 — 2026-12-21 확인). 처음 880야드(반 마일, 약 805m)까지 4.20파운드, 그 뒤 176야드(0.1마일)마다 0.30파운드, 대기 1분마다 0.50파운드. 23~07시에 타면 한 번에 2파운드가 더 붙고 대기는 1분마다 0.65파운드입니다. 공휴일에는 2.20파운드가 붙고(반영하지 않음), 5명째 승객부터 1명에 25%, 성탄절·새해 연휴는 2배입니다. 2026년 11월에 요금 조정 검토가 시작됐지만 새 요금은 아직 정해지지 않았습니다.",
+      "source": "https://www.sevenoaks.gov.uk/info/20069143/taxis/414/taxi_fares",
       "effective": "2022-05-01",
       "verified": "2026-12-21",
-      "confidence": "medium",
+      "confidence": "high",
       "match": {
         "regions": [
           "England",
@@ -48450,7 +48492,8 @@
         "exclude": [
           "Bridge"
         ]
-      }
+      },
+      "source2": "https://dmnews.co.uk/sevenoaks-licensing-committee-to-consider-hackney-carriage-fare-tariff-changes/"
     },
     {
       "id": "GB-CASTLEPOINT",
