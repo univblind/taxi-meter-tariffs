@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 169,
+  "version": 170,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -50038,7 +50038,6 @@
           "Cleator Moor",
           "Aspatria",
           "Silloth",
-          "Longtown",
           "Dalston",
           "Seascale"
         ],
@@ -50165,6 +50164,139 @@
           "Stretford",
           "Ford",
           "Carlton"
+        ]
+      }
+    },
+    {
+      "id": "GB-BARNSLEY",
+      "country": "GB",
+      "region": "반즐리",
+      "regionEn": "BARNSLEY",
+      "population": 245000,
+      "lat": 53.553,
+      "lng": -1.479,
+      "radiusKm": 9,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4.5,
+      "baseDistanceM": 1609,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 89.37,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 10.72,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 20-07",
+          "startHour": 20,
+          "endHour": 7,
+          "baseFare": 5.3
+        },
+        {
+          "name": "Tariff 2 Sunday",
+          "startHour": 7,
+          "endHour": 20,
+          "days": [
+            0
+          ],
+          "baseFare": 5.3
+        }
+      ],
+      "note": "반즐리 택시 요금입니다(2023-05-01 기준). 기본 4.50파운드(1609m 포함), km당 1.12파운드, 대기 시간당 12파운드입니다. 20~7시 기본 5.30파운드 / 일요일 7~20시 기본 5.30파운드. 반즐리 의회가 정한 택시 최고 요금입니다(2023년 5월부터, 의회 사이트 확인): 처음 1마일까지 4.50파운드, 그 뒤 18분의 1마일(약 89m)마다 0.10파운드(km당 약 1.12파운드), 대기 30초마다 0.10파운드. 저녁 8시~아침 7시와 일요일·공휴일에는 첫 1마일이 5.30파운드입니다. 5명 이상 타면 첫 1마일 6.70파운드에 거리 요금도 올라가고, 개는 0.50파운드, 트렁크 짐은 세 번째부터 0.20파운드가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.barnsley.gov.uk/services/licences-and-permissions/taxi-licences/hackney-carriage-fares/",
+      "effective": "2023-05-01",
+      "verified": "2026-12-23",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Barnsley",
+          "Wombwell",
+          "Hoyland",
+          "Penistone",
+          "Cudworth",
+          "Darton",
+          "Dodworth",
+          "Goldthorpe",
+          "Thurnscoe"
+        ],
+        "exclude": [
+          "Worth",
+          "Thorpe",
+          "Stone"
+        ]
+      }
+    },
+    {
+      "id": "GB-HUNTINGDONSHIRE",
+      "country": "GB",
+      "region": "헌팅던셔(헌팅던·세인트니츠·세인트아이브스)",
+      "regionEn": "HUNTINGDONSHIRE  HUNTINGDON  ST NEOTS",
+      "population": 181000,
+      "lat": 52.3,
+      "lng": -0.2,
+      "radiusKm": 12,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 2.9,
+      "baseDistanceM": 101,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 182.93,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 21.95,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 19-07",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 66.71,
+          "baseFare": 3.9
+        },
+        {
+          "name": "Tariff 2 Sunday",
+          "startHour": 7,
+          "endHour": 19,
+          "days": [
+            0
+          ],
+          "percent": 66.71,
+          "baseFare": 3.9
+        }
+      ],
+      "note": "헌팅던셔(헌팅던·세인트니츠·세인트아이브스) 택시 요금입니다(2026-12-20 기준). 기본 2.90파운드(101m 포함), km당 1.64파운드, 대기 시간당 36파운드입니다. 19~7시 기본 3.90파운드, km당 2.73파운드 / 일요일 7~19시 기본 3.90파운드, km당 2.73파운드. 헌팅던셔 의회가 정한 택시 최고 요금입니다(의회 사이트의 현행 요금표, 2026년 12월 확인): 월~토 낮(7~19시)에는 처음 110야드(약 101m)까지 2.90파운드, 그 뒤 200야드마다 0.30파운드(km당 약 1.64파운드). 저녁 19시~아침 7시와 일요일·공휴일에는 기본 3.90파운드, 200야드마다 0.50파운드(km당 약 2.73파운드). 대기는 40초마다 0.40파운드이고, 5명 이상이면 한 번 3파운드가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://huntingdonshire.gov.uk/licensing/taxis-private-hire/taxi-fares",
+      "effective": "2026-12-20",
+      "verified": "2026-12-23",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Huntingdon",
+          "St Neots",
+          "Godmanchester",
+          "Yaxley",
+          "Sawtry",
+          "Kimbolton"
+        ],
+        "exclude": [
+          "Chester"
         ]
       }
     },
