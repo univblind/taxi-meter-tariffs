@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 290,
+  "version": 291,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -58722,6 +58722,66 @@
           "Brechin",
           "Kirriemuir",
           "Monifieth"
+        ]
+      }
+    },
+    {
+      "id": "GB-DUMFRIESGALLOWAY",
+      "country": "GB",
+      "region": "덤프리스갤러웨이",
+      "regionEn": "DUMFRIES AND GALLOWAY",
+      "population": 146000,
+      "lat": 55.07,
+      "lng": -3.61,
+      "radiusKm": 70,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 6.05,
+      "baseDistanceM": 2414,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 804.68,
+          "fare": 1.1
+        }
+      ],
+      "timeUnitSec": 330,
+      "timeFare": 1.1,
+      "slowSpeedKmh": 8.78,
+      "surcharges": [
+        {
+          "name": "Unsocial hours 00:00-06:00 premium",
+          "startHour": 0,
+          "endHour": 6,
+          "flat": 2
+        }
+      ],
+      "note": "덤프리스갤러웨이 택시 요금입니다(2026-06-01 기준). 기본 6.05파운드(2414m 포함), km당 1.37파운드, 대기 시간당 12파운드입니다. 0~6시 2파운드 추가. 덤프리스갤러웨이 의회(덤프리스·스트랜라·애넌·로커비 등)의 택시 최고 요금입니다(의회 페이지의 현행 요금, 2026년 6월 1일 인상분 — 2026-12-21 확인). 처음 1.5마일(약 2.4km)까지 6.05파운드, 그 뒤 반 마일(약 805m)마다 1.10파운드, 대기 2분마다 0.40파운드. 자정~6시에 타면 2파운드가 더 붙습니다. 5명 이상이 타면 50%가 더 붙고, 미리 예약한 경우에는 합의한 더 높은 요금을 받을 수 있습니다. 성탄절·새해 연휴는 합의 요금입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.dumfriesandgalloway.gov.uk/business-licences-permits/licences-permits/taxi-private-hire-licensing/maximum-taxi-fares",
+      "effective": "2026-06-01",
+      "verified": "2026-12-27",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Scotland"
+        ],
+        "subregions": [
+          "Dumfries and Galloway"
+        ],
+        "cities": [
+          "Dumfries",
+          "Stranraer",
+          "Annan",
+          "Lockerbie",
+          "Castle Douglas",
+          "Newton Stewart",
+          "Kirkcudbright",
+          "Dalbeattie",
+          "Gretna",
+          "Moffat",
+          "Langholm",
+          "Sanquhar"
         ]
       }
     },
