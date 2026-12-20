@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 179,
+  "version": 180,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -51692,6 +51692,150 @@
           "Hampton",
           "Ailsworth",
           "Wick"
+        ]
+      }
+    },
+    {
+      "id": "GB-WESTSUFFOLK",
+      "country": "GB",
+      "region": "웨스트서퍽(베리세인트에드먼즈·뉴마켓·헤이버힐)",
+      "regionEn": "WEST SUFFOLK  BURY ST EDMUNDS  NEWMARKET  HAVERHILL",
+      "population": 180000,
+      "lat": 52.246,
+      "lng": 0.712,
+      "radiusKm": 6,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 5.9,
+      "baseDistanceM": 1609,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 132.01,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 15.84,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 00-06",
+          "startHour": 0,
+          "endHour": 6,
+          "percent": 49.97,
+          "baseFare": 8.9
+        }
+      ],
+      "note": "웨스트서퍽(베리세인트에드먼즈·뉴마켓·헤이버힐) 택시 요금입니다(2026-08-05 기준). 기본 5.90파운드(1609m 포함), km당 1.52파운드, 대기 시간당 24파운드입니다. 0~6시 기본 8.90파운드, km당 2.27파운드. 웨스트서퍽 의회가 정한 택시 요금입니다(2026년 8월 5일 시행 요금표, 의회 사이트 확인): 낮(6~24시)에는 처음 1마일까지 5.90파운드, 그 뒤 144.4야드(약 132m)마다 0.20파운드(km당 약 1.51파운드), 대기 1분마다 0.40파운드. 자정~6시와 공휴일에는 처음 1마일 8.90파운드, 144.4야드마다 0.30파운드. 5명 이상 타면 낮에도 8.90파운드부터 시작합니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.westsuffolk.gov.uk/Business/Licensing-and-regulation/taxi-private-hire-licensing/upload/west-suffolk-hackney-carriage-tariffs.pdf",
+      "effective": "2026-08-05",
+      "verified": "2026-12-24",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Bury St Edmunds",
+          "Bury Saint Edmunds",
+          "Newmarket",
+          "Haverhill",
+          "Mildenhall",
+          "Lakenheath"
+        ],
+        "exclude": [
+          "Mark",
+          "Hill"
+        ]
+      }
+    },
+    {
+      "id": "GB-SOUTHKESTEVEN",
+      "country": "GB",
+      "region": "사우스케스티븐(그랜섬·스탬퍼드)",
+      "regionEn": "SOUTH KESTEVEN  GRANTHAM  STAMFORD",
+      "population": 144000,
+      "lat": 52.912,
+      "lng": -0.642,
+      "radiusKm": 6,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 1.7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 89.45,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 40,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 8.05,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 23-06",
+          "startHour": 23,
+          "endHour": 6,
+          "percent": 50
+        },
+        {
+          "name": "Tariff 2 Sunday",
+          "startHour": 6,
+          "endHour": 23,
+          "days": [
+            0
+          ],
+          "percent": 50
+        }
+      ],
+      "note": "사우스케스티븐(그랜섬·스탬퍼드) 택시 요금입니다(2025-06-01 기준). 기본 1.70파운드, km당 1.12파운드, 대기 시간당 9파운드입니다. 23~6시 50% 추가 / 일요일 6~23시 50% 추가. 사우스케스티븐 의회(그랜섬·스탬퍼드)의 기본 택시 요금표입니다(2025년 요금표, 의회 사이트 확인): 시작 1.70파운드에 18분의 1마일(약 89m)마다 0.10파운드(마일당 1.80파운드, km당 약 1.12파운드), 대기 1분마다 0.15파운드. 밤 23~6시와 일요일·공휴일에는 1.5배입니다. 다섯 번째 승객부터 한 사람에 0.70파운드가 붙고, 미리 부르면 호출료(최대 12파운드)가 따로 붙을 수 있습니다. 이 지역은 택시마다 자체 요금표를 신고해 쓸 수 있어 실제 미터와 다를 수 있습니다(참고용). 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.southkesteven.gov.uk/sites/default/files/2025-06/SKDC%20Fare%20Scale%202025.pdf",
+      "effective": "2025-06-01",
+      "verified": "2026-12-24",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Grantham",
+          "Stamford",
+          "Bourne",
+          "Market Deeping",
+          "Deeping St James"
+        ],
+        "exclude": [
+          "Wombourne",
+          "Winterbourne Stoke",
+          "Winterbourne",
+          "Weybourne",
+          "Wellesbourne Mountford",
+          "Wellesbourne",
+          "Stamford Bridge",
+          "Shalbourne",
+          "Redbourne",
+          "Pangbourne",
+          "Melbourne",
+          "Mark",
+          "Littlebourne",
+          "Legbourne",
+          "Hurstbourne Tarrant",
+          "Ford",
+          "Fishbourne",
+          "Collingbourne Kingston",
+          "Collingbourne Ducis",
+          "Honeybourne",
+          "Broxbourne",
+          "Bourne End",
+          "Bourn",
+          "Aldbourne",
+          "St Mary Bourne",
+          "Winterbourne Abbas",
+          "Cambourne"
         ]
       }
     },
