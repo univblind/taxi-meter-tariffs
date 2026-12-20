@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 264,
+  "version": 265,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -43808,7 +43808,7 @@
       "symbol": "£",
       "decimals": 2,
       "baseFare": 3.4,
-      "baseDistanceM": 0,
+      "baseDistanceM": 197,
       "distanceTiers": [
         {
           "uptoM": null,
@@ -43827,10 +43827,10 @@
           "baseFare": 4.4
         }
       ],
-      "note": "요크 택시 요금입니다. 기본 3.40파운드, 0.1973km까지 km당 0파운드, 그 뒤 km당 1.51파운드, 대기 시간당 19파운드입니다. 22~7시 기본 4.40파운드, 0.1134km까지 km당 0파운드, 그 뒤 km당 1.51파운드. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.york.gov.uk/HackneyCarriageFares",
-      "verified": "2026-12-16",
-      "confidence": "medium",
+      "note": "요크 시의회의 택시 요금표입니다(의회 사이트의 현행 표, 2026-12-21 확인). 07~22시: 처음 197.3m 또는 대기 56.4초까지 3.40파운드, 그 뒤 132.4m 또는 37.9초마다 0.20파운드(km당 약 1.51파운드). 22~07시는 처음 113.4m까지 4.40파운드에 같은 거리 요금입니다. 공휴일에는 2파운드가 더 붙고, 세 번째·네 번째 승객 1명에 0.50파운드, 트렁크 짐 하나에 0.50파운드(최대 1파운드)가 붙습니다(반영하지 않음). 요크 경마장을 오가는 경마일 요금(시작 6.20파운드)과 성탄절·새해 연휴 요금(시작 5.10파운드, 단위마다 0.30파운드)은 따로 있습니다.",
+      "source": "https://www.york.gov.uk/taxi-private-hire-vehicles/hackney-carriage-fares-charges",
+      "verified": "2026-12-21",
+      "confidence": "high",
       "match": {
         "regions": [
           "England"
@@ -43846,7 +43846,8 @@
           "Morley i West Yorkshire",
           "Huntingtonia"
         ]
-      }
+      },
+      "effective": "2026-12-21"
     },
     {
       "id": "GB-TELFORD",
