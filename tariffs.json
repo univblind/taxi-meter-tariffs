@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 275,
+  "version": 276,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -105040,7 +105040,7 @@
       "symbol": "zł",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 6,
+      "baseFare": 9,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
@@ -105049,7 +105049,7 @@
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 9,
+      "timeUnitSec": 6,
       "timeFare": 0.1,
       "slowSpeedKmh": 13.33,
       "surcharges": [
@@ -105058,7 +105058,7 @@
           "startHour": 22,
           "endHour": 6,
           "percent": 50,
-          "baseFare": 6
+          "baseFare": 9
         },
         {
           "name": "Taryfa 2 Sundays and holidays",
@@ -105068,14 +105068,14 @@
             0
           ],
           "percent": 50,
-          "baseFare": 6
+          "baseFare": 9
         }
       ],
-      "note": "키엘체 택시 요금입니다(2021-10-23 기준). 기본 6즈워티, km당 3즈워티, 대기 시간당 40즈워티입니다. 22~6시 km당 4.50즈워티 / 일요일 하루 종일 km당 4.50즈워티. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://edziennik.kielce.uw.gov.pl/eli/POL_WOJ_SK/2021/3069/ogl/pol/pdf",
-      "effective": "2021-10-23",
-      "verified": "2026-12-16",
-      "confidence": "medium",
+      "note": "키엘체 시의회가 정한 택시 최고 요금입니다(2021년 9월 16일 결의, 2022년 12월 1일 개정 — 시비엥토크시스키에주 관보 확인). 시작 9즈워티, km당 3즈워티, 밤 22~6시와 일요일·공휴일은 km당 4.50즈워티, 대기 시간당 60즈워티입니다(공휴일은 반영하지 않음). 2022년 개정으로 시작 요금이 6즈워티에서 9즈워티로, 대기가 시간당 40즈워티에서 60즈워티로 올랐습니다.",
+      "source": "https://edziennik.kielce.uw.gov.pl/legalact/2022/4721/",
+      "effective": "2023-01-12",
+      "verified": "2026-12-21",
+      "confidence": "high",
       "match": {
         "regions": [
           "Świętokrzyskie",
@@ -105084,7 +105084,8 @@
         "cities": [
           "Kielce"
         ]
-      }
+      },
+      "source2": "https://edziennik.kielce.uw.gov.pl/eli/POL_WOJ_SK/2021/3069/ogl/pol/pdf"
     },
     {
       "id": "PL-KATOWICE",
