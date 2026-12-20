@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 225,
+  "version": 226,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -61883,26 +61883,26 @@
       "symbol": "€",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 2.29,
+      "baseFare": 2.35,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 84.03,
+          "unitM": 81.3,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 14.67,
+      "timeUnitSec": 14.32,
       "timeFare": 0.1,
-      "slowSpeedKmh": 20.62,
+      "slowSpeedKmh": 20.44,
       "minFare": 8,
       "surcharges": [
         {
           "name": "Tarif B (nuit 19h-7h)",
           "startHour": 19,
           "endHour": 7,
-          "percent": 49.58,
-          "baseFare": 2.29
+          "percent": 49.59,
+          "baseFare": 2.35
         },
         {
           "name": "Tarif B (dimanche/férié)",
@@ -61911,14 +61911,14 @@
           "days": [
             0
           ],
-          "percent": 49.58,
-          "baseFare": 2.29
+          "percent": 49.59,
+          "baseFare": 2.35
         }
       ],
-      "note": "알리에 주 전체(물랭 포함)의 택시 최고 요금입니다(도지사 고시, 2024-02-16). 기본 2.29유로, 낮 km당 1.19유로, 밤(19~7시)·일요일·공휴일 km당 1.78유로, 대기 시간당 24.54유로, 최저 8.00유로입니다. 2026년 고시를 찾지 못해 이전 해 요금이므로 지금은 조금 다를 수 있습니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.38유로(밤·일요일 3.56유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
-      "source": "https://www.allier.gouv.fr/contenu/telechargement/14896/102999/file/recueil-03-2024-022-recueil-des-actes-administratifs-special.pdf",
-      "effective": "2024-02-16",
-      "confidence": "low",
+      "note": "알리에 주 전체(물랭 포함)의 택시 최고 요금입니다(도지사 고시 193/2026호, 2026-02-04). 기본 2.35유로, 낮 km당 1.23유로, 밤(19~7시)·일요일·공휴일 km당 1.84유로, 대기 시간당 25.14유로, 최저 8.00유로입니다. 택시가 빈 차로 돌아가야 하는 편도 운행은 km당 2.46유로(밤·일요일 3.68유로)인데, 앱이 알 수 없어 반영하지 않았습니다. 눈·빙판길에는 밤 요금을 받을 수 있습니다. 짐·5번째 승객·호출 추가금도 반영하지 않았습니다.",
+      "source": "https://www.allier.gouv.fr/contenu/telechargement/19471/132791/file/recueil-03-2026-030-recueil-des-actes-administratifs-special.pdf",
+      "effective": "2026-02-04",
+      "confidence": "high",
       "review": {
         "on": "2027-02-15",
         "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
@@ -61931,7 +61931,9 @@
         "subregions": [
           "Allier"
         ]
-      }
+      },
+      "source2": "https://www.allier.gouv.fr/contenu/telechargement/14896/102999/file/recueil-03-2024-022-recueil-des-actes-administratifs-special.pdf",
+      "verified": "2026-12-20"
     },
     {
       "id": "DE-BERLIN",
