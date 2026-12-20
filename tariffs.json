@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 240,
+  "version": 241,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -109134,6 +109134,91 @@
         "exclude": [
           "Chester",
           "East Rochester"
+        ]
+      }
+    },
+    {
+      "id": "US-ASHEVILLE",
+      "country": "US",
+      "region": "애슈빌",
+      "regionEn": "ASHEVILLE",
+      "population": 95000,
+      "lat": 35.5951,
+      "lng": -82.5515,
+      "radiusKm": 9,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 2.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.98,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 75,
+      "timeFare": 0.25,
+      "slowSpeedKmh": 7.73,
+      "surcharges": [],
+      "note": "애슈빌 택시 요금입니다(2005-09-13 기준). 기본 2.50달러, km당 1.55달러, 대기 시간당 12달러입니다. 애슈빌 시(노스캐롤라이나) 조례 부록 F가 정한 택시 요금입니다(2005년 9월 조례, 지금도 시 법전에 실린 현행 표 — 오래돼 참고용). 시작 2.50달러, 0.1마일(약 161m)마다 0.25달러(마일당 2.50달러), 대기는 처음 2분 뒤 2분마다 0.40달러. 승객이 2명을 넘으면 1명에 2달러가 붙습니다. 시내 중심에서 3마일 밖에서 타거나 내리면 3달러, 5마일 밖 5달러, 8마일 밖 8달러가 미터 요금에 더 붙습니다(반영하지 않음). 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://codelibrary.amlegal.com/codes/ashevillenc/latest/asheville_nc/0-0-0-14634",
+      "effective": "2005-09-13",
+      "verified": "2026-12-25",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "North Carolina",
+          "NC"
+        ],
+        "cities": [
+          "Asheville"
+        ]
+      }
+    },
+    {
+      "id": "US-BOISE",
+      "country": "US",
+      "region": "보이시",
+      "regionEn": "BOISE",
+      "population": 236000,
+      "lat": 43.615,
+      "lng": -116.2023,
+      "radiusKm": 12,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 2.6,
+      "baseDistanceM": 134,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 134.14,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 16.1,
+      "surcharges": [],
+      "note": "보이시 택시 요금입니다(2026-12-20 기준). 기본 2.60달러(134m 포함), km당 1.49달러, 대기 시간당 24달러입니다. 보이시 시 조례(제3-13A-14조)가 정한 택시 최고 요금입니다. 기본요금은 2달러에 휘발유 값에 따른 할증(갤런당 1달러를 넘을 때마다 0.20달러)을 더합니다 — 앱은 휘발유가 갤런당 3~4달러인 경우의 2.60달러로 계산합니다(휘발유 값에 따라 0.20달러쯤 다를 수 있어 참고용). 기본요금에 처음 12분의 1마일(약 134m) 또는 대기 2분이 포함되고, 그 뒤 마일당 2.40달러, 대기 1분마다 0.40달러입니다. 세 번째 승객부터 1명에 1달러, 짐은 1명당 2개까지 무료입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://codelibrary.amlegal.com/codes/boise_id/latest/boise/0-0-0-3446",
+      "effective": "2026-12-20",
+      "verified": "2026-12-25",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Idaho",
+          "ID"
+        ],
+        "cities": [
+          "Boise",
+          "Boise City",
+          "Garden City"
+        ],
+        "exclude": [
+          "Dalton Gardens"
         ]
       }
     },
