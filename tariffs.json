@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 291,
+  "version": 292,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -112314,6 +112314,46 @@
         ],
         "exclude": [
           "Chester"
+        ]
+      }
+    },
+    {
+      "id": "US-VIRGINIABEACH",
+      "country": "US",
+      "region": "버지니아비치",
+      "regionEn": "VIRGINIA BEACH",
+      "population": 455000,
+      "lat": 36.8529,
+      "lng": -75.978,
+      "radiusKm": 18,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 6,
+      "baseDistanceM": 201,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 201.21,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 12.07,
+      "surcharges": [],
+      "note": "버지니아비치 택시 요금입니다(2022-07-12 기준). 기본 6달러(201m 포함), km당 1.49달러, 대기 시간당 18달러입니다. 버지니아비치 시 조례(36-172조)가 정한 택시 최고 요금입니다(2022년 7월 12일 개정, 시 조례 원문 확인). 처음 8분의 1마일(약 201m)까지 6달러, 그 뒤 8분의 1마일마다 0.30달러(마일당 2.40달러), 대기 1분마다 0.30달러. 트렁크를 쓰면 0.50달러가 더 붙습니다(반영하지 않음). 다른 도시에서 면허받은 택시가 시 경계를 넘나들 때는 그 도시 요금을 받습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://library.municode.com/va/virginia_beach/codes/code_of_ordinances?nodeId=CO_CH36VEHI_ARTIVTA_DIV6FA_S36-172MARATA",
+      "effective": "2022-07-12",
+      "verified": "2026-12-27",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Virginia",
+          "VA"
+        ],
+        "cities": [
+          "Virginia Beach"
         ]
       }
     },
