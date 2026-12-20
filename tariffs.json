@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 242,
+  "version": 243,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -109351,6 +109351,214 @@
         ],
         "exclude": [
           "Springs"
+        ]
+      }
+    },
+    {
+      "id": "US-BANGOR",
+      "country": "US",
+      "region": "뱅고어(메인)",
+      "regionEn": "BANGOR  MAINE",
+      "population": 32000,
+      "lat": 44.8012,
+      "lng": -68.7778,
+      "radiusKm": 7,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 268,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 268.28,
+          "fare": 0.4
+        }
+      ],
+      "timeUnitSec": 68.57,
+      "timeFare": 0.4,
+      "slowSpeedKmh": 14.08,
+      "surcharges": [],
+      "note": "뱅고어(메인) 택시 요금입니다(2022-06-13 기준). 기본 3달러(268m 포함), km당 1.49달러, 대기 시간당 21달러입니다. 뱅고어 시(메인주) 조례(제278-9조, 2022년 6월 13일 개정)가 정한 택시 최고 요금입니다. 처음 6분의 1마일(약 268m)까지 3달러, 그 뒤 6분의 1마일마다 0.40달러(마일당 2.40달러), 정체로 시속 10마일 아래로 갈 때 1분에 최대 0.35달러(시간당 21달러). 같이 타는 승객 1명에 최대 0.25달러가 더 붙을 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://ecode360.com/6894850",
+      "effective": "2022-06-13",
+      "verified": "2026-12-25",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Maine",
+          "ME"
+        ],
+        "cities": [
+          "Bangor"
+        ]
+      }
+    },
+    {
+      "id": "US-LAKEWOOD-NJ",
+      "country": "US",
+      "region": "레이크우드(뉴저지)",
+      "regionEn": "LAKEWOOD  NEW JERSEY",
+      "population": 135000,
+      "lat": 40.0979,
+      "lng": -74.2176,
+      "radiusKm": 7,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 268.24,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 0.25,
+      "slowSpeedKmh": 32.19,
+      "surcharges": [
+        {
+          "name": "Night 22:00-06:00 (drop $6, $3 per mile)",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 100,
+          "baseFare": 6
+        }
+      ],
+      "note": "레이크우드(뉴저지) 택시 요금입니다(2012-02-01 기준). 기본 5달러, km당 0.93달러, 대기 시간당 30달러입니다. 22~6시 기본 6달러, km당 1.86달러. 레이크우드 타운십(뉴저지) 조례(제9-8.2조)가 정한 택시 요금입니다(2012년 2월 1일부터, 지금도 법전에 실린 현행 표 — 오래돼 참고용). 06~22시: 시작 5달러에 마일당 1.50달러. 22~06시: 시작 6달러에 마일당 3달러. 대기 1분마다 0.50달러, 추가 승객 1명에 0.50달러, 들르는 곳 하나에 1달러가 붙습니다. 어르신은 시작 요금이 1달러 쌉니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://ecode360.com/35465937",
+      "effective": "2012-02-01",
+      "verified": "2026-12-25",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "New Jersey",
+          "NJ"
+        ],
+        "cities": [
+          "Lakewood"
+        ]
+      }
+    },
+    {
+      "id": "US-HAVERHILL",
+      "country": "US",
+      "region": "헤이버힐(매사추세츠)",
+      "regionEn": "HAVERHILL  MASSACHUSETTS",
+      "population": 67000,
+      "lat": 42.7762,
+      "lng": -71.0773,
+      "radiusKm": 6,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 2.5,
+      "baseDistanceM": 201,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 201.21,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 46.96,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 15.42,
+      "surcharges": [],
+      "note": "헤이버힐(매사추세츠) 택시 요금입니다(2016-03-29 기준). 기본 2.50달러(201m 포함), km당 1.49달러, 대기 시간당 23달러입니다. 헤이버힐 시(매사추세츠) 조례(제230-15조, 2016년 3월 29일 개정)가 정한 택시 요금입니다. 처음 8분의 1마일(약 201m)까지 2.50달러, 그 뒤 8분의 1마일마다 0.30달러(마일당 2.40달러; 1마일 4.60달러, 2마일 7달러), 시간 요금 시간당 23달러. 65세 이상은 시작 2.25달러에 8분의 1마일마다 0.25달러의 할인 요금입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://ecode360.com/6262202",
+      "effective": "2016-03-29",
+      "verified": "2026-12-25",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Massachusetts",
+          "MA"
+        ],
+        "cities": [
+          "Haverhill"
+        ]
+      }
+    },
+    {
+      "id": "US-MELROSE-MA",
+      "country": "US",
+      "region": "멜로즈(매사추세츠)",
+      "regionEn": "MELROSE  MASSACHUSETTS",
+      "population": 29000,
+      "lat": 42.4584,
+      "lng": -71.0662,
+      "radiusKm": 3,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 2,
+      "baseDistanceM": 201,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 201.21,
+          "fare": 0.5
+        }
+      ],
+      "timeUnitSec": 69.23,
+      "timeFare": 0.5,
+      "slowSpeedKmh": 10.46,
+      "surcharges": [],
+      "note": "멜로즈(매사추세츠) 택시 요금입니다(2011-10-03 기준). 기본 2달러(201m 포함), km당 2.49달러, 대기 시간당 26달러입니다. 멜로즈 시(매사추세츠) 조례(제222-6조, 2011년 10월 개정)가 정한 택시 최고 요금입니다. 처음 8분의 1마일(약 201m)까지 2달러, 그 뒤 8분의 1마일마다 0.50달러(마일당 4달러), 대기 시간당 26달러. 네 번째 승객부터 1명에 0.25달러가 붙고, 시 밖으로 가는 요금은 합의로 정합니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://ecode360.com/15359431",
+      "effective": "2011-10-03",
+      "verified": "2026-12-25",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Massachusetts",
+          "MA"
+        ],
+        "cities": [
+          "Melrose"
+        ]
+      }
+    },
+    {
+      "id": "US-FALMOUTH-MA",
+      "country": "US",
+      "region": "팰머스(매사추세츠)",
+      "regionEn": "FALMOUTH  MASSACHUSETTS",
+      "population": 32000,
+      "lat": 41.5515,
+      "lng": -70.6148,
+      "radiusKm": 9,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 644,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 321.89,
+          "fare": 0.6
+        }
+      ],
+      "timeUnitSec": 83.08,
+      "timeFare": 0.6,
+      "slowSpeedKmh": 13.95,
+      "surcharges": [],
+      "note": "팰머스(매사추세츠) 택시 요금입니다(2026-12-20 기준). 기본 3달러(644m 포함), km당 1.86달러, 대기 시간당 26달러입니다. 팰머스 타운(매사추세츠, 케이프코드) 조례(제280-56조)가 정한 택시 요금입니다. 처음 5분의 2마일(약 644m)까지 3달러, 그 뒤 5분의 1마일마다 0.60달러(마일당 3달러), 대기는 도착 3분 뒤부터 시간당 26달러. 조례는 이동 시간에 1분당 0.45달러를 더 받을 수 있게 하고 있는데, 적용 조건을 끝까지 확인하지 못해 넣지 않았습니다 — 실제 요금이 앱보다 높을 수 있습니다(참고). 경로 우대 카드가 있으면 25% 할인됩니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://ecode360.com/9076896",
+      "effective": "2026-12-20",
+      "verified": "2026-12-25",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Massachusetts",
+          "MA"
+        ],
+        "cities": [
+          "Falmouth"
         ]
       }
     },
