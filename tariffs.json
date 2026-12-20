@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 193,
+  "version": 194,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -53525,6 +53525,60 @@
         "exclude": [
           "Kirkhamgate",
           "Eton"
+        ]
+      }
+    },
+    {
+      "id": "GB-BABERGH",
+      "country": "GB",
+      "region": "배버그(서드베리·해들리)",
+      "regionEn": "BABERGH  SUDBURY  HADLEIGH",
+      "population": 94000,
+      "lat": 52.039,
+      "lng": 0.731,
+      "radiusKm": 5,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 1609,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.9,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 36.36,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 15.93,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 22:30-07",
+          "startHour": 22.5,
+          "endHour": 7,
+          "percent": 49.96,
+          "baseFare": 7.5
+        }
+      ],
+      "note": "배버그(서드베리·해들리) 택시 요금입니다(2023-03-09 기준). 기본 5파운드(1609m 포함), km당 1.24파운드, 대기 시간당 19.80파운드입니다. 22.5~7시 기본 7.50파운드, km당 1.86파운드. 배버그 의회가 정한 택시 최고 요금입니다(2023년 3월 9일 시행 요금표, 의회 사이트 확인): 낮(7시~22시 30분)에는 처음 1마일까지 5파운드, 그 뒤 0.1마일(약 161m)마다 0.20파운드(마일당 2파운드, km당 약 1.24파운드), 대기 1분마다 0.33파운드. 밤 22시 30분~7시와 공휴일에는 처음 1마일 7.50파운드, 0.1마일마다 0.30파운드. 5~8명이 타면 한 단계 높은 요금(낮 7.50파운드부터)이 적용되고, 짐은 무료입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://babergh.gov.uk/documents/d/babergh/table-of-fares-for-taxi-drivers-2023-babergh-",
+      "effective": "2023-03-09",
+      "verified": "2026-12-24",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Great Cornard",
+          "Long Melford",
+          "Lavenham"
+        ],
+        "exclude": [
+          "Leigh",
+          "Ford",
+          "Elford"
         ]
       }
     },
