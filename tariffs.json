@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 283,
+  "version": 284,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -58248,7 +58248,88 @@
         ],
         "exclude": [
           "East Torrington",
-          "West Torrington"
+          "West Torrington",
+          "Worth",
+          "Ford"
+        ]
+      }
+    },
+    {
+      "id": "GB-HIGHLAND",
+      "country": "GB",
+      "region": "하일랜드",
+      "regionEn": "HIGHLAND",
+      "population": 235000,
+      "lat": 57.4778,
+      "lng": -4.2247,
+      "radiusKm": 90,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.7,
+      "baseDistanceM": 718,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 74.96,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 14,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 20,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 21:00-07:00",
+          "startHour": 21,
+          "endHour": 7,
+          "percent": 26.09,
+          "baseFare": 4
+        },
+        {
+          "name": "Tariff 2 Saturday and Sunday",
+          "startHour": 7,
+          "endHour": 21,
+          "days": [
+            6,
+            0
+          ],
+          "percent": 26.09,
+          "baseFare": 4
+        }
+      ],
+      "note": "하일랜드 택시 요금입니다(2026-02-09 기준). 기본 3.70파운드(718m 포함), km당 1.33파운드, 대기 시간당 25.71파운드입니다. 21~7시 기본 4파운드, km당 1.68파운드 / 토·일요일 7~21시 기본 4파운드, km당 1.68파운드. 하일랜드 의회(인버네스·포트윌리엄·네언·서소 등)의 택시 최고 요금입니다(2026년 2월 9일 시행, 의회 페이지 확인). 평일 07~21시: 처음 785야드(약 718m)나 119초까지 3.70파운드, 그 뒤 82야드(약 75m)나 14초마다 0.10파운드(첫 1마일 4.90파운드, 그 뒤 마일당 2.20파운드). 21~07시와 토·일요일은 처음 560야드 4파운드에 65야드마다 0.10파운드입니다(첫 1마일 5.90파운드; 앱은 시작 거리가 짧아지는 것을 반영하지 못해 0.35파운드쯤 낮게 나올 수 있습니다). 5명 이상이 타면 한 단계 높은 요금이고, 성탄절·새해 연휴는 더 비쌉니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.highland.gov.uk/taxis-private-hire-cars/taxi-private-hire-car-phc-tariffs",
+      "effective": "2026-02-09",
+      "verified": "2026-12-26",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Scotland"
+        ],
+        "subregions": [
+          "Highland",
+          "Highland Council"
+        ],
+        "cities": [
+          "Inverness",
+          "Fort William",
+          "Thurso",
+          "Aviemore",
+          "Dingwall",
+          "Alness",
+          "Invergordon",
+          "Portree",
+          "Ullapool",
+          "Kingussie",
+          "Grantown-on-Spey",
+          "Dornoch",
+          "Golspie",
+          "Kyle of Lochalsh",
+          "Mallaig",
+          "Newtonmore",
+          "Muir of Ord",
+          "Drumnadrochit"
         ]
       }
     },
