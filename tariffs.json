@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 223,
+  "version": 224,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -74947,44 +74947,35 @@
       "symbolAfter": true,
       "decimals": 2,
       "baseFare": 5,
-      "baseDistanceM": 0,
+      "baseDistanceM": 45.45,
       "distanceTiers": [
         {
           "uptoM": 10000,
-          "unitM": 83.33,
-          "fare": 0.2
+          "unitM": 41.67,
+          "fare": 0.1
         },
         {
           "uptoM": null,
-          "unitM": 100,
-          "fare": 0.2
+          "unitM": 50,
+          "fare": 0.1
         }
       ],
-      "timeUnitSec": 20.57,
-      "timeFare": 0.2,
+      "timeUnitSec": 10.29,
+      "timeFare": 0.1,
       "slowSpeedKmh": 14.58,
       "surcharges": [
         {
-          "name": "Nacht 22-6",
-          "startHour": 22,
+          "name": "Nacht 23-6",
+          "startHour": 23,
           "endHour": 6,
-          "percent": 9.17
-        },
-        {
-          "name": "Sonn- und Feiertage (holidays)",
-          "startHour": 0,
-          "endHour": 24,
-          "days": [
-            0
-          ],
           "percent": 9.17
         }
       ],
-      "note": "브레머하펜 택시 요금입니다(2025-07-01 기준). 기본 5유로, 10km까지 km당 2.40유로, 그 뒤 km당 2유로, 대기 시간당 35유로입니다. 22~6시 10km까지 km당 2.60유로, 그 뒤 km당 2.20유로 / 일요일 하루 종일 10km까지 km당 2.60유로, 그 뒤 km당 2.20유로. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "http://www.derinnenspiegel.de/taxitarife/uebersicht/taxitarife1.php",
-      "effective": "2025-07-01",
-      "verified": "2026-12-16",
-      "confidence": "medium",
+      "note": "브레머하펜 택시 요금입니다(2025-07-08 시행). 기본 5유로(처음 약 45m 포함), 10km까지 km당 2.40유로, 그 뒤 km당 2유로, 대기 시간당 35유로입니다. 매일 23~6시에는 10km까지 km당 2.60유로, 그 뒤 2.20유로입니다(일요일·공휴일 낮은 평일 낮과 같음). 브레멘주 법령 포털에 실린 요금령 원문(2025년 4월 9일 개정)의 값입니다. 부르는 곳까지 오는 요금은 없고, 5명 이상이 타는 대형 택시를 부르면 7유로가 한 번 붙습니다(반영하지 않음). 랑엔·시프도르프·록슈테트의 일부 마을까지도 같은 요금입니다.",
+      "source": "https://www.transparenz.bremen.de/metainformationen/verordnung-ueber-befoerderungsentgelte-im-taxenverkehr-der-stadtgemeinde-bremerhaven-taxentarifverordnung-in-der-fassung-der-bekanntmachung-vom-20-november-2002-279168?asl=bremen203_tpgesetz.c.55340.de&template=20_gp_ifg_meta_detail_d",
+      "effective": "2025-07-08",
+      "verified": "2026-12-20",
+      "confidence": "high",
       "match": {
         "regions": [
           "Bremen"
@@ -74996,7 +74987,8 @@
           "Breme",
           "Brême"
         ]
-      }
+      },
+      "source2": "http://www.derinnenspiegel.de/taxitarife/uebersicht/taxitarife1.php"
     },
     {
       "id": "DE-KOBLENZ",
