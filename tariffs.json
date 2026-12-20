@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 151,
+  "version": 152,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -41884,7 +41884,91 @@
           "Redbridge",
           "Richmond upon Thames",
           "Sutton",
-          "Waltham Forest"
+          "Waltham Forest",
+          "Ilford",
+          "Romford",
+          "Tottenham",
+          "Walthamstow",
+          "Dagenham",
+          "Wembley",
+          "Fulham",
+          "Edmonton",
+          "Southall",
+          "Purley",
+          "Chingford",
+          "Uxbridge",
+          "Finchley",
+          "Cricklewood",
+          "Mitcham",
+          "Feltham",
+          "Beckenham",
+          "Streatham",
+          "Eltham",
+          "Carshalton",
+          "Catford",
+          "Willesden",
+          "Surbiton",
+          "Greenford",
+          "Ruislip",
+          "Wood Green",
+          "Muswell Hill",
+          "Northolt",
+          "Coulsdon",
+          "Hornchurch",
+          "Isleworth",
+          "Woodford Green",
+          "Chessington",
+          "Pinner",
+          "Golders Green",
+          "Orpington",
+          "Sidcup",
+          "Upminster",
+          "Edgware",
+          "Erith",
+          "Teddington",
+          "Twickenham",
+          "Wimbledon",
+          "Putney",
+          "Battersea",
+          "Peckham",
+          "Chelsea",
+          "Chiswick",
+          "Leytonstone",
+          "Leyton",
+          "Barking",
+          "Bexleyheath",
+          "Thamesmead",
+          "Tooting",
+          "Balham",
+          "Woolwich",
+          "Deptford",
+          "Hampstead",
+          "Archway",
+          "Harlesden",
+          "Hayes",
+          "Enfield Town",
+          "Palmers Green",
+          "West Drayton",
+          "Brentford",
+          "New Malden",
+          "Morden",
+          "Thornton Heath",
+          "South Croydon",
+          "Crystal Palace",
+          "Worcester Park",
+          "Welling",
+          "Chislehurst",
+          "Biggin Hill",
+          "Canary Wharf",
+          "Shepherds Bush",
+          "Camden Town",
+          "Notting Hill",
+          "Stoke Newington",
+          "Dalston",
+          "Shoreditch",
+          "Kensington",
+          "Heathrow",
+          "London Heathrow Airport"
         ],
         "exclude": [
           "Watford",
@@ -41930,7 +42014,35 @@
           "Sutton Veny",
           "Guilden Sutton",
           "Thame",
-          "Long Sutton"
+          "Long Sutton",
+          "Wellingborough",
+          "Todmorden",
+          "Thornton",
+          "Stone",
+          "Milford on Sea",
+          "Milford",
+          "Meltham",
+          "Holt",
+          "Church",
+          "Alton",
+          "Meltham Mills",
+          "Essington",
+          "Wool",
+          "Woodford",
+          "Wing",
+          "Wick",
+          "South Milford",
+          "Newington",
+          "Moretonhampstead",
+          "Hurst",
+          "Halton",
+          "Finchampstead",
+          "East Peckham",
+          "Cromford",
+          "Crick",
+          "Alston",
+          "Winchelsea Beach",
+          "Greenfield"
         ]
       },
       "beyond": [
@@ -46428,7 +46540,8 @@
           "Prestbury",
           "Daresbury",
           "Bredbury",
-          "Didsbury"
+          "Didsbury",
+          "Glazebury"
         ]
       }
     },
@@ -47257,7 +47370,8 @@
           "Brodick"
         ],
         "exclude": [
-          "New Stevenston"
+          "New Stevenston",
+          "Dalrymple"
         ]
       }
     },
@@ -48512,6 +48626,236 @@
         "cities": [
           "Widnes",
           "Runcorn"
+        ]
+      }
+    },
+    {
+      "id": "GB-STAFFORD",
+      "country": "GB",
+      "region": "스태퍼드",
+      "regionEn": "STAFFORD",
+      "population": 71000,
+      "lat": 52.807,
+      "lng": -2.117,
+      "radiusKm": 8,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 375,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 173.91,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 40,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 15.65,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 00-07",
+          "startHour": 0,
+          "endHour": 7,
+          "percent": 50,
+          "baseFare": 5.2
+        }
+      ],
+      "note": "스태퍼드 택시 요금입니다(2026-10-19 기준). 기본 4파운드(375m 포함), km당 1.15파운드, 대기 시간당 18파운드입니다. 0~7시 기본 5.20파운드, km당 1.73파운드. 스태퍼드 의회가 정한 택시 최고 요금입니다(의회 사이트 2026년 10월 19일 갱신): 처음 410야드(약 375m)까지 4파운드, 그 뒤 190.2야드마다 0.20파운드(km당 약 1.15파운드), 대기 40초마다 0.20파운드. 자정~아침 7시와 공휴일에는 기본 5.20파운드, 190.2야드마다 0.30파운드입니다. 5명 이상 타면 기본 6파운드, 190.2야드마다 0.30파운드로 올라갑니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.staffordbc.gov.uk/node/519206",
+      "effective": "2026-10-19",
+      "verified": "2026-12-23",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Stafford"
+        ],
+        "exclude": [
+          "Ford"
+        ]
+      }
+    },
+    {
+      "id": "GB-THURROCK",
+      "country": "GB",
+      "region": "서록(그레이스·틸버리)",
+      "regionEn": "THURROCK  GRAYS",
+      "population": 176000,
+      "lat": 51.478,
+      "lng": 0.325,
+      "radiusKm": 8,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.2,
+      "baseDistanceM": 115,
+      "distanceTiers": [
+        {
+          "uptoM": 9650,
+          "unitM": 159.36,
+          "fare": 0.2
+        },
+        {
+          "uptoM": null,
+          "unitM": 119.19,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 48,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 11.95,
+      "surcharges": [
+        {
+          "name": "Rate 2 night 22-06",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 34.41,
+          "baseFare": 4.8
+        },
+        {
+          "name": "Rate 2 Sunday",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 34.41,
+          "baseFare": 4.8
+        }
+      ],
+      "note": "서록(그레이스·틸버리) 택시 요금입니다(2022-08-26 기준). 기본 3.20파운드(115m 포함), 9.65km까지 km당 1.26파운드, 그 뒤 km당 1.68파운드, 대기 시간당 15파운드입니다. 22~6시 기본 4.80파운드, 9.65km까지 km당 1.77파운드, 그 뒤 km당 2.15파운드 / 일요일 6~22시 기본 4.80파운드, 9.65km까지 km당 1.77파운드, 그 뒤 km당 2.15파운드. 서록 의회가 정한 택시 최고 요금입니다(2022년 8월 26일 시행, 의회 사이트에 현행으로 실려 있음): 처음 약 115m까지 3.20파운드, 그 뒤 159.3m마다 0.20파운드(km당 약 1.26파운드), 약 9.65km를 넘으면 178.75m마다 0.30파운드. 대기는 48초마다 0.20파운드입니다. 밤 22~6시와 일요일·공휴일에는 기본 4.80파운드, 170m마다 0.30파운드입니다. 5명 이상 타면 한 단계 높은 요금이 적용됩니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.thurrock.gov.uk/taxi-fares/hackney-carriage-fares",
+      "effective": "2022-08-26",
+      "verified": "2026-12-23",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Grays",
+          "Tilbury",
+          "South Ockendon",
+          "Stanford-le-Hope",
+          "Corringham",
+          "Purfleet",
+          "Purfleet-on-Thames",
+          "Chafford Hundred",
+          "West Thurrock",
+          "Aveley",
+          "Thurrock"
+        ],
+        "exclude": [
+          "Thame",
+          "Staveley",
+          "Hope",
+          "Ford",
+          "Fleet",
+          "Eton",
+          "Endon",
+          "Rock",
+          "Grayshott"
+        ]
+      }
+    },
+    {
+      "id": "GB-BRENTWOOD",
+      "country": "GB",
+      "region": "브렌트우드",
+      "regionEn": "BRENTWOOD",
+      "population": 77000,
+      "lat": 51.62,
+      "lng": 0.305,
+      "radiusKm": 6,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 5.3,
+      "baseDistanceM": 1207,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 172.02,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 38,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 16.3,
+      "surcharges": [
+        {
+          "name": "Tariff 3 night 23-06",
+          "startHour": 23,
+          "endHour": 6,
+          "percent": 24.66,
+          "baseFare": 6.6
+        },
+        {
+          "name": "Tariff 3 Sunday 18-23",
+          "startHour": 18,
+          "endHour": 23,
+          "days": [
+            0
+          ],
+          "percent": 24.66,
+          "baseFare": 6.6
+        },
+        {
+          "name": "Tariff 2 Mon-Fri 20-23",
+          "startHour": 20,
+          "endHour": 23,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "percent": 12.67,
+          "baseFare": 6
+        },
+        {
+          "name": "Tariff 2 Saturday 18-23",
+          "startHour": 18,
+          "endHour": 23,
+          "days": [
+            6
+          ],
+          "percent": 12.67,
+          "baseFare": 6
+        },
+        {
+          "name": "Tariff 2 Sunday 06-18",
+          "startHour": 6,
+          "endHour": 18,
+          "days": [
+            0
+          ],
+          "percent": 12.67,
+          "baseFare": 6
+        }
+      ],
+      "note": "브렌트우드 택시 요금입니다(2025-04-28 기준). 기본 5.30파운드(1207m 포함), km당 1.74파운드, 대기 시간당 28.42파운드입니다. 월·화·수·목·금요일 20~23시 기본 6파운드, km당 1.97파운드 / 토요일 18~23시 기본 6파운드, km당 1.97파운드 / 일요일 6~18시 기본 6파운드, km당 1.97파운드 / 23~6시 기본 6.60파운드, km당 2.17파운드 / 일요일 18~23시 기본 6.60파운드, km당 2.17파운드. 브렌트우드 의회가 정한 택시 최고 요금입니다(2025년 4월 28일 시행, 의회 사이트 확인): 평일 낮에는 처음 1,320야드(약 1.2km)까지 5.30파운드, 그 뒤 188야드마다 0.30파운드(km당 약 1.74파운드). 평일 저녁 8~11시·토요일 저녁·일요일 낮에는 기본 6파운드, 밤 11시~아침 6시·일요일 저녁·공휴일에는 기본 6.60파운드로 올라가고 거리 요금도 조금 비싸집니다. 두 번째 손님부터 한 사람에 0.40파운드, 5명 이상이면 50%가 더 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.brentwood.gov.uk/taxi-fares",
+      "effective": "2025-04-28",
+      "verified": "2026-12-23",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Brentwood",
+          "Shenfield",
+          "Ingatestone"
+        ],
+        "exclude": [
+          "Stone",
+          "Eston"
         ]
       }
     },
@@ -69042,7 +69386,8 @@
         "exclude": [
           "Wald",
           "Illingen",
-          "Berg"
+          "Berg",
+          "Schwenningen"
         ]
       }
     },
@@ -72141,6 +72486,9 @@
           "Ebikon",
           "Horw",
           "Littau"
+        ],
+        "exclude": [
+          "Nebikon"
         ]
       }
     },
@@ -72491,7 +72839,8 @@
           "Oberndorf bei Salzburg",
           "Bad Reichenhall",
           "Berchtesgaden",
-          "Straßwalchen"
+          "Straßwalchen",
+          "Berndorf bei Salzburg"
         ]
       }
     },
@@ -73338,7 +73687,8 @@
           "Laveno",
           "Ferrera di Varese",
           "Pozzolo",
-          "Asso"
+          "Asso",
+          "Ello"
         ]
       },
       "review": {
@@ -73617,7 +73967,8 @@
         "exclude": [
           "Imola",
           "Modena",
-          "Ferrara"
+          "Ferrara",
+          "Castel Guelfo di Bologna"
         ]
       },
       "lat": 44.4949,
@@ -75615,7 +75966,8 @@
           "Cividale del Friuli",
           "Codroipo",
           "Gorizia",
-          "Pordenone"
+          "Pordenone",
+          "Moggio Udinese"
         ]
       }
     },
@@ -75969,7 +76321,8 @@
           "Creazzo",
           "Torri di Quartesolo",
           "Padova",
-          "Verona"
+          "Verona",
+          "Lugo di Vicenza"
         ]
       }
     },
@@ -77112,7 +77465,8 @@
           "Senna Lodigiana",
           "Remedello di Sotto",
           "Remedello di Sopra",
-          "Borghetto Lodigiano"
+          "Borghetto Lodigiano",
+          "Turano Lodigiano"
         ]
       }
     },
@@ -80513,6 +80867,9 @@
         ],
         "cities": [
           "Cavallino-Treporti"
+        ],
+        "exclude": [
+          "Valli"
         ]
       }
     },
@@ -80938,6 +81295,9 @@
         ],
         "cities": [
           "Pesaro"
+        ],
+        "exclude": [
+          "Orciano di Pesaro"
         ]
       }
     },
@@ -82019,6 +82379,9 @@
         ],
         "cities": [
           "Grosseto"
+        ],
+        "exclude": [
+          "Marina di Grosseto"
         ]
       }
     },
@@ -89045,7 +89408,8 @@
           "Almendralejo",
           "Montijo",
           "Alange",
-          "Villagonzalo"
+          "Villagonzalo",
+          "Oliva de Mérida"
         ]
       }
     },
@@ -89749,7 +90113,8 @@
           "Dénia",
           "Denia",
           "Guardamar del Segura",
-          "Emperador"
+          "Emperador",
+          "Barxeta"
         ]
       }
     },
@@ -98974,6 +99339,9 @@
         "cities": [
           "Little Rock",
           "North Little Rock"
+        ],
+        "exclude": [
+          "Little Rock Air Force Base"
         ]
       }
     },
@@ -99845,7 +100213,8 @@
         "exclude": [
           "Valle",
           "Catalina",
-          "Corona de Tucson"
+          "Corona de Tucson",
+          "East Sahuarita"
         ]
       }
     },
@@ -116387,7 +116756,8 @@
           "Sibiu"
         ],
         "exclude": [
-          "Miercurea Sibiului"
+          "Miercurea Sibiului",
+          "Poiana Sibiului"
         ]
       }
     },
@@ -117965,6 +118335,9 @@
           "Parenzo",
           "Rovinj",
           "Rovigno"
+        ],
+        "exclude": [
+          "Rovinjsko Selo"
         ]
       }
     },
@@ -119555,6 +119928,9 @@
           "Caldas",
           "Girardota",
           "Barbosa"
+        ],
+        "exclude": [
+          "Montebello"
         ]
       }
     },
@@ -125775,7 +126151,8 @@
           "Novomykolayivka",
           "Mykolaivka",
           "Mykolayivka",
-          "Kashpero-Mykolayivka"
+          "Kashpero-Mykolayivka",
+          "Novomykolaivka"
         ]
       }
     },
