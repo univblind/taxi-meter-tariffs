@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 174,
+  "version": 175,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -50926,6 +50926,126 @@
         ],
         "exclude": [
           "Aston"
+        ]
+      }
+    },
+    {
+      "id": "GB-NELINCS",
+      "country": "GB",
+      "region": "노스이스트링컨셔(그림즈비·클리소프스)",
+      "regionEn": "NORTH EAST LINCOLNSHIRE  GRIMSBY  CLEETHORPES",
+      "population": 157000,
+      "lat": 53.565,
+      "lng": -0.08,
+      "radiusKm": 8,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 2.7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 1609,
+          "unitM": 67.07,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 76.63,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 24,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 10.06,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 22:30-06",
+          "startHour": 22.5,
+          "endHour": 6,
+          "percent": 27.39,
+          "baseFare": 3
+        }
+      ],
+      "note": "노스이스트링컨셔(그림즈비·클리소프스) 택시 요금입니다(2025-12-01 기준). 기본 2.70파운드, 1.609km까지 km당 1.49파운드, 그 뒤 km당 1.31파운드, 대기 시간당 15파운드입니다. 22.5~6시 기본 3파운드, 1.609km까지 km당 1.74파운드, 그 뒤 km당 1.80파운드. 노스이스트링컨셔 의회가 정한 택시 요금입니다(의회 사이트의 현행 요금, 2025년 11월 인상 승인): 낮(6시~22시 30분)에는 시작 2.70파운드, 첫 1마일까지 5.10파운드, 그 뒤 1마일마다 2.10파운드(km당 약 1.30파운드), 대기 시간당 15파운드. 밤 22시 30분~6시와 공휴일에는 시작 3파운드, 첫 1마일 5.80파운드, 그 뒤 1마일마다 2.90파운드. 승객 수나 차 크기에 따라 요금이 달라지지 않습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.nelincs.gov.uk/licencing/taxi-and-private-hire-vehicles",
+      "effective": "2025-12-01",
+      "verified": "2026-12-23",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Grimsby",
+          "Cleethorpes",
+          "Immingham",
+          "Waltham",
+          "Humberston"
+        ],
+        "exclude": [
+          "White Waltham",
+          "Waltham St Lawrence",
+          "Waltham on the Wolds",
+          "Waltham Cross",
+          "Waltham Abbey",
+          "Thorpe",
+          "North Waltham",
+          "Humberstone",
+          "Humber",
+          "Great Waltham",
+          "Coldwaltham",
+          "Bishops Waltham"
+        ]
+      }
+    },
+    {
+      "id": "GB-TAMWORTH",
+      "country": "GB",
+      "region": "탬워스",
+      "regionEn": "TAMWORTH",
+      "population": 79000,
+      "lat": 52.634,
+      "lng": -1.691,
+      "radiusKm": 4,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 339,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.95,
+          "fare": 0.23
+        }
+      ],
+      "timeUnitSec": 69,
+      "timeFare": 0.23,
+      "slowSpeedKmh": 8.4,
+      "surcharges": [
+        {
+          "name": "Rate 2 night 22:30-06",
+          "startHour": 22.5,
+          "endHour": 6,
+          "percent": 52.2,
+          "baseFare": 3.95
+        }
+      ],
+      "note": "탬워스 택시 요금입니다(2022-09-30 기준). 기본 3파운드(339m 포함), km당 1.43파운드, 대기 시간당 12파운드입니다. 22.5~6시 기본 3.95파운드, km당 2.18파운드. 탬워스 의회가 정한 택시 요금입니다(2022년 9월 30일 요금 카드, 의회 사이트 확인 — 그 뒤 인상 신청이 있었고 결과는 확인하지 못해 참고용): 낮(6시~22시 30분)에는 처음 약 339m까지 3파운드, 그 뒤 176야드마다 0.23파운드(km당 약 1.43파운드). 밤 22시 30분~6시와 공휴일에는 기본 3.95파운드, 176야드마다 0.35파운드. 대기 요금(1분마다 0.20파운드)은 승객 때문에 기다릴 때만 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.tamworth.gov.uk/sites/default/files/licensing_docs/tariff_card_2022.docx",
+      "effective": "2022-09-30",
+      "verified": "2026-12-23",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Tamworth"
+        ],
+        "exclude": [
+          "Worth"
         ]
       }
     },
