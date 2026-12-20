@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 299,
+  "version": 300,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -112693,6 +112693,57 @@
         ],
         "cities": [
           "Huntsville"
+        ]
+      }
+    },
+    {
+      "id": "US-WINSTONSALEM",
+      "country": "US",
+      "region": "윈스턴세일럼",
+      "regionEn": "WINSTON-SALEM",
+      "population": 241000,
+      "lat": 36.0999,
+      "lng": -80.2442,
+      "radiusKm": 13,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 229.89,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Night 00:00-06:00 surcharge",
+          "startHour": 0,
+          "endHour": 6,
+          "flat": 0.5
+        }
+      ],
+      "note": "윈스턴세일럼 택시 요금입니다(2012-03-26 기준). 기본 3.60달러, km당 1.31달러, 대기 시간당 18달러입니다. 0~6시 0.50달러 추가. 윈스턴세일럼(노스캐롤라이나) 시 조례(78-233조)가 정한 택시 최고 요금입니다(2012년 3월 26일 개정된 현행 조문, 시 조례 원문 확인). 탈 때 3.60달러, 7분의 1마일(약 230m)마다 0.30달러(마일당 2.10달러), 대기 시간당 18달러(손님이 동의할 때만). 자정~6시에는 한 번에 0.50달러까지 더 붙습니다. 1~5명이 같은 요금이고, 시 경계 밖으로 나가면 반 마일마다 0.10달러가 붙습니다(반영하지 않음). 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://library.municode.com/nc/winston-salem/codes/code_of_ordinances?nodeId=PTIIICOOR_CH78VEHI_ARTVIIITARA_S78-233TARA",
+      "effective": "2012-03-26",
+      "verified": "2026-12-27",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "North Carolina",
+          "NC"
+        ],
+        "cities": [
+          "Winston-Salem",
+          "Winston Salem"
+        ],
+        "exclude": [
+          "Salem"
         ]
       }
     },
