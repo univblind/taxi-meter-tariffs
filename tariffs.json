@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 293,
+  "version": 294,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -112402,6 +112402,86 @@
           "Hampton",
           "Newport News",
           "Suffolk"
+        ]
+      }
+    },
+    {
+      "id": "US-CHESAPEAKE",
+      "country": "US",
+      "region": "체서피크",
+      "regionEn": "CHESAPEAKE",
+      "population": 235000,
+      "lat": 36.7682,
+      "lng": -76.2875,
+      "radiusKm": 14,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 6,
+      "baseDistanceM": 201,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 201.21,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 12.07,
+      "surcharges": [],
+      "note": "체서피크 택시 요금입니다(2023-04-11 기준). 기본 6달러(201m 포함), km당 1.49달러, 대기 시간당 18달러입니다. 체서피크(버지니아) 시 조례(82-102조)가 정한 택시 최고 요금입니다(2023년 4월 11일 개정, 시 조례 원문 확인). 처음 8분의 1마일(약 201m)까지 6달러, 그 뒤 8분의 1마일마다 0.30달러(첫 1마일 8.10달러, 그 뒤 마일당 2.40달러), 서 있는 동안 1분마다 0.30달러. 승객 수와 상관없이 같은 요금이고, 트렁크 짐은 0.50달러가 붙을 수 있습니다(반영하지 않음). 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://library.municode.com/va/chesapeake/codes/code_of_ordinances?nodeId=PTIICOOR_CH82VEHI_ARTIITAFREAUPUVE_DIV4RA_S82-102TARA",
+      "effective": "2023-04-11",
+      "verified": "2026-12-27",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Virginia",
+          "VA"
+        ],
+        "cities": [
+          "Chesapeake"
+        ]
+      }
+    },
+    {
+      "id": "US-PORTSMOUTH-VA",
+      "country": "US",
+      "region": "포츠머스(버지니아)",
+      "regionEn": "PORTSMOUTH",
+      "population": 97000,
+      "lat": 36.8354,
+      "lng": -76.2983,
+      "radiusKm": 6,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 2.15,
+      "baseDistanceM": 268,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 268.28,
+          "fare": 0.4
+        }
+      ],
+      "timeUnitSec": 80,
+      "timeFare": 0.4,
+      "slowSpeedKmh": 19,
+      "surcharges": [],
+      "note": "포츠머스(버지니아) 택시 요금입니다(2014-02-11 기준). 기본 2.15달러(268m 포함), km당 1.49달러, 대기 시간당 18달러입니다. 포츠머스(버지니아) 시 조례(37-132조)가 정한 택시 최고 요금입니다(2014년 2월 11일 개정된 현행 조문, 시 조례 원문 확인). 처음 6분의 1마일(약 268m)까지 2.15달러, 그 뒤 6분의 1마일마다 0.40달러(마일당 2.40달러), 대기 1분마다 0.30달러. 손가방 말고 짐 1개에 0.25달러, 트렁크 0.50달러, 유료 터널·다리는 통행료의 2배가 붙습니다(반영하지 않음). 요금은 차 한 대 기준입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://library.municode.com/va/portsmouth/codes/code_of_ordinances?nodeId=PTIICO_CH37VEHI_ARTIITAOTPUVE_DIV4FA_S37-132RAES",
+      "effective": "2014-02-11",
+      "verified": "2026-12-27",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Virginia",
+          "VA"
+        ],
+        "cities": [
+          "Portsmouth"
         ]
       }
     },
