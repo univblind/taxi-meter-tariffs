@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 287,
+  "version": 288,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -58527,6 +58527,69 @@
         "exclude": [
           "Boston Spa",
           "Toft"
+        ]
+      }
+    },
+    {
+      "id": "GB-NEWCASTLEUNDERLYME",
+      "country": "GB",
+      "region": "뉴캐슬언더라임",
+      "regionEn": "NEWCASTLE-UNDER-LYME",
+      "population": 128000,
+      "lat": 53.011,
+      "lng": -2.228,
+      "radiusKm": 6,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 732,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 146.31,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 40,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 13.17,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 00:00-06:00",
+          "startHour": 0,
+          "endHour": 6,
+          "percent": 50.04,
+          "baseFare": 4.8
+        },
+        {
+          "name": "Tariff 2 Sunday",
+          "startHour": 6,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 50.04,
+          "baseFare": 4.8
+        }
+      ],
+      "note": "뉴캐슬언더라임 택시 요금입니다(2024-01-01 기준). 기본 3.50파운드(732m 포함), km당 1.37파운드, 대기 시간당 18파운드입니다. 0~6시 기본 4.80파운드, km당 2.05파운드 / 일요일 6~24시 기본 4.80파운드, km당 2.05파운드. 뉴캐슬언더라임(스태퍼드셔) 의회의 택시 요금표입니다(의회가 기사 시험용으로 게시한 현행 표, 2024년 문서 — 2026-12-21 확인). 월~토 06~24시: 처음 800야드(약 732m)까지 3.50파운드, 그 뒤 160야드(약 146m)마다 0.20파운드(마일당 2.20파운드), 대기 1분마다 0.30파운드. 월~토 자정~6시와 일요일·공휴일은 처음 4.80파운드에 160야드마다 0.30파운드, 대기 1분마다 0.60파운드입니다(공휴일은 반영하지 않음). 5명 이상이 타면 한 단계 높은 요금입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.newcastle-staffs.gov.uk/downloads/file/872/knowledge-test-fare-and-fees",
+      "effective": "2024-01-01",
+      "verified": "2026-12-26",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Newcastle-under-Lyme",
+          "Newcastle under Lyme",
+          "Kidsgrove",
+          "Wolstanton"
+        ],
+        "exclude": [
+          "Grove"
         ]
       }
     },
