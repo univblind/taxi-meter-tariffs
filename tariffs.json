@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 184,
+  "version": 185,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -20639,6 +20639,87 @@
         "unit": "city"
       },
       "population": 1520000
+    },
+    {
+      "id": "KR-GW-COUNTIES",
+      "country": "KR",
+      "region": "강원 홍천·횡성 외 6곳",
+      "regionEn": "GANGWON COUNTIES",
+      "population": 330000,
+      "lat": 37.697,
+      "lng": 127.888,
+      "radiusKm": 8,
+      "currency": "KRW",
+      "symbol": "₩",
+      "decimals": 0,
+      "baseFare": 4600,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 131,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 31,
+      "timeFare": 100,
+      "slowSpeedKmh": 15,
+      "surcharges": [
+        {
+          "name": "심야",
+          "startHour": 23,
+          "endHour": 24,
+          "percent": 20
+        },
+        {
+          "name": "심야",
+          "startHour": 0,
+          "endHour": 2,
+          "percent": 30
+        },
+        {
+          "name": "심야",
+          "startHour": 2,
+          "endHour": 4,
+          "percent": 20
+        }
+      ],
+      "outOfArea": {
+        "percent": 20,
+        "unit": "city"
+      },
+      "note": "강원특별자치도 군 지역(홍천·횡성·영월·정선·철원·화천·인제·고성) 중형택시 요금(참고용). 강원특별자치도가 2024-07-16 확정한 도 기준 요금입니다: 2km까지 4,600원, 그 뒤 131m당 100원, 시속 15km 이하에서 31초당 100원, 심야 23~24시 20%·0~2시 30%·2~4시 20%, 사업구역 밖 20%. 각 군의 시행 고시와 복합할증률은 확인하지 못했습니다. 군 지역은 읍·면 구간에 복합할증이 붙는 곳이 많아(양구 100%, 평창·양양은 131m당 200원) 실제 요금이 이보다 더 나올 수 있습니다.",
+      "source": "https://kwnews.co.kr/article/202407160123971",
+      "effective": "2024-08",
+      "verified": "2026-12-20",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "강원특별자치도",
+          "강원도",
+          "Gangwon-do",
+          "Gangwon State",
+          "Gangwon"
+        ],
+        "cities": [
+          "홍천군",
+          "Hongcheon",
+          "횡성군",
+          "Hoengseong",
+          "영월군",
+          "Yeongwol",
+          "정선군",
+          "Jeongseon",
+          "철원군",
+          "Cheorwon",
+          "화천군",
+          "Hwacheon",
+          "인제군",
+          "Inje",
+          "고성군",
+          "Goseong"
+        ]
+      }
     },
     {
       "id": "KR-CB-CHEONGJU",
