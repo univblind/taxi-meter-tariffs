@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 206,
+  "version": 207,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -54910,6 +54910,61 @@
           "Merthyr Tudful",
           "Treharris",
           "Aberfan"
+        ]
+      }
+    },
+    {
+      "id": "GB-WESTLINDSEY",
+      "country": "GB",
+      "region": "웨스트린지(게인즈버러·마켓레이즌)",
+      "regionEn": "WEST LINDSEY  GAINSBOROUGH  MARKET RASEN",
+      "population": 97000,
+      "lat": 53.4,
+      "lng": -0.774,
+      "radiusKm": 4,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.2,
+      "baseDistanceM": 644,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 321.8,
+          "fare": 0.4
+        }
+      ],
+      "timeUnitSec": 80,
+      "timeFare": 0.4,
+      "slowSpeedKmh": 14.48,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 23-07",
+          "startHour": 23,
+          "endHour": 7,
+          "percent": 49.96,
+          "baseFare": 4.36
+        }
+      ],
+      "note": "웨스트린지(게인즈버러·마켓레이즌) 택시 요금입니다(2022-05 기준). 기본 3.20파운드(644m 포함), km당 1.24파운드, 대기 시간당 18파운드입니다. 23~7시 기본 4.36파운드, km당 1.86파운드. 웨스트린지 의회가 정한 택시 최고 요금입니다(2022년 5월 시행, 의회 사이트의 현행 요금표 확인): 처음 704야드(약 644m)까지 3.20파운드, 그 뒤 352야드(약 322m)마다 0.40파운드(km당 약 1.24파운드), 대기 1분에 0.30파운드. 밤 23~7시와 공휴일에는 기본 4.36파운드, 352야드마다 0.60파운드, 대기 1분에 0.40파운드. 성탄절·새해에는 기본 6.40파운드이고, 반려동물 한 마리에 1.50파운드가 붙을 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.west-lindsey.gov.uk/sites/default/files/2022-05/Customer%20Fare%20Rates%20%28effective%20May%202022%29.pdf",
+      "effective": "2022-05",
+      "verified": "2026-12-25",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Gainsborough",
+          "Market Rasen",
+          "Caistor",
+          "Saxilby",
+          "Nettleham",
+          "West Lindsey"
+        ],
+        "exclude": [
+          "Mark"
         ]
       }
     },
