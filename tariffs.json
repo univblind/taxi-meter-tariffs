@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 150,
+  "version": 151,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -23453,7 +23453,8 @@
           "Itabashi",
           "Nerima",
           "Adachi",
-          "Kiyose"
+          "Kiyose",
+          "Ogawamachi"
         ]
       }
     },
@@ -41927,7 +41928,9 @@
           "East Brent",
           "Bishop Sutton",
           "Sutton Veny",
-          "Guilden Sutton"
+          "Guilden Sutton",
+          "Thame",
+          "Long Sutton"
         ]
       },
       "beyond": [
@@ -41992,7 +41995,10 @@
           "Oldham",
           "Bury",
           "Bolton",
-          "Godmanchester"
+          "Godmanchester",
+          "Chester",
+          "Chester-le-Street",
+          "Manchester-by-the-Sea"
         ]
       },
       "beyond": [
@@ -42237,7 +42243,8 @@
           "Rutherglen",
           "Bearsden",
           "Milngavie",
-          "East Kilbride"
+          "East Kilbride",
+          "Port Glasgow"
         ]
       }
     },
@@ -42656,7 +42663,8 @@
           "Penicuik",
           "Livingston",
           "Broxburn",
-          "Dunfermline"
+          "Dunfermline",
+          "Innerleithen"
         ]
       }
     },
@@ -46415,7 +46423,12 @@
           "Little Hallingbury",
           "Woodbury",
           "Tidbury Green",
-          "Newbury Park"
+          "Newbury Park",
+          "Queensbury",
+          "Prestbury",
+          "Daresbury",
+          "Bredbury",
+          "Didsbury"
         ]
       }
     },
@@ -47099,7 +47112,8 @@
           "Bourne",
           "Bourn",
           "Beaminster",
-          "Axminster"
+          "Axminster",
+          "Southminster"
         ]
       }
     },
@@ -48249,6 +48263,9 @@
           "Locks Heath",
           "Titchfield",
           "Warsash"
+        ],
+        "exclude": [
+          "Chester"
         ]
       }
     },
@@ -48313,7 +48330,8 @@
           "Sherborne St John",
           "Mere",
           "Ford",
-          "Dorchester on Thames"
+          "Dorchester on Thames",
+          "Chester"
         ]
       }
     },
@@ -48441,6 +48459,59 @@
         ],
         "exclude": [
           "Bridge"
+        ]
+      }
+    },
+    {
+      "id": "GB-HALTON",
+      "country": "GB",
+      "region": "홀턴(위드너스·런콘)",
+      "regionEn": "HALTON  WIDNES AND RUNCORN",
+      "population": 128000,
+      "lat": 53.352,
+      "lng": -2.731,
+      "radiusKm": 7,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 402,
+      "distanceTiers": [
+        {
+          "uptoM": 9656,
+          "unitM": 201.21,
+          "fare": 0.2
+        },
+        {
+          "uptoM": null,
+          "unitM": 150.83,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 12.07,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 23-06",
+          "startHour": 23,
+          "endHour": 6,
+          "percent": 33.3,
+          "baseFare": 3.8
+        }
+      ],
+      "note": "홀턴(위드너스·런콘) 택시 요금입니다(2021-11-02 기준). 기본 3파운드(402m 포함), 9.656km까지 km당 0.99파운드, 그 뒤 km당 1.33파운드, 대기 시간당 12파운드입니다. 23~6시 기본 3.80파운드, km당 1.33파운드. 홀턴 의회가 정한 택시 최고 요금입니다(2021년 11월 2일 요금표, 의회 사이트에 지금도 현행으로 실려 있음): 처음 440야드(약 402m)까지 3파운드, 그 뒤 220야드마다 0.20파운드(km당 약 0.99파운드). 6마일을 넘으면 165야드마다 0.20파운드로 올라갑니다. 밤 23~6시와 공휴일에는 기본 3.80파운드, 165야드마다 0.20파운드입니다. 5명 이상 타면 50%가 더 붙고, 트렁크 짐은 1개에 0.20파운드, 머지강 다리 통행료는 따로 받을 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.halton.gov.uk/sites/default/files/2026-07/HackneyTariff.pdf",
+      "effective": "2021-11-02",
+      "verified": "2026-12-23",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Widnes",
+          "Runcorn"
         ]
       }
     },
@@ -63159,7 +63230,9 @@
           "Spatzenhausen",
           "Seehausen am Staffelsee",
           "Dingolshausen",
-          "Dickenreishausen"
+          "Dickenreishausen",
+          "Üchtelhausen",
+          "Poppenhausen"
         ]
       }
     },
@@ -63755,7 +63828,9 @@
           "Dingolshausen",
           "Dickenreishausen",
           "Beratzhausen",
-          "Aufhausen"
+          "Aufhausen",
+          "Üchtelhausen",
+          "Poppenhausen"
         ]
       }
     },
@@ -64475,7 +64550,9 @@
           "Spatzenhausen",
           "Seehausen am Staffelsee",
           "Dingolshausen",
-          "Dickenreishausen"
+          "Dickenreishausen",
+          "Poppenhausen",
+          "Üchtelhausen"
         ]
       }
     },
@@ -65444,7 +65521,9 @@
           "Spatzenhausen",
           "Seehausen am Staffelsee",
           "Dingolshausen",
-          "Dickenreishausen"
+          "Dickenreishausen",
+          "Üchtelhausen",
+          "Poppenhausen"
         ]
       }
     },
@@ -68519,6 +68598,9 @@
           "Großkrotzenburg",
           "Neuberg",
           "Rodenbach"
+        ],
+        "exclude": [
+          "Langen"
         ]
       },
       "verified": "2026-12-20"
@@ -69166,7 +69248,8 @@
           "Cappel",
           "Bergen",
           "Appel",
-          "Burg"
+          "Burg",
+          "Berge"
         ]
       }
     },
@@ -69247,6 +69330,9 @@
           "Altentreptow",
           "Stavenhagen",
           "Teterow"
+        ],
+        "exclude": [
+          "Röbel"
         ]
       }
     },
@@ -70029,7 +70115,8 @@
           "Hambergen"
         ],
         "exclude": [
-          "Bergen"
+          "Bergen",
+          "Berge"
         ]
       }
     },
@@ -70151,7 +70238,8 @@
           "Speyer"
         ],
         "exclude": [
-          "Hochspeyer"
+          "Hochspeyer",
+          "Lachen-Speyerdorf"
         ]
       }
     },
@@ -70491,7 +70579,8 @@
           "Rheinzabern",
           "Hördt",
           "Lustadt",
-          "Schwegenheim"
+          "Schwegenheim",
+          "Hagenbach"
         ],
         "exclude": [
           "Worth",
@@ -70949,7 +71038,8 @@
           "Nitz",
           "Nauendorf",
           "Auen",
-          "Alken"
+          "Alken",
+          "Nauener Vorstadt"
         ]
       }
     },
@@ -71393,7 +71483,10 @@
           "Sint-Martens-Latem",
           "Aalter",
           "Sint-Denijs",
-          "Berg"
+          "Berg",
+          "Sint-Amands",
+          "Lede",
+          "Brugge"
         ]
       }
     },
@@ -73244,7 +73337,8 @@
           "Isola Dovarese",
           "Laveno",
           "Ferrera di Varese",
-          "Pozzolo"
+          "Pozzolo",
+          "Asso"
         ]
       },
       "review": {
@@ -73397,7 +73491,8 @@
           "Chivasso",
           "Carmagnola",
           "Asti",
-          "San Maurizio"
+          "San Maurizio",
+          "Sant'Ambrogio di Torino"
         ]
       }
     },
@@ -73464,7 +73559,8 @@
           "Gravina di Catania",
           "San Giovanni la Punta",
           "Paternò",
-          "Siracusa"
+          "Siracusa",
+          "Militello in Val di Catania"
         ]
       }
     },
@@ -74359,7 +74455,9 @@
           "Castelfranco Emilia",
           "Fiorano Modenese",
           "Reggio Emilia",
-          "Bologna"
+          "Bologna",
+          "Novi di Modena",
+          "Castelvetro di Modena"
         ]
       }
     },
@@ -75282,7 +75380,8 @@
           "Montebelluna",
           "Preganziol",
           "Villorba",
-          "Venezia"
+          "Venezia",
+          "Monastier di Treviso"
         ]
       }
     },
@@ -77012,7 +77111,8 @@
           "Santo Stefano Lodigiano",
           "Senna Lodigiana",
           "Remedello di Sotto",
-          "Remedello di Sopra"
+          "Remedello di Sopra",
+          "Borghetto Lodigiano"
         ]
       }
     },
@@ -77837,7 +77937,8 @@
           "Giovinazzo",
           "Molfetta",
           "Mola di Bari",
-          "Noicattaro"
+          "Noicattaro",
+          "Sammichele di Bari"
         ]
       }
     },
@@ -79026,7 +79127,8 @@
           "Camaiore",
           "Viareggio",
           "Borgo a Mozzano",
-          "Pisa"
+          "Pisa",
+          "Bagni di Lucca"
         ]
       }
     },
@@ -79182,7 +79284,8 @@
           "Livorno",
           "Lucca",
           "Viareggio",
-          "Orciano Pisano"
+          "Orciano Pisano",
+          "Vicopisano"
         ]
       }
     },
@@ -85677,7 +85780,8 @@
           "Villajoyosa",
           "La Vila Joiosa",
           "Benidorm",
-          "Busot"
+          "Busot",
+          "Aspe"
         ]
       }
     },
@@ -85748,7 +85852,9 @@
           "Santomera",
           "Beniel",
           "Orihuela",
-          "Cartagena"
+          "Cartagena",
+          "Fuente-Álamo de Murcia",
+          "Alhama de Murcia"
         ]
       }
     },
@@ -87786,7 +87892,9 @@
           "Almodóvar del Río",
           "Villafranca de Córdoba",
           "Fernán-Núñez",
-          "Villanueva de Córdoba"
+          "Villanueva de Córdoba",
+          "Villaviciosa de Córdoba",
+          "Montalbán de Córdoba"
         ]
       }
     },
@@ -87894,7 +88002,8 @@
           "Loja",
           "Guadix",
           "Baza",
-          "Aracena"
+          "Aracena",
+          "Alhama de Granada"
         ]
       }
     },
@@ -88055,7 +88164,8 @@
           "Benahadux",
           "Pechina",
           "Gádor",
-          "Adra"
+          "Adra",
+          "Alhama de Almería"
         ]
       }
     },
@@ -88568,7 +88678,8 @@
           "Andújar",
           "Alcalá la Real",
           "Baeza",
-          "Bailén"
+          "Bailén",
+          "Valdepeñas de Jaén"
         ]
       }
     },
@@ -96691,7 +96802,8 @@
           "Long Beach",
           "Del Rey",
           "Nice",
-          "Woodland"
+          "Woodland",
+          "Lake Los Angeles"
         ]
       },
       "population": 12800000
@@ -96753,7 +96865,8 @@
           "Rosemont",
           "Schaumburg",
           "Naperville",
-          "Gary (Indiana)"
+          "Gary (Indiana)",
+          "North Chicago"
         ]
       },
       "beyond": [
@@ -96971,7 +97084,8 @@
           "Garland",
           "Richardson",
           "Mesquite",
-          "Grand Prairie"
+          "Grand Prairie",
+          "Lake Dallas"
         ]
       }
     },
@@ -97310,7 +97424,8 @@
           "Chelsea",
           "Revere",
           "Everett",
-          "Chester"
+          "Chester",
+          "Stow"
         ]
       }
     },
@@ -97428,7 +97543,8 @@
           "Vista",
           "San Marcos",
           "Tijuana",
-          "Imperial"
+          "Imperial",
+          "San Diego Country Estates"
         ]
       }
     },
@@ -99727,7 +99843,9 @@
           "Flowing Wells"
         ],
         "exclude": [
-          "Valle"
+          "Valle",
+          "Catalina",
+          "Corona de Tucson"
         ]
       }
     },
@@ -100371,7 +100489,8 @@
           "Burlington",
           "Grimsby",
           "Brantford",
-          "Caledonia"
+          "Caledonia",
+          "Milton"
         ]
       }
     },
@@ -102108,7 +102227,8 @@
         ],
         "exclude": [
           "Saltillo",
-          "Ramos Arizpe"
+          "Ramos Arizpe",
+          "Cadereyta"
         ]
       },
       "lat": 25.6866,
@@ -103797,7 +103917,8 @@
           "Senador Canedo",
           "Trindade",
           "Goianira",
-          "Anápolis"
+          "Anápolis",
+          "Aragoiânia"
         ]
       },
       "lat": -16.6869,
@@ -107171,6 +107292,9 @@
         ],
         "cities": [
           "Chapecó"
+        ],
+        "exclude": [
+          "Águas de Chapecó"
         ]
       }
     },
@@ -116261,6 +116385,9 @@
         ],
         "cities": [
           "Sibiu"
+        ],
+        "exclude": [
+          "Miercurea Sibiului"
         ]
       }
     },
@@ -116413,6 +116540,9 @@
         ],
         "cities": [
           "Satu Mare"
+        ],
+        "exclude": [
+          "Viile Satu Mare"
         ]
       }
     },
@@ -120367,6 +120497,9 @@
         "cities": [
           "Guadalajara de Buga",
           "Buga"
+        ],
+        "exclude": [
+          "Bugalagrande"
         ]
       }
     },
