@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 222,
+  "version": 223,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -63129,9 +63129,9 @@
         }
       ],
       "note": "본 택시 요금입니다(2026-09-01 기준). 기본 4.90유로, km당 2.50유로, 대기 시간당 33유로입니다. 22~6시 km당 2.65유로 / 일요일 하루 종일 km당 2.65유로. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.taxirechner.de/ort/bonn-53111.html",
+      "source": "https://www.bonn.de/pressemitteilungen/juni-2026/bonner-rat-beschliesst-neuen-taxitarif.php",
       "effective": "2026-09-01",
-      "verified": "2026-12-16",
+      "verified": "2026-12-20",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -63144,7 +63144,8 @@
         "exclude": [
           "bonn-niederholtdorf"
         ]
-      }
+      },
+      "source2": "https://www.taxirechner.de/ort/bonn-53111.html"
     },
     {
       "id": "DE-MUENSTER",
@@ -66705,33 +66706,25 @@
           "name": "Nacht 22-6",
           "startHour": 22,
           "endHour": 6,
-          "days": [
-            1,
-            2,
-            3,
-            4,
-            5
-          ],
           "percent": 2.94,
           "baseFare": 5.2
         },
         {
-          "name": "Wochenende/Feiertage (holidays) ganztägig",
+          "name": "Sonn- und Feiertage (holidays) ganztägig",
           "startHour": 0,
           "endHour": 24,
           "days": [
-            0,
-            6
+            0
           ],
           "percent": 2.94,
           "baseFare": 5.2
         }
       ],
-      "note": "브라운슈바이크 택시 요금입니다(2024-11-01 기준). 기본 5유로, 3km까지 km당 3.40유로, 그 뒤 km당 2.80유로, 대기 시간당 35유로입니다. 월·화·수·목·금요일 22~6시 기본 5.20유로, 3km까지 km당 3.60유로, 그 뒤 km당 2.80유로 / 일·토요일 하루 종일 기본 5.20유로, 3km까지 km당 3.60유로, 그 뒤 km당 2.80유로. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.taxirechner.de/ort/braunschweig-38100.html",
+      "note": "브라운슈바이크 택시 요금입니다(2024-11-01 기준). 기본 5유로, 3km까지 km당 3.40유로, 그 뒤 km당 2.80유로, 대기 시간당 35유로입니다. 22~6시 기본 5.20유로, 3km까지 km당 3.60유로, 그 뒤 km당 2.80유로 / 일요일·공휴일 하루 종일 기본 5.20유로, 3km까지 km당 3.60유로, 그 뒤 km당 2.80유로. 짐·호출·공항 같은 추가금은 반영하지 않았습니다. 시 조례(2024년 9월 17일 개정본) 원문의 값입니다. 밤 요금(기본 5.20유로, 3km까지 km당 3.60유로)은 매일 22~6시와 일요일·공휴일에 적용되며 토요일 낮은 평일 낮 요금입니다. 5명 이상이 타면 8유로가 붙습니다(반영하지 않음).",
+      "source": "https://www.braunschweig.de/politik_verwaltung/politik/stadtrecht/3_13_Taxentarifordnung_8_17.09.2024.pdf",
       "effective": "2024-11-01",
-      "verified": "2026-12-16",
-      "confidence": "medium",
+      "verified": "2026-12-20",
+      "confidence": "high",
       "match": {
         "regions": [
           "Lower Saxony",
@@ -66740,7 +66733,8 @@
         "cities": [
           "Braunschweig"
         ]
-      }
+      },
+      "source2": "https://www.taxirechner.de/ort/braunschweig-38100.html"
     },
     {
       "id": "DE-MAGDEBURG",
@@ -67251,31 +67245,23 @@
           "name": "Nacht 22-6",
           "startHour": 22,
           "endHour": 6,
-          "days": [
-            1,
-            2,
-            3,
-            4,
-            5
-          ],
           "percent": 12.76
         },
         {
-          "name": "Wochenende/Feiertage (holidays) ganztägig",
+          "name": "Sonn- und Feiertage (holidays) ganztägig",
           "startHour": 0,
           "endHour": 24,
           "days": [
-            0,
-            6
+            0
           ],
           "percent": 12.76
         }
       ],
-      "note": "포츠담 택시 요금입니다(2023-02-01 기준). 기본 4.40유로, 4km까지 km당 2.50유로, 그 뒤 km당 2.10유로, 대기 시간당 36유로입니다. 월·화·수·목·금요일 22~6시 4km까지 km당 2.90유로, 그 뒤 km당 2.30유로 / 일·토요일 하루 종일 4km까지 km당 2.90유로, 그 뒤 km당 2.30유로. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.taxirechner.de/ort/potsdam-14467.html",
+      "note": "포츠담 택시 요금입니다(2023-02-01 기준). 기본 4.40유로, 4km까지 km당 2.50유로, 그 뒤 km당 2.10유로, 대기 시간당 36유로입니다. 22~6시 4km까지 km당 2.90유로, 그 뒤 km당 2.30유로 / 일요일·공휴일 하루 종일 4km까지 km당 2.90유로, 그 뒤 km당 2.30유로. 짐·호출·공항 같은 추가금은 반영하지 않았습니다. 시 조례(2023년 2월 1일 시행) 원문의 값입니다. 밤 요금은 매일 22~6시와 일요일·공휴일에 적용되며 토요일 낮은 평일 낮 요금입니다. 5명 이상이 타는 택시는 기본 9.50유로이고, 호출 수수료 1.10유로와 큰 짐 3유로가 붙을 수 있습니다(반영하지 않음).",
+      "source": "https://www.potsdam.de/system/files/documents/taxitarifverordnung_02_2023.pdf",
       "effective": "2023-02-01",
-      "verified": "2026-12-16",
-      "confidence": "medium",
+      "verified": "2026-12-20",
+      "confidence": "high",
       "match": {
         "regions": [
           "Brandenburg"
@@ -67286,7 +67272,8 @@
         "exclude": [
           "Potsdam West"
         ]
-      }
+      },
+      "source2": "https://www.taxirechner.de/ort/potsdam-14467.html"
     },
     {
       "id": "DE-SAARBRUECKEN",
