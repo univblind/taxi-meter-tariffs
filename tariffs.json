@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 218,
+  "version": 219,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -75720,10 +75720,10 @@
       "timeFare": 0.1,
       "slowSpeedKmh": 12.67,
       "surcharges": [],
-      "note": "에슬링겐 택시 요금(참고용)입니다(2022-10-01 기준). 기본 4.20유로, 4km까지 km당 3유로, 그 뒤 km당 2.50유로, 대기 시간당 38유로입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 에슬링겐 택시 요금의 참고용 값입니다. 요금 안내 사이트 두 곳이 같은 낮 요금을 싣고 있습니다(2022년 10월부터): 기본 4.20유로, 4km까지 km당 3유로, 그 뒤 2.50유로, 대기 시간당 38유로. 2022년 요금이라 그사이 바뀌었을 수 있습니다. 조례 원문은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.taxi-rechner.de/taxitarif-esslingen/120",
+      "note": "에슬링겐 택시 요금입니다(2022-10-01 기준). 기본 4.20유로, 4km까지 km당 3유로, 그 뒤 km당 2.50유로, 대기 시간당 38유로입니다. 에슬링겐군 조례(2022년 10월 1일 시행) 원문의 값입니다. 낮과 밤 요금이 같고 최저 요금은 4.30유로입니다. 5명 이상이 함께 타면 7유로가 붙습니다(반영하지 않음).",
+      "source": "https://www.landkreis-esslingen.de/site/LRA-ES-Internet-2019/get/params_E1120442570/20042265/TTO_Esslingen_ab_01.10.2022_sig.pdf",
       "effective": "2022-10-01",
-      "confidence": "low",
+      "confidence": "high",
       "match": {
         "regions": [
           "Baden-Württemberg"
@@ -75737,7 +75737,10 @@
           "Filderstadt",
           "Leinfelden-Echterdingen"
         ]
-      }
+      },
+      "source2": "https://www.taxi-rechner.de/taxitarif-esslingen/120",
+      "verified": "2026-12-20",
+      "minFare": 4.3
     },
     {
       "id": "DE-WILHELMSHAVEN",
@@ -75866,10 +75869,10 @@
       "timeFare": 0.1,
       "slowSpeedKmh": 12,
       "surcharges": [],
-      "note": "마르부르크 택시 요금(참고용)입니다(2025-02-01 기준). 기본 3.70유로, 1km까지 km당 3유로, 그 뒤 km당 2.50유로, 대기 시간당 36유로입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 마르부르크 택시 요금의 참고용 값입니다. 요금 안내 사이트 두 곳이 같은 낮 요금을 싣고 있습니다(2025년 2월부터): 기본 3.70유로, 첫 1km 3유로, 그 뒤 km당 2.50유로(밤낮 같음), 대기 시간당 36유로. 대형 택시는 7유로가 더 붙습니다. 조례 원문은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.taxi-rechner.de/taxitarif-marburg/93",
+      "note": "마르부르크 택시 요금입니다(2025-02-01 기준). 기본 3.70유로, 1km까지 km당 3유로, 그 뒤 km당 2.50유로, 대기 시간당 36유로입니다. 시 조례(7차 개정, 2025년 2월 1일 시행) 원문의 값입니다. 낮과 밤 요금이 같고, 대형 택시는 7유로가 붙습니다(반영하지 않음).",
+      "source": "https://www.marburg.de/medien/satzungen/900000419_lesefassung_taxentarifverordnung_i._d._f._d._vii._nachtrags.pdf",
       "effective": "2025-02-01",
-      "confidence": "low",
+      "confidence": "high",
       "match": {
         "regions": [
           "Hessen",
@@ -75879,7 +75882,9 @@
           "Marburg",
           "Marburg an der Lahn"
         ]
-      }
+      },
+      "source2": "https://www.taxi-rechner.de/taxitarif-marburg/93",
+      "verified": "2026-12-20"
     },
     {
       "id": "DE-LUENEBURG",
@@ -76178,10 +76183,10 @@
           "baseFare": 5.6
         }
       ],
-      "note": "노이뮌스터 택시 요금(참고용)입니다(2025-05-01 기준). 기본 4.60유로, 6km까지 km당 2.30유로, 그 뒤 km당 1.90유로, 대기 시간당 36유로입니다. 22~6시 기본 5.60유로 / 일요일 6~22시 기본 5.60유로. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 노이뮌스터 택시 요금의 참고용 값입니다. 요금 안내 사이트 두 곳이 같은 낮 요금을 싣고 있습니다(2025년 5월부터): 기본 4.60유로(밤 22~6시와 일요일은 5.60유로), 6km까지 km당 2.30유로, 그 뒤 1.90유로, 대기 시간당 36유로. 조례 원문은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.taxi-rechner.de/taxitarif-neumunster/21",
+      "note": "노이뮌스터 택시 요금입니다(2025-05-01 기준). 기본 4.60유로, 6km까지 km당 2.30유로, 그 뒤 km당 1.90유로, 대기 시간당 36유로입니다. 22~6시 기본 5.60유로 / 일요일 6~22시 기본 5.60유로. 시 조례(2025년 5월 1일 시행) 원문의 값입니다. 밤 22~6시와 일요일·공휴일은 기본요금만 5.60유로로 오르고 km당 요금은 같습니다. 대형 택시에 5~6명이 타면 7유로, 7~8명이 타면 10유로가 붙습니다(반영하지 않음).",
+      "source": "https://www.neumuenster.de/fileadmin/neumuenster.de/media/verwaltung_und_politik/Bekanntmachungen/Ortsrecht/2_sicherheit_und_ordnung/2.2.4_Stadtverordnung_Befoerderungsentgelte_Taxen_neu.pdf",
       "effective": "2025-05-01",
-      "confidence": "low",
+      "confidence": "high",
       "match": {
         "regions": [
           "Schleswig-Holstein"
@@ -76190,7 +76195,9 @@
           "Neumünster",
           "Neumuenster"
         ]
-      }
+      },
+      "source2": "https://www.taxi-rechner.de/taxitarif-neumunster/21",
+      "verified": "2026-12-20"
     },
     {
       "id": "DE-DELMENHORST",
