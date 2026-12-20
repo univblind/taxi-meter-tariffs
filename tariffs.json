@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 259,
+  "version": 260,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -57467,6 +57467,129 @@
         "exclude": [
           "Melrose Park",
           "Kelso, Washington"
+        ]
+      }
+    },
+    {
+      "id": "GB-NORTHSOMERSET",
+      "country": "GB",
+      "region": "노스서머싯(웨스턴슈퍼메어)",
+      "regionEn": "NORTH SOMERSET  WESTON-SUPER-MARE",
+      "population": 217000,
+      "lat": 51.346,
+      "lng": -2.977,
+      "radiusKm": 9,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 229,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.9,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 26.67,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 21.72,
+      "surcharges": [
+        {
+          "name": "Tariff 3 night 00:00-06:00",
+          "startHour": 0,
+          "endHour": 6,
+          "percent": 24.94,
+          "baseFare": 5
+        },
+        {
+          "name": "Tariff 2 evening 20:00-24:00",
+          "startHour": 20,
+          "endHour": 24,
+          "baseFare": 4.8
+        }
+      ],
+      "note": "노스서머싯(웨스턴슈퍼메어) 택시 요금입니다(2023-11-08 기준). 기본 4파운드(229m 포함), km당 1.24파운드, 대기 시간당 27파운드입니다. 0~6시 기본 5파운드, km당 1.55파운드 / 20~24시 기본 4.80파운드, km당 1.24파운드. 노스서머싯 의회가 2023년 10월 24일 공고한 택시 최고 요금표입니다(이의가 없으면 11월 초 시행 — 그대로 시행됐는지는 따로 확인하지 못해 참고용). 06~20시: 처음 250야드(약 229m)까지 4파운드, 그 뒤 176야드(약 161m)마다 0.20파운드(마일당 2파운드), 대기 40초마다 0.30파운드. 20~24시는 시작 4.80파운드, 0~6시는 시작 5파운드에 176야드마다 0.25파운드입니다. 두 번째 승객부터 1명에 0.20파운드, 짐 0.40파운드(한 번)가 붙고, 공휴일은 시작 4.50파운드, 성탄절·새해 첫날은 6파운드입니다(반영하지 않음). 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://n-somerset.gov.uk/sites/default/files/2023-10/public%20notice%20-%20table%20of%20proposed%20fares%20-%20hackney%20carriages.pdf",
+      "effective": "2023-11-08",
+      "verified": "2026-12-26",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Weston-super-Mare",
+          "Clevedon",
+          "Portishead",
+          "Nailsea",
+          "Yatton",
+          "Worle",
+          "Congresbury",
+          "Backwell",
+          "North Somerset"
+        ],
+        "exclude": [
+          "Yatton Keynell",
+          "Weston"
+        ]
+      }
+    },
+    {
+      "id": "GB-CHORLEY",
+      "country": "GB",
+      "region": "콜리",
+      "regionEn": "CHORLEY",
+      "population": 118000,
+      "lat": 53.653,
+      "lng": -2.632,
+      "radiusKm": 6,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 2.3,
+      "baseDistanceM": 715,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 89.45,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 20,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 16.1,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 22:00-06:00 (+50%)",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50
+        }
+      ],
+      "note": "콜리 택시 요금입니다(2019-08-20 기준). 기본 2.30파운드(715m 포함), km당 1.12파운드, 대기 시간당 18파운드입니다. 22~6시 50% 추가. 콜리 의회의 택시 요금표입니다(2019년 8월 20일 시행 — 의회 문서에 \"현행 표\"로 실려 있지만 그 뒤 개정됐는지는 확인하지 못해 참고용). 처음 18분의 8마일(약 715m)까지 2.30파운드, 그 뒤 18분의 1마일(약 89m)마다 0.10파운드(마일당 1.80파운드), 대기 20초마다 0.10파운드. 22~06시와 공휴일에는 50%가 더 붙습니다(공휴일은 반영하지 않음). 5명 이상이 실제로 타면 50%가 더 붙고, 동물은 1파운드입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://democracy.chorley.gov.uk/documents/s141948/Appendix%201-%20Current%20Table%20of%20Fares.pdf/",
+      "effective": "2019-08-20",
+      "verified": "2026-12-26",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Chorley",
+          "Adlington",
+          "Euxton",
+          "Coppull",
+          "Whittle-le-Woods",
+          "Clayton-le-Woods"
+        ],
+        "exclude": [
+          "Horley",
+          "Chadlington",
+          "Cheshire East",
+          "Cheshire",
+          "Macclesfield"
         ]
       }
     },
