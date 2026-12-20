@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 176,
+  "version": 177,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -51189,6 +51189,121 @@
           "Church",
           "Broomfleet",
           "West Byfleet"
+        ]
+      }
+    },
+    {
+      "id": "GB-BARROW",
+      "country": "GB",
+      "region": "배로인퍼니스",
+      "regionEn": "BARROW-IN-FURNESS",
+      "population": 67000,
+      "lat": 54.11,
+      "lng": -3.226,
+      "radiusKm": 6,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.8,
+      "baseDistanceM": 805,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 161.03,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 9.66,
+      "surcharges": [
+        {
+          "name": "Night 23-07",
+          "startHour": 23,
+          "endHour": 7,
+          "percent": 100,
+          "baseFare": 5.6
+        }
+      ],
+      "note": "배로인퍼니스 택시 요금입니다(2024-04-01 기준). 기본 3.80파운드(805m 포함), km당 1.24파운드, 대기 시간당 12파운드입니다. 23~7시 기본 5.60파운드, km당 2.48파운드. 배로 구역의 택시 요금입니다(웨스트모얼랜드·퍼니스 의회, 2024년 4월 1일 시행 요금표 확인): 낮(7~23시)에는 처음 805m(0.5마일)까지 3.80파운드, 그 뒤 161m마다 0.20파운드(km당 약 1.24파운드), 대기 30초마다 0.10파운드. 밤 23~7시에는 기본 5.60파운드, 161m마다 0.40파운드로 두 배입니다. 공휴일에는 기본 7.50파운드. 세 번째 승객부터 한 사람에 0.20파운드가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.barrowbc.gov.uk/sites/default/files/2024-04/Taxi%20Tariffs%20-%20up%20to%204%20seated%20vehicle%20-%20April%202024.pdf",
+      "effective": "2024-04-01",
+      "verified": "2026-12-24",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Barrow-in-Furness",
+          "Barrow in Furness",
+          "Dalton-in-Furness",
+          "Askam in Furness"
+        ],
+        "exclude": [
+          "Dalton",
+          "Alton"
+        ]
+      }
+    },
+    {
+      "id": "GB-SOUTHLAKELAND",
+      "country": "GB",
+      "region": "사우스레이클랜드(켄들·윈더미어·얼버스턴)",
+      "regionEn": "SOUTH LAKELAND  KENDAL  WINDERMERE  ULVERSTON",
+      "population": 104000,
+      "lat": 54.327,
+      "lng": -2.746,
+      "radiusKm": 6,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.9,
+      "baseDistanceM": 1609,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 161.01,
+          "fare": 0.28
+        }
+      ],
+      "timeUnitSec": 52.5,
+      "timeFare": 0.28,
+      "slowSpeedKmh": 11.04,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 23-07",
+          "startHour": 23,
+          "endHour": 7,
+          "percent": 50.03,
+          "baseFare": 5.85
+        }
+      ],
+      "note": "사우스레이클랜드(켄들·윈더미어·얼버스턴) 택시 요금입니다(2023-04-01 기준). 기본 3.90파운드(1609m 포함), km당 1.74파운드, 대기 시간당 19.20파운드입니다. 23~7시 기본 5.85파운드, km당 2.61파운드. 켄들·윈더미어 등 옛 사우스레이클랜드 구역의 택시 요금입니다(의회가 미터 교정에 쓰는 2023년 4월 기준표 확인 — 공개 요금표 원문은 찾지 못해 참고용): 낮(7~23시)에는 처음 1마일까지 3.90파운드, 그 뒤 161m마다 0.28파운드(km당 약 1.74파운드), 대기 1분마다 0.32파운드. 밤 23~7시에는 기본 5.85파운드, 161m마다 0.42파운드. 세 번째 승객부터 한 사람에 0.74파운드가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.southlakeland.gov.uk/media/8234/meter-calibration-form-2023.pdf",
+      "effective": "2023-04-01",
+      "verified": "2026-12-24",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Kendal",
+          "Windermere",
+          "Bowness-on-Windermere",
+          "Ulverston",
+          "Grange-over-Sands",
+          "Ambleside",
+          "Kirkby Lonsdale",
+          "Milnthorpe"
+        ],
+        "exclude": [
+          "Thorpe",
+          "Over",
+          "Mere",
+          "Kirkby",
+          "Amble"
         ]
       }
     },
