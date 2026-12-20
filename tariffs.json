@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 310,
+  "version": 311,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -58782,6 +58782,68 @@
           "Moffat",
           "Langholm",
           "Sanquhar"
+        ]
+      }
+    },
+    {
+      "id": "GB-ORKNEY",
+      "country": "GB",
+      "region": "오크니 제도",
+      "regionEn": "ORKNEY",
+      "population": 22000,
+      "lat": 58.981,
+      "lng": -2.96,
+      "radiusKm": 30,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 6.5,
+      "baseDistanceM": 1609,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.98,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 18,
+      "timeFare": 0.25,
+      "slowSpeedKmh": 32.2,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 21:00-07:00",
+          "startHour": 21,
+          "endHour": 7,
+          "percent": 20.03,
+          "baseFare": 7.5
+        },
+        {
+          "name": "Tariff 2 Sunday",
+          "startHour": 7,
+          "endHour": 21,
+          "days": [
+            0
+          ],
+          "percent": 20.03,
+          "baseFare": 7.5
+        }
+      ],
+      "note": "오크니 제도 택시 요금입니다(2026-05-01 기준). 기본 6.50파운드(1609m 포함), km당 1.55파운드, 대기 시간당 50파운드입니다. 21~7시 기본 7.50파운드, km당 1.86파운드 / 일요일 7~21시 기본 7.50파운드, km당 1.86파운드. 오크니 제도 의회가 정한 택시 최고 요금입니다(본섬과 다리로 이어진 남쪽 섬, 2026년 5월 1일 시행, 의회 공식 문서 확인). 처음 1마일(약 1.6km)까지 6.50파운드, 그 뒤 1마일마다 2.50파운드, 대기 시간당 50파운드. 밤 9시~아침 7시와 일요일은 처음 1마일 7.50파운드·그 뒤 1마일마다 3.00파운드입니다. 성탄절·새해 연휴에는 8.50파운드·3.50파운드로 더 비쌉니다(반영하지 않음). 공항을 오가거나 동물을 태우면 3파운드까지 붙고, 5명 이상 타는 큰 차는 1.5배입니다. 미터가 올라가는 단위는 문서에 없어 10분의 1마일로 넣었습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.orkney.gov.uk/documents/current-taxi-fares/html",
+      "effective": "2026-05-01",
+      "verified": "2026-12-27",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Scotland"
+        ],
+        "subregions": [
+          "Orkney Islands",
+          "Orkney"
+        ],
+        "cities": [
+          "Kirkwall",
+          "Stromness"
         ]
       }
     },
