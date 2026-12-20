@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 201,
+  "version": 202,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -42075,12 +42075,14 @@
           "Shoreditch",
           "Kensington",
           "Heathrow",
-          "London Heathrow Airport"
+          "London Heathrow Airport",
+          "Epsom",
+          "Ewell",
+          "Epsom and Ewell"
         ],
         "exclude": [
           "Watford",
           "Slough",
-          "Epsom",
           "Dartford",
           "Brentwood",
           "Staines-upon-Thames",
@@ -42155,7 +42157,8 @@
           "Islip",
           "Ford",
           "Eyton",
-          "Frilford"
+          "Frilford",
+          "Royal Tunbridge Wells"
         ]
       },
       "beyond": [
@@ -54573,7 +54576,56 @@
           "Werrington"
         ],
         "exclude": [
-          "Leek Wootton"
+          "Leek Wootton",
+          "Ford"
+        ]
+      }
+    },
+    {
+      "id": "GB-BURNLEY",
+      "country": "GB",
+      "region": "번리",
+      "regionEn": "BURNLEY",
+      "population": 95000,
+      "lat": 53.789,
+      "lng": -2.248,
+      "radiusKm": 4,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 1207,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 201.21,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 40,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 18.11,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 00-06",
+          "startHour": 0,
+          "endHour": 6,
+          "percent": 37.53,
+          "baseFare": 3.5
+        }
+      ],
+      "note": "번리 택시 요금입니다(2022-08-11 기준). 기본 3파운드(1207m 포함), km당 0.99파운드, 대기 시간당 18파운드입니다. 0~6시 기본 3.50파운드, km당 1.37파운드. 번리 의회가 정한 택시 최고 요금입니다(2022년 8월 요금표, 의회 사이트의 현행 문서 확인): 낮(6시~자정)에는 처음 1,320야드(3/4마일, 약 1.2km)까지 3파운드, 그 뒤 220야드(약 201m)마다 또는 40초마다 0.20파운드(km당 약 0.99파운드). 자정~6시와 공휴일에는 처음 1,280야드까지 3.50파운드, 160야드마다 또는 36초마다 0.20파운드. 여행 가방·유모차·휠체어에는 추가 요금이 없고, 기사가 예상 요금을 먼저 내 달라고 할 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://burnley.gov.uk/wp-content/uploads/2022/08/New-Fare-Table-110822.pdf",
+      "effective": "2022-08-11",
+      "verified": "2026-12-24",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Burnley",
+          "Padiham"
         ]
       }
     },
