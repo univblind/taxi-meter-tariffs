@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 160,
+  "version": 161,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -56159,7 +56159,9 @@
           "Hagen",
           "Gehrde",
           "Elze",
-          "Berge"
+          "Berge",
+          "Werlaburgdorf",
+          "Ringe"
         ]
       }
     },
@@ -95725,7 +95727,8 @@
           "Ząbki",
           "Otwock",
           "Łomianki",
-          "Nowy Dwór Mazowiecki (Modlin Airport)"
+          "Nowy Dwór Mazowiecki (Modlin Airport)",
+          "Wolanów"
         ]
       }
     },
@@ -99842,7 +99845,8 @@
           "Jessup"
         ],
         "exclude": [
-          "Laurel"
+          "Laurel",
+          "Mount Savage"
         ]
       }
     },
@@ -117737,6 +117741,58 @@
         "cities": [
           "Stara Zagora",
           "Стара Загора"
+        ]
+      }
+    },
+    {
+      "id": "BG-GABROVO",
+      "country": "BG",
+      "region": "가브로보",
+      "regionEn": "GABROVO",
+      "population": 50000,
+      "lat": 42.874,
+      "lng": 25.318,
+      "radiusKm": 8,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.227,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 15.04,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3.26,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 16.61,
+      "surcharges": [
+        {
+          "name": "Нощна тарифа 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 20,
+          "baseFare": 1.36
+        }
+      ],
+      "note": "가브로보 택시 요금입니다(2025-09-16 기준). 기본 1.23유로, km당 0.67유로, 대기 시간당 11.04유로입니다. 22~6시 기본 1.36유로, km당 0.80유로. 가브로보 택시 요금입니다. 시의회 문서에 적힌, 시내 택시에 실제로 붙어 있는 요금을 유로로 바꿔 넣었습니다(2025년 가을 기준): 낮에는 기본 1.23유로, km당 0.66유로, 대기 분당 0.18유로. 밤(22~6시)에는 기본 1.36유로, km당 0.80유로입니다. 시의회가 정하는 것은 km당 요금 범위(2026년 제안: 낮 0.61~0.82유로, 밤 0.72~1.28유로)이고 실제 값은 회사가 그 안에서 정하므로, 택시마다 조금 다를 수 있고 2026년에 올랐을 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.gabrovo.bg/files/OBS/2025/Предложение_2025_ведно_с_мотивите.pdf",
+      "effective": "2025-09-16",
+      "verified": "2026-12-23",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Gabrovo",
+          "Габрово",
+          "Област Габрово",
+          "Gabrovo Province"
+        ],
+        "cities": [
+          "Gabrovo",
+          "Габрово"
         ]
       }
     },
