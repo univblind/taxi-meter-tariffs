@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 238,
+  "version": 239,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -108400,10 +108400,10 @@
       "timeFare": 0.28,
       "slowSpeedKmh": 12.93,
       "surcharges": [],
-      "note": "클리블랜드 택시 요금(참고용)입니다(2023-07 기준). 기본 2.75달러(201.2m 포함), km당 1.39달러, 대기 시간당 18달러입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 시 조례 사이트를 직접 읽지 못해, 민간 요금 안내 사이트(2023년 7월 기준)의 값을 넣었습니다. 시 조례를 인용한 검색 결과와 숫자가 같습니다(기본 2.75달러, 1/8마일마다 0.28달러, 대기 시간당 18달러). 클리블랜드 공항에서 타면 3달러가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.taxifarefinder.com/info.php?city=Cleveland",
-      "effective": "2023-07",
-      "confidence": "low",
+      "note": "클리블랜드 시 조례(제443.26조)가 정한 택시 최고 요금입니다(시 법전의 현행 조문, 2026-12-20 확인). 처음 8분의 1마일(약 201m)까지 2.75달러, 그 뒤 8분의 1마일마다 0.28달러(마일당 2.24달러), 대기·정체 시간당 18달러. 승객이 4명을 넘으면 12세가 넘는 승객 1명에 1달러가 붙습니다. 클리블랜드 홉킨스 공항에서 타는 요금은 미터가 아니라 거리 구간별 정액입니다(2016년 4월부터 5마일까지 15달러, 6~10마일 26달러, 11~15마일 36달러 등). 짐·호출 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://codelibrary.amlegal.com/codes/cleveland/latest/cleveland_oh/0-0-0-23893",
+      "effective": "2026-12-20",
+      "confidence": "high",
       "match": {
         "regions": [
           "Ohio"
@@ -108416,7 +108416,9 @@
           "Shaker Heights",
           "Brooklyn"
         ]
-      }
+      },
+      "source2": "https://www.taxifarefinder.com/info.php?city=Cleveland",
+      "verified": "2026-12-20"
     },
     {
       "id": "US-CINCINNATI",
@@ -108835,6 +108837,93 @@
         ],
         "cities": [
           "Troy"
+        ]
+      }
+    },
+    {
+      "id": "US-NEWROCHELLE",
+      "country": "US",
+      "region": "뉴로셸",
+      "regionEn": "NEW ROCHELLE",
+      "population": 80000,
+      "lat": 40.9115,
+      "lng": -73.7824,
+      "radiusKm": 5,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 402,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 201.21,
+          "fare": 0.5
+        }
+      ],
+      "timeUnitSec": 51.43,
+      "timeFare": 0.5,
+      "slowSpeedKmh": 14.08,
+      "surcharges": [
+        {
+          "name": "Night 23:00-05:00 (1.5 x day rate)",
+          "startHour": 23,
+          "endHour": 5,
+          "percent": 50
+        }
+      ],
+      "note": "뉴로셸 택시 요금입니다(2026-07-21 기준). 기본 5달러(402m 포함), km당 2.49달러, 대기 시간당 35달러입니다. 23~5시 50% 추가. 뉴로셸 시(뉴욕주) 조례가 정한 택시 최고 요금입니다(2026년 7월 21일 개정). 처음 4분의 1마일(약 402m)까지 5달러, 그 뒤 8분의 1마일(약 201m)마다 0.50달러(마일당 4달러), 대기 시간당 35달러. 밤 11시~새벽 5시에는 낮 요금의 1.5배입니다. 연방 공휴일과 시가 선포한 폭설 비상 때에도 1.5배입니다(반영하지 않음). 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://ecode360.com/6737567",
+      "effective": "2026-07-21",
+      "verified": "2026-12-25",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "New York",
+          "NY"
+        ],
+        "cities": [
+          "New Rochelle"
+        ]
+      }
+    },
+    {
+      "id": "US-YONKERS",
+      "country": "US",
+      "region": "용커스",
+      "regionEn": "YONKERS",
+      "population": 211000,
+      "lat": 40.9312,
+      "lng": -73.8988,
+      "radiusKm": 5,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 2,
+      "baseDistanceM": 179,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 178.89,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 45,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 14.31,
+      "surcharges": [],
+      "note": "용커스 택시 요금입니다(2026-12-20 기준). 기본 2달러(179m 포함), km당 1.12달러, 대기 시간당 16달러입니다. 용커스 시(뉴욕주) 조례(제110-53조)가 정한 미터 택시(Class A) 요금입니다. 처음 9분의 1마일(약 179m)까지 2달러, 그 뒤 9분의 1마일마다 0.20달러(마일당 1.80달러), 대기 45초마다 0.20달러. 시 법전에 실린 현행 조문이지만 정해진 날짜가 표시돼 있지 않고 오래된 요금으로 보여 참고용입니다. 시 밖으로 가면 미터 요금에 합의한 추가 요금이 붙을 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://ecode360.com/15091547",
+      "effective": "2026-12-20",
+      "verified": "2026-12-25",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "New York",
+          "NY"
+        ],
+        "cities": [
+          "Yonkers"
         ]
       }
     },
