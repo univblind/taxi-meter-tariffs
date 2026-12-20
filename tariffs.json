@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 263,
+  "version": 264,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -43938,7 +43938,7 @@
       "symbol": "£",
       "decimals": 2,
       "baseFare": 4,
-      "baseDistanceM": 0,
+      "baseDistanceM": 594,
       "distanceTiers": [
         {
           "uptoM": 8883,
@@ -43954,11 +43954,29 @@
       "timeUnitSec": 48,
       "timeFare": 0.2,
       "slowSpeedKmh": 20,
-      "surcharges": [],
-      "note": "포츠머스 택시 요금(참고용)입니다(2022-07-18 기준). 기본 4파운드, 0.5944km까지 km당 0파운드, 8.8834km까지 km당 1.18파운드, 그 뒤 km당 1.51파운드, 대기 시간당 15파운드입니다. 22~6시 0.352km까지 km당 0파운드, 9.0571km까지 km당 1.29파운드, 그 뒤 km당 1.51파운드 / 일요일 6~22시 0.352km까지 km당 0파운드, 9.0571km까지 km당 1.29파운드, 그 뒤 km당 1.51파운드. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 22:00-06:00",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 8.8,
+          "baseFare": 4.3
+        },
+        {
+          "name": "Tariff 2 Sunday 06:00-22:00",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 8.8,
+          "baseFare": 4.3
+        }
+      ],
+      "note": "포츠머스 시의회의 택시 최고 요금표입니다(2022년 7월 18일 시행, 의회 사이트가 지금도 현행으로 걸어 둔 표). 06~22시: 처음 650야드(약 594m) 또는 48초까지 4파운드, 그 뒤 185야드(약 169m) 또는 48초마다 0.20파운드(2마일 7.20파운드, 5마일 13파운드), 6마일 또는 요금 13.80파운드 뒤로는 145야드마다 0.20파운드. 22~06시와 일요일은 처음 385야드(약 352m)까지 4파운드에 170야드(약 155m) 또는 36초마다 0.20파운드입니다(2마일 7.80파운드) — 앱은 밤 요금을 시작 4.30파운드에 거리 요금 8.8% 추가로 근사합니다. 공휴일은 50%, 성탄절·새해 첫날은 100%가 더 붙고, 5~8명이 타면 한 번에 4파운드, 해군기지 출입은 2파운드가 붙습니다(반영하지 않음).",
       "source": "https://www.portsmouth.gov.uk/wp-content/uploads/2022/07/136.57-Taxi-fare-chart-2022-Accessible.pdf",
       "effective": "2022-07-18",
-      "confidence": "low",
+      "confidence": "high",
       "match": {
         "regions": [
           "England"
@@ -43976,7 +43994,8 @@
           "Arlington",
           "Drayton Parslow"
         ]
-      }
+      },
+      "verified": "2026-12-21"
     },
     {
       "id": "GB-CARDIFF",
