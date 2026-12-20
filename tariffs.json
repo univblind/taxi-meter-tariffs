@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 177,
+  "version": 178,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -51304,6 +51304,192 @@
           "Mere",
           "Kirkby",
           "Amble"
+        ]
+      }
+    },
+    {
+      "id": "GB-CHESTER",
+      "country": "GB",
+      "region": "체스터",
+      "regionEn": "CHESTER",
+      "population": 92000,
+      "lat": 53.19,
+      "lng": -2.891,
+      "radiusKm": 6,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 190,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 153.26,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 42.86,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 12.87,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 22-06",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 13.79,
+          "baseFare": 3.9
+        },
+        {
+          "name": "Tariff 2 Sunday",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 13.79,
+          "baseFare": 3.9
+        }
+      ],
+      "note": "체스터 택시 요금입니다(2022-11-01 기준). 기본 3.50파운드(190m 포함), km당 1.31파운드, 대기 시간당 16.80파운드입니다. 22~6시 기본 3.90파운드, km당 1.49파운드 / 일요일 6~22시 기본 3.90파운드, km당 1.49파운드. 체스터 구역의 택시 최고 요금입니다(체셔웨스트·체스터 의회, 2022년 11월 요금표 — 의회 사이트에 현행으로 실려 있음): 낮(월~토 6~22시)에는 처음 208야드(약 190m)까지 3.50파운드, 그 뒤 약 153m마다 0.20파운드(km당 약 1.30파운드), 대기 시간당 16.80파운드. 밤 22~6시와 일요일·공휴일에는 기본 3.90파운드, 약 135m마다 0.20파운드. 큰 짐 하나에 0.20파운드, 5명 이상이면 3파운드가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.cheshirewestandchester.gov.uk/documents/business/licensing/taxi-licensing/passengers/Chester-fare-chart-Nov-2022.pdf",
+      "effective": "2022-11-01",
+      "verified": "2026-12-24",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Chester"
+        ],
+        "exclude": [
+          "Winchester",
+          "Silchester",
+          "Rochester",
+          "Ribchester",
+          "Lanchester",
+          "Irchester",
+          "Ilchester",
+          "Great Chesterford",
+          "Ebchester",
+          "Chichester",
+          "Chesterton",
+          "Chesterfield",
+          "Dorchester on Thames",
+          "Grantchester"
+        ]
+      }
+    },
+    {
+      "id": "GB-VALEROYAL",
+      "country": "GB",
+      "region": "베일로열(노스위치·윈스퍼드)",
+      "regionEn": "VALE ROYAL  NORTHWICH  WINSFORD",
+      "population": 120000,
+      "lat": 53.23,
+      "lng": -2.52,
+      "radiusKm": 7,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 2.9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 1609,
+          "unitM": 321.54,
+          "fare": 0.2
+        },
+        {
+          "uptoM": null,
+          "unitM": 160.9,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 48,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 24.12,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 22:30-06",
+          "startHour": 22.5,
+          "endHour": 6,
+          "percent": 12.47,
+          "baseFare": 4
+        }
+      ],
+      "note": "베일로열(노스위치·윈스퍼드) 택시 요금입니다(2022-08-01 기준). 기본 2.90파운드, 1.609km까지 km당 0.62파운드, 그 뒤 km당 1.24파운드, 대기 시간당 15파운드입니다. 22.5~6시 기본 4파운드, 1.609km까지 km당 0.62파운드, 그 뒤 km당 1.55파운드. 베일로열 구역(노스위치·윈스퍼드)의 택시 최고 요금입니다(체셔웨스트·체스터 의회, 2022년 8월 요금표 — 의회 사이트에 현행으로 실려 있음): 낮(6시~22시 30분)에는 시작 2.90파운드, 첫 1마일을 가면 3.90파운드, 그 뒤 176야드마다 0.20파운드(km당 약 1.24파운드), 대기 시간당 15파운드. 밤 22시 30분~6시와 공휴일에는 시작 4파운드, 첫 1마일 5파운드, 그 뒤 약 129m마다 0.20파운드. 5명 이상은 시작 5파운드입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.cheshirewestandchester.gov.uk/documents/business/licensing/taxi-licensing/passengers/Vale-Royal-Fare-Chart-Aug-2022.pdf",
+      "effective": "2022-08-01",
+      "verified": "2026-12-24",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Northwich",
+          "Winsford",
+          "Frodsham",
+          "Tarporley"
+        ],
+        "exclude": [
+          "Ford"
+        ]
+      }
+    },
+    {
+      "id": "GB-ELLESMEREPORT",
+      "country": "GB",
+      "region": "엘즈미어포트·네스턴",
+      "regionEn": "ELLESMERE PORT AND NESTON",
+      "population": 80000,
+      "lat": 53.279,
+      "lng": -2.897,
+      "radiusKm": 5,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.4,
+      "baseDistanceM": 274,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 163.67,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 9.82,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 22-06",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 25
+        }
+      ],
+      "note": "엘즈미어포트·네스턴 택시 요금입니다(2026-06-01 기준). 기본 3.40파운드(274m 포함), km당 1.22파운드, 대기 시간당 12파운드입니다. 22~6시 25% 추가. 엘즈미어포트·네스턴 구역의 택시 최고 요금입니다(체셔웨스트·체스터 의회, 2026년 6월 요금표 확인): 낮(6~22시)에는 처음 300야드(약 274m)까지 3.40파운드, 그 뒤 179야드(약 164m)마다 0.20파운드(km당 약 1.22파운드), 대기 시간당 12파운드. 밤 22~6시와 공휴일에는 25%가 더 붙고, 6~8명이 타도 25%가 더 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.cheshirewestandchester.gov.uk/asset-library/licensing-and-permits/taxi-licensing/eport-and-neston-fares-2026.pdf",
+      "effective": "2026-06-01",
+      "verified": "2026-12-24",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Ellesmere Port",
+          "Neston",
+          "Little Sutton",
+          "Great Sutton"
+        ],
+        "exclude": [
+          "Sutton",
+          "Mere",
+          "Eston",
+          "Ellesmere"
         ]
       }
     },
