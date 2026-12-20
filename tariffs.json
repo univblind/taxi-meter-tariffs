@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 248,
+  "version": 249,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -110004,6 +110004,87 @@
         "cities": [
           "Bloomfield",
           "Glen Ridge"
+        ]
+      }
+    },
+    {
+      "id": "US-KETCHIKAN",
+      "country": "US",
+      "region": "케치캔",
+      "regionEn": "KETCHIKAN",
+      "population": 8200,
+      "lat": 55.3422,
+      "lng": -131.6461,
+      "radiusKm": 10,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4.5,
+      "baseDistanceM": 161,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.97,
+          "fare": 0.4
+        }
+      ],
+      "timeUnitSec": 20,
+      "timeFare": 0.4,
+      "slowSpeedKmh": 28.97,
+      "surcharges": [],
+      "note": "케치캔 택시 요금입니다(2020-01-01 기준). 기본 4.50달러(161m 포함), km당 2.49달러, 대기 시간당 72달러입니다. 케치캔 시(알래스카) 조례(제5.40장, 2020년 개정)가 정한 택시 요금입니다. 기본 4.50달러(처음 0.1마일, 약 161m 포함), 그 뒤 0.1마일마다 0.40달러(마일당 4달러), 대기 1분마다 1.20달러. 시간제 전세는 시간당 100달러입니다. 크루즈 항구 도시라 관광 전세 요금을 부르는 경우가 있는데, 일반 승차는 이 미터 요금이 법정 요금입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://ecode360.com/48421282",
+      "effective": "2020-01-01",
+      "verified": "2026-12-26",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Alaska",
+          "AK"
+        ],
+        "cities": [
+          "Ketchikan",
+          "Saxman"
+        ]
+      }
+    },
+    {
+      "id": "US-POUGHKEEPSIE",
+      "country": "US",
+      "region": "포킵시",
+      "regionEn": "POUGHKEEPSIE",
+      "population": 32000,
+      "lat": 41.7004,
+      "lng": -73.921,
+      "radiusKm": 4,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 7,
+      "baseDistanceM": 6437,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 201.13,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "포킵시 택시 요금입니다(2018-05-07 기준). 기본 7달러(6437m 포함), km당 1.24달러입니다. 포킵시 시(뉴욕주) 조례(제18-25조, 2018년 5월 개정)가 정한 택시 요금 상한입니다. 시 안에서는 처음 4마일(약 6.4km)까지 최대 7달러, 그 뒤 1마일마다 2달러. 같이 타고 같이 내리는 추가 승객 1명에 최대 2달러가 붙을 수 있고, 65세 이상은 10% 할인됩니다. 미터 요금이 아니라 사실상 시내 정액(7달러)이며, 시 밖으로 가는 요금은 회사마다 신고한 요금을 따릅니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://ecode360.com/33063893",
+      "effective": "2018-05-07",
+      "verified": "2026-12-26",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "New York",
+          "NY"
+        ],
+        "cities": [
+          "Poughkeepsie"
         ]
       }
     },
