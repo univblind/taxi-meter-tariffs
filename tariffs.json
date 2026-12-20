@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 257,
+  "version": 258,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -48701,31 +48701,42 @@
       "currency": "GBP",
       "symbol": "£",
       "decimals": 2,
-      "baseFare": 4.8,
-      "baseDistanceM": 1609,
+      "baseFare": 3,
+      "baseDistanceM": 644,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 107.3,
+          "unitM": 107.29,
           "fare": 0.2
         }
       ],
-      "timeUnitSec": 3600,
-      "timeFare": 0,
+      "timeUnitSec": 38,
+      "timeFare": 0.2,
       "slowSpeedKmh": 0,
       "surcharges": [
         {
-          "name": "Tariff 2 night 22-07 +50%",
+          "name": "Tariff 2 night 22:00-07:00",
           "startHour": 22,
           "endHour": 7,
-          "percent": 50
+          "percent": 50,
+          "baseFare": 4.5
+        },
+        {
+          "name": "Tariff 2 Sunday and bank holidays",
+          "startHour": 7,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 4.5
         }
       ],
-      "note": "도싯(도체스터·브리드포트·스워니지) 택시 요금입니다(2025-01-01 기준). 기본 4.80파운드(1609m 포함), km당 1.86파운드입니다. 22~7시 50% 추가. 도싯 의회가 도싯 구역(웨이머스·포틀랜드 제외)에 2025년 1월 1일부터 적용하려고 공고한 택시 요금표입니다(시행 확정 발표는 확인하지 못했습니다): 7~22시는 첫 1마일 4.80파운드, 그 뒤 1마일마다 3파운드(km당 약 1.86파운드). 밤 22~7시는 1.5배(첫 1마일 7.20파운드, 1마일마다 4.50파운드), 공휴일은 2배입니다. 그 전 요금은 첫 1마일 4.40파운드, 1마일마다 2.80파운드였습니다. 대기 요금은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.taxi-point.co.uk/post/dorset-taxi-fares-to-increase-with-public-consultation-underway",
+      "note": "도싯 의회의 택시 요금표입니다(도싯 구역, 2025년 1월 1일 시행 — 웨이머스·포틀랜드 구역은 따로). 07~22시: 처음 704야드(약 644m)까지 3파운드, 그 뒤 117.33야드(약 107m)마다 0.20파운드(첫 1마일 4.80파운드, 그 뒤 마일당 3파운드), 서 있는 시간 38초마다 0.20파운드. 22~07시와 일요일·공휴일은 시작 4.50파운드에 117.33야드마다 0.30파운드(첫 1마일 7.20파운드, 그 뒤 마일당 4.50파운드)입니다. 짐·추가 승객·자전거·동물 하나에 0.30파운드, 예약 요금 0.90파운드가 붙고, 5~8명이 타면 1.5배, 성탄절·새해 연휴는 시작 6파운드입니다(반영하지 않음).",
+      "source": "https://www.dorsetcouncil.gov.uk/documents/d/guest/tariff-card-2025-dorset-zone",
       "effective": "2025-01-01",
-      "verified": "2026-12-22",
-      "confidence": "medium",
+      "verified": "2026-12-21",
+      "confidence": "high",
       "match": {
         "regions": [
           "England",
@@ -48753,7 +48764,8 @@
           "Dorchester on Thames",
           "Chester"
         ]
-      }
+      },
+      "source2": "https://www.taxi-point.co.uk/post/dorset-taxi-fares-to-increase-with-public-consultation-underway"
     },
     {
       "id": "GB-LOWESTOFT",
@@ -57325,6 +57337,70 @@
           "Worth",
           "Edworth",
           "Eaton"
+        ]
+      }
+    },
+    {
+      "id": "GB-CHELTENHAM",
+      "country": "GB",
+      "region": "첼트넘",
+      "regionEn": "CHELTENHAM",
+      "population": 119000,
+      "lat": 51.9,
+      "lng": -2.078,
+      "radiusKm": 5,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.2,
+      "baseDistanceM": 113,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 113.38,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 29,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 14.07,
+      "surcharges": [
+        {
+          "name": "Rate 2 night 20:00-07:00",
+          "startHour": 20,
+          "endHour": 7,
+          "percent": 25,
+          "baseFare": 3.85
+        },
+        {
+          "name": "Rate 2 Saturday, Sunday and public holidays (all day)",
+          "startHour": 7,
+          "endHour": 20,
+          "days": [
+            6,
+            0
+          ],
+          "percent": 25,
+          "baseFare": 3.85
+        }
+      ],
+      "note": "첼트넘 택시 요금입니다(2025-03-01 기준). 기본 3.20파운드(113m 포함), km당 1.76파운드, 대기 시간당 24.83파운드입니다. 20~7시 기본 3.85파운드, km당 2.21파운드 / 토·일요일 7~20시 기본 3.85파운드, km당 2.21파운드. 첼트넘 의회의 택시 요금표입니다(2025년 3월 1일 시행안 — 의회 위원회 문서 기준이며 그대로 확정됐는지는 확인하지 못해 참고용). 월~금 07~20시: 시작 3.20파운드, 124야드(약 113m)마다 0.20파운드(마일당 약 2.83파운드), 대기 29초마다 0.20파운드. 월~금 20~07시와 토·일요일·공휴일 하루 종일은 시작 3.85파운드에 124야드마다 0.25파운드(마일당 약 3.54파운드)입니다. 그 전(2023년 3월) 요금은 시작 3파운드에 133야드마다 0.20파운드였습니다. 두 번째 승객부터 0.20파운드씩, 큰 짐 0.60파운드가 붙을 수 있고, 경마 축제 주간에는 더 높은 요금(시작 4.80파운드)이 적용됩니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://democracy.cheltenham.gov.uk/documents/s49552/2025_01_02_Appendix_2_Tariff_for_2025_draft.docx.pdf",
+      "effective": "2025-03-01",
+      "verified": "2026-12-26",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Cheltenham",
+          "Charlton Kings",
+          "Leckhampton"
+        ],
+        "exclude": [
+          "Hampton",
+          "Charlton"
         ]
       }
     },
