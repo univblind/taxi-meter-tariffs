@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 243,
+  "version": 244,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -109427,7 +109427,7 @@
           "baseFare": 6
         }
       ],
-      "note": "레이크우드(뉴저지) 택시 요금입니다(2012-02-01 기준). 기본 5달러, km당 0.93달러, 대기 시간당 30달러입니다. 22~6시 기본 6달러, km당 1.86달러. 레이크우드 타운십(뉴저지) 조례(제9-8.2조)가 정한 택시 요금입니다(2012년 2월 1일부터, 지금도 법전에 실린 현행 표 — 오래돼 참고용). 06~22시: 시작 5달러에 마일당 1.50달러. 22~06시: 시작 6달러에 마일당 3달러. 대기 1분마다 0.50달러, 추가 승객 1명에 0.50달러, 들르는 곳 하나에 1달러가 붙습니다. 어르신은 시작 요금이 1달러 쌉니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "note": "레이크우드(뉴저지) 택시 요금입니다(2012-02-01 기준). 기본 5달러, km당 0.93달러, 대기 시간당 30달러입니다. 22~6시 기본 6달러, km당 1.86달러. 레이크우드 타운십(뉴저지) 조례(제9-8.2조)가 정한 택시 요금입니다(2012년 2월 1일부터, 지금도 법전에 실린 현행 표 — 오래돼 참고용). 06~22시: 시작 5달러에 마일당 1.50달러. 22~06시: 시작 6달러에 마일당 3달러. 대기 1분마다 0.50달러(밤에도 같지만, 앱은 밤 요금을 낮의 2배로 계산해 밤 대기 요금이 실제보다 높게 나올 수 있습니다), 추가 승객 1명에 0.50달러, 들르는 곳 하나에 1달러가 붙습니다. 어르신은 시작 요금이 1달러 쌉니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
       "source": "https://ecode360.com/35465937",
       "effective": "2012-02-01",
       "verified": "2026-12-25",
@@ -109559,6 +109559,166 @@
         ],
         "cities": [
           "Falmouth"
+        ]
+      }
+    },
+    {
+      "id": "US-BEVERLY-MA",
+      "country": "US",
+      "region": "비벌리(매사추세츠)",
+      "regionEn": "BEVERLY  MASSACHUSETTS",
+      "population": 42000,
+      "lat": 42.5584,
+      "lng": -70.88,
+      "radiusKm": 4,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5.5,
+      "baseDistanceM": 966,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 321.89,
+          "fare": 0.6
+        }
+      ],
+      "timeUnitSec": 108,
+      "timeFare": 0.6,
+      "slowSpeedKmh": 10.73,
+      "surcharges": [],
+      "note": "비벌리(매사추세츠) 택시 요금입니다(2013-11-07 기준). 기본 5.50달러(966m 포함), km당 1.86달러, 대기 시간당 20달러입니다. 비벌리 시(매사추세츠) 조례(제274-16조, 2013년 11월 개정)가 정한 택시 요금입니다. 처음 0.6마일(약 966m)까지 5.50달러, 그 뒤 5분의 1마일마다 0.60달러(마일당 3달러), 승객 요청으로 서 있는 시간은 시간당 20달러(정체로 서 있는 시간은 받지 않음). 세 번째 승객부터 1명에 0.50달러가 붙고, 59세 이상은 20% 할인됩니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://ecode360.com/29321428",
+      "effective": "2013-11-07",
+      "verified": "2026-12-25",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Massachusetts",
+          "MA"
+        ],
+        "cities": [
+          "Beverly"
+        ]
+      }
+    },
+    {
+      "id": "US-TAUNTON-MA",
+      "country": "US",
+      "region": "톤턴(매사추세츠)",
+      "regionEn": "TAUNTON  MASSACHUSETTS",
+      "population": 59000,
+      "lat": 41.9001,
+      "lng": -71.0898,
+      "radiusKm": 6,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 1609,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 80.45,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "톤턴(매사추세츠) 택시 요금입니다(2005-09-20 기준). 기본 3달러(1609m 포함), km당 1.24달러입니다. 톤턴 시(매사추세츠) 조례(제409-17조)가 정한 택시 요금입니다(2005년 9월 개정, 지금도 시 법전에 실린 현행 표 — 오래돼 참고용). 처음 1마일(약 1.6km) 3달러, 그 뒤 1마일마다 2달러, 중간에 들르는 곳 하나에 1달러. 대기 요금은 조례에 없습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://ecode360.com/29011301",
+      "effective": "2005-09-20",
+      "verified": "2026-12-25",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Massachusetts",
+          "MA"
+        ],
+        "cities": [
+          "Taunton"
+        ]
+      }
+    },
+    {
+      "id": "US-PITTSFIELD-MA",
+      "country": "US",
+      "region": "피츠필드(매사추세츠)",
+      "regionEn": "PITTSFIELD  MASSACHUSETTS",
+      "population": 43000,
+      "lat": 42.4501,
+      "lng": -73.2454,
+      "radiusKm": 6,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 201,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 201.21,
+          "fare": 0.4
+        }
+      ],
+      "timeUnitSec": 80,
+      "timeFare": 0.4,
+      "slowSpeedKmh": 9.05,
+      "surcharges": [],
+      "note": "피츠필드(매사추세츠) 택시 요금입니다(2022-08-09 기준). 기본 3.50달러(201m 포함), km당 1.99달러, 대기 시간당 18달러입니다. 피츠필드 시(매사추세츠) 조례(2022년 8월 9일 개정)가 정한 택시 최고 요금입니다. 시작 3.50달러, 그 뒤 8분의 1마일(약 201m)마다 0.40달러(마일당 3.20달러), 승객을 기다리는 시간은 도착 3분 뒤부터 1분에 0.30달러(정체로 서 있는 시간은 받지 않음). 같은 곳에서 타서 같은 곳에서 내리는 일행은 한 요금입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://ecode360.com/15969974",
+      "effective": "2022-08-09",
+      "verified": "2026-12-25",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Massachusetts",
+          "MA"
+        ],
+        "cities": [
+          "Pittsfield"
+        ]
+      }
+    },
+    {
+      "id": "US-FALLRIVER",
+      "country": "US",
+      "region": "폴리버(매사추세츠)",
+      "regionEn": "FALL RIVER  MASSACHUSETTS",
+      "population": 94000,
+      "lat": 41.7015,
+      "lng": -71.155,
+      "radiusKm": 6,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.94,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "폴리버(매사추세츠) 택시 요금입니다(2016-12-13 기준). 기본 3달러, km당 1.86달러입니다. 폴리버 시(매사추세츠) 조례(제78-33조, 2016년 12월 개정)가 정한 택시 요금입니다. 시작 3달러, 0.1마일(약 161m)마다 0.30달러(마일당 3달러). 시간제로 빌리면 시간당 30달러입니다. 분 단위 대기 요금은 읽은 조문에 없어 넣지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://ecode360.com/29930273",
+      "effective": "2016-12-13",
+      "verified": "2026-12-25",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Massachusetts",
+          "MA"
+        ],
+        "cities": [
+          "Fall River"
         ]
       }
     },
