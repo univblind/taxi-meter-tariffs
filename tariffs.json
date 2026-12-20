@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 172,
+  "version": 173,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -50605,6 +50605,183 @@
           "Ford",
           "Bearley",
           "Woking"
+        ]
+      }
+    },
+    {
+      "id": "GB-CANTERBURY",
+      "country": "GB",
+      "region": "캔터베리(위츠터블·헌베이)",
+      "regionEn": "CANTERBURY  WHITSTABLE  HERNE BAY",
+      "population": 157000,
+      "lat": 51.28,
+      "lng": 1.08,
+      "radiusKm": 10,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 201,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 89.61,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 18,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 17.92,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 23-07",
+          "startHour": 23,
+          "endHour": 7,
+          "percent": 50
+        },
+        {
+          "name": "Tariff 2 Sunday",
+          "startHour": 7,
+          "endHour": 23,
+          "days": [
+            0
+          ],
+          "percent": 50
+        }
+      ],
+      "note": "캔터베리(위츠터블·헌베이) 택시 요금입니다(2026-12-20 기준). 기본 4파운드(201m 포함), km당 1.12파운드, 대기 시간당 20파운드입니다. 23~7시 50% 추가 / 일요일 7~23시 50% 추가. 캔터베리 시의회가 정한 택시 최고 요금입니다(의회 사이트의 현행 요금표, 2026년 12월 확인): 처음 220야드(약 201m)까지 4파운드, 그 뒤 98야드(약 90m)마다 0.10파운드(km당 약 1.12파운드), 대기 3분마다 1파운드. 밤 23~7시와 일요일·공휴일에는 50%가 더 붙고(최저 6파운드), 두 번째 승객부터 한 사람에 0.20파운드, 짐 하나에 0.20파운드가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.canterbury.gov.uk/licences-and-permissions/taxi-and-private-hire-licences/hackney-carriage-tariffs",
+      "effective": "2026-12-20",
+      "verified": "2026-12-23",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Canterbury",
+          "Whitstable",
+          "Herne Bay"
+        ]
+      }
+    },
+    {
+      "id": "GB-STALBANS",
+      "country": "GB",
+      "region": "세인트올번스(하펜든)",
+      "regionEn": "ST ALBANS  HARPENDEN",
+      "population": 148000,
+      "lat": 51.752,
+      "lng": -0.336,
+      "radiusKm": 6,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.9,
+      "baseDistanceM": 805,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 69.96,
+          "fare": 0.15
+        }
+      ],
+      "timeUnitSec": 13.5,
+      "timeFare": 0.15,
+      "slowSpeedKmh": 18.66,
+      "surcharges": [
+        {
+          "name": "Tariff 3 night 23:30-06",
+          "startHour": 23.5,
+          "endHour": 6,
+          "percent": 46.64,
+          "baseFare": 5.85
+        },
+        {
+          "name": "Tariff 2 Sunday",
+          "startHour": 6,
+          "endHour": 23.5,
+          "days": [
+            0
+          ],
+          "percent": 26.63,
+          "baseFare": 5.07
+        }
+      ],
+      "note": "세인트올번스(하펜든) 택시 요금입니다(2023-01-18 기준). 기본 3.90파운드(805m 포함), km당 2.14파운드, 대기 시간당 40파운드입니다. 23.5~6시 기본 5.85파운드, km당 3.14파운드 / 일요일 6~23.5시 기본 5.07파운드, km당 2.72파운드. 세인트올번스 의회가 정한 택시 요금입니다(2023년 1월 18일 시행, 의회 사이트 요금표 확인): 처음 880야드(약 805m)까지 3.90파운드, 그 뒤 76.52야드(약 70m)마다 0.15파운드(km당 약 2.14파운드), 대기 18초마다 0.20파운드. 일요일에는 기본 5.07파운드에 0.19파운드씩, 밤 23시 30분~6시와 공휴일에는 기본 5.85파운드에 0.22파운드씩 오릅니다. 전화·앱 호출은 1파운드, 5명 이상이면 더 비쌉니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.stalbans.gov.uk/sites/default/files/attachments/Fare%20card.pdf",
+      "effective": "2023-01-18",
+      "verified": "2026-12-23",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "St Albans",
+          "Saint Albans",
+          "Harpenden",
+          "London Colney",
+          "Wheathampstead"
+        ],
+        "exclude": [
+          "Olney",
+          "Colne"
+        ]
+      }
+    },
+    {
+      "id": "GB-WATFORD",
+      "country": "GB",
+      "region": "왓퍼드",
+      "regionEn": "WATFORD",
+      "population": 102000,
+      "lat": 51.656,
+      "lng": -0.396,
+      "radiusKm": 4,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 2.9,
+      "baseDistanceM": 110,
+      "distanceTiers": [
+        {
+          "uptoM": 654,
+          "unitM": 64,
+          "fare": 0.2
+        },
+        {
+          "uptoM": null,
+          "unitM": 127.96,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 31,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 7.43,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 23-06",
+          "startHour": 23,
+          "endHour": 6,
+          "percent": 41.05,
+          "baseFare": 2.9
+        }
+      ],
+      "note": "왓퍼드 택시 요금입니다(2026-01-15 기준). 기본 2.90파운드(110m 포함), 0.654km까지 km당 3.13파운드, 그 뒤 km당 1.56파운드, 대기 시간당 23.23파운드입니다. 23~6시 0.654km까지 km당 4.65파운드, 그 뒤 km당 2.08파운드. 왓퍼드 의회가 2026년 1월 15일 공고한 택시 요금표입니다(의회 사이트 공고 확인 — 최종 확정본은 찾지 못해 참고용): 낮(6~23시)에는 처음 약 110m까지 2.90파운드, 요금이 4.60파운드가 될 때까지 64m마다 0.20파운드, 그 뒤 128m마다 0.20파운드(km당 약 1.56파운드). 밤 23~6시와 공휴일에는 요금이 5.60파운드가 될 때까지 43m마다, 그 뒤 96m마다 0.20파운드입니다. 6명 이상은 기본 4파운드에 0.30파운드씩 오릅니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.watford.gov.uk/news/article/909/taxi-tariff-consultation-2026",
+      "effective": "2026-01-15",
+      "verified": "2026-12-23",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Watford"
+        ],
+        "exclude": [
+          "Ford"
         ]
       }
     },
