@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 152,
+  "version": 153,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -42042,7 +42042,13 @@
           "Crick",
           "Alston",
           "Winchelsea Beach",
-          "Greenfield"
+          "Greenfield",
+          "Wicken",
+          "Stoke",
+          "Islip",
+          "Ford",
+          "Eyton",
+          "Frilford"
         ]
       },
       "beyond": [
@@ -48856,6 +48862,72 @@
         "exclude": [
           "Stone",
           "Eston"
+        ]
+      }
+    },
+    {
+      "id": "GB-EASTBOURNE",
+      "country": "GB",
+      "region": "이스트본",
+      "regionEn": "EASTBOURNE",
+      "population": 102000,
+      "lat": 50.768,
+      "lng": 0.284,
+      "radiusKm": 6,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 8047,
+          "unitM": 57.47,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 53.65,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 17,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 12.17,
+      "surcharges": [
+        {
+          "name": "Rate 3 night 23-06",
+          "startHour": 23,
+          "endHour": 6,
+          "percent": 14.3,
+          "baseFare": 4.2
+        },
+        {
+          "name": "Rate 2 Sunday 06-23",
+          "startHour": 6,
+          "endHour": 23,
+          "days": [
+            0
+          ],
+          "percent": 7.1,
+          "baseFare": 4.2
+        }
+      ],
+      "note": "이스트본 택시 요금입니다(2026-04-27 기준). 기본 4파운드, 8.047km까지 km당 1.74파운드, 그 뒤 km당 1.86파운드, 대기 시간당 21.18파운드입니다. 일요일 6~23시 기본 4.20파운드, km당 1.86파운드 / 23~6시 기본 4.20파운드, km당 1.99파운드. 이스트본 의회가 정한 택시 최고 요금입니다(2026년 3월 의회 공고의 새 요금표, 2026년 4월 27일 시행 예정이던 값): 시작 4파운드, 5마일까지 마일당 2.80파운드(km당 약 1.74파운드), 그 뒤 마일당 3파운드, 대기 17초마다 0.10파운드. 일요일·공휴일에는 시작 4.20파운드에 마일당 3파운드, 밤 11시~아침 6시에는 시작 4.20파운드에 마일당 3.20파운드입니다. 5명 이상이면 50%가 더 붙고, 반려동물은 5파운드입니다. 공고 뒤 최종 확정본은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://publicnoticeportal.uk/notice/traffic-and-roads/69b361f243ac424e8a45da61",
+      "effective": "2026-04-27",
+      "verified": "2026-12-23",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Eastbourne"
+        ],
+        "exclude": [
+          "Bourne",
+          "Bourn"
         ]
       }
     },
