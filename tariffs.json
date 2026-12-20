@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 189,
+  "version": 190,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -53153,6 +53153,61 @@
         "exclude": [
           "Sutton",
           "Kirkby"
+        ]
+      }
+    },
+    {
+      "id": "GB-CANNOCKCHASE",
+      "country": "GB",
+      "region": "캐넉체이스(캐넉·헤드네스퍼드·루질리)",
+      "regionEn": "CANNOCK CHASE  CANNOCK  HEDNESFORD  RUGELEY",
+      "population": 101000,
+      "lat": 52.69,
+      "lng": -2.03,
+      "radiusKm": 5,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.3,
+      "baseDistanceM": 210,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.9,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 45,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 12.87,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 00-07",
+          "startHour": 0,
+          "endHour": 7,
+          "percent": 49.96,
+          "baseFare": 4.95
+        }
+      ],
+      "note": "캐넉체이스(캐넉·헤드네스퍼드·루질리) 택시 요금입니다(2024-02-15 기준). 기본 3.30파운드(210m 포함), km당 1.24파운드, 대기 시간당 16파운드입니다. 0~7시 기본 4.95파운드, km당 1.86파운드. 캐넉체이스 의회가 정한 택시 요금입니다(2023년 12월 조례의 요금표, 2024년 2월 시행 — 의회 사이트 확인): 처음 230야드(약 210m)까지 3.30파운드, 그 뒤 176야드마다 또는 45초마다 0.20파운드(km당 약 1.24파운드), 대기 시간당 16파운드. 자정~7시와 공휴일에는 기본 4.95파운드, 176야드마다 0.30파운드. 5명 이상이 타면 50%가 더 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.cannockchasedc.gov.uk/sites/default/files/document-library/BYELAWS%20for%20Hackney%20carriages%20December%202023.pdf",
+      "effective": "2024-02-15",
+      "verified": "2026-12-24",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Cannock",
+          "Hednesford",
+          "Rugeley",
+          "Heath Hayes",
+          "Norton Canes"
+        ],
+        "exclude": [
+          "Norton",
+          "Ford"
         ]
       }
     },
