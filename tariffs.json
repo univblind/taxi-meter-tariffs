@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 260,
+  "version": 261,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -57590,6 +57590,74 @@
           "Cheshire East",
           "Cheshire",
           "Macclesfield"
+        ]
+      }
+    },
+    {
+      "id": "GB-DONCASTER",
+      "country": "GB",
+      "region": "동커스터",
+      "regionEn": "DONCASTER",
+      "population": 308000,
+      "lat": 53.5228,
+      "lng": -1.1285,
+      "radiusKm": 9,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 2.7,
+      "baseDistanceM": 115,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 114.94,
+          "fare": 0.14
+        }
+      ],
+      "timeUnitSec": 22.7,
+      "timeFare": 0.14,
+      "slowSpeedKmh": 18.23,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 23:00-06:00",
+          "startHour": 23,
+          "endHour": 6,
+          "percent": 12.23,
+          "baseFare": 2.7
+        }
+      ],
+      "note": "동커스터 택시 요금입니다(2023-01-01 기준). 기본 2.70파운드(115m 포함), km당 1.22파운드, 대기 시간당 22.20파운드입니다. 23~6시 km당 1.37파운드. 동커스터 의회의 택시 요금표입니다(2023년 표, 의회 사이트의 현행 문서). 06~23시: 시작 2.70파운드, 그 뒤 125.7야드(약 115m)마다 0.14파운드(첫 1마일 4.52파운드, 그 뒤 마일당 1.96파운드), 대기 1분마다 0.37파운드. 23~06시와 공휴일은 시작 2.70파운드에 160야드(약 146m)마다 0.20파운드(첫 1마일 4.70파운드, 그 뒤 마일당 2.20파운드)입니다(공휴일은 반영하지 않음). 성탄절·새해 연휴에는 4.26파운드가 더 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://dmbcwebstolive01.blob.core.windows.net/media/Default/BusinessInvestment/Documents/Doncaster%20HC%20Fare%202023.pdf",
+      "effective": "2023-01-01",
+      "verified": "2026-12-26",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Doncaster",
+          "Armthorpe",
+          "Mexborough",
+          "Thorne",
+          "Conisbrough",
+          "Balby",
+          "Adwick le Street",
+          "Rossington",
+          "Edlington"
+        ],
+        "exclude": [
+          "Wick",
+          "Thorpe",
+          "Thorney",
+          "Thorner",
+          "Street",
+          "Great Bentley",
+          "Eythorne",
+          "Brough",
+          "Bedlington",
+          "Althorne",
+          "Chilthorne Domer"
         ]
       }
     },
