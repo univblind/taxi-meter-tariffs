@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 318,
+  "version": 319,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -81697,15 +81697,33 @@
       "note": "네덜란드 법정 최고 택시 요율(승객 4인 이하 승용차, 2026년 1월 1일 시행): 기본 €4.31 + km당 €3.17 + 분당 €0.52가 동시에 부과됨. 앱에서는 주행 중 시간 요금을 평균 시속 30km로 환산해 km 요금에 합친 근사값이며, 실제 택시는 이 최고액보다 낮게 받을 수 있음.",
       "source": "https://www.rijksoverheid.nl/onderwerpen/taxi/vraag-en-antwoord/wat-zijn-de-kosten-voor-een-taxi",
       "effective": "2026-01-01",
-      "verified": "2026-11-21",
+      "verified": "2026-12-21",
       "confidence": "high",
       "match": {
         "country": true
       },
       "review": {
-        "on": "2027-01-02",
-        "why": "법정 최고요율이 매년 1월 1일 조정됩니다. 2027년 요율을 확인하세요."
-      }
+        "on": "2028-01-02",
+        "why": "법정 최고요율이 매년 1월 1일 조정됩니다. 2028년 요율을 확인하세요."
+      },
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "baseFare": 4.5,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 22.68,
+                "fare": 0.1
+              }
+            ],
+            "timeUnitSec": 10.91,
+            "slowSpeedKmh": 7.48,
+            "note": "네덜란드 법정 최고 택시 요율(승객 4인 이하 승용차, 2027년 1월 1일 시행): 기본 €4.50 + km당 €3.31 + 분당 €0.55가 동시에 부과됨. 앱에서는 주행 중 시간 요금을 평균 시속 30km로 환산해 km 요금에 합친 근사값이며, 실제 택시는 이 최고액보다 낮게 받을 수 있음. 5~8인승 승합 택시는 기본 €9.16 + km당 €4.17 + 분당 €0.62로 더 비쌈."
+          }
+        }
+      ]
     },
     {
       "id": "BE-BRUSSELS",
