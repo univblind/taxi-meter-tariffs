@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 203,
+  "version": 204,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -54677,6 +54677,59 @@
           "South Wigston",
           "Wigston Magna",
           "Oadby and Wigston"
+        ]
+      }
+    },
+    {
+      "id": "GB-PETERBOROUGH",
+      "country": "GB",
+      "region": "피터버러",
+      "regionEn": "PETERBOROUGH",
+      "population": 216000,
+      "lat": 52.573,
+      "lng": -0.241,
+      "radiusKm": 6,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 1609,
+      "distanceTiers": [
+        {
+          "uptoM": 1689,
+          "unitM": 16,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 80.45,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 24,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 2.4,
+      "surcharges": [
+        {
+          "name": "Night tariff 22-06",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 25,
+          "baseFare": 4
+        }
+      ],
+      "note": "피터버러 택시 요금입니다(2022 기준). 기본 3.50파운드(1609m 포함), 1마일을 넘는 순간 0.50파운드가 붙고 그 뒤 km당 1.24파운드, 대기 시간당 15파운드입니다. 22~6시 기본 4파운드, 그 뒤 km당 약 1.55파운드. 피터버러 시의회 택시 정책(2022년)의 요금표 부록입니다(시행일 표기가 없고 이후 변경 여부를 확인하지 못해 참고용): 낮(6~22시)에는 1마일(약 1.6km) 안쪽이면 3.50파운드, 1마일을 채우면 4파운드, 그 뒤 1마일마다 2파운드(km당 약 1.24파운드), 대기 시간당 15파운드. 밤 22~6시에는 4파운드, 1마일을 채우면 5파운드, 그 뒤 1마일마다 2.50파운드, 대기 시간당 18파운드. 5명 이상이 타면 3파운드, 자전거·개에는 2파운드가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.peterborough.gov.uk/asset-library/peterborough-city-council-hackney-carriage-and-private-hire-licensing-policy-20222.pdf",
+      "effective": "2022",
+      "verified": "2026-12-25",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Peterborough",
+          "City of Peterborough"
         ]
       }
     },
