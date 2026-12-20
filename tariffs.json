@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 241,
+  "version": 242,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -108819,13 +108819,13 @@
       "slowSpeedKmh": 14.48,
       "surcharges": [
         {
-          "name": "Evening surcharge after 18:00 ($1)",
+          "name": "Evening surcharge 18:00-04:00 ($1)",
           "startHour": 18,
-          "endHour": 6,
+          "endHour": 4,
           "flat": 1
         }
       ],
-      "note": "트로이(뉴욕주) 택시 요금입니다(2026-12-20 기준). 기본 4달러(805m 포함), km당 1.24달러, 대기 시간당 18달러입니다. 18~6시 1달러 추가. 트로이 시(뉴욕주) 조례(제260-8조)가 정한 택시 요금입니다. 처음 반 마일(약 805m)까지 4달러, 그 뒤 0.1마일마다 0.20달러(마일당 2달러), 정체로 서 있는 시간은 1분에 0.30달러. 저녁 6시 이후에는 1달러가 더 붙습니다(끝나는 시각이 조례에 없어 앱은 다음 날 6시까지로 계산합니다). 18세 이상 추가 승객 1명에 1달러, 공휴일에도 1달러가 붙습니다(반영하지 않음). 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "note": "트로이(뉴욕주) 택시 요금입니다(2026-12-20 기준). 기본 4달러(805m 포함), km당 1.24달러, 대기 시간당 18달러입니다. 18~6시 1달러 추가. 트로이 시(뉴욕주) 조례(제260-8조)가 정한 택시 요금입니다. 처음 반 마일(약 805m)까지 4달러, 그 뒤 0.1마일마다 0.20달러(마일당 2달러), 정체로 서 있는 시간은 1분에 0.30달러. 저녁 6시 이후에는 1달러가 더 붙습니다(끝나는 시각이 트로이 조례에는 없어, 같은 요금표를 쓰는 이웃 새러토가스프링스 조례의 새벽 4시까지로 계산합니다). 18세 이상 추가 승객 1명에 1달러, 공휴일에도 1달러가 붙습니다(반영하지 않음). 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
       "source": "https://ecode360.com/11132922",
       "effective": "2026-12-20",
       "verified": "2026-12-25",
@@ -109219,6 +109219,138 @@
         ],
         "exclude": [
           "Dalton Gardens"
+        ]
+      }
+    },
+    {
+      "id": "US-TOLEDO",
+      "country": "US",
+      "region": "털리도",
+      "regionEn": "TOLEDO",
+      "population": 266000,
+      "lat": 41.6639,
+      "lng": -83.5552,
+      "radiusKm": 12,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 2.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.98,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "털리도 택시 요금입니다(2022-04-26 기준). 기본 2.50달러, km당 1.55달러입니다. 털리도 시 조례(제781.05조, 2022년 4월 26일 개정)가 정한 택시 미터 요금입니다. 시작 2.50달러, 0.1마일(약 161m)을 다 갈 때마다 0.25달러(마일당 2.50달러). 조례는 시간 요금도 있다고 적고 있지만 금액이 조문에 없어 대기 요금은 넣지 않았습니다 — 길이 막히면 실제 요금이 앱보다 조금 높을 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://codelibrary.amlegal.com/codes/toledo/latest/toledo_oh/0-0-0-127145",
+      "effective": "2022-04-26",
+      "verified": "2026-12-25",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Ohio",
+          "OH"
+        ],
+        "cities": [
+          "Toledo"
+        ]
+      }
+    },
+    {
+      "id": "US-OGDEN",
+      "country": "US",
+      "region": "오그던",
+      "regionEn": "OGDEN",
+      "population": 87000,
+      "lat": 41.223,
+      "lng": -111.9738,
+      "radiusKm": 8,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 161,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.92,
+          "fare": 0.35
+        }
+      ],
+      "timeUnitSec": 36,
+      "timeFare": 0.35,
+      "slowSpeedKmh": 16.09,
+      "surcharges": [],
+      "note": "오그던 택시 요금입니다(2026-12-20 기준). 기본 3.50달러(161m 포함), km당 2.18달러, 대기 시간당 35달러입니다. 오그던 시(유타) 조례(제5-16D-8조)가 정한 택시 요금 상한입니다. 기본 3.50달러(처음 0.1마일, 약 161m 포함), 그 뒤 0.1마일마다 0.35달러(마일당 3.50달러), 대기 시간당 최대 35달러. 상한이므로 회사에 따라 이보다 쌀 수 있습니다. 휘발유가 갤런당 4달러를 넘으면 0.10달러 오를 때마다 마일당 0.05달러의 연료 할증이 붙을 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://codelibrary.amlegal.com/codes/ogdencityut/latest/ogdencity_ut/0-0-0-10389",
+      "effective": "2026-12-20",
+      "verified": "2026-12-25",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Utah",
+          "UT"
+        ],
+        "cities": [
+          "Ogden",
+          "South Ogden",
+          "North Ogden"
+        ]
+      }
+    },
+    {
+      "id": "US-SARATOGASPRINGS",
+      "country": "US",
+      "region": "새러토가스프링스(뉴욕주)",
+      "regionEn": "SARATOGA SPRINGS  NEW YORK",
+      "population": 28000,
+      "lat": 43.0831,
+      "lng": -73.7846,
+      "radiusKm": 6,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 805,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.9,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 40,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 14.48,
+      "surcharges": [
+        {
+          "name": "Evening surcharge 18:00-04:00 ($1)",
+          "startHour": 18,
+          "endHour": 4,
+          "flat": 1
+        }
+      ],
+      "note": "새러토가스프링스(뉴욕주) 택시 요금입니다(2026-12-20 기준). 기본 4달러(805m 포함), km당 1.24달러, 대기 시간당 18달러입니다. 18~4시 1달러 추가. 새러토가스프링스 시(뉴욕주) 조례가 정한 택시 요금입니다. 처음 반 마일(약 805m)까지 4달러, 그 뒤 0.1마일마다 0.20달러(마일당 2달러), 정체로 서 있는 시간은 1분에 0.30달러. 저녁 6시~새벽 4시에는 1달러가 더 붙습니다. 18세 이상 추가 승객 1명에 1달러, 공휴일에도 1달러가 붙습니다(반영하지 않음). 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://ecode360.com/6521153",
+      "effective": "2026-12-20",
+      "verified": "2026-12-25",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "New York",
+          "NY"
+        ],
+        "cities": [
+          "Saratoga Springs"
+        ],
+        "exclude": [
+          "Springs"
         ]
       }
     },
