@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 317,
+  "version": 318,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -117160,37 +117160,17 @@
       "slowSpeedKmh": 7.96,
       "surcharges": [
         {
-          "name": "Bandeira 2",
-          "startHour": 20,
-          "endHour": 6,
-          "percent": 20.9,
-          "baseFare": 5.12
-        },
-        {
-          "name": "Bandeira 2 (sábado)",
-          "startHour": 13,
-          "endHour": 24,
-          "days": [
-            6
-          ],
-          "percent": 20.9,
-          "baseFare": 5.12
-        },
-        {
-          "name": "Bandeira 2 (domingo/feriado)",
+          "name": "Bandeira 2 (dezembro, o dia todo)",
           "startHour": 0,
           "endHour": 24,
-          "days": [
-            0
-          ],
           "percent": 20.9,
           "baseFare": 5.12
         }
       ],
-      "note": "헤시피 일반(comum) 택시 요금으로 2026년 2월 12일부터 시행 중입니다(기본 5.12헤알, km당 3.35헤알, 정차 시간당 26.67헤알). 평일 20시~06시와 토요일 13시부터 월요일 06시까지는 km당 4.05헤알인 '반데이라 2'가 적용됩니다. 호텔·공항 '특별(especial)' 택시 요금(기본 6.21헤알), 짐 요금(개당 0.39헤알), 카니발 기간과 12월의 종일 반데이라 2는 반영하지 않았습니다.",
+      "note": "헤시피 일반(comum) 택시 요금입니다(2026년 2월 12일 시행: 기본 5.12헤알, 정차 시간당 26.67헤알). 12월 한 달은 시 규정에 따라 온종일 할증 요금 '반데이라 2'(km당 4.05헤알)를 받을 수 있습니다. 평소에는 낮에 km당 3.35헤알이고, 평일 20시~06시와 토요일 13시부터 월요일 06시까지만 반데이라 2 입니다. 호텔·공항 '특별(especial)' 택시 요금(기본 6.21헤알), 짐 요금(개당 0.39헤알)은 반영하지 않았습니다.",
       "source": "https://www.diariodepernambuco.com.br/vida-urbana/2026/02/11707652-recife-reajusta-tarifas-de-taxi-e-amplia-horario-da-bandeira-2-veja-valores.html",
       "effective": "2026-02-12",
-      "verified": "2026-11-22",
+      "verified": "2026-12-21",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -117209,7 +117189,45 @@
           "São Lourenço da Mata",
           "Cabo de Santo Agostinho"
         ]
-      }
+      },
+      "source2": "https://www.diariodepernambuco.com.br/vida-urbana/2026/02/11707652-recife-reajusta-tarifas-de-taxi-e-amplia-horario-da-bandeira-2-veja-valores.html",
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "surcharges": [
+              {
+                "name": "Bandeira 2",
+                "startHour": 20,
+                "endHour": 6,
+                "percent": 20.9,
+                "baseFare": 5.12
+              },
+              {
+                "name": "Bandeira 2 (sábado)",
+                "startHour": 13,
+                "endHour": 24,
+                "days": [
+                  6
+                ],
+                "percent": 20.9,
+                "baseFare": 5.12
+              },
+              {
+                "name": "Bandeira 2 (domingo/feriado)",
+                "startHour": 0,
+                "endHour": 24,
+                "days": [
+                  0
+                ],
+                "percent": 20.9,
+                "baseFare": 5.12
+              }
+            ],
+            "note": "헤시피 일반(comum) 택시 요금으로 2026년 2월 12일부터 시행 중입니다(기본 5.12헤알, km당 3.35헤알, 정차 시간당 26.67헤알). 평일 20시~06시와 토요일 13시부터 월요일 06시까지는 km당 4.05헤알인 '반데이라 2'가 적용됩니다. 호텔·공항 '특별(especial)' 택시 요금(기본 6.21헤알), 짐 요금(개당 0.39헤알), 카니발 기간과 12월의 종일 반데이라 2는 반영하지 않았습니다."
+          }
+        }
+      ]
     },
     {
       "id": "BR-FORTALEZA",
@@ -117314,37 +117332,17 @@
       "slowSpeedKmh": 10.01,
       "surcharges": [
         {
-          "name": "Bandeira 2",
-          "startHour": 21,
-          "endHour": 6,
-          "percent": 39.94,
-          "baseFare": 6.47
-        },
-        {
-          "name": "Bandeira 2 (sábado)",
+          "name": "Bandeira 2 (dezembro, o dia todo)",
           "startHour": 0,
           "endHour": 24,
-          "days": [
-            6
-          ],
-          "percent": 39.94,
-          "baseFare": 6.47
-        },
-        {
-          "name": "Bandeira 2 (domingo/feriado)",
-          "startHour": 0,
-          "endHour": 24,
-          "days": [
-            0
-          ],
           "percent": 39.94,
           "baseFare": 6.47
         }
       ],
-      "note": "사우바도르 일반 택시 요금으로 2026년 1월 22일 시 관보에 공고된 값입니다(기본 6.47헤알, km당 3.23헤알, 정차 시간당 32.33헤알). 평일 21시~06시와 토·일요일·공휴일 종일은 km당 4.52헤알인 '반데이라 2'가 적용됩니다. 공항이나 다른 시를 오가는 운행, 승객 4명 이상, 12월 한 달은 항상 반데이라 2이지만 앱에는 반영하지 않았습니다.",
+      "note": "사우바도르 일반 택시 요금입니다(2026년 1월 22일 시 관보 공고: 기본 6.47헤알, 정차 시간당 32.33헤알). 2026년 11월 30일부터 2027년 1월 2일 아침 6시까지는 요일·시간에 관계없이 할증 요금 '반데이라 2'(km당 4.52헤알)를 받을 수 있습니다. 평소에는 낮에 km당 3.23헤알이고, 평일 21시~06시와 토·일요일·공휴일에만 반데이라 2 입니다. 공항이나 다른 시를 오가는 운행, 승객 4명 이상은 항상 반데이라 2이지만 반영하지 않았습니다.",
       "source": "https://atarde.com.br/salvador/taxi-em-salvador-fica-mais-caro-veja-os-novos-valores-1377134",
       "effective": "2026-01-22",
-      "verified": "2026-11-22",
+      "verified": "2026-12-21",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -117362,7 +117360,45 @@
           "Candeias",
           "Dias d'Ávila"
         ]
-      }
+      },
+      "source2": "https://www.correio24horas.com.br/salvador/taxis-de-salvador-ja-podem-cobrar-bandeira-2-em-qualquer-dia-e-horario-veja-ate-quando-1226",
+      "upcoming": [
+        {
+          "effective": "2027-01-02",
+          "set": {
+            "surcharges": [
+              {
+                "name": "Bandeira 2",
+                "startHour": 21,
+                "endHour": 6,
+                "percent": 39.94,
+                "baseFare": 6.47
+              },
+              {
+                "name": "Bandeira 2 (sábado)",
+                "startHour": 0,
+                "endHour": 24,
+                "days": [
+                  6
+                ],
+                "percent": 39.94,
+                "baseFare": 6.47
+              },
+              {
+                "name": "Bandeira 2 (domingo/feriado)",
+                "startHour": 0,
+                "endHour": 24,
+                "days": [
+                  0
+                ],
+                "percent": 39.94,
+                "baseFare": 6.47
+              }
+            ],
+            "note": "사우바도르 일반 택시 요금으로 2026년 1월 22일 시 관보에 공고된 값입니다(기본 6.47헤알, km당 3.23헤알, 정차 시간당 32.33헤알). 평일 21시~06시와 토·일요일·공휴일 종일은 km당 4.52헤알인 '반데이라 2'가 적용됩니다. 공항이나 다른 시를 오가는 운행, 승객 4명 이상, 12월 한 달은 항상 반데이라 2이지만 앱에는 반영하지 않았습니다."
+          }
+        }
+      ]
     },
     {
       "id": "BR-GOIANIA",
