@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 188,
+  "version": 189,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -53098,6 +53098,61 @@
         "exclude": [
           "Hill",
           "Battlesden"
+        ]
+      }
+    },
+    {
+      "id": "GB-ASHFIELD",
+      "country": "GB",
+      "region": "애슈필드(서턴인애슈필드·커크비·허크널)",
+      "regionEn": "ASHFIELD  SUTTON-IN-ASHFIELD  KIRKBY  HUCKNALL",
+      "population": 126000,
+      "lat": 53.125,
+      "lng": -1.26,
+      "radiusKm": 5,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.6,
+      "baseDistanceM": 1609,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.9,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 48,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 12.07,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 23-06",
+          "startHour": 23,
+          "endHour": 6,
+          "percent": 19.95,
+          "baseFare": 4.8
+        }
+      ],
+      "note": "애슈필드(서턴인애슈필드·커크비·허크널) 택시 요금입니다(2022-10-03 기준). 기본 3.60파운드(1609m 포함), km당 1.24파운드, 대기 시간당 15파운드입니다. 23~6시 기본 4.80파운드, km당 1.49파운드. 애슈필드 의회가 정한 택시 최고 요금입니다(2022년 10월 3일 시행 요금표, 의회 사이트 확인 — 그 뒤 인상을 협의했고 새 표는 열지 못해 참고용): 낮(6~23시)에는 처음 1마일까지 3.60파운드, 그 뒤 176야드마다 0.20파운드(마일당 2파운드, km당 약 1.24파운드), 대기 1분마다 0.25파운드. 밤 23~6시와 공휴일에는 처음 1마일 4.80파운드, 그 뒤 약 134m마다 0.20파운드. 5명 이상이 타면 25%가 더 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.ashfield.gov.uk/media/t1bntzzh/hackney-carriage-tariff-chart.docx",
+      "effective": "2022-10-03",
+      "verified": "2026-12-24",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Sutton in Ashfield",
+          "Sutton-in-Ashfield",
+          "Kirkby in Ashfield",
+          "Kirkby-in-Ashfield",
+          "Hucknall"
+        ],
+        "exclude": [
+          "Sutton",
+          "Kirkby"
         ]
       }
     },
