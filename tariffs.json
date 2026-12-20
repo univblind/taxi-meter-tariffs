@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 165,
+  "version": 166,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -49487,6 +49487,301 @@
         ],
         "exclude": [
           "Tredegar"
+        ]
+      }
+    },
+    {
+      "id": "GB-TORFAEN",
+      "country": "GB",
+      "region": "토르바엔(쿰브란·폰티풀)",
+      "regionEn": "TORFAEN  CWMBRAN  PONTYPOOL",
+      "population": 92000,
+      "lat": 51.665,
+      "lng": -3.03,
+      "radiusKm": 8,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4.9,
+      "baseDistanceM": 1609,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100.6,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 10,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 36.22,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 00-06",
+          "startHour": 0,
+          "endHour": 6,
+          "percent": 37.53,
+          "baseFare": 5.6
+        }
+      ],
+      "note": "토르바엔(쿰브란·폰티풀) 택시 요금입니다(2022-12-13 기준). 기본 4.90파운드(1609m 포함), km당 0.99파운드, 대기 시간당 36파운드입니다. 0~6시 기본 5.60파운드, km당 1.37파운드. 토르바엔 의회가 정한 택시 최고 요금입니다(2022년 12월 13일 시행, 의회가 지금 게시 중인 요금표 원문 확인): 처음 1마일까지 4.90파운드, 그 뒤 110야드마다 0.10파운드(km당 약 0.99파운드), 대기 30초마다 0.30파운드. 자정~아침 6시와 공휴일, 5명 이상일 때는 처음 1마일 5.60파운드, 그 뒤 120야드마다 0.15파운드입니다. 동물은 2파운드가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.torfaen.gov.uk/en/Related-Documents/Licensing/Private-Hire-and-Hackney-Carriages/Hackney-Carriage-Fares.pdf",
+      "effective": "2022-12-13",
+      "verified": "2026-12-23",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Wales",
+          "Cymru"
+        ],
+        "cities": [
+          "Cwmbran",
+          "Pontypool",
+          "Blaenavon",
+          "Abersychan",
+          "New Inn",
+          "Griffithstown",
+          "Torfaen"
+        ]
+      }
+    },
+    {
+      "id": "GB-MONMOUTHSHIRE",
+      "country": "GB",
+      "region": "몬머스셔(애버게이브니·쳅스토·몬머스)",
+      "regionEn": "MONMOUTHSHIRE  ABERGAVENNY  CHEPSTOW",
+      "population": 93000,
+      "lat": 51.74,
+      "lng": -2.85,
+      "radiusKm": 14,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 805,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 134.14,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 16.1,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 19-06",
+          "startHour": 19,
+          "endHour": 6,
+          "percent": 16.7,
+          "baseFare": 4.5
+        }
+      ],
+      "note": "몬머스셔(애버게이브니·쳅스토·몬머스) 택시 요금입니다(2022-01-01 기준). 기본 4파운드(805m 포함), km당 1.49파운드, 대기 시간당 24파운드입니다. 19~6시 기본 4.50파운드, km당 1.74파운드. 몬머스셔 의회가 정한 택시 최고 요금입니다(2022년 요금표, 의회 사이트에 실린 원문 확인): 낮(6~19시)에는 처음 반 마일(약 805m)까지 4파운드, 그 뒤 12분의 1마일(약 134m)마다 0.20파운드(km당 약 1.49파운드). 밤(19~6시)에는 처음 반 마일 4.50파운드, 그 뒤 14분의 1마일마다 0.20파운드. 대기는 1분마다 0.40파운드이고 짐·동물 추가금은 없습니다. 5명 이상 타면 더 비쌉니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.monmouthshire.gov.uk/app/uploads/2023/03/Hackney-Carriage-Tariff-2022.pdf",
+      "effective": "2022-01-01",
+      "verified": "2026-12-23",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Wales",
+          "Cymru"
+        ],
+        "cities": [
+          "Abergavenny",
+          "Monmouth",
+          "Chepstow",
+          "Caldicot",
+          "Usk",
+          "Magor",
+          "Raglan",
+          "Gilwern",
+          "Rogiet",
+          "Undy"
+        ]
+      }
+    },
+    {
+      "id": "GB-FLINTSHIRE",
+      "country": "GB",
+      "region": "플린트셔(몰드·플린트·버클리)",
+      "regionEn": "FLINTSHIRE  MOLD  FLINT  BUCKLEY",
+      "population": 155000,
+      "lat": 53.2,
+      "lng": -3.1,
+      "radiusKm": 12,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.1,
+      "baseDistanceM": 1609,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 197.5,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 11.85,
+      "minFare": 3.6,
+      "surcharges": [
+        {
+          "name": "Rate 2 night 00-06 (+10%)",
+          "startHour": 0,
+          "endHour": 6,
+          "percent": 10
+        }
+      ],
+      "note": "플린트셔(몰드·플린트·버클리) 택시 요금입니다(2026-12-20 기준). 기본 3.10파운드(1609m 포함), km당 1.52파운드, 대기 시간당 18파운드, 최저 3.60파운드입니다. 0~6시 10% 추가. 플린트셔 의회가 정한 택시 최고 요금입니다(의회 사이트에 실린 현행 요금표, 2026년 12월 확인): 1마일 이하는 3.60파운드, 1마일을 넘으면 처음 1마일 3.10파운드에 그 뒤 216야드마다 0.30파운드(km당 약 1.52파운드), 대기 1분마다 0.30파운드. 자정~아침 6시, 예약, 군 밖으로 가는 경우에는 10%가 더 붙고 공휴일은 50%가 더 붙습니다. 세 번째 손님부터 한 사람에 0.40파운드, 짐 0.30파운드, 동물 1.20파운드입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.flintshire.gov.uk/en/Do-it-Online/Apply-For-It/Private-Hire-And-Hackney-Carriage.aspx",
+      "effective": "2026-12-20",
+      "verified": "2026-12-23",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Wales",
+          "Cymru"
+        ],
+        "cities": [
+          "Mold",
+          "Flint",
+          "Buckley",
+          "Connah's Quay",
+          "Shotton",
+          "Holywell",
+          "Queensferry",
+          "Hawarden",
+          "Saltney",
+          "Broughton",
+          "Deeside",
+          "Bagillt",
+          "Caergwrle"
+        ]
+      }
+    },
+    {
+      "id": "GB-BLAENAUGWENT",
+      "country": "GB",
+      "region": "블라이나이귄트(에부베일·트레데거)",
+      "regionEn": "BLAENAU GWENT  EBBW VALE  TREDEGAR",
+      "population": 67000,
+      "lat": 51.78,
+      "lng": -3.2,
+      "radiusKm": 8,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4.5,
+      "baseDistanceM": 1609,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 134.11,
+          "fare": 0.23
+        }
+      ],
+      "timeUnitSec": 69,
+      "timeFare": 0.23,
+      "slowSpeedKmh": 7,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 22-06",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 21.75,
+          "baseFare": 5.63
+        }
+      ],
+      "note": "블라이나이귄트(에부베일·트레데거) 택시 요금입니다(2026-08-24 기준). 기본 4.50파운드(1609m 포함), km당 1.72파운드, 대기 시간당 12파운드입니다. 22~6시 기본 5.63파운드, km당 2.09파운드. 블라이나이귄트 의회가 정한 택시 최고 요금입니다(2026년 의회 공고의 요금표, 2026년 8월 24일 시행 예정이던 값): 낮(6~22시)에는 처음 1마일까지 4.50파운드, 그 뒤 12분의 1마일(약 134m)마다 0.23파운드(km당 약 1.72파운드). 밤(22~6시)에는 처음 1마일 5.63파운드, 그 뒤 0.28파운드. 대기는 30초마다 0.10파운드, 동물은 1파운드입니다. 공휴일과 5명 이상은 더 비쌉니다. 공고 뒤 확정본은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://publicnoticeportal.uk/notice/statutory/6a3bd46b97cf6511520920df",
+      "effective": "2026-08-24",
+      "verified": "2026-12-23",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Wales",
+          "Cymru"
+        ],
+        "cities": [
+          "Ebbw Vale",
+          "Tredegar",
+          "Brynmawr",
+          "Abertillery",
+          "Blaina",
+          "Nantyglo",
+          "Cwm",
+          "Beaufort"
+        ],
+        "exclude": [
+          "New Tredegar"
+        ]
+      }
+    },
+    {
+      "id": "GB-VALEOFGLAMORGAN",
+      "country": "GB",
+      "region": "베일오브글러모건(배리·페나스)",
+      "regionEn": "VALE OF GLAMORGAN  BARRY  PENARTH",
+      "population": 133000,
+      "lat": 51.42,
+      "lng": -3.3,
+      "radiusKm": 10,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.1,
+      "baseDistanceM": 805,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.92,
+          "fare": 0.28
+        }
+      ],
+      "timeUnitSec": 22.5,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 23-06",
+          "startHour": 23,
+          "endHour": 6,
+          "percent": 17.87,
+          "baseFare": 3.1
+        },
+        {
+          "name": "Tariff 2 Sunday",
+          "startHour": 6,
+          "endHour": 23,
+          "days": [
+            0
+          ],
+          "percent": 17.87,
+          "baseFare": 3.1
+        }
+      ],
+      "note": "베일오브글러모건(배리·페나스) 택시 요금입니다(2025-02-19 기준). 기본 3.10파운드(805m 포함), km당 1.74파운드입니다. 23~6시 km당 2.05파운드 / 일요일 6~23시 km당 2.05파운드. 베일오브글러모건 의회가 정한 택시 최고 요금입니다(2025년 2월 19일 시행, 의회 내각 보고서 확인): 처음 반 마일(약 805m)까지 3.10파운드, 그 뒤 10분의 1마일(약 161m)마다 0.28파운드(1마일 4.50파운드, 2마일 7.30파운드). 밤 23~6시와 일요일·공휴일에는 10분의 1마일마다 0.33파운드입니다(1마일 4.75파운드). 대기 요금은 인상 전 값(시간당 16파운드)을 넣었습니다. 2025년 인상 때 대기 요금도 올랐는데 새 금액은 확인하지 못해, 막히는 길에서는 실제 요금이 조금 더 나올 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.bromorgannwg.gov.uk/Documents/_Committee%20Reports/Cabinet/2024/24-12-19/Hackney-Carriage-Fares-Tariff.pdf",
+      "effective": "2025-02-19",
+      "verified": "2026-12-23",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Wales",
+          "Cymru"
+        ],
+        "cities": [
+          "Barry",
+          "Penarth",
+          "Cowbridge",
+          "Llantwit Major",
+          "Dinas Powys",
+          "Rhoose",
+          "Sully",
+          "Wenvoe",
+          "St Athan"
         ]
       }
     },
