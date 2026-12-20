@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 207,
+  "version": 208,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -54965,6 +54965,265 @@
         ],
         "exclude": [
           "Mark"
+        ]
+      }
+    },
+    {
+      "id": "GB-CREWE",
+      "country": "GB",
+      "region": "체셔이스트 크루앤낸트위치 구역(크루·낸트위치)",
+      "regionEn": "CHESHIRE EAST   CREWE AND NANTWICH ZONE  CREWE  NANTWICH",
+      "population": 120000,
+      "lat": 53.099,
+      "lng": -2.441,
+      "radiusKm": 4,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4.5,
+      "baseDistanceM": 1609,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.94,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 19.31,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night",
+          "startHour": 22,
+          "endHour": 7,
+          "baseFare": 6
+        },
+        {
+          "name": "Tariff 2 Sunday",
+          "startHour": 7,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "baseFare": 6
+        }
+      ],
+      "note": "체셔이스트 크루앤낸트위치 구역(크루·낸트위치) 택시 요금입니다(2022-09-01 기준). 기본 4.50파운드(1609m 포함), km당 1.86파운드, 대기 시간당 36파운드입니다. 22~7시 기본 6파운드, km당 1.86파운드 / 일요일 7~22시 기본 6파운드, km당 1.86파운드. 체셔이스트 의회의 크루앤낸트위치 구역 택시 최고 요금입니다(2022년 9월 1일 시행, 의회 사이트의 현행 요금표 확인): 낮에는 처음 1마일(약 1.6km)까지 4.50파운드, 그 뒤 0.1마일(약 161m)마다 0.30파운드(km당 약 1.86파운드), 대기 30초마다 0.30파운드. 밤 22시~7시와 일요일·공휴일에는 처음 1마일 6.00파운드. 두 번째 승객부터 한 사람에 0.50파운드가 붙고, 성탄절·새해에는 더 비싼 요금이 적용됩니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.cheshireeast.gov.uk/pdf/licensing/taxi-vehicles/zone-2-fare-card-september-2022.pdf",
+      "effective": "2022-09-01",
+      "verified": "2026-12-25",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Crewe",
+          "Nantwich",
+          "Audlem",
+          "Shavington",
+          "Wistaston"
+        ],
+        "exclude": [
+          "Aston"
+        ]
+      }
+    },
+    {
+      "id": "GB-MACCLESFIELD",
+      "country": "GB",
+      "region": "체셔이스트 매클스필드 구역(매클스필드·윔슬로·너츠퍼드)",
+      "regionEn": "CHESHIRE EAST   MACCLESFIELD ZONE  MACCLESFIELD  WILMSLOW  KNUTSFORD",
+      "population": 155000,
+      "lat": 53.259,
+      "lng": -2.127,
+      "radiusKm": 4,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 1609,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.94,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 19.31,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night",
+          "startHour": 23.5,
+          "endHour": 7,
+          "baseFare": 6
+        },
+        {
+          "name": "Tariff 2 Sunday",
+          "startHour": 7,
+          "endHour": 23.5,
+          "days": [
+            0
+          ],
+          "baseFare": 6
+        }
+      ],
+      "note": "체셔이스트 매클스필드 구역(매클스필드·윔슬로·너츠퍼드) 택시 요금입니다(2022-08-01 기준). 기본 4파운드(1609m 포함), km당 1.86파운드, 대기 시간당 36파운드입니다. 23.5~7시 기본 6파운드, km당 1.86파운드 / 일요일 7~23.5시 기본 6파운드, km당 1.86파운드. 체셔이스트 의회의 매클스필드 구역 택시 최고 요금입니다(2022년 8월 1일 시행, 의회 사이트의 현행 요금표 확인): 낮에는 처음 1마일(약 1.6km)까지 4.00파운드, 그 뒤 0.1마일(약 161m)마다 0.30파운드(km당 약 1.86파운드), 대기 30초마다 0.30파운드. 밤 23시 30분~7시와 일요일·공휴일에는 처음 1마일 6.00파운드. 두 번째 승객부터 한 사람에 0.50파운드가 붙고, 성탄절·새해에는 더 비싼 요금이 적용됩니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.cheshireeast.gov.uk/pdf/licensing/taxi-vehicles/licen-hack-car-veh-tarriff-macc.pdf",
+      "effective": "2022-08-01",
+      "verified": "2026-12-25",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Macclesfield",
+          "Wilmslow",
+          "Knutsford",
+          "Poynton",
+          "Alderley Edge",
+          "Handforth",
+          "Bollington"
+        ],
+        "exclude": [
+          "Ford"
+        ]
+      }
+    },
+    {
+      "id": "GB-CONGLETON",
+      "country": "GB",
+      "region": "체셔이스트 콩글턴 구역(콩글턴·샌드바크·올세이저)",
+      "regionEn": "CHESHIRE EAST   CONGLETON ZONE  CONGLETON  SANDBACH  ALSAGER",
+      "population": 95000,
+      "lat": 53.163,
+      "lng": -2.213,
+      "radiusKm": 4,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.7,
+      "baseDistanceM": 1609,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.94,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 19.31,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night",
+          "startHour": 23.5,
+          "endHour": 7,
+          "baseFare": 5.5
+        },
+        {
+          "name": "Tariff 2 Sunday",
+          "startHour": 7,
+          "endHour": 23.5,
+          "days": [
+            0
+          ],
+          "baseFare": 5.5
+        }
+      ],
+      "note": "체셔이스트 콩글턴 구역(콩글턴·샌드바크·올세이저) 택시 요금입니다(2022-08-01 기준). 기본 3.70파운드(1609m 포함), km당 1.86파운드, 대기 시간당 36파운드입니다. 23.5~7시 기본 5.50파운드, km당 1.86파운드 / 일요일 7~23.5시 기본 5.50파운드, km당 1.86파운드. 체셔이스트 의회의 콩글턴 구역 택시 최고 요금입니다(2022년 8월 1일 시행, 의회 사이트의 현행 요금표 확인): 낮에는 처음 1마일(약 1.6km)까지 3.70파운드, 그 뒤 0.1마일(약 161m)마다 0.30파운드(km당 약 1.86파운드), 대기 30초마다 0.30파운드. 밤 23시 30분~7시와 일요일·공휴일에는 처음 1마일 5.50파운드. 두 번째 승객부터 한 사람에 0.50파운드가 붙고, 성탄절·새해에는 더 비싼 요금이 적용됩니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.cheshireeast.gov.uk/pdf/licensing/taxi-vehicles/licen-hack-car-veh-tariff-cong.pdf",
+      "effective": "2022-08-01",
+      "verified": "2026-12-25",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Congleton",
+          "Sandbach",
+          "Alsager",
+          "Middlewich",
+          "Holmes Chapel"
+        ],
+        "exclude": [
+          "Holme",
+          "Eton"
+        ]
+      }
+    },
+    {
+      "id": "GB-NORTHLINCS",
+      "country": "GB",
+      "region": "노스링컨셔(스컨소프)",
+      "regionEn": "NORTH LINCOLNSHIRE  SCUNTHORPE",
+      "population": 170000,
+      "lat": 53.588,
+      "lng": -0.654,
+      "radiusKm": 4,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 2.8,
+      "baseDistanceM": 160,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.9,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 40,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 14.48,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 21-07",
+          "startHour": 21,
+          "endHour": 7,
+          "percent": 50.36,
+          "baseFare": 3.4
+        },
+        {
+          "name": "Tariff 2 Sunday",
+          "startHour": 7,
+          "endHour": 21,
+          "days": [
+            0
+          ],
+          "percent": 50.36,
+          "baseFare": 3.4
+        }
+      ],
+      "note": "노스링컨셔(스컨소프) 택시 요금입니다(2022-06 기준). 기본 2.80파운드(160m 포함), km당 1.24파운드, 대기 시간당 18파운드입니다. 21~7시 기본 3.40파운드, km당 1.87파운드 / 일요일 7~21시 기본 3.40파운드, km당 1.87파운드. 노스링컨셔 의회가 정한 택시 최고 요금입니다(2022년 6월 요금표, 의회 사이트 확인): 낮(7~21시)에는 처음 175야드(약 160m)까지 2.80파운드, 그 뒤 176야드(약 161m)마다 0.20파운드(km당 약 1.24파운드), 대기 2분마다 0.60파운드(시간당 18파운드). 밤 21~7시와 일요일·공휴일에는 기본 3.40파운드, 117야드(약 107m)마다 0.20파운드(km당 약 1.87파운드). 5번째 승객부터 한 사람에 1파운드, 험버 다리를 건너면 통행료의 2배가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.northlincs.gov.uk/wp-content/uploads/2020/11/Max-fares-hackney-carriages-Jun-22-a.pdf",
+      "effective": "2022-06",
+      "verified": "2026-12-25",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Scunthorpe",
+          "Brigg",
+          "Barton-upon-Humber",
+          "Barton upon Humber",
+          "Epworth",
+          "North Lincolnshire"
+        ],
+        "exclude": [
+          "Worth",
+          "Thorpe",
+          "Lincoln",
+          "Humber",
+          "Hepworth",
+          "Barton"
         ]
       }
     },
