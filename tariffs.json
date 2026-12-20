@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 235,
+  "version": 236,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -56766,6 +56766,152 @@
         ],
         "exclude": [
           "Lairg"
+        ]
+      }
+    },
+    {
+      "id": "GB-OXFORD",
+      "country": "GB",
+      "region": "옥스퍼드",
+      "regionEn": "OXFORD",
+      "population": 162000,
+      "lat": 51.752,
+      "lng": -1.258,
+      "radiusKm": 5,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 2.8,
+      "baseDistanceM": 54,
+      "distanceTiers": [
+        {
+          "uptoM": 1609,
+          "unitM": 47.3,
+          "fare": 0.1
+        },
+        {
+          "uptoM": 6432,
+          "unitM": 80.39,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 48.71,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 18,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 9.46,
+      "surcharges": [
+        {
+          "name": "Tariff 3 late night 02:00-06:00",
+          "startHour": 2,
+          "endHour": 6,
+          "percent": 25,
+          "baseFare": 3
+        },
+        {
+          "name": "Tariff 2 night 22:00-02:00",
+          "startHour": 22,
+          "endHour": 2,
+          "percent": 8,
+          "baseFare": 3
+        },
+        {
+          "name": "Tariff 2 Saturday evening 18:00-22:00",
+          "startHour": 18,
+          "endHour": 22,
+          "days": [
+            6
+          ],
+          "percent": 8,
+          "baseFare": 3
+        }
+      ],
+      "note": "옥스퍼드 택시 요금입니다(2024-02-22 기준). 기본 2.80파운드(54m 포함), 1.609km까지 km당 2.11파운드, 6.432km까지 km당 1.24파운드, 그 뒤 km당 2.05파운드, 대기 시간당 20파운드입니다. 2~6시 기본 3파운드, 1.608km까지 km당 2.33파운드, 6.432km까지 km당 1.87파운드, 그 뒤 km당 2.05파운드 / 22~2시 기본 3파운드, 2.208km까지 km당 2.17파운드, 6.432km까지 km당 1.24파운드, 그 뒤 km당 2.05파운드 / 토요일 18~22시 기본 3파운드, 2.208km까지 km당 2.17파운드, 6.432km까지 km당 1.24파운드, 그 뒤 km당 2.05파운드. 옥스퍼드 시의회의 택시 최고 요금표입니다(2024년 2월 22일 시행). 월~금 06~22시·토 06~18시: 처음 53.6m까지 2.80파운드, 1609m까지는 47.3m마다, 6432m까지는 80.4m마다, 그 뒤로는 48.7m마다 0.10파운드, 대기 18초마다 0.10파운드(시간당 20파운드). 22~02시(토요일은 18시부터)와 공휴일은 기본 3파운드에 2208m까지 46m마다 0.10파운드, 02~06시는 기본 3파운드에 64.3m마다 0.15파운드입니다. 두 번째 승객부터 1명에 0.20~0.30파운드, 차 밖 짐 0.10파운드, 큰 가방 1파운드가 붙습니다. 일요일 낮 요금은 의회 표에 따로 적혀 있지 않아 평일 낮 요금으로 계산합니다. 시 경계 밖으로 가는 요금은 미리 합의합니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.oxford.gov.uk/taxi-information-public/hackney-carriage-taxi-fares",
+      "effective": "2024-02-22",
+      "verified": "2026-12-25",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Oxford",
+          "Headington",
+          "Littlemore"
+        ],
+        "exclude": [
+          "Yoxford",
+          "Ford",
+          "Droxford",
+          "Boxford",
+          "Hillingdon",
+          "Greater London"
+        ]
+      }
+    },
+    {
+      "id": "GB-CHERWELL",
+      "country": "GB",
+      "region": "처웰(밴버리·비스터)",
+      "regionEn": "CHERWELL  BANBURY  BICESTER",
+      "population": 165000,
+      "lat": 52,
+      "lng": -1.27,
+      "radiusKm": 9,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 403,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100.6,
+          "fare": 0.15
+        }
+      ],
+      "timeUnitSec": 20,
+      "timeFare": 0.15,
+      "slowSpeedKmh": 18.11,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 22:00-06:00",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 6.71,
+          "baseFare": 3.5
+        },
+        {
+          "name": "Tariff 4 Sunday and bank holidays 06:00-22:00",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 6.71,
+          "baseFare": 3.5
+        }
+      ],
+      "note": "처웰(밴버리·비스터) 택시 요금입니다(2022-09-01 기준). 기본 3파운드(403m 포함), km당 1.49파운드, 대기 시간당 27파운드입니다. 22~6시 기본 3.50파운드, km당 1.59파운드 / 일요일 6~22시 기본 3.50파운드, km당 1.59파운드. 처웰 의회의 택시 요금표입니다(2022년 9월 1일 시행, 의회 사이트의 현행 표). 06~22시: 처음 4분의 1마일(403m)까지 3파운드, 그 뒤 16분의 1마일(약 101m)마다 0.15파운드(마일당 2.40파운드), 대기 20초마다 0.15파운드. 22~06시와 일요일·공휴일 06~22시는 기본 3.50파운드에 16분의 1마일마다 0.16파운드입니다(공휴일은 반영하지 않음). 성탄절·새해 연휴는 기본 4파운드에 0.25파운드씩입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.cherwell.gov.uk/info/26/licensing/999/hackney-carriage-byelaws",
+      "effective": "2022-09-01",
+      "verified": "2026-12-25",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Banbury",
+          "Bicester",
+          "Kidlington",
+          "Bloxham",
+          "Adderbury",
+          "Cherwell"
         ]
       }
     },
