@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 185,
+  "version": 186,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -52530,6 +52530,201 @@
         ],
         "exclude": [
           "Annan"
+        ]
+      }
+    },
+    {
+      "id": "GB-CENTRALBEDS",
+      "country": "GB",
+      "region": "센트럴베드퍼드셔(레이턴버저드·던스터블·비글스웨이드)",
+      "regionEn": "CENTRAL BEDFORDSHIRE  LEIGHTON BUZZARD  DUNSTABLE  BIGGLESWADE",
+      "population": 295000,
+      "lat": 51.917,
+      "lng": -0.661,
+      "radiusKm": 5,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 1006,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 89.59,
+          "fare": 0.13
+        }
+      ],
+      "timeUnitSec": 40,
+      "timeFare": 0.13,
+      "slowSpeedKmh": 8.06,
+      "surcharges": [
+        {
+          "name": "Night 23-06:30 +50%",
+          "startHour": 23,
+          "endHour": 6.5,
+          "percent": 50
+        },
+        {
+          "name": "Sunday +50%",
+          "startHour": 6.5,
+          "endHour": 23,
+          "days": [
+            0
+          ],
+          "percent": 50
+        }
+      ],
+      "note": "센트럴베드퍼드셔(레이턴버저드·던스터블·비글스웨이드) 택시 요금입니다(2026-12-20 기준). 기본 4파운드(1006m 포함), km당 1.45파운드, 대기 시간당 11.70파운드입니다. 23~6.5시 50% 추가 / 일요일 6.5~23시 50% 추가. 센트럴베드퍼드셔 의회가 정한 택시 요금입니다(의회 사이트의 현행 요금, 2026년 12월 확인): 처음 1,100야드(약 1km)까지 4파운드, 그 뒤 98야드(약 90m)마다 0.13파운드(km당 약 1.45파운드), 대기 40초마다 0.13파운드. 밤 23시~6시 30분과 일요일·공휴일에는 50%가 더 붙습니다. 세 번째 어른부터 한 사람에 0.22파운드, 5명 이상이면 50%가 더 붙고, 짐 하나에 0.11파운드입니다. 의회 예시로 1마일 약 4.88파운드, 2마일 7.21파운드입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.centralbedfordshire.gov.uk/info/59/licensing/49/taxi_licence/8",
+      "effective": "2026-12-20",
+      "verified": "2026-12-24",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Leighton Buzzard",
+          "Dunstable",
+          "Houghton Regis",
+          "Biggleswade",
+          "Flitwick",
+          "Sandy",
+          "Ampthill",
+          "Shefford",
+          "Stotfold",
+          "Arlesey",
+          "Cranfield",
+          "Toddington"
+        ],
+        "exclude": [
+          "Wick",
+          "Leigh",
+          "Hill",
+          "Great Shefford",
+          "Ford",
+          "Houghton"
+        ]
+      }
+    },
+    {
+      "id": "GB-EASTCAMBS",
+      "country": "GB",
+      "region": "이스트케임브리지셔(일리)",
+      "regionEn": "EAST CAMBRIDGESHIRE  ELY",
+      "population": 88000,
+      "lat": 52.399,
+      "lng": 0.262,
+      "radiusKm": 6,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4.6,
+      "baseDistanceM": 1609,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 146.31,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 17.56,
+      "surcharges": [
+        {
+          "name": "Rate 2 night 21-07",
+          "startHour": 21,
+          "endHour": 7,
+          "baseFare": 6.2
+        },
+        {
+          "name": "Rate 2 Sunday",
+          "startHour": 7,
+          "endHour": 21,
+          "days": [
+            0
+          ],
+          "baseFare": 6.2
+        }
+      ],
+      "note": "이스트케임브리지셔(일리) 택시 요금입니다(2022-09-28 기준). 기본 4.60파운드(1609m 포함), km당 1.37파운드, 대기 시간당 24파운드입니다. 21~7시 기본 6.20파운드 / 일요일 7~21시 기본 6.20파운드. 이스트케임브리지셔 의회가 정한 택시 최고 요금입니다(2022년 9월 28일 시행 요금 카드, 의회 사이트 확인 — 2025년에 인상을 협의했고 결과는 확인하지 못해 참고용): 낮(월~토 7~21시)에는 처음 1마일까지 4.60파운드, 그 뒤 160야드(약 146m)마다 0.20파운드(km당 약 1.37파운드), 대기 1분마다 0.40파운드. 밤 21~7시와 일요일에는 처음 1마일이 6.20파운드입니다. 두 번째 승객부터 한 사람에 0.25파운드가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://eastcambs.gov.uk/sites/default/files/2024-10/Hackney%20carriage%20fare%20card.pdf",
+      "effective": "2022-09-28",
+      "verified": "2026-12-24",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Ely",
+          "Soham",
+          "Littleport"
+        ]
+      }
+    },
+    {
+      "id": "GB-FENLAND",
+      "country": "GB",
+      "region": "펜랜드(위스비치·마치·휘틀시)",
+      "regionEn": "FENLAND  WISBECH  MARCH  WHITTLESEY",
+      "population": 102000,
+      "lat": 52.6,
+      "lng": 0.12,
+      "radiusKm": 10,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 1609,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 146.2,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 57.1,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 9.22,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 23-07",
+          "startHour": 23,
+          "endHour": 7,
+          "percent": 50,
+          "baseFare": 6
+        },
+        {
+          "name": "Tariff 2 Sunday",
+          "startHour": 7,
+          "endHour": 23,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 6
+        }
+      ],
+      "note": "펜랜드(위스비치·마치·휘틀시) 택시 요금입니다(2022-05-12 기준). 기본 4파운드(1609m 포함), km당 1.37파운드, 대기 시간당 12.61파운드입니다. 23~7시 기본 6파운드, km당 2.05파운드 / 일요일 7~23시 기본 6파운드, km당 2.05파운드. 펜랜드 의회가 정한 택시 최고 요금입니다(2022년 5월 12일 시행 요금표 확인 — 2024년 인상안은 보류됐고 그 뒤 새 표는 찾지 못해 참고용): 낮(월~토 7~23시)에는 처음 1마일까지 4파운드, 그 뒤 약 146m마다 0.20파운드(km당 약 1.37파운드), 대기 약 114초마다 0.40파운드. 밤 23~7시와 일요일에는 처음 1마일 6파운드, 146m마다 0.30파운드입니다. 다섯 번째 승객부터 한 사람에 0.50파운드가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://democracy.huntingdonshire.gov.uk/moderngov/documents/s122202/Appendix%20F%20-%20Fenland%20District%20Council%20-%20Fare%20Chart.pdf",
+      "effective": "2022-05-12",
+      "verified": "2026-12-24",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Wisbech",
+          "March",
+          "Whittlesey",
+          "Chatteris"
+        ],
+        "exclude": [
+          "Marchington",
+          "Marcham"
         ]
       }
     },
