@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 186,
+  "version": 187,
   "updated": "2026-12-20",
   "countries": [
     {
@@ -52725,6 +52725,125 @@
         "exclude": [
           "Marchington",
           "Marcham"
+        ]
+      }
+    },
+    {
+      "id": "GB-EREWASH",
+      "country": "GB",
+      "region": "이어워시(일케스턴·롱이턴)",
+      "regionEn": "EREWASH  ILKESTON  LONG EATON",
+      "population": 113000,
+      "lat": 52.935,
+      "lng": -1.29,
+      "radiusKm": 6,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 5.5,
+      "baseDistanceM": 1609,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.9,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 40,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 14.48,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 00-06",
+          "startHour": 0,
+          "endHour": 6,
+          "percent": 24.94,
+          "baseFare": 5.9
+        },
+        {
+          "name": "Tariff 2 Sunday",
+          "startHour": 6,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 24.94,
+          "baseFare": 5.9
+        }
+      ],
+      "note": "이어워시(일케스턴·롱이턴) 택시 요금입니다(2026-06-22 기준). 기본 5.50파운드(1609m 포함), km당 1.24파운드, 대기 시간당 18파운드입니다. 0~6시 기본 5.90파운드, km당 1.55파운드 / 일요일 6~24시 기본 5.90파운드, km당 1.55파운드. 이어워시 의회가 승인해 2026년 6월 22일부터 시행한다고 공고한 택시 요금표입니다(법정 공고 확인, 참고용): 낮(월~토 6~24시)에는 처음 1마일까지 5.50파운드, 그 뒤 0.1마일(약 161m)마다 0.20파운드(마일당 2파운드, km당 약 1.24파운드), 대기 30초마다 0.15파운드. 자정~6시와 일요일에는 처음 1마일 5.90파운드, 0.1마일마다 0.25파운드. 공휴일에는 7.50파운드부터, 5~8명이 타면 7.20파운드부터 시작합니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://publicnoticeportal.uk/notice/statutory/6a268b071dfb429ad4e5dd2f",
+      "effective": "2026-06-22",
+      "verified": "2026-12-24",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Ilkeston",
+          "Long Eaton",
+          "Sandiacre"
+        ],
+        "exclude": [
+          "Eston",
+          "Eaton"
+        ]
+      }
+    },
+    {
+      "id": "GB-HIGHPEAK",
+      "country": "GB",
+      "region": "하이피크(벅스턴·글로솝)",
+      "regionEn": "HIGH PEAK  BUXTON  GLOSSOP",
+      "population": 91000,
+      "lat": 53.259,
+      "lng": -1.911,
+      "radiusKm": 5,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 1287,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.92,
+          "fare": 0.35
+        }
+      ],
+      "timeUnitSec": 84,
+      "timeFare": 0.35,
+      "slowSpeedKmh": 6.9,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 00-07",
+          "startHour": 0,
+          "endHour": 7,
+          "percent": 42.85,
+          "baseFare": 5
+        }
+      ],
+      "note": "하이피크(벅스턴·글로솝) 택시 요금입니다(2023-03-02 기준). 기본 3.50파운드(1287m 포함), km당 2.18파운드, 대기 시간당 15파운드입니다. 0~7시 기본 5파운드, km당 3.11파운드. 하이피크 의회가 정한 택시 요금입니다(2023년 3월 2일 시행 공고, 의회 사이트 확인): 낮(7~24시)에는 처음 0.8마일(약 1.29km)까지 3.50파운드, 그 뒤 0.1마일(약 161m)마다 0.35파운드(마일당 3.50파운드, km당 약 2.17파운드), 대기 1분마다 0.25파운드. 자정~7시와 공휴일에는 기본 5파운드, 0.1마일마다 0.50파운드. 세 번째 승객부터 한 사람에 0.52파운드, 개 1.56파운드, 바깥 짐 0.52파운드가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://highpeak.gov.uk/media/2174/Hackney-Carriage-Fares-INCREASE-NOTICE-2017/pdf/Hackney_Carriage_Fares_INCREASE-NOTICE_2017.pdf",
+      "effective": "2023-03-02",
+      "verified": "2026-12-24",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Glossop",
+          "New Mills",
+          "Chapel-en-le-Frith",
+          "Whaley Bridge",
+          "Hadfield"
+        ],
+        "exclude": [
+          "Hale",
+          "Bridge",
+          "New Mill"
         ]
       }
     },
