@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 326,
+  "version": 327,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -65586,7 +65586,7 @@
       "note": "쾰른 시 택시 요금(쾰른 택시요금령 9차 개정, 2026-06-01 시행): 기본 4.90유로(첫 34.48m 포함), km당 2.90유로, 대기 분당 0.60유로, 주야 동일. 2027-03-01부터 기본 5.00유로·km당 3.00유로로 2단계 인상이 확정되어 있으며, 5인 이상·대형택시 가산 6유로와 예약 정액요금(±20%)은 반영하지 않음.",
       "source": "https://www.stadt-koeln.de/mediaasset/content/bekanntmachungen/2026/2026.04.14_0066-01_koelner_taxitarif_2026.pdf",
       "effective": "2026-06-01",
-      "verified": "2026-11-22",
+      "verified": "2026-12-21",
       "confidence": "high",
       "match": {
         "regions": [
@@ -65608,7 +65608,26 @@
           "Wesseling",
           "Bonn"
         ]
-      }
+      },
+      "source2": "https://www.stadt-koeln.de/politik-und-verwaltung/presse/mitteilungen/28285/index.html",
+      "upcoming": [
+        {
+          "effective": "2027-03-01",
+          "set": {
+            "baseFare": 5,
+            "baseDistanceM": 33.33,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 33.33,
+                "fare": 0.1
+              }
+            ],
+            "slowSpeedKmh": 12,
+            "note": "쾰른 시 택시 요금(쾰른 택시요금령, 2027-03-01 시행, 시 공식 발표 확인): 기본 5.00유로, km당 3.00유로, 대기 분당 0.60유로, 주야 동일. 5인 이상·대형택시 가산 7유로와 예약 정액요금(±20%)은 반영하지 않음."
+          }
+        }
+      ]
     },
     {
       "id": "DE-DUSSELDORF",
@@ -66928,30 +66947,30 @@
       "symbol": "€",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 3.2,
+      "baseFare": 3.7,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": 3000,
-          "unitM": 43.48,
+          "unitM": 37.04,
           "fare": 0.1
         },
         {
           "uptoM": null,
-          "unitM": 52.63,
+          "unitM": 45.45,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 10,
+      "timeUnitSec": 8.57,
       "timeFare": 0.1,
-      "slowSpeedKmh": 15.65,
+      "slowSpeedKmh": 15.56,
       "surcharges": [
         {
           "name": "Nacht",
           "startHour": 22,
           "endHour": 6,
-          "percent": 9.61,
-          "baseFare": 3.4
+          "percent": 10,
+          "baseFare": 3.9
         },
         {
           "name": "Sonn- und Feiertage (holidays)",
@@ -66960,14 +66979,14 @@
           "days": [
             0
           ],
-          "percent": 9.61,
-          "baseFare": 3.4
+          "percent": 10,
+          "baseFare": 3.9
         }
       ],
-      "note": "하겐 택시 요금입니다(2020-01-01 기준). 기본 3.20유로, 3km까지 km당 2.30유로, 그 뒤 km당 1.90유로, 대기 시간당 36유로입니다. 22~6시 기본 3.40유로, 3km까지 km당 2.50유로, 그 뒤 km당 2.10유로 / 일요일 하루 종일 기본 3.40유로, 3km까지 km당 2.50유로, 그 뒤 km당 2.10유로. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://mittlerer-niederrhein.ihk.de/fileadmin/IHK_Mittlerer_Niederrhein/Dokumente/Verkehr_Mobilitaet_Logistik/taxitarife_nrw.pdf",
-      "effective": "2020-01-01",
-      "verified": "2026-12-16",
+      "note": "하겐 택시 요금입니다(2022년 10월 10일부터, 택시 업계 자료 기준): 기본 3.70유로, 3km까지 km당 2.70유로, 그 뒤 2.20유로, 대기 시간당 42유로. 밤 22~6시와 일요일·공휴일은 기본 3.90유로, 3km까지 km당 2.90유로, 그 뒤 2.50유로입니다. 시 규정 원문은 확인하지 못했습니다. 대형 택시 5유로 추가는 반영하지 않았습니다.",
+      "source": "https://www.derinnenspiegel.de/taxitarife/uebersicht/nordrhein-westfalen.php",
+      "effective": "2022-10-10",
+      "verified": "2026-12-21",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -66988,7 +67007,8 @@
           "Majnerckhagen",
           "mai nei er ci ha gen"
         ]
-      }
+      },
+      "source2": "https://www.taxi-rechner.de/taxitarif-hagen/12"
     },
     {
       "id": "DE-HAMM",
@@ -67003,24 +67023,24 @@
       "symbol": "€",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 3.5,
+      "baseFare": 4.5,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 40,
+          "unitM": 35.71,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 9,
+      "timeUnitSec": 8,
       "timeFare": 0.1,
-      "slowSpeedKmh": 16,
+      "slowSpeedKmh": 16.07,
       "surcharges": [
         {
           "name": "Nacht",
           "startHour": 22,
           "endHour": 6,
-          "baseFare": 4
+          "baseFare": 5
         },
         {
           "name": "Sonn- und Feiertage (holidays)",
@@ -67029,13 +67049,13 @@
           "days": [
             0
           ],
-          "baseFare": 4
+          "baseFare": 5
         }
       ],
-      "note": "함 택시 요금입니다(2022-07-01 기준). 기본 3.50유로, km당 2.50유로, 대기 시간당 40유로입니다. 22~6시 기본 4유로 / 일요일 하루 종일 기본 4유로. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://mittlerer-niederrhein.ihk.de/fileadmin/IHK_Mittlerer_Niederrhein/Dokumente/Verkehr_Mobilitaet_Logistik/taxitarife_nrw.pdf",
-      "effective": "2022-07-01",
-      "verified": "2026-12-16",
+      "note": "함 택시 요금입니다(2026년 1월부터, 택시 업계 자료 두 곳이 같은 값을 싣고 있음): 기본 4.50유로, km당 2.80유로, 대기 시간당 45유로. 밤 22~6시와 일요일·공휴일은 기본 5유로입니다. 시 규정 원문은 확인하지 못했습니다. 대형 택시 5유로 추가는 반영하지 않았습니다.",
+      "source": "https://www.taxirechner.de/ort/hamm-59063.html",
+      "effective": "2026-01-01",
+      "verified": "2026-12-21",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -67049,7 +67069,8 @@
           "Hamminkeln",
           "Khamminkel'n"
         ]
-      }
+      },
+      "source2": "https://www.derinnenspiegel.de/taxitarife/uebersicht/nordrhein-westfalen.php"
     },
     {
       "id": "DE-MUELHEIM",
@@ -79325,7 +79346,28 @@
         "exclude": [
           "Burg"
         ]
-      }
+      },
+      "verified": "2026-12-21",
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "baseFare": 5.1,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 31.25,
+                "fare": 0.1
+              }
+            ],
+            "timeUnitSec": 8.18,
+            "timeFare": 0.1,
+            "slowSpeedKmh": 13.75,
+            "source": "https://www.derinnenspiegel.de/taxitarife/uebersicht/niedersachsen.php",
+            "note": "뤼네부르크 택시 요금의 참고용 값입니다(2027년 1월부터, 택시 업계 자료 기준): 기본 5.10유로(밤 23~6시는 6.80유로), km당 3.20유로, 대기 시간당 44유로. 조례 원문은 확인하지 못했습니다. 대형 택시 7유로 추가는 반영하지 않았습니다."
+          }
+        }
+      ]
     },
     {
       "id": "DE-CELLE",
@@ -80378,29 +80420,29 @@
       "symbol": "€",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 3.5,
+      "baseFare": 4,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": 2000,
-          "unitM": 40,
+          "unitM": 28.57,
           "fare": 0.1
         },
         {
           "uptoM": null,
-          "unitM": 52.63,
+          "unitM": 45.45,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 13.33,
+      "timeUnitSec": 12,
       "timeFare": 0.1,
-      "slowSpeedKmh": 10.8,
+      "slowSpeedKmh": 8.57,
       "surcharges": [],
-      "note": "데사우로슬라우 택시 요금입니다(2017-08-01 기준). 기본 3.50유로, 2km까지 km당 2.50유로, 그 뒤 km당 1.90유로, 대기 시간당 27유로입니다. 데사우로슬라우 시가 정한 택시 요금입니다(2017년 8월 1일 시행, 그 뒤의 새 조례는 찾지 못했습니다): 기본 3.50유로, 2km까지 km당 2.50유로, 그 뒤 1.90유로, 대기 시간당 27유로. 트렁크에 짐을 실으면 1유로, 카드로 내면 1유로, 5명 이상이 타는 대형 택시는 5유로가 더 붙습니다. 오래된 요금이라 지금은 더 올랐을 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://verwaltung.dessau-rosslau.de/fileadmin/Verwaltungsportal_Dessau-Rosslau/Stadt_Buerger/Buergerservice/Stadtrecht/Taxenordnung/24.03.2022_taxenordnung_2017.pdf",
-      "effective": "2017-08-01",
-      "verified": "2026-12-22",
-      "confidence": "medium",
+      "note": "데사우로슬라우 시가 정한 택시 요금입니다(2022년 9월 시행, 시 공보 원문 확인): 기본 4.00유로, 2km까지 km당 3.50유로, 그 뒤 km당 2.20유로, 대기 시간당 30유로. 밤낮 요금이 같습니다. 트렁크에 짐을 실으면 1유로, 5명 이상이 타거나 대형 택시를 부르면 5.50유로가 붙습니다(반영하지 않음).",
+      "source": "https://verwaltung.dessau-rosslau.de/fileadmin/Verwaltungsportal_Dessau-Rosslau/Stadt_Buerger/Amtsblatt_und_Bekanntmachungen/Amtliche_Bekanntmachungen/amtlicher_Teil_Amtsblatt_2022/amtlich_08_2022.pdf",
+      "effective": "2022-09-01",
+      "verified": "2026-12-21",
+      "confidence": "high",
       "match": {
         "regions": [
           "Saxony-Anhalt",
@@ -80414,7 +80456,8 @@
         "exclude": [
           "Roßla"
         ]
-      }
+      },
+      "source2": "https://verwaltung.dessau-rosslau.de/fileadmin/Verwaltungsportal_Dessau-Rosslau/Stadt_Buerger/Buergerservice/Stadtrecht/Taxenordnung/24.03.2022_taxenordnung_2017.pdf"
     },
     {
       "id": "DE-KREIS-OSTHOLSTEIN",
@@ -81208,32 +81251,32 @@
       "symbol": "€",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 4.3,
+      "baseFare": 5,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 37.04,
+          "unitM": 29.41,
           "fare": 0.1
         }
       ],
       "timeUnitSec": 9.47,
       "timeFare": 0.1,
-      "slowSpeedKmh": 14.08,
+      "slowSpeedKmh": 11.18,
       "surcharges": [
         {
           "name": "Nachttarif 22-6",
           "startHour": 22,
           "endHour": 6,
-          "percent": 7.41,
+          "percent": 5.88,
           "baseFare": 5.3
         }
       ],
-      "note": "홀츠민덴 군(홀츠민덴·슈타트올덴도르프·보덴베르더) 택시 요금입니다(2023-03-01 기준). 기본 4.30유로, km당 2.70유로, 대기 시간당 38.01유로입니다. 22~6시 기본 5.30유로, km당 2.90유로. 홀츠민덴 군이 정한 택시 요금입니다(2023년 3월 1일 시행, 군 조례 원문 확인): 낮에는 기본 4.30유로, km당 2.70유로. 밤 22~6시에는 기본 5.30유로, km당 2.90유로. 대기는 시간당 약 38유로입니다. 타는 곳과 내리는 곳이 모두 택시 차고지 마을 밖이면 오는 거리도 같은 요금으로 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.landkreis-holzminden.de/downloads/datei/MGQ4ODdiZjllZGRiYzg0NDlncGVNK2R3MDNMSlRHeHlMVzZydEs1UEdndWhEWHNmYm5jWWU1WUw2ZFRXci92c1kyQjFCVXV4bFBDRHRLaGhRc3B4allqa2VVdXZhUm9DZDFRSUVpeEtFVVhQNERiZERUQ2c4OXkyZzlEekJveCszaVQ5YlZQUVpCekNTT3JiNW5qTWc2UjBuQnlpa0NndzdFMGVmUT09",
-      "effective": "2023-03-01",
-      "verified": "2026-12-23",
-      "confidence": "high",
+      "note": "홀츠민덴 군(홀츠민덴·슈타트올덴도르프·보덴베르더) 택시 요금입니다(2025년 여름 개정: 군 관보 목차에서 2025년 6월 23일 새 규정을 확인했고, 금액은 택시 업계 자료의 값): 기본 5.00유로, km당 3.40유로, 대기 시간당 38유로. 밤 22~6시에는 기본 5.30유로, km당 3.60유로입니다. 타는 곳과 내리는 곳이 모두 차고지 마을 밖이면 오는 거리도 붙습니다(반영하지 않음).",
+      "source": "https://www.derinnenspiegel.de/taxitarife/uebersicht/niedersachsen.php",
+      "effective": "2025-08-01",
+      "verified": "2026-12-21",
+      "confidence": "medium",
       "match": {
         "regions": [],
         "cities": [
@@ -81256,7 +81299,8 @@
           "Boden",
           "Apollensdorf"
         ]
-      }
+      },
+      "source2": "https://www.landkreis-holzminden.de/downloads/datei/OTQzMDI3ZjAwNTgwMjJhZXhuV29iRzRXcnFYUVVpZkN2Ym9FNmNVcUxYVkttT29rdkhUZGtmYmQ3NXdpd1BvWGVuNkgyVXpwampxa0lFZDZFc2paQzhyMjZsM3E2YjJ0a29nb1phUm11T2NJdjdxZXN1SXVtMjdkeEJXR09GMFVYdnRmZ09PMHBwMVdUVFhVakcwSmtaVnFNYkVkTWdQNjdtR1B4WDNNR1JzZWZoWTJCeXdZcUlWbVlWYz0"
     },
     {
       "id": "DE-LK-MAERKISCH-ODERLAND",
@@ -81336,30 +81380,31 @@
       "symbol": "€",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 4.5,
+      "baseFare": 4.8,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 40,
+          "unitM": 35.71,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 10,
+      "timeUnitSec": 9,
       "timeFare": 0.1,
-      "slowSpeedKmh": 14.4,
+      "slowSpeedKmh": 14.29,
       "surcharges": [],
-      "note": "쿡스하펜 택시 요금입니다(2022-09-01 기준). 기본 4.50유로, km당 2.50유로, 대기 시간당 36유로입니다. 쿡스하펜 시가 정한 택시 요금입니다(2022년 9월 1일 시행, 시 조례 원문 확인): 기본 4.50유로, km당 2.50유로(밤낮 같음), 대기 시간당 36유로. 자전거는 1.50유로가 붙습니다. 시 밖으로 가는 요금은 타기 전에 따로 정할 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.cuxhaven.de/_Resources/Persistent/4/a/5/c/4a5c37a1c35a9c0a26fe185da345d1b74987597c/Taxen-Tarifordnung%20ab%2001.09.2022%20-_.pdf",
-      "effective": "2022-09-01",
-      "verified": "2026-12-23",
-      "confidence": "high",
+      "note": "쿡스하펜 택시 요금입니다(2025년 개정, 택시 업계 자료 두 곳이 같은 값을 싣고 있음): 기본 4.80유로, km당 2.80유로(밤낮 같음), 대기 시간당 40유로. 새 규정 원문은 확인하지 못했습니다. 자전거 1.50유로, 휠체어 택시 10유로 추가는 반영하지 않았습니다.",
+      "source": "https://www.taxirechner.de/ort/cuxhaven-27472.html",
+      "effective": "2025-11-01",
+      "verified": "2026-12-21",
+      "confidence": "medium",
       "match": {
         "regions": [],
         "cities": [
           "Cuxhaven"
         ]
-      }
+      },
+      "source2": "https://www.derinnenspiegel.de/taxitarife/uebersicht/niedersachsen.php"
     },
     {
       "id": "DE-LK-BARNIM",
@@ -81539,29 +81584,29 @@
       "symbol": "€",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 4.1,
+      "baseFare": 4.3,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": 5000,
-          "unitM": 43.48,
+          "unitM": 40,
           "fare": 0.1
         },
         {
           "uptoM": null,
-          "unitM": 47.62,
+          "unitM": 43.48,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 10,
+      "timeUnitSec": 9.23,
       "timeFare": 0.1,
-      "slowSpeedKmh": 15.65,
+      "slowSpeedKmh": 15.6,
       "surcharges": [
         {
           "name": "Nachttarif 22-6",
           "startHour": 22,
           "endHour": 6,
-          "percent": 9.11
+          "percent": 8.35
         },
         {
           "name": "Sonn- und Feiertage (holidays)",
@@ -81570,13 +81615,13 @@
           "days": [
             0
           ],
-          "percent": 9.11
+          "percent": 8.35
         }
       ],
-      "note": "프리그니츠 군(비텐베르게·페를레베르크·프리츠발크) 택시 요금입니다(2023-10-01 기준). 기본 4.10유로, 5km까지 km당 2.30유로, 그 뒤 km당 2.10유로, 대기 시간당 36유로입니다. 22~6시 5km까지 km당 2.50유로, 그 뒤 km당 2.30유로 / 일요일 하루 종일 5km까지 km당 2.50유로, 그 뒤 km당 2.30유로. 프리그니츠 군이 정한 택시 요금입니다(2023년 10월 1일 시행, 군 관보 원문 확인): 기본 4.10유로, 낮에는 5km까지 km당 2.30유로, 그 뒤 km당 2.10유로. 밤 22~6시와 일요일·공휴일에는 5km까지 km당 2.50유로, 그 뒤 2.30유로. 대기는 시간당 36유로(멈춘 뒤 1분이 지나면 계산)입니다. 트렁크 짐은 1개에 0.50유로, 동물은 0.50유로, 5명 이상 대형 택시는 한 번 6유로가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://m.landkreis-prignitz.de/globalcontent/documents/amtsblatt/2023_amtsblatt/Amtsblatt-2023_53_vom-29.09.2023.pdf",
-      "effective": "2023-10-01",
-      "verified": "2026-12-23",
+      "note": "프리그니츠 군(비텐베르게·페를레베르크·프리츠발크)이 정한 택시 요금입니다(2025년 1월 1일 시행, 군 규정 원문 확인): 기본 4.30유로, 낮에는 5km까지 km당 2.50유로, 그 뒤 2.30유로. 밤 22~6시와 일요일·공휴일에는 5km까지 km당 2.70유로, 그 뒤 2.50유로. 대기는 시간당 39유로(멈춘 뒤 1분이 지나면 계산)입니다. 트렁크 짐과 동물은 0.50유로, 5명 이상 대형 택시는 6유로가 붙습니다(반영하지 않음).",
+      "source": "https://nachweis.landkreis-prignitz.de/globalcontent/documents/landkreis-verwaltung/kreisrecht/taxi_befoerderungsentgelte_2024.pdf",
+      "effective": "2025-01-01",
+      "verified": "2026-12-21",
       "confidence": "high",
       "match": {
         "regions": [],
@@ -81606,7 +81651,8 @@
           "Elbe",
           "Wittenberg"
         ]
-      }
+      },
+      "source2": "https://m.landkreis-prignitz.de/globalcontent/documents/amtsblatt/2023_amtsblatt/Amtsblatt-2023_53_vom-29.09.2023.pdf"
     },
     {
       "id": "DE-LK-EICHSFELD",
