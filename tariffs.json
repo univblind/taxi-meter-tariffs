@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 413,
+  "version": 414,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -108220,16 +108220,15 @@
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 16.67,
+      "timeUnitSec": 13.85,
       "timeFare": 0.1,
-      "slowSpeedKmh": 16.6,
-      "minFare": 7,
+      "slowSpeedKmh": 20,
       "surcharges": [
         {
           "name": "NOTTURNO",
           "startHour": 22,
           "endHour": 6,
-          "flat": 2.5
+          "flat": 2.8
         },
         {
           "name": "FESTIVO",
@@ -108238,13 +108237,13 @@
           "days": [
             0
           ],
-          "flat": 2.5
+          "flat": 2.8
         }
       ],
-      "note": "리보르노시 택시의 미터 요금입니다(교통규제청 자료와 지역 보도 기준). 기본 3.60유로, km당 1.30유로, 정차 시간당 약 21.6유로, 최저 7유로이며 밤 22~06시와 일요일·공휴일에는 2.50유로가 더해집니다. 호출 2유로와 시내 노선 정액 요금(역↔중심가 8유로, 역↔몬테네로 20유로 등)은 반영하지 않았습니다. 근거가 약하니 참고용으로 봐 주세요.",
-      "source": "https://bdt.autorita-trasporti.it/wp-content/uploads/dcat/D33-Importi-fissi-tariffario-TAXI-2025.csv",
+      "note": "리보르노시 공식 택시 요금입니다(시 결의 제321호, 2022년. 현지 택시 기사 누리집에 실린 표): 기본 3.60유로, 시내 km당 1.30유로, 정차 1시간 26유로, 최저 7유로. 밤 22~6시와 일요일·공휴일에는 2.80유로가 더해집니다. 시 밖 구간은 km당 1.90유로로 계산합니다. 항구 드나들기 2유로, 짐 1.50유로, 다섯 번째 승객부터 2유로는 반영하지 않았습니다.",
+      "source": "https://www.tuscanybytaxi.it/pages/tariffe.htm",
       "effective": "2022",
-      "confidence": "low",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Tuscany",
@@ -108261,7 +108260,97 @@
           "Pisa",
           "Cascina"
         ]
-      }
+      },
+      "verified": "2026-12-22",
+      "minFare": 7,
+      "beyond": [
+        {
+          "name": "Tariffa extraurbana",
+          "where": {
+            "regions": [
+              "Piedmont",
+              "Piemonte",
+              "Aosta Valley",
+              "Valle d'Aosta",
+              "Lombardy",
+              "Lombardia",
+              "Trentino",
+              "South Tyrol",
+              "Alto Adige",
+              "Veneto",
+              "Friuli-Venezia Giulia",
+              "Liguria",
+              "Emilia-Romagna",
+              "Umbria",
+              "Marche",
+              "Lazio",
+              "Latium",
+              "Abruzzo",
+              "Molise",
+              "Campania",
+              "Apulia",
+              "Puglia",
+              "Basilicata",
+              "Calabria",
+              "Sicily",
+              "Sicilia",
+              "Sardinia",
+              "Sardegna"
+            ],
+            "subregions": [
+              "Massa-Carrara",
+              "Lucca",
+              "Pistoia",
+              "Florence",
+              "Firenze",
+              "Pisa",
+              "Arezzo",
+              "Siena",
+              "Grosseto",
+              "Prato"
+            ],
+            "cities": [
+              "Vicarello",
+              "Venturina",
+              "Vada",
+              "Suvereto",
+              "Sassetta",
+              "San Vincenzo",
+              "San Piero in Campo",
+              "Rosignano Solvay-Castiglioncello",
+              "Rosignano Marittimo",
+              "Vignale Riotorto",
+              "Rio Marina",
+              "Rio nell'Elba",
+              "Portoferraio",
+              "Porto Azzurro",
+              "Piombino",
+              "Nugola",
+              "Nibbiaia",
+              "Marina di Campo",
+              "Marciana Marina",
+              "Marciana",
+              "Guasticce",
+              "Gabbro",
+              "Collesalvetti",
+              "Cecina",
+              "Cavo",
+              "Castelnuovo Misericordia",
+              "Castagneto Carducci",
+              "Capraia Isola",
+              "Capoliveri",
+              "Campiglia Marittima",
+              "Bibbona",
+              "Campo nell'Elba",
+              "La California",
+              "Donoratico",
+              "S.P. in Palazzi"
+            ]
+          },
+          "percent": 46.2,
+          "distanceOnly": true
+        }
+      ]
     },
     {
       "id": "IT-RIMINI",
@@ -109876,20 +109965,19 @@
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 40.13,
+          "unitM": 40,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 12,
+      "timeUnitSec": 12.2,
       "timeFare": 0.1,
-      "slowSpeedKmh": 12.04,
-      "minFare": 9.5,
+      "slowSpeedKmh": 11.8,
       "surcharges": [
         {
           "name": "NOTTURNO",
           "startHour": 22,
           "endHour": 6,
-          "flat": 2.1
+          "flat": 2
         },
         {
           "name": "FESTIVO",
@@ -109898,13 +109986,13 @@
           "days": [
             0
           ],
-          "flat": 2.1
+          "flat": 2
         }
       ],
-      "note": "산레모시(오스페달레티 공동) 택시의 참고 요금입니다. 교통규제청에 등록된 2023년 기본요금 3.50유로·최저 9.50유로와 표준 주행 가격으로 계산하면 km당 약 2.49유로, 정차 시간당 약 30유로입니다. 밤과 휴일 추가금은 2022년 규제청 의견서에 적힌 2.10유로를 넣었습니다. 밤 시간은 문서에 없어 이탈리아에서 흔한 22~06시로 넣었습니다. 콜롬보 광장에서 병원까지 8유로, 아웃렛까지 20유로의 정액도 있습니다(2022년 기준). 짐 1.10유로, 5번째 승객부터 2.10유로는 반영하지 않았습니다.",
-      "source": "https://www.autorita-trasporti.it/wp-content/uploads/2022/09/Parere-n.-10_2022_signed.pdf",
-      "effective": "2023",
-      "confidence": "low",
+      "note": "산레모시 공식 택시 요금입니다(콜택시 조합 공시, 2023년 1월 28일부터): 기본 3.50유로, km당 2.50유로, 정차 1시간 29.50유로, 최저 9.50유로. 밤 22~6시와 일요일·공휴일 낮에는 2유로가 더해집니다. 돌아오는 운행에는 km당 1.25유로가 적용됩니다. 짐 1유로는 반영하지 않았습니다.",
+      "source": "https://radiotaxisanremo.com/en/rates/",
+      "effective": "2023-01-28",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Liguria"
@@ -109914,8 +110002,8 @@
           "San Remo"
         ]
       },
-      "source2": "https://bdt.autorita-trasporti.it/wp-content/uploads/dcat/D34-Prezzo-TAXI-corsa-standard-lunga-breve-2024-v2.csv",
-      "verified": "2026-12-22"
+      "verified": "2026-12-22",
+      "minFare": 9.5
     },
     {
       "id": "IT-STRESA",
@@ -110098,23 +110186,45 @@
       "symbol": "€",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 6.41,
+      "baseFare": 5,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 57.41,
-          "fare": 0.1
+          "unitM": 90,
+          "fare": 0.15
         }
       ],
-      "timeUnitSec": 12,
-      "timeFare": 0.1,
-      "slowSpeedKmh": 17.22,
-      "surcharges": [],
-      "note": "레체시 택시의 참고 요금입니다. 이탈리아 교통규제청에 등록된 표준 주행 가격 두 가지로 거꾸로 계산한 값입니다(2008년 요금). 기본 6.41유로, km당 약 1.74유로, 정차 시간당 약 30유로입니다. 2008년 요금이 마지막으로 등록된 것이라 지금은 더 비쌀 수 있습니다. 밤·휴일 추가금은 금액을 확인하지 못해 넣지 않았으니 그 시간에는 실제 요금이 더 나올 수 있습니다.",
-      "source": "https://bdt.autorita-trasporti.it/wp-content/uploads/dcat/D34-Prezzo-TAXI-corsa-standard-lunga-breve-2024-v2.csv",
+      "timeUnitSec": 12.86,
+      "timeFare": 0.15,
+      "slowSpeedKmh": 25.2,
+      "surcharges": [
+        {
+          "name": "NOTTURNO",
+          "startHour": 21,
+          "endHour": 24,
+          "flat": 3
+        },
+        {
+          "name": "NOTTURNO",
+          "startHour": 0,
+          "endHour": 6,
+          "flat": 5
+        },
+        {
+          "name": "FESTIVO",
+          "startHour": 6,
+          "endHour": 21,
+          "days": [
+            0
+          ],
+          "flat": 3
+        }
+      ],
+      "note": "레체 택시 회사 세 곳이 공시한 요금입니다(2008년 시 결의 제296호 기준으로 지금도 쓰는 표): 기본 5유로, 90m마다 0.15유로(km당 약 1.67유로), 정차 1분 0.70유로, 최저 10유로. 밤 21~24시 3유로, 0~6시 5유로, 일요일·공휴일 3유로가 더해집니다. 짐 1유로는 반영하지 않았습니다.",
+      "source": "https://www.cooperativataxilecce.it/pagina/trasparenza-sulle-tariffe",
       "effective": "2008",
-      "confidence": "low",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Apulia",
@@ -110132,7 +110242,10 @@
           "San Cesario di Lecce",
           "San Donato di Lecce"
         ]
-      }
+      },
+      "verified": "2026-12-22",
+      "minFare": 10,
+      "source2": "https://www.taxincclecce.it/tariffe.html"
     },
     {
       "id": "IT-CAVALLINOTREPORTI",
@@ -110809,25 +110922,35 @@
       "baseDistanceM": 0,
       "distanceTiers": [
         {
-          "uptoM": 5000,
-          "unitM": 55.13,
-          "fare": 0.1
-        },
-        {
           "uptoM": null,
-          "unitM": 60.9,
+          "unitM": 55.56,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 12,
+      "timeUnitSec": 14.01,
       "timeFare": 0.1,
-      "slowSpeedKmh": 18.27,
-      "minFare": 8.5,
-      "surcharges": [],
-      "note": "아스티시 택시의 참고 요금입니다. 이탈리아 교통규제청에 등록된 기본요금·최저요금과 표준 주행 가격 두 가지로 거꾸로 계산한 값입니다(2014년 요금). 기본 4.00유로, 5km까지 km당 약 1.81유로, 그 뒤 약 1.64유로, 정차 시간당 약 30유로, 최저 8.50유로입니다. 밤·휴일 추가금은 금액을 확인하지 못해 넣지 않았으니 그 시간에는 실제 요금이 더 나올 수 있습니다.",
-      "source": "https://bdt.autorita-trasporti.it/wp-content/uploads/dcat/D34-Prezzo-TAXI-corsa-standard-lunga-breve-2024-v2.csv",
+      "slowSpeedKmh": 14.28,
+      "surcharges": [
+        {
+          "name": "NOTTURNO",
+          "startHour": 22,
+          "endHour": 6,
+          "flat": 3
+        },
+        {
+          "name": "FESTIVO",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "flat": 3
+        }
+      ],
+      "note": "아스티시 공식 택시 요금입니다(현지 택시 회사 공시): 기본 4유로, 승객을 태우고 떠나는 운행 km당 1.80유로, 정차 1시간 25.70유로, 최저 8.50유로. 밤 22~6시와 일요일·공휴일에는 3유로가 더해집니다. 돌아오는 길 등에 쓰는 km당 0.90유로 요금과 짐 1유로는 반영하지 않았습니다.",
+      "source": "https://www.taxiasti.com/tariffe/",
       "effective": "2014",
-      "confidence": "low",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Piedmont",
@@ -110862,7 +110985,9 @@
           "San Sebastiano Curone",
           "Calasca-Castiglione"
         ]
-      }
+      },
+      "verified": "2026-12-22",
+      "minFare": 8.5
     },
     {
       "id": "IT-BOLZANO",
@@ -111452,18 +111577,34 @@
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 57.47,
-          "fare": 0.1
+          "unitM": 100,
+          "fare": 0.24
         }
       ],
-      "timeUnitSec": 12,
+      "timeUnitSec": 14.4,
       "timeFare": 0.1,
-      "slowSpeedKmh": 17.24,
-      "surcharges": [],
-      "note": "마테라시 택시의 참고 요금입니다. 이탈리아 교통규제청에 등록된 기본요금과 표준 주행 가격 두 가지로 거꾸로 계산한 값입니다(2023년 요금). 기본 3.00유로, km당 약 1.74유로, 정차 시간당 약 30유로입니다. 밤·휴일 추가금은 금액을 확인하지 못해 넣지 않았으니 그 시간에는 실제 요금이 더 나올 수 있습니다.",
-      "source": "https://bdt.autorita-trasporti.it/wp-content/uploads/dcat/D34-Prezzo-TAXI-corsa-standard-lunga-breve-2024-v2.csv",
+      "slowSpeedKmh": 10.42,
+      "surcharges": [
+        {
+          "name": "NOTTURNO",
+          "startHour": 22,
+          "endHour": 6,
+          "baseFare": 6
+        },
+        {
+          "name": "FESTIVO",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "baseFare": 6
+        }
+      ],
+      "note": "마테라 택시 회사가 공시한 요금입니다: 기본 3유로, 100m마다 0.24유로(km당 2.40유로), 정차 1시간 25유로. 밤 22~6시와 일요일·공휴일 낮에는 기본 6유로, 휴일 밤에는 기본 7.20유로입니다. 짐 1유로는 반영하지 않았습니다. 바리 역·공항 110유로, 알타무라 50유로 같은 정액도 있습니다.",
+      "source": "https://www.nccmaterataxi.it/tariffario-taxi/",
       "effective": "2023",
-      "confidence": "low",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Basilicata"
@@ -111471,7 +111612,9 @@
         "cities": [
           "Matera"
         ]
-      }
+      },
+      "verified": "2026-12-22",
+      "source2": "https://www.radiolaser.it/cna-trasporto-persone-plauso-allamministrazione-comunale-matera/"
     },
     {
       "id": "IT-CHIETI",
@@ -112038,24 +112181,37 @@
       "baseDistanceM": 0,
       "distanceTiers": [
         {
-          "uptoM": 5000,
-          "unitM": 78.53,
-          "fare": 0.1
-        },
-        {
           "uptoM": null,
-          "unitM": 91.46,
-          "fare": 0.1
+          "unitM": 100,
+          "fare": 0.12
         }
       ],
-      "timeUnitSec": 12.86,
+      "timeUnitSec": 13.33,
       "timeFare": 0.1,
-      "slowSpeedKmh": 25.61,
-      "surcharges": [],
-      "note": "라메치아테르메시 택시의 참고 요금입니다. 이탈리아 교통규제청에 등록된 기본요금과 표준 주행 가격 두 가지로 거꾸로 계산한 값입니다(2016년 요금). 기본 4.00유로, 5km까지 km당 약 1.27유로, 그 뒤 약 1.09유로, 정차 시간당 약 28유로입니다. 밤·휴일 추가금은 금액을 확인하지 못해 넣지 않았으니 그 시간에는 실제 요금이 더 나올 수 있습니다.",
-      "source": "https://bdt.autorita-trasporti.it/wp-content/uploads/dcat/D34-Prezzo-TAXI-corsa-standard-lunga-breve-2024-v2.csv",
+      "slowSpeedKmh": 22.5,
+      "surcharges": [
+        {
+          "name": "NOTTURNO",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 30,
+          "baseFare": 5.2
+        },
+        {
+          "name": "FESTIVO",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 30,
+          "baseFare": 5.2
+        }
+      ],
+      "note": "라메치아테르메 콜택시 조합이 공시한 요금입니다: 기본 4유로, km당 1.20유로, 정차 1분 0.45유로, 최저 10유로. 밤 22~6시(겨울에는 21시부터)와 일요일·공휴일에는 기본 5.20유로, km당 1.56유로입니다. 공항과 중앙역 사이는 10유로 정액입니다. 짐 1유로는 반영하지 않았고, 먼 거리는 정액으로 부르는 회사가 많습니다.",
+      "source": "https://www.radiotaxilamezia.com/tariffe.asp",
       "effective": "2016",
-      "confidence": "low",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Calabria"
@@ -112063,7 +112219,10 @@
         "cities": [
           "Lamezia Terme"
         ]
-      }
+      },
+      "verified": "2026-12-22",
+      "minFare": 10,
+      "source2": "https://www.taxilamezia.online/taxi-lamezia-terme-tariffe/"
     },
     {
       "id": "IT-MACERATA",
@@ -113865,19 +114024,34 @@
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 115.56,
+          "unitM": 111.11,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 16.36,
+      "timeUnitSec": 18,
       "timeFare": 0.1,
-      "slowSpeedKmh": 25.42,
-      "minFare": 6.5,
-      "surcharges": [],
-      "note": "트라파니시 택시의 참고 요금입니다. 이탈리아 교통규제청에 등록된 기본요금·최저요금과 표준 주행 가격 두 가지로 거꾸로 계산한 값입니다(2024년 요금). 기본 3.00유로, km당 약 0.87유로, 정차 시간당 약 22유로, 최저 6.50유로입니다. 밤·휴일 추가금은 금액을 확인하지 못해 넣지 않았으니 그 시간에는 실제 요금이 더 나올 수 있습니다. 호출 1.50유로는 반영하지 않았습니다.",
-      "source": "https://bdt.autorita-trasporti.it/wp-content/uploads/dcat/D34-Prezzo-TAXI-corsa-standard-lunga-breve-2024-v2.csv",
+      "slowSpeedKmh": 22.22,
+      "surcharges": [
+        {
+          "name": "NOTTURNO",
+          "startHour": 22,
+          "endHour": 6,
+          "flat": 2
+        },
+        {
+          "name": "FESTIVO",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "flat": 1.5
+        }
+      ],
+      "note": "트라파니시 공식 택시 요금입니다(현지 택시 회사 두 곳이 같은 표를 공시): 기본 3유로, 시내 km당 0.90유로, 정차 1시간 20유로, 최저 6유로. 밤 22~6시 2유로, 일요일·공휴일 낮 1.50유로가 더해집니다(휴일 밤은 2.50유로). 시 밖 구간은 km당 1.50유로로 계산합니다. 비르지 공항과 트라파니 사이는 35유로 정액이고, 공항에서 다른 곳으로 가면 최저 14.50유로입니다. 전화 호출 1.50유로와 두 번째 짐부터 0.50유로는 반영하지 않았습니다.",
+      "source": "https://www.siciltaxi.it/tariffario/",
       "effective": "2024",
-      "confidence": "low",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Sicily",
@@ -113886,7 +114060,109 @@
         "cities": [
           "Trapani"
         ]
-      }
+      },
+      "verified": "2026-12-22",
+      "minFare": 6,
+      "beyond": [
+        {
+          "name": "Tariffa extraurbana",
+          "where": {
+            "regions": [
+              "Piedmont",
+              "Piemonte",
+              "Aosta Valley",
+              "Valle d'Aosta",
+              "Lombardy",
+              "Lombardia",
+              "Trentino",
+              "South Tyrol",
+              "Alto Adige",
+              "Veneto",
+              "Friuli-Venezia Giulia",
+              "Liguria",
+              "Emilia-Romagna",
+              "Tuscany",
+              "Toscana",
+              "Umbria",
+              "Marche",
+              "Lazio",
+              "Latium",
+              "Abruzzo",
+              "Molise",
+              "Campania",
+              "Apulia",
+              "Puglia",
+              "Basilicata",
+              "Calabria",
+              "Sardinia",
+              "Sardegna"
+            ],
+            "subregions": [
+              "Palermo",
+              "Messina",
+              "Agrigento",
+              "Caltanissetta",
+              "Enna",
+              "Catania",
+              "Ragusa",
+              "Syracuse",
+              "Siracusa"
+            ],
+            "cities": [
+              "Vita",
+              "San Ciro-Ulmi-Filci",
+              "San Vito Lo Capo",
+              "Santa Ninfa",
+              "Salemi",
+              "Salaparuta",
+              "Nuovo Centro Urbano Poggioreale",
+              "Pizzolungo",
+              "Petrosino",
+              "Partanna",
+              "Pantelleria",
+              "Paceco",
+              "Mazara del Vallo",
+              "Marsala",
+              "Marinella",
+              "Marettimo",
+              "Marausa",
+              "Locogrande",
+              "Kamma",
+              "Guarrato",
+              "Nuova Gibellina",
+              "Favignana",
+              "Erice",
+              "Custonaci",
+              "Crocevie",
+              "Ciavolo",
+              "Chiesanuova",
+              "Castelvetrano",
+              "Castelluzzo",
+              "Castellammare del Golfo",
+              "Campobello di Mazara",
+              "Calatafimi",
+              "Alcamo",
+              "Valderice",
+              "Buseto Palizzolo",
+              "Triscina",
+              "Tre Fontane",
+              "Casa Santa",
+              "Rilievo",
+              "Sasi",
+              "Mazara II",
+              "Tonnara di Bonagia",
+              "Scauri",
+              "Salinagrande",
+              "Rigaletta",
+              "Palma",
+              "Nubia"
+            ]
+          },
+          "percent": 66.7,
+          "distanceOnly": true
+        }
+      ],
+      "source2": "https://www.serviziotaxitrapani.com/tariffe-taxi/"
     },
     {
       "id": "IT-AVELLINO",
@@ -114553,7 +114829,7 @@
       "note": "콰르투산텔레나(칼리아리 옆) 택시 요금입니다(2026-11-01 기준). 기본 3유로, km당 1.10유로, 대기 시간당 26유로, 최저 6유로입니다. 22~7시 3유로 추가 / 일요일 7~22시 3유로 추가. 콰르투산텔레나의 현행 택시 요금입니다(2026년 이탈리아 교통규제청 의견서에서 확인): 기본 3유로, 시내 km당 1.10유로, 대기 시간당 26유로, 최저 6유로. 밤 22~7시와 공휴일은 3유로가 더 붙습니다. 공항에서 타면 최저 17유로입니다. 시가 인상안(기본 3.20유로·여름 4.50유로, km당 1.30유로)을 냈는데, 시행됐는지는 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
       "source": "https://www.autorita-trasporti.it/wp-content/uploads/2026/11/Parere-n.-77_2026_signed.pdf",
       "effective": "2026-11-01",
-      "verified": "2026-12-21",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -114565,7 +114841,8 @@
           "Quartu Sant’Elena",
           "Quartu Sant Elena"
         ]
-      }
+      },
+      "source2": "https://www.taxiamico.com/tariffe/"
     },
     {
       "id": "IT-GRAGNANO",
