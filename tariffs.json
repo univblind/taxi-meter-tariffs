@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 371,
+  "version": 372,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -41835,8 +41835,8 @@
       "currency": "EGP",
       "symbol": "E£",
       "decimals": 2,
-      "baseFare": 15,
-      "baseDistanceM": 1000,
+      "baseFare": 26,
+      "baseDistanceM": 6000,
       "distanceTiers": [
         {
           "uptoM": null,
@@ -41844,13 +41844,13 @@
           "fare": 0.5
         }
       ],
-      "timeUnitSec": 163.64,
-      "timeFare": 0.5,
-      "slowSpeedKmh": 2.44,
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
       "surcharges": [],
-      "note": "샤르키야주(자가지그 등) 택시 요금입니다: 처음 1km까지 15이집트 파운드, 그 뒤 km당 4.50파운드, 대기 첫 시간 11파운드. 2026년 3월 10일 값입니다. 12월 10일부터 요금을 10% 올린다고 발표했지만 새 택시 요금표는 찾지 못했으니, 실제로는 10%쯤 더 나올 수 있습니다.",
-      "source": "https://www.masrawy.com/news/news_regions/details/2026/3/10/2955284/",
-      "effective": "2026-03-10",
+      "note": "샤르키야주(자가지그 등) 도시 안 택시는 거리와 상관없이 26이집트 파운드입니다(2026년 12월 10일, 주지사 결정). 앱은 6km까지 26파운드, 그보다 멀리 가면 카이로의 km당 4.5파운드를 빌려 어림합니다. 시내에서 26파운드보다 높게 나오면 26파운드를 기준으로 보세요. 먼 곳은 타기 전에 값을 정하세요.",
+      "source": "https://www.youm7.com/story/2026/12/10/x/7650167",
+      "effective": "2026-12-10",
       "confidence": "low",
       "match": {
         "regions": [
@@ -41879,7 +41879,8 @@
           "شرم الشيخ",
           "Naama Bay"
         ]
-      }
+      },
+      "verified": "2026-12-21"
     },
     {
       "id": "EG-ALEXANDRIA",
@@ -173977,7 +173978,9 @@
           "Kabupaten Lingga",
           "Dabo",
           "Kepulauan Anambas",
-          "Kabupaten Kepulauan Anambas"
+          "Kabupaten Kepulauan Anambas",
+          "Tanjung Balai",
+          "Ranai Kota"
         ]
       }
     },
@@ -174204,6 +174207,329 @@
         ],
         "wholeRegion": true
       }
+    },
+    {
+      "id": "IN-ANDHRA",
+      "country": "IN",
+      "region": "안드라프라데시주(비자야와다·비샤카파트남)",
+      "regionEn": "VIJAYAWADA  ANDHRA PRADESH",
+      "population": 1143000,
+      "lat": 16.5062,
+      "lng": 80.648,
+      "radiusKm": 45,
+      "currency": "INR",
+      "symbol": "₹",
+      "decimals": 0,
+      "baseFare": 20,
+      "baseDistanceM": 1600,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 1.1
+        }
+      ],
+      "timeUnitSec": 132,
+      "timeFare": 1.1,
+      "slowSpeedKmh": 2.73,
+      "surcharges": [
+        {
+          "name": "NIGHT",
+          "startHour": 23,
+          "endHour": 5,
+          "percent": 50
+        }
+      ],
+      "note": "안드라프라데시 주정부가 고시한 오토릭샤 요금입니다(2014년 2월 14일 고시 제20호): 처음 1.6km 20루피, 그 뒤 km당 11루피, 대기 1분당 0.50루피, 밤 11시~오전 5시 1.5배. 그 뒤에 나온 새 고시를 찾지 못했습니다. 오래된 값이라 실제로는 더 부르는 경우가 많을 수 있으니 타기 전에 값을 확인하세요. 짐 요금은 반영하지 않았습니다.",
+      "source": "https://www.transport.telangana.gov.in/html/pdf/go-ms-no-20-dated-14-02-2014.PDF",
+      "source2": "https://hyderabadmail.com/hyderabad-telangana-auto-fare-30-minimum-14-per-km/",
+      "effective": "2014-02-14",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Andhra Pradesh",
+          "ఆంధ్రప్రదేశ్",
+          "आन्ध्र प्रदेश",
+          "आंध्र प्रदेश"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "IN-R-BIHAR",
+      "country": "IN",
+      "region": "비하르주(무자파르푸르·가야·다르방가·바갈푸르)",
+      "regionEn": "MUZAFFARPUR  BIHAR",
+      "population": 394000,
+      "lat": 26.1209,
+      "lng": 85.3647,
+      "radiusKm": 25,
+      "currency": "INR",
+      "symbol": "₹",
+      "decimals": 0,
+      "baseFare": 20.7,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 96.62,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "NIGHT",
+          "startHour": 22,
+          "endHour": 5,
+          "percent": 33.33
+        }
+      ],
+      "note": "비하르주 교통국이 2026년 12월 11일에 낸 요금안으로 어림한 참고 요금입니다(아직 확정 전이며 한 달 동안 의견을 받습니다). 무자파르푸르·가야·다르방가·바갈푸르의 휘발유 오토릭샤와 전동 릭샤를 한 대 전체로 탈 때: 처음 2km 20.70루피, 그 뒤 km당 10.35루피, 밤 10시~오전 5시 km당 3.45루피 추가. 천연가스 오토릭샤는 17.25루피, km당 8.63루피입니다. 작은 도시는 이보다 조금 쌉니다. 합승은 한 사람 값이 따로 있습니다. 타기 전에 값을 확인하세요.",
+      "source": "https://deshajtimes.com/news/bihar/muzaffarpur/bihar-auto-fare-transport-department-draft-new-rates/355932/",
+      "source2": "https://news4nation.com/bihar/patna/bihar-proposes-new-auto-e-rickshaw-and-tata-magic-fares-606306",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Bihar",
+          "बिहार"
+        ],
+        "exclude": [
+          "Patna",
+          "पटना"
+        ],
+        "wholeRegion": true
+      },
+      "review": {
+        "on": "2027-01-15",
+        "why": "비하르주 요금안(2026-12-11 공고, 의견 접수 한 달) 확정 여부와 파트나 요금 확인"
+      }
+    },
+    {
+      "id": "EG-GIZA",
+      "country": "EG",
+      "region": "기자(10월 6일 시·셰이크자이드)",
+      "regionEn": "GIZA",
+      "population": 4367343,
+      "lat": 30.0094,
+      "lng": 31.2086,
+      "radiusKm": 20,
+      "currency": "EGP",
+      "symbol": "E£",
+      "decimals": 2,
+      "baseFare": 17,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 111.11,
+          "fare": 0.5
+        }
+      ],
+      "timeUnitSec": 51.43,
+      "timeFare": 0.5,
+      "slowSpeedKmh": 7.78,
+      "surcharges": [],
+      "note": "기자주 택시는 카이로와 같은 요금을 쓴다고 알려져 있어 카이로의 새 요금(2026년 12월 10일)을 넣었습니다: 처음 1km 17이집트 파운드, 그 뒤 km당 4.50파운드, 대기 1시간 35파운드. 이 주가 따로 발표한 택시 요금표는 찾지 못했습니다.",
+      "source": "https://www.egypttelegraph.com/304459",
+      "effective": "2026-12-10",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Giza",
+          "Giza Governorate",
+          "الجيزة",
+          "محافظة الجيزة"
+        ],
+        "wholeRegion": true
+      },
+      "source2": "https://5khtawat.com/%D8%AA%D8%B9%D8%B1%D9%8A%D9%81%D8%A9-%D8%A7%D9%84%D8%AA%D8%A7%D9%83%D8%B3%D9%8A-%D8%A7%D9%84%D8%A7%D8%A8%D9%8A%D8%B6-%D9%81%D9%8A-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9/"
+    },
+    {
+      "id": "EG-QALYUBIA",
+      "country": "EG",
+      "region": "칼리우비아(슈브라엘케이마·반하)",
+      "regionEn": "SHUBRA EL KHEIMA  QALYUBIA",
+      "population": 1240289,
+      "lat": 30.1286,
+      "lng": 31.2422,
+      "radiusKm": 20,
+      "currency": "EGP",
+      "symbol": "E£",
+      "decimals": 2,
+      "baseFare": 17,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 111.11,
+          "fare": 0.5
+        }
+      ],
+      "timeUnitSec": 51.43,
+      "timeFare": 0.5,
+      "slowSpeedKmh": 7.78,
+      "surcharges": [],
+      "note": "칼리우비아주 택시는 카이로와 같은 요금을 쓴다고 알려져 있어 카이로의 새 요금(2026년 12월 10일)을 넣었습니다: 처음 1km 17이집트 파운드, 그 뒤 km당 4.50파운드, 대기 1시간 35파운드. 이 주가 따로 발표한 택시 요금표는 찾지 못했습니다.",
+      "source": "https://www.egypttelegraph.com/304459",
+      "effective": "2026-12-10",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Qalyubia",
+          "Qalyubia Governorate",
+          "Al Qalyubia",
+          "القليوبية",
+          "محافظة القليوبية"
+        ],
+        "wholeRegion": true
+      },
+      "source2": "https://5khtawat.com/%D8%AA%D8%B9%D8%B1%D9%8A%D9%81%D8%A9-%D8%A7%D9%84%D8%AA%D8%A7%D9%83%D8%B3%D9%8A-%D8%A7%D9%84%D8%A7%D8%A8%D9%8A%D8%B6-%D9%81%D9%8A-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9/"
+    },
+    {
+      "id": "EG-BENISUEF",
+      "country": "EG",
+      "region": "베니수에프",
+      "regionEn": "BENI SUEF",
+      "population": 248148,
+      "lat": 29.0744,
+      "lng": 31.0979,
+      "radiusKm": 15,
+      "currency": "EGP",
+      "symbol": "E£",
+      "decimals": 2,
+      "baseFare": 25,
+      "baseDistanceM": 6000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 111.11,
+          "fare": 0.5
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "베니수에프 시내 택시는 거리와 상관없이 25이집트 파운드입니다(2026년 12월 인상 뒤, 이전 23파운드). 앱은 6km까지 25파운드, 그보다 멀리 가면 카이로의 km당 4.5파운드를 빌려 어림합니다. 시내에서 25파운드보다 높게 나오면 25파운드를 기준으로 보세요. 먼 곳은 타기 전에 값을 정하세요.",
+      "source": "https://www.vetogate.com/5790940",
+      "effective": "2026-12-10",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Beni Suef",
+          "Beni Suef Governorate",
+          "Bani Suwayf",
+          "بني سويف",
+          "محافظة بني سويف"
+        ],
+        "wholeRegion": true
+      },
+      "verified": "2026-12-21"
+    },
+    {
+      "id": "EG-ARISH",
+      "country": "EG",
+      "region": "북시나이(아리시)",
+      "regionEn": "EL ARISH",
+      "population": 199243,
+      "lat": 31.1316,
+      "lng": 33.7984,
+      "radiusKm": 15,
+      "currency": "EGP",
+      "symbol": "E£",
+      "decimals": 2,
+      "baseFare": 27.5,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 181.82,
+          "fare": 0.5
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "아리시 시내 대절 택시 요금입니다(2026년 12월 10일, 북시나이주): 시내 순환 구간 27.50이집트 파운드, 시청 광장에서 리사·마즈라아 33파운드, 마사이드·시나이대학교 38.50파운드. 구간마다 값이 정해져 있어서 앱은 3km까지 27.50파운드, 그 뒤 km당 2.75파운드로 어림합니다. 다른 도시로 갈 때는 타기 전에 값을 정하세요.",
+      "source": "https://www.elbalad.news/7212272",
+      "effective": "2026-12-10",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "North Sinai",
+          "North Sinai Governorate",
+          "شمال سيناء",
+          "محافظة شمال سيناء"
+        ],
+        "wholeRegion": true
+      },
+      "verified": "2026-12-21"
+    },
+    {
+      "id": "CO-SOACHA",
+      "country": "CO",
+      "region": "소아차",
+      "regionEn": "SOACHA",
+      "population": 655025,
+      "lat": 4.5794,
+      "lng": -74.2168,
+      "radiusKm": 8,
+      "currency": "COP",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 0,
+      "baseFare": 4500,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 159
+        }
+      ],
+      "timeUnitSec": 24,
+      "timeFare": 159,
+      "slowSpeedKmh": 15,
+      "minFare": 8000,
+      "surcharges": [
+        {
+          "name": "RECARGO NOCTURNO",
+          "startHour": 20,
+          "endHour": 5,
+          "flat": 3800
+        },
+        {
+          "name": "RECARGO DOMINICAL/FESTIVO",
+          "startHour": 5,
+          "endHour": 20,
+          "days": [
+            0
+          ],
+          "flat": 3800
+        }
+      ],
+      "note": "소아차 택시는 시와 택시 회사가 보고타와 같은 요금을 쓰기로 합의해, 보고타의 2026년 요금을 넣었습니다: 기본 4,500페소, 100m 또는 대기 24초마다 159페소, 최저 8,000페소, 밤 8시~오전 5시와 일요일·공휴일 3,800페소 추가. 소아차시가 2026년에 따로 낸 요금표는 찾지 못했습니다. 요금은 미터기로만 받게 되어 있습니다.",
+      "source": "https://www.noticiasrcn.com/economia/asi-quedo-el-recargo-del-aeropuerto-y-la-unidad-por-cada-cien-metros-en-los-taxis-para-2026-992479",
+      "effective": "2026-02-12",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Cundinamarca"
+        ],
+        "cities": [
+          "Soacha"
+        ]
+      },
+      "source2": "https://periodismopublico.com/tarifas-de-transporte-entre-soacha-y-bogota-por-la-autopista-sur"
     }
   ]
 }
