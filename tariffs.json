@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 359,
+  "version": 360,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -170680,6 +170680,314 @@
         ],
         "cities": [
           "Manresa"
+        ]
+      }
+    },
+    {
+      "id": "PL-GORZOW",
+      "country": "PL",
+      "region": "고주프비엘코폴스키",
+      "regionEn": "GORZOW WIELKOPOLSKI",
+      "population": 115000,
+      "lat": 52.7368,
+      "lng": 15.2288,
+      "radiusKm": 9,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 28.57,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 17.14,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 42.86,
+          "baseFare": 7
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 42.86,
+          "baseFare": 7
+        }
+      ],
+      "note": "고주프 택시 회사 Panorama Taxi가 공시한 요금입니다: 기본 7즈워티, km당 3.5즈워티, 밤 22~06시와 일요일·공휴일 km당 5즈워티, 대기 시간당 60즈워티. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "http://panoramataxi.pl/cennik/",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Lubusz",
+          "Lubuskie",
+          "Lubusz Voivodeship",
+          "Województwo lubuskie"
+        ],
+        "cities": [
+          "Gorzów Wielkopolski",
+          "Gorzow Wielkopolski"
+        ]
+      }
+    },
+    {
+      "id": "PL-PILA",
+      "country": "PL",
+      "region": "피와",
+      "regionEn": "PILA",
+      "population": 70000,
+      "lat": 53.151,
+      "lng": 16.7383,
+      "radiusKm": 9,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 7.2,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 16.67,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 9
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 9
+        }
+      ],
+      "note": "피와 택시 회사 White Taxi가 공시한 요금입니다: 기본 9즈워티, km당 3즈워티, 밤 22~06시와 일요일·공휴일 km당 4.5즈워티, 대기 시간당 50즈워티. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://pila.whitetaxi.pl/cennik",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Greater Poland",
+          "Wielkopolskie",
+          "Greater Poland Voivodeship",
+          "Województwo wielkopolskie"
+        ],
+        "cities": [
+          "Piła"
+        ]
+      }
+    },
+    {
+      "id": "PL-ZAMOSC",
+      "country": "PL",
+      "region": "자모시치",
+      "regionEn": "ZAMOSC",
+      "population": 59000,
+      "lat": 50.723,
+      "lng": 23.2519,
+      "radiusKm": 9,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 41.67,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 16.67,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 7
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 7
+        }
+      ],
+      "note": "자모시치 택시 회사 White Taxi가 공시한 요금입니다(날짜가 없어 참고용): 기본 7즈워티, km당 2.4즈워티, 밤 22~06시와 일요일·공휴일 km당 3.6즈워티, 대기 시간당 40즈워티. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://zamosc.whitetaxi.pl/cennik",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Lublin",
+          "Lubelskie",
+          "Lublin Voivodeship",
+          "Województwo lubelskie"
+        ],
+        "cities": [
+          "Zamość",
+          "Zamosc"
+        ]
+      }
+    },
+    {
+      "id": "PL-NOWYSACZ",
+      "country": "PL",
+      "region": "노비송치",
+      "regionEn": "NOWY SACZ",
+      "population": 80000,
+      "lat": 49.6218,
+      "lng": 20.6971,
+      "radiusKm": 9,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 14,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 20,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 12,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 14
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 14
+        }
+      ],
+      "note": "노비송치 시의회가 2022년 9월 정한 최고 요금입니다: 기본 14즈워티, km당 5즈워티, 밤 22~06시와 일요일·공휴일 km당 7.5즈워티, 대기 시간당 60즈워티. 최고 요금이라 실제로는 더 싼 회사가 많을 수 있습니다. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://nowy-sacz.eska.pl/w-nowym-saczu-zaplacimy-wiecej-za-przejazd-taksowka-tak-zdecydowala-rada-miasta-aa-E4Rm-wo9N-pXJC.html",
+      "source2": "https://miastons.pl/nowy-sacz/taksowki-w-nowym-saczu-100-w-gore-decyzja-w-rekach-radnych/",
+      "effective": "2022-09",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Lesser Poland",
+          "Małopolskie",
+          "Lesser Poland Voivodeship",
+          "Województwo małopolskie"
+        ],
+        "cities": [
+          "Nowy Sącz",
+          "Nowy Sacz"
+        ]
+      }
+    },
+    {
+      "id": "ES-BENIDORM",
+      "country": "ES",
+      "region": "베니도름",
+      "regionEn": "BENIDORM",
+      "population": 75000,
+      "lat": 38.5411,
+      "lng": -0.1225,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 9.8,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.68,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 21.07,
+      "minFare": 5,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 (noche)",
+          "startHour": 21,
+          "endHour": 7,
+          "percent": 13.73,
+          "baseFare": 4.25
+        },
+        {
+          "name": "Tarifa 2 (sábados, domingos y festivos)",
+          "startHour": 7,
+          "endHour": 21,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 13.73,
+          "baseFare": 4.25
+        }
+      ],
+      "note": "베니도름 택시 단체가 게시한 2026년 시내 요금입니다: 평일 07~21시 기본 3.60유로, km당 1.02유로, 대기 시간당 21.49유로, 최저 5유로. 밤 21~07시와 토·일·공휴일은 기본 4.25유로, km당 1.16유로, 대기 시간당 26.08유로, 최저 5.50유로입니다. 5번째 좌석부터 3유로, 테라 미티카·테라 나투라 공원 2.35유로, 12월 24·31일 밤 3유로는 반영하지 않았습니다.",
+      "source": "https://www.radiotaxibenidorm.com/tarifas/",
+      "effective": "2026",
+      "verified": "2026-12-21",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Valencia",
+          "Comunidad Valenciana",
+          "Comunitat Valenciana",
+          "Valencian Community"
+        ],
+        "cities": [
+          "Benidorm"
         ]
       }
     }
