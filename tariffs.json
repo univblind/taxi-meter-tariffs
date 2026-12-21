@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 395,
+  "version": 396,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -159407,31 +159407,23 @@
       "symbol": "€",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 0.5,
+      "baseFare": 0.7,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 100,
-          "fare": 0.05
+          "unitM": 11.11,
+          "fare": 0.01
         }
       ],
-      "timeUnitSec": 60,
-      "timeFare": 0.1,
-      "slowSpeedKmh": 6,
-      "surcharges": [
-        {
-          "name": "NOĆNA",
-          "startHour": 22,
-          "endHour": 6,
-          "percent": 20,
-          "baseFare": 0.6
-        }
-      ],
-      "note": "포드고리차 시(Glavni grad) 택시 조례(Sl. list CG – opštinski propisi 23/2019, 2020년 시행)가 정한 요금 범위의 하한: 기본 0.50유로 + 0.50유로/km, 대기 시간당 6유로. 밤(22~6시)·공휴일은 기본·km당 0.60유로. 조례상 상한은 기본·km당 1유로, 대기 시간당 10유로입니다.",
-      "source": "https://www.paragraf.me/dnevne-vijesti/13092019/13092019-vijest3.html",
-      "effective": "2020-01",
-      "verified": "2026-11-22",
+      "timeUnitSec": 3.6,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 11.11,
+      "surcharges": [],
+      "note": "포드고리차의 시티 택시가 받는 요금입니다(2026년 8월 확인): 기본 0.70유로, km당 0.90유로, 밤낮 같음. 대기 시간당 10유로는 시 조례의 상한입니다. 시 조례(2023년)는 기본 0.50~1유로, km당 상한 1유로로 정해 회사마다 다릅니다(싼 곳은 km당 0.60유로). 공항은 따로 정액 요금(시내까지 19.50유로부터)을 받는 회사가 많습니다. 해안 도시(부드바·코토르 등)는 더 비싸 따로 계산합니다.",
+      "source": "https://montenegroguidebook.com/transport/taxis-in-montenegro/",
+      "effective": "2026-08",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "region": "포드고리차",
       "regionEn": "PODGORICA",
@@ -159440,7 +159432,8 @@
       },
       "lat": 42.4304,
       "lng": 19.2594,
-      "radiusKm": 15
+      "radiusKm": 15,
+      "source2": "https://www.paragraf.me/dnevne-vijesti/13092019/13092019-vijest3.html"
     },
     {
       "id": "XK-PRISTINA",
@@ -184481,6 +184474,311 @@
           "Mediaș",
           "Mediaş",
           "Medias"
+        ]
+      }
+    },
+    {
+      "id": "BG-SMOLYAN",
+      "country": "BG",
+      "region": "스몰랸",
+      "regionEn": "SMOLYAN",
+      "population": 30642,
+      "lat": 41.5774,
+      "lng": 24.7011,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 0,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 9.09,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Нощна тарифа 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 9.09
+        }
+      ],
+      "note": "스몰랸 시의회가 정한 2027년 최고 요금입니다: km당 낮 1.10유로, 밤(22~6시) 1.20유로. 최저는 낮 0.51유로라 더 싸게 받는 회사도 있습니다. 기본요금과 대기 요금은 확인하지 못해 넣지 않았으니, 실제로는 기본요금만큼 더 나옵니다. 최고 요금은 2027년에 30%쯤 오른 값이라 2026년 말까지는 조금 더 쌀 수 있습니다.",
+      "source": "https://utroruse.com/article/1333062/",
+      "effective": "2027-01-01",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Smolyan",
+          "Смолян"
+        ],
+        "cities": [
+          "Smolyan",
+          "Смолян"
+        ]
+      }
+    },
+    {
+      "id": "BG-PAMPOROVO",
+      "country": "BG",
+      "region": "팜포로보",
+      "regionEn": "PAMPOROVO",
+      "population": 1000,
+      "lat": 41.656,
+      "lng": 24.69,
+      "radiusKm": 4,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 0,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 4.35,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Нощна тарифа 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 30.43
+        }
+      ],
+      "note": "스몰랸 시가 팜포로보 스키장에 따로 정한 요금입니다. 스몰랸 시의회가 정한 2027년 최고 요금입니다: km당 낮 2.30유로, 밤(22~6시) 3.00유로. 최저는 낮 1.02유로라 더 싸게 받는 회사도 있습니다. 기본요금과 대기 요금은 확인하지 못해 넣지 않았으니, 실제로는 기본요금만큼 더 나옵니다. 최고 요금은 2027년에 30%쯤 오른 값이라 2026년 말까지는 조금 더 쌀 수 있습니다.",
+      "source": "https://utroruse.com/article/1333062/",
+      "effective": "2027-01-01",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Smolyan",
+          "Смолян"
+        ],
+        "cities": [
+          "Pamporovo",
+          "Пампорово"
+        ]
+      }
+    },
+    {
+      "id": "ME-BUDVA",
+      "country": "ME",
+      "region": "부드바·코토르 해안",
+      "regionEn": "BUDVA KOTOR",
+      "population": 120000,
+      "lat": 42.35,
+      "lng": 18.78,
+      "radiusKm": 20,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 5.56,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 6.67,
+      "surcharges": [],
+      "note": "몬테네그로 해안 도시의 택시 요금입니다. 부드바와 코토르가 조례로 정한 상한을 썼습니다: 기본 1유로, km당 1.80유로, 대기 시간당 12유로. 부드바의 테라에(Terrae) 택시는 여름에 이 상한을 그대로 받고 비수기에는 km당 1.50유로를 받습니다. 티바트·헤르체그노비·바르·울친은 따로 공개된 요금이 없어 같은 값으로 계산합니다. 앱으로 부르는 블리츠 택시는 기본 3유로에 km당 1.80유로, 분당 0.20유로로 더 비쌉니다. 공항에서는 정액 요금을 받는 경우가 많으니 타기 전에 확인하세요.",
+      "source": "https://montenegroguidebook.com/transport/taxis-in-montenegro/",
+      "source2": "https://www.terraecar.com/me/taksi-u-budvi",
+      "effective": "2026-08",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Budva",
+          "Kotor",
+          "Tivat",
+          "Herceg Novi",
+          "Bar",
+          "Ulcinj",
+          "Budva Municipality",
+          "Kotor Municipality",
+          "Tivat Municipality",
+          "Herceg Novi Municipality",
+          "Bar Municipality",
+          "Ulcinj Municipality",
+          "Opština Budva",
+          "Opština Kotor",
+          "Opština Tivat",
+          "Opština Herceg Novi",
+          "Opština Bar",
+          "Opština Ulcinj"
+        ],
+        "cities": [
+          "Budva",
+          "Kotor",
+          "Tivat",
+          "Herceg Novi",
+          "Bar",
+          "Ulcinj",
+          "Bečići",
+          "Petrovac",
+          "Sveti Stefan",
+          "Sutomore",
+          "Perast"
+        ]
+      }
+    },
+    {
+      "id": "US-VAIL-CO",
+      "country": "US",
+      "region": "베일",
+      "regionEn": "VAIL",
+      "population": 12000,
+      "lat": 39.6403,
+      "lng": -106.3742,
+      "radiusKm": 16,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.45,
+      "baseDistanceM": 160.93,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.35
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "베일의 라이드 택시(Ride Taxi)가 공시한 요금입니다: 처음 10분의 1마일에 3.45달러, 그 뒤 마일당 3.50달러(km당 약 2.17달러). 밤이나 연휴에도 같은 요금입니다. 대기 요금은 공시에 없어 넣지 않았습니다. 팁은 보통 15~20%입니다.",
+      "source": "https://www.ridetaxivail.com/frequently-asked-questions/",
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Colorado"
+        ],
+        "cities": [
+          "Vail",
+          "Avon",
+          "Edwards",
+          "Eagle-Vail",
+          "Beaver Creek",
+          "Minturn"
+        ],
+        "exclude": [
+          "Eagle"
+        ]
+      }
+    },
+    {
+      "id": "AR-BARILOCHE",
+      "country": "AR",
+      "region": "바릴로체",
+      "regionEn": "BARILOCHE",
+      "population": 112887,
+      "lat": -41.1335,
+      "lng": -71.3103,
+      "radiusKm": 10,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 1875,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 151.06
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 302.12,
+      "slowSpeedKmh": 12,
+      "surcharges": [
+        {
+          "name": "Tarifa nocturna",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 20,
+          "baseFare": 2250
+        }
+      ],
+      "note": "바릴로체 시가 정한 택시 요금입니다(참고용, 2025-03-10 시행): 기본 1,875페소, 100m마다 151.06페소, 대기 분당 302페소. 밤(22~6시)은 20% 비쌉니다(기본 2,250페소). 그 뒤 요금은 찾지 못했고 물가가 많이 올라 지금은 더 비쌀 가능성이 큽니다. 짐 하나에 151페소가 붙습니다.",
+      "source": "https://www.elcordillerano.com.ar/noticias/2024/12/12/203638-rigen-los-nuevos-precios-para-tomar-un-taxi-en-bariloche-en-marzo-habra-otro-aumento",
+      "effective": "2025-03-10",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Río Negro",
+          "Rio Negro",
+          "Río Negro Province",
+          "Provincia de Río Negro"
+        ],
+        "cities": [
+          "San Carlos de Bariloche",
+          "Bariloche"
+        ]
+      }
+    },
+    {
+      "id": "AR-ELCALAFATE",
+      "country": "AR",
+      "region": "엘칼라파테",
+      "regionEn": "EL CALAFATE",
+      "population": 25000,
+      "lat": -50.3379,
+      "lng": -72.2648,
+      "radiusKm": 10,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 1503,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 150
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 300,
+      "slowSpeedKmh": 12,
+      "surcharges": [],
+      "note": "엘칼라파테 레미스 요금입니다(참고용): 기본 1,503페소, 100m마다 150페소, 대기 분당 300페소. 기본요금은 시 조례에 따라 현지 휘발유 1리터 값에 맞춰 바뀌는데, 이 값은 2025년 9월에 조합이 신청한 요금입니다. 그 뒤 휘발유 값이 올랐다면 더 비쌉니다.",
+      "source": "https://ahoracalafate.com.ar/contenido/34548/aumentaran-las-tarifas-de-remises",
+      "effective": "2025-09",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Santa Cruz",
+          "Santa Cruz Province",
+          "Provincia de Santa Cruz"
+        ],
+        "cities": [
+          "El Calafate"
         ]
       }
     }
