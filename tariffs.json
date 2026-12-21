@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 327,
+  "version": 328,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -67853,25 +67853,24 @@
       "symbol": "€",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 4.4,
-      "baseDistanceM": 0,
+      "baseFare": 8,
+      "baseDistanceM": 1000,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 38.46,
+          "unitM": 33.33,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 8.82,
+      "timeUnitSec": 7.83,
       "timeFare": 0.1,
-      "slowSpeedKmh": 15.7,
+      "slowSpeedKmh": 15.33,
       "surcharges": [
         {
           "name": "Nacht",
           "startHour": 22,
           "endHour": 6,
-          "percent": 3.85,
-          "baseFare": 5.1
+          "baseFare": 9
         },
         {
           "name": "Sonn- und Feiertage (holidays)",
@@ -67880,15 +67879,14 @@
           "days": [
             0
           ],
-          "percent": 3.85,
-          "baseFare": 5.1
+          "baseFare": 9
         }
       ],
-      "note": "리프슈타트 택시 요금입니다(2023-04-01 기준). 기본 4.40유로, km당 2.60유로, 대기 시간당 40.80유로입니다. 22~6시 기본 5.10유로, km당 2.70유로 / 일요일 하루 종일 기본 5.10유로, km당 2.70유로. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://mittlerer-niederrhein.ihk.de/fileadmin/IHK_Mittlerer_Niederrhein/Dokumente/Verkehr_Mobilitaet_Logistik/taxitarife_nrw.pdf",
-      "effective": "2023-04-01",
-      "verified": "2026-12-16",
-      "confidence": "medium",
+      "note": "조스트 군이 정한 택시 요금입니다(2026년 5월 1일 시행, 군 관보 원문 확인): 기본 8.00유로에 첫 1km가 들어 있고, 그 뒤 km당 3.00유로, 대기 시간당 46유로. 밤 22~6시와 일요일·공휴일은 기본 9.00유로입니다. 대형 택시는 기본 11.60유로입니다(반영하지 않음).",
+      "source": "https://www.geseke.de/fileadmin/user_upload/Bekanntmachungen/2026/20260401__Amtsblatt_Kreis_Soest_05-2026.pdf",
+      "effective": "2026-05-01",
+      "verified": "2026-12-21",
+      "confidence": "high",
       "match": {
         "regions": [
           "North Rhine-Westphalia",
@@ -67916,7 +67914,8 @@
           "Vatenseidas",
           "Vatenšeidas"
         ]
-      }
+      },
+      "source2": "https://www.derinnenspiegel.de/taxitarife/uebersicht/nordrhein-westfalen.php"
     },
     {
       "id": "DE-KREIS-UNNA",
@@ -68008,20 +68007,25 @@
       "baseDistanceM": 0,
       "distanceTiers": [
         {
+          "uptoM": 5000,
+          "unitM": 35.71,
+          "fare": 0.1
+        },
+        {
           "uptoM": null,
-          "unitM": 40,
+          "unitM": 38.46,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 9.23,
+      "timeUnitSec": 8.57,
       "timeFare": 0.1,
-      "slowSpeedKmh": 15.6,
+      "slowSpeedKmh": 15,
       "surcharges": [
         {
           "name": "Nacht",
           "startHour": 22,
           "endHour": 6,
-          "percent": 4,
+          "percent": 3.7,
           "baseFare": 7
         },
         {
@@ -68031,15 +68035,15 @@
           "days": [
             0
           ],
-          "percent": 4,
+          "percent": 3.7,
           "baseFare": 7
         }
       ],
-      "note": "귀터슬로 택시 요금입니다(2022-06-01 기준). 기본 6유로, km당 2.50유로, 대기 시간당 39유로입니다. 22~6시 기본 7유로, km당 2.60유로 / 일요일 하루 종일 기본 7유로, km당 2.60유로. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://mittlerer-niederrhein.ihk.de/fileadmin/IHK_Mittlerer_Niederrhein/Dokumente/Verkehr_Mobilitaet_Logistik/taxitarife_nrw.pdf",
-      "effective": "2022-06-01",
-      "verified": "2026-12-16",
-      "confidence": "medium",
+      "note": "귀터슬로 군이 정한 택시 요금입니다(2026년 3월 1일 시행, 군 관보 원문 확인): 기본 6.00유로, 5km까지 km당 2.80유로, 그 뒤 2.60유로, 대기 시간당 42유로. 밤 22~6시와 일요일·공휴일은 기본 7.00유로, 5km까지 km당 2.90유로, 그 뒤 2.70유로입니다. 5명 이상 대형 택시는 기본 10유로로 더 비쌉니다(반영하지 않음).",
+      "source": "https://www.kreis-guetersloh.de/aktuelles/amtsblaetter/aktuelle-amtsblaetter/amtsblatt-nr-1001-vom-03-03-2026.pdf?cid=1qbr",
+      "effective": "2026-03-01",
+      "verified": "2026-12-21",
+      "confidence": "high",
       "match": {
         "regions": [
           "North Rhine-Westphalia",
@@ -68066,7 +68070,51 @@
           "Halle (Westfalen)",
           "hagen"
         ]
-      }
+      },
+      "source2": "https://www.derinnenspiegel.de/taxitarife/uebersicht/nordrhein-westfalen.php",
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "baseFare": 6,
+            "distanceTiers": [
+              {
+                "uptoM": 5000,
+                "unitM": 33.33,
+                "fare": 0.1
+              },
+              {
+                "uptoM": null,
+                "unitM": 37.04,
+                "fare": 0.1
+              }
+            ],
+            "timeUnitSec": 8.57,
+            "timeFare": 0.1,
+            "slowSpeedKmh": 14,
+            "surcharges": [
+              {
+                "name": "Nacht",
+                "startHour": 22,
+                "endHour": 6,
+                "percent": 3.5,
+                "baseFare": 7
+              },
+              {
+                "name": "Sonn- und Feiertage (holidays)",
+                "startHour": 0,
+                "endHour": 24,
+                "days": [
+                  0
+                ],
+                "percent": 3.5,
+                "baseFare": 7
+              }
+            ],
+            "note": "귀터슬로 군이 정한 택시 요금입니다(2027년 1월 1일 시행, 군 관보 원문 확인): 기본 6.00유로, 5km까지 km당 3.00유로, 그 뒤 2.70유로, 대기 시간당 42유로. 밤 22~6시와 일요일·공휴일은 기본 7.00유로, 5km까지 km당 3.10유로, 그 뒤 2.80유로입니다. 5명 이상 대형 택시는 더 비쌉니다(반영하지 않음)."
+          }
+        }
+      ]
     },
     {
       "id": "DE-KREIS-HERFORD",
@@ -68380,25 +68428,25 @@
       "symbol": "€",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 4.3,
+      "baseFare": 4.7,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 34.48,
+          "unitM": 31.25,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 8.31,
+      "timeUnitSec": 7.5,
       "timeFare": 0.1,
-      "slowSpeedKmh": 14.94,
+      "slowSpeedKmh": 15,
       "surcharges": [
         {
           "name": "Nacht",
           "startHour": 22,
           "endHour": 6,
-          "percent": 3.45,
-          "baseFare": 4.6
+          "percent": 3.13,
+          "baseFare": 5.1
         },
         {
           "name": "Sonn- und Feiertage (holidays)",
@@ -68407,14 +68455,14 @@
           "days": [
             0
           ],
-          "percent": 3.45,
-          "baseFare": 4.6
+          "percent": 3.13,
+          "baseFare": 5.1
         }
       ],
-      "note": "파더보른 택시 요금입니다(2024-07-01 기준). 기본 4.30유로, km당 2.90유로, 대기 시간당 43.30유로입니다. 22~6시 기본 4.60유로, km당 3유로 / 일요일 하루 종일 기본 4.60유로, km당 3유로. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://mittlerer-niederrhein.ihk.de/fileadmin/IHK_Mittlerer_Niederrhein/Dokumente/Verkehr_Mobilitaet_Logistik/taxitarife_nrw.pdf",
-      "effective": "2024-07-01",
-      "verified": "2026-12-16",
+      "note": "파더보른 군 택시 요금입니다(2026년 6월부터 (택시 업계 자료의 값), 군이 2026년 3월에 요금 규정을 개정한 것은 관보로 확인): 기본 4.70유로, km당 3.20유로, 대기 시간당 48유로. 밤 22~6시와 일요일·공휴일은 기본 5.10유로, km당 3.30유로입니다. 대형 택시 5유로 추가는 반영하지 않았습니다.",
+      "source": "https://www.derinnenspiegel.de/taxitarife/uebersicht/nordrhein-westfalen.php",
+      "effective": "2026-06-01",
+      "verified": "2026-12-21",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -68452,24 +68500,24 @@
       "symbol": "€",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 4.6,
+      "baseFare": 5.5,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 40,
+          "unitM": 34.48,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 10,
+      "timeUnitSec": 8.18,
       "timeFare": 0.1,
-      "slowSpeedKmh": 14.4,
+      "slowSpeedKmh": 15.17,
       "surcharges": [
         {
           "name": "Nacht",
           "startHour": 22,
           "endHour": 6,
-          "percent": 4
+          "percent": 3.45
         },
         {
           "name": "Sonn- und Feiertage (holidays)",
@@ -68478,14 +68526,14 @@
           "days": [
             0
           ],
-          "percent": 4
+          "percent": 3.45
         }
       ],
-      "note": "클레베 택시 요금입니다(2022-10-01 기준). 기본 4.60유로, km당 2.50유로, 대기 시간당 36유로입니다. 22~6시 km당 2.60유로 / 일요일 하루 종일 km당 2.60유로. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://mittlerer-niederrhein.ihk.de/fileadmin/IHK_Mittlerer_Niederrhein/Dokumente/Verkehr_Mobilitaet_Logistik/taxitarife_nrw.pdf",
-      "effective": "2022-10-01",
-      "verified": "2026-12-16",
-      "confidence": "medium",
+      "note": "클레베 군이 정한 택시 요금입니다(2026년 3월 26일 개정, 군 규정 원문 확인): 기본 5.50유로, km당 2.90유로, 대기 시간당 44유로. 밤 22~6시와 일요일·공휴일은 km당 3.00유로입니다. 12월 24·31일, 4월 30일과 카니발 며칠은 밤 요금이 저녁 6시부터입니다. 5명 이상 대형 택시는 기본 9.50유로로 더 비쌉니다(반영하지 않음).",
+      "source": "https://www.kreis-kleve.de/system/files/2026-04/36-01%20VO%20Taxen%20(Taxitarifordnung).pdf",
+      "effective": "2026-04-01",
+      "verified": "2026-12-21",
+      "confidence": "high",
       "match": {
         "regions": [
           "North Rhine-Westphalia",
@@ -68516,7 +68564,44 @@
           "El'de",
           "Elde"
         ]
-      }
+      },
+      "source2": "https://www.derinnenspiegel.de/taxitarife/uebersicht/nordrhein-westfalen.php",
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "baseFare": 5.5,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 32.26,
+                "fare": 0.1
+              }
+            ],
+            "timeUnitSec": 7.83,
+            "timeFare": 0.1,
+            "slowSpeedKmh": 14.84,
+            "surcharges": [
+              {
+                "name": "Nacht",
+                "startHour": 22,
+                "endHour": 6,
+                "percent": 3.23
+              },
+              {
+                "name": "Sonn- und Feiertage (holidays)",
+                "startHour": 0,
+                "endHour": 24,
+                "days": [
+                  0
+                ],
+                "percent": 3.23
+              }
+            ],
+            "note": "클레베 군이 정한 택시 요금입니다(2027년 1월 1일 시행): 기본 5.50유로, km당 3.10유로, 대기 시간당 46유로. 밤 22~6시와 일요일·공휴일은 km당 3.20유로입니다. 12월 24·31일, 4월 30일과 카니발 며칠은 밤 요금이 저녁 6시부터입니다. 5명 이상 대형 택시는 더 비쌉니다(반영하지 않음)."
+          }
+        }
+      ]
     },
     {
       "id": "DE-KREIS-METTMANN",
@@ -68720,24 +68805,24 @@
       "symbol": "€",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 4.7,
+      "baseFare": 5.5,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 43.48,
+          "unitM": 31.25,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 12.72,
+      "timeUnitSec": 9.76,
       "timeFare": 0.1,
-      "slowSpeedKmh": 12.31,
+      "slowSpeedKmh": 11.53,
       "surcharges": [
         {
-          "name": "Nacht 23-6 and Sundays/holidays",
+          "name": "Nacht",
           "startHour": 23,
           "endHour": 6,
-          "percent": 8.7
+          "percent": 9.38
         },
         {
           "name": "Sonn- und Feiertage (holidays)",
@@ -68746,13 +68831,13 @@
           "days": [
             0
           ],
-          "percent": 8.7
+          "percent": 9.38
         }
       ],
-      "note": "묘어스 택시 요금입니다(2021-11-01 기준). 기본 4.70유로, km당 2.30유로, 대기 시간당 28.30유로입니다. 23~6시 km당 2.50유로 / 일요일 하루 종일 km당 2.50유로. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://mittlerer-niederrhein.ihk.de/fileadmin/IHK_Mittlerer_Niederrhein/Dokumente/Verkehr_Mobilitaet_Logistik/taxitarife_nrw.pdf",
-      "effective": "2021-11-01",
-      "verified": "2026-12-16",
+      "note": "베젤 군 택시 요금입니다(2026년 1월부터 (택시 업계 자료의 값)): 기본 5.50유로, km당 3.20유로, 대기 시간당 36.90유로(5분을 넘으면 73.50유로). 밤 23~6시와 일요일·공휴일은 km당 3.50유로입니다. 군 규정 원문은 확인하지 못했습니다. 대형 택시 7.20유로 추가는 반영하지 않았습니다.",
+      "source": "https://www.derinnenspiegel.de/taxitarife/uebersicht/nordrhein-westfalen.php",
+      "effective": "2026-01-01",
+      "verified": "2026-12-21",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -68782,7 +68867,43 @@
           "Keln",
           "Aken"
         ]
-      }
+      },
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "baseFare": 5.5,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 30.3,
+                "fare": 0.1
+              }
+            ],
+            "timeUnitSec": 9.47,
+            "timeFare": 0.1,
+            "slowSpeedKmh": 11.52,
+            "surcharges": [
+              {
+                "name": "Nacht",
+                "startHour": 23,
+                "endHour": 6,
+                "percent": 9.09
+              },
+              {
+                "name": "Sonn- und Feiertage (holidays)",
+                "startHour": 0,
+                "endHour": 24,
+                "days": [
+                  0
+                ],
+                "percent": 9.09
+              }
+            ],
+            "note": "베젤 군 택시 요금입니다(2027년 1월부터 (택시 업계 자료의 값)): 기본 5.50유로, km당 3.30유로, 대기 시간당 38유로(5분을 넘으면 75.70유로). 밤 23~6시와 일요일·공휴일은 km당 3.60유로입니다. 군 규정 원문은 확인하지 못했습니다. 대형 택시 추가 요금은 반영하지 않았습니다."
+          }
+        }
+      ]
     },
     {
       "id": "DE-KREIS-DUEREN",
@@ -68797,24 +68918,24 @@
       "symbol": "€",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 4.5,
+      "baseFare": 4.8,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 37.04,
+          "unitM": 34.48,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 9,
+      "timeUnitSec": 8.37,
       "timeFare": 0.1,
-      "slowSpeedKmh": 14.82,
+      "slowSpeedKmh": 14.83,
       "surcharges": [
         {
           "name": "Nacht",
           "startHour": 22,
           "endHour": 6,
-          "percent": 3.7
+          "percent": 3.45
         },
         {
           "name": "Sonn- und Feiertage (holidays)",
@@ -68823,13 +68944,13 @@
           "days": [
             0
           ],
-          "percent": 3.7
+          "percent": 3.45
         }
       ],
-      "note": "뒤렌 택시 요금입니다(2022-11-01 기준). 기본 4.50유로, km당 2.70유로, 대기 시간당 40유로입니다. 22~6시 km당 2.80유로 / 일요일 하루 종일 km당 2.80유로. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://mittlerer-niederrhein.ihk.de/fileadmin/IHK_Mittlerer_Niederrhein/Dokumente/Verkehr_Mobilitaet_Logistik/taxitarife_nrw.pdf",
-      "effective": "2022-11-01",
-      "verified": "2026-12-16",
+      "note": "뒤렌 군 택시 요금입니다(2026년 4월 1일부터, 택시 업계 자료 두 곳이 같은 값을 싣고 있음): 기본 4.80유로, km당 2.90유로, 대기 시간당 43유로. 밤 22~6시와 일요일·공휴일은 km당 3.00유로입니다. 군 누리집에는 아직 2022년 규정이 올라와 있습니다. 대형 택시는 기본 8.60유로입니다(반영하지 않음).",
+      "source": "https://www.derinnenspiegel.de/taxitarife/uebersicht/nordrhein-westfalen.php",
+      "effective": "2026-04-01",
+      "verified": "2026-12-21",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -69163,7 +69284,7 @@
       "symbol": "€",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 4,
+      "baseFare": 4.3,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
@@ -69179,7 +69300,7 @@
       ],
       "timeUnitSec": 8.93,
       "timeFare": 0.1,
-      "slowSpeedKmh": 13.01,
+      "slowSpeedKmh": 13,
       "surcharges": [
         {
           "name": "Nacht",
@@ -69197,11 +69318,11 @@
           "percent": 3.4
         }
       ],
-      "note": "베르기쉬 글라트바흐 택시 요금입니다(2022-12-01 기준). 기본 4유로, 4km까지 km당 3.10유로, 그 뒤 km당 2.80유로, 대기 시간당 40.30유로입니다. 22~6시 4km까지 km당 3.20유로, 그 뒤 km당 2.90유로 / 일요일 하루 종일 4km까지 km당 3.20유로, 그 뒤 km당 2.90유로. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://mittlerer-niederrhein.ihk.de/fileadmin/IHK_Mittlerer_Niederrhein/Dokumente/Verkehr_Mobilitaet_Logistik/taxitarife_nrw.pdf",
-      "effective": "2022-12-01",
-      "verified": "2026-12-16",
-      "confidence": "medium",
+      "note": "라인베르크 군(베르기슈글라트바흐 등)이 정한 택시 요금입니다(2025년 6월 1일 시행, 군 안내문 원문 확인): 기본 4.30유로, 4km까지 km당 3.10유로, 그 뒤 2.80유로, 대기 시간당 40.30유로(11분째부터 50.10유로). 밤 22~6시와 일요일·공휴일은 km당 0.10유로씩 더 비쌉니다. 대형 택시 8.40유로, 짐 0.70유로 추가는 반영하지 않았습니다.",
+      "source": "https://www.rbk-direkt.de/download/4349/taxentarif---flyer",
+      "effective": "2025-06-01",
+      "verified": "2026-12-21",
+      "confidence": "high",
       "match": {
         "regions": [
           "North Rhine-Westphalia",
@@ -69219,7 +69340,8 @@
           "Leichlingen"
         ],
         "exclude": []
-      }
+      },
+      "source2": "https://www.derinnenspiegel.de/taxitarife/uebersicht/nordrhein-westfalen.php"
     },
     {
       "id": "DE-RHEIN-SIEG-KREIS",
@@ -69666,25 +69788,25 @@
       "symbol": "€",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 4.4,
+      "baseFare": 4.8,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 45.45,
+          "unitM": 40,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 10.29,
+      "timeUnitSec": 9,
       "timeFare": 0.1,
-      "slowSpeedKmh": 15.9,
+      "slowSpeedKmh": 16,
       "surcharges": [
         {
           "name": "Nacht",
           "startHour": 22,
           "endHour": 6,
-          "percent": 9.09,
-          "baseFare": 4.6
+          "percent": 8,
+          "baseFare": 5
         },
         {
           "name": "Sonn- und Feiertage (holidays)",
@@ -69693,14 +69815,14 @@
           "days": [
             0
           ],
-          "percent": 9.09,
-          "baseFare": 4.6
+          "percent": 8,
+          "baseFare": 5
         }
       ],
-      "note": "레클링하우젠 택시 요금입니다(2023-04-01 기준). 기본 4.40유로, km당 2.20유로, 대기 시간당 35유로입니다. 22~6시 기본 4.60유로, km당 2.40유로 / 일요일 하루 종일 기본 4.60유로, km당 2.40유로. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://mittlerer-niederrhein.ihk.de/fileadmin/IHK_Mittlerer_Niederrhein/Dokumente/Verkehr_Mobilitaet_Logistik/taxitarife_nrw.pdf",
-      "effective": "2023-04-01",
-      "verified": "2026-12-16",
+      "note": "레클링하우젠 군 택시 요금입니다(2025년 6월부터 (택시 업계 자료의 값), 군이 2025년 5월 관보에 새 규정을 실은 것은 확인): 기본 4.80유로, km당 2.50유로, 대기 시간당 40유로. 밤 22~6시와 일요일·공휴일은 기본 5.00유로, km당 2.70유로입니다. 대형 택시 7유로 추가는 반영하지 않았습니다.",
+      "source": "https://www.derinnenspiegel.de/taxitarife/uebersicht/nordrhein-westfalen.php",
+      "effective": "2025-06-01",
+      "verified": "2026-12-21",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -70700,12 +70822,12 @@
     {
       "id": "DE-SAARBRUECKEN",
       "country": "DE",
-      "region": "자르브뤼켄",
-      "regionEn": "SAARBRUCKEN",
-      "population": 182971,
-      "lat": 49.2326,
-      "lng": 7.0098,
-      "radiusKm": 10,
+      "region": "자를란트(자르브뤼켄)",
+      "regionEn": "SAARLAND",
+      "population": 1000000,
+      "lat": 49.38,
+      "lng": 6.95,
+      "radiusKm": 30,
       "currency": "EUR",
       "symbol": "€",
       "symbolAfter": true,
@@ -70757,19 +70879,18 @@
           "percent": 5.77
         }
       ],
-      "note": "자르브뤼켄 택시 요금입니다(2026-01-01 기준). 기본 4.80유로, 3km까지 km당 3.10유로, 10km까지 km당 2.80유로, 그 뒤 km당 2.60유로, 대기 시간당 41유로입니다. 월·화·수·목·금요일 22~6시 3km까지 km당 3.10유로, 그 뒤 km당 2.90유로 / 일·토요일 하루 종일 3km까지 km당 3.10유로, 그 뒤 km당 2.90유로. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "note": "자를란트 주 전체에 적용되는 택시 요금입니다. 자르브뤼켄 택시 요금입니다(2026-01-01 기준). 기본 4.80유로, 3km까지 km당 3.10유로, 10km까지 km당 2.80유로, 그 뒤 km당 2.60유로, 대기 시간당 41유로입니다. 월·화·수·목·금요일 22~6시 3km까지 km당 3.10유로, 그 뒤 km당 2.90유로 / 일·토요일 하루 종일 3km까지 km당 3.10유로, 그 뒤 km당 2.90유로. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
       "source": "https://www.taxirechner.de/ort/saarbruecken-66111.html",
       "effective": "2026-01-01",
-      "verified": "2026-12-16",
+      "verified": "2026-12-21",
       "confidence": "medium",
       "match": {
         "regions": [
           "Saarland"
         ],
-        "cities": [
-          "Saarbrücken"
-        ]
-      }
+        "wholeRegion": true
+      },
+      "source2": "https://www.taxi-steve-schneider.de/taxitarif/"
     },
     {
       "id": "DE-WUERZBURG",
@@ -80551,23 +80672,46 @@
       "symbol": "€",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 3,
+      "baseFare": 4.4,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
+          "uptoM": 3000,
+          "unitM": 38.46,
+          "fare": 0.1
+        },
+        {
           "uptoM": null,
-          "unitM": 50,
+          "unitM": 41.67,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 10,
+      "timeUnitSec": 8,
       "timeFare": 0.1,
-      "slowSpeedKmh": 18,
-      "surcharges": [],
-      "note": "슈토르마른 군(아렌스부르크·바트올데슬로·라인베크) 택시 요금입니다(2018-01-01 기준). 기본 3유로, km당 2유로, 대기 시간당 36유로입니다. 슈토르마른 군이 정한 택시 요금입니다(2018년 1월 1일 시행, 그 뒤의 새 조례는 찾지 못해 지금은 더 올랐을 수 있습니다): 기본 3유로, km당 2유로, 대기 시간당 36유로. 5명 이상이 큰 차에 타면 km당 약 2.45유로입니다. 차고지 마을로 돌아가지 않는 방향으로 부르면 오는 거리에 km당 1유로가 붙을 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.kreis-stormarn.de/files/aktuelles/bekanntmachungen/2017/Befoerderungsentgelte2018.pdf",
-      "effective": "2018-01-01",
-      "verified": "2026-12-22",
+      "slowSpeedKmh": 17.31,
+      "surcharges": [
+        {
+          "name": "Nacht",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 10,
+          "baseFare": 4.6
+        },
+        {
+          "name": "Sonn- und Feiertage (holidays)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 10,
+          "baseFare": 4.6
+        }
+      ],
+      "note": "슈토르마른 군 택시 요금입니다(2023년 11월부터, 택시 업계 자료 두 곳이 같은 기본요금을 싣고 있음): 기본 4.40유로, 3km까지 km당 2.60유로, 그 뒤 2.40유로, 대기 시간당 45유로. 밤 22~6시와 일요일·공휴일은 기본 4.60유로, 3km까지 km당 2.90유로, 그 뒤 2.60유로입니다. 군 규정 원문은 확인하지 못했습니다. 대형 택시 10유로 추가는 반영하지 않았습니다.",
+      "source": "https://www.derinnenspiegel.de/taxitarife/uebersicht/schleswig-holstein.php",
+      "effective": "2023-11-01",
+      "verified": "2026-12-21",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -80591,7 +80735,8 @@
           "Büttel",
           "Burg"
         ]
-      }
+      },
+      "source2": "https://www.derinnenspiegel.de/taxitarife/uebersicht/nordrhein-westfalen.php"
     },
     {
       "id": "DE-LK-OSTERHOLZ",
