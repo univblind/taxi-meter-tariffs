@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 347,
+  "version": 348,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -38160,7 +38160,11 @@
       "lat": 36.8969,
       "lng": 30.7133,
       "radiusKm": 25,
-      "source2": "https://pusnet.com/haber/alanyadaki-taksi-tarifesi-tartismasina-resmi-yanit"
+      "source2": "https://pusnet.com/haber/alanyadaki-taksi-tarifesi-tartismasina-resmi-yanit",
+      "review": {
+        "on": "2027-01-20",
+        "why": "안탈리아 택시 요금 30~35% 인상 요구(최저 200→260~270리라)가 있어 새해 결정 여부를 확인합니다."
+      }
     },
     {
       "id": "TR-ADANA",
@@ -67966,18 +67970,18 @@
       "symbol": "€",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 9.5,
+      "baseFare": 10,
       "baseDistanceM": 2000,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 41.67,
+          "unitM": 40,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 9.09,
+      "timeUnitSec": 8.89,
       "timeFare": 0.1,
-      "slowSpeedKmh": 16.5,
+      "slowSpeedKmh": 16.2,
       "surcharges": [
         {
           "name": "Nacht",
@@ -67995,10 +67999,10 @@
           "flat": 1
         }
       ],
-      "note": "비텐 택시 요금입니다(2022-10-01 기준). 기본 9.50유로(2000m 포함), km당 2.40유로, 대기 시간당 39.60유로입니다. 22~6시 1유로 추가 / 일요일 6~22시 1유로 추가. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://mittlerer-niederrhein.ihk.de/fileadmin/IHK_Mittlerer_Niederrhein/Dokumente/Verkehr_Mobilitaet_Logistik/taxitarife_nrw.pdf",
-      "effective": "2022-10-01",
-      "verified": "2026-12-16",
+      "note": "에네페루르 군(비텐·하팅겐·슈벨름 등) 택시 요금(2024년 10월부터)입니다. 기본 10유로(2km 포함), 그 뒤 km당 2.50유로, 대기 시간당 40.50유로. 밤 22~6시와 일요일·공휴일은 1유로 추가. 5명 이상 추가금 6유로는 반영하지 않았습니다.",
+      "source": "https://www.taxirechner.de/ort/witten-58452.html",
+      "effective": "2024-10-01",
+      "verified": "2026-12-21",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -68020,7 +68024,8 @@
         "exclude": [
           "Recke"
         ]
-      }
+      },
+      "source2": "https://www.derinnenspiegel.de/taxitarife/uebersicht/nordrhein-westfalen.php"
     },
     {
       "id": "DE-HOCHSAUERLANDKREIS",
@@ -68257,25 +68262,25 @@
       "symbol": "€",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 3.7,
+      "baseFare": 4,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 40,
+          "unitM": 37.04,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 9.81,
+      "timeUnitSec": 9,
       "timeFare": 0.1,
-      "slowSpeedKmh": 14.68,
+      "slowSpeedKmh": 14.81,
       "surcharges": [
         {
           "name": "Nacht",
           "startHour": 22,
           "endHour": 6,
-          "percent": 4,
-          "baseFare": 4.9
+          "percent": 3.7,
+          "baseFare": 5.3
         },
         {
           "name": "Sonn- und Feiertage (holidays)",
@@ -68284,14 +68289,14 @@
           "days": [
             0
           ],
-          "percent": 4,
-          "baseFare": 4.9
+          "percent": 3.7,
+          "baseFare": 5.3
         }
       ],
-      "note": "지겐 택시 요금입니다(2022-08-01 기준). 기본 3.70유로, km당 2.50유로, 대기 시간당 36.70유로입니다. 22~6시 기본 4.90유로, km당 2.60유로 / 일요일 하루 종일 기본 4.90유로, km당 2.60유로. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://mittlerer-niederrhein.ihk.de/fileadmin/IHK_Mittlerer_Niederrhein/Dokumente/Verkehr_Mobilitaet_Logistik/taxitarife_nrw.pdf",
-      "effective": "2022-08-01",
-      "verified": "2026-12-16",
+      "note": "지겐비트겐슈타인 군 택시 요금(2026-06-01 시행)입니다. 기본 4유로, km당 2.70유로, 대기 시간당 40유로. 밤 22~6시와 일요일·공휴일은 기본 5.30유로, km당 2.80유로(대기 시간당 42유로). 요금 안내 자료 세 곳이 같은 값이며 군 누리집에도 변경 규정 공고가 있습니다. 5명 이상 추가금 5.20유로와 짐·동물 추가금은 반영하지 않았습니다.",
+      "source": "https://www.taxirechner.de/ort/siegen-57072.html",
+      "effective": "2026-06-01",
+      "verified": "2026-12-21",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -68311,7 +68316,8 @@
           "Neunkirchen",
           "Wilnsdorf"
         ]
-      }
+      },
+      "source2": "https://www.derinnenspiegel.de/taxitarife/uebersicht/nordrhein-westfalen.php"
     },
     {
       "id": "DE-KREIS-SOEST",
@@ -68403,41 +68409,23 @@
       "symbol": "€",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 4.3,
+      "baseFare": 5,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 43.48,
+          "unitM": 35.71,
           "fare": 0.1
         }
       ],
       "timeUnitSec": 9.73,
       "timeFare": 0.1,
-      "slowSpeedKmh": 16.09,
-      "surcharges": [
-        {
-          "name": "Nacht",
-          "startHour": 22,
-          "endHour": 6,
-          "percent": 4.35,
-          "baseFare": 4.7
-        },
-        {
-          "name": "Sonn- und Feiertage (holidays)",
-          "startHour": 0,
-          "endHour": 24,
-          "days": [
-            0
-          ],
-          "percent": 4.35,
-          "baseFare": 4.7
-        }
-      ],
-      "note": "뤼넨 택시 요금입니다(2022-08-15 기준). 기본 4.30유로, km당 2.30유로, 대기 시간당 37유로입니다. 22~6시 기본 4.70유로, km당 2.40유로 / 일요일 하루 종일 기본 4.70유로, km당 2.40유로. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://mittlerer-niederrhein.ihk.de/fileadmin/IHK_Mittlerer_Niederrhein/Dokumente/Verkehr_Mobilitaet_Logistik/taxitarife_nrw.pdf",
-      "effective": "2022-08-15",
-      "verified": "2026-12-16",
+      "slowSpeedKmh": 13.21,
+      "surcharges": [],
+      "note": "우나 군(뤼넨·우나·슈베르테·카멘 등) 택시 요금입니다. 군의회가 2026-06-23에 의결해 2026년 8월부터 밤낮 구분 없이 기본 5유로, km당 2.80유로입니다. 5km까지는 19유로 정액을 미리 약속할 수 있습니다. 대기 요금은 새 값이 보도되지 않아 이전 값(시간당 37유로)을 그대로 썼습니다.",
+      "source": "https://www.werne-plus.de/gesellschaftlich/2026/taxifahrten-im-kreis-unna-neue-tarife-ab-august-2026-geplant",
+      "effective": "2026-08-01",
+      "verified": "2026-12-21",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -68461,6 +68449,11 @@
           "Fröndenberg",
           "Frondenberg"
         ]
+      },
+      "source2": "https://www.antenneunna.de/artikel/kreis-unna-taxifahrten-werden-teurer-2684636",
+      "review": {
+        "on": "2027-02-01",
+        "why": "우나 군 새 요금(2026년 8월)의 대기 요금과 정확한 시행일을 군 요금표 원문으로 확인합니다."
       }
     },
     {
@@ -69247,24 +69240,25 @@
       "symbol": "€",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 4.7,
+      "baseFare": 5.2,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 35.71,
+          "unitM": 32.26,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 9,
+      "timeUnitSec": 8.18,
       "timeFare": 0.1,
-      "slowSpeedKmh": 14.28,
+      "slowSpeedKmh": 14.19,
       "surcharges": [
         {
           "name": "Nacht",
           "startHour": 22,
           "endHour": 6,
-          "percent": 10.71
+          "percent": 9.68,
+          "baseFare": 5.2
         },
         {
           "name": "Sonn- und Feiertage (holidays)",
@@ -69273,14 +69267,15 @@
           "days": [
             0
           ],
-          "percent": 10.71
+          "percent": 9.68,
+          "baseFare": 5.2
         }
       ],
-      "note": "피르젠 택시 요금입니다(2025-02-01 기준). 기본 4.70유로, km당 2.80유로, 대기 시간당 40유로입니다. 22~6시 km당 3.10유로 / 일요일 하루 종일 km당 3.10유로. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://mittlerer-niederrhein.ihk.de/fileadmin/IHK_Mittlerer_Niederrhein/Dokumente/Verkehr_Mobilitaet_Logistik/taxitarife_nrw.pdf",
-      "effective": "2025-02-01",
-      "verified": "2026-12-16",
-      "confidence": "medium",
+      "note": "피어젠 군 택시 요금 규정(2026-06-30 제정, 2026-09-01 시행)입니다. 기본 5.20유로, km당 3.10유로, 대기 시간당 44유로. 밤 22~6시와 일요일·공휴일은 하루 종일 km당 3.40유로(기본요금은 같음). 5~8명은 기본 6.60유로에 km당 3.40유로(밤·휴일 3.70유로)이며 반영하지 않았습니다. 군 밖으로 가는 요금은 타기 전에 합의합니다.",
+      "source": "https://www.kreis-viersen.de/system/files/dokumente/02-2-1_Bef%C3%B6rderungsentgelte-_bedingungen_ab_01.09.2026.pdf",
+      "effective": "2026-09-01",
+      "verified": "2026-12-21",
+      "confidence": "high",
       "match": {
         "regions": [
           "North Rhine-Westphalia",
@@ -69576,24 +69571,24 @@
       "symbol": "€",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 4.5,
+      "baseFare": 5,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 37.04,
+          "unitM": 33.33,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 8.28,
+      "timeUnitSec": 7.5,
       "timeFare": 0.1,
-      "slowSpeedKmh": 16.1,
+      "slowSpeedKmh": 16,
       "surcharges": [
         {
           "name": "Nacht",
           "startHour": 22,
           "endHour": 6,
-          "percent": 7.41
+          "percent": 6.67
         },
         {
           "name": "Sonn- und Feiertage (holidays)",
@@ -69602,14 +69597,14 @@
           "days": [
             0
           ],
-          "percent": 7.41
+          "percent": 6.67
         }
       ],
-      "note": "오이스키르헨 택시 요금입니다(2023-02-01 기준). 기본 4.50유로, km당 2.70유로, 대기 시간당 43.50유로입니다. 22~6시 km당 2.90유로 / 일요일 하루 종일 km당 2.90유로. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://mittlerer-niederrhein.ihk.de/fileadmin/IHK_Mittlerer_Niederrhein/Dokumente/Verkehr_Mobilitaet_Logistik/taxitarife_nrw.pdf",
-      "effective": "2023-02-01",
-      "verified": "2026-12-16",
-      "confidence": "medium",
+      "note": "오이스키르헨 군 택시 요금 규정(18차 개정, 2026-09-15 시행)입니다. 기본 5유로, km당 3유로, 대기 시간당 48유로. 밤 22~6시와 일요일·공휴일은 km당 3.20유로. 5명 이상 대형 택시와 휠체어 탑승 추가금 9유로는 반영하지 않았습니다.",
+      "source": "https://www.kreis-euskirchen.de/fileadmin/user_upload/18._AEnd_VO___Bekanntmachungsanordnung_Original_fuer_Unterschrift-752abec3362e6b48.pdf",
+      "effective": "2026-09-15",
+      "verified": "2026-12-21",
+      "confidence": "high",
       "match": {
         "regions": [
           "North Rhine-Westphalia",
@@ -123723,7 +123718,7 @@
       "symbol": "kr",
       "symbolAfter": true,
       "decimals": 0,
-      "baseFare": 97,
+      "baseFare": 54,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
@@ -123737,58 +123732,25 @@
       "slowSpeedKmh": 17.13,
       "surcharges": [
         {
-          "name": "KVÄLLSTAXA",
+          "name": "Tariff 2",
           "startHour": 15,
           "endHour": 9,
-          "days": [
-            1,
-            2,
-            3,
-            4
-          ],
-          "percent": 7.47
+          "percent": 6.3
         },
         {
-          "name": "KVÄLLSTAXA",
-          "startHour": 15,
-          "endHour": 24,
+          "name": "Tariff 2",
+          "startHour": 9,
+          "endHour": 15,
           "days": [
-            5
-          ],
-          "percent": 7.47
-        },
-        {
-          "name": "KVÄLLSTAXA",
-          "startHour": 0,
-          "endHour": 24,
-          "days": [
+            0,
             6
           ],
-          "percent": 7.47
-        },
-        {
-          "name": "KVÄLLSTAXA",
-          "startHour": 0,
-          "endHour": 24,
-          "days": [
-            0
-          ],
-          "percent": 7.47
-        },
-        {
-          "name": "KVÄLLSTAXA",
-          "startHour": 0,
-          "endHour": 9,
-          "days": [
-            1
-          ],
-          "percent": 7.47
+          "percent": 6.3
         }
       ],
-      "note": "스웨덴은 법으로 정한 택시 요금이 없습니다. 교통청(Transportstyrelsen)은 택시 요금이 자유롭게 정해지고 상한이 없다고 밝히며, 회사는 10km·15분 비교요금(jämförpris)을 차 안팎에 붙여야 합니다. 그래서 예테보리 대형 호출사 TOPCAB의 공시 요금을 참고 요금으로 씁니다: 평일 09~15시 기본 97kr + km당 19.70kr + 시간당 590kr, 그 밖의 시간·주말 km당 20.65kr + 시간당 655kr(거리·시간 동시 부과). 회사마다 요금 차이가 크며 공항 이용료는 반영하지 않았습니다.",
-      "source": "https://www.transportstyrelsen.se/sv/vagtrafik/yrkestrafik/taxi/taxikunder/",
-      "effective": "2026-11-22",
-      "confidence": "low",
+      "note": "예테보리 Sverigetaxi·TaxiKurir 공시 요금(1~4명). 평일 9~15시: 기본 54크로나 + km당 19.70 + 시간당 590크로나(10km·15분 399크로나). 그 밖의 시간과 주말: 54 + 20.65 + 655크로나(424크로나)라 약 6% 비쌉니다. 스웨덴 미터기는 거리와 시간을 함께 더하므로, 시속 40km로 달릴 때의 시간 요금을 km당 요금에 합쳤습니다. 회사마다 요금이 다르니 차 문에 붙은 요금표(jämförelsepris)를 확인하세요. 큰 명절은 더 비쌀 수 있습니다.",
+      "source": "https://www.sverigetaxi.se/goteborg",
+      "confidence": "medium",
       "region": "예테보리",
       "regionEn": "GÖTEBORG",
       "match": {
@@ -123813,7 +123775,8 @@
       },
       "lat": 57.7089,
       "lng": 11.9746,
-      "radiusKm": 25
+      "radiusKm": 25,
+      "verified": "2026-12-21"
     },
     {
       "id": "SE-MALMO",
@@ -123833,66 +123796,34 @@
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 31.75,
+          "unitM": 34.19,
           "fare": 1
         }
       ],
       "timeUnitSec": 7.66,
       "timeFare": 1,
-      "slowSpeedKmh": 14.92,
+      "slowSpeedKmh": 16.07,
       "surcharges": [
         {
-          "name": "KVÄLLSTAXA",
+          "name": "Tariff 2",
           "startHour": 15,
           "endHour": 9,
-          "days": [
-            1,
-            2,
-            3,
-            4
-          ],
-          "percent": 9.52
+          "percent": 8.6
         },
         {
-          "name": "KVÄLLSTAXA",
-          "startHour": 15,
-          "endHour": 24,
+          "name": "Tariff 2",
+          "startHour": 9,
+          "endHour": 15,
           "days": [
-            5
-          ],
-          "percent": 9.52
-        },
-        {
-          "name": "KVÄLLSTAXA",
-          "startHour": 0,
-          "endHour": 24,
-          "days": [
+            0,
             6
           ],
-          "percent": 9.52
-        },
-        {
-          "name": "KVÄLLSTAXA",
-          "startHour": 0,
-          "endHour": 24,
-          "days": [
-            0
-          ],
-          "percent": 9.52
-        },
-        {
-          "name": "KVÄLLSTAXA",
-          "startHour": 0,
-          "endHour": 9,
-          "days": [
-            1
-          ],
-          "percent": 9.52
+          "percent": 8.6
         }
       ],
-      "note": "스웨덴은 택시 요금 자율제라 말뫼·룬드의 최대 회사인 택시 스코네(Taxi Skåne)의 공시 미터 요금을 썼습니다(평일 09~15시 기본 54kr + km당 19.75kr + 시간당 470kr, 그 밖의 시간·주말 km당 21.75kr + 시간당 510kr, 거리·시간 동시 부과, 비교가격 369/399kr). 다른 회사는 요금이 크게 다를 수 있고, 공항 요금·5인 이상 대형차 요금은 반영하지 않았습니다.",
-      "source": "https://www.taxiskane.com/malmo",
-      "verified": "2026-11-22",
+      "note": "말뫼 Sverigetaxi·TaxiKurir 공시 요금(1~4명). 평일 9~15시: 기본 54크로나 + km당 17.50 + 시간당 470크로나(10km·15분 347크로나). 그 밖의 시간과 주말: 54 + 19.50 + 510크로나(377크로나)라 약 9% 비쌉니다. 스웨덴 미터기는 거리와 시간을 함께 더하므로, 시속 40km로 달릴 때의 시간 요금을 km당 요금에 합쳤습니다. 회사마다 요금이 다르니 차 문에 붙은 요금표(jämförelsepris)를 확인하세요. 큰 명절은 더 비쌀 수 있습니다.",
+      "source": "https://www.sverigetaxi.se/malmo",
+      "verified": "2026-12-21",
       "confidence": "medium",
       "match": {
         "regions": [
