@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 357,
+  "version": 358,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -169994,6 +169994,9 @@
           "Belsele",
           "Nieuwkerken-Waas",
           "Sinaai"
+        ],
+        "exclude": [
+          "Nieuwkerke"
         ]
       }
     },
@@ -170305,6 +170308,151 @@
         "cities": [
           "Włocławek",
           "Wloclawek"
+        ]
+      }
+    },
+    {
+      "id": "ES-GUADALAJARA",
+      "country": "ES",
+      "region": "과달라하라(스페인)",
+      "regionEn": "GUADALAJARA",
+      "population": 93000,
+      "lat": 40.6333,
+      "lng": -3.1669,
+      "radiusKm": 8,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.34,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 10.53,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 2.45,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 15.47,
+      "minFare": 3.24,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 (noche)",
+          "startHour": 23,
+          "endHour": 7,
+          "percent": 28.42,
+          "baseFare": 1.82
+        },
+        {
+          "name": "Tarifa 2 (sábados, domingos y festivos)",
+          "startHour": 7,
+          "endHour": 23,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 28.42,
+          "baseFare": 1.82
+        }
+      ],
+      "note": "스페인 과달라하라 시의회가 2016년 정한 요금입니다. 그 뒤 바뀐 자료를 찾지 못해 참고용으로 씁니다: 평일 07~23시 기본 1.34유로, km당 0.95유로, 대기 시간당 14.70유로, 최저 3.24유로. 밤 23~07시와 주말·공휴일은 기본 1.82유로, km당 1.22유로, 대기 시간당 21.40유로, 최저 4.26유로입니다. 짐 0.50유로는 반영하지 않았습니다.",
+      "source": "https://www.guadalajaradiario.es/local/17506-estas-son-las-nuevas-tarifas-de-taxis-en-la-capital.html",
+      "source2": "https://www.free-now.com/es/conduce/tarifas-taxi-guadalajara/",
+      "effective": "2016-07",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Castille-La Mancha",
+          "Castilla-La Mancha",
+          "Castile-La Mancha"
+        ],
+        "cities": [
+          "Guadalajara"
+        ]
+      }
+    },
+    {
+      "id": "ES-PONTEVEDRA",
+      "country": "ES",
+      "region": "폰테베드라",
+      "regionEn": "PONTEVEDRA",
+      "population": 83000,
+      "lat": 42.431,
+      "lng": -8.6444,
+      "radiusKm": 8,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.75,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 9.26,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "폰테베드라 지역 신문이 2025년 5월에 안내한 대략의 요금입니다(참고용): 기본 약 3.75유로, km당 약 1.08유로. 밤·휴일은 더 비싸고 대기 요금도 있지만 확실한 값을 찾지 못해 넣지 않았습니다.",
+      "source": "https://www.diariodepontevedra.es/articulo/pontevedra/taxis-pontevedra-telefonos-paradas-precios/202505071359351389519.html",
+      "effective": "2025-05",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Galicia",
+          "Galiza"
+        ],
+        "cities": [
+          "Pontevedra"
+        ]
+      }
+    },
+    {
+      "id": "HU-SOPRON",
+      "country": "HU",
+      "region": "쇼프론",
+      "regionEn": "SOPRON",
+      "population": 62000,
+      "lat": 47.685,
+      "lng": 16.5905,
+      "radiusKm": 8,
+      "currency": "HUF",
+      "symbol": "Ft",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 1500,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 6.25,
+          "fare": 5
+        }
+      ],
+      "timeUnitSec": 3,
+      "timeFare": 5,
+      "slowSpeedKmh": 7.5,
+      "surcharges": [],
+      "note": "쇼프론 택시 회사 Lővér Taxi가 공시한 시내 기본 요금입니다(참고용): 기본 1500포린트, km당 800포린트, 대기 분당 100포린트. 할인 요금은 기본 1200포린트, km당 750포린트입니다. 회사마다 다르니 타기 전에 확인하세요.",
+      "source": "http://lovertaxi.hu/",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Győr-Moson-Sopron",
+          "Győr-Moson-Sopron County",
+          "Győr-Moson-Sopron vármegye"
+        ],
+        "cities": [
+          "Sopron"
         ]
       }
     }
