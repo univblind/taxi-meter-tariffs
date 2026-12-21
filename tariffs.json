@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 374,
+  "version": 375,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -174962,6 +174962,9 @@
           "Nantucket",
           "Siasconset",
           "Madaket"
+        ],
+        "exclude": [
+          "Onset"
         ]
       }
     },
@@ -175111,6 +175114,279 @@
           "Mjini Magharibi Region"
         ],
         "wholeRegion": true
+      }
+    },
+    {
+      "id": "MX-PLAYADELCARMEN",
+      "country": "MX",
+      "region": "플라야델카르멘",
+      "regionEn": "PLAYA DEL CARMEN",
+      "population": 304942,
+      "lat": 20.6296,
+      "lng": -87.0739,
+      "radiusKm": 25,
+      "currency": "MXN",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 60,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": 8000,
+          "unitM": 100,
+          "fare": 3
+        },
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 1.2
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "플라야델카르멘 택시는 미터기가 없고 구역별 정액을 받습니다. 앱은 현지 안내 자료의 값(2026년 12월)과 주 정부 요금표(2020년)로 어림한 참고 요금을 씁니다: 시내 짧은 거리 50~70페소, 스카레트 공원 250페소, 푸에르토아벤투라스 390페소, 툴룸 900페소. 자정이 지나면 20~30페소를 더 받는 일이 많고, 전화로 부르면 15페소가 붙습니다. 타기 전에 값을 정하세요.",
+      "source": "https://playadelcarmen.net/guides/playa-del-carmen-taxi-prices",
+      "source2": "https://tarifas.imoveqroo.com/",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Quintana Roo"
+        ],
+        "cities": [
+          "Playa del Carmen",
+          "Solidaridad",
+          "Playacar",
+          "Puerto Aventuras"
+        ]
+      }
+    },
+    {
+      "id": "MX-TULUM",
+      "country": "MX",
+      "region": "툴룸",
+      "regionEn": "TULUM",
+      "population": 46721,
+      "lat": 20.2114,
+      "lng": -87.4654,
+      "radiusKm": 20,
+      "currency": "MXN",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 50,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": 8000,
+          "unitM": 100,
+          "fare": 4
+        },
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 1.2
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "툴룸 택시는 미터기가 없고 구역별 정액을 받습니다. 앱은 택시 조합이 2026년 9월에 돌린 요금표로 어림한 참고 요금을 씁니다: 시내 50페소, 유적지 90페소, 해변·호텔 지구 200~300페소. 이 표는 주 정부가 승인하지 않았고, 정부가 낸 마지막 표는 2019~2020년 것이라 더 쌉니다. 타기 전에 값을 정하세요.",
+      "source": "https://vibing.mx/tulum/taxi",
+      "source2": "https://tarifas.imoveqroo.com/",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Quintana Roo"
+        ],
+        "cities": [
+          "Tulum",
+          "Akumal"
+        ]
+      }
+    },
+    {
+      "id": "MX-COZUMEL",
+      "country": "MX",
+      "region": "코수멜",
+      "regionEn": "COZUMEL",
+      "population": 84519,
+      "lat": 20.5083,
+      "lng": -86.9458,
+      "radiusKm": 28,
+      "currency": "MXN",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 40,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 76.92,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 25.71,
+      "timeFare": 1,
+      "slowSpeedKmh": 10.77,
+      "surcharges": [
+        {
+          "name": "NIGHT",
+          "startHour": 0,
+          "endHour": 6,
+          "flat": 12
+        }
+      ],
+      "note": "코수멜 택시는 미터기가 없고 구역별 정액을 받습니다. 앱은 택시 조합의 공식 표(2016년 승인, 2025년에도 유효하다고 안내됨, 4명까지)로 어림한 참고 요금을 씁니다: 시내 한 구역 26페소, 시내→남쪽 호텔 지구 75~200페소, 대기 시간당 140페소, 자정~오전 6시 12페소 추가(반영함). 실제로는 100~200페소를 부르는 일이 많습니다. 크루즈 부두에서 타면 달러로 된 다른 요금표(시내 8달러부터)를 씁니다. 타기 전에 값을 정하세요.",
+      "source": "https://everythingcozumel.com/taxis-city/",
+      "source2": "https://www.cozumelsnorkelcenter.com/help/taxis/",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Quintana Roo"
+        ],
+        "cities": [
+          "Cozumel",
+          "San Miguel de Cozumel"
+        ]
+      }
+    },
+    {
+      "id": "EC-GALAPAGOS",
+      "country": "EC",
+      "region": "갈라파고스 제도",
+      "regionEn": "GALAPAGOS ISLANDS",
+      "population": 28583,
+      "lat": -0.7432,
+      "lng": -90.3135,
+      "radiusKm": 60,
+      "currency": "USD",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 2,
+      "baseFare": 2,
+      "baseDistanceM": 2500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 16.67,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 2.4,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 25,
+      "surcharges": [],
+      "note": "갈라파고스 택시(흰색 픽업트럭)는 미터기 없이 정액을 받습니다. 제도 정부 안내에 따르면 푸에르토아요라 시내는 2달러, 이타바카 해협↔푸에르토아요라는 차 한 대에 30달러입니다. 벨라비스타까지는 4달러, 시간제는 시간당 15달러(밤 20달러)라고 안내됩니다. 앱은 2.5km까지 2달러, 그 뒤 km당 0.60달러로 어림한 참고 요금을 씁니다. 타기 전에 값을 정하세요.",
+      "source": "https://galapagos.gob.ec/informacion-de-interes-para-la-llegada-a-las-islas/",
+      "source2": "https://galapagossantacruz.com/es-ec/galapagos/santa-cruz/tips-viajar/transporte-terrestre-dentro-isla-santa-cruz-agbc30xzt",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Galápagos",
+          "Galapagos",
+          "Galápagos Province",
+          "Provincia de Galápagos"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "DO-PUNTACANA",
+      "country": "DO",
+      "region": "푼타카나·바바로",
+      "regionEn": "PUNTA CANA",
+      "population": 138919,
+      "lat": 18.6518,
+      "lng": -68.4041,
+      "radiusKm": 45,
+      "currency": "USD",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 2,
+      "baseFare": 15,
+      "baseDistanceM": 5000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 83.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "푼타카나 택시는 미터기가 없고 구역별 정액을 미국 달러로 받습니다(차 한 대 값). 공식 요금표를 구하지 못해 안내 자료의 값으로 어림한 참고 요금입니다(2026년): 공항→바바로 25~40달러(높게는 55달러), 공항→캅카나 30달러쯤, 공항→우베로알토 60~90달러, 짧은 거리 최소 15달러. 앱은 5km까지 15달러, 그 뒤 km당 1.20달러로 계산합니다. 타기 전에 값을 정하세요.",
+      "source": "https://puntacanaairport.com/taxi",
+      "source2": "https://www.hootling.com/blog/how-much-does-a-taxi-cost-in-punta-cana",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "La Altagracia",
+          "La Altagracia Province"
+        ],
+        "cities": [
+          "Punta Cana",
+          "Bávaro",
+          "Bavaro",
+          "Verón",
+          "Veron",
+          "Verón Punta Cana",
+          "Cap Cana",
+          "Uvero Alto",
+          "El Cortecito"
+        ]
+      }
+    },
+    {
+      "id": "KH-SIEMREAP",
+      "country": "KH",
+      "region": "시엠레아프(앙코르)",
+      "regionEn": "SIEM REAP",
+      "population": 245494,
+      "lat": 13.3622,
+      "lng": 103.8597,
+      "radiusKm": 55,
+      "currency": "KHR",
+      "symbol": "៛",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 3000,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 76.92,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "minFare": 4000,
+      "surcharges": [],
+      "note": "캄보디아에는 법으로 정한 택시 요금이 없습니다. 시엠레아프에서 가장 많이 타는 툭툭의 호출 앱 패스앱(PassApp) 요금을 참고 요금으로 씁니다(2026년): 기본 3,000리엘, km당 1,300리엘, 최저 4,000리엘. 길에서 잡는 툭툭은 앱의 두 배 넘게 부르기도 하고, 승용 택시는 더 비쌉니다. 새 공항(약 50km)에서 시내까지 승용차는 12~20달러, 공항 택시는 35~40달러쯤입니다. 앙코르 유적 하루 대절은 20~35달러입니다. 대기 요금은 확인하지 못해 넣지 않았습니다.",
+      "source": "https://cambodiatransportguide.com/tuk-tuk/",
+      "source2": "https://angkornow.com/guides/transport",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Siem Reap",
+          "Siem Reap Province"
+        ],
+        "cities": [
+          "Siem Reap",
+          "Krong Siem Reap",
+          "Siem Reab"
+        ]
       }
     }
   ]
