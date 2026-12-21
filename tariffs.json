@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 423,
+  "version": 424,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -114799,6 +114799,11 @@
           "Capri",
           "Anacapri",
           "Isola di Capri"
+        ],
+        "exclude": [
+          "Capriglia Irpina",
+          "Capriati A Volturno",
+          "Capriglia"
         ]
       }
     },
@@ -134370,12 +134375,13 @@
           "New Hamburg",
           "Wellesley",
           "North Dumfries",
-          "Ayr"
+          "Ayr",
+          "Stratford",
+          "Tavistock"
         ],
         "exclude": [
           "Guelph",
           "Brantford",
-          "Stratford",
           "Milton"
         ]
       }
@@ -171161,7 +171167,9 @@
           "ON"
         ],
         "cities": [
-          "London"
+          "London",
+          "Ingersoll",
+          "Tillsonburg"
         ]
       }
     },
@@ -192495,6 +192503,420 @@
         ],
         "cities": [
           "Grande Prairie"
+        ]
+      }
+    },
+    {
+      "id": "CA-LEAMINGTON",
+      "country": "CA",
+      "region": "레밍턴(온타리오)",
+      "regionEn": "LEAMINGTON",
+      "population": 35730,
+      "lat": 42.05009,
+      "lng": -82.59981,
+      "radiusKm": 10,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4.25,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.158
+        }
+      ],
+      "timeUnitSec": 18.96,
+      "timeFare": 0.158,
+      "slowSpeedKmh": 18.99,
+      "surcharges": [],
+      "note": "레밍턴 시가 정한 택시 요금입니다(2026년 5월 1일부터 미터 의무): 기본 4.25캐나다달러, km당 1.58달러, 대기 1분에 0.50달러. 시 경계에서 5km 넘게 나가는 운행은 타기 전에 값을 정합니다.",
+      "source": "https://www.leamington.ca/municipal-services/licences-and-permits/taxi-licenses/",
+      "effective": "2026-05-01",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Ontario"
+        ],
+        "cities": [
+          "Leamington"
+        ]
+      }
+    },
+    {
+      "id": "CA-CORNWALL-ON",
+      "country": "CA",
+      "region": "콘월(온타리오)",
+      "regionEn": "CORNWALL",
+      "population": 48821,
+      "lat": 45.01809,
+      "lng": -74.72815,
+      "radiusKm": 12,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.19
+        }
+      ],
+      "timeUnitSec": 0,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "콘월 경찰위원회가 정한 택시 요금입니다(2022년 5월 19일 시행, 지역 신문 보도): 기본 4.00캐나다달러, km당 1.90달러. 2025년 9월 다른 지역 보도에서도 콘월 기본요금은 4달러였습니다. 대기 요금은 확인하지 못해 넣지 않았습니다. 시가 택시 조례를 새로 검토하고 있어 바뀔 수 있습니다.",
+      "source": "https://cornwallseawaynews.com/local/cornwall-police-services-board-levies-increases-in-taxi-fees",
+      "source2": "https://www.brockvilledaily.ca/news/top-3-stories-in-brockville/taxi-fares-set-to-rise-as-brockville-becomes-one-of-ontarios-most-expensive-cities/",
+      "effective": "2022-05-19",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Ontario"
+        ],
+        "cities": [
+          "Cornwall"
+        ]
+      }
+    },
+    {
+      "id": "CA-BROCKVILLE",
+      "country": "CA",
+      "region": "브록빌(온타리오)",
+      "regionEn": "BROCKVILLE",
+      "population": 23886,
+      "lat": 44.59132,
+      "lng": -75.68705,
+      "radiusKm": 10,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4.75,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.24
+        }
+      ],
+      "timeUnitSec": 24,
+      "timeFare": 0.24,
+      "slowSpeedKmh": 15,
+      "surcharges": [],
+      "note": "브록빌 경찰위원회가 승인한 택시 요금입니다(2025년 9월 지역 방송 보도): 기본 4.75캐나다달러, 100m마다 0.24달러(km당 2.40달러), 대기 시간당 36달러.",
+      "source": "https://www.brockvilledaily.ca/news/top-3-stories-in-brockville/taxi-fares-set-to-rise-as-brockville-becomes-one-of-ontarios-most-expensive-cities/",
+      "effective": "2025-09",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Ontario"
+        ],
+        "cities": [
+          "Brockville"
+        ]
+      }
+    },
+    {
+      "id": "CA-WOODSTOCK-ON",
+      "country": "CA",
+      "region": "우드스톡(온타리오)",
+      "regionEn": "WOODSTOCK",
+      "population": 40404,
+      "lat": 43.13339,
+      "lng": -80.7497,
+      "radiusKm": 8,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 12,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 1000000,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 0,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "우드스톡 택시는 미터 대신 시 조례(643장)의 구역 정액 요금을 받습니다. 앱에는 가장 가까운 A구역 값 12캐나다달러를 넣었습니다. 지나간 구역 가운데 가장 비싼 구역 값을 내며 B구역 13달러, C구역 14달러, D구역 16달러, E구역 17달러입니다(세금 포함). 노인은 1달러 할인, 대기 1분에 0.50달러, 중간에 들르면 한 곳에 3달러입니다.",
+      "source": "https://www.cityofwoodstock.ca/media/0cxhy5ge/chapter-0643-taxi-limousine.pdf",
+      "source2": "https://www.heartfm.ca/news/local-news/woodstock-city-council-approves-taxi-fare-increase/",
+      "effective": "2022-07-15",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Ontario"
+        ],
+        "cities": [
+          "Woodstock"
+        ],
+        "exclude": [
+          "Ingersoll",
+          "Stratford",
+          "Tavistock",
+          "Tillsonburg"
+        ]
+      }
+    },
+    {
+      "id": "CA-KENORA",
+      "country": "CA",
+      "region": "케노라(온타리오)",
+      "regionEn": "KENORA",
+      "population": 15096,
+      "lat": 49.76741,
+      "lng": -94.48985,
+      "radiusKm": 12,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 8,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.322
+        }
+      ],
+      "timeUnitSec": 0,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "케노라 시 조례(126-2025호)의 택시 요금입니다(6명까지 같은 값): 기본 8.00캐나다달러, km당 3.22달러 — 1km 11.22달러, 2km 14.44달러. 대기 요금은 조례 요금표에 없습니다. 65세 이상은 택시 회사 재량으로 10% 깎아 줄 수 있고, 기사가 요금을 미리 달라고 할 수 있습니다.",
+      "source": "https://listview.kenora.ca/Files/ByLaws/2025/126-2025%20Taxi%20Dray%20Limousine%20and%20PTC.pdf",
+      "effective": "2025",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Ontario"
+        ],
+        "cities": [
+          "Kenora",
+          "Keewatin",
+          "Norman"
+        ]
+      }
+    },
+    {
+      "id": "CA-LLOYDMINSTER",
+      "country": "CA",
+      "region": "로이드민스터",
+      "regionEn": "LLOYDMINSTER",
+      "population": 31582,
+      "lat": 53.27237,
+      "lng": -110.02256,
+      "radiusKm": 12,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.75,
+      "baseDistanceM": 117,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 117,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 15,
+      "timeFare": 0.25,
+      "slowSpeedKmh": 28.08,
+      "surcharges": [],
+      "note": "로이드민스터 시 조례(17-2025호)의 2025~2027년 택시 요금입니다: 첫 117m까지 3.75캐나다달러, 그 뒤 117m마다 0.25달러(km당 약 2.14달러), 대기 시간당 60달러. 밴이나 트럭을 부르면 10달러가 붙습니다(반영하지 않음). 2028년부터는 첫 110m 4.00달러, 110m마다 0.25달러로 오릅니다.",
+      "source": "https://www.lloydminster.ca/media/2suhy20d/17-2025-taxi-and-vehicle-for-hire-bylaw.pdf",
+      "effective": "2025",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Alberta",
+          "Saskatchewan"
+        ],
+        "cities": [
+          "Lloydminster"
+        ]
+      }
+    },
+    {
+      "id": "CA-CORNERBROOK",
+      "country": "CA",
+      "region": "코너브룩",
+      "regionEn": "CORNER BROOK",
+      "population": 19316,
+      "lat": 48.95001,
+      "lng": -57.95202,
+      "radiusKm": 12,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4.75,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.243
+        }
+      ],
+      "timeUnitSec": 22.04,
+      "timeFare": 0.243,
+      "slowSpeedKmh": 16.33,
+      "surcharges": [],
+      "note": "코너브룩 시 택시 규정(2024년)의 요금에 판매세 15%를 더한 값입니다: 기본 4.13 → 4.75캐나다달러, km당 2.11 → 2.43달러, 대기 시간당 34.51 → 39.69달러. 규정에는 1/13km마다 0.26달러라는 다른 줄도 있어 실제 미터는 조금 더 나올 수 있습니다. 12월 24일 저녁 6시~27일 아침 8시와 12월 31일 저녁 6시~1월 2일 아침 8시에는 2달러, 기름값이 리터당 1.65달러를 넘으면 2달러가 더 붙을 수 있습니다(반영하지 않음).",
+      "source": "https://www.cornerbrook.com/wp-content/uploads/2024/09/Taxi-Regulations-2024_signed.pdf",
+      "effective": "2024",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Newfoundland and Labrador"
+        ],
+        "cities": [
+          "Corner Brook",
+          "Massey Drive",
+          "Mount Moriah"
+        ]
+      }
+    },
+    {
+      "id": "CA-TRURO",
+      "country": "CA",
+      "region": "트루로(노바스코샤)",
+      "regionEn": "TRURO",
+      "population": 12954,
+      "lat": 45.36685,
+      "lng": -63.26538,
+      "radiusKm": 10,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4.3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 39.27,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 14.75,
+      "surcharges": [],
+      "note": "트루로 시 조례의 최고 택시 요금입니다(세금 포함, 2024년 7월 개정): 기본 4.30캐나다달러, 0.1마일(약 161m)마다 0.30달러(1마일 3.00달러, km당 약 1.86달러), 대기 시간당 27.50달러. 태우러 온 뒤 5분까지는 대기 요금을 받지 않습니다.",
+      "source": "https://truro.ca/government/by-laws/1661-taxi-bylaw-1/file.html",
+      "effective": "2024-07-08",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Nova Scotia",
+          "Nouvelle-Écosse"
+        ],
+        "cities": [
+          "Truro",
+          "Bible Hill"
+        ]
+      }
+    },
+    {
+      "id": "CA-YARMOUTH",
+      "country": "CA",
+      "region": "야머스(노바스코샤)",
+      "regionEn": "YARMOUTH",
+      "population": 6829,
+      "lat": 43.83345,
+      "lng": -66.11557,
+      "radiusKm": 6,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 10,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 1000000,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 0,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "NIGHT",
+          "startHour": 0,
+          "endHour": 6,
+          "flat": 1
+        }
+      ],
+      "note": "야머스 시 택시는 미터 대신 조례의 정액 요금을 받습니다(세금 포함): 아침 6시~자정 10캐나다달러, 자정~아침 6시 11달러. 중간에 들르면 한 곳에 1달러, 기다리게 하면 1분에 1달러입니다. 시 밖으로 멀리 갈 때는 타기 전에 값을 확인하세요.",
+      "source": "https://townofyarmouth.ca/town-hall/bylaws/1676-taxi-bylaw-3/file",
+      "effective": "2024-04",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Nova Scotia",
+          "Nouvelle-Écosse"
+        ],
+        "cities": [
+          "Yarmouth"
+        ]
+      }
+    },
+    {
+      "id": "CA-IQALUIT",
+      "country": "CA",
+      "region": "이칼루이트",
+      "regionEn": "IQALUIT",
+      "population": 7429,
+      "lat": 63.74697,
+      "lng": -68.51727,
+      "radiusKm": 10,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 9.75,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 1000000,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 0,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "이칼루이트 시가 정한 정액 택시 요금입니다(2026년 5월 1일 시행): 거리와 상관없이 9.75캐나다달러, 노인 8.00달러, 어른과 함께 탄 10세 미만은 무료입니다. 이칼루이트 택시는 가는 길에 다른 손님을 함께 태우기도 하니 여럿이 타면 사람마다 내는지 타기 전에 확인하세요.",
+      "source": "https://iqaluit.ca/sites/default/files/2026-04-16-psa-taxi_fare_increase-eng.pdf",
+      "effective": "2026-05-01",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Nunavut"
+        ],
+        "cities": [
+          "Iqaluit",
+          "Apex"
         ]
       }
     },
