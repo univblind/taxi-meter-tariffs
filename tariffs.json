@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 368,
+  "version": 369,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -37197,7 +37197,7 @@
     {
       "id": "IN-NASHIK",
       "country": "IN",
-      "region": "나시크",
+      "region": "나시크(오토릭샤)",
       "regionEn": "NASHIK",
       "population": 1486053,
       "lat": 19.99727,
@@ -37206,18 +37206,18 @@
       "currency": "INR",
       "symbol": "₹",
       "decimals": 0,
-      "baseFare": 26,
+      "baseFare": 35,
       "baseDistanceM": 1500,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 58.34,
+          "unitM": 43.48,
           "fare": 1
         }
       ],
-      "timeUnitSec": 35.09,
-      "timeFare": 1,
-      "slowSpeedKmh": 5.99,
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
       "surcharges": [
         {
           "name": "Night 00:00-05:00 +25%",
@@ -37226,10 +37226,10 @@
           "percent": 25
         }
       ],
-      "note": "나시크 택시 요금(참고용)입니다(2025-02-01 기준). 기본 26루피(1500m 포함), km당 17.14루피, 대기 시간당 102.6루피입니다. 0~5시 25% 추가. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 오토릭샤 요금 참고 값입니다(2025년 2월). 이 도시의 2026년 새 요금은 찾지 못했습니다. 실제로는 미터 없이 흥정하는 일이 많습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://metersahi.in/nashik/",
-      "effective": "2025-02-01",
-      "confidence": "low",
+      "note": "나시크 오토릭샤 요금입니다(2026년 7월 6일부터): 처음 1.5km 35루피(전 27루피), 그 뒤 km당 23루피(전 18루피). 자정~오전 5시 25% 추가는 마하라슈트라 요금표의 이전 규칙을 그대로 적용한 것입니다. 이 지역에서 길에서 잡는 탈것은 주로 오토릭샤라 지역 교통 당국(RTA)이 정한 오토릭샤 미터 요금을 씁니다. 대기 요금은 확인하지 못해 넣지 않았습니다. 미터를 켜지 않고 값을 부르는 기사가 있으니 타기 전에 미터를 켜 달라고 하세요.",
+      "source": "https://nashikcalling.com/nashik-city-rto-news-20072026-1/",
+      "effective": "2026-07-06",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Maharashtra",
@@ -37239,7 +37239,8 @@
           "Nashik",
           "नाशिक"
         ]
-      }
+      },
+      "verified": "2026-12-21"
     },
     {
       "id": "IN-INDORE",
@@ -173331,6 +173332,210 @@
           }
         }
       ]
+    },
+    {
+      "id": "IN-SOLAPUR",
+      "country": "IN",
+      "region": "솔라푸르(오토릭샤)",
+      "regionEn": "SOLAPUR  AUTO-RICKSHAW",
+      "population": 997000,
+      "lat": 17.67152,
+      "lng": 75.91044,
+      "radiusKm": 20,
+      "currency": "INR",
+      "symbol": "₹",
+      "decimals": 0,
+      "baseFare": 30,
+      "baseDistanceM": 1500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 50,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Night 00:00-05:00 +25%",
+          "startHour": 0,
+          "endHour": 5,
+          "percent": 25
+        }
+      ],
+      "note": "솔라푸르 오토릭샤 요금입니다(2026년 10월 9일부터): 처음 1.5km 30루피, 그 뒤 km당 20루피. 시내는 자정~오전 5시 25% 추가, 시 경계 밖 시골 지역은 밤 10시~오전 5시 40% 추가입니다(앱은 시내 기준). 이 지역에서 길에서 잡는 탈것은 주로 오토릭샤라 지역 교통 당국(RTA)이 정한 오토릭샤 미터 요금을 씁니다. 대기 요금은 확인하지 못해 넣지 않았습니다. 미터를 켜지 않고 값을 부르는 기사가 있으니 타기 전에 미터를 켜 달라고 하세요.",
+      "source": "https://www.esakal.com/paschim-maharashtra/solapur/solapur-auto-rickshaw-fare-hike-october-9-night-charges-meter-calibration-asi01",
+      "source2": "https://pudhari.news/maharashtra/solapur/solapur-auto-rickshaw-fare-rises-to-rs-30-for-first-1-5-km-sk95",
+      "effective": "2026-10-09",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Maharashtra",
+          "महाराष्ट्र"
+        ],
+        "cities": [
+          "Solapur",
+          "Sholapur",
+          "सोलापूर",
+          "Pandharpur",
+          "पंढरपूर",
+          "Barshi",
+          "बार्शी"
+        ]
+      }
+    },
+    {
+      "id": "IN-KOLHAPUR",
+      "country": "IN",
+      "region": "콜하푸르(오토릭샤)",
+      "regionEn": "KOLHAPUR  AUTO-RICKSHAW",
+      "population": 549000,
+      "lat": 16.69563,
+      "lng": 74.23167,
+      "radiusKm": 20,
+      "currency": "INR",
+      "symbol": "₹",
+      "decimals": 0,
+      "baseFare": 27,
+      "baseDistanceM": 1100,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 41.67,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Night 00:00-05:00 +50%",
+          "startHour": 0,
+          "endHour": 5,
+          "percent": 50
+        }
+      ],
+      "note": "콜하푸르 지역 오토릭샤 요금입니다(2026년 10월 1일부터): 처음 1.1km 27루피, 그 뒤 km당 24루피, 자정~오전 5시 50% 추가. 이 지역에서 길에서 잡는 탈것은 주로 오토릭샤라 지역 교통 당국(RTA)이 정한 오토릭샤 미터 요금을 씁니다. 대기 요금은 확인하지 못해 넣지 않았습니다. 미터를 켜지 않고 값을 부르는 기사가 있으니 타기 전에 미터를 켜 달라고 하세요.",
+      "source": "https://gahininathsamachar.com/autorickshaws-1-octoberberpasun-wadh/",
+      "effective": "2026-10-01",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Maharashtra",
+          "महाराष्ट्र"
+        ],
+        "cities": [
+          "Kolhapur",
+          "Kolhāpur",
+          "कोल्हापूर",
+          "Ichalkaranji",
+          "इचलकरंजी",
+          "Jaysingpur",
+          "जयसिंगपूर",
+          "Kurundvad",
+          "Gadhinglaj",
+          "गडहिंग्लज"
+        ]
+      }
+    },
+    {
+      "id": "IN-SANGLI",
+      "country": "IN",
+      "region": "상글리·미라지(오토릭샤)",
+      "regionEn": "SANGLI  AUTO-RICKSHAW",
+      "population": 601000,
+      "lat": 16.85438,
+      "lng": 74.56417,
+      "radiusKm": 18,
+      "currency": "INR",
+      "symbol": "₹",
+      "decimals": 0,
+      "baseFare": 25,
+      "baseDistanceM": 1100,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 43.48,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "상글리 지역 오토릭샤 요금입니다(2026년 8월 1일부터): 처음 1.1km 25루피, 그 뒤 km당 23루피. 같은 기사 안에 처음 구간이 1.1km와 1.5km로 다르게 적혀 있어 본문의 1.1km를 썼습니다. 1.5km가 맞다면 실제 요금은 9루피쯤 낮습니다. 밤 할증은 확인하지 못했습니다. 이 지역에서 길에서 잡는 탈것은 주로 오토릭샤라 지역 교통 당국(RTA)이 정한 오토릭샤 미터 요금을 씁니다. 대기 요금은 확인하지 못해 넣지 않았습니다. 미터를 켜지 않고 값을 부르는 기사가 있으니 타기 전에 미터를 켜 달라고 하세요.",
+      "source": "https://adhorekhit.com/revised-auto-rickshaw-fares-implemented-in-sangli-district/",
+      "effective": "2026-08-01",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Maharashtra",
+          "महाराष्ट्र"
+        ],
+        "cities": [
+          "Sangli",
+          "Sāngli",
+          "सांगली",
+          "Miraj",
+          "मिरज",
+          "Kupwad",
+          "कुपवाड",
+          "Tasgaon",
+          "तासगाव",
+          "Islampur",
+          "Vita",
+          "विटा"
+        ]
+      }
+    },
+    {
+      "id": "IN-BELAGAVI",
+      "country": "IN",
+      "region": "벨라가비(오토릭샤)",
+      "regionEn": "BELAGAVI  AUTO-RICKSHAW",
+      "population": 610000,
+      "lat": 15.85212,
+      "lng": 74.50447,
+      "radiusKm": 15,
+      "currency": "INR",
+      "symbol": "₹",
+      "decimals": 0,
+      "baseFare": 37,
+      "baseDistanceM": 1600,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 66.67,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "벨라가비 오토릭샤 요금입니다(2026년 7월 말 공지): 처음 1.6km 37루피, 그 뒤 km당 15루피. 2026년 9월 현지 보도로는 미터를 켜지 않고 1.6km에 100~150루피를 받는 기사가 많다고 합니다. 밤 할증은 확인하지 못했습니다. 승용차 택시는 카르나타카 주 통일 요금(처음 4km 100루피, km당 24루피)을 따릅니다. 이 지역에서 길에서 잡는 탈것은 주로 오토릭샤라 지역 교통 당국(RTA)이 정한 오토릭샤 미터 요금을 씁니다. 대기 요금은 확인하지 못해 넣지 않았습니다. 미터를 켜지 않고 값을 부르는 기사가 있으니 타기 전에 미터를 켜 달라고 하세요.",
+      "source": "https://allaboutbelgaum.com/news/15-day-deadline-for-auto-meters-in-belagavi-rapido-bike-taxi-services-to-face-crackdown-auto-fares-fixed-at-min-37/",
+      "source2": "https://m.tarunbharat.com/article/37-on-paper-actual-fare-charged-is-%E2%82%B9100/1643782",
+      "effective": "2026-07-30",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Karnataka",
+          "ಕರ್ನಾಟಕ"
+        ],
+        "cities": [
+          "Belagavi",
+          "Belgaum",
+          "ಬೆಳಗಾವಿ"
+        ]
+      }
     }
   ]
 }
