@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 387,
+  "version": 388,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -155225,22 +155225,22 @@
       "symbol": "Bs",
       "symbolAfter": false,
       "decimals": 2,
-      "baseFare": 12.5,
-      "baseDistanceM": 0,
+      "baseFare": 9,
+      "baseDistanceM": 1000,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 100,
-          "fare": 1
+          "unitM": 31.73,
+          "fare": 0.1
         }
       ],
-      "timeUnitSec": 60,
-      "timeFare": 1.67,
+      "timeUnitSec": 8.82,
+      "timeFare": 0.1,
       "slowSpeedKmh": 10,
       "surcharges": [],
-      "note": "라파스 시(GAMLP)는 2013년 7월 시장 결의로 무선호출 택시(radiotaxi) 구역 요금을 정했습니다(같은 구역 안 8볼리비아노, 구역 경계를 넘을 때마다 3·4·5볼리비아노 추가). 이 요금은 그 뒤 조정되지 않아 실제와 맞지 않고, 거리 택시는 대부분 미터기 없이 타기 전에 값을 정합니다. 그래서 이용자 제보 평균(2026-11-20)을 참고값으로 씁니다: 기본 12.5볼리비아노 + 1km당 10볼리비아노, 대기 1시간 100볼리비아노.",
-      "source": "https://www.numbeo.com/cost-of-living/in/La-Paz?displayCurrency=BOB",
-      "effective": "2026-11-20",
+      "note": "라파스 시(GAMLP)는 2013년에 무선호출 택시 구역 요금(8~25볼리비아노)을 정했지만 지금은 지켜지지 않고, 미터기 없이 타기 전에 값을 정합니다. 그래서 호출 앱 Yango가 공시한 일반 콜택시(Radio Taxi) 요금(2026-12-21 확인)을 참고값으로 씁니다: 최소 9볼리비아노(1km 포함) + km당 최대 1.52볼리비아노 + 분당 최대 0.68볼리비아노. 길에서 잡으면 더 비쌀 수 있습니다(2024년 현지 보도: 짧은 거리도 10볼리비아노 이상, 엘프라도에서 칼라코토까지 20~25볼리비아노).",
+      "source": "https://yango.com/la_paz/tariff/start/",
+      "effective": "2026-12-21",
       "confidence": "low",
       "region": "라파스",
       "regionEn": "LA PAZ",
@@ -155249,7 +155249,10 @@
       },
       "lat": -16.4897,
       "lng": -68.1193,
-      "radiusKm": 25
+      "radiusKm": 25,
+      "minFare": 9,
+      "source2": "https://www.vision360.bo/noticias/2024/04/09/2253-los-radiotaxis-no-cobran-menos-de-10-bolivianos-en-distancias-cortas",
+      "verified": "2026-12-21"
     },
     {
       "id": "BO-COCHABAMBA",
@@ -155264,21 +155267,21 @@
       "symbol": "Bs",
       "symbolAfter": false,
       "decimals": 2,
-      "baseFare": 20,
-      "baseDistanceM": 0,
+      "baseFare": 4.14,
+      "baseDistanceM": 1000,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 37.04,
-          "fare": 0.5
+          "unitM": 58.48,
+          "fare": 0.1
         }
       ],
-      "timeUnitSec": 45,
-      "timeFare": 0.5,
+      "timeUnitSec": 15,
+      "timeFare": 0.1,
       "slowSpeedKmh": 2.96,
       "surcharges": [],
-      "note": "코차밤바에는 거리로 정한 공식 택시 요금을 찾지 못해 이용자 제보 평균을 참고값으로 씁니다: 기본 20볼리비아노 + km당 13.5볼리비아노, 대기 1시간 40볼리비아노. 미터기가 거의 없으니 타기 전에 값을 정하세요.",
-      "source": "https://www.numbeo.com/taxi-fare/in/Cochabamba",
+      "note": "코차밤바에는 거리로 정한 공식 택시 요금이 없어 호출 앱 Yango가 공시한 이코노미 요금(2026-12-21 확인)을 참고값으로 씁니다: 최소 4.14볼리비아노(1km 포함) + km당 최대 0.75볼리비아노 + 분당 최대 0.4볼리비아노. 길에서 잡는 택시는 더 비싼 편이고 미터기가 거의 없으니 타기 전에 값을 정하세요.",
+      "source": "https://yango.com/cochabamba/tariff/econom/",
       "effective": "2026-12-18",
       "confidence": "low",
       "match": {
@@ -155291,7 +155294,9 @@
           "Sacaba",
           "Quillacollo"
         ]
-      }
+      },
+      "minFare": 4.14,
+      "verified": "2026-12-21"
     },
     {
       "id": "PY-ASUNCION",
@@ -182265,6 +182270,386 @@
         "cities": [
           "Prešov",
           "Presov"
+        ]
+      }
+    },
+    {
+      "id": "CM-YAOUNDE",
+      "country": "CM",
+      "region": "야운데",
+      "regionEn": "YAOUNDE",
+      "population": 1300000,
+      "lat": 3.8667,
+      "lng": 11.5167,
+      "radiusKm": 18,
+      "currency": "XAF",
+      "symbol": "FCFA",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 450,
+      "baseDistanceM": 1300,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.78,
+          "fare": 5
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 5,
+      "slowSpeedKmh": 10.14,
+      "minFare": 450,
+      "surcharges": [],
+      "note": "택시를 혼자 빌리는 요금은 타기 전에 값을 정하므로 호출 앱 Yango가 공시한 이코노미 요금(2026-12-21 확인)을 참고값으로 씁니다: 최소 450세파프랑(1.3km 포함) + km당 최대 88세파프랑 + 분당 최대 25세파프랑. 길에서 잡는 택시는 상공부가 정한 상한(낮 3,000프랑, 밤 3,500프랑) 안에서 흥정합니다. 수요가 몰릴 때 붙는 배율은 반영하지 못했습니다.",
+      "source": "https://yango.com/yaounde/tariff/econom/",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Centre",
+          "Centre Region"
+        ],
+        "cities": [
+          "Yaoundé",
+          "Yaounde"
+        ]
+      }
+    },
+    {
+      "id": "AO-BENGUELA",
+      "country": "AO",
+      "region": "벵겔라·로비투",
+      "regionEn": "BENGUELA  LOBITO",
+      "population": 950000,
+      "lat": -12.5767,
+      "lng": 13.4027,
+      "radiusKm": 35,
+      "currency": "AOA",
+      "symbol": "Kz",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 850,
+      "baseDistanceM": 4000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 56.69,
+          "fare": 10
+        }
+      ],
+      "timeUnitSec": 54.55,
+      "timeFare": 10,
+      "slowSpeedKmh": 3.74,
+      "minFare": 850,
+      "surcharges": [],
+      "note": "택시를 혼자 빌리는 요금은 타기 전에 값을 정하므로 호출 앱 Yango가 공시한 이코노미 요금(2026-12-21 확인)을 참고값으로 씁니다: 최소 850콴자(4km 포함) + km당 최대 150콴자 + 분당 최대 11콴자. 시 밖은 km당 최대 300콴자입니다. 로비투와 카툼벨라는 따로 공시된 요금을 찾지 못해 벵겔라 요금을 같이 씁니다. 수요가 몰릴 때 붙는 배율은 반영하지 못했습니다.",
+      "source": "https://yango.com/benguela/tariff/econom/",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Benguela",
+          "Benguela Province"
+        ],
+        "cities": [
+          "Benguela",
+          "Lobito",
+          "Catumbela"
+        ]
+      }
+    },
+    {
+      "id": "MZ-BEIRA",
+      "country": "MZ",
+      "region": "베이라",
+      "regionEn": "BEIRA",
+      "population": 690000,
+      "lat": -19.8436,
+      "lng": 34.8389,
+      "radiusKm": 18,
+      "currency": "MZN",
+      "symbol": "MT",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 60,
+      "baseDistanceM": 1500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 52.08,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 20,
+      "timeFare": 1,
+      "slowSpeedKmh": 9.38,
+      "minFare": 60,
+      "surcharges": [],
+      "note": "택시를 혼자 빌리는 요금은 타기 전에 값을 정하므로 호출 앱 Yango가 공시한 이코노미 요금(2026-12-21 확인)을 참고값으로 씁니다: 최소 60메티칼(1.5km 포함) + km당 최대 12메티칼 + 분당 최대 3메티칼. 길에서 잡는 택시는 더 비싼 편입니다(마푸투 시가 승인한 택시 요금은 km당 100메티칼). 수요가 몰릴 때 붙는 배율은 반영하지 못했습니다.",
+      "source": "https://yango.com/beira/tariff/econom/",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Sofala",
+          "Sofala Province"
+        ],
+        "cities": [
+          "Beira"
+        ]
+      }
+    },
+    {
+      "id": "PE-TRUJILLO",
+      "country": "PE",
+      "region": "트루히요",
+      "regionEn": "TRUJILLO",
+      "population": 1070000,
+      "lat": -8.116,
+      "lng": -79.03,
+      "radiusKm": 18,
+      "currency": "PEN",
+      "symbol": "S/",
+      "symbolAfter": false,
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 102.04,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 12.24,
+      "minFare": 3.5,
+      "surcharges": [],
+      "note": "페루는 법으로 정한 택시 요금이 없고 타기 전에 값을 정하므로 호출 앱 Yango가 공시한 이코노미 요금(2026-12-21 확인)을 참고값으로 씁니다: 최소 3.5솔(1km 포함) + km당 최대 0.5솔 + 분당 최대 0.2솔. 수요가 몰릴 때 붙는 배율은 반영하지 못했습니다.",
+      "source": "https://yango.com/trujillo/tariff/econom/",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "La Libertad"
+        ],
+        "cities": [
+          "Trujillo"
+        ]
+      }
+    },
+    {
+      "id": "PE-AREQUIPA",
+      "country": "PE",
+      "region": "아레키파",
+      "regionEn": "AREQUIPA",
+      "population": 1200000,
+      "lat": -16.399,
+      "lng": -71.5375,
+      "radiusKm": 18,
+      "currency": "PEN",
+      "symbol": "S/",
+      "symbolAfter": false,
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 75.76,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 20,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 13.64,
+      "minFare": 3.5,
+      "surcharges": [],
+      "note": "페루는 법으로 정한 택시 요금이 없고 타기 전에 값을 정하므로 호출 앱 Yango가 공시한 이코노미 요금(2026-12-21 확인)을 참고값으로 씁니다: 최소 3.5솔(1km 포함) + km당 최대 0.6솔 + 분당 최대 0.3솔. 2026년 10월 연료값 때문에 길에서 잡는 택시가 최대 20% 올랐다는 현지 보도가 있어 실제로는 더 비쌀 수 있습니다. 수요가 몰릴 때 붙는 배율은 반영하지 못했습니다.",
+      "source": "https://yango.com/arequipa/tariff/econom/",
+      "source2": "https://diarioelpueblo.com.pe/2026/10/14/se-incrementan-tarifas-de-taxis-hasta-en-20-en-arequipa/",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Arequipa",
+          "Arequipa Region"
+        ],
+        "cities": [
+          "Arequipa"
+        ]
+      }
+    },
+    {
+      "id": "SN-THIES",
+      "country": "SN",
+      "region": "티에스",
+      "regionEn": "THIES",
+      "population": 320000,
+      "lat": 14.7894,
+      "lng": -16.926,
+      "radiusKm": 18,
+      "currency": "XOF",
+      "symbol": "FCFA",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 446,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 34.44,
+          "fare": 5
+        }
+      ],
+      "timeUnitSec": 23.08,
+      "timeFare": 5,
+      "slowSpeedKmh": 5.37,
+      "minFare": 446,
+      "surcharges": [],
+      "note": "택시를 혼자 빌리는 요금은 타기 전에 값을 정하므로 호출 앱 Yango가 공시한 이코노미 요금(2026-12-21 확인)을 참고값으로 씁니다: 최소 446세파프랑(1km 포함) + km당 최대 114세파프랑 + 분당 최대 13세파프랑. 수요가 몰릴 때 붙는 배율은 반영하지 못했습니다.",
+      "source": "https://yango.com/thies/tariff/econom/",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Thies",
+          "Thiès",
+          "Thiès Region"
+        ],
+        "cities": [
+          "Thiès",
+          "Thies",
+          "Thiès Nones"
+        ]
+      }
+    },
+    {
+      "id": "SN-MBOUR",
+      "country": "SN",
+      "region": "음부르·살리",
+      "regionEn": "MBOUR  SALY",
+      "population": 285000,
+      "lat": 14.422,
+      "lng": -16.9638,
+      "radiusKm": 12,
+      "currency": "XOF",
+      "symbol": "FCFA",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 378,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 37.76,
+          "fare": 5
+        }
+      ],
+      "timeUnitSec": 11.54,
+      "timeFare": 5,
+      "slowSpeedKmh": 11.78,
+      "minFare": 378,
+      "surcharges": [],
+      "note": "택시를 혼자 빌리는 요금은 타기 전에 값을 정하므로 호출 앱 Yango가 공시한 이코노미 요금(2026-12-21 확인)을 참고값으로 씁니다: 최소 378세파프랑(1km 포함) + km당 최대 70세파프랑 + 분당 최대 26세파프랑. 수요가 몰릴 때 붙는 배율은 반영하지 못했습니다.",
+      "source": "https://yango.com/mbour/tariff/econom/",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Thies",
+          "Thiès",
+          "Thiès Region"
+        ],
+        "cities": [
+          "Mbour",
+          "M'bour",
+          "Saly"
+        ]
+      }
+    },
+    {
+      "id": "CD-LUBUMBASHI",
+      "country": "CD",
+      "region": "루붐바시",
+      "regionEn": "LUBUMBASHI",
+      "population": 2220000,
+      "lat": -11.6609,
+      "lng": 27.4794,
+      "radiusKm": 18,
+      "currency": "CDF",
+      "symbol": "FC",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 3500,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 41.15,
+          "fare": 50
+        }
+      ],
+      "timeUnitSec": 13.33,
+      "timeFare": 50,
+      "slowSpeedKmh": 11.11,
+      "minFare": 3500,
+      "surcharges": [],
+      "note": "택시를 혼자 빌리는 요금은 타기 전에 값을 정하므로 호출 앱 Yango가 공시한 이코노미 요금(2026-12-21 확인)을 참고값으로 씁니다: 최소 3500프랑(1km 포함) + km당 최대 675프랑 + 분당 최대 225프랑. 시 밖은 km당 최대 1,350프랑입니다. 수요가 몰릴 때 붙는 배율은 반영하지 못했습니다.",
+      "source": "https://yango.com/lubumbashi/tariff/econom/",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Haut-Katanga",
+          "Upper Katanga",
+          "Katanga"
+        ],
+        "cities": [
+          "Lubumbashi"
+        ]
+      }
+    },
+    {
+      "id": "BO-ELALTO",
+      "country": "BO",
+      "region": "엘알토",
+      "regionEn": "EL ALTO",
+      "population": 885000,
+      "lat": -16.5043,
+      "lng": -68.161,
+      "radiusKm": 9,
+      "currency": "BOB",
+      "symbol": "Bs",
+      "symbolAfter": false,
+      "decimals": 2,
+      "baseFare": 9,
+      "baseDistanceM": 2200,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 42.74,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 17.14,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 8.97,
+      "minFare": 9,
+      "surcharges": [],
+      "note": "미터기가 거의 없어 타기 전에 값을 정하므로 호출 앱 Yango가 공시한 일반 콜택시(Radio Taxi) 요금(2026-12-21 확인)을 참고값으로 씁니다: 최소 9볼리비아노(2.2km 포함) + km당 최대 1.5볼리비아노 + 분당 최대 0.35볼리비아노. 수요가 몰릴 때 붙는 배율은 반영하지 못했습니다.",
+      "source": "https://yango.com/el_alto/tariff/start/",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "La Paz Department",
+          "La Paz",
+          "Departamento de La Paz"
+        ],
+        "cities": [
+          "El Alto"
         ]
       }
     }
