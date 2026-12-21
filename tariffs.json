@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 325,
+  "version": 326,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -65985,34 +65985,34 @@
       "symbol": "€",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 4.5,
+      "baseFare": 4.9,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": 4000,
-          "unitM": 35.71,
+          "unitM": 31.25,
           "fare": 0.1
         },
         {
           "uptoM": 10000,
-          "unitM": 40,
+          "unitM": 38.46,
           "fare": 0.1
         },
         {
           "uptoM": null,
-          "unitM": 50,
+          "unitM": 41.67,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 10,
+      "timeUnitSec": 14.4,
       "timeFare": 0.1,
-      "slowSpeedKmh": 12.86,
+      "slowSpeedKmh": 7.81,
       "surcharges": [
         {
           "name": "TARIFSTUFE II (Nacht)",
           "startHour": 20,
           "endHour": 5,
-          "percent": 4
+          "percent": 3.5
         },
         {
           "name": "TARIFSTUFE II (Sonntag)",
@@ -66021,14 +66021,14 @@
           "days": [
             0
           ],
-          "percent": 4
+          "percent": 3.5
         }
       ],
-      "note": "드레스덴 시 택시 요금(택시요금령, 2023-04-17 시행): 기본 4.50유로, 주간 km당 4km까지 2.80·10km까지 2.50·이후 2.00유로, 야간(20~5시)·일요일·공휴일 2.90·2.60·2.10유로, 대기 시간당 36유로. 공항–중앙역 39유로 등 정액 구간, 대형택시 6유로, 시 밖 출발 12유로 가산은 반영하지 않음.",
-      "source": "https://dresden.de/media/pdf/verkehr/verordnung_taxitarif.pdf",
-      "effective": "2023-04-17",
-      "verified": "2026-11-22",
-      "confidence": "medium",
+      "note": "드레스덴 시 택시 요금입니다(택시요금령, 2026년 4월 13일 시행, 시 관보 원문 확인): 기본 4.90유로, 낮에는 km당 4km까지 3.20·10km까지 2.60·이후 2.40유로, 대기 시간당 25유로. 밤 20~5시와 일요일·공휴일은 km당 0.10유로씩 더 비쌉니다. 공항–중앙역 48유로 같은 정액 구간, 5명 이상 7유로, 시 밖 출발 14유로 가산은 반영하지 않았습니다. 2027년 1월 15일에 다시 오릅니다.",
+      "source": "https://www.dresden.de/media/pdf/amtsblatt/2026/elektronische-ausgabe/04/e03-04-2026.pdf",
+      "effective": "2026-04-13",
+      "verified": "2026-12-21",
+      "confidence": "high",
       "match": {
         "regions": [
           "Saxony",
@@ -66047,7 +66047,53 @@
           "Meißen",
           "Moritzburg"
         ]
-      }
+      },
+      "source2": "https://taxi-dresden.de/taxitarif",
+      "upcoming": [
+        {
+          "effective": "2027-01-15",
+          "set": {
+            "baseFare": 5.3,
+            "distanceTiers": [
+              {
+                "uptoM": 4000,
+                "unitM": 31.25,
+                "fare": 0.1
+              },
+              {
+                "uptoM": 10000,
+                "unitM": 37.04,
+                "fare": 0.1
+              },
+              {
+                "uptoM": null,
+                "unitM": 40,
+                "fare": 0.1
+              }
+            ],
+            "timeUnitSec": 10.29,
+            "slowSpeedKmh": 10.94,
+            "surcharges": [
+              {
+                "name": "TARIFSTUFE II (Nacht)",
+                "startHour": 20,
+                "endHour": 5,
+                "percent": 3.5
+              },
+              {
+                "name": "TARIFSTUFE II (Sonntag)",
+                "startHour": 0,
+                "endHour": 24,
+                "days": [
+                  0
+                ],
+                "percent": 3.5
+              }
+            ],
+            "note": "드레스덴 시 택시 요금입니다(택시요금령, 2027년 1월 15일 시행, 시 관보 원문 확인): 기본 5.30유로, 낮에는 km당 4km까지 3.20·10km까지 2.70·이후 2.50유로, 대기 시간당 35유로. 밤 20~5시와 일요일·공휴일은 km당 0.10유로씩 더 비쌉니다. 공항–중앙역 51유로 같은 정액 구간, 5명 이상 7.50유로, 시 밖 출발 15유로 가산은 반영하지 않았습니다."
+          }
+        }
+      ]
     },
     {
       "id": "DE-HANNOVER",
@@ -118260,31 +118306,31 @@
       "currency": "BRL",
       "symbol": "R$",
       "decimals": 2,
-      "baseFare": 4.85,
+      "baseFare": 5,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 33.33,
+          "unitM": 30.4,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 11.78,
+      "timeUnitSec": 10.73,
       "timeFare": 0.1,
       "slowSpeedKmh": 10.19,
       "surcharges": [
         {
-          "name": "Bandeira 2",
-          "startHour": 22,
-          "endHour": 6,
-          "percent": 39.33
+          "name": "Bandeira 2 (dezembro, o dia todo)",
+          "startHour": 0,
+          "endHour": 24,
+          "percent": 39.51
         }
       ],
-      "note": "나타우 택시 요금입니다(2023-06-14 기준). 기본 4.85헤알, km당 3헤알, 대기 시간당 30.55헤알입니다. 22~6시 km당 4.18헤알. 공휴일에도 일요일처럼 할증 요금을 받습니다. 공휴일 할증 규칙은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://pordentrodorn.com.br/2023/06/14/tarifa-de-taxi-em-natal-tem-reajuste-de-17/",
-      "effective": "2023-06-14",
-      "verified": "2026-12-17",
-      "confidence": "medium",
+      "note": "나타우 시 교통국이 공개한 택시 요금입니다(2025년 12월 갱신): 기본 5헤알, 대기 시간당 33.54헤알. 12월에는 한 달 내내 할증 요금(반데이라 2, km당 4.59헤알)을 받습니다. 평소 낮에는 km당 3.29헤알이고, 월~토 밤 22시~05시와 일요일·공휴일에 반데이라 2 입니다. 10kg 넘는 짐(1.93헤알)은 반영하지 않았습니다.",
+      "source": "https://www.natal.rn.gov.br/sttu/taxis",
+      "effective": "2025-12",
+      "verified": "2026-12-21",
+      "confidence": "high",
       "match": {
         "regions": [
           "Rio Grande do Norte",
@@ -118297,7 +118343,33 @@
         "cities": [
           "Natal"
         ]
-      }
+      },
+      "source2": "https://pordentrodorn.com.br/2023/06/14/tarifa-de-taxi-em-natal-tem-reajuste-de-17/",
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "surcharges": [
+              {
+                "name": "Bandeira 2",
+                "startHour": 22,
+                "endHour": 5,
+                "percent": 39.51
+              },
+              {
+                "name": "Bandeira 2 (domingo/feriado)",
+                "startHour": 0,
+                "endHour": 24,
+                "days": [
+                  0
+                ],
+                "percent": 39.51
+              }
+            ],
+            "note": "나타우 시 교통국이 공개한 택시 요금입니다(2025년 12월 갱신): 기본 5헤알, km당 3.29헤알, 대기 시간당 33.54헤알. 월~토 밤 22시~05시와 일요일·공휴일, 그리고 12월 한 달은 km당 4.59헤알(반데이라 2)입니다. 10kg 넘는 짐(1.93헤알)은 반영하지 않았습니다."
+          }
+        }
+      ]
     },
     {
       "id": "BR-OSASCO",
