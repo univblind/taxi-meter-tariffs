@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 422,
+  "version": 423,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -138562,6 +138562,47 @@
       ]
     },
     {
+      "id": "BR-NORONHA",
+      "country": "BR",
+      "region": "페르난두지노로냐",
+      "regionEn": "FERNANDO DE NORONHA",
+      "population": 3167,
+      "lat": -3.84205,
+      "lng": -32.4107,
+      "radiusKm": 8,
+      "currency": "BRL",
+      "symbol": "R$",
+      "decimals": 2,
+      "baseFare": 25,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.38
+        }
+      ],
+      "timeUnitSec": 0,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "페르난두지노로냐 섬 택시는 미터가 없고 택시 조합(NORTAX)의 구간별 정액 요금을 받습니다. 여행 안내 사이트 두 곳에 실린 구간표에 맞춰 기본 25헤알 + km당 3.80헤알로 어림합니다. 빌라두스헤메지우스에서 떠날 때 정액: 빌라두트린타 25~28헤알, 항구 28~32헤알, 공항 35헤알, 산슈 해변 40~45헤알, 수에스치 해변 40~42헤알, 레앙 해변 50헤알. 밤 등 반데이라 2에는 3~5헤알 더 비쌉니다(적용 시간을 확인하지 못해 넣지 않음). 타기 전에 구간 값을 확인하세요.",
+      "source": "https://www.dicasdeviagem.com/transporte-em-fernando-de-noronha/",
+      "source2": "https://oimparcial.com.br/negocios/2025/04/como-se-locomover-em-fernando-de-noronha-guia-completo-2025/",
+      "effective": "2025",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Pernambuco"
+        ],
+        "cities": [
+          "Fernando de Noronha",
+          "Vila dos Remédios"
+        ]
+      }
+    },
+    {
       "id": "BR-OSASCO",
       "country": "BR",
       "region": "오자스쿠",
@@ -144983,7 +145024,7 @@
       "note": "노던준주 다윈 택시 구역의 법정 최고 요금으로 2026년 7월 1일부터 시행 중입니다(평일 06~18시 기본 5.90달러·km당 1.95달러, 그 밖의 시간·주말·공휴일 7.10달러·km당 2.38달러, 대기 5.2초마다 0.10달러). 기본요금에는 승객 서비스 부담금이 포함되어 있습니다. 공항 출구 통행료와 5인 이상 요금은 반영하지 않았습니다.",
       "source": "https://nt.gov.au/__data/assets/pdf_file/0010/1620658/S53.pdf",
       "effective": "2026-07-01",
-      "verified": "2026-11-22",
+      "verified": "2026-12-22",
       "confidence": "high",
       "match": {
         "regions": [
@@ -144998,6 +145039,345 @@
           "Howard Springs"
         ],
         "exclude": []
+      }
+    },
+    {
+      "id": "AU-ALICESPRINGS",
+      "country": "AU",
+      "region": "앨리스스프링스",
+      "regionEn": "ALICE SPRINGS",
+      "population": 25912,
+      "lat": -23.69748,
+      "lng": 133.88362,
+      "radiusKm": 20,
+      "currency": "AUD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 40.82,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 5.3,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 27.7,
+      "surcharges": [
+        {
+          "name": "Tariff 2",
+          "startHour": 18,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "percent": 17.96,
+          "baseFare": 6.8
+        },
+        {
+          "name": "Tariff 2",
+          "startHour": 18,
+          "endHour": 24,
+          "days": [
+            5
+          ],
+          "percent": 17.96,
+          "baseFare": 6.8
+        },
+        {
+          "name": "Tariff 2",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "percent": 17.96,
+          "baseFare": 6.8
+        },
+        {
+          "name": "Tariff 2",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 17.96,
+          "baseFare": 6.8
+        },
+        {
+          "name": "Tariff 2",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1
+          ],
+          "percent": 17.96,
+          "baseFare": 6.8
+        }
+      ],
+      "note": "노던준주 앨리스스프링스 택시 구역의 법정 최고 요금입니다(정부 관보 S53호, 2026년 7월 1일 시행). 평일 06~18시 기본 5.50달러·km당 2.45달러, 그 밖의 시간·주말·공휴일에는 기본 6.80달러·km당 2.89달러, 대기 5.3초마다 0.10달러입니다. 구역 밖으로 나가는 운행은 언제든 비싼 쪽 요금이 적용됩니다. 기본요금에는 승객 서비스 부담금이 들어 있습니다. 공항 출구 통행료와 5인 이상 요금은 반영하지 않았습니다.",
+      "source": "https://nt.gov.au/__data/assets/pdf_file/0010/1620658/S53.pdf",
+      "effective": "2026-07-01",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Northern Territory"
+        ],
+        "cities": [
+          "Alice Springs",
+          "Alice Springs city centre",
+          "Town of Alice Springs",
+          "East Side",
+          "The Gap",
+          "Gillen",
+          "Braitling",
+          "Araluen",
+          "Sadadeen",
+          "Larapinta",
+          "Desert Springs",
+          "Mount Johns",
+          "Ross",
+          "Ilparpa"
+        ]
+      }
+    },
+    {
+      "id": "AU-KATHERINE",
+      "country": "AU",
+      "region": "캐서린",
+      "regionEn": "KATHERINE",
+      "population": 5980,
+      "lat": -14.46517,
+      "lng": 132.26347,
+      "radiusKm": 15,
+      "currency": "AUD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5.1,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 42.02,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6.3,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 24,
+      "surcharges": [
+        {
+          "name": "Tariff 2",
+          "startHour": 18,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "percent": 25.63,
+          "baseFare": 6.1
+        },
+        {
+          "name": "Tariff 2",
+          "startHour": 18,
+          "endHour": 24,
+          "days": [
+            5
+          ],
+          "percent": 25.63,
+          "baseFare": 6.1
+        },
+        {
+          "name": "Tariff 2",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "percent": 25.63,
+          "baseFare": 6.1
+        },
+        {
+          "name": "Tariff 2",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 25.63,
+          "baseFare": 6.1
+        },
+        {
+          "name": "Tariff 2",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1
+          ],
+          "percent": 25.63,
+          "baseFare": 6.1
+        }
+      ],
+      "note": "노던준주 캐서린 택시 구역의 법정 최고 요금입니다(정부 관보 S53호, 2026년 7월 1일 시행). 평일 06~18시 기본 5.10달러·km당 2.38달러, 그 밖의 시간·주말·공휴일에는 기본 6.10달러·km당 2.99달러, 대기 6.3초마다 0.10달러입니다. 구역 밖으로 나가는 운행은 언제든 비싼 쪽 요금이 적용됩니다. 기본요금에는 승객 서비스 부담금이 들어 있습니다. 공항 출구 통행료와 5인 이상 요금은 반영하지 않았습니다.",
+      "source": "https://nt.gov.au/__data/assets/pdf_file/0010/1620658/S53.pdf",
+      "effective": "2026-07-01",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Northern Territory"
+        ],
+        "cities": [
+          "Katherine",
+          "Town of Katherine",
+          "Katherine South",
+          "Katherine East",
+          "Cossack",
+          "Lansdowne",
+          "Tindal"
+        ]
+      }
+    },
+    {
+      "id": "AU-GOVE",
+      "country": "AU",
+      "region": "고브(눌런바이)",
+      "regionEn": "GOVE",
+      "population": 3350,
+      "lat": -12.18165,
+      "lng": 136.77841,
+      "radiusKm": 20,
+      "currency": "AUD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 7.4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 39.53,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 5.4,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 26.4,
+      "surcharges": [
+        {
+          "name": "Tariff 2",
+          "startHour": 18,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "percent": 22.92,
+          "baseFare": 8.8
+        },
+        {
+          "name": "Tariff 2",
+          "startHour": 18,
+          "endHour": 24,
+          "days": [
+            5
+          ],
+          "percent": 22.92,
+          "baseFare": 8.8
+        },
+        {
+          "name": "Tariff 2",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "percent": 22.92,
+          "baseFare": 8.8
+        },
+        {
+          "name": "Tariff 2",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 22.92,
+          "baseFare": 8.8
+        },
+        {
+          "name": "Tariff 2",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1
+          ],
+          "percent": 22.92,
+          "baseFare": 8.8
+        }
+      ],
+      "note": "노던준주 고브(눌런바이) 택시 구역의 법정 최고 요금입니다(정부 관보 S53호, 2026년 7월 1일 시행). 평일 06~18시 기본 7.40달러·km당 2.53달러, 그 밖의 시간·주말·공휴일에는 기본 8.80달러·km당 3.11달러, 대기 5.4초마다 0.10달러입니다. 구역 밖으로 나가는 운행은 언제든 비싼 쪽 요금이 적용됩니다. 기본요금에는 승객 서비스 부담금이 들어 있습니다. 공항 출구 통행료와 5인 이상 요금은 반영하지 않았습니다.",
+      "source": "https://nt.gov.au/__data/assets/pdf_file/0010/1620658/S53.pdf",
+      "effective": "2026-07-01",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Northern Territory"
+        ],
+        "cities": [
+          "Nhulunbuy",
+          "Yirrkala",
+          "Gove"
+        ]
+      }
+    },
+    {
+      "id": "AU-TENNANTCREEK",
+      "country": "AU",
+      "region": "테넌트크리크",
+      "regionEn": "TENNANT CREEK",
+      "population": 3080,
+      "lat": -19.6497,
+      "lng": 134.19147,
+      "radiusKm": 8,
+      "currency": "AUD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 22.1,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 1000000,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 0,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "노던준주 테넌트크리크 택시 구역의 법정 최고 요금입니다(정부 관보 S53호, 2026년 7월 1일 시행). 구역 안에서 움직이면 거리와 상관없이 한 번에 22.10달러입니다. 구역 밖으로 나가면 정액 대신 기본 4.30달러·km당 2.50달러, 대기 4초마다 0.10달러로 계산하니(앱에는 반영하지 않음) 멀리 갈 때는 타기 전에 값을 확인하세요.",
+      "source": "https://nt.gov.au/__data/assets/pdf_file/0010/1620658/S53.pdf",
+      "effective": "2026-07-01",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Northern Territory"
+        ],
+        "cities": [
+          "Tennant Creek"
+        ]
       }
     },
     {
