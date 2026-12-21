@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 411,
+  "version": 412,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -169457,22 +169457,27 @@
       "currency": "INR",
       "symbol": "₹",
       "decimals": 0,
-      "baseFare": 100,
-      "baseDistanceM": 0,
+      "baseFare": 30,
+      "baseDistanceM": 4000,
       "distanceTiers": [
         {
+          "uptoM": 12000,
+          "unitM": 43.48,
+          "fare": 1
+        },
+        {
           "uptoM": null,
-          "unitM": 66.67,
+          "unitM": 55.56,
           "fare": 1
         }
       ],
-      "timeUnitSec": 30,
-      "timeFare": 1,
-      "slowSpeedKmh": 8,
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
       "surcharges": [],
-      "note": "파트나 택시의 공식 요금표를 찾지 못해 이용자 제보 평균을 참고값으로 씁니다: 기본 100루피, km당 15루피, 대기 1시간 120루피. 실제와 다를 수 있으니 타기 전에 값을 확인하세요.",
-      "source": "https://www.numbeo.com/taxi-fare/in/Patna",
-      "verified": "2026-12-21",
+      "note": "파트나 택시의 공식 미터 요금표는 찾지 못했습니다. 2026년 12월 12일 파트나 등 비하르 5개 도시에서 시작한 협동조합 택시 앱 \"바라트 택시\"의 요금(지역 언론 보도)을 참고 요금으로 씁니다: 4km까지 30루피, 4~12km는 km당 23루피, 12km를 넘으면 km당 18루피. 길에서 잡는 택시나 오토릭샤는 흥정으로 더 받는 일이 많으니 타기 전에 값을 확인하세요. 대기 요금과 호출료는 확인하지 못해 넣지 않았습니다.",
+      "source": "https://firstbihar.com/bihar/patna-news/bihar-bharat-taxi-service-patna-fare-638020",
+      "verified": "2026-12-22",
       "confidence": "low",
       "match": {
         "regions": [
@@ -169483,7 +169488,9 @@
           "Patna",
           "पटना"
         ]
-      }
+      },
+      "effective": "2026-12-12",
+      "source2": "https://www.newsjungal.com/2026/12/amit-shah-bihar-visit-20417.html"
     },
     {
       "id": "IN-RAIPUR",
@@ -191844,6 +191851,46 @@
         "manual": true
       },
       "verified": "2026-12-22"
+    },
+    {
+      "id": "IN-ODISHA",
+      "country": "IN",
+      "region": "오디샤주",
+      "regionEn": "ODISHA",
+      "population": 885363,
+      "lat": 20.27241,
+      "lng": 85.83385,
+      "radiusKm": 30,
+      "currency": "INR",
+      "symbol": "₹",
+      "decimals": 0,
+      "baseFare": 75,
+      "baseDistanceM": 5357,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 71.43,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "오디샤주에는 승객용 공식 미터 요금표가 없어, 주 정부가 2026년 2월에 정한 차량별 요금(공무 출장비 계산에 쓰는 요금)을 참고 요금으로 씁니다: 일반 승용차 km당 14루피, 최저 75루피. 오토릭샤는 km당 9루피에 최저 30루피, 에어컨 고급차는 km당 16루피에 최저 85루피입니다. 실제로는 조합이나 앱마다 요금이 다르고 더 비쌀 수 있으니 타기 전에 값을 확인하세요.",
+      "source": "https://enewsinsight.com/odisha-government-revises-contract-carriage-fare-rates/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Odisha",
+          "Orissa",
+          "ଓଡ଼ିଶା",
+          "ओडिशा"
+        ],
+        "wholeRegion": true
+      },
+      "effective": "2026-02-05"
     }
   ]
 }
