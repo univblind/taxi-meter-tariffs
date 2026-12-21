@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 334,
+  "version": 335,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -80789,7 +80789,9 @@
         ],
         "exclude": [
           "Bergen",
-          "Berge"
+          "Berge",
+          "Hude",
+          "Hüde"
         ]
       }
     },
@@ -91464,7 +91466,8 @@
           "Tarforst",
           "Nister",
           "Enkirch",
-          "Deuselbach"
+          "Deuselbach",
+          "Hausen"
         ]
       }
     },
@@ -91712,7 +91715,8 @@
           "Scheibenhardt",
           "Reil",
           "Nisterberg",
-          "Kuhardt"
+          "Kuhardt",
+          "Dreis"
         ]
       }
     },
@@ -93625,6 +93629,9 @@
           "Landkreis Südwestpfalz",
           "Winterbach",
           "Lug"
+        ],
+        "exclude": [
+          "Berg"
         ]
       }
     },
@@ -96535,7 +96542,8 @@
           "Ostercappeln",
           "Langenbernsdorf",
           "Holle",
-          "Hagen"
+          "Hagen",
+          "Berge"
         ]
       },
       "upcoming": [
@@ -113392,6 +113400,9 @@
           "Ischia Porto",
           "Ischia Ponte",
           "Isola d'Ischia"
+        ],
+        "exclude": [
+          "Ponte"
         ]
       },
       "minFare": 15,
@@ -125245,7 +125256,11 @@
           "Jihomoravský kraj"
         ],
         "cities": [
-          "Brno"
+          "Brno",
+          "Bystrc",
+          "Líšeň",
+          "Královo Pole",
+          "Žabovřesky"
         ],
         "exclude": [
           "Modřice",
@@ -160165,6 +160180,2531 @@
       "lat": -10.4217,
       "lng": 105.6791,
       "radiusKm": 20
+    },
+    {
+      "id": "FI-OULU",
+      "country": "FI",
+      "region": "오울루",
+      "regionEn": "OULU",
+      "population": 216000,
+      "lat": 65.0124,
+      "lng": 25.4682,
+      "radiusKm": 40,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 5.9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.9,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 20.34,
+      "surcharges": [
+        {
+          "name": "MUINA AIKOINA",
+          "startHour": 19,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "percent": 0,
+          "baseFare": 8.9
+        },
+        {
+          "name": "MUINA AIKOINA",
+          "startHour": 19,
+          "endHour": 24,
+          "days": [
+            5
+          ],
+          "percent": 0,
+          "baseFare": 8.9
+        },
+        {
+          "name": "MUINA AIKOINA",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            6
+          ],
+          "percent": 0,
+          "baseFare": 8.9
+        },
+        {
+          "name": "MUINA AIKOINA",
+          "startHour": 16,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "percent": 0,
+          "baseFare": 8.9
+        },
+        {
+          "name": "MUINA AIKOINA",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 0,
+          "baseFare": 8.9
+        },
+        {
+          "name": "MUINA AIKOINA",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1
+          ],
+          "percent": 0,
+          "baseFare": 8.9
+        }
+      ],
+      "note": "핀란드는 택시 요금 자율제라 오울루에서 영업하는 오울루 최대 회사 오탁시(OTAXI)의 공시 요금(1~4인)을 썼습니다: 기본요금 평일 6~19시·토요일 6~16시 5.90€, 그 밖의 시간·일요일·공휴일 8.90€, km당 1.45€ + 분당 1.00€(거리·시간 동시 부과). 앱은 분당 요금을 평균 시속 40km로 환산해 km 요금에 합친 근사값입니다. 예약·큰 짐·카시트 같은 추가 요금은 반영하지 않았고, 다른 회사는 다를 수 있습니다.",
+      "source": "https://www.otaxi.fi/hinnasto/",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "North Ostrobothnia",
+          "Pohjois-Pohjanmaa",
+          "Norra Österbotten"
+        ],
+        "cities": [
+          "Oulu",
+          "Uleåborg",
+          "Kempele",
+          "Haukipudas",
+          "Oulunsalo",
+          "Kiiminki",
+          "Muhos",
+          "Liminka",
+          "Ii",
+          "Tyrnävä",
+          "Hailuoto",
+          "Raahe",
+          "Ylivieska"
+        ],
+        "regionDefault": true,
+        "exclude": [
+          "Kuusamo",
+          "Ruka"
+        ]
+      }
+    },
+    {
+      "id": "FI-KUUSAMO",
+      "country": "FI",
+      "region": "쿠사모·루카",
+      "regionEn": "KUUSAMO",
+      "population": 15000,
+      "lat": 65.9646,
+      "lng": 29.1887,
+      "radiusKm": 45,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 7.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 34.48,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 20.69,
+      "surcharges": [
+        {
+          "name": "MUINA AIKOINA",
+          "startHour": 18,
+          "endHour": 6,
+          "percent": 0,
+          "baseFare": 12
+        },
+        {
+          "name": "SUNNUNTAI",
+          "startHour": 6,
+          "endHour": 18,
+          "days": [
+            0
+          ],
+          "percent": 0,
+          "baseFare": 12
+        }
+      ],
+      "note": "핀란드는 택시 요금 자율제라 쿠사모·루카에서 영업하는 메네바(Menevä)의 공시 요금(1~4인)을 썼습니다: 기본요금 월~토 6~18시 7.50€, 그 밖의 시간·일요일·공휴일 12.00€, km당 1.40€ + 분당 1.00€(거리·시간 동시 부과). 앱은 분당 요금을 평균 시속 40km로 환산해 km 요금에 합친 근사값입니다. 예약·큰 짐·카시트 같은 추가 요금은 반영하지 않았고, 다른 회사는 다를 수 있습니다.",
+      "source": "https://meneva.fi/fi/palvelualueet/pohjois-pohjanmaa/kuusamo",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "North Ostrobothnia",
+          "Pohjois-Pohjanmaa",
+          "Norra Österbotten"
+        ],
+        "cities": [
+          "Kuusamo",
+          "Ruka",
+          "Rukatunturi"
+        ]
+      }
+    },
+    {
+      "id": "FI-JYVASKYLA",
+      "country": "FI",
+      "region": "이위베스퀼레",
+      "regionEn": "JYVÄSKYLÄ",
+      "population": 149000,
+      "lat": 62.2415,
+      "lng": 25.7209,
+      "radiusKm": 60,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 35.4,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 5.71,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 22.3,
+      "surcharges": [
+        {
+          "name": "MUINA AIKOINA",
+          "startHour": 18,
+          "endHour": 6,
+          "percent": 0,
+          "baseFare": 7.8
+        },
+        {
+          "name": "SUNNUNTAI",
+          "startHour": 6,
+          "endHour": 18,
+          "days": [
+            0
+          ],
+          "percent": 0,
+          "baseFare": 7.8
+        }
+      ],
+      "note": "핀란드는 택시 요금 자율제라 이위베스퀼레에서 영업하는 메네바(Menevä)의 공시 요금(1~4인)을 썼습니다: 기본요금 월~토 6~18시 4.70€, 그 밖의 시간·일요일·공휴일 7.80€, km당 1.25€ + 분당 1.05€(거리·시간 동시 부과). 앱은 분당 요금을 평균 시속 40km로 환산해 km 요금에 합친 근사값입니다. 예약·큰 짐·카시트 같은 추가 요금은 반영하지 않았고, 다른 회사는 다를 수 있습니다. 이 회사가 이 지역 전체에서 영업해 주변 시·군에도 같은 요금을 참고로 씁니다.",
+      "source": "https://meneva.fi/fi/palvelualueet/keski-suomi/jyvaskyla",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Central Finland",
+          "Keski-Suomi",
+          "Mellersta Finland"
+        ],
+        "cities": [
+          "Jyväskylä",
+          "Jyvaskyla",
+          "Laukaa",
+          "Muurame",
+          "Äänekoski",
+          "Jämsä",
+          "Keuruu",
+          "Toivakka",
+          "Viitasaari"
+        ],
+        "regionDefault": true
+      }
+    },
+    {
+      "id": "FI-KUOPIO",
+      "country": "FI",
+      "region": "쿠오피오",
+      "regionEn": "KUOPIO",
+      "population": 125000,
+      "lat": 62.8924,
+      "lng": 27.677,
+      "radiusKm": 70,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 35.4,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 5.71,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 22.3,
+      "surcharges": [
+        {
+          "name": "MUINA AIKOINA",
+          "startHour": 18,
+          "endHour": 6,
+          "percent": 0,
+          "baseFare": 7.8
+        },
+        {
+          "name": "SUNNUNTAI",
+          "startHour": 6,
+          "endHour": 18,
+          "days": [
+            0
+          ],
+          "percent": 0,
+          "baseFare": 7.8
+        }
+      ],
+      "note": "핀란드는 택시 요금 자율제라 쿠오피오에서 영업하는 메네바(Menevä)의 공시 요금(1~4인)을 썼습니다: 기본요금 월~토 6~18시 4.70€, 그 밖의 시간·일요일·공휴일 7.80€, km당 1.25€ + 분당 1.05€(거리·시간 동시 부과). 앱은 분당 요금을 평균 시속 40km로 환산해 km 요금에 합친 근사값입니다. 예약·큰 짐·카시트 같은 추가 요금은 반영하지 않았고, 다른 회사는 다를 수 있습니다. 이 회사가 이 지역 전체에서 영업해 주변 시·군에도 같은 요금을 참고로 씁니다.",
+      "source": "https://meneva.fi/fi/palvelualueet/pohjois-savo/kuopio",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "North Savo",
+          "Northern Savonia",
+          "Pohjois-Savo",
+          "Norra Savolax"
+        ],
+        "cities": [
+          "Kuopio",
+          "Siilinjärvi",
+          "Nilsiä",
+          "Tahkovuori",
+          "Iisalmi",
+          "Varkaus",
+          "Leppävirta",
+          "Suonenjoki"
+        ],
+        "regionDefault": true
+      }
+    },
+    {
+      "id": "FI-JOENSUU",
+      "country": "FI",
+      "region": "요엔수",
+      "regionEn": "JOENSUU",
+      "population": 78000,
+      "lat": 62.6012,
+      "lng": 29.7632,
+      "radiusKm": 70,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 5.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 36.36,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 21.82,
+      "surcharges": [
+        {
+          "name": "MUINA AIKOINA",
+          "startHour": 18,
+          "endHour": 6,
+          "percent": 0,
+          "baseFare": 8.5
+        },
+        {
+          "name": "SUNNUNTAI",
+          "startHour": 6,
+          "endHour": 18,
+          "days": [
+            0
+          ],
+          "percent": 0,
+          "baseFare": 8.5
+        }
+      ],
+      "note": "핀란드는 택시 요금 자율제라 요엔수에서 영업하는 메네바(Menevä)의 공시 요금(1~4인)을 썼습니다: 기본요금 월~토 6~18시 5.50€, 그 밖의 시간·일요일·공휴일 8.50€, km당 1.25€ + 분당 1.00€(거리·시간 동시 부과). 앱은 분당 요금을 평균 시속 40km로 환산해 km 요금에 합친 근사값입니다. 예약·큰 짐·카시트 같은 추가 요금은 반영하지 않았고, 다른 회사는 다를 수 있습니다. 이 회사가 이 지역 전체에서 영업해 주변 시·군에도 같은 요금을 참고로 씁니다.",
+      "source": "https://meneva.fi/fi/palvelualueet/pohjois-karjala/joensuu",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "North Karelia",
+          "Pohjois-Karjala",
+          "Norra Karelen"
+        ],
+        "cities": [
+          "Joensuu",
+          "Liperi",
+          "Kontiolahti",
+          "Outokumpu",
+          "Nurmes",
+          "Kitee",
+          "Lieksa",
+          "Polvijärvi"
+        ],
+        "regionDefault": true
+      }
+    },
+    {
+      "id": "FI-LAHTI",
+      "country": "FI",
+      "region": "라티",
+      "regionEn": "LAHTI",
+      "population": 121000,
+      "lat": 60.9827,
+      "lng": 25.6612,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 38.1,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 5.71,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 24,
+      "surcharges": [
+        {
+          "name": "MUINA AIKOINA",
+          "startHour": 18,
+          "endHour": 6,
+          "percent": 0,
+          "baseFare": 7.8
+        },
+        {
+          "name": "SUNNUNTAI",
+          "startHour": 6,
+          "endHour": 18,
+          "days": [
+            0
+          ],
+          "percent": 0,
+          "baseFare": 7.8
+        }
+      ],
+      "note": "핀란드는 택시 요금 자율제라 라티에서 영업하는 메네바(Menevä)의 공시 요금(1~4인)을 썼습니다: 기본요금 월~토 6~18시 4.70€, 그 밖의 시간·일요일·공휴일 7.80€, km당 1.05€ + 분당 1.05€(거리·시간 동시 부과). 앱은 분당 요금을 평균 시속 40km로 환산해 km 요금에 합친 근사값입니다. 예약·큰 짐·카시트 같은 추가 요금은 반영하지 않았고, 다른 회사는 다를 수 있습니다. 이 회사가 이 지역 전체에서 영업해 주변 시·군에도 같은 요금을 참고로 씁니다.",
+      "source": "https://meneva.fi/fi/palvelualueet/paijat-hame/lahti",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Paijat-Hame",
+          "Päijät-Häme",
+          "Päijänne Tavastia",
+          "Päijänne-Tavastland"
+        ],
+        "cities": [
+          "Lahti",
+          "Lahtis",
+          "Hollola",
+          "Nastola",
+          "Orimattila",
+          "Asikkala",
+          "Heinola",
+          "Kärkölä"
+        ],
+        "regionDefault": true
+      }
+    },
+    {
+      "id": "FI-LAPPEENRANTA",
+      "country": "FI",
+      "region": "라펜란타·이마트라",
+      "regionEn": "LAPPEENRANTA",
+      "population": 73000,
+      "lat": 61.0587,
+      "lng": 28.1887,
+      "radiusKm": 50,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 38.1,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 5.71,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 24,
+      "surcharges": [
+        {
+          "name": "MUINA AIKOINA",
+          "startHour": 18,
+          "endHour": 6,
+          "percent": 0,
+          "baseFare": 7.8
+        },
+        {
+          "name": "SUNNUNTAI",
+          "startHour": 6,
+          "endHour": 18,
+          "days": [
+            0
+          ],
+          "percent": 0,
+          "baseFare": 7.8
+        }
+      ],
+      "note": "핀란드는 택시 요금 자율제라 라펜란타·이마트라에서 영업하는 메네바(Menevä)의 공시 요금(1~4인)을 썼습니다: 기본요금 월~토 6~18시 4.70€, 그 밖의 시간·일요일·공휴일 7.80€, km당 1.05€ + 분당 1.05€(거리·시간 동시 부과). 앱은 분당 요금을 평균 시속 40km로 환산해 km 요금에 합친 근사값입니다. 예약·큰 짐·카시트 같은 추가 요금은 반영하지 않았고, 다른 회사는 다를 수 있습니다. 이 회사가 이 지역 전체에서 영업해 주변 시·군에도 같은 요금을 참고로 씁니다.",
+      "source": "https://meneva.fi/fi/palvelualueet/etela-karjala/lappeenranta",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "South Karelia",
+          "Etelä-Karjala",
+          "Södra Karelen"
+        ],
+        "cities": [
+          "Lappeenranta",
+          "Villmanstrand",
+          "Imatra",
+          "Joutseno",
+          "Taipalsaari",
+          "Lemi",
+          "Ruokolahti"
+        ],
+        "regionDefault": true
+      }
+    },
+    {
+      "id": "FI-MIKKELI",
+      "country": "FI",
+      "region": "미켈리",
+      "regionEn": "MIKKELI",
+      "population": 52000,
+      "lat": 61.6886,
+      "lng": 27.2723,
+      "radiusKm": 70,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 38.1,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 5.71,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 24,
+      "surcharges": [
+        {
+          "name": "MUINA AIKOINA",
+          "startHour": 18,
+          "endHour": 6,
+          "percent": 0,
+          "baseFare": 7.8
+        },
+        {
+          "name": "SUNNUNTAI",
+          "startHour": 6,
+          "endHour": 18,
+          "days": [
+            0
+          ],
+          "percent": 0,
+          "baseFare": 7.8
+        }
+      ],
+      "note": "핀란드는 택시 요금 자율제라 미켈리에서 영업하는 메네바(Menevä)의 공시 요금(1~4인)을 썼습니다: 기본요금 월~토 6~18시 4.70€, 그 밖의 시간·일요일·공휴일 7.80€, km당 1.05€ + 분당 1.05€(거리·시간 동시 부과). 앱은 분당 요금을 평균 시속 40km로 환산해 km 요금에 합친 근사값입니다. 예약·큰 짐·카시트 같은 추가 요금은 반영하지 않았고, 다른 회사는 다를 수 있습니다. 이 회사가 이 지역 전체에서 영업해 주변 시·군에도 같은 요금을 참고로 씁니다.",
+      "source": "https://meneva.fi/fi/palvelualueet/etela-savo/mikkeli",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "South Savo",
+          "Southern Savonia",
+          "Etelä-Savo",
+          "Södra Savolax"
+        ],
+        "cities": [
+          "Mikkeli",
+          "St. Michel",
+          "Sankt Michel",
+          "Pieksämäki",
+          "Savonlinna",
+          "Juva",
+          "Mäntyharju"
+        ],
+        "regionDefault": true
+      }
+    },
+    {
+      "id": "FI-KAJAANI",
+      "country": "FI",
+      "region": "카야니·카이누",
+      "regionEn": "KAJAANI",
+      "population": 36000,
+      "lat": 64.2273,
+      "lng": 27.7285,
+      "radiusKm": 90,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 35.4,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 5.71,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 22.3,
+      "surcharges": [
+        {
+          "name": "MUINA AIKOINA",
+          "startHour": 18,
+          "endHour": 6,
+          "percent": 0,
+          "baseFare": 7.8
+        },
+        {
+          "name": "SUNNUNTAI",
+          "startHour": 6,
+          "endHour": 18,
+          "days": [
+            0
+          ],
+          "percent": 0,
+          "baseFare": 7.8
+        }
+      ],
+      "note": "핀란드는 택시 요금 자율제라 카야니·카이누에서 영업하는 메네바(Menevä)의 공시 요금(1~4인)을 썼습니다: 기본요금 월~토 6~18시 4.70€, 그 밖의 시간·일요일·공휴일 7.80€, km당 1.25€ + 분당 1.05€(거리·시간 동시 부과). 앱은 분당 요금을 평균 시속 40km로 환산해 km 요금에 합친 근사값입니다. 예약·큰 짐·카시트 같은 추가 요금은 반영하지 않았고, 다른 회사는 다를 수 있습니다. 이 회사가 이 지역 전체에서 영업해 주변 시·군에도 같은 요금을 참고로 씁니다.",
+      "source": "https://meneva.fi/fi/palvelualueet/kainuu/kajaani",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Kainuu",
+          "Kajanaland"
+        ],
+        "cities": [
+          "Kajaani",
+          "Kajana",
+          "Sotkamo",
+          "Vuokatti",
+          "Kuhmo",
+          "Suomussalmi",
+          "Paltamo",
+          "Puolanka"
+        ],
+        "regionDefault": true
+      }
+    },
+    {
+      "id": "FI-ROVANIEMI",
+      "country": "FI",
+      "region": "로바니에미",
+      "regionEn": "ROVANIEMI",
+      "population": 66000,
+      "lat": 66.5039,
+      "lng": 25.7294,
+      "radiusKm": 60,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 8,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.06,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 5.71,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 20.83,
+      "surcharges": [],
+      "note": "핀란드는 택시 요금 자율제라 로바니에미에서 영업하는 메네바(Menevä)의 공시 요금(1~4인)을 썼습니다: 기본요금 8.00€(시간대 구분 없음), km당 1.45€ + 분당 1.05€(거리·시간 동시 부과). 앱은 분당 요금을 평균 시속 40km로 환산해 km 요금에 합친 근사값입니다. 예약·큰 짐·카시트 같은 추가 요금은 반영하지 않았고, 다른 회사는 다를 수 있습니다. 라플란드의 다른 시·군은 요금이 다를 수 있습니다.",
+      "source": "https://meneva.fi/fi/palvelualueet/lappi/rovaniemi",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Lapland",
+          "Lappi",
+          "Lappland"
+        ],
+        "cities": [
+          "Rovaniemi",
+          "Kemi",
+          "Tornio",
+          "Kemijärvi",
+          "Sodankylä",
+          "Ranua"
+        ],
+        "regionDefault": true,
+        "exclude": [
+          "Ylitornio",
+          "Keminmaa"
+        ]
+      }
+    },
+    {
+      "id": "FI-KITTILA",
+      "country": "FI",
+      "region": "키틸래·레비",
+      "regionEn": "KITTILÄ / LEVI",
+      "population": 6500,
+      "lat": 67.6531,
+      "lng": 24.9114,
+      "radiusKm": 50,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 9.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 32,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6.32,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 18.24,
+      "surcharges": [
+        {
+          "name": "MUINA AIKOINA",
+          "startHour": 18,
+          "endHour": 6,
+          "percent": 0,
+          "baseFare": 10.5
+        },
+        {
+          "name": "SUNNUNTAI",
+          "startHour": 6,
+          "endHour": 18,
+          "days": [
+            0
+          ],
+          "percent": 0,
+          "baseFare": 10.5
+        }
+      ],
+      "note": "핀란드는 택시 요금 자율제라 키틸래·레비에서 영업하는 메네바(Menevä)의 공시 요금(1~4인)을 썼습니다: 기본요금 월~토 6~18시 9.50€, 그 밖의 시간·일요일·공휴일 10.50€, km당 1.70€ + 분당 0.95€(거리·시간 동시 부과). 앱은 분당 요금을 평균 시속 40km로 환산해 km 요금에 합친 근사값입니다. 예약·큰 짐·카시트 같은 추가 요금은 반영하지 않았고, 다른 회사는 다를 수 있습니다.",
+      "source": "https://meneva.fi/fi/palvelualueet/lappi/kittila",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Lapland",
+          "Lappi",
+          "Lappland"
+        ],
+        "cities": [
+          "Kittilä",
+          "Sirkka",
+          "Levi",
+          "Kolari",
+          "Äkäslompolo",
+          "Muonio"
+        ]
+      }
+    },
+    {
+      "id": "FI-SALO",
+      "country": "FI",
+      "region": "살로",
+      "regionEn": "SALO",
+      "population": 51000,
+      "lat": 60.3831,
+      "lng": 23.1331,
+      "radiusKm": 30,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 35.4,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 5.71,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 22.3,
+      "surcharges": [
+        {
+          "name": "MUINA AIKOINA",
+          "startHour": 18,
+          "endHour": 6,
+          "percent": 0,
+          "baseFare": 7.8
+        },
+        {
+          "name": "SUNNUNTAI",
+          "startHour": 6,
+          "endHour": 18,
+          "days": [
+            0
+          ],
+          "percent": 0,
+          "baseFare": 7.8
+        }
+      ],
+      "note": "핀란드는 택시 요금 자율제라 살로에서 영업하는 메네바(Menevä)의 공시 요금(1~4인)을 썼습니다: 기본요금 월~토 6~18시 4.70€, 그 밖의 시간·일요일·공휴일 7.80€, km당 1.25€ + 분당 1.05€(거리·시간 동시 부과). 앱은 분당 요금을 평균 시속 40km로 환산해 km 요금에 합친 근사값입니다. 예약·큰 짐·카시트 같은 추가 요금은 반영하지 않았고, 다른 회사는 다를 수 있습니다.",
+      "source": "https://meneva.fi/fi/palvelualueet/varsinais-suomi/salo",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Southwest Finland",
+          "Varsinais-Suomi",
+          "Egentliga Finland"
+        ],
+        "cities": [
+          "Salo",
+          "Halikko",
+          "Perniö",
+          "Somero"
+        ],
+        "exclude": [
+          "Taivassalo"
+        ]
+      }
+    },
+    {
+      "id": "FI-PORVOO",
+      "country": "FI",
+      "region": "포르보",
+      "regionEn": "PORVOO",
+      "population": 51000,
+      "lat": 60.3932,
+      "lng": 25.6653,
+      "radiusKm": 20,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 38.1,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 5.71,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 24,
+      "surcharges": [
+        {
+          "name": "MUINA AIKOINA",
+          "startHour": 18,
+          "endHour": 6,
+          "percent": 0,
+          "baseFare": 7.8
+        },
+        {
+          "name": "SUNNUNTAI",
+          "startHour": 6,
+          "endHour": 18,
+          "days": [
+            0
+          ],
+          "percent": 0,
+          "baseFare": 7.8
+        }
+      ],
+      "note": "핀란드는 택시 요금 자율제라 포르보에서 영업하는 메네바(Menevä)의 공시 요금(1~4인)을 썼습니다: 기본요금 월~토 6~18시 4.70€, 그 밖의 시간·일요일·공휴일 7.80€, km당 1.05€ + 분당 1.05€(거리·시간 동시 부과). 앱은 분당 요금을 평균 시속 40km로 환산해 km 요금에 합친 근사값입니다. 예약·큰 짐·카시트 같은 추가 요금은 반영하지 않았고, 다른 회사는 다를 수 있습니다.",
+      "source": "https://meneva.fi/fi/palvelualueet/uusimaa/porvoo",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Uusimaa",
+          "Nyland"
+        ],
+        "cities": [
+          "Porvoo",
+          "Borgå",
+          "Askola"
+        ]
+      }
+    },
+    {
+      "id": "FI-RAASEPORI",
+      "country": "FI",
+      "region": "라세포리",
+      "regionEn": "RAASEPORI",
+      "population": 27000,
+      "lat": 59.9755,
+      "lng": 23.4361,
+      "radiusKm": 25,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 9.3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 38.83,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6.32,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 22.14,
+      "surcharges": [],
+      "note": "핀란드는 택시 요금 자율제라 라세포리에서 영업하는 메네바(Menevä)의 공시 요금(1~4인)을 썼습니다: 기본요금 9.30€(시간대 구분 없음), km당 1.15€ + 분당 0.95€(거리·시간 동시 부과). 앱은 분당 요금을 평균 시속 40km로 환산해 km 요금에 합친 근사값입니다. 예약·큰 짐·카시트 같은 추가 요금은 반영하지 않았고, 다른 회사는 다를 수 있습니다.",
+      "source": "https://meneva.fi/fi/palvelualueet/uusimaa/raasepori",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Uusimaa",
+          "Nyland"
+        ],
+        "cities": [
+          "Raseborg",
+          "Raasepori",
+          "Ekenäs",
+          "Tammisaari",
+          "Karis",
+          "Karjaa"
+        ]
+      }
+    },
+    {
+      "id": "FI-HANKO",
+      "country": "FI",
+      "region": "한코",
+      "regionEn": "HANKO",
+      "population": 8000,
+      "lat": 59.8232,
+      "lng": 22.9681,
+      "radiusKm": 15,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 38.83,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6.32,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 22.14,
+      "surcharges": [
+        {
+          "name": "MUINA AIKOINA",
+          "startHour": 18,
+          "endHour": 6,
+          "percent": 0,
+          "baseFare": 9.3
+        },
+        {
+          "name": "SUNNUNTAI",
+          "startHour": 6,
+          "endHour": 18,
+          "days": [
+            0
+          ],
+          "percent": 0,
+          "baseFare": 9.3
+        }
+      ],
+      "note": "핀란드는 택시 요금 자율제라 한코에서 영업하는 메네바(Menevä)의 공시 요금(1~4인)을 썼습니다: 기본요금 월~토 6~18시 4.70€, 그 밖의 시간·일요일·공휴일 9.30€, km당 1.15€ + 분당 0.95€(거리·시간 동시 부과). 앱은 분당 요금을 평균 시속 40km로 환산해 km 요금에 합친 근사값입니다. 예약·큰 짐·카시트 같은 추가 요금은 반영하지 않았고, 다른 회사는 다를 수 있습니다.",
+      "source": "https://meneva.fi/fi/palvelualueet/uusimaa/hanko",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Uusimaa",
+          "Nyland"
+        ],
+        "cities": [
+          "Hanko",
+          "Hangö"
+        ]
+      }
+    },
+    {
+      "id": "FI-HAMEENLINNA",
+      "country": "FI",
+      "region": "헤멘린나",
+      "regionEn": "HÄMEENLINNA",
+      "population": 68000,
+      "lat": 60.9959,
+      "lng": 24.4643,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 6.9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 35.4,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 5.5,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 23.15,
+      "minFare": 10,
+      "surcharges": [
+        {
+          "name": "MUINA AIKOINA",
+          "startHour": 18,
+          "endHour": 6,
+          "percent": 0,
+          "baseFare": 8.9
+        },
+        {
+          "name": "SUNNUNTAI",
+          "startHour": 6,
+          "endHour": 18,
+          "days": [
+            0
+          ],
+          "percent": 0,
+          "baseFare": 8.9
+        }
+      ],
+      "note": "핀란드는 택시 요금 자율제라 헤멘린나에서 영업하는 탁시 헤메(Taksi Häme)의 공시 요금(1~4인)을 썼습니다: 기본요금 월~토 6~18시 6.90€, 그 밖의 시간·일요일·공휴일 8.90€, km당 1.19€ + 분당 1.09€(거리·시간 동시 부과), 최저 10€. 앱은 분당 요금을 평균 시속 40km로 환산해 km 요금에 합친 근사값입니다. 예약·큰 짐·카시트 같은 추가 요금은 반영하지 않았고, 다른 회사는 다를 수 있습니다.",
+      "source": "https://www.taksihame.fi/taksalaskuri/",
+      "effective": "2026-01-01",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Kanta-Häme",
+          "Tavastia Proper",
+          "Egentliga Tavastland"
+        ],
+        "cities": [
+          "Hämeenlinna",
+          "Tavastehus",
+          "Janakkala",
+          "Hattula",
+          "Turenki",
+          "Parola"
+        ],
+        "regionDefault": true
+      }
+    },
+    {
+      "id": "FI-SEINAJOKI",
+      "country": "FI",
+      "region": "세이내요키",
+      "regionEn": "SEINÄJOKI",
+      "population": 67000,
+      "lat": 62.7903,
+      "lng": 22.8403,
+      "radiusKm": 40,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 8.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 36.1,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 21.66,
+      "surcharges": [],
+      "note": "핀란드는 택시 요금 자율제라 세이내요키에서 영업하는 수오미탁시(Suomitaksi)의 공시 요금(1~4인)을 썼습니다: 기본요금 8.50€(시간대 구분 없음), km당 1.27€ + 분당 1.00€(거리·시간 동시 부과). 앱은 분당 요금을 평균 시속 40km로 환산해 km 요금에 합친 근사값입니다. 예약·큰 짐·카시트 같은 추가 요금은 반영하지 않았고, 다른 회사는 다를 수 있습니다. 3~4인은 km당 1.69€입니다.",
+      "source": "https://www.suomitaksi.fi/hinnasto/",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "South Ostrobothnia",
+          "Southern Ostrobothnia",
+          "Etelä-Pohjanmaa",
+          "Södra Österbotten"
+        ],
+        "cities": [
+          "Seinäjoki",
+          "Ilmajoki",
+          "Nurmo",
+          "Kurikka",
+          "Lapua",
+          "Kauhava"
+        ],
+        "regionDefault": true
+      }
+    },
+    {
+      "id": "FI-VAASA",
+      "country": "FI",
+      "region": "바사",
+      "regionEn": "VAASA",
+      "population": 70000,
+      "lat": 63.096,
+      "lng": 21.6158,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 5.9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.61,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6.06,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 19.97,
+      "surcharges": [
+        {
+          "name": "MUINA AIKOINA",
+          "startHour": 18,
+          "endHour": 7,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "percent": 0,
+          "baseFare": 7.9
+        },
+        {
+          "name": "MUINA AIKOINA",
+          "startHour": 18,
+          "endHour": 24,
+          "days": [
+            5
+          ],
+          "percent": 0,
+          "baseFare": 7.9
+        },
+        {
+          "name": "MUINA AIKOINA",
+          "startHour": 0,
+          "endHour": 7,
+          "days": [
+            6
+          ],
+          "percent": 0,
+          "baseFare": 7.9
+        },
+        {
+          "name": "MUINA AIKOINA",
+          "startHour": 16,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "percent": 0,
+          "baseFare": 7.9
+        },
+        {
+          "name": "MUINA AIKOINA",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 0,
+          "baseFare": 7.9
+        },
+        {
+          "name": "MUINA AIKOINA",
+          "startHour": 0,
+          "endHour": 7,
+          "days": [
+            1
+          ],
+          "percent": 0,
+          "baseFare": 7.9
+        }
+      ],
+      "note": "핀란드는 택시 요금 자율제라 바사에서 영업하는 탁시 살미넨(Taksi Salminen)의 공시 요금(1~4인)을 썼습니다: 기본요금 평일 7~18시·토요일 7~16시 5.90€, 그 밖의 시간·일요일·공휴일 7.90€, km당 1.49€ + 분당 0.99€(거리·시간 동시 부과). 앱은 분당 요금을 평균 시속 40km로 환산해 km 요금에 합친 근사값입니다. 예약·큰 짐·카시트 같은 추가 요금은 반영하지 않았고, 다른 회사는 다를 수 있습니다.",
+      "source": "https://www.salminen-yhtiot.com/hinnasto.html",
+      "effective": "2026-01-01",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Ostrobothnia",
+          "Pohjanmaa",
+          "Österbotten"
+        ],
+        "cities": [
+          "Vaasa",
+          "Vasa",
+          "Korsholm",
+          "Mustasaari"
+        ]
+      }
+    },
+    {
+      "id": "FI-KOKKOLA",
+      "country": "FI",
+      "region": "코콜라",
+      "regionEn": "KOKKOLA",
+      "population": 48000,
+      "lat": 63.8385,
+      "lng": 23.1307,
+      "radiusKm": 40,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 32.36,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 4.76,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 24.47,
+      "surcharges": [
+        {
+          "name": "MUINA AIKOINA",
+          "startHour": 20,
+          "endHour": 8,
+          "percent": 0,
+          "baseFare": 9
+        }
+      ],
+      "note": "핀란드는 택시 요금 자율제라 코콜라에서 영업하는 케스키포흐얀마 탁시(Keski-Pohjanmaan Taksi)의 공시 요금(1~4인)을 썼습니다: 기본요금 8~20시 6.00€, 그 밖의 시간 9.00€, km당 1.20€ + 분당 1.26€(거리·시간 동시 부과). 앱은 분당 요금을 평균 시속 40km로 환산해 km 요금에 합친 근사값입니다. 예약·큰 짐·카시트 같은 추가 요금은 반영하지 않았고, 다른 회사는 다를 수 있습니다.",
+      "source": "https://www.keskipohjanmaantaksi.fi/hinnasto",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Central Ostrobothnia",
+          "Keski-Pohjanmaa",
+          "Mellersta Österbotten"
+        ],
+        "cities": [
+          "Kokkola",
+          "Karleby",
+          "Kälviä",
+          "Kannus"
+        ],
+        "regionDefault": true,
+        "exclude": [
+          "Nykarleby"
+        ]
+      }
+    },
+    {
+      "id": "FI-PORI",
+      "country": "FI",
+      "region": "포리",
+      "regionEn": "PORI",
+      "population": 83000,
+      "lat": 61.4847,
+      "lng": 21.7972,
+      "radiusKm": 40,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 6.9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 34.42,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 7.59,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 16.32,
+      "surcharges": [
+        {
+          "name": "MUINA AIKOINA",
+          "startHour": 18,
+          "endHour": 6,
+          "percent": 0,
+          "baseFare": 9.9
+        },
+        {
+          "name": "SUNNUNTAI",
+          "startHour": 6,
+          "endHour": 18,
+          "days": [
+            0
+          ],
+          "percent": 0,
+          "baseFare": 9.9
+        }
+      ],
+      "note": "핀란드는 택시 요금 자율제라 포리에서 영업하는 사타쿤타 알루에탁시(Satakunnan Aitotaksi)의 공시 요금(1~4인)을 썼습니다: 기본요금 월~토 6~18시 6.90€, 그 밖의 시간·일요일·공휴일 9.90€, km당 1.72€ + 분당 0.79€(거리·시간 동시 부과). 앱은 분당 요금을 평균 시속 40km로 환산해 km 요금에 합친 근사값입니다. 예약·큰 짐·카시트 같은 추가 요금은 반영하지 않았고, 다른 회사는 다를 수 있습니다.",
+      "source": "https://satakunnanaluetaksi.fi/hinnasto/",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Satakunta"
+        ],
+        "cities": [
+          "Pori",
+          "Björneborg",
+          "Ulvila",
+          "Harjavalta",
+          "Nakkila",
+          "Kokemäki"
+        ],
+        "regionDefault": true
+      }
+    },
+    {
+      "id": "FI-RAUMA",
+      "country": "FI",
+      "region": "라우마",
+      "regionEn": "RAUMA",
+      "population": 39000,
+      "lat": 61.1272,
+      "lng": 21.5113,
+      "radiusKm": 25,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.61,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6.06,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 19.97,
+      "minFare": 15.9,
+      "surcharges": [
+        {
+          "name": "MUINA AIKOINA",
+          "startHour": 20,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "percent": 0,
+          "baseFare": 8.9
+        },
+        {
+          "name": "MUINA AIKOINA",
+          "startHour": 20,
+          "endHour": 24,
+          "days": [
+            5
+          ],
+          "percent": 0,
+          "baseFare": 8.9
+        },
+        {
+          "name": "MUINA AIKOINA",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            6
+          ],
+          "percent": 0,
+          "baseFare": 8.9
+        },
+        {
+          "name": "MUINA AIKOINA",
+          "startHour": 16,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "percent": 0,
+          "baseFare": 8.9
+        },
+        {
+          "name": "MUINA AIKOINA",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 0,
+          "baseFare": 8.9
+        },
+        {
+          "name": "MUINA AIKOINA",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1
+          ],
+          "percent": 0,
+          "baseFare": 8.9
+        }
+      ],
+      "note": "핀란드는 택시 요금 자율제라 라우마에서 영업하는 탁시메스타리(Taksimestari)의 공시 요금(1~4인)을 썼습니다: 기본요금 평일 6~20시·토요일 6~16시 4.90€, 그 밖의 시간·일요일·공휴일 8.90€, km당 1.49€ + 분당 0.99€(거리·시간 동시 부과), 최저 15.9€. 앱은 분당 요금을 평균 시속 40km로 환산해 km 요금에 합친 근사값입니다. 예약·큰 짐·카시트 같은 추가 요금은 반영하지 않았고, 다른 회사는 다를 수 있습니다. 요금표에 날짜가 없어 바뀌었을 수 있습니다.",
+      "source": "https://taksimestari.fi/rauma/hinnasto",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Satakunta"
+        ],
+        "cities": [
+          "Rauma",
+          "Raumo",
+          "Eurajoki"
+        ],
+        "exclude": [
+          "Eura"
+        ]
+      }
+    },
+    {
+      "id": "FI-KOUVOLA",
+      "country": "FI",
+      "region": "코우볼라",
+      "regionEn": "KOUVOLA",
+      "population": 79000,
+      "lat": 60.8681,
+      "lng": 26.7042,
+      "radiusKm": 35,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 5.2,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 10000,
+          "unitM": 38.68,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 45.98,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6.74,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 20.66,
+      "surcharges": [
+        {
+          "name": "MUINA AIKOINA",
+          "startHour": 18,
+          "endHour": 7,
+          "percent": 0,
+          "baseFare": 8.3
+        },
+        {
+          "name": "SUNNUNTAI",
+          "startHour": 7,
+          "endHour": 18,
+          "days": [
+            0
+          ],
+          "percent": 0,
+          "baseFare": 8.3
+        }
+      ],
+      "note": "핀란드는 택시 요금 자율제라 코우볼라에서 영업하는 렛츠고 탁시(Let's GO Taksi)의 공시 요금(1~4인)을 썼습니다: 기본요금 월~토 7~18시 5.20€, 그 밖의 시간·일요일·공휴일 8.30€, 월~토 낮은 10km까지 km당 1.25€ + 분당 0.89€, 그 뒤 km당 2.01€ + 분당 0.11€; 밤·일요일·공휴일은 km당 2.01€ + 분당 0.38€(거리·시간 동시 부과). 앱은 분당 요금을 평균 시속 40km로 환산해 km 요금에 합친 근사값입니다. 예약·큰 짐·카시트 같은 추가 요금은 반영하지 않았고, 다른 회사는 다를 수 있습니다.",
+      "source": "https://letsgo.fi/en/kaupunki/kouvola-2/",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Kymenlaakso",
+          "Kymmenedalen"
+        ],
+        "cities": [
+          "Kouvola",
+          "Kuusankoski",
+          "Iitti"
+        ]
+      }
+    },
+    {
+      "id": "FI-KOTKA",
+      "country": "FI",
+      "region": "콧카·하미나",
+      "regionEn": "KOTKA",
+      "population": 51000,
+      "lat": 60.4664,
+      "lng": 26.9458,
+      "radiusKm": 30,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 5.2,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 10000,
+          "unitM": 38.68,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 45.98,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6.74,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 20.66,
+      "surcharges": [
+        {
+          "name": "MUINA AIKOINA",
+          "startHour": 18,
+          "endHour": 7,
+          "percent": 0,
+          "baseFare": 8.3
+        },
+        {
+          "name": "SUNNUNTAI",
+          "startHour": 7,
+          "endHour": 18,
+          "days": [
+            0
+          ],
+          "percent": 0,
+          "baseFare": 8.3
+        }
+      ],
+      "note": "핀란드는 택시 요금 자율제라 콧카·하미나에서 영업하는 렛츠고 탁시(Let's GO Taksi)의 공시 요금(1~4인)을 썼습니다: 기본요금 월~토 7~18시 5.20€, 그 밖의 시간·일요일·공휴일 8.30€, 월~토 낮은 10km까지 km당 1.25€ + 분당 0.89€, 그 뒤 km당 2.01€ + 분당 0.11€; 밤·일요일·공휴일은 km당 2.01€ + 분당 0.38€(거리·시간 동시 부과). 앱은 분당 요금을 평균 시속 40km로 환산해 km 요금에 합친 근사값입니다. 예약·큰 짐·카시트 같은 추가 요금은 반영하지 않았고, 다른 회사는 다를 수 있습니다.",
+      "source": "https://letsgo.fi/en/kaupunki/kotka-2/",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Kymenlaakso",
+          "Kymmenedalen"
+        ],
+        "cities": [
+          "Kotka",
+          "Hamina",
+          "Fredrikshamn",
+          "Karhula",
+          "Pyhtää"
+        ]
+      }
+    },
+    {
+      "id": "AT-KLAGENFURT",
+      "country": "AT",
+      "region": "클라겐푸르트",
+      "regionEn": "KLAGENFURT",
+      "population": 104000,
+      "lat": 46.6247,
+      "lng": 14.3053,
+      "radiusKm": 10,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 5.2,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 72,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 20,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 12.96,
+      "surcharges": [],
+      "note": "케른텐 주지사 명령(K-TTVO 2026, 관보 2026년 4월 23일 제16호)이 정한 공식 요금입니다(2026년 5월 1일 시행): 기본 5.20€, 72m마다 0.20€(km당 약 2.78€), 대기 20초마다 0.20€(시간당 36€). 밤·휴일 할증과 짐 요금은 없습니다. 5번째 손님부터 1인당 2.50€가 더해지는데 반영하지 않았습니다. 시 밖으로 나가는 운행은 요금을 미리 합의합니다.",
+      "source": "https://www.taxi2711.at/wp-content/uploads/2026/08/tarife2026.pdf",
+      "source2": "https://www.ktn.gv.at/landeszeitung",
+      "effective": "2026-05-01",
+      "verified": "2026-12-21",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Carinthia",
+          "Kärnten"
+        ],
+        "cities": [
+          "Klagenfurt",
+          "Klagenfurt am Wörthersee"
+        ]
+      }
+    },
+    {
+      "id": "AT-VILLACH",
+      "country": "AT",
+      "region": "필라흐",
+      "regionEn": "VILLACH",
+      "population": 65000,
+      "lat": 46.6111,
+      "lng": 13.8558,
+      "radiusKm": 10,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 5.2,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 72,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 20,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 12.96,
+      "surcharges": [],
+      "note": "케른텐 주지사 명령(K-TTVO 2026, 관보 2026년 4월 23일 제16호)이 정한 공식 요금입니다(2026년 5월 1일 시행): 기본 5.20€, 72m마다 0.20€(km당 약 2.78€), 대기 20초마다 0.20€(시간당 36€). 밤·휴일 할증과 짐 요금은 없습니다. 5번째 손님부터 1인당 2.50€가 더해지는데 반영하지 않았습니다. 시 밖으로 나가는 운행은 요금을 미리 합의합니다.",
+      "source": "https://www.taxi2711.at/wp-content/uploads/2026/08/tarife2026.pdf",
+      "source2": "https://www.ktn.gv.at/landeszeitung",
+      "effective": "2026-05-01",
+      "verified": "2026-12-21",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Carinthia",
+          "Kärnten"
+        ],
+        "cities": [
+          "Villach"
+        ]
+      }
+    },
+    {
+      "id": "BE-BRUGGE",
+      "country": "BE",
+      "region": "브루게",
+      "regionEn": "BRUGGE",
+      "population": 119000,
+      "lat": 51.2093,
+      "lng": 3.2247,
+      "radiusKm": 10,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 10,
+      "baseDistanceM": 1500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 8,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 15,
+      "surcharges": [
+        {
+          "name": "NACHTTARIEF",
+          "startHour": 22,
+          "endHour": 6,
+          "flat": 3
+        }
+      ],
+      "note": "브루게시가 정한 승차장 택시(standplaatstaxi) 공식 요금입니다. 도시 안을 편도로 갈 때 쓰는 요금 C를 적용했습니다: 기본 10€(1.5km 포함), 그 뒤 km당 3€, 대기 시간당 45€, 밤(22~6시) 3€ 추가. 중간에 멈추는 편도 운행은 요금 B(기본 3€ + km당 3€), 출발한 곳으로 되돌아오는 운행은 요금 A(기본 3€ + km당 1.50€)입니다. 길에서 부르는 택시(straattaxi)는 회사가 요금을 자유롭게 정합니다.",
+      "source": "https://www.brugge.be/mobiliteit/taxi/taxibedrijven-en-tarieven",
+      "source2": "https://www.visitbruges.be/en/taxi-companies-and-fares",
+      "verified": "2026-12-21",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Flanders",
+          "Vlaanderen",
+          "Flemish Region",
+          "Vlaams Gewest",
+          "West Flanders",
+          "West-Vlaanderen"
+        ],
+        "cities": [
+          "Brugge",
+          "Bruges",
+          "Sint-Andries",
+          "Sint-Kruis",
+          "Assebroek",
+          "Sint-Michiels",
+          "Koolkerke",
+          "Dudzele",
+          "Lissewege",
+          "Zeebrugge"
+        ],
+        "exclude": [
+          "Zele",
+          "Roesbrugge-Haringe",
+          "Bambrugge",
+          "Asse"
+        ]
+      }
+    },
+    {
+      "id": "CH-WIL",
+      "country": "CH",
+      "region": "빌",
+      "regionEn": "WIL SG",
+      "population": 24000,
+      "lat": 47.4615,
+      "lng": 9.0455,
+      "radiusKm": 6,
+      "currency": "CHF",
+      "symbol": "CHF",
+      "decimals": 2,
+      "baseFare": 6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 18.18,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 10.91,
+      "surcharges": [
+        {
+          "name": "NACHTTARIF",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 18.18
+        }
+      ],
+      "note": "빌(Wil)시가 택시 규정 시행 세칙으로 정한 최고 요금입니다: 기본 6프랑, 시내 km당 5.50프랑, 시외 km당 6프랑, 밤(22~6시) km당 6.50프랑, 대기 시간당 최고 60프랑. 최고 금액이라 실제로는 더 낮을 수 있습니다. 시 누리집에 올라 있는 문서에 시행일이 적혀 있지 않습니다(2015년 작성본).",
+      "source": "https://www.stadtwil.ch/storage/0021fe61dda364bd504fe80b31a010883b7a5b3bd88fae97f418ce84f441a1fe",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Saint Gallen",
+          "St. Gallen",
+          "Sankt Gallen",
+          "Canton of St. Gallen",
+          "Kanton St. Gallen"
+        ],
+        "cities": [
+          "Wil",
+          "Wil SG"
+        ]
+      }
+    },
+    {
+      "id": "CH-STGALLEN",
+      "country": "CH",
+      "region": "장크트갈렌",
+      "regionEn": "ST. GALLEN",
+      "population": 76000,
+      "lat": 47.4239,
+      "lng": 9.3748,
+      "radiusKm": 12,
+      "currency": "CHF",
+      "symbol": "CHF",
+      "decimals": 2,
+      "baseFare": 5.4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 27.78,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 5.14,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 19.44,
+      "surcharges": [],
+      "note": "이 도시의 공식 최고 요금을 확인하지 못해 택시 요금 비교 자료(2024년 1월 1일 기준)를 참고 요금으로 씁니다: 기본 5.40프랑, km당 3.60프랑, 대기 시간당 70프랑. 회사마다 달라 실제와 다를 수 있습니다.",
+      "source": "https://www.taxi-rechner.de/taxitarif-st-gallen/394",
+      "effective": "2024-01-01",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Saint Gallen",
+          "St. Gallen",
+          "Sankt Gallen",
+          "Canton of St. Gallen",
+          "Kanton St. Gallen"
+        ],
+        "cities": [
+          "St. Gallen",
+          "Sankt Gallen",
+          "Saint Gallen",
+          "St Gallen",
+          "Gossau",
+          "Wittenbach",
+          "Gaiserwald"
+        ],
+        "exclude": [
+          "Sankt Gallenkappel"
+        ]
+      }
+    },
+    {
+      "id": "CH-SCHAFFHAUSEN",
+      "country": "CH",
+      "region": "샤프하우젠",
+      "regionEn": "SCHAFFHAUSEN",
+      "population": 37000,
+      "lat": 47.6973,
+      "lng": 8.6349,
+      "radiusKm": 12,
+      "currency": "CHF",
+      "symbol": "CHF",
+      "decimals": 2,
+      "baseFare": 6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 27.78,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 16.67,
+      "surcharges": [],
+      "note": "이 도시의 공식 최고 요금을 확인하지 못해 택시 요금 비교 자료(2024년 1월 1일 기준)를 참고 요금으로 씁니다: 기본 6프랑, km당 3.60프랑, 대기 시간당 60프랑. 회사마다 달라 실제와 다를 수 있습니다.",
+      "source": "https://www.taxi-rechner.de/taxitarif-schaffhausen/1082",
+      "effective": "2024-01-01",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Schaffhausen",
+          "Kanton Schaffhausen",
+          "Canton of Schaffhausen"
+        ],
+        "cities": [
+          "Schaffhausen",
+          "Neuhausen am Rheinfall",
+          "Thayngen"
+        ]
+      }
+    },
+    {
+      "id": "CH-NEUCHATEL",
+      "country": "CH",
+      "region": "뇌샤텔",
+      "regionEn": "NEUCHÂTEL",
+      "population": 44000,
+      "lat": 46.9918,
+      "lng": 6.931,
+      "radiusKm": 12,
+      "currency": "CHF",
+      "symbol": "CHF",
+      "decimals": 2,
+      "baseFare": 6.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 15,
+      "minFare": 10,
+      "surcharges": [
+        {
+          "name": "NUIT",
+          "startHour": 20,
+          "endHour": 6,
+          "percent": 12.5
+        },
+        {
+          "name": "WEEK-END",
+          "startHour": 6,
+          "endHour": 20,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 12.5
+        }
+      ],
+      "note": "뇌샤텔은 시가 최고 요금(기본 6.50프랑, 대기 시간당 80프랑)을 정하고, 앱은 그 안에서 현지 회사 두 곳(Taxicab, Taxi Sam)이 똑같이 공시한 요금을 씁니다: 기본 6.50프랑, 낮(6~20시) km당 4프랑, 밤·주말·공휴일과 시외 km당 4.50프랑, 대기 시간당 60프랑, 최저 10프랑.",
+      "source": "https://www.taxicab.ch/tarifs/",
+      "source2": "https://taxisam.ch/fr/prix-competitifs/",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Neuchâtel",
+          "Neuchatel",
+          "Canton of Neuchâtel",
+          "Canton de Neuchâtel"
+        ],
+        "cities": [
+          "Neuchâtel",
+          "Neuchatel",
+          "Neuenburg",
+          "Peseux",
+          "Corcelles-Cormondrèche",
+          "Valangin",
+          "Milvignes",
+          "Hauterive",
+          "Saint-Blaise"
+        ]
+      }
+    },
+    {
+      "id": "CH-SION",
+      "country": "CH",
+      "region": "시옹",
+      "regionEn": "SION",
+      "population": 35000,
+      "lat": 46.2333,
+      "lng": 7.3667,
+      "radiusKm": 10,
+      "currency": "CHF",
+      "symbol": "CHF",
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 10,
+      "surcharges": [],
+      "note": "이 도시의 공식 최고 요금을 확인하지 못해 현지 회사 택시 폰 시옹(Taxi Phone Sion)의 공시 요금을 참고 요금으로 씁니다: 기본 5프랑, 시내 km당 4프랑, 시외 km당 4.50프랑, 대기 시간당 40프랑.",
+      "source": "https://taxi-phone-sion.ch/",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Valais",
+          "Wallis",
+          "Canton du Valais",
+          "Canton of Valais"
+        ],
+        "cities": [
+          "Sion",
+          "Sitten",
+          "Conthey",
+          "Savièse"
+        ]
+      }
+    },
+    {
+      "id": "CH-THUN",
+      "country": "CH",
+      "region": "툰",
+      "regionEn": "THUN",
+      "population": 44000,
+      "lat": 46.758,
+      "lng": 7.628,
+      "radiusKm": 12,
+      "currency": "CHF",
+      "symbol": "CHF",
+      "decimals": 2,
+      "baseFare": 6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 23.81,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 14.29,
+      "surcharges": [],
+      "note": "이 도시의 공식 최고 요금을 확인하지 못해 현지 회사 테푸 택시(Tefu Taxi)의 공시 요금을 참고 요금으로 씁니다: 기본 6프랑, km당 4.20프랑, 대기 시간당 60프랑. 다른 회사 탁시(Tagsi)는 기본 6.80프랑, km당 4.20프랑입니다.",
+      "source": "https://www.tefutaxi.ch/preise",
+      "source2": "https://tagsi.ch/de/preise",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Bern",
+          "Berne",
+          "Canton of Bern",
+          "Kanton Bern"
+        ],
+        "cities": [
+          "Thun",
+          "Steffisburg",
+          "Heimberg",
+          "Spiez",
+          "Uetendorf"
+        ]
+      }
+    },
+    {
+      "id": "CH-BIEL",
+      "country": "CH",
+      "region": "빌/비엔",
+      "regionEn": "BIEL/BIENNE",
+      "population": 55000,
+      "lat": 47.1368,
+      "lng": 7.2468,
+      "radiusKm": 10,
+      "currency": "CHF",
+      "symbol": "CHF",
+      "decimals": 2,
+      "baseFare": 6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 15,
+      "minFare": 15,
+      "surcharges": [
+        {
+          "name": "NACHTTARIF",
+          "startHour": 20,
+          "endHour": 6,
+          "percent": 12.5
+        }
+      ],
+      "note": "이 도시의 공식 최고 요금을 확인하지 못해 현지 회사 슈퍼택시(Supertaxi)의 공시 요금을 참고 요금으로 씁니다: 기본 6프랑, 낮 km당 4프랑, 밤 km당 4.50프랑, 대기 시간당 60프랑, 최저 15프랑. 밤 시간대는 공시에 적혀 있지 않아 베른과 같은 20~6시로 어림했습니다.",
+      "source": "https://www.supertaxi-biel-bienne.ch/tarifs",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Bern",
+          "Berne",
+          "Canton of Bern",
+          "Kanton Bern"
+        ],
+        "cities": [
+          "Biel/Bienne",
+          "Biel",
+          "Bienne",
+          "Nidau",
+          "Brügg"
+        ]
+      }
+    },
+    {
+      "id": "CH-ZUG",
+      "country": "CH",
+      "region": "추크",
+      "regionEn": "ZUG",
+      "population": 31000,
+      "lat": 47.1662,
+      "lng": 8.5155,
+      "radiusKm": 10,
+      "currency": "CHF",
+      "symbol": "CHF",
+      "decimals": 2,
+      "baseFare": 6.9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 5000,
+          "unitM": 15.38,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 20.41,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 4.62,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 12,
+      "surcharges": [],
+      "note": "이 도시의 공식 최고 요금을 확인하지 못해 현지 회사 택시 헤르티(Taxi Herti)의 공시 요금을 참고 요금으로 씁니다: 기본 6.90프랑, 같은 시 안 운행은 km당 6.50프랑, 다른 시로 가는 운행은 km당 4.90프랑, 대기 시간당 78프랑. 앱은 5km까지 6.50프랑, 그 뒤 4.90프랑으로 어림합니다.",
+      "source": "https://www.taxiherti.ch/",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Zug",
+          "Kanton Zug",
+          "Canton of Zug"
+        ],
+        "cities": [
+          "Zug",
+          "Baar",
+          "Cham",
+          "Steinhausen",
+          "Risch",
+          "Hünenberg"
+        ]
+      }
+    },
+    {
+      "id": "CZ-OSTRAVA",
+      "country": "CZ",
+      "region": "오스트라바",
+      "regionEn": "OSTRAVA",
+      "population": 281000,
+      "lat": 49.8347,
+      "lng": 18.282,
+      "radiusKm": 20,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 50,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 28.57,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 8.57,
+      "timeFare": 1,
+      "slowSpeedKmh": 12,
+      "surcharges": [],
+      "note": "오스트라바는 시가 정한 최고 요금이 없어(체코에서 최고 요금을 정한 곳은 프라하와 브르노뿐) 현지 회사 여러 곳이 공시한 요금 가운데 가장 흔한 값을 참고 요금으로 씁니다: 기본 50Kč, km당 35Kč, 대기 분당 7Kč. 짧은 거리는 120~200Kč의 최저 요금을 받는 회사가 많습니다. 회사마다 다르니 타기 전에 차에 붙은 요금표를 확인하세요.",
+      "source": "https://www.cbtaxi-ostrava.cz/cenik/",
+      "source2": "https://www.chcitaxi.cz/ostrava",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Moravian-Silesian Region",
+          "Moravian-Silesian",
+          "Moravskoslezský kraj"
+        ],
+        "cities": [
+          "Ostrava",
+          "Havířov",
+          "Karviná",
+          "Orlová",
+          "Bohumín",
+          "Hlučín",
+          "Frýdek-Místek"
+        ]
+      }
+    },
+    {
+      "id": "CZ-OLOMOUC",
+      "country": "CZ",
+      "region": "올로모우츠",
+      "regionEn": "OLOMOUC",
+      "population": 99000,
+      "lat": 49.5955,
+      "lng": 17.2518,
+      "radiusKm": 20,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 35,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 10,
+      "timeFare": 1,
+      "slowSpeedKmh": 12,
+      "surcharges": [],
+      "note": "올로모우츠는 시가 정한 최고 요금이 없어(체코에서 최고 요금을 정한 곳은 프라하와 브르노뿐) 현지 회사들이 공시한 요금을 참고 요금으로 씁니다: 기본 35Kč, km당 30Kč, 대기 분당 6Kč. 회사마다 다르니 타기 전에 차에 붙은 요금표를 확인하세요.",
+      "source": "https://www.chcitaxi.cz/olomouc",
+      "source2": "http://olomouc.taxicentrala.cz/cenik.html",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Olomouc Region",
+          "Olomouc",
+          "Olomoucký kraj"
+        ],
+        "cities": [
+          "Olomouc",
+          "Prostějov",
+          "Přerov",
+          "Šternberk"
+        ],
+        "exclude": [
+          "Brodek u Prostějova"
+        ]
+      }
+    },
+    {
+      "id": "HR-SLAVONSKIBROD",
+      "country": "HR",
+      "region": "슬라본스키브로드",
+      "regionEn": "SLAVONSKI BROD",
+      "population": 45000,
+      "lat": 45.1603,
+      "lng": 18.0156,
+      "radiusKm": 10,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 40,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 9,
+      "surcharges": [],
+      "note": "슬라본스키브로드의 시 공식 요금을 찾지 못해 현지 회사 택시 SB 035의 공시 요금을 참고 요금으로 씁니다: 기본 4€(3km 포함), 그 뒤 km당 1€, 대기 시간당 9€. 다른 회사 골든 택시는 기본 4€(3km 포함), km당 1.10€입니다. 다른 회사나 호출 앱 요금은 다를 수 있습니다.",
+      "source": "https://www.taxi-sb-035.hr/",
+      "source2": "https://www.golden-taxi.hr/",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Brod-Posavina",
+          "Brodsko-posavska županija"
+        ],
+        "cities": [
+          "Slavonski Brod"
+        ]
+      }
+    },
+    {
+      "id": "HR-SISAK",
+      "country": "HR",
+      "region": "시사크",
+      "regionEn": "SISAK",
+      "population": 28000,
+      "lat": 45.4661,
+      "lng": 16.3783,
+      "radiusKm": 10,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 10,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "시사크의 시 공식 요금을 찾지 못해 현지 회사 택시 프레디(Taxi Freddie)의 공시 요금을 참고 요금으로 씁니다: 기본 4€(2km 포함), 그 뒤 km당 1€. 대기 요금은 공시돼 있지 않습니다. 다른 회사나 호출 앱 요금은 다를 수 있습니다.",
+      "source": "https://taxi-freddie-sisak.hr/",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Sisak-Moslavina",
+          "Sisačko-moslavačka županija"
+        ],
+        "cities": [
+          "Sisak"
+        ]
+      }
+    },
+    {
+      "id": "HR-CAKOVEC",
+      "country": "HR",
+      "region": "차코베츠",
+      "regionEn": "ČAKOVEC",
+      "population": 15000,
+      "lat": 46.3844,
+      "lng": 16.4339,
+      "radiusKm": 10,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 7.69,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "NOĆ",
+          "startHour": 22,
+          "endHour": 6,
+          "days": [
+            5,
+            6
+          ],
+          "percent": 0,
+          "baseFare": 4
+        }
+      ],
+      "note": "차코베츠의 시 공식 요금을 찾지 못해 여러 도시에서 영업하는 에코택시(EKOTAXI)의 공시 요금을 참고 요금으로 씁니다: 기본 3.50€(1km 포함), 그 뒤 km당 1.30€, 금·토요일 밤(22~6시) 기본 4€. 다른 회사 위지(Wizi)는 기본 5€(3km 포함), km당 1.30€입니다. 다른 회사나 호출 앱 요금은 다를 수 있습니다.",
+      "source": "https://ekotaxi.hr/gradovi/cakovec",
+      "source2": "https://wizi.hr/en/cities/cakovec/",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Međimurje",
+          "Međimurska županija",
+          "Medjimurje"
+        ],
+        "cities": [
+          "Čakovec",
+          "Cakovec"
+        ]
+      }
+    },
+    {
+      "id": "SI-CELJE",
+      "country": "SI",
+      "region": "첼레",
+      "regionEn": "CELJE",
+      "population": 38000,
+      "lat": 46.2309,
+      "lng": 15.2604,
+      "radiusKm": 12,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 7.69,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "첼레의 시 공식 요금을 찾지 못해 현지 회사 택시 드라이브링크(Taxi DriveLink)의 공시 요금을 참고 요금으로 씁니다: 기본 5€(3km 포함), 그 뒤 km당 1.30€(1~4인). 다른 회사나 호출 앱 요금은 다를 수 있습니다.",
+      "source": "https://taxi-drivelink.com/taxi-celje",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Urban Municipality of Celje",
+          "Celje",
+          "Mestna občina Celje",
+          "Urban Municipality of Velenje",
+          "Velenje",
+          "Mestna občina Velenje"
+        ],
+        "cities": [
+          "Celje",
+          "Velenje"
+        ]
+      }
+    },
+    {
+      "id": "FI-JARVENPAA",
+      "country": "FI",
+      "region": "예르벤패",
+      "regionEn": "JÄRVENPÄÄ",
+      "population": 47000,
+      "lat": 60.4737,
+      "lng": 25.0899,
+      "radiusKm": 15,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 38.1,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 5.71,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 24,
+      "surcharges": [
+        {
+          "name": "MUINA AIKOINA",
+          "startHour": 18,
+          "endHour": 6,
+          "percent": 0,
+          "baseFare": 7.8
+        },
+        {
+          "name": "SUNNUNTAI",
+          "startHour": 6,
+          "endHour": 18,
+          "days": [
+            0
+          ],
+          "percent": 0,
+          "baseFare": 7.8
+        }
+      ],
+      "note": "핀란드는 택시 요금 자율제라 예르벤패에서 영업하는 메네바(Menevä)의 공시 요금(1~4인)을 썼습니다: 기본요금 월~토 6~18시 4.70€, 그 밖의 시간·일요일·공휴일 7.80€, km당 1.05€ + 분당 1.05€(거리·시간 동시 부과). 앱은 분당 요금을 평균 시속 40km로 환산해 km 요금에 합친 근사값입니다. 예약·큰 짐·카시트 같은 추가 요금은 반영하지 않았고, 다른 회사는 다를 수 있습니다.",
+      "source": "https://meneva.fi/fi/palvelualueet/uusimaa/jarvenpaa",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Uusimaa",
+          "Nyland"
+        ],
+        "cities": [
+          "Järvenpää",
+          "Träskända",
+          "Kerava",
+          "Kervo",
+          "Tuusula",
+          "Tusby"
+        ]
+      }
+    },
+    {
+      "id": "CH-CHUR",
+      "country": "CH",
+      "region": "쿠어",
+      "regionEn": "CHUR",
+      "population": 39000,
+      "lat": 46.8499,
+      "lng": 9.5329,
+      "radiusKm": 10,
+      "currency": "CHF",
+      "symbol": "CHF",
+      "decimals": 2,
+      "baseFare": 8,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 22.22,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 7.2,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 11.11,
+      "surcharges": [],
+      "note": "이 도시의 공식 최고 요금을 확인하지 못해 지역 안내 자료 두 곳을 바탕으로 한 참고 요금을 씁니다: 기본 8~10프랑, 낮 km당 4.10~4.90프랑이라는 자료의 가운데 값(기본 8프랑, km당 4.50프랑)과 다른 자료의 대기 시간당 50프랑. 밤에는 km당 6프랑까지 받는 회사가 있습니다.",
+      "source": "https://ortio.ch/magazin/taxi-chur-preise-kosten-und-tipps",
+      "source2": "https://www.taxitarif.com/europe/switzerland/graubunden/chur",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Grisons",
+          "Graubünden",
+          "Graubunden",
+          "Kanton Graubünden",
+          "Canton of Grisons"
+        ],
+        "cities": [
+          "Chur",
+          "Coira",
+          "Domat/Ems",
+          "Felsberg"
+        ]
+      }
     }
   ]
 }
