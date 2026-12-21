@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 351,
+  "version": 352,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -92522,7 +92522,8 @@
           "Nisterberg",
           "Kuhardt",
           "Dreis",
-          "Hausen"
+          "Hausen",
+          "Berg"
         ]
       }
     },
@@ -94550,7 +94551,8 @@
         ],
         "exclude": [
           "Odenbach",
-          "Berg"
+          "Berg",
+          "Hausen"
         ]
       }
     },
@@ -168418,6 +168420,9 @@
         ],
         "cities": [
           "Pécs"
+        ],
+        "exclude": [
+          "Pécsvárad"
         ]
       }
     },
@@ -168648,6 +168653,9 @@
         "cities": [
           "Zabrze",
           "Bytom"
+        ],
+        "exclude": [
+          "Zabrzeg"
         ]
       }
     },
@@ -168822,7 +168830,7 @@
       "timeFare": 0.1,
       "slowSpeedKmh": 18.41,
       "surcharges": [],
-      "note": "올랜도 택시 요금의 참고용 값입니다(요금 안내 자료의 2024-01-01 값, 여러 비교 사이트가 같은 값을 적음): 기본 2.90달러, 마일당 3.06달러, 대기 시간당 35달러. 시·카운티의 공식 요금표 원문은 찾지 못했고, 공항에서 타면 붙는 추가금과 통행료는 반영하지 않았습니다.",
+      "note": "올랜도 택시 요금의 참고용 값입니다(요금 안내 자료의 2024-01-01 값, 여러 비교 사이트가 같은 값을 적음): 기본 2.90달러, 마일당 3.06달러, 대기 시간당 35달러. 더 싼 값(기본 2.40달러, 마일당 2.40달러)을 적은 자료도 있어 실제 차의 요금표를 확인하세요. 시·카운티의 공식 요금표 원문은 찾지 못했고, 공항에서 타면 붙는 추가금과 통행료는 반영하지 않았습니다.",
       "source": "https://www.taxi-calculator.com/taxi-fare-orlando/406",
       "source2": "https://www.numbeo.com/taxi-fare/in/Orlando",
       "effective": "2024-01-01",
@@ -168844,6 +168852,369 @@
         ],
         "subregions": [
           "Orange County"
+        ]
+      }
+    },
+    {
+      "id": "MX-CIUDADJUAREZ",
+      "country": "MX",
+      "region": "시우다드후아레스",
+      "regionEn": "CIUDAD JUAREZ",
+      "population": 1512000,
+      "lat": 31.7202,
+      "lng": -106.4608,
+      "radiusKm": 15,
+      "currency": "MXN",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 75,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25,
+          "fare": 0.5
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.5,
+      "slowSpeedKmh": 15,
+      "surcharges": [],
+      "note": "시우다드후아레스 택시의 공식 요금표를 찾지 못해 이용자 제보 평균을 참고값으로 씁니다: 기본 75페소, km당 20페소, 대기 1시간 300페소. 실제와 다를 수 있으니 타기 전에 값을 확인하세요.",
+      "source": "https://www.numbeo.com/taxi-fare/in/Ciudad-Juarez",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Chihuahua"
+        ],
+        "cities": [
+          "Ciudad Juárez",
+          "Juárez",
+          "Juarez",
+          "Ciudad Juarez"
+        ]
+      }
+    },
+    {
+      "id": "IN-BHOPAL",
+      "country": "IN",
+      "region": "보팔",
+      "regionEn": "BHOPAL",
+      "population": 1798000,
+      "lat": 23.2547,
+      "lng": 77.4029,
+      "radiusKm": 15,
+      "currency": "INR",
+      "symbol": "₹",
+      "decimals": 0,
+      "baseFare": 100,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 50,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 24,
+      "timeFare": 1,
+      "slowSpeedKmh": 7.5,
+      "surcharges": [],
+      "note": "보팔 택시의 공식 요금표를 찾지 못해 이용자 제보 평균을 참고값으로 씁니다: 기본 100루피, km당 20루피, 대기 1시간 150루피. 다른 안내 자료도 비슷합니다(기본 100루피, km당 22.5루피). 실제와 다를 수 있으니 타기 전에 값을 확인하세요.",
+      "source": "https://www.numbeo.com/taxi-fare/in/Bhopal",
+      "source2": "https://www.taxi-calculator.com/taxi-rate-bhopal/939",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Madhya Pradesh",
+          "मध्य प्रदेश"
+        ],
+        "cities": [
+          "Bhopal",
+          "भोपाल"
+        ]
+      }
+    },
+    {
+      "id": "IN-KANPUR",
+      "country": "IN",
+      "region": "칸푸르",
+      "regionEn": "KANPUR",
+      "population": 2823000,
+      "lat": 26.4652,
+      "lng": 80.3498,
+      "radiusKm": 15,
+      "currency": "INR",
+      "symbol": "₹",
+      "decimals": 0,
+      "baseFare": 80,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 39.22,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 36,
+      "timeFare": 1,
+      "slowSpeedKmh": 3.92,
+      "surcharges": [],
+      "note": "칸푸르 택시의 공식 요금표를 찾지 못해 이용자 제보 평균을 참고값으로 씁니다: 기본 80루피, km당 25.5루피, 대기 1시간 100루피. 실제와 다를 수 있으니 타기 전에 값을 확인하세요.",
+      "source": "https://www.numbeo.com/taxi-fare/in/Kanpur",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Uttar Pradesh",
+          "उत्तर प्रदेश"
+        ],
+        "cities": [
+          "Kanpur",
+          "कानपुर"
+        ]
+      }
+    },
+    {
+      "id": "IN-PATNA",
+      "country": "IN",
+      "region": "파트나",
+      "regionEn": "PATNA",
+      "population": 1684000,
+      "lat": 25.5941,
+      "lng": 85.1356,
+      "radiusKm": 15,
+      "currency": "INR",
+      "symbol": "₹",
+      "decimals": 0,
+      "baseFare": 100,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 66.67,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 1,
+      "slowSpeedKmh": 8,
+      "surcharges": [],
+      "note": "파트나 택시의 공식 요금표를 찾지 못해 이용자 제보 평균을 참고값으로 씁니다: 기본 100루피, km당 15루피, 대기 1시간 120루피. 실제와 다를 수 있으니 타기 전에 값을 확인하세요.",
+      "source": "https://www.numbeo.com/taxi-fare/in/Patna",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Bihar",
+          "बिहार"
+        ],
+        "cities": [
+          "Patna",
+          "पटना"
+        ]
+      }
+    },
+    {
+      "id": "IN-RAIPUR",
+      "country": "IN",
+      "region": "라이푸르",
+      "regionEn": "RAIPUR",
+      "population": 1027000,
+      "lat": 21.2333,
+      "lng": 81.6333,
+      "radiusKm": 15,
+      "currency": "INR",
+      "symbol": "₹",
+      "decimals": 0,
+      "baseFare": 100,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 36,
+      "timeFare": 1,
+      "slowSpeedKmh": 3.33,
+      "surcharges": [],
+      "note": "라이푸르 택시의 공식 요금표를 찾지 못해 이용자 제보 평균을 참고값으로 씁니다: 기본 100루피, km당 30루피, 대기 1시간 100루피. 실제와 다를 수 있으니 타기 전에 값을 확인하세요.",
+      "source": "https://www.numbeo.com/taxi-fare/in/Raipur",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Chhattisgarh",
+          "छत्तीसगढ़"
+        ],
+        "cities": [
+          "Raipur",
+          "रायपुर"
+        ]
+      }
+    },
+    {
+      "id": "US-WICHITA",
+      "country": "US",
+      "region": "위치토",
+      "regionEn": "WICHITA",
+      "population": 397000,
+      "lat": 37.6922,
+      "lng": -97.3375,
+      "radiusKm": 15,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 2.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 64.52,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 25.81,
+      "surcharges": [],
+      "note": "위치토 택시의 공식 요금표를 찾지 못해 이용자 제보 평균을 참고값으로 씁니다: 기본 2.5달러, km당 1.55달러, 대기 1시간 40달러. 실제와 다를 수 있으니 타기 전에 값을 확인하세요.",
+      "source": "https://www.numbeo.com/taxi-fare/in/Wichita",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Kansas"
+        ],
+        "cities": [
+          "Wichita"
+        ]
+      }
+    },
+    {
+      "id": "US-FRESNO",
+      "country": "US",
+      "region": "프레즈노",
+      "regionEn": "FRESNO",
+      "population": 542000,
+      "lat": 36.7477,
+      "lng": -119.7724,
+      "radiusKm": 15,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4.2,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 64.1,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 13.09,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 17.63,
+      "surcharges": [],
+      "note": "프레즈노 택시의 공식 요금표를 찾지 못해 이용자 제보 평균을 참고값으로 씁니다: 기본 4.2달러, km당 1.56달러, 대기 1시간 27.5달러. 실제와 다를 수 있으니 타기 전에 값을 확인하세요.",
+      "source": "https://www.numbeo.com/taxi-fare/in/Fresno",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "California",
+          "CA"
+        ],
+        "cities": [
+          "Fresno",
+          "Clovis"
+        ]
+      }
+    },
+    {
+      "id": "US-MADISON",
+      "country": "US",
+      "region": "매디슨",
+      "regionEn": "MADISON",
+      "population": 280000,
+      "lat": 43.0731,
+      "lng": -89.4012,
+      "radiusKm": 15,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 50,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 8.23,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 21.88,
+      "surcharges": [],
+      "note": "매디슨 택시의 공식 요금표를 찾지 못해 이용자 제보 평균을 참고값으로 씁니다: 기본 4달러, km당 2달러, 대기 1시간 43.75달러. 실제와 다를 수 있으니 타기 전에 값을 확인하세요.",
+      "source": "https://www.numbeo.com/taxi-fare/in/Madison",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Wisconsin"
+        ],
+        "cities": [
+          "Madison",
+          "Middleton",
+          "Fitchburg",
+          "Monona"
+        ]
+      }
+    },
+    {
+      "id": "RU-KRASNOYARSK",
+      "country": "RU",
+      "region": "크라스노야르스크",
+      "regionEn": "KRASNOYARSK",
+      "population": 1091000,
+      "lat": 56.0184,
+      "lng": 92.8672,
+      "radiusKm": 15,
+      "currency": "RUB",
+      "symbol": "₽",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 250,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 76.92,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 1,
+      "slowSpeedKmh": 23.08,
+      "surcharges": [],
+      "note": "크라스노야르스크 택시의 공식 요금표를 찾지 못해 이용자 제보 평균을 참고값으로 씁니다: 기본 250루블, km당 13루블, 대기 1시간 300루블. 실제와 다를 수 있으니 타기 전에 값을 확인하세요.",
+      "source": "https://www.numbeo.com/taxi-fare/in/Krasnoyarsk",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Krasnoyarsk Krai",
+          "Krasnoyarskiy kray",
+          "Красноярский край"
+        ],
+        "cities": [
+          "Krasnoyarsk",
+          "Красноярск"
         ]
       }
     }
