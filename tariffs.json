@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 373,
+  "version": 374,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -174915,6 +174915,203 @@
           }
         }
       ]
+    },
+    {
+      "id": "US-NANTUCKET",
+      "country": "US",
+      "region": "낸터킷 섬(매사추세츠)",
+      "regionEn": "NANTUCKET  MASSACHUSETTS",
+      "population": 14255,
+      "lat": 41.2835,
+      "lng": -70.0995,
+      "radiusKm": 22,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 14,
+      "baseDistanceM": 1609.34,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 536.45,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 40,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "NIGHT",
+          "startHour": 23,
+          "endHour": 7,
+          "flat": 5
+        }
+      ],
+      "note": "낸터킷은 미터기가 아니라 시가 정한 구간별 정액을 받습니다(2024년 5월 9일, 승객 1명): 시내 안 14달러, 공항↔시내 23달러, 시내→마다켓 31달러, 시내→시아스콘셋 35달러, 공항→마다켓 47달러. 앱은 처음 1마일 14달러, 그 뒤 마일당 3달러로 어림하니 실제 값은 구간표를 보세요. 한 명 늘 때마다 3달러, 밤 11시~오전 7시 5달러(반영함), 셋째 짐부터 2달러가 붙습니다.",
+      "source": "https://www.nantucket-ma.gov/DocumentCenter/View/47596/Nantucket-Taxi-Rates--Adopted-May-1-2024--Effective-May-9-2024",
+      "effective": "2024-05-09",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Massachusetts",
+          "MA"
+        ],
+        "cities": [
+          "Nantucket",
+          "Siasconset",
+          "Madaket"
+        ]
+      }
+    },
+    {
+      "id": "CH-INTERLAKEN",
+      "country": "CH",
+      "region": "인터라켄",
+      "regionEn": "INTERLAKEN",
+      "population": 24000,
+      "lat": 46.6863,
+      "lng": 7.8632,
+      "radiusKm": 12,
+      "currency": "CHF",
+      "symbol": "CHF",
+      "decimals": 2,
+      "baseFare": 7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 23.81,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 4.5,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 19.05,
+      "surcharges": [],
+      "note": "인터라켄은 회사마다 요금이 달라, 현지 회사 시티 택시(City Taxi Interlaken)의 공시 요금을 참고 요금으로 씁니다: 기본 7프랑, km당 4.20프랑(1~2명), 대기 시간당 80프랑. 3명은 km당 4.80프랑, 4명은 5.20프랑입니다. 다른 회사 하더 택시(Harder Taxi)는 처음 1km 15프랑, km당 5.20프랑(1~4명), 대기 시간당 70프랑입니다. 역에서 가까운 호텔까지는 25프랑 정액이 흔합니다.",
+      "source": "https://www.citytaxiinterlaken.ch/ch",
+      "source2": "https://www.hardertaxi.ch/",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Bern",
+          "Berne",
+          "Canton of Bern",
+          "Kanton Bern"
+        ],
+        "cities": [
+          "Interlaken",
+          "Unterseen",
+          "Matten bei Interlaken",
+          "Matten",
+          "Wilderswil",
+          "Bönigen",
+          "Ringgenberg",
+          "Därligen",
+          "Lauterbrunnen",
+          "Grindelwald"
+        ]
+      }
+    },
+    {
+      "id": "NZ-QUEENSTOWN",
+      "country": "NZ",
+      "region": "퀸스타운",
+      "regionEn": "QUEENSTOWN",
+      "population": 29000,
+      "lat": -45.0302,
+      "lng": 168.6627,
+      "radiusKm": 28,
+      "currency": "NZD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4.7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 29.41,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "뉴질랜드는 택시 요금을 회사가 정합니다. 퀸스타운 회사의 공식 요금표를 구하지 못해, 안내 자료의 값을 참고 요금으로 씁니다(2026년): 기본 4.70달러쯤, km당 3.40~4.00달러(앱은 3.40달러). 공항에서 타면 9.10달러가 더 붙고, 공항에서 시내까지 보통 35~50달러입니다. 대기 요금은 확인하지 못해 넣지 않았습니다. 타기 전에 값을 물어보세요.",
+      "source": "https://www.taxibambino.com/single-post/taxi-queenstown-a-price-and-booking-guide",
+      "source2": "https://www.numbeo.com/taxi-fare/in/Queenstown",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Otago",
+          "Otago Region"
+        ],
+        "cities": [
+          "Queenstown",
+          "Frankton",
+          "Arrowtown",
+          "Kelvin Heights",
+          "Lower Shotover",
+          "Lake Hayes",
+          "Arthurs Point",
+          "Fernhill"
+        ]
+      }
+    },
+    {
+      "id": "TZ-ZANZIBAR",
+      "country": "TZ",
+      "region": "잔지바르(운구자 섬)",
+      "regionEn": "ZANZIBAR  UNGUJA",
+      "population": 900000,
+      "lat": -6.1639,
+      "lng": 39.1979,
+      "radiusKm": 60,
+      "currency": "TZS",
+      "symbol": "TSh",
+      "symbolAfter": false,
+      "decimals": 0,
+      "baseFare": 40000,
+      "baseDistanceM": 8000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 500,
+          "fare": 1000
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "잔지바르 택시는 미터기도 공식 요금표도 없고 타기 전에 값을 정합니다. 여러 안내 자료의 차 한 대 값으로 어림한 참고 요금입니다: 공항↔스톤타운 15달러(약 4만 실링), 파제 약 50달러, 눙귀·켄드와 35~65달러. 앱은 8km까지 4만 실링, 그 뒤 km당 2,000실링으로 어림합니다. 스톤타운 안의 짧은 거리는 이보다 싸게 정할 수 있습니다. 꼭 타기 전에 값을 정하세요.",
+      "source": "https://discoverzanzibar.org/airport/",
+      "source2": "https://taxitripzanzibar.com/zanzibar-taxi-prices/",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Zanzibar",
+          "Zanzibar Urban/West",
+          "Zanzibar Urban/West Region",
+          "Zanzibar North",
+          "Zanzibar North Region",
+          "Zanzibar Central/South",
+          "Zanzibar South & Central",
+          "Zanzibar South and Central",
+          "Mjini Magharibi",
+          "Unguja",
+          "Kaskazini Unguja",
+          "Kusini Unguja",
+          "Mjini Magharibi Region"
+        ],
+        "wholeRegion": true
+      }
     }
   ]
 }
