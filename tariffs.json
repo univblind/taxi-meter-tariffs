@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 379,
+  "version": 380,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -176066,7 +176066,7 @@
       "symbol": "$",
       "decimals": 2,
       "baseFare": 3,
-      "baseDistanceM": 1200,
+      "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
@@ -176582,6 +176582,9 @@
           "Shrewsbury",
           "Auburn",
           "Millbury"
+        ],
+        "exclude": [
+          "Auburndale"
         ]
       }
     },
@@ -176626,6 +176629,13 @@
           "Fairlawn",
           "Tallmadge",
           "Stow"
+        ],
+        "exclude": [
+          "Jamestown",
+          "Johnstown",
+          "Lordstown",
+          "Newcomerstown",
+          "Youngstown"
         ]
       }
     },
@@ -176879,6 +176889,9 @@
           "Montecito",
           "Carpinteria",
           "Isla Vista"
+        ],
+        "exclude": [
+          "Vista"
         ]
       }
     },
@@ -176964,6 +176977,362 @@
           "South Portland",
           "Westbrook",
           "Falmouth"
+        ]
+      }
+    },
+    {
+      "id": "US-SANTACRUZ",
+      "country": "US",
+      "region": "샌타크루즈",
+      "regionEn": "SANTA CRUZ",
+      "population": 262572,
+      "lat": 36.9741,
+      "lng": -122.0308,
+      "radiusKm": 25,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 134.11,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 10,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 19.31,
+      "surcharges": [],
+      "note": "샌타크루즈 군 택시 요금입니다. 군 교통위원회의 2025년 안내서에 실린 두 회사의 요금이 같습니다: 기본 4달러, 마일당 3달러. 대기는 샌타크루즈 옐로캡이 한 시간 36달러입니다. 65세 이상은 10% 할인됩니다.",
+      "source": "https://www.sccrtc.org/wp-content/uploads/2026/05/English-FINAL-Guide-to-Specialized-Transportation-Services-2025.pdf",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "California",
+          "CA"
+        ],
+        "cities": [
+          "Santa Cruz",
+          "Watsonville",
+          "Scotts Valley",
+          "Capitola",
+          "Aptos",
+          "Live Oak",
+          "Soquel"
+        ]
+      }
+    },
+    {
+      "id": "US-LAKECHARLES",
+      "country": "US",
+      "region": "레이크찰스",
+      "regionEn": "LAKE CHARLES",
+      "population": 84872,
+      "lat": 30.2266,
+      "lng": -93.2174,
+      "radiusKm": 12,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 10,
+      "baseDistanceM": 4628,
+      "distanceTiers": [
+        {
+          "uptoM": 4700,
+          "unitM": 200,
+          "fare": 5
+        },
+        {
+          "uptoM": null,
+          "unitM": 200000,
+          "fare": 5
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 0.5,
+      "slowSpeedKmh": 10,
+      "surcharges": [],
+      "note": "레이크찰스시 조례(제22-31조, 2016년 개정, 2026년 9월판)가 정한 최고 요금입니다: 시내 3마일(약 4.8km)까지 10달러, 3마일을 넘으면 시내 어디든 15달러, 지역 공항을 오가면 25달러. 세 번째 승객부터 한 명에 2달러, 대기 1분에 0.50달러가 붙습니다. 시 밖으로 가는 요금은 조례에 없으니 타기 전에 정하세요.",
+      "source": "https://library.municode.com/la/lake_charles/codes/code_of_ordinances",
+      "effective": "2016-10-19",
+      "verified": "2026-12-21",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Louisiana",
+          "LA"
+        ],
+        "cities": [
+          "Lake Charles"
+        ]
+      }
+    },
+    {
+      "id": "US-MACON",
+      "country": "US",
+      "region": "메이컨",
+      "regionEn": "MACON",
+      "population": 157346,
+      "lat": 32.8407,
+      "lng": -83.6324,
+      "radiusKm": 20,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 2.25,
+      "baseDistanceM": 160.93,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.15
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "메이컨·비브 군 조례(제27-36조, 2026년 9월판)가 정한 최고 요금입니다: 처음 10분의 1마일까지 2.25달러, 그 뒤 10분의 1마일마다 0.15달러(마일당 1.50달러). 오래된 회사 일부는 미터 대신 구역 요금을 쓸 수 있습니다. 조례의 이 조항에 대기 요금은 없습니다.",
+      "source": "https://library.municode.com/ga/macon-bibb_county/codes/code_of_ordinances",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Georgia",
+          "GA"
+        ],
+        "cities": [
+          "Macon"
+        ]
+      }
+    },
+    {
+      "id": "US-GREENVILLE-SC",
+      "country": "US",
+      "region": "그린빌(사우스캐롤라이나)",
+      "regionEn": "GREENVILLE  SOUTH CAROLINA",
+      "population": 70720,
+      "lat": 34.8526,
+      "lng": -82.394,
+      "radiusKm": 20,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 19.31,
+      "minFare": 5,
+      "surcharges": [],
+      "note": "그린빌 택시 요금입니다. 옐로캡 그린빌의 공시 요금입니다(회사는 시가 정한 요금이라고 밝힘): 기본 4달러, 마일당 2.50달러, 대기 1분에 0.50달러, 최저 5달러. 공항을 오가면 3달러가 붙고 최저 15~25달러입니다. 그리어·몰딘·심프슨빌 등은 최저 15달러입니다.",
+      "source": "https://www.yellowcabgreenville.com/rates-services/",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "South Carolina",
+          "SC"
+        ],
+        "cities": [
+          "Greenville",
+          "Greer",
+          "Mauldin",
+          "Simpsonville",
+          "Taylors",
+          "Travelers Rest"
+        ]
+      }
+    },
+    {
+      "id": "US-CHAMPAIGN",
+      "country": "US",
+      "region": "샴페인·어배너",
+      "regionEn": "CHAMPAIGN  URBANA",
+      "population": 126000,
+      "lat": 40.1164,
+      "lng": -88.2434,
+      "radiusKm": 12,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 38.62,
+      "minFare": 7,
+      "surcharges": [],
+      "note": "샴페인·어배너 택시 요금입니다. 현지 회사 애로 택시(Arrow Taxicab)의 공시 요금을 참고 요금으로 씁니다: 기본 3달러, 마일당 2.50달러, 최저 7달러. 대기는 처음 3분이 무료이고 그 뒤 1분에 1달러인데, 앱은 처음부터 계산하니 조금 높게 나올 수 있습니다.",
+      "source": "https://www.arrowtaxicab.org/about",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Illinois",
+          "IL"
+        ],
+        "cities": [
+          "Champaign",
+          "Urbana",
+          "Savoy"
+        ]
+      }
+    },
+    {
+      "id": "US-LAFAYETTE-LA",
+      "country": "US",
+      "region": "라피엣(루이지애나)",
+      "regionEn": "LAFAYETTE  LOUISIANA",
+      "population": 121374,
+      "lat": 30.2241,
+      "lng": -92.0198,
+      "radiusKm": 18,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.27
+        }
+      ],
+      "timeUnitSec": 24,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 8.84,
+      "surcharges": [],
+      "note": "라피엣 택시 요금입니다. 현지 회사 로코모티브스 택시(Locomotives Taxi)의 공시 요금을 참고 요금으로 씁니다: 기본 3.50달러, 마일당 2.73달러, 대기 1분에 0.25달러, 한 명 늘 때마다 1달러.",
+      "source": "https://locomotivestaxi.wixsite.com/lafayette/rates",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Louisiana",
+          "LA"
+        ],
+        "cities": [
+          "Lafayette",
+          "Scott",
+          "Broussard",
+          "Youngsville",
+          "Carencro"
+        ]
+      }
+    },
+    {
+      "id": "US-SANTAFE",
+      "country": "US",
+      "region": "샌타페이",
+      "regionEn": "SANTA FE",
+      "population": 87505,
+      "lat": 35.687,
+      "lng": -105.9378,
+      "radiusKm": 15,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.38
+        }
+      ],
+      "timeUnitSec": 10,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 15.45,
+      "minFare": 25,
+      "surcharges": [
+        {
+          "name": "NIGHT",
+          "startHour": 20,
+          "endHour": 7,
+          "percent": 20,
+          "baseFare": 3.5
+        }
+      ],
+      "note": "샌타페이 택시 요금입니다. 세이펙스 교통(SAFEX)이 공개한 요금표를 참고 요금으로 씁니다: 기본 3.50달러, 마일당 3.75달러(밤 8시~아침 7시 4.50달러), 최저 25달러. 대기는 15분 무료 뒤 1분에 0.60달러입니다. 세 번째 승객부터 한 명에 5달러가 붙습니다.",
+      "source": "https://safextrans.com/rates-tariff-taxi-rates-in-santa-fe-nm/",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "New Mexico",
+          "NM"
+        ],
+        "cities": [
+          "Santa Fe"
+        ]
+      }
+    },
+    {
+      "id": "US-LAKELAND",
+      "country": "US",
+      "region": "레이클랜드(폴크 군)",
+      "regionEn": "LAKELAND  FLORIDA",
+      "population": 112641,
+      "lat": 28.0395,
+      "lng": -81.9498,
+      "radiusKm": 35,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4.95,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 201.17,
+          "fare": 0.7
+        }
+      ],
+      "timeUnitSec": 5.14,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 20.12,
+      "surcharges": [],
+      "note": "레이클랜드·윈터헤이븐(폴크 군) 택시 요금입니다. 현지 회사 빅허브 택시(Big Herb’s Taxi)의 공시 요금을 참고 요금으로 씁니다: 기본 4.95달러, 마일당 5.60달러, 대기 한 시간 70달러. 회사마다 값이 다르니 타기 전에 확인하세요.",
+      "source": "http://www.bigherbtaxi.com/services.php",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Florida",
+          "FL"
+        ],
+        "cities": [
+          "Lakeland",
+          "Winter Haven",
+          "Bartow",
+          "Lake Wales",
+          "Auburndale",
+          "Haines City",
+          "Mulberry",
+          "Lake Alfred"
+        ],
+        "exclude": [
+          "Lake City"
         ]
       }
     }
