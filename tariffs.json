@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 375,
+  "version": 376,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -175386,6 +175386,337 @@
           "Siem Reap",
           "Krong Siem Reap",
           "Siem Reab"
+        ]
+      }
+    },
+    {
+      "id": "JM-MONTEGOBAY",
+      "country": "JM",
+      "region": "몬테고베이",
+      "regionEn": "MONTEGO BAY",
+      "population": 110115,
+      "lat": 18.4712,
+      "lng": -77.9188,
+      "radiusKm": 35,
+      "currency": "USD",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 2,
+      "baseFare": 15,
+      "baseDistanceM": 4000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 83.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "몬테고베이 관광 택시는 미터기가 없고 구역별 정액을 미국 달러로 받습니다(차 한 대 값). 공식 요금표를 구하지 못해 현지 택시 회사의 공시(2026년 10월)로 어림한 참고 요금입니다: 공항→힙스트립 15달러, 로즈홀 30달러, 팰머스 55달러, 네그릴·오초리오스 100달러. 앱은 4km까지 15달러, 그 뒤 km당 1.20달러로 계산합니다. 현지 사람들이 함께 타는 노선 택시는 훨씬 쌉니다. 타기 전에 값을 정하세요.",
+      "source": "https://bestjamaicatravels.com/montego-bay-airport-taxi-cost/",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Saint James",
+          "St. James",
+          "St James",
+          "Saint James Parish",
+          "Hanover",
+          "Westmoreland",
+          "Trelawny"
+        ],
+        "cities": [
+          "Montego Bay",
+          "Rose Hall",
+          "Ironshore",
+          "Negril",
+          "Falmouth"
+        ]
+      }
+    },
+    {
+      "id": "PE-CUSCO",
+      "country": "PE",
+      "region": "쿠스코",
+      "regionEn": "CUSCO",
+      "population": 428450,
+      "lat": -13.5226,
+      "lng": -71.9673,
+      "radiusKm": 30,
+      "currency": "PEN",
+      "symbol": "S/",
+      "symbolAfter": false,
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": 8000,
+          "unitM": 66.67,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 125,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "쿠스코 택시는 미터기가 없어 타기 전에 값을 정합니다. 현지 안내 자료(2026년)로 어림한 참고 요금입니다: 시내 1km 5~7솔, 2km 5~8솔, 3km 7~10솔, 공항→시내 15~30솔, 피삭(33km) 35~50솔, 오얀타이탐보(80km) 60~80솔. 앱은 1km까지 5솔, 8km까지 km당 1.50솔, 그 뒤 0.80솔로 계산합니다. 밤에는 시내에서 2~5솔쯤 더 받습니다.",
+      "source": "https://incamovecuscotransport.com/blog/taxis-en-cusco-precios/",
+      "source2": "https://cusco.tips/es/guias/aeropuerto-cusco-al-centro",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Cusco",
+          "Cuzco",
+          "Cusco Region"
+        ],
+        "cities": [
+          "Cusco",
+          "Cuzco",
+          "Wanchaq",
+          "Santiago",
+          "San Sebastián",
+          "San Jerónimo"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "HR-HVAR",
+      "country": "HR",
+      "region": "흐바르 섬",
+      "regionEn": "HVAR",
+      "population": 10678,
+      "lat": 43.1729,
+      "lng": 16.4411,
+      "radiusKm": 15,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 20,
+      "baseDistanceM": 5000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 62.5,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "흐바르 섬 택시는 구간별 정액을 받습니다. 현지 회사(Taxi Hvar Deni)의 공시로 어림한 참고 요금입니다(차 한 대, 1~4명): 흐바르 시내 5km 안 20유로, 여객선 항구 40유로, 스타리그라드 50유로, 옐사 60유로. 5~8명은 구간마다 10유로, 짐은 하나에 2유로가 더 붙고 밤에는 더 비쌉니다. 앱은 5km까지 20유로, 그 뒤 km당 1.60유로로 계산합니다.",
+      "source": "https://taxi-hvar-deni.hr/",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Split-Dalmatia",
+          "Split-Dalmatia County",
+          "Splitsko-dalmatinska županija"
+        ],
+        "cities": [
+          "Hvar",
+          "Stari Grad",
+          "Jelsa",
+          "Vrboska",
+          "Milna"
+        ]
+      }
+    },
+    {
+      "id": "TH-SAMUI",
+      "country": "TH",
+      "region": "코사무이",
+      "regionEn": "KOH SAMUI",
+      "population": 68994,
+      "lat": 9.512,
+      "lng": 100.0136,
+      "radiusKm": 18,
+      "currency": "THB",
+      "symbol": "฿",
+      "decimals": 0,
+      "baseFare": 150,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 40,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "코사무이 택시는 미터기를 거의 쓰지 않고 타기 전에 값을 정합니다. 현지 안내 자료(2026년)로 어림한 참고 요금입니다: 같은 동네 안 150~300밧, 공항→매남 300~400밧, 공항→차웽 400~600밧, 공항→라마이 500~700밧. 앱은 2km까지 150밧, 그 뒤 km당 25밧으로 계산합니다. 그랩 같은 앱에서 값을 먼저 확인해 보세요.",
+      "source": "https://ridesamui.com/getting-around-koh-samui",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Surat Thani",
+          "สุราษฎร์ธานี",
+          "Chang Wat Surat Thani"
+        ],
+        "cities": [
+          "Ko Samui",
+          "Koh Samui",
+          "เกาะสมุย",
+          "Amphoe Ko Samui",
+          "Bo Phut",
+          "Mae Nam",
+          "Maret",
+          "Ang Thong",
+          "Lamai",
+          "Chaweng"
+        ]
+      }
+    },
+    {
+      "id": "TH-HUAHIN",
+      "country": "TH",
+      "region": "후아힌",
+      "regionEn": "HUA HIN",
+      "population": 66000,
+      "lat": 12.5684,
+      "lng": 99.9577,
+      "radiusKm": 18,
+      "currency": "THB",
+      "symbol": "฿",
+      "decimals": 0,
+      "baseFare": 100,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 50,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "후아힌에는 미터 택시가 없고 툭툭은 타기 전에 값을 정합니다. 현지 안내 자료로 어림한 참고 요금입니다: 툭툭 시내 짧은 거리 60~150밧, 힐튼→마켓빌리지 100밧쯤, 그랩·볼트로 시내를 가로지르면 100~250밧. 앱은 2km까지 100밧, 그 뒤 km당 20밧으로 계산합니다. 초록색 썽태우(합승)는 10~30밧입니다.",
+      "source": "https://huahincity.com/getting-around/",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Prachuap Khiri Khan",
+          "ประจวบคีรีขันธ์",
+          "Chang Wat Prachuap Khiri Khan"
+        ],
+        "cities": [
+          "Hua Hin",
+          "หัวหิน",
+          "Khao Takiab",
+          "Nong Kae"
+        ]
+      }
+    },
+    {
+      "id": "LA-LUANGPRABANG",
+      "country": "LA",
+      "region": "루앙프라방",
+      "regionEn": "LUANG PRABANG",
+      "population": 55027,
+      "lat": 19.8856,
+      "lng": 102.1347,
+      "radiusKm": 20,
+      "currency": "LAK",
+      "symbol": "₭",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 60000,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 50,
+          "fare": 1000
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "루앙프라방에는 공식 미터 요금이 없습니다. 안내 자료(2026년 12월)로 어림한 참고 요금입니다: 공항↔옛 시가지(약 5km)는 호출 앱 로카(Loca) 약 10만 킵, 툭툭 5만~10만 킵, 공항 택시 창구 약 32만 킵. 앱은 3km까지 6만 킵, 그 뒤 km당 2만 킵으로 계산합니다. 타기 전에 값을 정하세요.",
+      "source": "https://www.laos.vip/destinations/luang-prabang-airport-to-town/",
+      "source2": "https://geckoroutes.com/laos/luang-prabang-airport/",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Luang Prabang",
+          "Louangphabang",
+          "Luang Prabang Province",
+          "Louangphrabang"
+        ],
+        "cities": [
+          "Luang Prabang",
+          "Louangphabang",
+          "Louang Prabang",
+          "Luangprabang"
+        ]
+      }
+    },
+    {
+      "id": "PH-BORACAY",
+      "country": "PH",
+      "region": "보라카이",
+      "regionEn": "BORACAY",
+      "population": 37802,
+      "lat": 11.9674,
+      "lng": 121.9248,
+      "radiusKm": 6,
+      "currency": "PHP",
+      "symbol": "₱",
+      "decimals": 2,
+      "baseFare": 100,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 20,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "보라카이는 전기 삼륜차(이트라이크)를 탑니다. 안내 자료로 어림한 참고 요금입니다: 한 대를 통째로 빌리면 거리에 따라 100~400페소, 함께 타면 한 사람 15~50페소, 섬 일주는 시간당 500페소(승인 요금). 앱은 통째로 빌릴 때 기준으로 2km까지 100페소, 그 뒤 km당 50페소로 계산합니다. 타기 전에 \"스페셜\"인지 합승인지 정하세요.",
+      "source": "https://www.thepoortraveler.net/boracay-travel-guide/",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Aklan",
+          "Western Visayas"
+        ],
+        "cities": [
+          "Boracay",
+          "Malay",
+          "Balabag",
+          "Manoc-Manoc",
+          "Yapak"
+        ],
+        "exclude": [
+          "Malayo-an"
         ]
       }
     }
