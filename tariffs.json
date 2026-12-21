@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 324,
+  "version": 325,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -117955,22 +117955,22 @@
       "currency": "BRL",
       "symbol": "R$",
       "decimals": 2,
-      "baseFare": 5.5,
+      "baseFare": 7,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 30.3,
+          "unitM": 23.26,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 10.29,
+      "timeUnitSec": 8,
       "timeFare": 0.1,
-      "slowSpeedKmh": 10.6,
+      "slowSpeedKmh": 10.47,
       "surcharges": [],
-      "note": "플로리아노폴리스 택시 요금(참고용)입니다. 기본 5.50헤알, km당 3.30헤알, 대기 시간당 35헤알입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.nsctotal.com.br/?p=2384144",
-      "confidence": "low",
+      "note": "플로리아노폴리스 일반 택시 요금입니다(2025년 10월 10일 시행, 시 교통위원회 승인을 전한 택시 업계 신문 보도): 기본 7헤알, km당 4.30헤알, 대기 시간당 45헤알. 밤과 일요일·공휴일에는 km당 5.10헤알(반데이라 2)인데 정확한 시간을 확인하지 못해 자동으로 더하지 않았습니다. 공항 택시는 기본 10.50헤알, km당 4.80헤알로 더 비쌉니다. 짐·호출 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://taxinforme.com.br/florianopolis-reajusta-tarifas-de-taxi-para-equilibrar-custos-do-setor/",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Santa Catarina",
@@ -117981,7 +117981,9 @@
         "cities": [
           "Florianópolis"
         ]
-      }
+      },
+      "verified": "2026-12-21",
+      "effective": "2025-10-10"
     },
     {
       "id": "BR-VITORIA",
@@ -118000,43 +118002,43 @@
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 25,
+          "unitM": 21.1,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 17.14,
+      "timeUnitSec": 12.04,
       "timeFare": 0.1,
-      "slowSpeedKmh": 5.25,
+      "slowSpeedKmh": 6.31,
       "surcharges": [
         {
-          "name": "Bandeira 2 (noite 20-5)",
+          "name": "Bandeira 2",
           "startHour": 20,
-          "endHour": 5,
-          "percent": 20
+          "endHour": 6,
+          "percent": 13.71
         },
         {
-          "name": "Bandeira 2 (sábado 14-20)",
+          "name": "Bandeira 2 (sábado)",
           "startHour": 14,
-          "endHour": 20,
+          "endHour": 24,
           "days": [
             6
           ],
-          "percent": 20
+          "percent": 13.71
         },
         {
-          "name": "Bandeira 2 (domingo)",
-          "startHour": 5,
-          "endHour": 20,
+          "name": "Bandeira 2 (domingo/feriado)",
+          "startHour": 0,
+          "endHour": 24,
           "days": [
             0
           ],
-          "percent": 20
+          "percent": 13.71
         }
       ],
-      "note": "비토리아 택시 요금(참고용)입니다(2023년 12월 지역 신문 A Gazeta 가 시청 발표로 전한 값): 기본 6.20헤알, 낮(반데이라 1)에는 km당 4헤알, 대기 시간당 21헤알. 평일 밤 20~5시와 토요일 14시부터 월요일 5시까지(반데이라 2)는 km당 4.80헤알입니다. 12월에는 한 달 내내 반데이라 2가 적용됩니다. 2023년 값이라 그사이 올랐을 수 있습니다.",
-      "source": "https://www.agazeta.com.br/es/gv/taxis-vao-circular-em-bandeira-2-durante-o-mes-de-dezembro-na-grande-vitoria-1123",
-      "effective": "2023-12-01",
-      "confidence": "low",
+      "note": "비토리아 시청이 공개한 택시 요금입니다(2026년 6월 인상): 기본 6.20헤알, km당 4.74헤알, 대기 시간당 29.90헤알. 평일 밤 20시~06시, 토요일 14시 이후, 일요일·공휴일은 km당 5.39헤알(반데이라 2)이고, 시 경계를 넘어가도 반데이라 2를 받습니다. 예년에는 12월 한 달 동안 온종일 반데이라 2를 허가했는데 2026년 허가는 확인하지 못해 반영하지 않았습니다. 짐(1헤알)과 마트 카트(2헤알)도 반영하지 않았습니다.",
+      "source": "https://www.vitoria.es.gov.br/turista/taxis",
+      "effective": "2026-06",
+      "confidence": "high",
       "match": {
         "regions": [
           "Espírito Santo",
@@ -118047,7 +118049,9 @@
         "cities": [
           "Vitória"
         ]
-      }
+      },
+      "source2": "https://www.agazeta.com.br/es/gv/taxis-vao-circular-em-bandeira-2-durante-o-mes-de-dezembro-na-grande-vitoria-1123",
+      "verified": "2026-12-21"
     },
     {
       "id": "BR-SERRA",
@@ -120546,23 +120550,23 @@
       "currency": "BRL",
       "symbol": "R$",
       "decimals": 2,
-      "baseFare": 5.45,
+      "baseFare": 5.6,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 32.26,
+          "unitM": 22.73,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 14.15,
+      "timeUnitSec": 10,
       "timeFare": 0.1,
-      "slowSpeedKmh": 8.21,
+      "slowSpeedKmh": 8.18,
       "surcharges": [],
-      "note": "상조제두스캄푸스 택시 요금(참고용)입니다(2016 기준). 기본 5.45헤알, km당 3.10헤알, 대기 시간당 25.45헤알입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 밤과 일요일·공휴일에는 km당 3.95헤알(Bandeira 2)인데 정확한 시간을 확인하지 못해 자동으로 더하지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://servicos2.sjc.sp.gov.br/salaimprensa/noticia.aspx?noticia_id=23757",
-      "effective": "2016",
-      "confidence": "low",
+      "note": "상조제두스캄푸스 시 법령(19.452호)이 정한 택시 요금입니다(2023년 11월 1일 시행, 법령 원문 확인): 기본 5.60헤알, km당 4.40헤알, 대기 시간당 36헤알. 밤과 일요일·공휴일에는 km당 5.60헤알(반데이라 2)인데 정확한 시간을 확인하지 못해 자동으로 더하지 않았습니다. 그 뒤에 다시 올랐는지는 확인하지 못했습니다. 짐·호출 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://servicos.sjc.sp.gov.br/Legislacao/Arquivos/Decretos/2023/DE_2023_00019452.pdf",
+      "effective": "2023-11-01",
+      "confidence": "medium",
       "match": {
         "regions": [
           "São Paulo",
@@ -120575,7 +120579,8 @@
         "cities": [
           "São José dos Campos"
         ]
-      }
+      },
+      "verified": "2026-12-21"
     },
     {
       "id": "BR-MANAUS",
