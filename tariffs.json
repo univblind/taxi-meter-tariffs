@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 362,
+  "version": 363,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -171418,6 +171418,296 @@
         "cities": [
           "Nyíregyháza",
           "Nyiregyhaza"
+        ]
+      }
+    },
+    {
+      "id": "PL-SIEDLCE",
+      "country": "PL",
+      "region": "시에들체",
+      "regionEn": "SIEDLCE",
+      "population": 77000,
+      "lat": 52.1676,
+      "lng": 22.2902,
+      "radiusKm": 9,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 10,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 20,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 10
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 10
+        }
+      ],
+      "note": "시에들체 택시 회사 Echo Taxi가 공시한 요금입니다: 기본 10즈워티, km당 3즈워티, 밤 22~06시와 일요일·공휴일 km당 4.5즈워티, 대기 시간당 60즈워티. 다른 회사 Plus Taxi는 기본 12즈워티이고 나머지는 같습니다. 두 번째 요금 시간대는 폴란드의 일반 기준으로 보았습니다. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://www.echo-taxi.com.pl/",
+      "source2": "https://plus-taxi.com/cennik/",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Mazovia",
+          "Mazowieckie",
+          "Masovian Voivodeship",
+          "Województwo mazowieckie"
+        ],
+        "cities": [
+          "Siedlce"
+        ]
+      }
+    },
+    {
+      "id": "PL-SLUPSK",
+      "country": "PL",
+      "region": "스웁스크",
+      "regionEn": "SLUPSK",
+      "population": 87000,
+      "lat": 54.4641,
+      "lng": 17.0287,
+      "radiusKm": 9,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 8,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 7.2,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 16.67,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 8
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 8
+        }
+      ],
+      "note": "스웁스크 택시 회사 City Vigor가 공시한 요금입니다: 기본 8즈워티, km당 3즈워티, 밤 22~06시와 일요일·공휴일 km당 4.5즈워티, 대기 시간당 50즈워티. 다른 회사는 대기 시간당 60즈워티입니다. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://www.taxi-vigor-slupsk.pl/",
+      "source2": "https://www.mpttaxislupsk.pl/",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Pomerania",
+          "Pomorskie",
+          "Pomeranian Voivodeship",
+          "Województwo pomorskie"
+        ],
+        "cities": [
+          "Słupsk",
+          "Slupsk"
+        ]
+      }
+    },
+    {
+      "id": "PL-KONIN",
+      "country": "PL",
+      "region": "코닌",
+      "regionEn": "KONIN",
+      "population": 70000,
+      "lat": 52.223,
+      "lng": 18.2511,
+      "radiusKm": 9,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 10,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 20,
+      "surcharges": [],
+      "note": "코닌 택시 회사 Taxi Zero가 공시한 요금입니다: 기본 10즈워티, km당 3즈워티, 대기 시간당 60즈워티. 이 회사는 밤과 휴일에도 낮 요금을 받는다고 안내합니다. 다른 회사는 밤에 더 비쌀 수 있습니다. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://taxizero.pl/",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Greater Poland",
+          "Wielkopolskie",
+          "Greater Poland Voivodeship",
+          "Województwo wielkopolskie"
+        ],
+        "cities": [
+          "Konin"
+        ]
+      }
+    },
+    {
+      "id": "PL-TARNOW",
+      "country": "PL",
+      "region": "타르누프",
+      "regionEn": "TARNOW",
+      "population": 105000,
+      "lat": 50.0121,
+      "lng": 20.9858,
+      "radiusKm": 9,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 22.22,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 13.33,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 33.33,
+          "baseFare": 9
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 33.33,
+          "baseFare": 9
+        }
+      ],
+      "note": "타르누프 택시 taxitarnow.pl이 공시한 요금입니다: 기본 9즈워티, km당 4.5즈워티, 밤 22~06시와 일요일·공휴일 km당 6즈워티, 대기 시간당 60즈워티. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://taxitarnow.pl/cennik/",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Lesser Poland",
+          "Małopolskie",
+          "Lesser Poland Voivodeship",
+          "Województwo małopolskie"
+        ],
+        "cities": [
+          "Tarnów",
+          "Tarnow"
+        ],
+        "exclude": [
+          "Dąbrowa Tarnowska"
+        ]
+      }
+    },
+    {
+      "id": "PL-RYBNIK",
+      "country": "PL",
+      "region": "리브니크",
+      "regionEn": "RYBNIK",
+      "population": 135000,
+      "lat": 50.0971,
+      "lng": 18.5418,
+      "radiusKm": 9,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 8,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 15,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 25,
+          "baseFare": 8
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 25,
+          "baseFare": 8
+        }
+      ],
+      "note": "리브니크 택시 회사 Taxi Bravo가 공시한 요금입니다: 기본 8즈워티, km당 4즈워티, 밤 22~06시와 일요일·공휴일 km당 5즈워티, 대기 시간당 60즈워티. 다른 회사 Taxi Duet은 km당 5즈워티(밤 6즈워티)입니다. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://taxibravo.pl/rybnik/",
+      "source2": "https://taxiduet.pl/cennik/",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Silesia",
+          "Śląskie",
+          "Silesian Voivodeship",
+          "Województwo śląskie"
+        ],
+        "cities": [
+          "Rybnik"
         ]
       }
     }
