@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 335,
+  "version": 336,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -37738,7 +37738,7 @@
       "currency": "TRY",
       "symbol": "₺",
       "decimals": 2,
-      "baseFare": 50,
+      "baseFare": 40,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
@@ -37752,10 +37752,10 @@
       "slowSpeedKmh": 4.8,
       "minFare": 200,
       "surcharges": [],
-      "note": "안탈리아 광역시 의회가 승인한 시내 중심(무라트파샤·케페즈·콘야알트·아크수·되셰메알트) 택시 요금 (2026년 8월 보도): 기본 50리라, km당 50리라, 짧은 거리 최소 200리라. 알란야·마나브가트·케메르 등 외곽은 더 비싼 별도 요금이고, 공항 추가금은 반영하지 않았습니다.",
-      "source": "https://www.eleman.net/is-rehberi/guncel/antalya-da-ulasim-ucretlerine-zam-h23647",
-      "effective": "2026-08",
-      "verified": "2026-11-22",
+      "note": "안탈리아 시내 중심(무라트파샤·케페즈·콘야알트·아크수·되셰메알트) 택시 요금입니다(2026년 3월 23일 시행): 기본 40리라, km당 50리라, 짧은 거리 최저 200리라. 기본요금을 50리라로 적은 보도도 있으나 여러 현지 기사가 40리라로 일치합니다. 알라니아·마나브가트·케메르 등 외곽은 더 비싼 별도 요금이고, 공항 추가금은 반영하지 않았습니다.",
+      "source": "https://antalyakenthaber.com/antalya-taksi-ucretleri-2026-acilis-kilometre-ve-kisa-mesafe-tarifesi-32735",
+      "effective": "2026-03-23",
+      "verified": "2026-12-21",
       "confidence": "medium",
       "region": "안탈리아",
       "regionEn": "ANTALYA",
@@ -37786,7 +37786,8 @@
       },
       "lat": 36.8969,
       "lng": 30.7133,
-      "radiusKm": 25
+      "radiusKm": 25,
+      "source2": "https://pusnet.com/haber/alanyadaki-taksi-tarifesi-tartismasina-resmi-yanit"
     },
     {
       "id": "TR-ADANA",
@@ -38021,7 +38022,29 @@
           "Diyarbakır Province"
         ],
         "wholeRegion": true
-      }
+      },
+      "upcoming": [
+        {
+          "effective": "2027-01-11",
+          "set": {
+            "baseFare": 50,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 100,
+                "fare": 4.5
+              }
+            ],
+            "timeUnitSec": 54,
+            "timeFare": 4.5,
+            "slowSpeedKmh": 6.67,
+            "minFare": 185,
+            "note": "디야르바크르 광역시 의회가 2026년 12월 18일 승인한 택시 요금입니다(대중교통과 함께 2027년 1월 11일 시행): 기본 50리라, km당 45리라, 3km까지 최저 185리라. 대기 시간당 300리라는 인상 전 값입니다.",
+            "source": "https://www.tasimadunyasi.com/diyarbakirda-toplu-tasima-taksi-ve-servis-ucretlerine-zam"
+          }
+        }
+      ],
+      "verified": "2026-12-21"
     },
     {
       "id": "TR-KAYSERI",
@@ -38403,7 +38426,28 @@
           "Kocaeli"
         ],
         "wholeRegion": true
-      }
+      },
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "baseFare": 65,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 100,
+                "fare": 6.5
+              }
+            ],
+            "timeUnitSec": 60,
+            "timeFare": 6.5,
+            "minFare": 250,
+            "note": "코자엘리 광역시 의회가 2026년 12월 17일 승인한 택시 요금입니다(2027년 1월 1일 시행): 기본 65리라, km당 65리라, 대기 분당 6.50리라, 최저 250리라. 공항 같은 추가금은 반영하지 않았습니다.",
+            "source": "https://kocaelicinar.com/kocaelide-taksilere-zam-geliyor-yeni-ucret-tarifesi-belli-oldu/"
+          }
+        }
+      ],
+      "verified": "2026-12-21"
     },
     {
       "id": "TR-MANISA",
@@ -48457,6 +48501,10 @@
           "Uckington",
           "Cockington"
         ]
+      },
+      "review": {
+        "on": "2027-01-05",
+        "why": "3.70/921m, 54.05m 제안(2027-01-01) 승인 여부"
       }
     },
     {
@@ -68233,7 +68281,7 @@
       "note": "획스터 택시 요금입니다(2022-12-01 기준). 기본 4.30유로, km당 2.70유로, 대기 시간당 41유로입니다. 22~6시 기본 5유로, km당 2.80유로 / 일요일 하루 종일 기본 5유로, km당 2.80유로. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
       "source": "https://mittlerer-niederrhein.ihk.de/fileadmin/IHK_Mittlerer_Niederrhein/Dokumente/Verkehr_Mobilitaet_Logistik/taxitarife_nrw.pdf",
       "effective": "2022-12-01",
-      "verified": "2026-12-16",
+      "verified": "2026-12-21",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -68259,7 +68307,44 @@
           "Esse",
           "essen"
         ]
-      }
+      },
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "baseFare": 5.5,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 30.3,
+                "fare": 0.1
+              }
+            ],
+            "slowSpeedKmh": 12.42,
+            "surcharges": [
+              {
+                "name": "Nacht",
+                "startHour": 22,
+                "endHour": 6,
+                "percent": 6.06,
+                "baseFare": 6.3
+              },
+              {
+                "name": "Sonn- und Feiertage (holidays)",
+                "startHour": 0,
+                "endHour": 24,
+                "days": [
+                  0
+                ],
+                "percent": 6.06,
+                "baseFare": 6.3
+              }
+            ],
+            "note": "획스터 군의 2027년 택시 요금입니다(2027년 1월 1일 시행): 기본 5.50유로, km당 3.30유로. 밤 22~6시와 일요일·공휴일은 기본 6.30유로, km당 3.50유로. 대기 시간당 41유로는 인상 전 값입니다. 짐·호출 같은 추가금은 반영하지 않았습니다.",
+            "source": "https://www.radiohochstift.de/nachrichten/paderborn-hoexter/taxipreise-steigen-ab-januar-auch-im-kreis-hoexter.html"
+          }
+        }
+      ]
     },
     {
       "id": "DE-KREIS-LIPPE",
@@ -69533,6 +69618,10 @@
           "Klein Reken",
           "Bahnhof Reken"
         ]
+      },
+      "review": {
+        "on": "2027-02-20",
+        "why": "2027-03-01 기본 5.00·km 3.00 (군 공동 인상) — 밤 요금·대기 요금 원문 확인"
       }
     },
     {
@@ -69604,6 +69693,10 @@
         "exclude": [
           "Sendenhorst"
         ]
+      },
+      "review": {
+        "on": "2027-02-20",
+        "why": "2027-03-01 기본 5.00·km 3.00 (군 공동 인상) — 밤 요금·대기 요금 원문 확인"
       }
     },
     {
@@ -69699,6 +69792,10 @@
           "Grevenbrokh",
           "Buren"
         ]
+      },
+      "review": {
+        "on": "2027-02-20",
+        "why": "2027-03-01 기본 5.00·km 3.00 (군 공동 인상) — 밤 요금·대기 요금 원문 확인"
       }
     },
     {
@@ -69774,6 +69871,10 @@
           "Steinfurt",
           "Senden"
         ]
+      },
+      "review": {
+        "on": "2027-02-20",
+        "why": "2027-03-01 기본 5.00·km 3.00 (군 공동 인상) — 밤 요금·대기 요금 원문 확인"
       }
     },
     {
@@ -80635,7 +80736,7 @@
       "note": "오스트홀슈타인 군(팀멘도르퍼슈트란트·페마른·오이틴) 택시 요금입니다(2024-08-01 기준). 기본 4.40유로, 3km까지 km당 2.60유로, 그 뒤 km당 2.40유로, 대기 시간당 40유로입니다. 22~6시 기본 4.60유로, 3km까지 km당 2.90유로, 그 뒤 km당 2.60유로 / 일요일 6~22시 기본 4.60유로, 3km까지 km당 2.90유로, 그 뒤 km당 2.60유로. 오스트홀슈타인 군이 정한 택시 요금입니다(2024년 8월 1일 시행, 군 안에서는 정해진 값 그대로 받음): 월~토 6~22시는 기본 4.40유로, 3km까지 km당 2.60유로, 그 뒤 2.40유로. 밤 22~6시와 일요일·공휴일은 기본 4.60유로, 3km까지 km당 2.90유로, 그 뒤 2.60유로. 대기 시간당 40유로입니다. 차고지 마을로 돌아가지 않는 방향으로 부르면 오는 거리 요금이 붙을 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
       "source": "https://www.kreis-oh.de/media/custom/3906_1264_1.PDF",
       "effective": "2024-08-01",
-      "verified": "2026-12-22",
+      "verified": "2026-12-21",
       "confidence": "high",
       "match": {
         "regions": [
@@ -80660,6 +80761,39 @@
         "exclude": [
           "Burg"
         ]
+      },
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "baseFare": 4.9,
+            "surcharges": [
+              {
+                "name": "Nacht 22-6",
+                "startHour": 22,
+                "endHour": 6,
+                "percent": 9.94,
+                "baseFare": 5.5
+              },
+              {
+                "name": "Sonn- und Feiertag",
+                "startHour": 6,
+                "endHour": 22,
+                "days": [
+                  0
+                ],
+                "percent": 9.94,
+                "baseFare": 5.5
+              }
+            ],
+            "note": "오스트홀슈타인 군 택시 요금입니다. 2027년 1월 1일부터 기본요금이 4.90유로(밤 22~6시·일요일·공휴일 5.50유로)로 올랐습니다. km당 요금(3km까지 2.60유로, 그 뒤 2.40유로)과 대기 시간당 40유로는 인상 전 값이라 실제 요금이 조금 더 나올 수 있습니다.",
+            "source": "https://lomazoma.com/taxifahren-im-kreis-ostholstein-wird-teurer-so-viel-wird-es-kuenftig-kosten/"
+          }
+        }
+      ],
+      "review": {
+        "on": "2027-01-05",
+        "why": "2027-01-01 새 km당 요금·대기 요금 원문 확인"
       }
     },
     {
@@ -86979,7 +87113,9 @@
           "Egestorf",
           "Deinstedt",
           "Apen",
-          "Bendestorf"
+          "Bendestorf",
+          "Hude",
+          "Hüde"
         ]
       }
     },
@@ -91467,7 +91603,8 @@
           "Nister",
           "Enkirch",
           "Deuselbach",
-          "Hausen"
+          "Hausen",
+          "Dreis"
         ]
       }
     },
@@ -91716,7 +91853,8 @@
           "Reil",
           "Nisterberg",
           "Kuhardt",
-          "Dreis"
+          "Dreis",
+          "Hausen"
         ]
       }
     },
@@ -93729,7 +93867,8 @@
           "Landkreis Kaiserslautern"
         ],
         "exclude": [
-          "Odenbach"
+          "Odenbach",
+          "Berg"
         ]
       }
     },
@@ -96374,6 +96513,9 @@
           "Altenau",
           "Schulenberg im Oberharz",
           "Landkreis Goslar"
+        ],
+        "exclude": [
+          "Berge"
         ]
       }
     },
@@ -114071,6 +114213,10 @@
           "La Rinconada",
           "Bormujos"
         ]
+      },
+      "review": {
+        "on": "2027-01-07",
+        "why": "2027년 요금(세비야 1.76/1.20/4.78, 말라가 1.96, 바야돌리드 2.00/1.29·1.62) 주 정부 승인·시행일 확인"
       }
     },
     {
@@ -114170,6 +114316,10 @@
           "Marbella",
           "Vélez-Málaga"
         ]
+      },
+      "review": {
+        "on": "2027-01-07",
+        "why": "2027년 요금(세비야 1.76/1.20/4.78, 말라가 1.96, 바야돌리드 2.00/1.29·1.62) 주 정부 승인·시행일 확인"
       }
     },
     {
@@ -115316,7 +115466,7 @@
       "note": "산탄데르시 택시의 2026년 요금입니다(시 정부위원회 2025년 12월 승인, 3.60% 인상). 낮 요금은 기본요금 1.68유로, km당 1.15유로, 정차 시간당 22.53유로, 최저 4.90유로이고, 밤·공휴일 요금은 기본요금 2.18유로, km당 1.49유로, 시간당 29.94유로, 최저 6.20유로입니다. 2026년부터 토요일 13시 이후에도 밤·공휴일 요금이 적용됩니다. 6인 이상 탑승 추가금(낮 2.45유로, 밤 3.10유로)과 성탄 전야·섣달그믐 추가금, 축제 주간(Semana Grande)의 밤 요금 연장(08시까지)은 반영하지 않았습니다.",
       "source": "https://www.santander.es/contenido/noticia/santander-aprueba-revision-tarifas-taxi-2026",
       "effective": "2026-01",
-      "verified": "2026-12-11",
+      "verified": "2026-12-21",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -115334,7 +115484,56 @@
           "Piélagos",
           "Torrelavega"
         ]
-      }
+      },
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "baseFare": 1.82,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 8,
+                "fare": 0.01
+              }
+            ],
+            "timeUnitSec": 1.47,
+            "slowSpeedKmh": 19.59,
+            "minFare": 5.3,
+            "surcharges": [
+              {
+                "name": "Tarifa 2 (noche)",
+                "startHour": 22,
+                "endHour": 6,
+                "percent": 28.8,
+                "baseFare": 2.36
+              },
+              {
+                "name": "Tarifa 2 (sábados desde las 13 h)",
+                "startHour": 13,
+                "endHour": 24,
+                "days": [
+                  6
+                ],
+                "percent": 28.8,
+                "baseFare": 2.36
+              },
+              {
+                "name": "Tarifa 2 (domingos y festivos)",
+                "startHour": 0,
+                "endHour": 24,
+                "days": [
+                  0
+                ],
+                "percent": 28.8,
+                "baseFare": 2.36
+              }
+            ],
+            "note": "산탄데르시 정부위원회가 2026년 12월 14일 승인한 2027년 택시 요금입니다: 낮은 기본 1.82유로, km당 1.25유로, 대기 시간당 24.49유로, 최저 5.30유로. 밤·토요일 13시 이후·휴일은 기본 2.36유로, km당 1.61유로, 시간당 32.54유로, 최저 6.70유로. 시행일은 2027년 1월 1일로 보았습니다. 5인 이상 추가금(낮 2.66유로, 밤 3.36유로)은 반영하지 않았습니다.",
+            "source": "https://www.santander.es/contenido/noticia/santander-aprueba-revision-tarifas-taxis-2027"
+          }
+        }
+      ]
     },
     {
       "id": "ES-VITORIA",
@@ -115596,7 +115795,7 @@
       "note": "팜플로나 지역(Mancomunidad de la Comarca de Pamplona)이 정한 2026년 택시 요금, A구역 기준입니다(나바라 관보 BON 2025-12-12 제247호, 2026-01-01 시행). 요금 1은 평일 07~22시(기본요금 2.70유로, km당 1.20유로, 대기 시간당 27.20유로), 요금 2는 주말·공휴일과 평일 22~07시(km당 1.40유로, 시간당 30.20유로)입니다. 요금 2의 기본요금은 평일 밤과 주말·공휴일 08~24시에 3.90유로, 주말·공휴일 00~08시에 5.45유로입니다. 산페르민 축제(7월 6~14일)와 성탄절·1월 1일·1월 6일 종일, 12월 24일·31일·1월 5일 18시 이후의 5.45유로, 공항 3.10유로·기차역 2.00유로·버스터미널 1.60유로·전화 호출 1.90유로(요금 2는 2.45유로) 추가금은 반영하지 않았습니다.",
       "source": "https://bon.navarra.es/es/anuncio/-/texto/2025/247/29",
       "effective": "2026-01-01",
-      "verified": "2026-12-11",
+      "verified": "2026-12-21",
       "confidence": "high",
       "match": {
         "regions": [
@@ -115657,7 +115856,74 @@
           "Alsasua",
           "Altsasu"
         ]
-      }
+      },
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "baseFare": 2.8,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 8.06,
+                "fare": 0.01
+              }
+            ],
+            "timeUnitSec": 1.28,
+            "slowSpeedKmh": 22.68,
+            "surcharges": [
+              {
+                "name": "Tarifa 2 (noche laborables)",
+                "startHour": 22,
+                "endHour": 7,
+                "days": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "percent": 16.13,
+                "baseFare": 4
+              },
+              {
+                "name": "Tarifa 2 (viernes noche)",
+                "startHour": 22,
+                "endHour": 24,
+                "days": [
+                  5
+                ],
+                "percent": 16.13,
+                "baseFare": 4
+              },
+              {
+                "name": "Tarifa 2 (madrugada de sábados, domingos y festivos)",
+                "startHour": 0,
+                "endHour": 8,
+                "days": [
+                  0,
+                  6
+                ],
+                "percent": 16.13,
+                "baseFare": 5.6
+              },
+              {
+                "name": "Tarifa 2 (sábados, domingos y festivos)",
+                "startHour": 8,
+                "endHour": 24,
+                "days": [
+                  0,
+                  6
+                ],
+                "percent": 16.13,
+                "baseFare": 4
+              }
+            ],
+            "note": "팜플로나 지역의 2027년 택시 요금, A구역 기준입니다(나바라 관보 2026년 12월 1일 공고, 2027년 1월 1일 시행): 평일 7~22시 기본 2.80유로, km당 1.24유로. 평일 밤과 주말·공휴일은 기본 4유로(주말·공휴일 0~8시는 5.60유로), km당 1.44유로, 대기 시간당 31.05유로. 낮 대기 요금은 같은 인상률로 계산한 시간당 약 28유로입니다. 산페르민 축제·공항·역 추가금은 반영하지 않았습니다.",
+            "source": "https://navarra.okdiario.com/comarcas/pamplona/taxi-volvera-subir-pamplona-2027-son-nuevas-tarifas-suplementos-que-habra-que-pagar/20261201084240669676.html"
+          }
+        }
+      ]
     },
     {
       "id": "ES-LOGRONO",
@@ -115810,6 +116076,10 @@
           "Boecillo",
           "Tudela de Duero"
         ]
+      },
+      "review": {
+        "on": "2027-01-07",
+        "why": "2027년 요금(세비야 1.76/1.20/4.78, 말라가 1.96, 바야돌리드 2.00/1.29·1.62) 주 정부 승인·시행일 확인"
       }
     },
     {
@@ -140107,10 +140377,10 @@
       "timeFare": 0,
       "slowSpeedKmh": 0,
       "surcharges": [],
-      "note": "포사다스 택시 요금입니다(2025-12-10 기준). 기본 1,300아르헨티나 페소, km당 1,200아르헨티나 페소입니다. 2026년 12월 3일에 요금 조정 공청회가 열려 곧 바뀔 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "note": "포사다스 택시 요금입니다(2025-12-10 기준). 기본 1,300페소, 100m마다 120페소(km당 1,200페소)입니다. 시의회가 2026년 12월 17일 기본 1,600페소, 100m마다 160페소로 올리는 안을 승인했고 시행일은 아직 발표되지 않았습니다. 짐·호출 같은 추가금은 반영하지 않았습니다.",
       "source": "https://www.fracran.com.ar/noticias/2026-12-03-posadas-taxis-audiencia-tarifa",
       "effective": "2025-12-10",
-      "verified": "2026-12-17",
+      "verified": "2026-12-21",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -140122,6 +140392,11 @@
         "cities": [
           "Posadas"
         ]
+      },
+      "source2": "https://economis.com.ar/aumenta-la-tarifa-de-taxis-en-posadas-la-bajada-de-bandera-costara-1-600-y-la-ficha-160/",
+      "review": {
+        "on": "2026-12-28",
+        "why": "1,600/160 시행일 확인"
       }
     },
     {
@@ -162703,6 +162978,220 @@
           "Coira",
           "Domat/Ems",
           "Felsberg"
+        ]
+      }
+    },
+    {
+      "id": "TR-ALANYA",
+      "country": "TR",
+      "region": "알라니아(안탈리아 외곽)",
+      "regionEn": "ALANYA",
+      "population": 364000,
+      "lat": 36.5444,
+      "lng": 31.9954,
+      "radiusKm": 25,
+      "currency": "TRY",
+      "symbol": "₺",
+      "decimals": 2,
+      "baseFare": 60,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 71.43,
+          "fare": 5
+        }
+      ],
+      "timeUnitSec": 75,
+      "timeFare": 5,
+      "slowSpeedKmh": 3.43,
+      "minFare": 250,
+      "surcharges": [],
+      "note": "안탈리아 광역시가 외곽 지역(알라니아·가지파샤·마나브가트·세리크·케메르·카쉬)에 정한 택시 요금입니다(2026년 3월 23일 시행): 기본 60리라, km당 70리라, 대기 시간당 240리라, 짧은 거리 최저 250리라. 안탈리아 시내 요금은 더 쌉니다. 공항 추가금은 반영하지 않았습니다.",
+      "source": "https://www.yenialanya.com/alanyada-taksilere-zam-iste-yeni-tarife",
+      "source2": "https://pusnet.com/haber/alanyadaki-taksi-tarifesi-tartismasina-resmi-yanit",
+      "effective": "2026-03-23",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Antalya"
+        ],
+        "cities": [
+          "Alanya",
+          "Gazipaşa",
+          "Gazipasa",
+          "Manavgat",
+          "Side",
+          "Serik",
+          "Belek",
+          "Kemer",
+          "Kaş",
+          "Kas",
+          "Mahmutlar"
+        ],
+        "exclude": [
+          "Kemerağzı"
+        ]
+      }
+    },
+    {
+      "id": "IT-IMOLA",
+      "country": "IT",
+      "region": "이몰라",
+      "regionEn": "IMOLA",
+      "population": 70000,
+      "lat": 44.3533,
+      "lng": 11.7142,
+      "radiusKm": 8,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 71.43,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 10.91,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 23.57,
+      "surcharges": [
+        {
+          "name": "NOTTURNO",
+          "startHour": 22,
+          "endHour": 6,
+          "flat": 3
+        },
+        {
+          "name": "FESTIVO",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "flat": 3
+        }
+      ],
+      "note": "이몰라 시가 정한 택시 요금입니다(2026년 1월 1일 시행): 기본 4.50유로, 시내 km당 1.40유로, 대기 시간당 33유로, 밤 22~6시와 휴일은 3유로 추가. 시 밖으로 편도로 나가면 km당 1.80유로입니다. 호출 0.50유로, 짐 0.50유로, 큰 국제 행사 때 경주장 2유로는 반영하지 않았습니다.",
+      "source": "https://www.taxiimola.it/tariffe-comunali/",
+      "source2": "https://www.ilrestodelcarlino.it/imola/economia/taxi-scatta-lora-degli-aumenti-f48b0e2a",
+      "effective": "2026-01-01",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Emilia-Romagna"
+        ],
+        "cities": [
+          "Imola"
+        ]
+      }
+    },
+    {
+      "id": "AR-CIPOLLETTI",
+      "country": "AR",
+      "region": "시폴레티",
+      "regionEn": "CIPOLLETTI",
+      "population": 87000,
+      "lat": -38.9339,
+      "lng": -67.9903,
+      "radiusKm": 8,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 2180,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 260
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 260,
+      "slowSpeedKmh": 12,
+      "surcharges": [
+        {
+          "name": "Tarifa nocturna",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 20,
+          "baseFare": 2590
+        }
+      ],
+      "note": "시폴레티 시가 정한 택시 요금입니다(2026년 12월 시행): 6~22시 기본 2,180페소, 100m 또는 대기 30초마다 260페소. 밤 22~6시는 기본 2,590페소, 100m 또는 30초마다 312페소입니다.",
+      "source": "https://www.cipo360.com.ar/noticias/2026/12/01/86091-cuanto-cuesta-viajar-en-taxi-desde-diciembre-los-nuevos-valores-diurnos-y-nocturnos",
+      "effective": "2026-12-01",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Río Negro",
+          "Rio Negro",
+          "Río Negro Province",
+          "Provincia de Río Negro"
+        ],
+        "cities": [
+          "Cipolletti"
+        ]
+      }
+    },
+    {
+      "id": "MA-AGADIR",
+      "country": "MA",
+      "region": "아가디르",
+      "regionEn": "AGADIR",
+      "population": 698000,
+      "lat": 30.4278,
+      "lng": -9.5981,
+      "radiusKm": 14,
+      "currency": "MAD",
+      "symbol": "DH",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.24
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "minFare": 7,
+      "surcharges": [
+        {
+          "name": "Nuit 20:00-06:00 +50%",
+          "startHour": 20,
+          "endHour": 6,
+          "percent": 50
+        }
+      ],
+      "note": "아가디르 프티 택시(소형 시내 택시) 요금입니다: 기본 3.70디르함, 100m마다 0.24디르함(km당 2.40디르함), 낮 최저 7디르함(밤 10디르함). 2012년에 정한 뒤 바뀌지 않았고, 2026년 8월에도 인상을 요구하는 시위만 있었습니다. 밤 50% 추가와 20시 시작은 2017년 보도 값이라 실제와 다를 수 있습니다. 대기 요금은 확인하지 못했습니다.",
+      "source": "https://www.taxibambino.com/single-post/taxi-%C3%A0-agadir-petits-et-grands-taxis-prix-et-si%C3%A8ges-enfants",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Souss-Massa",
+          "Souss-Massa-Drâa",
+          "سوس ماسة"
+        ],
+        "cities": [
+          "Agadir",
+          "أكادير",
+          "Inezgane",
+          "Aït Melloul",
+          "Ait Melloul"
         ]
       }
     }
