@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 358,
+  "version": 359,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -170412,6 +170412,9 @@
         ],
         "cities": [
           "Pontevedra"
+        ],
+        "exclude": [
+          "Vedra"
         ]
       }
     },
@@ -170453,6 +170456,230 @@
         ],
         "cities": [
           "Sopron"
+        ]
+      }
+    },
+    {
+      "id": "PL-KOSZALIN",
+      "country": "PL",
+      "region": "코샬린",
+      "regionEn": "KOSZALIN",
+      "population": 105000,
+      "lat": 54.1944,
+      "lng": 16.1722,
+      "radiusKm": 9,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 8,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 20,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 12,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 20,
+          "baseFare": 8
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 20,
+          "baseFare": 8
+        }
+      ],
+      "note": "코샬린 택시 회사 두 곳(Multi Taxi, Radmor)이 똑같이 공시한 요금입니다: 기본 8즈워티(1km 포함), km당 5즈워티, 밤 22~06시와 일요일·공휴일 km당 6즈워티, 대기 시간당 60즈워티. 더 싼 회사도 있습니다(Tele Taxi: 기본 7, km당 3즈워티). 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://multitaxi.pl/taxi-koszalin/cennik/",
+      "source2": "http://taxi-radmor.koszalin.pl/pl/page/oferta.html",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "West Pomerania",
+          "Zachodniopomorskie",
+          "West Pomeranian Voivodeship",
+          "Województwo zachodniopomorskie"
+        ],
+        "cities": [
+          "Koszalin"
+        ]
+      }
+    },
+    {
+      "id": "PL-LEGNICA",
+      "country": "PL",
+      "region": "레그니차",
+      "regionEn": "LEGNICA",
+      "population": 93000,
+      "lat": 51.207,
+      "lng": 16.1553,
+      "radiusKm": 9,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 10,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 10,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 25,
+          "baseFare": 10
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 25,
+          "baseFare": 10
+        }
+      ],
+      "note": "레그니차 택시 회사 Super Radio Taxi가 공시한 요금입니다: 기본 10즈워티, km당 4즈워티, 밤 22~06시와 일요일·공휴일 km당 5즈워티, 대기 시간당 40즈워티. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://superradiotaxi.pl/cennik",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Lower Silesia",
+          "Dolnośląskie",
+          "Lower Silesian Voivodeship",
+          "Województwo dolnośląskie"
+        ],
+        "cities": [
+          "Legnica"
+        ]
+      }
+    },
+    {
+      "id": "PL-SZCZECINEK",
+      "country": "PL",
+      "region": "슈체치네크",
+      "regionEn": "SZCZECINEK",
+      "population": 38000,
+      "lat": 53.7077,
+      "lng": 16.6993,
+      "radiusKm": 7,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 10.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 20,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 10.5
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 10.5
+        }
+      ],
+      "note": "슈체치네크 택시 회사 Multi Taxi가 공시한 요금입니다: 기본 10.50즈워티, km당 3즈워티, 밤 22~06시와 일요일·공휴일 km당 4.50즈워티, 대기 시간당 60즈워티. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://multitaxi.pl/taxi-szczecinek/cennik/",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "West Pomerania",
+          "Zachodniopomorskie",
+          "West Pomeranian Voivodeship",
+          "Województwo zachodniopomorskie"
+        ],
+        "cities": [
+          "Szczecinek"
+        ]
+      }
+    },
+    {
+      "id": "ES-MANRESA",
+      "country": "ES",
+      "region": "만레사",
+      "regionEn": "MANRESA",
+      "population": 78000,
+      "lat": 41.7289,
+      "lng": 1.8287,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.65,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 6.62,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.75,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 13.63,
+      "minFare": 5,
+      "surcharges": [],
+      "note": "만레사 택시 단체가 게시한 2024년 시내 요금입니다(그 뒤 올랐을 수 있어 참고용): 기본 2.65유로, km당 1.51유로, 대기 시간당 20.58유로, 최저 5유로. 게시된 표에는 밤 20~08시와 주말·공휴일이 기본 2.50유로, km당 1.40유로로 더 싸게 적혀 있는데, 두 칸이 바뀐 것일 수 있어 따로 넣지 않았습니다. 전화 호출 1.85유로, 역 승차·짐 각 1.25유로는 반영하지 않았습니다.",
+      "source": "https://radiotaximanresa.com/es/",
+      "effective": "2024",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Catalonia",
+          "Catalunya",
+          "Cataluña"
+        ],
+        "cities": [
+          "Manresa"
         ]
       }
     }
