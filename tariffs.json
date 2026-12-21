@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 365,
+  "version": 366,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -172267,6 +172267,9 @@
         ],
         "cities": [
           "Varginha"
+        ],
+        "exclude": [
+          "São José da Varginha"
         ]
       },
       "upcoming": [
@@ -172960,6 +172963,161 @@
         "cities": [
           "Berezniki",
           "Березники"
+        ]
+      }
+    },
+    {
+      "id": "US-LEXINGTON-KY",
+      "country": "US",
+      "region": "렉싱턴",
+      "regionEn": "LEXINGTON",
+      "population": 322570,
+      "lat": 38.0406,
+      "lng": -84.5037,
+      "radiusKm": 14,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 2.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 36,
+      "timeFare": 0.25,
+      "slowSpeedKmh": 16.09,
+      "surcharges": [],
+      "note": "렉싱턴 택시 회사 Bluegrass Cab(bgcab.com)이 공시한 요금입니다(2026년 12월 확인): 기본 2.50달러, 마일당 2.50달러, 대기 시간당 25달러. 공항에서 시내는 17달러 정액입니다(반영하지 않음). 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "http://bgcab.com/?page_id=9",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Kentucky"
+        ],
+        "cities": [
+          "Lexington",
+          "Lexington-Fayette"
+        ]
+      }
+    },
+    {
+      "id": "US-TALLAHASSEE",
+      "country": "US",
+      "region": "탤러해시",
+      "regionEn": "TALLAHASSEE",
+      "population": 202221,
+      "lat": 30.4383,
+      "lng": -84.2807,
+      "radiusKm": 14,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 2.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 268.22,
+          "fare": 0.4
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 0.4,
+      "slowSpeedKmh": 16.09,
+      "surcharges": [],
+      "note": "탤러해시 택시 회사 Yellow Cab이 공시한 요금입니다(2026년 12월 확인): 기본 2.50달러, 1/6마일마다 0.40달러(마일당 2.40달러), 정체·대기 시간당 24달러. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://rideyellow.com/?p=3851",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Florida"
+        ],
+        "cities": [
+          "Tallahassee"
+        ]
+      }
+    },
+    {
+      "id": "US-LAREDO",
+      "country": "US",
+      "region": "러레이도",
+      "regionEn": "LAREDO",
+      "population": 255205,
+      "lat": 27.5064,
+      "lng": -99.5075,
+      "radiusKm": 12,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 402.34,
+          "fare": 0.5
+        }
+      ],
+      "timeUnitSec": 85.71,
+      "timeFare": 0.5,
+      "slowSpeedKmh": 16.9,
+      "surcharges": [],
+      "note": "러레이도 시 관광국 안내서(2025년 3월판)에 실린 택시 요금입니다: 기본 4달러, 첫 1/4마일부터 1/4마일마다 0.50달러, 대기 분당 0.35달러. 같은 곳에 가는 추가 승객은 1명당 1달러입니다(반영하지 않음). 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://visitlaredo.com/media/2025/03/Laredo-Visitor-Guide.pdf",
+      "effective": "2025-03",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Texas"
+        ],
+        "cities": [
+          "Laredo"
+        ]
+      }
+    },
+    {
+      "id": "US-SOUTHBEND",
+      "country": "US",
+      "region": "사우스벤드",
+      "regionEn": "SOUTH BEND",
+      "population": 103453,
+      "lat": 41.6764,
+      "lng": -86.252,
+      "radiusKm": 10,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 0,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 146.3,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "minFare": 10,
+      "surcharges": [],
+      "note": "사우스벤드 택시 회사 Eagle Cab이 시 조례에 따른 요금이라고 공시한 값입니다(2026년 12월 확인): 마일당 2.75달러, 시내 최저 10달러(공항은 최저 15달러). 기본요금과 대기 요금은 따로 적혀 있지 않습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://eaglecabsouthbend.com/",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Indiana"
+        ],
+        "cities": [
+          "South Bend"
         ]
       }
     }
