@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 400,
+  "version": 401,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -159489,22 +159489,22 @@
       "symbol": "€",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 1,
+      "baseFare": 0.72,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 100,
-          "fare": 0.08
+          "unitM": 13.89,
+          "fare": 0.01
         }
       ],
-      "timeUnitSec": 60,
-      "timeFare": 0.15,
-      "slowSpeedKmh": 11,
+      "timeUnitSec": 2.5,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 10,
       "surcharges": [],
-      "note": "리투아니아는 법으로 정한 택시 요금이 없고, 교통부 택시 규칙에 따라 운송사가 요금을 정해 시에 알리기만 하면 됩니다. 그래서 요금 안내 사이트(GoByTaxi)의 빌뉴스 요금을 참고 요금으로 씁니다: 기본 1유로 + 0.80유로/km, 대기 시간당 8.80유로. Bolt·eTaksi 등 실제 요금과 다를 수 있습니다.",
-      "source": "https://e-seimas.lrs.lt/rs/legalact/TAD/dcc41e80d12e11e6a476d5908abd2210/",
-      "confidence": "low",
+      "note": "콜택시 회사 에트란스포르트(1424)가 공시한 요금입니다: 기본 0.72유로, km당 0.72유로, 서 있거나 시속 10km 아래로 갈 때 분당 0.24유로, 최저 3유로(미리 예약하면 8유로)부터. 리투아니아는 법으로 정한 택시 요금이 없어 회사와 수요에 따라 더 비쌀 수 있습니다.",
+      "source": "https://1424.lt/taksi-vilniuje/",
+      "confidence": "medium",
       "region": "빌뉴스",
       "regionEn": "VILNIUS",
       "match": {
@@ -159512,7 +159512,11 @@
       },
       "lat": 54.6872,
       "lng": 25.2797,
-      "radiusKm": 20
+      "radiusKm": 20,
+      "minFare": 3,
+      "source2": "https://neotaksi.lt/ikainiai/",
+      "effective": "2026",
+      "verified": "2026-12-22"
     },
     {
       "id": "AZ-BAKU",
@@ -187878,7 +187882,7 @@
       "id": "CZ-KARLOVYVARY",
       "region": "카를로비바리",
       "regionEn": "KARLOVY VARY",
-      "population": 49353,
+      "population": 45500,
       "lat": 50.2327,
       "lng": 12.8712,
       "baseFare": 140,
@@ -187911,7 +187915,7 @@
       "country": "DE",
       "region": "뤼셀스하임",
       "regionEn": "RÜSSELSHEIM",
-      "population": 65881,
+      "population": 59730,
       "lat": 49.9896,
       "lng": 8.4225,
       "radiusKm": 7,
@@ -189934,7 +189938,7 @@
       "country": "SK",
       "region": "비소케타트리",
       "regionEn": "VYSOKÉ TATRY",
-      "population": 4000,
+      "population": 3810,
       "lat": 49.139,
       "lng": 20.221,
       "radiusKm": 9,
@@ -189972,6 +189976,514 @@
           "Starý Smokovec",
           "Tatranská Lomnica",
           "Štrbské Pleso"
+        ]
+      }
+    },
+    {
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "surcharges": [],
+      "verified": "2026-12-22",
+      "effective": "2026",
+      "confidence": "medium",
+      "radiusKm": 9,
+      "id": "LT-KAUNAS",
+      "country": "LT",
+      "region": "카우나스",
+      "regionEn": "KAUNAS",
+      "population": 289380,
+      "lat": 54.90156,
+      "lng": 23.90909,
+      "baseFare": 0.72,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 13.89,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 2.5,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 10,
+      "baseDistanceM": 0,
+      "minFare": 3,
+      "note": "카우나스에서 영업하는 콜택시 회사 에트란스포르트(1424)가 공시한 요금입니다: 기본 0.72유로, km당 0.72유로, 서 있거나 시속 10km 아래로 갈 때 분당 0.24유로, 최저 3유로(미리 예약하면 8유로)부터. 리투아니아는 법으로 정한 택시 요금이 없어 회사와 수요에 따라 더 비쌀 수 있습니다.",
+      "source": "https://1424.lt/taksi-kaune/",
+      "match": {
+        "regions": [
+          "Kaunas County",
+          "Kauno apskritis",
+          "Kaunas"
+        ],
+        "cities": [
+          "Kaunas"
+        ]
+      }
+    },
+    {
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "surcharges": [],
+      "verified": "2026-12-22",
+      "effective": "2026",
+      "confidence": "medium",
+      "radiusKm": 9,
+      "id": "LT-KLAIPEDA",
+      "country": "LT",
+      "region": "클라이페다",
+      "regionEn": "KLAIPEDA",
+      "population": 172292,
+      "lat": 55.7068,
+      "lng": 21.13912,
+      "baseFare": 0.72,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 13.89,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 2.5,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 10,
+      "baseDistanceM": 0,
+      "minFare": 3,
+      "note": "클라이페다에서 영업하는 콜택시 회사 에트란스포르트(1424)가 공시한 요금입니다: 기본 0.72유로, km당 0.72유로, 서 있거나 시속 10km 아래로 갈 때 분당 0.24유로, 최저 3유로(미리 예약하면 8유로)부터. 리투아니아는 법으로 정한 택시 요금이 없어 회사와 수요에 따라 더 비쌀 수 있습니다.",
+      "source": "https://1424.lt/taksi-klaipedoje/",
+      "match": {
+        "regions": [
+          "Klaipėda County",
+          "Klaipėdos apskritis",
+          "Klaipeda"
+        ],
+        "cities": [
+          "Klaipėda",
+          "Klaipeda"
+        ]
+      }
+    },
+    {
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "surcharges": [],
+      "verified": "2026-12-22",
+      "effective": "2026",
+      "confidence": "medium",
+      "radiusKm": 9,
+      "id": "LT-SIAULIAI",
+      "country": "LT",
+      "region": "샤울랴이",
+      "regionEn": "SIAULIAI",
+      "population": 99462,
+      "lat": 55.93333,
+      "lng": 23.31667,
+      "baseFare": 0.72,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 13.89,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 2.5,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 10,
+      "baseDistanceM": 0,
+      "minFare": 3,
+      "note": "샤울랴이에서 영업하는 콜택시 회사 에트란스포르트(1424)가 공시한 요금입니다: 기본 0.72유로, km당 0.72유로, 서 있거나 시속 10km 아래로 갈 때 분당 0.24유로, 최저 3유로(미리 예약하면 8유로)부터. 리투아니아는 법으로 정한 택시 요금이 없어 회사와 수요에 따라 더 비쌀 수 있습니다.",
+      "source": "https://1424.lt/taksi-siauliuose/",
+      "match": {
+        "regions": [
+          "Šiauliai County",
+          "Šiaulių apskritis",
+          "Siauliai"
+        ],
+        "cities": [
+          "Šiauliai",
+          "Siauliai"
+        ]
+      }
+    },
+    {
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "surcharges": [],
+      "verified": "2026-12-22",
+      "effective": "2026",
+      "confidence": "medium",
+      "radiusKm": 9,
+      "id": "LT-PANEVEZYS",
+      "country": "LT",
+      "region": "파네베지스",
+      "regionEn": "PANEVEZYS",
+      "population": 85885,
+      "lat": 55.73186,
+      "lng": 24.35983,
+      "baseFare": 0.72,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 13.89,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 2.5,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 10,
+      "baseDistanceM": 0,
+      "minFare": 3,
+      "note": "파네베지스에서 영업하는 콜택시 회사 에트란스포르트(1424)가 공시한 요금입니다: 기본 0.72유로, km당 0.72유로, 서 있거나 시속 10km 아래로 갈 때 분당 0.24유로, 최저 3유로(미리 예약하면 8유로)부터. 리투아니아는 법으로 정한 택시 요금이 없어 회사와 수요에 따라 더 비쌀 수 있습니다.",
+      "source": "https://1424.lt/taksi-panevezyje/",
+      "match": {
+        "regions": [
+          "Panevėžys County",
+          "Panevėžio apskritis",
+          "Panevezys"
+        ],
+        "cities": [
+          "Panevėžys",
+          "Panevezys"
+        ]
+      }
+    },
+    {
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "surcharges": [],
+      "verified": "2026-12-22",
+      "effective": "2026",
+      "confidence": "medium",
+      "radiusKm": 9,
+      "id": "LT-ALYTUS",
+      "country": "LT",
+      "region": "알리투스",
+      "regionEn": "ALYTUS",
+      "population": 49195,
+      "lat": 54.39574,
+      "lng": 24.03885,
+      "baseFare": 0.72,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 13.89,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 2.5,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 10,
+      "baseDistanceM": 0,
+      "minFare": 3,
+      "note": "알리투스에서 영업하는 콜택시 회사 에트란스포르트(1424)가 공시한 요금입니다: 기본 0.72유로, km당 0.72유로, 서 있거나 시속 10km 아래로 갈 때 분당 0.24유로, 최저 3유로(미리 예약하면 8유로)부터. 리투아니아는 법으로 정한 택시 요금이 없어 회사와 수요에 따라 더 비쌀 수 있습니다.",
+      "source": "https://1424.lt/taksi-alytuje/",
+      "match": {
+        "regions": [
+          "Alytus County",
+          "Alytaus apskritis",
+          "Alytus"
+        ],
+        "cities": [
+          "Alytus"
+        ]
+      }
+    },
+    {
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "surcharges": [],
+      "verified": "2026-12-22",
+      "effective": "2026",
+      "confidence": "medium",
+      "radiusKm": 9,
+      "id": "LT-MARIJAMPOLE",
+      "country": "LT",
+      "region": "마리얌폴레",
+      "regionEn": "MARIJAMPOLE",
+      "population": 34975,
+      "lat": 54.55787,
+      "lng": 23.35004,
+      "baseFare": 0.72,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 13.89,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 2.5,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 10,
+      "baseDistanceM": 0,
+      "minFare": 3,
+      "note": "마리얌폴레에서 영업하는 콜택시 회사 에트란스포르트(1424)가 공시한 요금입니다: 기본 0.72유로, km당 0.72유로, 서 있거나 시속 10km 아래로 갈 때 분당 0.24유로, 최저 3유로(미리 예약하면 8유로)부터. 리투아니아는 법으로 정한 택시 요금이 없어 회사와 수요에 따라 더 비쌀 수 있습니다.",
+      "source": "https://1424.lt/taksi-marijampoleje/",
+      "match": {
+        "regions": [
+          "Marijampolė County",
+          "Marijampolės apskritis",
+          "Marijampole"
+        ],
+        "cities": [
+          "Marijampolė",
+          "Marijampole"
+        ]
+      }
+    },
+    {
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "surcharges": [],
+      "verified": "2026-12-22",
+      "effective": "2026",
+      "confidence": "medium",
+      "radiusKm": 9,
+      "id": "LT-PALANGA",
+      "country": "LT",
+      "region": "팔랑가",
+      "regionEn": "PALANGA",
+      "population": 18207,
+      "lat": 55.9175,
+      "lng": 21.06861,
+      "baseFare": 0.72,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 13.89,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 2.5,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 10,
+      "baseDistanceM": 0,
+      "minFare": 3,
+      "note": "팔랑가에서 영업하는 콜택시 회사 에트란스포르트(1424)가 공시한 요금입니다: 기본 0.72유로, km당 0.72유로, 서 있거나 시속 10km 아래로 갈 때 분당 0.24유로, 최저 3유로(미리 예약하면 8유로)부터. 리투아니아는 법으로 정한 택시 요금이 없어 회사와 수요에 따라 더 비쌀 수 있습니다.",
+      "source": "https://1424.lt/taksi-palangoje/",
+      "match": {
+        "regions": [
+          "Klaipėda County",
+          "Klaipėdos apskritis",
+          "Klaipeda"
+        ],
+        "cities": [
+          "Palanga"
+        ]
+      }
+    },
+    {
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "surcharges": [
+        {
+          "name": "Öö",
+          "startHour": 23,
+          "endHour": 6,
+          "percent": 17.3,
+          "baseFare": 3.3
+        }
+      ],
+      "verified": "2026-12-22",
+      "effective": "2026",
+      "confidence": "medium",
+      "radiusKm": 9,
+      "id": "EE-TARTU",
+      "country": "EE",
+      "region": "타르투",
+      "regionEn": "TARTU",
+      "population": 91407,
+      "lat": 58.38062,
+      "lng": 26.72509,
+      "baseFare": 3.1,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 7.52,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 2.14,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 12.63,
+      "baseDistanceM": 0,
+      "note": "타르투 택시 회사 Takso ÜKS 공시 요금입니다: 낮 기본 3.10유로, km당 0.77유로에 분당 0.28유로가 함께 올라가고, 밤 11시~아침 6시는 기본 3.30유로, km당 0.90유로에 분당 0.33유로입니다. 거리와 시간이 동시에 올라가서 시속 30km로 달린다고 보고 km당 1.33유로로 계산합니다. 에스토니아는 회사가 요금을 정하니 차창의 요금표를 확인하세요.",
+      "source": "https://www.taksod.ee/",
+      "match": {
+        "regions": [
+          "Tartu County",
+          "Tartumaa",
+          "Tartu maakond",
+          "Tartu"
+        ],
+        "cities": [
+          "Tartu"
+        ]
+      }
+    },
+    {
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "surcharges": [],
+      "verified": "2026-12-22",
+      "effective": "2026",
+      "confidence": "medium",
+      "radiusKm": 9,
+      "id": "EE-PARNU",
+      "country": "EE",
+      "region": "패르누",
+      "regionEn": "PÄRNU",
+      "population": 40228,
+      "lat": 58.38588,
+      "lng": 24.49711,
+      "baseFare": 3,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 9.09,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.8,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 18.18,
+      "baseDistanceM": 0,
+      "note": "패르누 택시(Pärnu Takso) 공시 요금입니다: 기본 3유로, km당 1.10유로(할인 카드 손님은 0.90유로), 대기 시간당 20유로. 5~9명이 타는 큰 차는 기본 3.50유로에 km당 1.60유로입니다. 에스토니아는 회사가 요금을 정하니 차창의 요금표를 확인하세요.",
+      "source": "https://parnutakso.ee/",
+      "source2": "https://parnuleht.ee/parnu-takso-kontaktid-hinnad-ja-tellimine/",
+      "match": {
+        "regions": [
+          "Pärnu County",
+          "Pärnumaa",
+          "Pärnu maakond",
+          "Parnu"
+        ],
+        "cities": [
+          "Pärnu",
+          "Parnu"
+        ],
+        "exclude": [
+          "Pärnu-Jaagupi"
+        ]
+      }
+    },
+    {
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "surcharges": [
+        {
+          "name": "Nakts tarifs",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 28.57,
+          "baseFare": 1.5
+        }
+      ],
+      "verified": "2026-12-22",
+      "effective": "2026",
+      "confidence": "medium",
+      "radiusKm": 9,
+      "id": "LV-VALMIERA",
+      "country": "LV",
+      "region": "발미에라",
+      "regionEn": "VALMIERA",
+      "population": 22812,
+      "lat": 57.54108,
+      "lng": 25.42751,
+      "baseFare": 1.5,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 7.14,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 8.57,
+      "baseDistanceM": 0,
+      "minFare": 5,
+      "note": "발미에라 택시(Valmieras Taxi) 공시 요금입니다: 기본 1.50유로, km당 1유로에 분당 0.20유로(밤 10시~아침 6시 0.40유로)가 함께 올라가고 최저 5유로입니다. 시속 30km로 달린다고 보고 km당 1.40유로로 계산합니다. 다른 회사는 기본 0.65유로, km당 0.80유로에 분당 0.12유로(최저 5유로)로 조금 쌉니다.",
+      "source": "https://www.valmierastaxi.lv/",
+      "source2": "https://www.taxi-valmiera.lv/",
+      "match": {
+        "regions": [
+          "Valmiera",
+          "Valmieras novads",
+          "Valmiera Municipality",
+          "Vidzeme"
+        ],
+        "cities": [
+          "Valmiera"
+        ]
+      }
+    },
+    {
+      "id": "MD-ORHEI",
+      "country": "MD",
+      "region": "오르헤이",
+      "regionEn": "ORHEI",
+      "population": 24918,
+      "lat": 47.383,
+      "lng": 28.823,
+      "radiusKm": 8,
+      "currency": "MDL",
+      "symbol": "lei",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 35,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 166.67,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 1,
+      "slowSpeedKmh": 20,
+      "surcharges": [
+        {
+          "name": "Tarif de noapte",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 16.67,
+          "baseFare": 40
+        }
+      ],
+      "note": "오르헤이 택시 회사 세 곳이 똑같이 공시하는 요금입니다: 낮 기본 35레이에 km당 6레이, 밤 10시~아침 6시 기본 40레이에 km당 7레이, 대기 분당 2레이. 시 밖은 km당 8~9레이, 키시너우까지 450레이부터, 키시너우 공항까지 500레이부터입니다. 부를 때 요금을 확인하세요.",
+      "source": "https://www.orheitaxi.md/",
+      "source2": "https://taxiorhei.md/pret-taxi-km-orhei/",
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Orhei",
+          "Raionul Orhei",
+          "Orhei District"
+        ],
+        "cities": [
+          "Orhei"
         ]
       }
     }
