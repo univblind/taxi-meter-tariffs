@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 417,
+  "version": 418,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -130582,7 +130582,7 @@
       "currency": "USD",
       "symbol": "$",
       "decimals": 2,
-      "baseFare": 2.75,
+      "baseFare": 2.25,
       "baseDistanceM": 160.9,
       "distanceTiers": [
         {
@@ -130595,9 +130595,9 @@
       "timeFare": 0.25,
       "slowSpeedKmh": 13.52,
       "surcharges": [],
-      "note": "밀워키 택시 요금(참고용)입니다. 기본 2.75달러(160.9m 포함), km당 1.55달러, 대기 시간당 21달러입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 시 공식 요금표를 읽지 못해, 민간 요금 안내 사이트 두 곳에서 일치하는 값을 넣었습니다(기본 2.75달러, 1/10마일마다 0.25달러, 대기 분당 0.35달러). 회사마다 다를 수 있습니다. 공항에서 타면 1달러가 붙고 최소 10달러이며, 승객이 한 명 늘 때마다 1달러가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.taxifarefinder.com/info.php?city=Milwaukee",
-      "confidence": "low",
+      "note": "밀워키시 조례 100-52조의 택시 최고 요금입니다(시 누리집에 실린 2018년 2월 판): 첫 1/10마일까지 2.25달러, 그 뒤 1/10마일마다 0.25달러(마일당 2.50달러), 승객이 부탁해 기다리는 시간은 1분에 0.35달러. 공항에서 타면 최저 15달러이고 공항 이용료가 붙습니다. 13세 이상 승객이 한 명 늘 때마다 1달러, 큰 가방이 세 개 이상이면 1달러를 더 냅니다. 이런 추가금은 반영하지 않았습니다. 기본 2.75달러로 적은 안내 사이트도 있으니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/Ordinances/Volume-1/CH100.pdf",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Wisconsin"
@@ -130618,7 +130618,9 @@
           "Dale",
           "Shorewood Hills"
         ]
-      }
+      },
+      "effective": "2018-02-06",
+      "verified": "2026-12-22"
     },
     {
       "id": "US-DETROIT",
@@ -130799,7 +130801,8 @@
           "Corona de Tucson",
           "East Sahuarita"
         ]
-      }
+      },
+      "verified": "2026-12-22"
     },
     {
       "id": "US-OKLAHOMACITY",
