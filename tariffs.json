@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 391,
+  "version": 392,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -39735,24 +39735,25 @@
         {
           "uptoM": null,
           "unitM": 100,
-          "fare": 3.5
+          "fare": 4.5
         }
       ],
       "timeUnitSec": 60,
       "timeFare": 3.5,
       "slowSpeedKmh": 6,
-      "minFare": 140,
+      "minFare": 180,
       "surcharges": [],
-      "note": "악사라이 전체 택시 요금(참고용)입니다(2024-05-08 기준). 기본 30리라, km당 35리라, 대기 시간당 210리라, 최저 140리라입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.hemenhesap.com/hesap/taksi/aksaray",
-      "effective": "2024-05-08",
+      "note": "악사라이 택시의 참고 요금입니다. 2025년 5월 지역 신문이 전한 인상 값으로 km당 45리라, 최저 180리라입니다. 기본요금 30리라와 대기 시간당 210리라는 그 기사에 없어 2024년 5월 값을 그대로 썼습니다. 그 뒤 더 올랐을 수 있으니 타기 전에 요금표를 확인하세요.",
+      "source": "https://www.ilkhavadisgazetesi.com.tr/aksarayda-taksi-tasima-ucretleri-zamlandi-2/",
+      "effective": "2025-05-10",
       "confidence": "low",
       "match": {
         "regions": [
           "Aksaray"
         ],
         "wholeRegion": true
-      }
+      },
+      "verified": "2026-12-21"
     },
     {
       "id": "TR-BATMAN",
@@ -183057,6 +183058,52 @@
         "exclude": [
           "Chester"
         ]
+      }
+    },
+    {
+      "id": "US-JACKSON-WY",
+      "country": "US",
+      "region": "잭슨홀(와이오밍)",
+      "regionEn": "JACKSON HOLE WY",
+      "population": 15000,
+      "lat": 43.48,
+      "lng": -110.762,
+      "radiusKm": 25,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 15,
+      "baseDistanceM": 5000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 350,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "와이오밍주 잭슨은 미터기가 아니라 시가 정한 구역별 최고 요금을 받습니다(시청 안내: 평균 마일당 3.15달러). 앱은 현지 회사가 공시한 값으로 어림한 참고 요금을 씁니다: 잭슨 시내 안 최고 15달러(1~4명), 시내↔티턴빌리지 최고 55달러, 공항→시내 45달러, 공항→티턴빌리지 75달러(1명). 사람이 늘면 1명에 4~5달러가 더 붙습니다. 타기 전에 값을 확인하세요.",
+      "source": "https://www.jacksonwy.gov/575/Taxi-Fee-Information",
+      "source2": "https://www.jacksonholecab.com/ct-menu-item-8",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Wyoming",
+          "WY"
+        ],
+        "cities": [
+          "Jackson",
+          "Teton Village",
+          "Wilson",
+          "Moose Wilson Road",
+          "Rafter J Ranch",
+          "Jackson Hole"
+        ],
+        "exclude": []
       }
     }
   ]
