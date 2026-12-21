@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 432,
+  "version": 433,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -37171,29 +37171,22 @@
       "symbol": "₹",
       "decimals": 0,
       "baseFare": 26,
-      "baseDistanceM": 1500,
+      "baseDistanceM": 1000,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 58.34,
+          "unitM": 38.46,
           "fare": 1
         }
       ],
-      "timeUnitSec": 35.09,
-      "timeFare": 1,
-      "slowSpeedKmh": 5.99,
-      "surcharges": [
-        {
-          "name": "Night 00:00-05:00 +25%",
-          "startHour": 0,
-          "endHour": 5,
-          "percent": 25
-        }
-      ],
-      "note": "나그푸르 택시 요금(참고용)입니다(2025-02-01 기준). 기본 26루피(1500m 포함), km당 17.14루피, 대기 시간당 102.6루피입니다. 0~5시 25% 추가. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 오토릭샤 요금 참고 값입니다(2025년 2월). 이 도시의 2026년 새 요금은 찾지 못했습니다. 실제로는 미터 없이 흥정하는 일이 많습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://metersahi.in/nagpur/",
-      "effective": "2025-02-01",
-      "confidence": "low",
+      "timeUnitSec": 0,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "나그푸르 지역교통청(RTA)이 2025년 5월 결의로 정한 택시(카브) 요금 km당 26루피를 씁니다(지역 신문 두 곳 보도: 2026년 2월 Nagpur Today, 2025년 8월 Hitavada — 에어컨 택시는 km당 28.80루피로 보도). 합승(풀) 택시는 20%까지 더 받을 수 있습니다. 기본 요금·대기 요금·밤 할증은 결의 내용을 확인하지 못해 넣지 않았습니다. 앱 호출 택시는 이보다 싸게 받는 일이 많습니다.",
+      "source": "https://www.nagpurtoday.in/cab-auto-drivers-to-go-on-strike-in-nagpur-on-feb-7-over-fare-violations/",
+      "effective": "2025-05",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Maharashtra",
@@ -37203,7 +37196,9 @@
           "Nagpur",
           "नागपूर"
         ]
-      }
+      },
+      "source2": "https://www.thehitavada.com/Encyc/2025/8/12/app-based-taxi-drivers-to-follow-rto-approved-rates.html",
+      "verified": "2026-12-22"
     },
     {
       "id": "IN-NASHIK",
