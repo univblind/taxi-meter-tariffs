@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 343,
+  "version": 344,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -32609,7 +32609,7 @@
       "surcharges": [],
       "note": "호찌민 최대 전통 택시 회사 Vinasun의 4인승(Toyota Vios) 요금: 기본 16,000동/500m, 25km까지 km당 16,400동, 26km부터 km당 13,500동(부가세 포함). 2026년 3월 약 11~12% 인상이 보도되었으며 통행료·공항 진입료·대기 요금은 반영하지 못했습니다.",
       "source": "https://vinasun.vn/dich-vu-taxi",
-      "verified": "2026-11-21",
+      "verified": "2026-12-21",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -32628,7 +32628,8 @@
           "My Tho"
         ]
       },
-      "population": 9500000
+      "population": 9500000,
+      "effective": "2026-07-14"
     },
     {
       "id": "VN-HANOI",
@@ -32642,7 +32643,7 @@
       "symbol": "₫",
       "symbolAfter": true,
       "decimals": 0,
-      "baseFare": 20000,
+      "baseFare": 30000,
       "baseDistanceM": 1290,
       "distanceTiers": [
         {
@@ -32660,11 +32661,11 @@
       "timeFare": 100,
       "slowSpeedKmh": 2.58,
       "surcharges": [],
-      "note": "하노이 G7 Taxi의 세단(Vios·Accent 등 승객 4인) 시내 요금: 기본 20,000동/1,290m, 20km까지 km당 15,500동, 21km부터 km당 12,500동, 대기 시간당 40,000동(부가세 포함, 2024년 8월 27일 시행). 소형차(i10·Morning)는 km당 14,000동으로 더 싸며, 통행료·주차비·공항 요금제는 반영하지 못했습니다.",
+      "note": "하노이 G7 Taxi의 세단(Vios·Accent 등) 시내 요금입니다(2026년 12월 1일부터): 기본 30,000동/1,290m, 20km까지 km당 15,500동, 21km부터 km당 12,500동, 대기 시간당 40,000동. 소형차(i10·Morning)는 km당 14,000동으로 더 쌉니다. 시내와 노이바이 공항 사이는 5인승 220,000동 정액이 따로 있습니다. 통행료·주차비는 반영하지 못했습니다.",
       "source": "https://g7taxi.vn/bang-gia-cuoc-taxi-g7/",
-      "effective": "2024-08-27",
-      "verified": "2026-11-21",
-      "confidence": "medium",
+      "effective": "2026-12-01",
+      "verified": "2026-12-21",
+      "confidence": "high",
       "match": {
         "regions": [
           "Hanoi",
@@ -145632,21 +145633,21 @@
       "symbol": "FC",
       "symbolAfter": true,
       "decimals": 0,
-      "baseFare": 3200,
+      "baseFare": 3300,
       "baseDistanceM": 1000,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 46.17,
+          "unitM": 42.59,
           "fare": 50
         }
       ],
-      "timeUnitSec": 54.15,
+      "timeUnitSec": 52.58,
       "timeFare": 50,
-      "slowSpeedKmh": 3.07,
-      "minFare": 3200,
+      "slowSpeedKmh": 2.92,
+      "minFare": 3300,
       "surcharges": [],
-      "note": "킨샤사에서 택시 한 대를 빌리는 요금은 정해진 표가 없어 흥정하므로 Yango 공시 요금을 참고값으로 씁니다: Economy 최소 3,200프랑(1km·5분 포함) + km당 최대 950프랑 + 분당 최대 55.4프랑. 공식 요금은 킨샤사 주정부가 정한 합승 택시·버스 노선별 1인 요금입니다(2025-01-07 주지사 고시, 노선에 따라 500~2,500프랑).",
+      "note": "킨샤사에서 택시 한 대를 빌리는 요금은 정해진 표가 없어 흥정하므로 Yango 공시 요금을 참고값으로 씁니다: Economy 최소 3,300프랑(1km·5분 포함) + km당 최대 1,037프랑 + 분당 최대 57프랑. 공식 요금은 킨샤사 주정부가 정한 합승 택시·버스 노선별 1인 요금입니다(2025-01-07 주지사 고시, 노선에 따라 500~2,500프랑).",
       "source": "https://yango.com/kinshasa/tariff",
       "effective": "2025-01-07",
       "confidence": "low",
@@ -145657,7 +145658,8 @@
       },
       "lat": -4.32,
       "lng": 15.31,
-      "radiusKm": 30
+      "radiusKm": 30,
+      "verified": "2026-12-21"
     },
     {
       "id": "CG-BRAZZAVILLE",
@@ -145727,7 +145729,8 @@
       },
       "lat": -8.84,
       "lng": 13.23,
-      "radiusKm": 40
+      "radiusKm": 40,
+      "verified": "2026-12-21"
     },
     {
       "id": "MZ-MAPUTO",
@@ -145782,21 +145785,22 @@
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 111.86,
+          "unitM": 100.6,
           "fare": 100
         }
       ],
       "timeUnitSec": 32.43,
       "timeFare": 100,
-      "slowSpeedKmh": 12.42,
+      "slowSpeedKmh": 11.17,
       "minFare": 7000,
       "surcharges": [],
-      "note": "안타나나리보 택시(택시빌) 요금은 시청이나 정부가 정하지 않고, 미터가 없어 타기 전에 값을 정합니다 (시내 짧은 거리 약 5,000아리아리, 긴 거리 약 20,000아리아리, 공항 편도 40,000~60,000아리아리). Yango 공시 요금을 참고값으로 씁니다: Economy 최소 7,000아리아리(2.6km·5분 포함) + 시내 km당 최대 450아리아리 + 분당 최대 185아리아리.",
+      "note": "안타나나리보 택시(택시빌) 요금은 시청이나 정부가 정하지 않고, 미터가 없어 타기 전에 값을 정합니다 (시내 짧은 거리 약 5,000아리아리, 긴 거리 약 20,000아리아리, 공항 편도 40,000~60,000아리아리). Yango 공시 요금을 참고값으로 씁니다: Economy 최소 7,000아리아리(2.6km·5분 포함) + 시내 km당 최대 550아리아리 + 분당 최대 185아리아리.",
       "source": "https://yango.com/antananarivo/tariff",
       "confidence": "low",
       "match": {
         "country": true
-      }
+      },
+      "verified": "2026-12-21"
     },
     {
       "id": "GA-LIBREVILLE",
@@ -145811,27 +145815,28 @@
       "symbol": "FCFA",
       "symbolAfter": true,
       "decimals": 0,
-      "baseFare": 600,
+      "baseFare": 630,
       "baseDistanceM": 1000,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 117.48,
+          "unitM": 111.51,
           "fare": 25
         }
       ],
-      "timeUnitSec": 88.24,
+      "timeUnitSec": 83.33,
       "timeFare": 25,
-      "slowSpeedKmh": 4.79,
-      "minFare": 600,
+      "slowSpeedKmh": 4.82,
+      "minFare": 630,
       "surcharges": [],
-      "note": "택시를 혼자 빌리는 요금은 법으로 정해지지 않아 흥정하므로, 앱 요금은 참고값입니다. 공식 요금은 시내 합승 1인 100세파프랑입니다(시의회 의결 1999년, 실제로는 400~500프랑).",
+      "note": "택시를 혼자 빌리는 요금은 법으로 정해지지 않아 흥정하므로, Yango 공시 요금을 참고값으로 씁니다: 최소 630프랑(1km·2분 포함) + km당 최대 181프랑 + 분당 최대 18프랑. 공식 요금은 시내 합승 1인 100세파프랑입니다(시의회 의결 1999년, 실제로는 400~500프랑).",
       "source": "https://yango.com/libreville/tariff",
       "effective": "1999",
       "confidence": "low",
       "match": {
         "country": true
-      }
+      },
+      "verified": "2026-12-21"
     },
     {
       "id": "NA-WINDHOEK",
@@ -146306,7 +146311,8 @@
       },
       "lat": 14.7167,
       "lng": -17.4677,
-      "radiusKm": 30
+      "radiusKm": 30,
+      "verified": "2026-12-21"
     },
     {
       "id": "CM-DOUALA",
@@ -146340,7 +146346,8 @@
       },
       "lat": 4.0511,
       "lng": 9.7679,
-      "radiusKm": 30
+      "radiusKm": 30,
+      "verified": "2026-12-21"
     },
     {
       "id": "BJ-COTONOU",
@@ -146349,21 +146356,21 @@
       "symbol": "FCFA",
       "symbolAfter": true,
       "decimals": 0,
-      "baseFare": 337,
-      "baseDistanceM": 1900,
+      "baseFare": 365,
+      "baseDistanceM": 1800,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 50.4,
+          "unitM": 46.82,
           "fare": 5
         }
       ],
-      "timeUnitSec": 23.08,
+      "timeUnitSec": 25,
       "timeFare": 5,
-      "slowSpeedKmh": 7.86,
-      "minFare": 337,
+      "slowSpeedKmh": 6.74,
+      "minFare": 365,
       "surcharges": [],
-      "note": "베냉은 교통부가 도로 운송 요금을 정할 수 있게 돼 있지만(2016-205 시행령), 코토누 택시 요금표는 공표된 것이 없고 미터 없이 타기 전에 값을 정합니다. 정부 출자 노란 택시(Bénin Taxi)는 같은 구역 안 한 번 약 2,500세파프랑, 구역을 넘으면 1,000프랑을 더 받습니다. Yango 공시 요금을 참고값으로 씁니다: Economy 최소 337프랑(1.9km·4분 포함) + km당 최대 68프랑 + 분당 최대 13프랑. 러시아워 배율과 대기 요금은 반영하지 않았습니다.",
+      "note": "베냉은 교통부가 도로 운송 요금을 정할 수 있게 돼 있지만(2016-205 시행령), 코토누 택시 요금표는 공표된 것이 없고 미터 없이 타기 전에 값을 정합니다. 정부 출자 노란 택시(Bénin Taxi)는 같은 구역 안 한 번 약 2,500세파프랑, 구역을 넘으면 1,000프랑을 더 받습니다. Yango 공시 요금을 참고값으로 씁니다: Economy 최소 365프랑(1.8km·4분 포함) + km당 최대 78프랑 + 분당 최대 12프랑. 러시아워 배율과 대기 요금은 반영하지 않았습니다.",
       "source": "https://yango.com/cotonou/tariff/",
       "confidence": "low",
       "region": "코토누",
@@ -146373,7 +146380,8 @@
       },
       "lat": 6.3703,
       "lng": 2.3912,
-      "radiusKm": 25
+      "radiusKm": 25,
+      "verified": "2026-12-21"
     },
     {
       "id": "MR-NOUAKCHOTT",
@@ -146382,21 +146390,21 @@
       "symbol": "UM",
       "symbolAfter": true,
       "decimals": 0,
-      "baseFare": 45,
+      "baseFare": 47,
       "baseDistanceM": 1000,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 84.75,
+          "unitM": 65.79,
           "fare": 1
         }
       ],
-      "timeUnitSec": 30,
+      "timeUnitSec": 20,
       "timeFare": 1,
-      "slowSpeedKmh": 10.17,
-      "minFare": 45,
+      "slowSpeedKmh": 11.84,
+      "minFare": 47,
       "surcharges": [],
-      "note": "모리타니는 누악쇼트 택시 요금을 정부가 정하지 않습니다. 합승 택시('투드루아')는 기사들이 연료값에 맞춰 스스로 올리고(2026년 4월 한 번 10→20우기야), 한 대를 빌릴 때는 타기 전에 값을 정합니다. 정부가 정하는 것은 공영 버스 요금뿐입니다. Yango 공시 요금을 참고값으로 씁니다: Economy 최소 45우기야(1km·3분 포함) + km당 최대 7우기야 + 분당 최대 2우기야. 교외 요율(km당 22우기야)과 러시아워 배율은 반영하지 않았습니다.",
+      "note": "모리타니는 누악쇼트 택시 요금을 정부가 정하지 않습니다. 합승 택시('투드루아')는 기사들이 연료값에 맞춰 스스로 올리고(2026년 4월 한 번 10→20우기야), 한 대를 빌릴 때는 타기 전에 값을 정합니다. 정부가 정하는 것은 공영 버스 요금뿐입니다. Yango 공시 요금을 참고값으로 씁니다: Economy 최소 47우기야(1km·3분 포함) + km당 최대 8우기야 + 분당 최대 3우기야. 교외 요율(km당 22우기야)과 러시아워 배율은 반영하지 않았습니다.",
       "source": "https://yango.com/nouakchott/tariff/",
       "confidence": "low",
       "region": "누악쇼트",
@@ -146406,7 +146414,8 @@
       },
       "lat": 18.0735,
       "lng": -15.9582,
-      "radiusKm": 25
+      "radiusKm": 25,
+      "verified": "2026-12-21"
     },
     {
       "id": "SL-FREETOWN",
@@ -154706,22 +154715,46 @@
       "symbol": "kr",
       "symbolAfter": true,
       "decimals": 0,
-      "baseFare": 730,
+      "baseFare": 880,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
+          "uptoM": 4000,
+          "unitM": 20.96,
+          "fare": 10
+        },
+        {
           "uptoM": null,
-          "unitM": 28.49,
+          "unitM": 27.47,
           "fare": 10
         }
       ],
-      "timeUnitSec": 4.62,
+      "timeUnitSec": 3.03,
       "timeFare": 10,
-      "slowSpeedKmh": 22.2,
-      "surcharges": [],
-      "note": "아이슬란드는 법으로 정한 택시 요금이 없습니다. 택시법(2022년 120호, 2023-04-01 시행)과 규정 324/2023은 회사가 정한 요금표(기본요금·km당·분당)를 타기 전에 보이게 붙이도록만 하고, 소비자청이 표시를 감독합니다. 그래서 여행 안내 사이트들이 레이캬비크 일반 택시 요금으로 드는 값(기본 730크로나, km당 351크로나, 대기 시간당 약 7,800크로나)을 참고값으로 씁니다. 저녁·밤·주말 할증(약 15~25%), 공항 픽업비, 5인승 이상 추가 요금은 반영하지 않았습니다.",
-      "source": "https://www.iceland-highlights.com/guide-to-taxis-in-iceland/",
-      "confidence": "low",
+      "slowSpeedKmh": 24.91,
+      "surcharges": [
+        {
+          "name": "Næturtaxti",
+          "startHour": 16,
+          "endHour": 8,
+          "percent": 21.4,
+          "baseFare": 880
+        },
+        {
+          "name": "Helgidagataxti",
+          "startHour": 8,
+          "endHour": 16,
+          "percent": 21.4,
+          "baseFare": 880,
+          "days": [
+            0,
+            6
+          ]
+        }
+      ],
+      "note": "아이슬란드는 법으로 정한 택시 요금이 없어, 가장 큰 회사 흐레이필(Hreyfill)의 공식 요금표를 씁니다(2026-03-18부터, 4인승): 평일 8~16시는 기본 880크로나, 4km까지 km당 477크로나, 그 뒤 364크로나, 대기 분당 198크로나. 저녁·밤·주말은 km당 564크로나(4km까지)·452크로나, 대기 분당 247크로나라서 앱은 거리 요금을 약 21% 올려 계산합니다. 성금요일·부활절·6월 17일과 성탄·연말연시에는 이보다 더 비쌉니다. 5~8인승은 약 30% 더 받고, 케플라비크 공항에서 타면 490크로나가 붙습니다. 다른 회사 요금은 다를 수 있습니다.",
+      "source": "https://www.hreyfill.is/verdskra/",
+      "confidence": "medium",
       "region": "레이캬비크",
       "regionEn": "REYKJAVIK",
       "match": {
@@ -154729,7 +154762,9 @@
       },
       "lat": 64.1466,
       "lng": -21.9426,
-      "radiusKm": 30
+      "radiusKm": 30,
+      "effective": "2026-03-18",
+      "verified": "2026-12-21"
     },
     {
       "id": "PE-LIMA",
@@ -154738,21 +154773,21 @@
       "symbol": "S/",
       "symbolAfter": false,
       "decimals": 2,
-      "baseFare": 4.4,
-      "baseDistanceM": 1200,
+      "baseFare": 4.5,
+      "baseDistanceM": 1100,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 90.91,
+          "unitM": 81.97,
           "fare": 0.1
         }
       ],
       "timeUnitSec": 20,
       "timeFare": 0.1,
-      "slowSpeedKmh": 16.36,
-      "minFare": 4.4,
+      "slowSpeedKmh": 14.75,
+      "minFare": 4.5,
       "surcharges": [],
-      "note": "페루(리마·카야오)는 법으로 정한 택시 요금이 없고 타기 전에 기사와 값을 정합니다(교통청 ATU 택시 규정 162-2023: 요금은 운전자와 승객이 합의해 정함). 그래서 Yango '이코노미' 공시 요금을 참고값으로 씁니다: 최소 4.4솔(1.2km·3.6분 포함), 이후 1km당 최대 0.5솔 + 1분당 최대 0.3솔. 수요 할증·공항 요금은 반영하지 않았습니다.",
+      "note": "페루(리마·카야오)는 법으로 정한 택시 요금이 없고 타기 전에 기사와 값을 정합니다(교통청 ATU 택시 규정 162-2023: 요금은 운전자와 승객이 합의해 정함). 그래서 Yango '이코노미' 공시 요금을 참고값으로 씁니다: 최소 4.5솔(1.1km·3.5분 포함), 이후 1km당 최대 0.5솔 + 1분당 최대 0.3솔. 수요 할증·공항 요금은 반영하지 않았습니다.",
       "source": "https://yango.com/en_int/lima/tariff/",
       "confidence": "low",
       "region": "리마",
@@ -154762,7 +154797,8 @@
       },
       "lat": -12.0464,
       "lng": -77.0428,
-      "radiusKm": 40
+      "radiusKm": 40,
+      "verified": "2026-12-21"
     },
     {
       "id": "VE-CARACAS",
@@ -154772,20 +154808,20 @@
       "symbolAfter": false,
       "decimals": 2,
       "baseFare": 1.3,
-      "baseDistanceM": 1600,
+      "baseDistanceM": 1200,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 22.73,
+          "unitM": 18.94,
           "fare": 0.01
         }
       ],
-      "timeUnitSec": 6.67,
+      "timeUnitSec": 5,
       "timeFare": 0.01,
-      "slowSpeedKmh": 12.27,
+      "slowSpeedKmh": 13.64,
       "minFare": 1.3,
       "surcharges": [],
-      "note": "카라카스 택시는 정부가 정해 공시한 요금이 없고 보통 미국 달러로 타기 전에 값을 정합니다(현지 언론 2026-02: 거리에 따라 3~4달러부터). 요금을 정할 권한은 시(市)에 있지만 공시된 택시 요금표는 없어, Yango '이코노미' 공시 요금을 참고값으로 씁니다: 최소 1.3달러(1.6km·4.8분 포함), 이후 1km당 최대 0.26달러 + 1분당 최대 0.09달러. 볼리바르로 내면 그날 환율로 바뀝니다.",
+      "note": "카라카스 택시는 정부가 정해 공시한 요금이 없고 보통 미국 달러로 타기 전에 값을 정합니다(현지 언론 2026-02: 거리에 따라 3~4달러부터). 요금을 정할 권한은 시(市)에 있지만 공시된 택시 요금표는 없어, Yango '이코노미' 공시 요금을 참고값으로 씁니다: 최소 1.3달러(1.2km·4.5분 포함), 이후 1km당 최대 0.24달러 + 1분당 최대 0.12달러. 볼리바르로 내면 그날 환율로 바뀝니다.",
       "source": "https://yango.com/en_int/caracas/tariff/",
       "confidence": "low",
       "region": "카라카스",
@@ -154795,7 +154831,8 @@
       },
       "lat": 10.4806,
       "lng": -66.9036,
-      "radiusKm": 30
+      "radiusKm": 30,
+      "verified": "2026-12-21"
     },
     {
       "id": "BO-LAPAZ",
