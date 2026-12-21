@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 403,
+  "version": 404,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -190845,6 +190845,307 @@
         ],
         "cities": [
           "Zenica"
+        ]
+      }
+    },
+    {
+      "id": "RS-POZAREVAC",
+      "country": "RS",
+      "region": "포자레바츠",
+      "regionEn": "POŽAREVAC",
+      "population": 41736,
+      "lat": 44.62133,
+      "lng": 21.18782,
+      "radiusKm": 9,
+      "currency": "RSD",
+      "symbol": "din",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseDistanceM": 0,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 22-06",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 18.18,
+          "baseFare": 219
+        },
+        {
+          "name": "Tarifa 2 nedelja i praznici",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 18.18,
+          "baseFare": 219
+        }
+      ],
+      "verified": "2026-12-22",
+      "baseFare": 219,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 12.99,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3.6,
+      "timeFare": 1,
+      "slowSpeedKmh": 12.99,
+      "effective": "2024-12-11",
+      "confidence": "medium",
+      "source": "https://www.halotaxi.rs/",
+      "source2": "https://taxipozarevac.rs/",
+      "note": "포자레바츠의 할로 택시(Halo Taxi) 공시 요금입니다: 기본 219디나르, km당 77디나르, 두 번째 요금(밤 22~06시·일요일·공휴일로 봄) km당 91디나르, 세 번째 요금(시 밖으로 봄) km당 154디나르, 대기 시간당 1,000디나르.",
+      "match": {
+        "regions": [
+          "Braničevo",
+          "Braničevski okrug",
+          "Central Serbia",
+          "Serbia"
+        ],
+        "cities": [
+          "Požarevac",
+          "Pozarevac",
+          "Пожаревац"
+        ],
+        "exclude": [
+          "Mali Požarevac"
+        ]
+      }
+    },
+    {
+      "id": "RS-PIROT",
+      "country": "RS",
+      "region": "피로트",
+      "regionEn": "PIROT",
+      "population": 40678,
+      "lat": 43.15306,
+      "lng": 22.58611,
+      "radiusKm": 8,
+      "currency": "RSD",
+      "symbol": "din",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseDistanceM": 0,
+      "surcharges": [],
+      "verified": "2026-12-22",
+      "baseFare": 110,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 16.67,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "effective": "2026",
+      "confidence": "low",
+      "source": "https://www.kamatica.com/analiza/koliko-kosta-taksi-u-srbiji-pet-kilometara-negde-410-a-negde-cak-1200-dinara/80919",
+      "note": "피로트 택시 요금(참고용)입니다(세르비아 금융 매체가 2026년에 비교한 값): 기본 110디나르, km당 60디나르. 밤과 일요일은 더 비싸고, 대기 요금은 확인하지 못해 넣지 않았습니다.",
+      "match": {
+        "regions": [
+          "Pirot",
+          "Pirotski okrug",
+          "Central Serbia",
+          "Serbia"
+        ],
+        "cities": [
+          "Pirot",
+          "Пирот"
+        ]
+      }
+    },
+    {
+      "id": "RS-VRANJE",
+      "country": "RS",
+      "region": "브라녜",
+      "regionEn": "VRANJE",
+      "population": 56199,
+      "lat": 42.55139,
+      "lng": 21.90028,
+      "radiusKm": 9,
+      "currency": "RSD",
+      "symbol": "din",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseDistanceM": 0,
+      "surcharges": [],
+      "verified": "2026-12-22",
+      "baseFare": 170,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 12.5,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "effective": "2024-12-24",
+      "confidence": "low",
+      "source": "https://biznis.kurir.rs/moj-biznis/9535945/koliko-kosta-taksi-prevoz-u-vranju",
+      "note": "브라녜 택시 요금(참고용)입니다(2024년 12월 현지 보도): 기본 170디나르, km당 80디나르. 그 뒤 올랐을 수 있으니 미터를 확인하세요. 대기 요금은 확인하지 못해 넣지 않았습니다.",
+      "match": {
+        "regions": [
+          "Pčinja",
+          "Pčinjski okrug",
+          "Central Serbia",
+          "Serbia"
+        ],
+        "cities": [
+          "Vranje",
+          "Врање"
+        ]
+      }
+    },
+    {
+      "id": "PL-OSTROLEKA",
+      "country": "PL",
+      "region": "오스트로웽카",
+      "regionEn": "OSTROŁĘKA",
+      "population": 53740,
+      "lat": 53.08621,
+      "lng": 21.57566,
+      "radiusKm": 7,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseDistanceM": 0,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 8
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 8
+        }
+      ],
+      "verified": "2026-12-22",
+      "baseFare": 8,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 50,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 20,
+      "confidence": "medium",
+      "source": "http://tanietaxiostroleka.pl/",
+      "source2": "http://taxiostroleka.pl/index.php/cennik-1",
+      "note": "오스트로웽카의 타니에 택시(Tanie Taxi) 공시 요금입니다: 기본 8즈워티, km당 2즈워티, 밤 22~6시와 일요일·공휴일 km당 3즈워티, 대기 시간당 40즈워티. 시 밖은 km당 4즈워티(밤 6즈워티)입니다. 언제부터인지 적혀 있지 않으니 차에 붙은 요금표를 확인하세요. 다른 회사 택시 비스(Taxi Bis)도 기본 6즈워티, km당 2즈워티로 비슷합니다.",
+      "match": {
+        "regions": [
+          "Masovian Voivodeship",
+          "Mazowieckie",
+          "Województwo mazowieckie",
+          "Mazovia",
+          "Masovia",
+          "Mazowsze"
+        ],
+        "cities": [
+          "Ostrołęka",
+          "Ostroleka"
+        ]
+      }
+    },
+    {
+      "id": "CA-GRANDEPRAIRIE",
+      "country": "CA",
+      "region": "그랜드프레리",
+      "regionEn": "GRANDE PRAIRIE",
+      "population": 70385,
+      "lat": 55.16667,
+      "lng": -118.80271,
+      "radiusKm": 12,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseDistanceM": 0,
+      "surcharges": [],
+      "verified": "2026-12-22",
+      "baseFare": 3.7,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.28
+        }
+      ],
+      "timeUnitSec": 7.2,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 17.86,
+      "confidence": "medium",
+      "source": "https://dialacab.ca/rates-and-offers/",
+      "note": "그랜드프레리의 다이얼어캡(Dial A Cab) 공시 요금입니다: 기본 3.70달러, 100m마다 0.28달러(km당 2.80달러), 대기 시간당 50달러. 다른 회사 요금은 다를 수 있습니다.",
+      "match": {
+        "regions": [
+          "Alberta"
+        ],
+        "cities": [
+          "Grande Prairie"
+        ]
+      }
+    },
+    {
+      "id": "US-TRICITIES-WA",
+      "country": "US",
+      "region": "트라이시티스(케너윅·패스코·리치랜드)",
+      "regionEn": "TRI-CITIES",
+      "population": 216341,
+      "lat": 46.21125,
+      "lng": -119.13723,
+      "radiusKm": 20,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseDistanceM": 0,
+      "surcharges": [],
+      "verified": "2026-12-22",
+      "baseFare": 4.95,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "effective": "2023",
+      "confidence": "low",
+      "source": "https://www.tricitiesbusinessnews.com/articles/766",
+      "note": "케너윅·패스코·리치랜드에서 영업하는 트라이시티 택시(Tri-City Taxi) 요금(참고용)입니다: 기본 4.95달러, 마일당 2.50달러. 몇 해 전 지역 신문에 나온 값이라 지금은 더 비쌀 수 있습니다. 대기 요금은 확인하지 못해 넣지 않았습니다.",
+      "match": {
+        "regions": [
+          "Washington",
+          "WA"
+        ],
+        "cities": [
+          "Kennewick",
+          "Pasco",
+          "Richland",
+          "West Richland",
+          "Tri-Cities"
         ]
       }
     }
