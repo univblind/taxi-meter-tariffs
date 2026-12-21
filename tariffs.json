@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 377,
+  "version": 378,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -175794,6 +175794,431 @@
           "Easter Island",
           "Hanga Roa",
           "Rapa Nui"
+        ]
+      }
+    },
+    {
+      "id": "US-ORANGECOUNTY-CA",
+      "country": "US",
+      "region": "오렌지카운티(캘리포니아)",
+      "regionEn": "ORANGE COUNTY  CALIFORNIA",
+      "population": 3170000,
+      "lat": 33.7879,
+      "lng": -117.8531,
+      "radiusKm": 32,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 48.77,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12.86,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 13.66,
+      "surcharges": [],
+      "note": "오렌지카운티(디즈니랜드·존웨인 공항) 택시 요금입니다. 회사가 요금을 정하며, 존웨인 공항에서 영업하는 라이드옐로(RideYellow)의 공시 요금을 씁니다: 기본 3달러, 마일당 3.30달러, 대기·정체 시간당 28달러. 다른 회사는 처음 5분의 1마일 3.50달러, 그 뒤 마일당 2.75달러, 대기 시간당 32달러입니다. 공항·통행료 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://rideyellow.com/airports/sna/",
+      "source2": "https://orangecountytaxis.com/meter-quotes/",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "California",
+          "CA"
+        ],
+        "cities": [
+          "Anaheim",
+          "Santa Ana",
+          "Irvine",
+          "Huntington Beach",
+          "Garden Grove",
+          "Fullerton",
+          "Orange",
+          "Costa Mesa",
+          "Mission Viejo",
+          "Westminster",
+          "Newport Beach",
+          "Buena Park",
+          "Lake Forest",
+          "Tustin",
+          "Yorba Linda",
+          "San Clemente",
+          "Laguna Niguel",
+          "La Habra",
+          "Fountain Valley",
+          "Placentia",
+          "Aliso Viejo",
+          "Cypress",
+          "Brea",
+          "Stanton",
+          "San Juan Capistrano",
+          "Dana Point",
+          "Laguna Beach",
+          "Laguna Hills",
+          "Seal Beach",
+          "Los Alamitos"
+        ],
+        "exclude": [
+          "Linda",
+          "Napa",
+          "Orange Cove",
+          "Orangevale"
+        ]
+      }
+    },
+    {
+      "id": "US-TACOMA",
+      "country": "US",
+      "region": "타코마",
+      "regionEn": "TACOMA",
+      "population": 223000,
+      "lat": 47.2529,
+      "lng": -122.4443,
+      "radiusKm": 22,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 2.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 53.64,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 16.09,
+      "surcharges": [],
+      "note": "타코마 택시 요금입니다. 시 공식 요금표를 찾지 못해 현지 회사 에이스 택시(ACE Taxi)의 공시 요금을 씁니다: 기본 2.50달러, 마일당 3달러, 대기 0.50달러(1분당으로 보고 계산). 두 명을 넘으면 한 명에 1달러가 붙습니다(12세 미만 제외).",
+      "source": "https://acetaxinw.com/rates.html",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Washington",
+          "WA"
+        ],
+        "cities": [
+          "Tacoma",
+          "Lakewood",
+          "Puyallup",
+          "University Place",
+          "Fife",
+          "Parkland",
+          "Spanaway",
+          "Gig Harbor",
+          "Bonney Lake",
+          "Sumner"
+        ]
+      }
+    },
+    {
+      "id": "US-BRICK-NJ",
+      "country": "US",
+      "region": "브릭(뉴저지)",
+      "regionEn": "BRICK  NEW JERSEY",
+      "population": 73620,
+      "lat": 40.0583,
+      "lng": -74.1371,
+      "radiusKm": 9,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.15
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "minFare": 6.5,
+      "surcharges": [
+        {
+          "name": "NIGHT",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 100,
+          "baseFare": 6
+        }
+      ],
+      "note": "브릭 타운십 조례(제421-16조)가 정한 최고 요금입니다: 오전 6시~밤 10시 기본 5달러 + 마일당 1.50달러(최저 6.50달러), 밤 10시~오전 6시 기본 6달러 + 마일당 3달러(최저 9달러). 한 명 늘 때마다 0.50달러가 붙습니다. 대기는 처음 5분이 무료이고 그 뒤 5분마다 1.50달러인데, 앱에는 넣지 않았습니다. 밤 최저 요금 9달러도 앱이 따로 맞추지 못하니 아주 짧은 거리에서는 참고하세요.",
+      "source": "https://ecode360.com/6902050",
+      "verified": "2026-12-21",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "New Jersey",
+          "NJ"
+        ],
+        "cities": [
+          "Brick",
+          "Brick Township",
+          "Township of Brick"
+        ]
+      }
+    },
+    {
+      "id": "US-ENGLEWOOD-NJ",
+      "country": "US",
+      "region": "잉글우드(뉴저지)",
+      "regionEn": "ENGLEWOOD  NEW JERSEY",
+      "population": 29308,
+      "lat": 40.8929,
+      "lng": -73.9726,
+      "radiusKm": 5,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 2.75,
+      "baseDistanceM": 715.26,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 178.82,
+          "fare": 0.35
+        }
+      ],
+      "timeUnitSec": 42,
+      "timeFare": 0.35,
+      "slowSpeedKmh": 15.33,
+      "surcharges": [],
+      "note": "잉글우드시 조례(제393-14조, 2008년 개정, 2025년 12월에도 유효)가 정한 최고 요금입니다: 처음 9분의 4마일 2.75달러, 그 뒤 9분의 1마일마다 0.35달러(마일당 3.15달러), 대기 3분에 1.50달러. 유류 할증(2마일까지 0.50달러, 5마일까지 1달러, 그 이상 1.50달러)이 따로 붙을 수 있습니다. 65세 이상은 20% 할인됩니다.",
+      "source": "https://ecode360.com/13861010",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "New Jersey",
+          "NJ"
+        ],
+        "cities": [
+          "Englewood"
+        ],
+        "exclude": [
+          "Englewood Cliffs"
+        ]
+      }
+    },
+    {
+      "id": "US-HOBOKEN-NJ",
+      "country": "US",
+      "region": "호보컨(뉴저지)",
+      "regionEn": "HOBOKEN  NEW JERSEY",
+      "population": 60419,
+      "lat": 40.744,
+      "lng": -74.0324,
+      "radiusKm": 4,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 10,
+      "baseDistanceM": 3500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 402.335,
+          "fare": 0.75
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "호보컨 시내 택시는 정액입니다. 시 조례의 최고 요금은 시내 어디든 10달러입니다. 호보컨 터미널(PATH) 승강장에서는 시내까지 1명 8달러, 2명 10달러, 3명 11달러, 4명 12달러로 안내됩니다. 셋째 짐부터 하나에 0.50달러가 붙습니다. 시 밖으로 가는 요금은 따로 정액표가 있어, 앱은 3.5km를 넘으면 마일당 3달러로 어림합니다(참고).",
+      "source": "https://ecode360.com/15253270",
+      "source2": "https://hobokennj.gov/resources/taxi-and-limousine-licensing",
+      "effective": "2025-07-11",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "New Jersey",
+          "NJ"
+        ],
+        "cities": [
+          "Hoboken"
+        ]
+      }
+    },
+    {
+      "id": "US-UNIONCITY-NJ",
+      "country": "US",
+      "region": "유니언시티(뉴저지)",
+      "regionEn": "UNION CITY  NEW JERSEY",
+      "population": 68589,
+      "lat": 40.7795,
+      "lng": -74.0238,
+      "radiusKm": 3,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 1200,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 1200,
+          "fare": 3
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "유니언시티 조례(제386-18조)는 시내를 세 구역으로 나눠 정액을 받습니다: 한 구역 안 3달러, 두 구역 6달러, 세 구역 9달러(1구역 패터슨 플랭크로드~16번가, 2구역 17~32번가, 3구역 33~49번가). 앱은 1.2km마다 3달러로 어림합니다. 승객 수 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://ecode360.com/15397854",
+      "effective": "2015-02-17",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "New Jersey",
+          "NJ"
+        ],
+        "cities": [
+          "Union City"
+        ],
+        "exclude": [
+          "Union Beach"
+        ]
+      }
+    },
+    {
+      "id": "US-DESMOINES",
+      "country": "US",
+      "region": "디모인",
+      "regionEn": "DES MOINES",
+      "population": 214133,
+      "lat": 41.5868,
+      "lng": -93.625,
+      "radiusKm": 20,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 10,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 67.06,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "디모인 택시 요금입니다. 현지 잡지에 실린 옐로캡(Yellow Cab)의 요금을 참고 요금으로 씁니다: 타면 세금 포함 10.70달러(세금 빼고 약 10달러), 그 뒤 마일당 2.40달러. 대기 요금은 확인하지 못해 넣지 않았습니다. 정확한 값은 회사에 확인하세요.",
+      "source": "https://www.dmcityview.com/?p=117292",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Iowa",
+          "IA"
+        ],
+        "cities": [
+          "Des Moines",
+          "West Des Moines",
+          "Urbandale",
+          "Ankeny",
+          "Clive",
+          "Johnston",
+          "Windsor Heights",
+          "Altoona",
+          "Pleasant Hill"
+        ]
+      }
+    },
+    {
+      "id": "US-JERSEYCITY",
+      "country": "US",
+      "region": "저지시티",
+      "regionEn": "JERSEY CITY",
+      "population": 292449,
+      "lat": 40.7178,
+      "lng": -74.0431,
+      "radiusKm": 8,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 2.5,
+      "baseDistanceM": 178.82,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 178.82,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 8.58,
+      "surcharges": [],
+      "note": "저지시티 조례(제307-23조, 2005년 개정, 2026년 9월판에도 그대로)가 정한 최고 요금입니다: 처음 9분의 1마일 2.50달러, 그 뒤 9분의 1마일마다 0.25달러(마일당 2.25달러), 대기 1분에 0.20달러. 다섯 명까지 같은 값입니다. 시 밖으로 가면 미터를 쓰지 않고 타기 전에 정액을 정합니다. 62세 이상은 출퇴근 시간을 빼고 할인됩니다.",
+      "source": "https://library.municode.com/nj/jersey_city/codes/code_of_ordinances",
+      "effective": "2005-09-28",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "New Jersey",
+          "NJ"
+        ],
+        "cities": [
+          "Jersey City"
+        ]
+      }
+    },
+    {
+      "id": "US-ELIZABETH-NJ",
+      "country": "US",
+      "region": "엘리자베스(뉴저지)",
+      "regionEn": "ELIZABETH  NEW JERSEY",
+      "population": 137298,
+      "lat": 40.664,
+      "lng": -74.2107,
+      "radiusKm": 6,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 12,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 1200,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "엘리자베스 시내 택시는 구역별 정액입니다(조례 제5.100.220조): 중앙 1구역 12달러, 2구역 13달러, 3구역 14달러, 저지가든스 쇼핑몰 15달러, 항만 19달러. 앱은 3km까지 12달러, 그 뒤 1.2km마다 1달러로 어림합니다. 시 밖으로 가면 뉴어크 공항 A터미널 정액표를 씁니다. 둘째 짐부터 하나에 1달러가 붙습니다.",
+      "source": "https://library.municode.com/nj/elizabeth/codes/code_of_ordinances",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "New Jersey",
+          "NJ"
+        ],
+        "cities": [
+          "Elizabeth"
         ]
       }
     }
