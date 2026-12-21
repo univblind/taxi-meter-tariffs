@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 385,
+  "version": 386,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -125503,8 +125503,7 @@
           "Gdańsk",
           "Gdynia",
           "Rumia",
-          "Reda",
-          "Wejherowo"
+          "Reda"
         ],
         "exclude": [
           "Starogard Gdański",
@@ -178821,8 +178820,8 @@
     {
       "id": "PL-JAWORZNO",
       "country": "PL",
-      "region": "야보즈노·미스워비체·미코우프",
-      "regionEn": "JAWORZNO  MYSLOWICE  MIKOLOW",
+      "region": "야보즈노·미스워비체",
+      "regionEn": "JAWORZNO  MYSLOWICE",
       "population": 97000,
       "lat": 50.205,
       "lng": 19.275,
@@ -178862,7 +178861,7 @@
           "baseFare": 9
         }
       ],
-      "note": "택시 회사 Lider Taxi가 야보즈노·미스워비체·미코우프에 똑같이 공시한 요금입니다: 기본 9즈워티, km당 2.89즈워티, 밤 22~06시와 일요일·공휴일 km당 3.59즈워티, 대기 시간당 50즈워티. 야보즈노의 다른 회사 Taxi Szofer도 낮 요금이 같고 밤은 km당 3.39즈워티입니다. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "note": "택시 회사 Lider Taxi가 야보즈노·미스워비체에 똑같이 공시한 요금입니다: 기본 9즈워티, km당 2.89즈워티, 밤 22~06시와 일요일·공휴일 km당 3.59즈워티, 대기 시간당 50즈워티. 야보즈노의 다른 회사 Taxi Szofer도 낮 요금이 같고 밤은 km당 3.39즈워티입니다. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
       "source": "https://lider-taxi.pl/taxi-jaworzno/",
       "source2": "https://jaworzno.taxiszofer.pl/",
       "verified": "2026-12-21",
@@ -178877,9 +178876,7 @@
         "cities": [
           "Jaworzno",
           "Mysłowice",
-          "Myslowice",
-          "Mikołów",
-          "Mikolow"
+          "Myslowice"
         ],
         "exclude": [
           "Jawor"
@@ -179614,6 +179611,1752 @@
         ],
         "cities": [
           "Ostrowiec"
+        ]
+      }
+    },
+    {
+      "id": "PL-ZAKOPANE",
+      "country": "PL",
+      "region": "자코파네",
+      "regionEn": "ZAKOPANE",
+      "population": 27000,
+      "lat": 49.299,
+      "lng": 19.9489,
+      "radiusKm": 9,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 10,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 16.67,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 4.5,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 13.33,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 16.67,
+          "baseFare": 10
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 16.67,
+          "baseFare": 10
+        }
+      ],
+      "note": "자코파네 택시 회사 Radio Taxi Tatry가 공시한 요금입니다(2022년 3월 15일부터): 기본 10즈워티, km당 6즈워티, 밤 22~06시와 일요일·공휴일 km당 7즈워티, 대기 시간당 80즈워티. 오래된 요금표라 지금은 더 비싼 회사가 있을 수 있습니다. 스키 장비나 동물은 5즈워티, 5명부터 인원에 따라 5~20즈워티가 더 붙습니다. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://taxizakopane24.pl/taxi-zakopane-cennik/",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Lesser Poland",
+          "Małopolskie",
+          "Lesser Poland Voivodeship",
+          "Województwo małopolskie"
+        ],
+        "cities": [
+          "Zakopane"
+        ]
+      }
+    },
+    {
+      "id": "PL-KRYNICA",
+      "country": "PL",
+      "region": "크리니차즈드루이",
+      "regionEn": "KRYNICA ZDROJ",
+      "population": 12000,
+      "lat": 49.4223,
+      "lng": 20.9594,
+      "radiusKm": 9,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 15,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 20,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 12,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 20,
+          "baseFare": 15
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 20,
+          "baseFare": 15
+        }
+      ],
+      "note": "크리니차즈드루이 택시 회사 Transfair Taxi가 공시한 요금입니다: 기본 15즈워티, km당 5즈워티, 밤 22~06시와 일요일·공휴일 km당 6즈워티, 대기 시간당 60즈워티. 밤 시간대는 회사가 따로 적지 않아 폴란드의 일반 기준으로 보았습니다. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://taxikrynica.pl/",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Lesser Poland",
+          "Małopolskie",
+          "Lesser Poland Voivodeship",
+          "Województwo małopolskie"
+        ],
+        "cities": [
+          "Krynica",
+          "Krynica-Zdrój"
+        ]
+      }
+    },
+    {
+      "id": "PL-BOCHNIA",
+      "country": "PL",
+      "region": "보흐니아",
+      "regionEn": "BOCHNIA",
+      "population": 29000,
+      "lat": 49.9691,
+      "lng": 20.4303,
+      "radiusKm": 9,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 20,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 12,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 20,
+          "baseFare": 9
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 20,
+          "baseFare": 9
+        }
+      ],
+      "note": "보흐니아 택시 승차장이 공시한 요금입니다: 기본 9즈워티, km당 5즈워티, 밤 22~06시와 일요일·공휴일 km당 6즈워티, 대기 시간당 60즈워티. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://taxibochnia24.com.pl/cennik-2/",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Lesser Poland",
+          "Małopolskie",
+          "Lesser Poland Voivodeship",
+          "Województwo małopolskie"
+        ],
+        "cities": [
+          "Bochnia"
+        ]
+      }
+    },
+    {
+      "id": "PL-BOLESLAWIEC",
+      "country": "PL",
+      "region": "볼레스와비에츠",
+      "regionEn": "BOLESLAWIEC",
+      "population": 41000,
+      "lat": 51.2642,
+      "lng": 15.5697,
+      "radiusKm": 9,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 15,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 7.2,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 12.5,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 15
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 15
+        }
+      ],
+      "note": "볼레스와비에츠 택시 회사 Taxi Bolesławiec이 공시한 요금입니다: 기본 15즈워티, km당 4즈워티, 밤 22~06시와 일요일·공휴일 km당 6즈워티, 대기 시간당 50즈워티. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://taxiboleslawiec24.pl/",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Lower Silesia",
+          "Dolnośląskie",
+          "Lower Silesian Voivodeship",
+          "Województwo dolnośląskie"
+        ],
+        "cities": [
+          "Bolesławiec",
+          "Boleslawiec"
+        ]
+      }
+    },
+    {
+      "id": "PL-KLODZKO",
+      "country": "PL",
+      "region": "크워츠코",
+      "regionEn": "KLODZKO",
+      "population": 26000,
+      "lat": 50.4349,
+      "lng": 16.6615,
+      "radiusKm": 9,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 10,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 10
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 10
+        }
+      ],
+      "note": "크워츠코 택시 회사 Taxi Gregor가 공시한 요금입니다: 기본 10즈워티, km당 4즈워티, 밤 22~06시와 일요일·공휴일 km당 6즈워티. 대기 요금은 공시에 없습니다. 밤 시간대는 회사가 따로 적지 않아 폴란드의 일반 기준으로 보았습니다. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://taxigregor.pl/home,2,oferta.html",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Lower Silesia",
+          "Dolnośląskie",
+          "Lower Silesian Voivodeship",
+          "Województwo dolnośląskie"
+        ],
+        "cities": [
+          "Kłodzko",
+          "Klodzko"
+        ]
+      }
+    },
+    {
+      "id": "PL-OLAWA",
+      "country": "PL",
+      "region": "오와바",
+      "regionEn": "OLAWA",
+      "population": 33000,
+      "lat": 50.9466,
+      "lng": 17.2926,
+      "radiusKm": 9,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 15,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 7.2,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 16.67,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 15
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 15
+        }
+      ],
+      "note": "오와바 택시 회사 Olavia Taxi가 공시한 요금입니다(기본요금에 처음 1km 포함): 기본 15즈워티, km당 3즈워티, 밤 22~06시와 일요일·공휴일 km당 4.5즈워티, 대기 시간당 50즈워티. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://taxi.olawa.pl/ceny-taksowek-w-olawie/",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Lower Silesia",
+          "Dolnośląskie",
+          "Lower Silesian Voivodeship",
+          "Województwo dolnośląskie"
+        ],
+        "cities": [
+          "Oława",
+          "Olawa"
+        ]
+      }
+    },
+    {
+      "id": "PL-BIALAPODLASKA",
+      "country": "PL",
+      "region": "비아와포들라스카",
+      "regionEn": "BIALA PODLASKA",
+      "population": 58000,
+      "lat": 52.0324,
+      "lng": 23.1165,
+      "radiusKm": 9,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 8,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 10,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 8
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 8
+        }
+      ],
+      "note": "비아와포들라스카 택시 회사 두 곳(Taxi Podlasie, Halo Taxi Roberto)이 똑같이 공시한 요금입니다: 기본 8즈워티, km당 3즈워티, 밤 22~06시와 일요일·공휴일 km당 4.5즈워티, 대기 시간당 30즈워티. 다른 회사는 기본 10즈워티, 대기 시간당 60즈워티이고 km당 요금은 같습니다. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://taxipodlasie.pl/cennik",
+      "source2": "http://halotaxiroberto.pl/",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Lublin",
+          "Lubelskie",
+          "Lublin Voivodeship",
+          "Województwo lubelskie"
+        ],
+        "cities": [
+          "Biała Podlaska",
+          "Biala Podlaska"
+        ]
+      }
+    },
+    {
+      "id": "PL-KEDZIERZYN",
+      "country": "PL",
+      "region": "켕지에진코질레",
+      "regionEn": "KEDZIERZYN KOZLE",
+      "population": 66000,
+      "lat": 50.3498,
+      "lng": 18.2261,
+      "radiusKm": 9,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 10,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 33.33,
+          "baseFare": 10
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 33.33,
+          "baseFare": 10
+        }
+      ],
+      "note": "켕지에진코질레 택시 회사 Tas Taxi가 공시한 요금입니다: 기본 10즈워티, km당 3즈워티, 밤 22~06시와 일요일·공휴일 km당 4즈워티. 대기 요금은 공시에 없습니다. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://tas-taxi.pl/cennik/",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Opole Voivodeship",
+          "Opole",
+          "Opolskie",
+          "Województwo opolskie"
+        ],
+        "cities": [
+          "Kędzierzyn-Koźle",
+          "Kędzierzyn",
+          "Kedzierzyn",
+          "Koźle"
+        ]
+      }
+    },
+    {
+      "id": "PL-NYSA",
+      "country": "PL",
+      "region": "니사",
+      "regionEn": "NYSA",
+      "population": 47000,
+      "lat": 50.4738,
+      "lng": 17.3344,
+      "radiusKm": 9,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 10,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 10
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 10
+        }
+      ],
+      "note": "니사 택시 회사 Luk Taxi가 공시한 요금입니다(기본요금에 처음 1km 포함): 기본 10즈워티, km당 4즈워티, 밤 22~06시와 일요일·공휴일 km당 6즈워티. 대기 요금은 공시에 없습니다. 밤 시간대와 일요일 요금은 폴란드의 일반 기준으로 보았습니다. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://www.taxinysa.pl/",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Opole Voivodeship",
+          "Opole",
+          "Opolskie",
+          "Województwo opolskie"
+        ],
+        "cities": [
+          "Nysa"
+        ]
+      }
+    },
+    {
+      "id": "PL-GIZYCKO",
+      "country": "PL",
+      "region": "기지츠코",
+      "regionEn": "GIZYCKO",
+      "population": 30000,
+      "lat": 54.0381,
+      "lng": 21.7644,
+      "radiusKm": 9,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 8,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 28.57,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 42.86,
+          "baseFare": 8
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 42.86,
+          "baseFare": 8
+        }
+      ],
+      "note": "기지츠코 택시 회사 Radio Taxi Giżycko가 공시한 요금입니다: 기본 8즈워티, km당 3.5즈워티, 밤 22~06시와 일요일·공휴일 km당 5즈워티. 대기 요금은 공시에 없습니다. 밤 시간대는 회사가 따로 적지 않아 폴란드의 일반 기준으로 보았습니다. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://radiotaxigizycko.pl/cennik/",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Warmia-Masuria",
+          "Warmian-Masurian Voivodeship",
+          "Warmińsko-Mazurskie",
+          "Województwo warmińsko-mazurskie"
+        ],
+        "cities": [
+          "Giżycko",
+          "Gizycko"
+        ]
+      }
+    },
+    {
+      "id": "PL-KETRZYN",
+      "country": "PL",
+      "region": "켕트신",
+      "regionEn": "KETRZYN",
+      "population": 27000,
+      "lat": 54.0768,
+      "lng": 21.3753,
+      "radiusKm": 9,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 10,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 7.2,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 12.5,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 12.5,
+          "baseFare": 10
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 12.5,
+          "baseFare": 10
+        }
+      ],
+      "note": "켕트신 택시 회사 Radio Taxi가 공시한 요금입니다: 기본 10즈워티, km당 4즈워티, 밤 22~06시와 일요일·공휴일 km당 4.5즈워티, 대기 시간당 50즈워티. 다른 회사 Euro Taxi는 km당 3즈워티(밤 4즈워티), 대기 시간당 60즈워티입니다. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "http://radio-taxi.ketrzyn.pl/cennik-g22.html",
+      "source2": "https://www.ketrzyntaxi.pl/",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Warmia-Masuria",
+          "Warmian-Masurian Voivodeship",
+          "Warmińsko-Mazurskie",
+          "Województwo warmińsko-mazurskie"
+        ],
+        "cities": [
+          "Kętrzyn",
+          "Ketrzyn"
+        ]
+      }
+    },
+    {
+      "id": "PL-ILAWA",
+      "country": "PL",
+      "region": "이와바",
+      "regionEn": "ILAWA",
+      "population": 33000,
+      "lat": 53.596,
+      "lng": 19.5685,
+      "radiusKm": 9,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 12,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 15,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 12
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 12
+        }
+      ],
+      "note": "이와바 택시 회사 Axel Taxi가 공시한 요금입니다: 기본 12즈워티, km당 4즈워티, 밤 22~06시와 일요일·공휴일 km당 6즈워티, 대기 시간당 60즈워티. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://taxi.ilawa.pl/cennik/",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Warmia-Masuria",
+          "Warmian-Masurian Voivodeship",
+          "Warmińsko-Mazurskie",
+          "Województwo warmińsko-mazurskie"
+        ],
+        "cities": [
+          "Iława",
+          "Ilawa"
+        ]
+      }
+    },
+    {
+      "id": "PL-CIESZYN",
+      "country": "PL",
+      "region": "치에신",
+      "regionEn": "CIESZYN",
+      "population": 36000,
+      "lat": 49.7513,
+      "lng": 18.6321,
+      "radiusKm": 9,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 23.81,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6.55,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 13.1,
+      "surcharges": [],
+      "note": "치에신 택시 회사 TeleTaxi가 공시한 요금입니다(최소 12즈워티): 기본 9즈워티, km당 4.2즈워티, 대기 시간당 55즈워티. 밤에도 낮과 같고, 주요 공휴일에는 km당 7즈워티입니다. 다른 회사 Taxi Stela는 기본 7즈워티에 하루 종일 km당 5즈워티입니다. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://teletaxicieszyn.pl/cennik",
+      "source2": "https://taxi.cieszyn.pl/cennik/",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Silesia",
+          "Śląskie",
+          "Silesian Voivodeship",
+          "Województwo śląskie"
+        ],
+        "cities": [
+          "Cieszyn"
+        ]
+      }
+    },
+    {
+      "id": "PL-ZYWIEC",
+      "country": "PL",
+      "region": "지비에츠",
+      "regionEn": "ZYWIEC",
+      "population": 32000,
+      "lat": 49.6853,
+      "lng": 19.1924,
+      "radiusKm": 9,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 10,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 28.57,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 17.14,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 28.57,
+          "baseFare": 10
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 28.57,
+          "baseFare": 10
+        }
+      ],
+      "note": "지비에츠 택시 회사 Maxi Taxi가 공시한 요금입니다: 기본 10즈워티, km당 3.5즈워티, 밤 22~06시와 일요일·공휴일 km당 4.5즈워티, 대기 시간당 60즈워티. 다른 회사 Kaban Taxi는 기본 12즈워티, km당 5즈워티(밤 6즈워티)로 더 비쌉니다. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://taxi-zywiec.eu/cennik",
+      "source2": "https://kabantaxizywiec.com/cennik.html",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Silesia",
+          "Śląskie",
+          "Silesian Voivodeship",
+          "Województwo śląskie"
+        ],
+        "cities": [
+          "Żywiec",
+          "Zywiec"
+        ]
+      }
+    },
+    {
+      "id": "PL-MIKOLOW",
+      "country": "PL",
+      "region": "미코우프",
+      "regionEn": "MIKOLOW",
+      "population": 39000,
+      "lat": 50.171,
+      "lng": 18.9041,
+      "radiusKm": 9,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 10,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 15,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 25,
+          "baseFare": 10
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 25,
+          "baseFare": 10
+        }
+      ],
+      "note": "미코우프 택시 회사 Radio Taxi Mikołów가 공시한 요금입니다: 기본 10즈워티, km당 4즈워티, 밤 22~06시와 일요일·공휴일 km당 5즈워티, 대기 시간당 60즈워티. 다른 회사 Lider Taxi는 기본 9즈워티, km당 2.89즈워티로 더 쌉니다. 밤 시간대는 회사가 따로 적지 않아 폴란드의 일반 기준으로 보았습니다. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://www.xn--taxi-mikow-obb16g.pl/",
+      "source2": "https://lider-taxi.pl/taxi-mikolow/",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Silesia",
+          "Śląskie",
+          "Silesian Voivodeship",
+          "Województwo śląskie"
+        ],
+        "cities": [
+          "Mikołów",
+          "Mikolow"
+        ]
+      }
+    },
+    {
+      "id": "PL-STARACHOWICE",
+      "country": "PL",
+      "region": "스타라호비체",
+      "regionEn": "STARACHOWICE",
+      "population": 54000,
+      "lat": 51.0374,
+      "lng": 21.0713,
+      "radiusKm": 9,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 8,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 7.2,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 16.67,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 8
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 8
+        }
+      ],
+      "note": "스타라호비체 택시 회사 Plus Taxi가 공시한 요금입니다: 기본 8즈워티, km당 3즈워티, 밤 22~06시와 일요일·공휴일 km당 4.5즈워티, 대기 시간당 50즈워티. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://plus-taxi.pl/cennik/",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Świętokrzyskie",
+          "Swietokrzyskie",
+          "Świętokrzyskie Voivodeship",
+          "Holy Cross",
+          "Województwo świętokrzyskie"
+        ],
+        "cities": [
+          "Starachowice"
+        ]
+      }
+    },
+    {
+      "id": "PL-LOWICZ",
+      "country": "PL",
+      "region": "워비치",
+      "regionEn": "LOWICZ",
+      "population": 30000,
+      "lat": 52.1071,
+      "lng": 19.9453,
+      "radiusKm": 9,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 28.57,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 5.14,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 20,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 9
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 9
+        }
+      ],
+      "note": "워비치 택시 승차장이 공시한 요금입니다: 기본 9즈워티, km당 3.5즈워티, 밤 22~06시와 일요일·공휴일 km당 5.25즈워티, 대기 시간당 70즈워티. 밤 시간대는 회사가 따로 적지 않아 폴란드의 일반 기준으로 보았습니다. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "http://www.taxi.lowiczak.pl/cennik.htm",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Łódź Voivodeship",
+          "Lodz Voivodeship",
+          "Łódzkie",
+          "Województwo łódzkie"
+        ],
+        "cities": [
+          "Łowicz",
+          "Lowicz"
+        ]
+      }
+    },
+    {
+      "id": "PL-SKIERNIEWICE",
+      "country": "PL",
+      "region": "스키에르니에비체",
+      "regionEn": "SKIERNIEWICE",
+      "population": 49000,
+      "lat": 51.9549,
+      "lng": 20.1584,
+      "radiusKm": 9,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 10,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 5.14,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 17.5,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 10
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 10
+        }
+      ],
+      "note": "스키에르니에비체 택시 Taxi Skierniewice가 공시한 요금입니다: 기본 10즈워티, km당 4즈워티, 밤 22~06시와 일요일·공휴일 km당 6즈워티, 대기 시간당 70즈워티. 밤 시간대는 회사가 따로 적지 않아 폴란드의 일반 기준으로 보았습니다. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://taxiskierniewice.pl/cennik",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Łódź Voivodeship",
+          "Lodz Voivodeship",
+          "Łódzkie",
+          "Województwo łódzkie"
+        ],
+        "cities": [
+          "Skierniewice"
+        ]
+      }
+    },
+    {
+      "id": "PL-PABIANICE",
+      "country": "PL",
+      "region": "파비아니체",
+      "regionEn": "PABIANICE",
+      "population": 71000,
+      "lat": 51.6645,
+      "lng": 19.3547,
+      "radiusKm": 9,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 11.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 30.3,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 7.2,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 15.15,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 11.5
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 11.5
+        }
+      ],
+      "note": "파비아니체 택시 회사 Trzy Korony가 공시한 요금입니다: 기본 11.5즈워티, km당 3.3즈워티, 밤 22~06시와 일요일·공휴일 km당 4.95즈워티, 대기 시간당 50즈워티. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://taxipabianice.pl/",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Łódź Voivodeship",
+          "Lodz Voivodeship",
+          "Łódzkie",
+          "Województwo łódzkie"
+        ],
+        "cities": [
+          "Pabianice"
+        ]
+      }
+    },
+    {
+      "id": "PL-MALBORK",
+      "country": "PL",
+      "region": "말보르크",
+      "regionEn": "MALBORK",
+      "population": 37000,
+      "lat": 54.0359,
+      "lng": 19.0266,
+      "radiusKm": 9,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 7.2,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 16.67,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 9
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 9
+        }
+      ],
+      "note": "말보르크의 한 택시가 공시한 요금입니다: 기본 9즈워티, km당 3즈워티, 밤 22~06시와 일요일·공휴일 km당 4.5즈워티, 대기 시간당 50즈워티. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "http://taxi.xaa.pl/cennik/",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Pomerania",
+          "Pomorskie",
+          "Pomeranian Voivodeship",
+          "Województwo pomorskie"
+        ],
+        "cities": [
+          "Malbork"
+        ]
+      }
+    },
+    {
+      "id": "PL-WLADYSLAWOWO",
+      "country": "PL",
+      "region": "브와디스와보보",
+      "regionEn": "WLADYSLAWOWO",
+      "population": 15000,
+      "lat": 54.7909,
+      "lng": 18.4009,
+      "radiusKm": 9,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 20,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 28.57,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 20
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 20
+        }
+      ],
+      "note": "브와디스와보보 택시 회사 Taxi Plus가 공시한 요금입니다: 기본 20즈워티, km당 3.5즈워티, 밤 22~06시와 일요일·공휴일 km당 5.25즈워티. 대기 요금은 확인하지 못했습니다. 밤 시간대는 회사가 따로 적지 않아 폴란드의 일반 기준으로 보았습니다. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://taxi-plus.com.pl/",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Pomerania",
+          "Pomorskie",
+          "Pomeranian Voivodeship",
+          "Województwo pomorskie"
+        ],
+        "cities": [
+          "Władysławowo",
+          "Wladyslawowo"
+        ]
+      }
+    },
+    {
+      "id": "PL-TCZEW",
+      "country": "PL",
+      "region": "트체프",
+      "regionEn": "TCZEW",
+      "population": 60000,
+      "lat": 54.0924,
+      "lng": 18.7779,
+      "radiusKm": 9,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 15,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 9
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 9
+        }
+      ],
+      "note": "트체프 택시 회사 Taxi Plus Gryf가 공시한 요금입니다: 기본 9즈워티, km당 4즈워티, 밤 22~06시와 일요일·공휴일 km당 6즈워티, 대기 시간당 60즈워티. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://taxiplusgryf.pl/",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Pomerania",
+          "Pomorskie",
+          "Pomeranian Voivodeship",
+          "Województwo pomorskie"
+        ],
+        "cities": [
+          "Tczew"
+        ]
+      }
+    },
+    {
+      "id": "PL-KARTUZY",
+      "country": "PL",
+      "region": "카르투지",
+      "regionEn": "KARTUZY",
+      "population": 15000,
+      "lat": 54.3342,
+      "lng": 18.1974,
+      "radiusKm": 9,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 7.2,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 16.67,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 9
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 9
+        }
+      ],
+      "note": "카르투지 택시 Jarex가 공시한 요금입니다: 기본 9즈워티, km당 3즈워티, 밤 22~06시와 일요일·공휴일 km당 4.5즈워티, 대기 시간당 50즈워티. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://taxi-kartuzy.pl/cennik",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Pomerania",
+          "Pomorskie",
+          "Pomeranian Voivodeship",
+          "Województwo pomorskie"
+        ],
+        "cities": [
+          "Kartuzy"
+        ]
+      }
+    },
+    {
+      "id": "PL-WEJHEROWO",
+      "country": "PL",
+      "region": "베이헤로보",
+      "regionEn": "WEJHEROWO",
+      "population": 47000,
+      "lat": 54.6057,
+      "lng": 18.2356,
+      "radiusKm": 9,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 12,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 7.2,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 16.67,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 12
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 12
+        }
+      ],
+      "note": "베이헤로보 택시 회사 Taxi Plus가 공시한 요금입니다: 기본 12즈워티, km당 3즈워티, 밤 22~06시와 일요일·공휴일 km당 4.5즈워티, 대기 시간당 50즈워티. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "http://taxiwejherowo.eu/index.php/cennik",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Pomerania",
+          "Pomorskie",
+          "Pomeranian Voivodeship",
+          "Województwo pomorskie"
+        ],
+        "cities": [
+          "Wejherowo"
+        ]
+      }
+    },
+    {
+      "id": "PL-SWIECIE",
+      "country": "PL",
+      "region": "시비에치에",
+      "regionEn": "SWIECIE",
+      "population": 26000,
+      "lat": 53.4095,
+      "lng": 18.4474,
+      "radiusKm": 9,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 6.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 31.25,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 9.23,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 12.19,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 6.5
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 6.5
+        }
+      ],
+      "note": "시비에치에 택시 회사 Weź Taxi가 공시한 요금입니다: 기본 6.5즈워티, km당 3.2즈워티, 밤 22~06시와 일요일·공휴일 km당 4.8즈워티, 대기 시간당 39즈워티. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://weztaxiswiecie.pl/",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Kujawsko-Pomorskie",
+          "Kuyavian-Pomeranian Voivodeship",
+          "Województwo kujawsko-pomorskie"
+        ],
+        "cities": [
+          "Świecie",
+          "Swiecie"
+        ]
+      }
+    },
+    {
+      "id": "PL-INOWROCLAW",
+      "country": "PL",
+      "region": "이노브로츠와프",
+      "regionEn": "INOWROCLAW",
+      "population": 78000,
+      "lat": 52.7989,
+      "lng": 18.2639,
+      "radiusKm": 9,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 20,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 9
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 9
+        }
+      ],
+      "note": "이노브로츠와프 택시 회사 Yellow Taxi가 공시한 요금입니다: 기본 9즈워티, km당 3즈워티, 밤 22~06시와 일요일·공휴일 km당 4.5즈워티, 대기 시간당 60즈워티. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://www.taxi-inowroclaw.pl/cennik",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Kujawsko-Pomorskie",
+          "Kuyavian-Pomeranian Voivodeship",
+          "Województwo kujawsko-pomorskie"
+        ],
+        "cities": [
+          "Inowrocław",
+          "Inowroclaw"
+        ]
+      }
+    },
+    {
+      "id": "PL-SREM",
+      "country": "PL",
+      "region": "시렘",
+      "regionEn": "SREM",
+      "population": 30000,
+      "lat": 52.0887,
+      "lng": 17.0151,
+      "radiusKm": 9,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 8,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 30,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 8
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 8
+        }
+      ],
+      "note": "시렘 택시 회사 Halo Taxi가 공시한 요금입니다: 기본 8즈워티, km당 4즈워티, 밤 22~06시와 일요일·공휴일 km당 6즈워티, 대기 시간당 120즈워티. 같은 회사의 다른 안내에는 밤 km당 4.50즈워티, 대기 시간당 50즈워티로 적혀 있습니다. 밤 시간대는 회사가 따로 적지 않아 폴란드의 일반 기준으로 보았습니다. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://srem.taxi/",
+      "source2": "https://halotransport.pl/",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Greater Poland",
+          "Wielkopolskie",
+          "Greater Poland Voivodeship",
+          "Województwo wielkopolskie"
+        ],
+        "cities": [
+          "Śrem"
+        ]
+      }
+    },
+    {
+      "id": "PL-OTWOCK",
+      "country": "PL",
+      "region": "오트보츠크",
+      "regionEn": "OTWOCK",
+      "population": 43000,
+      "lat": 52.1058,
+      "lng": 21.2613,
+      "radiusKm": 9,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 38.46,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 15.38,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 9
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 9
+        }
+      ],
+      "note": "오트보츠크 택시 회사 Ósemka Taxi가 공시한 요금입니다: 기본 9즈워티, km당 2.6즈워티, 밤 22~06시와 일요일·공휴일 km당 3.9즈워티, 대기 시간당 40즈워티. 다른 회사 Taxi Otwock은 기본 20즈워티, km당 3즈워티(밤 4.50즈워티)로 더 비쌉니다. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "http://www.osemkataxi.pl/oferta/",
+      "source2": "https://www.taxiotwock.com.pl/home,4,cennik.html",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Mazovia",
+          "Mazowieckie",
+          "Masovian Voivodeship",
+          "Województwo mazowieckie"
+        ],
+        "cities": [
+          "Otwock"
+        ]
+      }
+    },
+    {
+      "id": "PL-PIASECZNO",
+      "country": "PL",
+      "region": "피아세치노",
+      "regionEn": "PIASECZNO",
+      "population": 36000,
+      "lat": 52.0814,
+      "lng": 21.024,
+      "radiusKm": 9,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 15,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 4.5,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 20,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 15
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 15
+        }
+      ],
+      "note": "피아세치노 택시 회사 Taxi Piaseczno가 공시한 요금입니다: 기본 15즈워티, km당 4즈워티, 밤 22~06시와 일요일·공휴일 km당 6즈워티, 대기 시간당 80즈워티. 다른 회사 WPI Taxi는 기본 20즈워티, km당 5즈워티(밤 7.50즈워티)로 더 비쌉니다. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://www.taxipiaseczno.com/cennik/",
+      "source2": "https://www.wpitaxipiaseczno.pl/cennik-uslug/",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Mazovia",
+          "Mazowieckie",
+          "Masovian Voivodeship",
+          "Województwo mazowieckie"
+        ],
+        "cities": [
+          "Piaseczno"
         ]
       }
     }
