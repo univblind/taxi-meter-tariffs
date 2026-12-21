@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 396,
+  "version": 397,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -184779,6 +184779,117 @@
         ],
         "cities": [
           "El Calafate"
+        ]
+      }
+    },
+    {
+      "id": "BR-NOVAIGUACU",
+      "country": "BR",
+      "region": "노바이과수",
+      "regionEn": "NOVA IGUAÇU",
+      "population": 843046,
+      "lat": -22.7592,
+      "lng": -43.4511,
+      "radiusKm": 12,
+      "currency": "BRL",
+      "symbol": "R$",
+      "decimals": 2,
+      "baseFare": 6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 31.06,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 9.32,
+      "surcharges": [
+        {
+          "name": "Bandeira II",
+          "startHour": 21,
+          "endHour": 6,
+          "percent": 14.91,
+          "baseFare": 6
+        },
+        {
+          "name": "Bandeira II (domingo/feriado)",
+          "startHour": 6,
+          "endHour": 21,
+          "days": [
+            0
+          ],
+          "percent": 14.91,
+          "baseFare": 6
+        }
+      ],
+      "note": "노바이과수 시 법령 13,511호가 정한 택시 요금입니다(2024-02-29 시행): 기본 6헤알, km당 3.22헤알, 대기 시간당 30헤알. 밤(21~6시)과 일요일·공휴일은 km당 3.70헤알입니다. 큰 짐(60cm 이상)은 하나에 3.20헤알입니다. 그 뒤에 새로 정한 요금은 찾지 못했습니다.",
+      "source": "https://www.novaiguacu.rj.gov.br/wp/wp-content/uploads/2024/02/pmni_de_29-02-2024_-_quinta-feira_28052944.pdf",
+      "effective": "2024-02-29",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Rio de Janeiro",
+          "State of Rio de Janeiro",
+          "Estado do Rio de Janeiro",
+          "RJ"
+        ],
+        "cities": [
+          "Nova Iguaçu",
+          "Nova Iguacu"
+        ]
+      }
+    },
+    {
+      "id": "AR-VILLAMERLO",
+      "country": "AR",
+      "region": "비야데메를로",
+      "regionEn": "VILLA DE MERLO",
+      "population": 25000,
+      "lat": -32.3423,
+      "lng": -65.0139,
+      "radiusKm": 10,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 2000,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 150
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 150,
+      "slowSpeedKmh": 12,
+      "surcharges": [
+        {
+          "name": "Tarifa nocturna",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 13.33,
+          "baseFare": 2150
+        }
+      ],
+      "note": "산루이스주 비야데메를로의 택시·레미스 요금입니다(2025년 11월 27일 시의회 의결): 기본 2,000페소, 100m마다 150페소, 대기 시간당 18,000페소(120칸). 밤은 기본 2,150페소, 100m마다 170페소입니다. 밤 시간대는 기사에 없어 이 나라에서 흔한 22~6시로 넣었습니다. 그 뒤 올랐을 수 있습니다.",
+      "source": "https://www.elcorredornoticias.com/noticias/2025/11/28/26629-aumento-en-la-tarifa-de-taxis-y-remises-de-villa-de-merlo",
+      "effective": "2025-12",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "San Luis",
+          "San Luis Province",
+          "Provincia de San Luis"
+        ],
+        "cities": [
+          "Villa de Merlo",
+          "Merlo"
         ]
       }
     }
