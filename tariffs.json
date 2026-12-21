@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 363,
+  "version": 364,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -171710,6 +171710,590 @@
           "Rybnik"
         ]
       }
+    },
+    {
+      "id": "AR-VILLAMARIA",
+      "country": "AR",
+      "region": "비야마리아",
+      "regionEn": "VILLA MARIA",
+      "population": 90000,
+      "lat": -32.4075,
+      "lng": -63.2402,
+      "radiusKm": 9,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 2240,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 180
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 180,
+      "slowSpeedKmh": 6,
+      "surcharges": [
+        {
+          "name": "Tarifa nocturna",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 22.22,
+          "baseFare": 2700
+        }
+      ],
+      "note": "비야마리아 택시 요금입니다(2026-12-18 시행): 기본 2,240페소, 100m마다 180페소, 대기 60초마다 180페소. 밤 22~06시는 기본 2,700페소, 100m마다 220페소입니다. 시의회가 막 통과시킨 요금이라 공포 전에는 이전 요금(기본 1,870페소, 100m당 150페소)인 차가 있습니다. 밤 시간대는 다른 도시의 일반 기준으로 보았습니다.",
+      "source": "https://villamariavivo.com/aumento-tarifa-taxis-vta-villa-maria-concejo/",
+      "effective": "2026-12-18",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Córdoba",
+          "Cordoba",
+          "Córdoba Province",
+          "Provincia de Córdoba"
+        ],
+        "cities": [
+          "Villa María",
+          "Villa Maria"
+        ]
+      },
+      "review": {
+        "on": "2027-01-15",
+        "why": "2,240/180 공포 여부와 밤 시간대 확인"
+      }
+    },
+    {
+      "id": "AR-CARLOSPAZ",
+      "country": "AR",
+      "region": "비야카를로스파스",
+      "regionEn": "VILLA CARLOS PAZ",
+      "population": 75000,
+      "lat": -31.4241,
+      "lng": -64.4978,
+      "radiusKm": 9,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 2614,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 160
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "비야카를로스파스 택시 요금입니다(2026-09-01 시행): 기본 2,614페소, 100m마다 160페소. 더 싼 대체 요금(tarifa alternativa)도 있습니다. 2027년 1월에 기본 2,826페소, 100m당 173페소로 올리는 안이 1차 의결됐습니다. 대기 요금은 확인하지 못했습니다.",
+      "source": "https://lajornadaweb.com.ar/villa-carlos-paz-desde-septiembre-vuelven-a-subir-las-tasas-municipales-los-servicios-y-el-transporte/",
+      "source2": "https://lajornadaweb.com.ar/villa-carlos-paz-cuanto-aumentaran-el-agua-las-cloacas-el-transporte-urbano-los-taxis-y-los-remises-desde-enero/",
+      "effective": "2026-09-01",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Córdoba",
+          "Cordoba",
+          "Córdoba Province",
+          "Provincia de Córdoba"
+        ],
+        "cities": [
+          "Villa Carlos Paz"
+        ]
+      },
+      "review": {
+        "on": "2027-01-05",
+        "why": "2,826/173 최종 의결·시행 확인"
+      }
+    },
+    {
+      "id": "AR-RIOTERCERO",
+      "country": "AR",
+      "region": "리오테르세로",
+      "regionEn": "RIO TERCERO",
+      "population": 52000,
+      "lat": -32.1767,
+      "lng": -64.113,
+      "radiusKm": 9,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 2200,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 170
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Tarifa nocturna",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 11.76,
+          "baseFare": 2400
+        }
+      ],
+      "note": "리오테르세로 택시 요금입니다(2026-05-14 시행): 기본 2,200페소, 100m마다 170페소. 밤 22~06시는 기본 2,400페소, 100m마다 190페소입니다. 대기 요금은 확인하지 못했습니다.",
+      "source": "https://elojoweb.com.ar/contenido/1192/aumentan-lastarifasdetaxisyremisesenriotercerotraslaultimasesiondelconcejo",
+      "effective": "2026-05-14",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Córdoba",
+          "Cordoba",
+          "Córdoba Province",
+          "Provincia de Córdoba"
+        ],
+        "cities": [
+          "Río Tercero",
+          "Rio Tercero"
+        ]
+      }
+    },
+    {
+      "id": "AR-GENERALROCA",
+      "country": "AR",
+      "region": "헤네랄로카",
+      "regionEn": "GENERAL ROCA",
+      "population": 100000,
+      "lat": -39.0333,
+      "lng": -67.5833,
+      "radiusKm": 9,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 2275,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 226
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Tarifa nocturna",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 15.49,
+          "baseFare": 2616
+        }
+      ],
+      "note": "헤네랄로카 택시 요금입니다(2026-11-20 시행): 기본 2,275페소, 100m마다 226페소. 밤 22~06시는 기본 2,616페소, 100m마다 261페소입니다. 밤 시간대는 이웃 시폴레티 기준으로 보았고, 대기 요금은 확인하지 못했습니다.",
+      "source": "https://www.anroca.com.ar/noticias/2026/11/20/233484-aumento-la-tarifa-del-taxi-en-roca-cuales-son-los-nuevos-valores",
+      "effective": "2026-11-20",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Río Negro",
+          "Rio Negro",
+          "Río Negro Province",
+          "Provincia de Río Negro"
+        ],
+        "cities": [
+          "General Roca",
+          "Fiske Menuco"
+        ]
+      }
+    },
+    {
+      "id": "AR-VIEDMA",
+      "country": "AR",
+      "region": "비에드마",
+      "regionEn": "VIEDMA",
+      "population": 60000,
+      "lat": -40.8135,
+      "lng": -62.9967,
+      "radiusKm": 9,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 2668,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 168
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Tarifa nocturna",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 10.12,
+          "baseFare": 2960
+        }
+      ],
+      "note": "비에드마 택시 요금입니다(2026-07-01 시행): 기본 2,668페소, 100m마다 168페소. 밤 22~06시는 기본 2,960페소, 100m마다 185페소입니다. 장애인증(CUD)이 있으면 기본 2,400페소, 100m당 150페소입니다. 대기 요금은 확인하지 못했습니다.",
+      "source": "https://www.rionegro.com.ar/politica/nueva-suba-en-el-servicio-de-taxis-en-viedma-asi-quedaron-las-tarifas-4631783/",
+      "source2": "https://www.anbariloche.com.ar/noticias/2026/07/01/109990-aumento-la-tarifa-de-taxis-la-bajada-de-bandera-diurna-subio-a-mas-de-2600-pesos",
+      "effective": "2026-07-01",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Río Negro",
+          "Rio Negro",
+          "Río Negro Province",
+          "Provincia de Río Negro"
+        ],
+        "cities": [
+          "Viedma"
+        ]
+      }
+    },
+    {
+      "id": "AR-ESQUEL",
+      "country": "AR",
+      "region": "에스켈",
+      "regionEn": "ESQUEL",
+      "population": 37000,
+      "lat": -42.9115,
+      "lng": -71.3195,
+      "radiusKm": 9,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 2300,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 230
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 580,
+      "slowSpeedKmh": 15.13,
+      "surcharges": [
+        {
+          "name": "Tarifa nocturna",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 26.09,
+          "baseFare": 2900
+        }
+      ],
+      "note": "에스켈 택시 요금입니다(2026-04-10 시행): 기본 2,300페소, 100m마다 230페소, 대기 60초마다 580페소. 밤 22~06시는 기본 2,900페소, 100m마다 290페소입니다.",
+      "source": "https://concejo.esquel.ar/normativa/1890",
+      "source2": "https://www.elchubut.com.ar/esquel/2026-4-11-22-33-0-nuevo-aumento-para-taxis-y-remis-un-viaje-a-la-hoya-o-al-aeropuerto-ya-supera-los-40-mil-pesos",
+      "effective": "2026-04-10",
+      "verified": "2026-12-21",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Chubut",
+          "Chubut Province",
+          "Provincia de Chubut",
+          "Provincia del Chubut"
+        ],
+        "cities": [
+          "Esquel"
+        ]
+      }
+    },
+    {
+      "id": "AR-RAWSON",
+      "country": "AR",
+      "region": "로손",
+      "regionEn": "RAWSON",
+      "population": 32000,
+      "lat": -43.3002,
+      "lng": -65.1023,
+      "radiusKm": 7,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 1900,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 190
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 280,
+      "slowSpeedKmh": 8.84,
+      "surcharges": [
+        {
+          "name": "Tarifa nocturna",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 26.32,
+          "baseFare": 2130
+        }
+      ],
+      "note": "로손 택시 요금입니다(2026-04-22 시행): 기본 1,900페소, 100m마다 190페소, 대기 60초마다 280페소. 밤 22~06시는 기본 2,130페소, 100m마다 240페소입니다. 시외 도로는 km당 1,800페소(밤 2,130페소)입니다. 넉 달마다 휘발유값에 맞춰 조정하므로 실제 요금이 조금 더 높을 수 있습니다.",
+      "source": "https://www.elchubut.com.ar/rawson/2026-4-22-21-13-0-aumenta-la-tarifa-de-taxis",
+      "source2": "https://www.diariojornada.com.ar/415238/politica/aumento_de_la_tarifa_de_taxis",
+      "effective": "2026-04-22",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Chubut",
+          "Chubut Province",
+          "Provincia de Chubut",
+          "Provincia del Chubut"
+        ],
+        "cities": [
+          "Rawson"
+        ]
+      }
+    },
+    {
+      "id": "AR-PUERTOMADRYN",
+      "country": "AR",
+      "region": "푸에르토마드린",
+      "regionEn": "PUERTO MADRYN",
+      "population": 103000,
+      "lat": -42.7692,
+      "lng": -65.0385,
+      "radiusKm": 9,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 1800,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 180
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "푸에르토마드린 택시 요금입니다(2025-12-26 시행): 기본 1,800페소, 100m마다 180페소. 석 달마다 물가에 맞춰 오르는 요금이라 지금은 더 비쌀 수 있습니다. 차에 붙은 요금표를 확인하세요.",
+      "source": "https://diariojornada.com.ar/408464/magazine/en_puerto_madryn_los_taxis_aumentaron_la_tarifa",
+      "effective": "2025-12-26",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Chubut",
+          "Chubut Province",
+          "Provincia de Chubut",
+          "Provincia del Chubut"
+        ],
+        "cities": [
+          "Puerto Madryn"
+        ]
+      }
+    },
+    {
+      "id": "AR-CALETAOLIVIA",
+      "country": "AR",
+      "region": "칼레타올리비아",
+      "regionEn": "CALETA OLIVIA",
+      "population": 56000,
+      "lat": -46.4393,
+      "lng": -67.5281,
+      "radiusKm": 9,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 3632,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 130
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Tarifa nocturna",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 21.54,
+          "baseFare": 4441
+        }
+      ],
+      "note": "칼레타올리비아 택시 요금입니다(2026-10-27 시행): 기본 3,632페소, 100m마다 130페소. 밤 22~06시는 기본 4,441페소, 100m마다 158페소입니다. 대기 요금은 확인하지 못했습니다.",
+      "source": "https://examedia.com.ar/portada/post/88138294",
+      "source2": "https://movisur.com.ar/blog/viajar/cuanto-sale-el-kilometro-de-remis",
+      "effective": "2026-10-27",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Santa Cruz",
+          "Santa Cruz Province",
+          "Provincia de Santa Cruz"
+        ],
+        "cities": [
+          "Caleta Olivia"
+        ]
+      }
+    },
+    {
+      "id": "AR-USHUAIA",
+      "country": "AR",
+      "region": "우수아이아",
+      "regionEn": "USHUAIA",
+      "population": 83000,
+      "lat": -54.8019,
+      "lng": -68.303,
+      "radiusKm": 9,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 2100,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 110
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Tarifa nocturna",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 18.18,
+          "baseFare": 2550
+        },
+        {
+          "name": "Fines de semana y feriados",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 18.18,
+          "baseFare": 2550
+        }
+      ],
+      "note": "우수아이아 택시 요금입니다(2026-01-16 시행): 기본 2,100페소, 100m마다 110페소. 밤 22~06시와 주말·공휴일는 기본 2,550페소, 100m마다 130페소입니다. 단위 거리(100m)는 이전 요금 기사에서 확인했고, 밤 시간대는 일반 기준으로 보았습니다. 대기 요금은 확인하지 못했습니다.",
+      "source": "http://www.eldiariodelfindelmundo.com/noticias/2026/01/19/114384-municipio-autorizo-el-aumento-en-la-tarifa-de-taxis",
+      "source2": "https://noticiadetapa.com.ar/ajuste-tarifario-para-el-servicio-de-taxis-en-ushuaia/",
+      "effective": "2026-01-16",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Tierra del Fuego",
+          "Tierra del Fuego Province",
+          "Provincia de Tierra del Fuego",
+          "Tierra del Fuego, Antártida e Islas del Atlántico Sur"
+        ],
+        "cities": [
+          "Ushuaia"
+        ]
+      }
+    },
+    {
+      "id": "BR-VARGINHA",
+      "country": "BR",
+      "region": "바르지냐",
+      "regionEn": "VARGINHA",
+      "population": 136000,
+      "lat": -21.5514,
+      "lng": -45.4303,
+      "radiusKm": 9,
+      "currency": "BRL",
+      "symbol": "R$",
+      "decimals": 2,
+      "baseFare": 9.8,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 13.57,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 8.76,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 5.58,
+      "surcharges": [
+        {
+          "name": "Bandeira 2 (dezembro, o dia todo)",
+          "startHour": 0,
+          "endHour": 24,
+          "percent": 14.93
+        }
+      ],
+      "note": "바르지냐 택시 요금입니다: 기본 9.80헤알, km당 7.37헤알(반데이라 2는 8.47헤알), 대기 시간당 41.10헤알. 2026년 12월 한 달은 시 명령 12,767호에 따라 하루 종일 반데이라 2입니다.",
+      "source": "https://www.ocorvoveloz.com.br/2026/12/varginha-taxi-roda-o-mes-inteiro-na.html",
+      "effective": "2026-12-01",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Minas Gerais",
+          "State of Minas Gerais",
+          "MG"
+        ],
+        "cities": [
+          "Varginha"
+        ]
+      },
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "surcharges": [
+              {
+                "name": "Bandeira 2",
+                "startHour": 22,
+                "endHour": 6,
+                "percent": 14.93
+              },
+              {
+                "name": "Bandeira 2 (domingo/feriado)",
+                "startHour": 6,
+                "endHour": 22,
+                "days": [
+                  0
+                ],
+                "percent": 14.93
+              }
+            ],
+            "note": "바르지냐 택시 요금입니다: 기본 9.80헤알, km당 7.37헤알(반데이라 2는 8.47헤알), 대기 시간당 41.10헤알. 반데이라 2 시간대(밤 22~06시, 일요일·공휴일)는 브라질의 일반 기준으로 보았습니다."
+          }
+        }
+      ]
     }
   ]
 }
