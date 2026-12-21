@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 388,
+  "version": 389,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -36684,12 +36684,12 @@
       "currency": "INR",
       "symbol": "₹",
       "decimals": 0,
-      "baseFare": 30,
+      "baseFare": 31,
       "baseDistanceM": 1500,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 50,
+          "unitM": 47.62,
           "fare": 1
         }
       ],
@@ -36704,10 +36704,9 @@
           "percent": 25
         }
       ],
-      "note": "푸네에는 뭄바이식 검정·노랑 미터 택시가 없어 푸네 RTA의 오토릭샤 요금을 씁니다: 처음 1.5km 30루피, 이후 km당 20루피, 자정~오전 5시 25% 할증(푸네·핌프리친치와드, 2026년 9월 1일 시행). 미터 재설정 기한(2027년 2월 말) 전에는 요금표로 계산하며, 큰 짐 1개당 3루피와 대기 요금은 반영하지 못했습니다.",
-      "source": "https://www.thebridgechronicle.com/pune/pune-pcmc-auto-rickshaw-fare-hike-september-1-base-fare-rs30-agn97",
-      "effective": "2026-09-01",
-      "verified": "2026-11-22",
+      "note": "푸네 RTA가 정한 검정·노랑 미터 택시 요금입니다: 처음 1.5km 31루피, 이후 km당 21루피. 에어컨 택시(Cool Cab)는 37루피와 25루피입니다. 자정~오전 5시 25% 할증은 푸네 오토릭샤 규정을 따랐고, 대기 요금은 반영하지 못했습니다. 길에서는 오토릭샤가 더 흔하며, 오토릭샤는 처음 1.5km 30루피, 이후 km당 20루피입니다.",
+      "source": "https://www.freepressjournal.in/pune/pay-more-for-pune-cabs-from-new-year-as-rta-hikes-taxi-fares",
+      "verified": "2026-12-21",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -36726,7 +36725,24 @@
           "Navi Mumbai",
           "Lonavala"
         ]
-      }
+      },
+      "source2": "https://mypunepulse.com/travelling-in-pune-set-to-cost-more-taxi-and-app-based-cab-fares-rise-from-january-1/",
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "baseFare": 33,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 45.45,
+                "fare": 1
+              }
+            ],
+            "note": "푸네 RTA가 정한 검정·노랑 미터 택시 요금입니다(2027년 1월 1일 시행): 처음 1.5km 33루피, 이후 km당 22루피. 에어컨 택시(Cool Cab)는 39루피와 26루피, 앱으로 부르는 차는 처음 3km 78루피(세단 87루피), 이후 km당 26루피(세단 29루피)입니다. 미터를 새 요금으로 맞춘 차만 새 요금을 받을 수 있습니다(2027년 2월 28일까지). 자정~오전 5시 25% 할증은 푸네 오토릭샤 규정을 따랐고, 대기 요금은 반영하지 못했습니다. 길에서는 오토릭샤가 더 흔하며, 오토릭샤는 처음 1.5km 30루피, 이후 km당 20루피입니다."
+          }
+        }
+      ]
     },
     {
       "id": "IN-KOCHI",
@@ -156303,22 +156319,22 @@
       "symbol": "Rs",
       "symbolAfter": false,
       "decimals": 0,
-      "baseFare": 275,
+      "baseFare": 135,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 50,
-          "fare": 10
+          "unitM": 22.22,
+          "fare": 1
         }
       ],
       "timeUnitSec": 60,
       "timeFare": 10,
       "slowSpeedKmh": 5,
       "surcharges": [],
-      "note": "신드 주정부가 노란·검은 택시와 릭샤의 km당 요금을 고시하는 제도는 있지만(마지막 확인된 고시는 2008년 km당 9~11루피, 2015년 8% 인하), 그 뒤 새 금액은 고시되지 않았고 지금은 운전사와 흥정하거나 Yango·inDrive 같은 앱이 요금을 정합니다. Numbeo 이용자 제보 평균(2026-11-20)을 참고 요금으로 씁니다: 기본 275루피 + km당 200루피, 대기 1시간 600루피.",
-      "source": "https://www.numbeo.com/cost-of-living/in/Karachi?displayCurrency=PKR",
-      "effective": "2026-11-20",
+      "note": "카라치에는 지금 쓰이는 공식 택시 요금표가 없고, 타기 전에 값을 정하거나 앱 요금을 씁니다. 그래서 파키스탄 호출 회사 Shareide가 공시한 에어컨 승용차 요금(2026년 12월 18일 시행)을 참고값으로 씁니다: 기본 135루피 + km당 45루피, 최소 420루피. 일반 승용차는 더 쌉니다(기본 80루피 + km당 22루피, 최소 120루피). 대기 요금은 금액이 공시되지 않아 이용자 제보 평균(시간당 600루피)을 씁니다. 길에서 잡는 택시는 더 비싸게 부를 수 있습니다.",
+      "source": "https://shareide.com/cities/karachi",
+      "effective": "2026-12-18",
       "confidence": "low",
       "region": "카라치",
       "regionEn": "KARACHI",
@@ -156327,7 +156343,10 @@
       },
       "lat": 24.8607,
       "lng": 67.0011,
-      "radiusKm": 40
+      "radiusKm": 40,
+      "minFare": 420,
+      "verified": "2026-12-21",
+      "source2": "https://yango.com/en_pk/"
     },
     {
       "id": "PK-LAHORE",
@@ -156342,21 +156361,21 @@
       "symbol": "Rs",
       "symbolAfter": false,
       "decimals": 0,
-      "baseFare": 250,
+      "baseFare": 135,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 50,
-          "fare": 10
+          "unitM": 22.22,
+          "fare": 1
         }
       ],
       "timeUnitSec": 72,
       "timeFare": 10,
       "slowSpeedKmh": 2.5,
       "surcharges": [],
-      "note": "라호르에는 지금 쓰이는 공식 택시 요금표가 없고, 타기 전에 값을 정하거나 앱(Yango·inDrive 등) 요금을 씁니다. 이용자 제보 평균을 참고값으로 씁니다: 기본 250루피 + km당 200루피, 대기 1시간 500루피. 실제와 다를 수 있습니다.",
-      "source": "https://www.numbeo.com/taxi-fare/in/Lahore",
+      "note": "라호르에는 지금 쓰이는 공식 택시 요금표가 없고, 타기 전에 값을 정하거나 앱 요금을 씁니다. 그래서 파키스탄 호출 회사 Shareide가 공시한 에어컨 승용차 요금(2026년 12월 18일 시행)을 참고값으로 씁니다: 기본 135루피 + km당 45루피, 최소 420루피. 일반 승용차는 더 쌉니다(기본 80루피 + km당 22루피, 최소 120루피). 대기 요금은 금액이 공시되지 않아 이용자 제보 평균(시간당 500루피)을 씁니다. 길에서 잡는 택시는 더 비싸게 부를 수 있습니다.",
+      "source": "https://shareide.com/cities/lahore",
       "effective": "2026-12-18",
       "confidence": "low",
       "match": {
@@ -156364,7 +156383,10 @@
           "Lahore",
           "لاہور"
         ]
-      }
+      },
+      "minFare": 420,
+      "verified": "2026-12-21",
+      "source2": "https://yango.com/en_pk/"
     },
     {
       "id": "PK-ISLAMABAD",
@@ -156379,21 +156401,21 @@
       "symbol": "Rs",
       "symbolAfter": false,
       "decimals": 0,
-      "baseFare": 350,
+      "baseFare": 135,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 45.45,
-          "fare": 10
+          "unitM": 22.22,
+          "fare": 1
         }
       ],
       "timeUnitSec": 80,
       "timeFare": 10,
       "slowSpeedKmh": 2.05,
       "surcharges": [],
-      "note": "이슬라마바드에는 지금 쓰이는 공식 택시 요금표가 없고, 타기 전에 값을 정하거나 앱(Yango·inDrive 등) 요금을 씁니다. 이용자 제보 평균을 참고값으로 씁니다: 기본 350루피 + km당 220루피, 대기 1시간 450루피. 실제와 다를 수 있습니다.",
-      "source": "https://www.numbeo.com/taxi-fare/in/Islamabad",
+      "note": "이슬라마바드에는 지금 쓰이는 공식 택시 요금표가 없고, 타기 전에 값을 정하거나 앱 요금을 씁니다. 그래서 파키스탄 호출 회사 Shareide가 공시한 에어컨 승용차 요금(2026년 12월 18일 시행)을 참고값으로 씁니다: 기본 135루피 + km당 45루피, 최소 420루피. 일반 승용차는 더 쌉니다(기본 80루피 + km당 22루피, 최소 120루피). 대기 요금은 금액이 공시되지 않아 이용자 제보 평균(시간당 450루피)을 씁니다. 길에서 잡는 택시는 더 비싸게 부를 수 있습니다.",
+      "source": "https://shareide.com/cities/islamabad",
       "effective": "2026-12-18",
       "confidence": "low",
       "match": {
@@ -156401,7 +156423,10 @@
           "Islamabad",
           "اسلام آباد"
         ]
-      }
+      },
+      "minFare": 420,
+      "verified": "2026-12-21",
+      "source2": "https://yango.com/en_pk/"
     },
     {
       "id": "PK-RAWALPINDI",
@@ -156416,21 +156441,21 @@
       "symbol": "Rs",
       "symbolAfter": false,
       "decimals": 0,
-      "baseFare": 250,
+      "baseFare": 135,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 101.52,
-          "fare": 10
+          "unitM": 22.22,
+          "fare": 1
         }
       ],
       "timeUnitSec": 42.35,
       "timeFare": 10,
       "slowSpeedKmh": 8.63,
       "surcharges": [],
-      "note": "라왈핀디에는 지금 쓰이는 공식 택시 요금표가 없고, 타기 전에 값을 정하거나 앱(Yango·inDrive 등) 요금을 씁니다. 이용자 제보 평균을 참고값으로 씁니다: 기본 250루피 + km당 98.5루피, 대기 1시간 850루피. 실제와 다를 수 있습니다.",
-      "source": "https://www.numbeo.com/taxi-fare/in/Rawalpindi",
+      "note": "라왈핀디에는 지금 쓰이는 공식 택시 요금표가 없고, 타기 전에 값을 정하거나 앱 요금을 씁니다. 그래서 파키스탄 호출 회사 Shareide가 공시한 에어컨 승용차 요금(2026년 12월 18일 시행)을 참고값으로 씁니다: 기본 135루피 + km당 45루피, 최소 420루피. 일반 승용차는 더 쌉니다(기본 80루피 + km당 22루피, 최소 120루피). 대기 요금은 금액이 공시되지 않아 이용자 제보 평균(시간당 850루피)을 씁니다. 길에서 잡는 택시는 더 비싸게 부를 수 있습니다.",
+      "source": "https://shareide.com/cities/rawalpindi",
       "effective": "2026-12-18",
       "confidence": "low",
       "match": {
@@ -156438,7 +156463,10 @@
           "Rawalpindi",
           "راولپنڈی"
         ]
-      }
+      },
+      "minFare": 420,
+      "verified": "2026-12-21",
+      "source2": "https://yango.com/en_pk/"
     },
     {
       "id": "PK-PESHAWAR",
@@ -156453,21 +156481,21 @@
       "symbol": "Rs",
       "symbolAfter": false,
       "decimals": 0,
-      "baseFare": 300,
+      "baseFare": 135,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 50,
-          "fare": 10
+          "unitM": 22.22,
+          "fare": 1
         }
       ],
       "timeUnitSec": 90,
       "timeFare": 10,
       "slowSpeedKmh": 2,
       "surcharges": [],
-      "note": "페샤와르에는 지금 쓰이는 공식 택시 요금표가 없고, 타기 전에 값을 정하거나 앱(Yango·inDrive 등) 요금을 씁니다. 이용자 제보 평균을 참고값으로 씁니다: 기본 300루피 + km당 200루피, 대기 1시간 400루피. 실제와 다를 수 있습니다.",
-      "source": "https://www.numbeo.com/taxi-fare/in/Peshawar",
+      "note": "페샤와르에는 지금 쓰이는 공식 택시 요금표가 없고, 타기 전에 값을 정하거나 앱 요금을 씁니다. 그래서 파키스탄 호출 회사 Shareide가 공시한 에어컨 승용차 요금(2026년 12월 18일 시행)을 참고값으로 씁니다: 기본 135루피 + km당 45루피, 최소 420루피. 일반 승용차는 더 쌉니다(기본 80루피 + km당 22루피, 최소 120루피). 대기 요금은 금액이 공시되지 않아 이용자 제보 평균(시간당 400루피)을 씁니다. 길에서 잡는 택시는 더 비싸게 부를 수 있습니다.",
+      "source": "https://shareide.com/cities/peshawar",
       "effective": "2026-12-18",
       "confidence": "low",
       "match": {
@@ -156475,7 +156503,10 @@
           "Peshawar",
           "پشاور"
         ]
-      }
+      },
+      "minFare": 420,
+      "verified": "2026-12-21",
+      "source2": "https://yango.com/en_pk/"
     },
     {
       "id": "AF-KABUL",
