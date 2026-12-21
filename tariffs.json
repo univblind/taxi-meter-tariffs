@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 430,
+  "version": 431,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -187061,11 +187061,11 @@
       "timeFare": 0.01,
       "slowSpeedKmh": 10,
       "surcharges": [],
-      "note": "포크샤니의 최고 요금입니다(참고용): 2026년 5월에 시의회가 새 최고 요금을 정했고, 시가 낸 안은 km당 6.50레우였습니다(통과된 결정문의 숫자는 확인하지 못했습니다). 밤에는 50%까지 더 받을 수 있습니다. 기본요금은 km 요금과 같고 대기는 시간당 65레우입니다. 회사가 이보다 싸게 받을 수 있으니 차 문에 적힌 값을 확인하세요.",
-      "source": "https://www.focsani.info/fisiere/userfiles/proiecte%20act%20noirmativ/PH_tarif_taxi_2026.pdf",
-      "effective": "2026-05",
-      "verified": "2026-12-21",
-      "confidence": "low",
+      "note": "포크샤니 시의회가 정한 최고 요금입니다(시의회 결정 187/2026, 2026년 5월 14일): km당 6.50레우(부가세 포함). 시작 요금은 km 요금과 같고, 대기 요금은 시간당 km 요금의 10배(65레우)입니다. 밤 요금은 낮의 최대 1.5배까지 받을 수 있지만 회사마다 달라 앱에는 더하지 않았습니다. 회사가 이보다 싸게 받을 수 있으니 차 문에 적힌 값을 확인하세요.",
+      "source": "https://eportal.focsani.info/dm_focsani/2026/hotarari.nsf/9FBB8E67CDB19D1FC2258E03003CA5E0/%24FILE/Foc%C8%99ani%2C%20HCL%20187%20din%20%2014%20mai%20%202026.pdf",
+      "effective": "2026-05-14",
+      "verified": "2026-12-22",
+      "confidence": "high",
       "match": {
         "regions": [
           "Vrancea County",
@@ -187076,7 +187076,8 @@
           "Focşani",
           "Focsani"
         ]
-      }
+      },
+      "source2": "https://www.focsani.info/fisiere/userfiles/proiecte%20act%20noirmativ/PH_tarif_taxi_2026.pdf"
     },
     {
       "id": "RO-RAMNICUVALCEA",
@@ -187135,32 +187136,31 @@
       "symbol": "lei",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 3.2,
+      "baseFare": 4,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 3.13,
+          "unitM": 2.5,
           "fare": 0.01
         }
       ],
-      "timeUnitSec": 1.13,
+      "timeUnitSec": 0.9,
       "timeFare": 0.01,
       "slowSpeedKmh": 10,
       "surcharges": [
         {
-          "name": "Tarif de noapte 22-6",
+          "name": "Tarif de noapte",
           "startHour": 22,
           "endHour": 6,
-          "percent": 12.5,
-          "baseFare": 3.6
+          "percent": 12.5
         }
       ],
-      "note": "바슬루이 시의회가 정한 최고 요금입니다(2022년 결정, 2026년 1월에도 시행 중): 낮 기본·km당 3.20레우, 대기 시간당 32레우, 밤(22~6시) 3.60레우. 2026년 1월에 4.00·4.50레우로 올리는 안이 나왔지만 통과됐는지 확인하지 못했으니, 25%쯤 더 나올 수 있습니다.",
-      "source": "https://www.monitoruldevaslui.ro/2026/01/se-scumpesc-calatoriile-cu-taxiul-in-vaslui/",
-      "effective": "2026-01",
-      "verified": "2026-12-21",
-      "confidence": "low",
+      "note": "바슬루이 시의회가 정한 최고 요금입니다(시의회 결정 3/2026, 2026년 1월 29일 의결): 낮(6~22시) km당 4레우, 밤(22~6시) km당 4.50레우(부가세 포함). 시작 요금은 km 요금과 같고, 대기 요금은 시간당 km 요금의 10배(낮 40레우)로 계산했습니다(루마니아 택시법의 방식). 회사가 이보다 싸게 받을 수 있으니 차 문에 적힌 값을 확인하세요.",
+      "source": "https://primariavaslui.ro/hcl-nr-003-din-29-01-2026-2/",
+      "effective": "2026-02",
+      "verified": "2026-12-22",
+      "confidence": "high",
       "match": {
         "regions": [
           "Vaslui County",
@@ -187169,7 +187169,8 @@
         "cities": [
           "Vaslui"
         ]
-      }
+      },
+      "source2": "https://www.monitoruldevaslui.ro/2026/01/se-scumpesc-calatoriile-cu-taxiul-in-vaslui/"
     },
     {
       "id": "RO-SLATINA",
