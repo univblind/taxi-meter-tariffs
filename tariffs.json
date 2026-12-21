@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 412,
+  "version": 413,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -70708,10 +70708,10 @@
       "timeFare": 0.1,
       "slowSpeedKmh": 12,
       "surcharges": [],
-      "note": "킬 택시 요금(참고용)입니다(2024-01-01 기준). 기본 4.10유로, 2km까지 km당 2.50유로, 6km까지 km당 2.30유로, 그 뒤 km당 1.70유로, 대기 시간당 30유로입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.taxirechner.de/ort/kiel-24103.html",
+      "note": "킬 시의 공식 택시 규정(2024년 1월 1일 시행)입니다: 기본 4.10유로, 2km까지 km당 2.50유로, 6km까지 2.30유로, 그 뒤 1.70유로, 대기 1시간 30유로. 밤과 휴일에도 같습니다. 다섯 명 이상 타면 6유로가 붙습니다. 짐·대형 택시 추가금은 반영하지 않았습니다.",
+      "source": "https://www.lvsh-taxi-mietwagen.de/files/pepesale/content/pdf/Tarifverordnungen/Kiel_20240101.pdf",
       "effective": "2024-01-01",
-      "confidence": "low",
+      "confidence": "high",
       "match": {
         "regions": [
           "Schleswig-Holstein"
@@ -70719,7 +70719,8 @@
         "cities": [
           "Kiel"
         ]
-      }
+      },
+      "verified": "2026-12-22"
     },
     {
       "id": "DE-CHEMNITZ",
@@ -71274,7 +71275,7 @@
           "name": "Nacht",
           "startHour": 22,
           "endHour": 6,
-          "percent": 31.98,
+          "percent": 4.7,
           "baseFare": 4
         },
         {
@@ -71284,14 +71285,14 @@
           "days": [
             0
           ],
-          "percent": 31.98,
+          "percent": 4.7,
           "baseFare": 4
         }
       ],
-      "note": "로스토크 택시 요금(참고용)입니다(2022-11-01 기준). 기본 3.90유로, 2km까지 km당 4.10유로, 그 뒤 km당 2.20유로, 대기 시간당 38유로입니다. 22~6시 기본 4유로, 2km까지 km당 4.30유로, 그 뒤 km당 3.50유로 / 일요일 하루 종일 기본 4유로, 2km까지 km당 4.30유로, 그 뒤 km당 3.50유로. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.taxirechner.de/ort/rostock-18055.html",
+      "note": "로스토크 택시 회사가 공시한 요금입니다(2022년 11월부터): 기본 3.90유로, 2km까지 km당 4.10유로, 그 뒤 2.20유로, 대기 1시간 38유로. 밤 22~6시와 일요일·공휴일은 기본 4유로, 2km까지 4.30유로, 그 뒤 2.30유로. 다섯 명 이상 타면 8유로가 붙습니다. 짐·대형 택시 추가금은 반영하지 않았습니다.",
+      "source": "https://www.citytaxirostock.de/tarife/",
       "effective": "2022-11-01",
-      "confidence": "low",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Mecklenburg-Vorpommern",
@@ -71300,7 +71301,8 @@
         "cities": [
           "Rostock"
         ]
-      }
+      },
+      "verified": "2026-12-22"
     },
     {
       "id": "DE-KASSEL",
@@ -72945,10 +72947,10 @@
       "timeFare": 0.2,
       "slowSpeedKmh": 16.36,
       "surcharges": [],
-      "note": "다름슈타트 택시 요금(참고용)입니다(2022-09-01 기준). 기본 4유로, km당 2.20유로, 대기 시간당 36유로입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.taxi-rechner.de/taxitarif-darmstadt/16",
+      "note": "다름슈타트 택시 회사가 공시한 요금입니다(2022년 9월부터): 기본 4유로, km당 2.20유로, 대기 1시간 36유로. 밤낮 요금이 같습니다. 다섯 명 이상 타면 8유로가 붙습니다. 짐·대형 택시 추가금은 반영하지 않았습니다.",
+      "source": "https://www.taxiservice-darmstadt.de/taxitarif-darmstadt/",
       "effective": "2022-09-01",
-      "confidence": "low",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Hesse",
@@ -72957,7 +72959,8 @@
         "cities": [
           "Darmstadt"
         ]
-      }
+      },
+      "verified": "2026-12-22"
     },
     {
       "id": "DE-HEIDELBERG",
@@ -79781,10 +79784,10 @@
           "baseFare": 4.9
         }
       ],
-      "note": "슈베린 택시 요금(참고용)입니다(2026-01-01 기준). 기본 4.50유로, 2km까지 km당 4유로, 4km까지 km당 3.50유로, 그 뒤 km당 2.30유로, 대기 시간당 45유로입니다. 22~6시 기본 4.90유로, 2km까지 km당 4.30유로, 4km까지 km당 3.90유로, 그 뒤 km당 2.40유로 / 일요일 6~22시 기본 4.90유로, 2km까지 km당 4.30유로, 4km까지 km당 3.90유로, 그 뒤 km당 2.40유로. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 슈베린 택시 요금의 참고용 값입니다. 요금 안내 사이트 두 곳이 같은 낮 요금을 싣고 있습니다(2026년 1월 1일부터): 기본 4.50유로, 2km까지 km당 4유로, 4km까지 3.50유로, 그 뒤 2.30유로, 대기 시간당 45유로. 밤 22~6시와 일요일은 기본 4.90유로, km당 4.30유로·3.90유로이고, 4km 뒤 요금은 두 사이트가 달라(2.20유로와 2.40유로) 2.40유로로 넣었습니다. 시의 조례 원문은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.taxi-rechner.de/taxitarif-schwerin/118",
+      "note": "슈베린 택시 회사가 공시하고 지역 언론이 보도한 요금입니다(2026년 1월 1일부터): 기본 4.50유로, 2km까지 km당 4유로, 4km까지 3.50유로, 그 뒤 2.30유로, 대기 1시간 45유로. 밤 22~6시와 일요일·공휴일은 기본 4.90유로, 2km까지 4.30유로, 4km까지 3.90유로, 그 뒤 2.40유로. 다섯 명 이상 타면 8유로가 붙습니다. 짐·대형 택시 추가금은 반영하지 않았습니다.",
+      "source": "https://www.wm-reisedienst.de/taxi-schwerin/taxipreise",
       "effective": "2026-01-01",
-      "confidence": "low",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Mecklenburg-Vorpommern",
@@ -79796,7 +79799,9 @@
         "exclude": [
           "Alt Schwerin"
         ]
-      }
+      },
+      "verified": "2026-12-22",
+      "source2": "https://schwerin.news/2025/11/03/preis-lawine-rollt-an-was-sich-2026-fur-taxi-kunden-in-schwerin-andert/"
     },
     {
       "id": "DE-KAISERSLAUTERN",
@@ -80204,10 +80209,10 @@
           "baseFare": 6.8
         }
       ],
-      "note": "뤼네부르크 택시 요금(참고용)입니다(2026-04-01 기준). 기본 4.90유로, km당 3유로, 대기 시간당 42유로입니다. 23~6시 기본 6.80유로. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 뤼네부르크 택시 요금의 참고용 값입니다. 요금 안내 사이트 두 곳이 같은 낮 요금을 싣고 있습니다(2026년 4월부터): 기본 4.90유로(밤 23~6시는 6.80유로), km당 3유로, 대기 시간당 42유로. 대형 택시는 7유로가 더 붙습니다. 조례 원문은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.taxi-rechner.de/taxitarif-luneburg/103",
+      "note": "뤼네부르크 군의 공식 규정(2026년 4월 1일 시행)입니다: 기본 4.90유로(밤 23~6시 6.80유로), km당 3유로, 대기 1시간 42유로. 다섯 명 이상 타면 7유로가 붙습니다. 시내는 규정이 따로 있는데, 요금 안내 사이트들은 같은 값을 싣고 있습니다. 짐·대형 택시 추가금은 반영하지 않았습니다.",
+      "source": "https://www.hansestadt-lueneburg.de/_Resources/Persistent/1/1/d/8/11d88a85dee4e55250caeceb712843b5b7aae98b/32_08%20Taxenverordnung%20Landkreis%2001%2004%202026.pdf",
       "effective": "2026-04-01",
-      "confidence": "low",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Niedersachsen",
@@ -80221,7 +80226,7 @@
           "Burg"
         ]
       },
-      "verified": "2026-12-21",
+      "verified": "2026-12-22",
       "upcoming": [
         {
           "effective": "2027-01-01",
@@ -80363,30 +80368,32 @@
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 9,
+      "timeUnitSec": 8,
       "timeFare": 0.1,
-      "slowSpeedKmh": 14.82,
+      "slowSpeedKmh": 16.67,
       "surcharges": [
         {
-          "name": "Nachttarif 22-06",
+          "name": "Nacht 22-6",
           "startHour": 22,
           "endHour": 6,
-          "percent": 7.87
+          "percent": 7.87,
+          "baseFare": 4.6
         },
         {
-          "name": "Nachttarif Sonntag",
-          "startHour": 6,
-          "endHour": 22,
+          "name": "Sonn- und Feiertage (holidays)",
+          "startHour": 0,
+          "endHour": 24,
           "days": [
             0
           ],
-          "percent": 7.87
+          "percent": 7.87,
+          "baseFare": 4.6
         }
       ],
-      "note": "노르더슈테트(제게베르크 군) 택시 요금(참고용)입니다(2025-05-01 기준). 기본 4.40유로, 3km까지 km당 2.70유로, 그 뒤 km당 2.40유로, 대기 시간당 40유로입니다. 22~6시 3km까지 km당 2.90유로, 그 뒤 km당 2.60유로 / 일요일 6~22시 3km까지 km당 2.90유로, 그 뒤 km당 2.60유로. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 노르더슈테트(제게베르크 군) 택시 요금의 참고용 값입니다. 요금 안내 사이트 두 곳이 같은 낮 요금을 싣고 있습니다(2025년 5월부터): 기본 4.40유로, 3km까지 km당 2.70유로, 그 뒤 2.40유로. 밤 22~6시와 일요일은 km당 2.90유로·2.60유로입니다. 대기 요금은 두 사이트가 달라(시간당 45유로와 40유로) 40유로로 넣었습니다. 조례 원문은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.taxi-rechner.de/taxitarif-segeberg/149",
+      "note": "노르더슈테트가 속한 제게베르크 군의 공식 규정(2025년 5월 1일 시행)입니다: 기본 4.40유로, 3km까지 km당 2.70유로, 그 뒤 2.40유로, 대기 1시간 45유로. 밤 22~6시와 일요일·공휴일은 기본 4.60유로, 3km까지 2.90유로, 그 뒤 2.60유로. 다섯 명 이상 타면 10유로가 붙습니다. 짐·대형 택시 추가금은 반영하지 않았습니다.",
+      "source": "https://www.lvsh-taxi-mietwagen.de/files/pepesale/content/pdf/Tarifverordnungen/Segeberg_20250501.pdf",
       "effective": "2025-05-01",
-      "confidence": "low",
+      "confidence": "high",
       "match": {
         "regions": [
           "Schleswig-Holstein"
@@ -80400,7 +80407,8 @@
         "exclude": [
           "Burg"
         ]
-      }
+      },
+      "verified": "2026-12-22"
     },
     {
       "id": "DE-VILLINGEN",
@@ -80449,10 +80457,10 @@
           "percent": 9.31
         }
       ],
-      "note": "필링겐슈베닝겐(슈바르츠발트바르 군) 택시 요금(참고용)입니다(2023-06-01 기준). 기본 5유로, 5km까지 km당 3.10유로, 그 뒤 km당 2.60유로, 대기 시간당 38유로입니다. 22~6시 5km까지 km당 3.20유로, 그 뒤 km당 3유로 / 일요일 6~22시 5km까지 km당 3.20유로, 그 뒤 km당 3유로. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 필링겐슈베닝겐(슈바르츠발트바르 군) 택시 요금의 참고용 값입니다. 요금 안내 사이트 두 곳이 같은 낮 요금을 싣고 있습니다(2023년 6월부터): 기본 5유로, 5km까지 km당 3.10유로, 그 뒤 2.60유로, 대기 시간당 38유로. 밤 22~6시와 일요일은 km당 3.20유로·3유로입니다. 대형 택시는 8.50유로가 더 붙습니다. 조례 원문은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.taxi-rechner.de/taxitarif-schwarzwald-baar/140",
+      "note": "필링겐슈베닝겐 택시 회사가 공시한 슈바르츠발트바르 군의 공식 요금입니다(2023년 6월 1일부터): 기본 5유로, 5km까지 km당 3.10유로, 그 뒤 2.60유로, 대기 1시간 38유로. 밤 22~6시와 일요일·공휴일은 5km까지 3.20유로, 그 뒤 3유로. 다섯 명 이상 타면 기본 8.50유로에 km 요금도 더 비쌉니다. 짐·대형 택시 추가금은 반영하지 않았습니다.",
+      "source": "https://www.taximaxivs.de/preise/",
       "effective": "2023-06-01",
-      "confidence": "low",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Baden-Württemberg"
@@ -80470,7 +80478,8 @@
           "Berg",
           "Schwenningen"
         ]
-      }
+      },
+      "verified": "2026-12-22"
     },
     {
       "id": "DE-NEUMUENSTER",
@@ -86361,11 +86370,11 @@
           "baseFare": 4.6
         }
       ],
-      "note": "제게베르크 택시 요금입니다(2025-05-01 기준). 기본 4.40유로, 3km까지 km당 2.70유로, 그 뒤 km당 2.40유로, 대기 시간당 45유로입니다. 22~6시 기본 4.60유로, 3km까지 km당 2.90유로, 그 뒤 km당 2.60유로 / 일요일 하루 종일 기본 4.60유로, 3km까지 km당 2.90유로, 그 뒤 km당 2.60유로. 제게베르크 군(바트제게베르크·칼텐키르헨·헨슈테트울츠부르크 등, 노르더슈테트 시는 따로) 택시 요금입니다(2025년 5월부터, 택시 업계 자료 두 곳이 같은 값을 싣고 있음): 기본 4.40유로, 3km까지 km당 2.70유로, 그 뒤 2.40유로, 대기 시간당 45유로. 밤 22~6시와 일요일·공휴일은 기본 4.60유로, 3km까지 km당 2.90유로, 그 뒤 2.60유로입니다. 대형 택시는 10유로가 붙습니다(반영하지 않음). 군 규정 원문은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.derinnenspiegel.de/taxitarife/uebersicht/schleswig-holstein.php",
+      "note": "제게베르크 군의 공식 규정(2025년 5월 1일 시행)입니다: 기본 4.40유로, 3km까지 km당 2.70유로, 그 뒤 2.40유로, 대기 1시간 45유로. 밤 22~6시와 일요일·공휴일은 기본 4.60유로, 3km까지 2.90유로, 그 뒤 2.60유로. 다섯 명 이상 타면 10유로가 붙습니다. 짐·대형 택시 추가금은 반영하지 않았습니다.",
+      "source": "https://www.lvsh-taxi-mietwagen.de/files/pepesale/content/pdf/Tarifverordnungen/Segeberg_20250501.pdf",
       "effective": "2025-05-01",
-      "verified": "2026-12-21",
-      "confidence": "medium",
+      "verified": "2026-12-22",
+      "confidence": "high",
       "match": {
         "regions": [
           "Schleswig-Holstein"
@@ -86533,11 +86542,11 @@
           "baseFare": 5.5
         }
       ],
-      "note": "렌츠부르크에커른푀르데 택시 요금입니다(2026-03-01 기준). 기본 5유로, 3km까지 km당 2.70유로, 그 뒤 km당 2.40유로, 대기 시간당 45유로입니다. 23~6시 기본 5.50유로, 3km까지 km당 2.90유로, 그 뒤 km당 2.60유로 / 일요일 하루 종일 기본 5.50유로, 3km까지 km당 2.90유로, 그 뒤 km당 2.60유로. 렌츠부르크에커른푀르데 군(렌츠부르크·에커른푀르데 등) 택시 요금입니다(2026년 3월부터, 택시 업계 자료 두 곳이 같은 값을 싣고 있음): 기본 5.00유로, 3km까지 km당 2.70유로, 그 뒤 2.40유로, 대기 시간당 45유로. 밤 23~6시와 일요일·공휴일은 기본 5.50유로, 3km까지 km당 2.90유로, 그 뒤 2.60유로입니다. 대형 택시는 10유로가 붙습니다(반영하지 않음). 군 규정 원문은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.derinnenspiegel.de/taxitarife/uebersicht/schleswig-holstein.php",
+      "note": "렌츠부르크에커른푀르데 군의 공식 규정(2026년 3월 시행)입니다: 기본 5유로, 3km까지 km당 2.70유로, 그 뒤 2.40유로, 대기 1시간 45유로. 밤 23~6시와 일요일·공휴일은 기본 5.50유로, 3km까지 2.90유로, 그 뒤 2.60유로. 다섯 명 이상 타면 10유로가 붙습니다. 짐·대형 택시 추가금은 반영하지 않았습니다.",
+      "source": "https://www.lvsh-taxi-mietwagen.de/files/pepesale/content/pdf/Tarifverordnungen/Rendsburg_Eckernf%C3%B6rde_20260301.pdf",
       "effective": "2026-03-01",
-      "verified": "2026-12-21",
-      "confidence": "medium",
+      "verified": "2026-12-22",
+      "confidence": "high",
       "match": {
         "regions": [
           "Schleswig-Holstein"
@@ -88275,11 +88284,11 @@
           "baseFare": 4.8
         }
       ],
-      "note": "디트마르셴 택시 요금입니다(2026-06-01 기준). 기본 4.80유로, 3km까지 km당 3유로, 그 뒤 km당 2.50유로, 대기 시간당 45유로입니다. 22~6시 3km까지 km당 3.20유로, 그 뒤 km당 2.70유로 / 일요일 하루 종일 3km까지 km당 3.20유로, 그 뒤 km당 2.70유로. 디트마르셴 군(하이데·브룬스뷔텔·멜도르프·뷔줌 등) 택시 요금입니다(2026년 6월부터, 택시 업계 자료 두 곳이 같은 값을 싣고 있음): 기본 4.80유로, 3km까지 km당 3.00유로, 그 뒤 2.50유로, 대기 시간당 45유로. 밤 22~6시와 일요일·공휴일은 3km까지 km당 3.20유로, 그 뒤 2.70유로입니다. 대형 택시와 짐 추가금은 반영하지 않았습니다. 규정 원문은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.derinnenspiegel.de/taxitarife/uebersicht/schleswig-holstein.php",
+      "note": "디트마르셴 군의 공식 규정(2026년 6월 1일 시행)입니다: 기본 4.80유로, 3km까지 km당 3유로, 그 뒤 2.50유로, 대기 1시간 45유로. 밤 22~6시와 일요일·공휴일은 3km까지 3.20유로, 그 뒤 2.70유로. 다섯 명 이상 타는 대형 택시는 기본 7.50유로에 km 요금도 더 비쌉니다. 짐·대형 택시 추가금은 반영하지 않았습니다.",
+      "source": "https://www.lvsh-taxi-mietwagen.de/files/pepesale/content/pdf/Tarifverordnungen/Dithmarschen_20260601.pdf",
       "effective": "2026-06-01",
-      "verified": "2026-12-21",
-      "confidence": "medium",
+      "verified": "2026-12-22",
+      "confidence": "high",
       "match": {
         "regions": [
           "Schleswig-Holstein"
@@ -88454,11 +88463,11 @@
           "baseFare": 4.8
         }
       ],
-      "note": "슈타인부르크 택시 요금입니다(2026-06-01 기준). 기본 4.80유로, 3km까지 km당 3유로, 그 뒤 km당 2.50유로, 대기 시간당 45유로입니다. 22~6시 3km까지 km당 3.20유로, 그 뒤 km당 2.70유로 / 일요일 하루 종일 3km까지 km당 3.20유로, 그 뒤 km당 2.70유로. 슈타인부르크 군(이체호·글뤼크슈타트 등) 택시 요금입니다(2026년 6월부터, 택시 업계 자료 두 곳이 같은 값을 싣고 있음): 기본 4.80유로, 3km까지 km당 3.00유로, 그 뒤 2.50유로, 대기 시간당 45유로. 밤 22~6시와 일요일·공휴일은 3km까지 km당 3.20유로, 그 뒤 2.70유로입니다. 대형 택시와 짐 추가금은 반영하지 않았습니다. 규정 원문은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.derinnenspiegel.de/taxitarife/uebersicht/schleswig-holstein.php",
+      "note": "슈타인부르크 군의 공식 규정(2026년 6월 1일 시행)입니다: 기본 4.80유로, 3km까지 km당 3유로, 그 뒤 2.50유로, 대기 1시간 45유로. 밤 22~6시와 일요일·공휴일은 3km까지 3.20유로, 그 뒤 2.70유로. 다섯 명 이상 타는 대형 택시는 기본 7.50유로에 km 요금도 더 비쌉니다. 짐·대형 택시 추가금은 반영하지 않았습니다.",
+      "source": "https://www.lvsh-taxi-mietwagen.de/files/pepesale/content/pdf/Tarifverordnungen/Steinburg_20260601.pdf",
       "effective": "2026-06-01",
-      "verified": "2026-12-21",
-      "confidence": "medium",
+      "verified": "2026-12-22",
+      "confidence": "high",
       "match": {
         "regions": [
           "Schleswig-Holstein"
@@ -88637,11 +88646,11 @@
           "baseFare": 5
         }
       ],
-      "note": "헤르초크툼 라우엔부르크 택시 요금입니다(2024-07-01 기준). 기본 5유로, 3km까지 km당 2.50유로, 그 뒤 km당 2.40유로, 대기 시간당 45유로입니다. 22~6시 3km까지 km당 2.70유로, 그 뒤 km당 2.60유로 / 일요일 하루 종일 3km까지 km당 2.70유로, 그 뒤 km당 2.60유로. 헤르초크툼 라우엔부르크 군(게스타흐트·묄른·라체부르크 등) 택시 요금입니다(2024년 7월부터, 택시 업계 자료 두 곳이 같은 값을 싣고 있음): 기본 5.00유로, 3km까지 km당 2.50유로, 그 뒤 2.40유로, 대기 시간당 45유로. 밤 22~6시와 일요일·공휴일은 3km까지 km당 2.70유로, 그 뒤 2.60유로입니다. 대형 택시와 짐 추가금은 반영하지 않았습니다. 규정 원문은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.derinnenspiegel.de/taxitarife/uebersicht/schleswig-holstein.php",
+      "note": "헤르초크툼 라우엔부르크 군의 공식 규정(2024년 7월 시행)입니다: 기본 5유로, 3km까지 km당 2.50유로, 그 뒤 2.40유로, 대기 1시간 45유로. 밤 22~6시와 일요일·공휴일은 3km까지 2.70유로, 그 뒤 2.60유로. 다섯 명 이상 타면 10유로가 붙습니다. 짐·대형 택시 추가금은 반영하지 않았습니다.",
+      "source": "https://www.lvsh-taxi-mietwagen.de/files/pepesale/content/pdf/Tarifverordnungen/Herzogtum_Lauenburg_20240701.pdf",
       "effective": "2024-07-01",
-      "verified": "2026-12-21",
-      "confidence": "medium",
+      "verified": "2026-12-22",
+      "confidence": "high",
       "match": {
         "regions": [
           "Schleswig-Holstein"
@@ -99753,11 +99762,11 @@
       "timeFare": 0.1,
       "slowSpeedKmh": 16.16,
       "surcharges": [],
-      "note": "플뢴 택시 요금입니다(2024-10-01 기준). 기본 4.40유로, 3km까지 km당 2.60유로, 그 뒤 km당 2.30유로, 대기 시간당 42유로입니다. 플뢴 군(플뢴·프레츠 등) 택시 요금입니다(2024년 10월부터, 택시 업계 자료 두 곳이 같은 값을 싣고 있음): 기본 4.40유로, 3km까지 km당 2.60유로, 그 뒤 2.30유로, 대기 시간당 42유로. 밤낮 요금이 같습니다. 대형 택시와 짐·부르는 거리 추가금은 반영하지 않았습니다. 규정 원문은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.derinnenspiegel.de/taxitarife/uebersicht/schleswig-holstein.php",
+      "note": "플뢴 군의 공식 규정(2024년 10월 공고)입니다: 기본 4.40유로, 3km까지 km당 2.60유로, 그 뒤 2.30유로, 대기 1시간 42유로. 밤낮 요금이 같습니다. 다섯 명 이상 타면 7유로가 붙습니다. 짐·대형 택시 추가금은 반영하지 않았습니다.",
+      "source": "https://www.lvsh-taxi-mietwagen.de/files/pepesale/content/pdf/Tarifverordnungen/Pl%C3%B6n_20241005.pdf",
       "effective": "2024-10-01",
-      "verified": "2026-12-21",
-      "confidence": "medium",
+      "verified": "2026-12-22",
+      "confidence": "high",
       "match": {
         "regions": [
           "Schleswig-Holstein"
@@ -99882,11 +99891,11 @@
       "timeFare": 0.1,
       "slowSpeedKmh": 16.16,
       "surcharges": [],
-      "note": "슐레스비히플렌스부르크 택시 요금입니다(2025-01-01 기준). 기본 4.40유로, 3km까지 km당 2.60유로, 그 뒤 km당 2.40유로, 대기 시간당 42유로입니다. 슐레스비히플렌스부르크 군(슐레스비히·카펠른 등) 택시 요금입니다(2025년 1월부터, 택시 업계 자료 두 곳이 같은 값을 싣고 있음): 기본 4.40유로, 3km까지 km당 2.60유로, 그 뒤 2.40유로, 대기 시간당 42유로. 밤낮 요금이 같습니다. 대형 택시와 짐·부르는 거리 추가금은 반영하지 않았습니다. 규정 원문은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.derinnenspiegel.de/taxitarife/uebersicht/schleswig-holstein.php",
+      "note": "슐레스비히플렌스부르크 군의 공식 규정(2024년 11월 21일 결정, 2025년 1월 시행)입니다: 기본 4.40유로, 3km까지 km당 2.60유로, 그 뒤 2.40유로, 대기 1시간 42유로. 밤낮 요금이 같습니다. 짐·대형 택시 추가금은 반영하지 않았습니다.",
+      "source": "https://www.lvsh-taxi-mietwagen.de/files/pepesale/content/pdf/Tarifverordnungen/Schleswig_Flensburg_20250115.pdf",
       "effective": "2025-01-01",
-      "verified": "2026-12-21",
-      "confidence": "medium",
+      "verified": "2026-12-22",
+      "confidence": "high",
       "match": {
         "regions": [
           "Schleswig-Holstein"
@@ -164885,16 +164894,16 @@
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 8.57,
+      "timeUnitSec": 8.37,
       "timeFare": 0.1,
       "slowSpeedKmh": 13.13,
       "surcharges": [],
-      "note": "하일브론 군(네카르줄름·에핑겐·바인스베르크 등, 하일브론 시는 따로) 택시 요금의 참고용 값입니다(2024년 4월부터): 기본 4.90유로, 3km까지 km당 3.20유로, 그 뒤 2.50유로, 대기 시간당 약 42유로. 기본요금을 4.20유로로 적은 자료도 있어 실제와 조금 다를 수 있습니다. 짐·호출·대형 택시 추가금은 반영하지 않았습니다.",
-      "source": "https://taxi-times.com/taxitarife-in-deutschland-der-aktuelle-stand/",
+      "note": "하일브론 군(네카르줄름·에핑겐·바인스베르크 등, 하일브론 시는 따로)의 공식 규정입니다(2023년 12월 14일 결정, 2024년 4월 2일 시행): 기본 4.90유로, 3km까지 km당 3.20유로, 그 뒤 2.50유로, 대기 1시간 43유로. 밤낮 요금이 같습니다. 다섯 명 이상 타는 대형 택시는 기본 9.90유로에 km당 2.90유로입니다. 짐·대형 택시 추가금은 반영하지 않았습니다.",
+      "source": "https://service.landkreis-heilbronn.de/site/Landkreis-Heilbronn_Service/get/documents_E428455812/lrahn/Landkreis-Heilbronn-Dateien/Dienstleistungen/Verkehr%20%26%20Mobilit%C3%A4t/Ersterteilung%20Wiedererteilung%20Taxi,%20Mietwagen,%20Omnibus/Rechtverordnung%20des%20Landratsamtes%20Heilbronn%20%C3%BCber%20die%20Festsetzung%20der%20Bef%C3%B6rderungsentgelte%20f%C3%BCr%20den%20Gelegenheitsverkehr%20mit%20Taxen%20im%20Landkreis%20Heilbronn.pdf",
       "source2": "https://taxitarifrechner.de/tarifgebiet/landkreis-heilbronn/",
       "effective": "2024-04-02",
-      "verified": "2026-12-21",
-      "confidence": "low",
+      "verified": "2026-12-22",
+      "confidence": "high",
       "match": {
         "regions": [
           "Baden-Wurttemberg",
