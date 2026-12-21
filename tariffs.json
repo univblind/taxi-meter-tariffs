@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 338,
+  "version": 339,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -47381,6 +47381,10 @@
         "exclude": [
           "Penybont"
         ]
+      },
+      "review": {
+        "on": "2027-01-20",
+        "why": "의견 수렴 중인 인상안(2마일 6.80→7.65파운드, 대기 분당 40p) 시행 여부"
       }
     },
     {
@@ -72439,7 +72443,7 @@
       "note": "멤밍겐 택시 요금입니다(2023-11-15 기준). 기본 6.20유로, km당 2.60유로, 대기 시간당 42유로, 최저 6.40유로입니다. 22~6시 km당 2.70유로. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
       "source": "https://www.lmg.bayern.de/mam/informationen/memmingen.pdf",
       "effective": "2023-11-15",
-      "verified": "2026-12-16",
+      "verified": "2026-12-21",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -72449,7 +72453,29 @@
         "cities": [
           "Memmingen"
         ]
-      }
+      },
+      "upcoming": [
+        {
+          "effective": "2027-03-01",
+          "set": {
+            "baseFare": 6.8,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 33.33,
+                "fare": 0.1
+              }
+            ],
+            "timeUnitSec": 8,
+            "timeFare": 0.1,
+            "slowSpeedKmh": 15,
+            "minFare": 6.8,
+            "surcharges": [],
+            "source": "https://www.new-facts.eu/memmingen/2026/11/25/taxitarife-memmingen-erhoehung/740235/",
+            "note": "메밍겐 시의회가 2026년 11월 승인한 택시 요금입니다(2027년 3월 1일 시행): 밤낮 구분 없이 기본 6.80유로, km당 3유로, 대기 시간당 45유로. 5인 이상 8유로, 알고이 공항 출입 5유로는 반영하지 않았습니다."
+          }
+        }
+      ]
     },
     {
       "id": "DE-DARMSTADT",
@@ -72626,7 +72652,8 @@
           "Unterensingen",
           "Hohentengen",
           "Hausen",
-          "Bissingen an der Teck"
+          "Bissingen an der Teck",
+          "Zell"
         ]
       },
       "verified": "2026-12-21"
@@ -79032,7 +79059,8 @@
           "Zwiefalten"
         ],
         "exclude": [
-          "Wald"
+          "Wald",
+          "Hausen"
         ]
       },
       "verified": "2026-12-21"
@@ -94307,7 +94335,8 @@
           "Willwerscheid",
           "Wallscheid",
           "Dierscheid",
-          "Bruch"
+          "Bruch",
+          "Hausen"
         ]
       }
     },
@@ -94462,7 +94491,8 @@
           "Kirn",
           "Hoppstädten",
           "Herren-Sulzbach",
-          "Breit"
+          "Breit",
+          "Berg"
         ]
       }
     },
@@ -123429,7 +123459,8 @@
           "København",
           "Onslunda",
           "Hammarslund",
-          "Färlöv"
+          "Färlöv",
+          "Kristianstad"
         ]
       }
     },
@@ -163902,7 +163933,8 @@
         ],
         "exclude": [
           "Zell",
-          "Großbettlingen"
+          "Großbettlingen",
+          "Wald"
         ]
       }
     },
@@ -164343,15 +164375,15 @@
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 50.25,
+          "unitM": 25.13,
           "fare": 1
         }
       ],
       "timeUnitSec": 4.52,
       "timeFare": 1,
-      "slowSpeedKmh": 40,
+      "slowSpeedKmh": 20,
       "surcharges": [],
-      "note": "보로스 택시 요금의 참고용 값입니다(택시 보로스 공시): 기본 52크로나, km당 19.90크로나, 시간당 796크로나. 스웨덴은 회사가 요금을 스스로 정하므로 차 문에 붙은 요금표를 확인하세요.",
+      "note": "보로스 택시 요금의 참고용 값입니다(택시 보로스 공시): 기본 52크로나, km당 19.90크로나, 시간당 796크로나. 거리와 시간 요금이 함께 붙습니다. 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
       "source": "https://taxiboras.com/taxi-priser/",
       "verified": "2026-12-21",
       "confidence": "low",
@@ -164363,6 +164395,1208 @@
         "cities": [
           "Borås",
           "Boras"
+        ]
+      }
+    },
+    {
+      "id": "SE-UPPSALA",
+      "country": "SE",
+      "region": "웁살라",
+      "regionEn": "UPPSALA",
+      "population": 245000,
+      "lat": 59.8586,
+      "lng": 17.6389,
+      "radiusKm": 60,
+      "currency": "SEK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 60,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 31.08,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 5.24,
+      "timeFare": 1,
+      "slowSpeedKmh": 21.36,
+      "surcharges": [],
+      "note": "웁살라 택시 요금의 참고용 값입니다(웁살라 택시 공시, 2025년 10월 27일부터): 하루 종일 기본 60크로나, km당 15크로나, 시간당 687크로나. 거리와 시간 요금이 함께 붙습니다(10km·15분 약 382크로나). 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
+      "source": "https://uppsalataxi.se/priser/",
+      "effective": "2025-10-27",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Uppsala County",
+          "Uppsala län"
+        ],
+        "regionDefault": true
+      }
+    },
+    {
+      "id": "SE-LINKOPING",
+      "country": "SE",
+      "region": "린셰핑",
+      "regionEn": "LINKOPING",
+      "population": 167000,
+      "lat": 58.4108,
+      "lng": 15.6214,
+      "radiusKm": 70,
+      "currency": "SEK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 65,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 29.76,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 5.28,
+      "timeFare": 1,
+      "slowSpeedKmh": 20.3,
+      "surcharges": [],
+      "note": "린셰핑 택시 요금의 참고용 값입니다(택시 회사 공시): 기본 65크로나, km당 16.55크로나, 시간당 682크로나. 더 비싼 요금(km당 28크로나)도 함께 공시돼 있습니다. 거리와 시간 요금이 함께 붙습니다. 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
+      "source": "https://taxilinkoping.com/about/",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Östergötland County",
+          "Östergötlands län"
+        ],
+        "regionDefault": true
+      }
+    },
+    {
+      "id": "SE-NORRKOPING",
+      "country": "SE",
+      "region": "노르셰핑",
+      "regionEn": "NORRKOPING",
+      "population": 145000,
+      "lat": 58.5877,
+      "lng": 16.1924,
+      "radiusKm": 15,
+      "currency": "SEK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 50,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 31.6,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 6.69,
+      "timeFare": 1,
+      "slowSpeedKmh": 17,
+      "surcharges": [],
+      "note": "노르셰핑 택시 요금의 참고용 값입니다(요금 비교 사이트 값): 기본 50크로나, km당 18.20크로나, 시간당 538크로나. 거리와 시간 요금이 함께 붙습니다. 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
+      "source": "https://www.taxi-calculator.com/taxi-fare-norrkoping/990",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Östergötland County",
+          "Östergötlands län"
+        ],
+        "cities": [
+          "Norrköping"
+        ]
+      }
+    },
+    {
+      "id": "SE-VASTERAS",
+      "country": "SE",
+      "region": "베스테로스",
+      "regionEn": "VASTERAS",
+      "population": 160000,
+      "lat": 59.6099,
+      "lng": 16.5448,
+      "radiusKm": 60,
+      "currency": "SEK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 47.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.19,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 6.86,
+      "timeFare": 1,
+      "slowSpeedKmh": 17.42,
+      "surcharges": [],
+      "note": "베스테로스 택시 요금의 참고용 값입니다(요금 비교 사이트 값): 기본 47.50크로나, km당 17크로나, 시간당 525크로나. 비교요금을 499크로나로 붙인 비싼 회사도 있습니다. 거리와 시간 요금이 함께 붙습니다. 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
+      "source": "https://www.gobytaxi.com/europe/sweden/vastmanland/vasteras",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Västmanland County",
+          "Västmanlands län"
+        ],
+        "regionDefault": true
+      }
+    },
+    {
+      "id": "SE-OREBRO",
+      "country": "SE",
+      "region": "외레브로",
+      "regionEn": "OREBRO",
+      "population": 160000,
+      "lat": 59.2753,
+      "lng": 15.2134,
+      "radiusKm": 60,
+      "currency": "SEK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 80,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 30.28,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 5.82,
+      "timeFare": 1,
+      "slowSpeedKmh": 18.75,
+      "surcharges": [
+        {
+          "name": "Övrig tid",
+          "startHour": 14,
+          "endHour": 9,
+          "percent": 11.21
+        },
+        {
+          "name": "Helg (holidays)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 11.21
+        }
+      ],
+      "note": "외레브로 택시 요금의 참고용 값입니다(택시 외레브로가 예전에 공시한 값): 평일 9~14시 기본 80크로나, km당 17.54크로나, 시간당 619크로나. 그 밖의 시간과 주말은 km당 21.64크로나, 시간당 603크로나. 거리와 시간 요금이 함께 붙습니다(10km·15분 약 410크로나). 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
+      "source": "http://taxiorebro.se/priser",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Örebro County",
+          "Örebro län"
+        ],
+        "regionDefault": true
+      }
+    },
+    {
+      "id": "SE-UMEA",
+      "country": "SE",
+      "region": "우메오",
+      "regionEn": "UMEA",
+      "population": 133000,
+      "lat": 63.8258,
+      "lng": 20.263,
+      "radiusKm": 90,
+      "currency": "SEK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 99,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 1500,
+          "unitM": 16.3,
+          "fare": 1
+        },
+        {
+          "uptoM": 7000,
+          "unitM": 29.11,
+          "fare": 1
+        },
+        {
+          "uptoM": null,
+          "unitM": 31.9,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 5.5,
+      "timeFare": 1,
+      "slowSpeedKmh": 19.04,
+      "surcharges": [],
+      "note": "우메오 택시 요금의 참고용 값입니다(우메오 택시 공시): 대부분의 시간에 기본 99크로나, 1.5km까지 km당 45크로나, 7km까지 18크로나, 그 뒤 15크로나, 시간당 654크로나. 평일 10~13시는 조금 더 쌉니다(기본 92크로나). 거리와 시간 요금이 함께 붙습니다. 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
+      "source": "https://umeataxi.se/fares-and-payment/",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Västerbotten County",
+          "Västerbottens län"
+        ],
+        "regionDefault": true
+      }
+    },
+    {
+      "id": "SE-SKELLEFTEA",
+      "country": "SE",
+      "region": "셸레프테오",
+      "regionEn": "SKELLEFTEA",
+      "population": 76000,
+      "lat": 64.7507,
+      "lng": 20.9528,
+      "radiusKm": 15,
+      "currency": "SEK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 49,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 39.67,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 6.33,
+      "timeFare": 1,
+      "slowSpeedKmh": 22.55,
+      "surcharges": [],
+      "note": "셸레프테오 택시 요금의 참고용 값입니다(요금 비교 사이트 값): 기본 49크로나, km당 11크로나, 시간당 568.50크로나. 거리와 시간 요금이 함께 붙습니다. 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
+      "source": "https://www.taxipris.com/europe/sweden/vasterbottens/skelleftea",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Västerbotten County",
+          "Västerbottens län"
+        ],
+        "cities": [
+          "Skellefteå"
+        ]
+      }
+    },
+    {
+      "id": "SE-LULEA",
+      "country": "SE",
+      "region": "룰레오",
+      "regionEn": "LULEA",
+      "population": 79000,
+      "lat": 65.5848,
+      "lng": 22.1547,
+      "radiusKm": 120,
+      "currency": "SEK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 95,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25.35,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 4.74,
+      "timeFare": 1,
+      "slowSpeedKmh": 19.24,
+      "surcharges": [
+        {
+          "name": "Övrig tid",
+          "startHour": 18,
+          "endHour": 6,
+          "percent": 2.53
+        },
+        {
+          "name": "Helg (holidays)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 2.53
+        }
+      ],
+      "note": "룰레오 택시 요금의 참고용 값입니다(스베리예택시 룰레오 공시): 평일 6~18시 기본 95크로나, km당 20.47크로나, 시간당 759크로나. 밤과 주말은 시간당 799크로나. 거리와 시간 요금이 함께 붙습니다(10km·15분 약 489크로나). 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
+      "source": "https://www.luleataxi.se/priser/",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Norrbotten County",
+          "Norrbottens län"
+        ],
+        "regionDefault": true
+      }
+    },
+    {
+      "id": "SE-JONKOPING",
+      "country": "SE",
+      "region": "옌셰핑",
+      "regionEn": "JONKOPING",
+      "population": 145000,
+      "lat": 57.7826,
+      "lng": 14.1618,
+      "radiusKm": 60,
+      "currency": "SEK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 59,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 24.04,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 5.36,
+      "timeFare": 1,
+      "slowSpeedKmh": 16.15,
+      "minFare": 150,
+      "surcharges": [],
+      "note": "옌셰핑 택시 요금의 참고용 값입니다(택시 회사 공시): 기본 59크로나, km당 24.80크로나, 시간당 672크로나, 최저 150크로나. 거리와 시간 요금이 함께 붙습니다(10km·15분 약 475크로나). 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
+      "source": "https://taxijkpg.se/",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Jönköping County",
+          "Jönköpings län"
+        ],
+        "regionDefault": true
+      }
+    },
+    {
+      "id": "SE-SKOVDE",
+      "country": "SE",
+      "region": "셰브데·리드셰핑",
+      "regionEn": "SKOVDE",
+      "population": 97000,
+      "lat": 58.3903,
+      "lng": 13.8461,
+      "radiusKm": 45,
+      "currency": "SEK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 62,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 21.28,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 1,
+      "slowSpeedKmh": 12.77,
+      "surcharges": [
+        {
+          "name": "Övrig tid",
+          "startHour": 18,
+          "endHour": 6,
+          "percent": 7.45,
+          "baseFare": 65
+        },
+        {
+          "name": "Helg (holidays)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 7.45,
+          "baseFare": 65
+        }
+      ],
+      "note": "셰브데·리드셰핑 택시 요금의 참고용 값입니다(택시 회사 공시): 평일 6~18시 기본 62크로나, km당 32크로나, 시간당 600크로나. 밤과 주말은 기본 65크로나, km당 34크로나, 시간당 660크로나. 거리와 시간 요금이 함께 붙습니다(10km·15분 약 532크로나). 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
+      "source": "https://taxiskovde.se/priser/",
+      "source2": "https://taxilidkoping.se/priser/",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Västra Götaland County",
+          "Västra Götalands län"
+        ],
+        "cities": [
+          "Skövde",
+          "Lidköping"
+        ]
+      }
+    },
+    {
+      "id": "SE-TROLLHATTAN",
+      "country": "SE",
+      "region": "트롤헤탄",
+      "regionEn": "TROLLHATTAN",
+      "population": 59000,
+      "lat": 58.2837,
+      "lng": 12.2886,
+      "radiusKm": 14,
+      "currency": "SEK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 48,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 28.65,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 5.33,
+      "timeFare": 1,
+      "slowSpeedKmh": 19.37,
+      "surcharges": [
+        {
+          "name": "Övrig tid",
+          "startHour": 17,
+          "endHour": 9,
+          "percent": 11.6
+        },
+        {
+          "name": "Helg (holidays)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 11.6
+        }
+      ],
+      "note": "트롤헤탄 택시 요금의 참고용 값입니다(택시 회사 공시, 2024년 2월 2일부터): 평일 9~17시 기본 48크로나, km당 18크로나, 시간당 676크로나. 그 밖의 시간은 km당 23크로나, 시간당 638크로나. 거리와 시간 요금이 함께 붙습니다(10km·15분 약 397크로나). 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
+      "source": "https://taxitrollhattan.se/tjanster-och-priser/priser-for-taxiresor/",
+      "effective": "2024-02-02",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Västra Götaland County",
+          "Västra Götalands län"
+        ],
+        "cities": [
+          "Trollhättan",
+          "Vänersborg"
+        ]
+      }
+    },
+    {
+      "id": "SE-VISBY",
+      "country": "SE",
+      "region": "고틀란드(비스뷔)",
+      "regionEn": "VISBY",
+      "population": 61000,
+      "lat": 57.6348,
+      "lng": 18.2948,
+      "radiusKm": 70,
+      "currency": "SEK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 65,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 26.67,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 5.29,
+      "timeFare": 1,
+      "slowSpeedKmh": 18.13,
+      "minFare": 149,
+      "surcharges": [],
+      "note": "고틀란드(비스뷔) 택시 요금의 참고용 값입니다(택시 회사 공시): 하루 종일 기본 65크로나, km당 20.50크로나, 시간당 680크로나, 예약 최저 149크로나. 거리와 시간 요금이 함께 붙습니다(10km·15분 약 440크로나). 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
+      "source": "https://www.visby.taxi/sv/nyheter/prislista/",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Gotland County",
+          "Gotlands län"
+        ],
+        "regionDefault": true
+      }
+    },
+    {
+      "id": "SE-KRISTIANSTAD",
+      "country": "SE",
+      "region": "크리스티안스타드",
+      "regionEn": "KRISTIANSTAD",
+      "population": 86000,
+      "lat": 56.0294,
+      "lng": 14.1567,
+      "radiusKm": 15,
+      "currency": "SEK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 55,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 50,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Övrig tid",
+          "startHour": 18,
+          "endHour": 6,
+          "percent": 15
+        },
+        {
+          "name": "Helg (holidays)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 15
+        }
+      ],
+      "note": "크리스티안스타드 택시 요금의 참고용 값입니다(택시 크리스티안스타드 공시): 6~18시 기본 55크로나, km당 20크로나. 그 밖의 시간은 km당 23크로나, 큰 명절은 기본 70크로나, km당 25크로나. 시 안에서는 시간 요금 없는 고정 방식입니다. 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
+      "source": "https://taxikristianstad.se/",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Skåne County",
+          "Skåne län"
+        ],
+        "cities": [
+          "Kristianstad",
+          "Åhus",
+          "Hammarslund",
+          "Färlöv"
+        ]
+      }
+    },
+    {
+      "id": "SE-HELSINGBORG",
+      "country": "SE",
+      "region": "헬싱보리",
+      "regionEn": "HELSINGBORG",
+      "population": 150000,
+      "lat": 56.0465,
+      "lng": 12.6945,
+      "radiusKm": 12,
+      "currency": "SEK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 60,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 28.57,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 1,
+      "slowSpeedKmh": 17.14,
+      "surcharges": [],
+      "note": "헬싱보리 택시 요금의 참고용 값입니다(요금 비교 사이트 값): 기본 60크로나, km당 20크로나, 시간당 600크로나. 거리와 시간 요금이 함께 붙습니다. 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
+      "source": "https://www.taxipris.com/europe/sweden/skane/helsingborg",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Skåne County",
+          "Skåne län"
+        ],
+        "cities": [
+          "Helsingborg",
+          "Ödåkra",
+          "Rydebäck"
+        ]
+      }
+    },
+    {
+      "id": "SE-KALMAR",
+      "country": "SE",
+      "region": "칼마르",
+      "regionEn": "KALMAR",
+      "population": 72000,
+      "lat": 56.6634,
+      "lng": 16.3568,
+      "radiusKm": 60,
+      "currency": "SEK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 59,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 40,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "칼마르 택시 요금의 참고용 값입니다(칼마르 시티 택시 공시): 낮 기본 59크로나, km당 25크로나. 다른 회사는 기본 65~69크로나, km당 20~30크로나에 시간당 550~600크로나를 더 받습니다. 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
+      "source": "https://www.kalmarcitytaxi.se/priser",
+      "source2": "https://taxikalmars.se/priser/",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Kalmar County",
+          "Kalmar län"
+        ],
+        "regionDefault": true
+      }
+    },
+    {
+      "id": "SE-BORLANGE",
+      "country": "SE",
+      "region": "달라르나(볼렝에·팔룬)",
+      "regionEn": "BORLANGE",
+      "population": 112000,
+      "lat": 60.4858,
+      "lng": 15.4371,
+      "radiusKm": 90,
+      "currency": "SEK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 49,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25.13,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 7.03,
+      "timeFare": 1,
+      "slowSpeedKmh": 12.86,
+      "surcharges": [],
+      "note": "달라르나(볼렝에·팔룬) 택시 요금의 참고용 값입니다(택시 쿠리르 볼렝에 공시): 하루 종일 기본 49크로나, km당 27크로나, 시간당 512크로나. 거리와 시간 요금이 함께 붙습니다(10km·15분 약 447크로나). 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
+      "source": "https://taxi17070.se/",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Dalarna County",
+          "Dalarnas län"
+        ],
+        "regionDefault": true
+      }
+    },
+    {
+      "id": "SE-HALMSTAD",
+      "country": "SE",
+      "region": "할름스타드",
+      "regionEn": "HALMSTAD",
+      "population": 105000,
+      "lat": 56.6745,
+      "lng": 12.8578,
+      "radiusKm": 50,
+      "currency": "SEK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 51,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 36,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 6.68,
+      "timeFare": 1,
+      "slowSpeedKmh": 19.4,
+      "surcharges": [],
+      "note": "할름스타드 택시 요금의 참고용 값입니다(요금 비교 사이트 값): 기본 51크로나, km당 14.30크로나, 시간당 539크로나. 거리와 시간 요금이 함께 붙습니다. 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
+      "source": "https://www.taxipris.com/europe/sweden/halland/halmstad",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Halland County",
+          "Hallands län"
+        ],
+        "regionDefault": true,
+        "exclude": [
+          "Kungsbacka"
+        ]
+      }
+    },
+    {
+      "id": "SE-GAVLE",
+      "country": "SE",
+      "region": "예블레",
+      "regionEn": "GAVLE",
+      "population": 103000,
+      "lat": 60.6749,
+      "lng": 17.1413,
+      "radiusKm": 70,
+      "currency": "SEK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 45,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 29.41,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 1,
+      "slowSpeedKmh": 17.65,
+      "surcharges": [],
+      "note": "예블레 택시 요금의 참고용 값입니다(요금 비교 사이트 값): 기본 45크로나, km당 19크로나, 시간당 600크로나. 거리와 시간 요금이 함께 붙습니다. 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
+      "source": "https://www.taxipris.com/europe/sweden/gavleborg/gavle",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Gävleborg County",
+          "Gävleborgs län"
+        ],
+        "regionDefault": true
+      }
+    },
+    {
+      "id": "SE-SUNDSVALL",
+      "country": "SE",
+      "region": "순스발",
+      "regionEn": "SUNDSVALL",
+      "population": 99000,
+      "lat": 62.3908,
+      "lng": 17.3069,
+      "radiusKm": 80,
+      "currency": "SEK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 51,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25.13,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 4.55,
+      "timeFare": 1,
+      "slowSpeedKmh": 19.9,
+      "surcharges": [],
+      "note": "순스발 택시 요금의 참고용 값입니다(요금 비교 사이트 값): 기본 51크로나, km당 20크로나, 시간당 792크로나. 거리와 시간 요금이 함께 붙습니다. 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
+      "source": "https://www.taxipris.com/europe/sweden/vasternorrland/sundsvall",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Västernorrland County",
+          "Västernorrlands län"
+        ],
+        "regionDefault": true
+      }
+    },
+    {
+      "id": "SE-ESKILSTUNA",
+      "country": "SE",
+      "region": "에스킬스투나",
+      "regionEn": "ESKILSTUNA",
+      "population": 108000,
+      "lat": 59.3666,
+      "lng": 16.5077,
+      "radiusKm": 50,
+      "currency": "SEK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 62.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25.21,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 6.13,
+      "timeFare": 1,
+      "slowSpeedKmh": 14.8,
+      "surcharges": [],
+      "note": "에스킬스투나 택시 요금의 참고용 값입니다(요금 비교 사이트 값): 기본 62.50크로나, km당 25크로나, 시간당 587크로나. 거리와 시간 요금이 함께 붙습니다. 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
+      "source": "https://www.taxipris.com/europe/sweden/sodermanland/eskilstuna",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Södermanland County",
+          "Södermanlands län"
+        ],
+        "regionDefault": true
+      }
+    },
+    {
+      "id": "SE-KARLSTAD",
+      "country": "SE",
+      "region": "칼스타드",
+      "regionEn": "KARLSTAD",
+      "population": 97000,
+      "lat": 59.3793,
+      "lng": 13.5036,
+      "radiusKm": 70,
+      "currency": "SEK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 50,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 22.86,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 4.8,
+      "timeFare": 1,
+      "slowSpeedKmh": 17.14,
+      "surcharges": [],
+      "note": "칼스타드 택시 요금의 참고용 값입니다(요금 비교 사이트 값): 기본 50크로나, km당 25크로나, 시간당 750크로나. 이보다 훨씬 싼 회사도 있습니다. 거리와 시간 요금이 함께 붙습니다. 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
+      "source": "https://www.taxipris.com/europe/sweden/varmland/karlstad",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Värmland County",
+          "Värmlands län"
+        ],
+        "regionDefault": true
+      }
+    },
+    {
+      "id": "SE-VAXJO",
+      "country": "SE",
+      "region": "벡셰",
+      "regionEn": "VAXJO",
+      "population": 98000,
+      "lat": 56.8777,
+      "lng": 14.8091,
+      "radiusKm": 60,
+      "currency": "SEK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 54,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 36.36,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 1,
+      "slowSpeedKmh": 14.55,
+      "surcharges": [],
+      "note": "벡셰 택시 요금의 참고용 값입니다(요금 비교 사이트 값): 기본 54크로나, km당 17.50크로나, 시간당 400크로나. 거리와 시간 요금이 함께 붙습니다. 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
+      "source": "https://www.taxipris.com/europe/sweden/kronoberg/vaxjo",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Kronoberg County",
+          "Kronobergs län"
+        ],
+        "regionDefault": true
+      }
+    },
+    {
+      "id": "SE-OSTERSUND",
+      "country": "SE",
+      "region": "외스테르순드",
+      "regionEn": "OSTERSUND",
+      "population": 64000,
+      "lat": 63.1792,
+      "lng": 14.6357,
+      "radiusKm": 120,
+      "currency": "SEK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 54,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 45.37,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "외스테르순드 택시 요금의 참고용 값입니다(이용자들이 올린 물가 자료): 기본 54크로나, km당 약 22크로나. 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
+      "source": "https://www.numbeo.com/taxi-fare/in/Ostersund-%C3%96stersund-Sweden",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Jämtland County",
+          "Jämtlands län"
+        ],
+        "regionDefault": true
+      }
+    },
+    {
+      "id": "CH-LACHAUXDEFONDS",
+      "country": "CH",
+      "region": "라쇼드퐁",
+      "regionEn": "LA CHAUX-DE-FONDS",
+      "population": 37000,
+      "lat": 47.1035,
+      "lng": 6.8328,
+      "radiusKm": 9,
+      "currency": "CHF",
+      "symbol": "CHF",
+      "decimals": 2,
+      "baseFare": 6.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 4.5,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 20,
+      "surcharges": [
+        {
+          "name": "Tarif 2 (22h-6h)",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 12.5,
+          "baseFare": 6.5
+        },
+        {
+          "name": "Dimanche et jours fériés (holidays)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 12.5,
+          "baseFare": 6.5
+        }
+      ],
+      "note": "라쇼드퐁 시가 정한 택시 요금입니다(택시 회사 두 곳의 공시가 일치): 기본 6.50프랑, 낮 시내 km당 4프랑, 밤 22~6시와 일요일·공휴일, 시외 편도는 km당 4.50프랑, 대기 시간당 80프랑. 시외 왕복은 km당 2.50프랑이고, 짐은 하나에 1프랑입니다(반영하지 않음).",
+      "source": "https://www.taxi-abc.ch/tarifs/",
+      "source2": "https://taxis-reunis.ch/",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Neuchâtel",
+          "Neuchatel",
+          "Canton of Neuchâtel",
+          "Canton de Neuchâtel"
+        ],
+        "cities": [
+          "La Chaux-de-Fonds",
+          "Le Locle"
+        ]
+      }
+    },
+    {
+      "id": "CH-YVERDON",
+      "country": "CH",
+      "region": "이베르동레뱅",
+      "regionEn": "YVERDON-LES-BAINS",
+      "population": 30000,
+      "lat": 46.7785,
+      "lng": 6.6412,
+      "radiusKm": 9,
+      "currency": "CHF",
+      "symbol": "CHF",
+      "decimals": 2,
+      "baseFare": 6.2,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25.64,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 15.38,
+      "surcharges": [],
+      "note": "이베르동레뱅 택시 요금의 참고용 값입니다(택시 회사 공시): 기본 6.20프랑, km당 3.90프랑, 대기 시간당 60프랑. 더 비싼 2번 요금(km당 4.90프랑)이 언제 적용되는지는 공시에 없어 반영하지 않았습니다.",
+      "source": "https://www.taxiyverdon.ch/tarifs",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Vaud",
+          "Canton of Vaud",
+          "Canton de Vaud",
+          "Waadt"
+        ],
+        "cities": [
+          "Yverdon-les-Bains",
+          "Yverdon"
+        ]
+      }
+    },
+    {
+      "id": "CZ-ZLIN",
+      "country": "CZ",
+      "region": "즐린",
+      "regionEn": "ZLIN",
+      "population": 74000,
+      "lat": 49.2265,
+      "lng": 17.6707,
+      "radiusKm": 12,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 20,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 28.57,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 15,
+      "timeFare": 1,
+      "slowSpeedKmh": 6.86,
+      "minFare": 150,
+      "surcharges": [],
+      "note": "즐린 택시 요금의 참고용 값입니다(택시 회사 두 곳의 공시가 일치): 기본 20코루나, km당 35코루나, 대기 분당 4코루나, 4km까지 150코루나. 밤에는 km당 40코루나, 휴일에는 45코루나를 받는 회사도 있습니다(반영하지 않음).",
+      "source": "https://www.lmtaxizlin.cz/",
+      "source2": "https://www.taxizlin.com/",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Zlín Region",
+          "Zlin",
+          "Zlínský kraj",
+          "Zlín",
+          "Zlin Region"
+        ],
+        "cities": [
+          "Zlín",
+          "Otrokovice"
+        ]
+      }
+    },
+    {
+      "id": "BE-KORTRIJK",
+      "country": "BE",
+      "region": "코르트레이크",
+      "regionEn": "KORTRIJK",
+      "population": 80000,
+      "lat": 50.828,
+      "lng": 3.2649,
+      "radiusKm": 10,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 10,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 35.71,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 14.29,
+      "surcharges": [
+        {
+          "name": "Nachttarief",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 7.14
+        }
+      ],
+      "note": "코르트레이크 택시 요금의 참고용 값입니다(시 허가를 받은 요금이라고 밝힌 택시 회사 공시): 처음 2km까지 10유로, 그 뒤 km당 2.80유로(밤 3유로), 대기 시간당 40유로. 밤 시간은 공시에 없어 22~6시로 넣었습니다. 회사마다 다를 수 있습니다.",
+      "source": "https://www.taxisamkortrijk.be/diensten/taxi",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Flanders",
+          "Vlaanderen",
+          "Flemish Region",
+          "Vlaams Gewest",
+          "West Flanders",
+          "West-Vlaanderen"
+        ],
+        "cities": [
+          "Kortrijk",
+          "Courtrai",
+          "Kuurne",
+          "Harelbeke"
         ]
       }
     }
