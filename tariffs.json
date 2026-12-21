@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 402,
+  "version": 403,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -49735,6 +49735,10 @@
           "Rock",
           "Grayshott"
         ]
+      },
+      "review": {
+        "on": "2027-03-01",
+        "why": "2026-12 위원회에서 요금 인상 의견 수렴 논의 — 새 요금 확정 여부 확인"
       }
     },
     {
@@ -80240,10 +80244,10 @@
           "baseFare": 5.5
         }
       ],
-      "note": "첼레 택시 요금(참고용)입니다(2025-02-01 기준). 기본 5유로, 3km까지 km당 3유로, 그 뒤 km당 2.60유로, 대기 시간당 40유로입니다. 22~6시 기본 5.50유로, 3km까지 km당 3.20유로, 그 뒤 km당 2.80유로 / 일요일 6~22시 기본 5.50유로, 3km까지 km당 3.20유로, 그 뒤 km당 2.80유로. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 첼레 택시 요금의 참고용 값입니다. 요금 안내 사이트 두 곳이 같은 낮 요금을 싣고 있습니다(2025년 2월부터): 기본 5유로, 3km까지 km당 3유로, 그 뒤 2.60유로, 대기 시간당 40유로. 밤 22~6시와 일요일은 기본 5.50유로, km당 3.20유로·2.80유로입니다. 조례 원문은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "note": "첼레 택시 요금입니다(2025년 2월부터): 기본 5유로, 3km까지 km당 3유로, 그 뒤 km당 2.60유로, 대기 시간당 40유로. 밤 22~6시와 일요일은 기본 5.50유로, km당 3.20유로·2.80유로입니다. 첼레 택시 회사가 올린 요금표와 같습니다. 2027년 1월 1일부터 기본 5.50유로, km당 3.30유로로 오릅니다.",
       "source": "https://www.taxi-rechner.de/taxitarif-celle/99",
       "effective": "2025-02-01",
-      "confidence": "low",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Niedersachsen",
@@ -80252,6 +80256,36 @@
         "cities": [
           "Celle"
         ]
+      },
+      "verified": "2026-12-22",
+      "source2": "https://www.taxi-weiermann.de/newpage",
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "baseFare": 5.5,
+            "distanceTiers": [
+              {
+                "uptoM": 3000,
+                "unitM": 30.3,
+                "fare": 0.1
+              },
+              {
+                "uptoM": null,
+                "unitM": 38.46,
+                "fare": 0.1
+              }
+            ],
+            "timeUnitSec": 8.18,
+            "slowSpeedKmh": 13.33,
+            "source": "https://www.celleheute.de/post/neue-geb%C3%BChren-in-celle-taxifahrten-und-abw%C3%A4sser-werden-teurer-grabst%C3%A4tten-nicht",
+            "note": "첼레 시의회가 정한 택시 요금입니다(2027년 1월 1일부터, 지역 신문 보도): 기본 5.50유로, km당 3.30유로, 대기 시간당 약 44유로. 3km 뒤의 km당 요금과 밤·일요일 요금은 보도에 없어 전 값(3km 뒤 2.60유로)과 전 비율로 계산하니 실제로는 조금 더 나올 수 있습니다."
+          }
+        }
+      ],
+      "review": {
+        "on": "2027-01-05",
+        "why": "2027-01-01 인상 — 3km 뒤 km당 요금과 밤·일요일 기본요금 원문 확인"
       }
     },
     {
