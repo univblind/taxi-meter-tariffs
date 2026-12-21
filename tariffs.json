@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 356,
+  "version": 357,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -169994,6 +169994,317 @@
           "Belsele",
           "Nieuwkerken-Waas",
           "Sinaai"
+        ]
+      }
+    },
+    {
+      "id": "PL-BIELSKOBIALA",
+      "country": "PL",
+      "region": "비엘스코비아와",
+      "regionEn": "BIELSKO-BIALA",
+      "population": 166000,
+      "lat": 49.8224,
+      "lng": 19.0584,
+      "radiusKm": 9,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 8,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 29.41,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 17.65,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 25,
+          "baseFare": 8
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 25,
+          "baseFare": 8
+        }
+      ],
+      "note": "비엘스코비아와 택시 회사 Jedynka가 공시한 요금입니다: 기본 8즈워티, km당 3.40즈워티, 밤 22~06시와 일요일·공휴일 km당 4.25즈워티, 대기 시간당 60즈워티. 다른 회사 Okay Taxi는 기본 7즈워티, km당 3.69즈워티(밤 4.69즈워티)입니다. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://radiotaxi1.pl/",
+      "source2": "https://okaytaxi.pl/okay-taxi-bielsko-biala/",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Silesia",
+          "Śląskie",
+          "Silesian Voivodeship",
+          "Województwo śląskie"
+        ],
+        "cities": [
+          "Bielsko-Biała",
+          "Bielsko-Biala"
+        ]
+      }
+    },
+    {
+      "id": "PL-ZIELONAGORA",
+      "country": "PL",
+      "region": "지엘로나구라",
+      "regionEn": "ZIELONA GORA",
+      "population": 139000,
+      "lat": 51.9356,
+      "lng": 15.5062,
+      "radiusKm": 10,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 8,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6.43,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 18.67,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 8
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 8
+        }
+      ],
+      "note": "지엘로나구라 택시 회사 Bis Taxi가 공시한 요금입니다: 기본 8즈워티(1km 포함), km당 3즈워티, 밤 22~06시와 일요일·공휴일 km당 4.50즈워티, 대기 시간당 56즈워티. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://taxizielonagora.pl/cennik/",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Lubusz",
+          "Lubuskie",
+          "Lubusz Voivodeship",
+          "Województwo lubuskie"
+        ],
+        "cities": [
+          "Zielona Góra",
+          "Zielona Gora"
+        ]
+      }
+    },
+    {
+      "id": "PL-SOSNOWIEC",
+      "country": "PL",
+      "region": "소스노비에츠·동브로바구르니차",
+      "regionEn": "SOSNOWIEC",
+      "population": 300000,
+      "lat": 50.2863,
+      "lng": 19.1041,
+      "radiusKm": 10,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 34.6,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 7.2,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 17.3,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 17.3,
+          "baseFare": 9
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 17.3,
+          "baseFare": 9
+        }
+      ],
+      "note": "소스노비에츠 일대(자그웽비에)에서 영업하는 Taxi Zagłębie가 공시한 요금입니다: 기본 9즈워티, 1구역 km당 2.89즈워티, 밤 22~06시와 일요일·공휴일 km당 3.39즈워티, 대기 시간당 50즈워티. 2구역은 km당 3.99즈워티(밤 4.89즈워티)인데, 구역 경계는 확인하지 못해 1구역 요금만 넣었습니다(참고용). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://taxizaglebie.pl/cennik.html",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Silesia",
+          "Śląskie",
+          "Silesian Voivodeship",
+          "Województwo śląskie"
+        ],
+        "cities": [
+          "Sosnowiec",
+          "Dąbrowa Górnicza",
+          "Dabrowa Gornicza",
+          "Będzin",
+          "Bedzin",
+          "Czeladź"
+        ]
+      }
+    },
+    {
+      "id": "PL-ELBLAG",
+      "country": "PL",
+      "region": "엘블롱크",
+      "regionEn": "ELBLAG",
+      "population": 113000,
+      "lat": 54.1522,
+      "lng": 19.4088,
+      "radiusKm": 9,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 20,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 33.33,
+          "baseFare": 7
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 33.33,
+          "baseFare": 7
+        }
+      ],
+      "note": "엘블롱크 택시 회사 Rabat Taxi의 요금으로 비교 사이트에 실린 값입니다(참고용): 기본 7즈워티, km당 3즈워티, 두 번째 요금(밤 22~06시·일요일·공휴일로 봄) km당 4즈워티, 대기 시간당 60즈워티. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://taxiways.pl/elblag/rabat-taxi/",
+      "source2": "https://rabattaxi.5v.pl/cennik.html",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Warmia-Masuria",
+          "Warmian-Masurian Voivodeship",
+          "Warmińsko-Mazurskie",
+          "Województwo warmińsko-mazurskie"
+        ],
+        "cities": [
+          "Elbląg",
+          "Elblag"
+        ]
+      }
+    },
+    {
+      "id": "PL-WLOCLAWEK",
+      "country": "PL",
+      "region": "브워츠와베크",
+      "regionEn": "WLOCLAWEK",
+      "population": 105000,
+      "lat": 52.6482,
+      "lng": 19.0678,
+      "radiusKm": 9,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 10,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 25,
+          "baseFare": 10
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 25,
+          "baseFare": 10
+        }
+      ],
+      "note": "브워츠와베크 택시 회사 MPT Taxi의 요금으로 비교 사이트에 실린 값입니다(참고용): 기본 10즈워티, km당 4즈워티, 두 번째 요금(밤 22~06시·일요일·공휴일로 봄) km당 5즈워티. 대기 요금은 확인하지 못해 넣지 않았습니다. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://taxiways.pl/wloclawek/mpt-taxi/",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Kujawsko-Pomorskie",
+          "Kuyavia-Pomerania",
+          "Kuyavian-Pomeranian Voivodeship",
+          "Województwo kujawsko-pomorskie"
+        ],
+        "cities": [
+          "Włocławek",
+          "Wloclawek"
         ]
       }
     }
