@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 431,
+  "version": 432,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -194558,6 +194558,47 @@
       }
     },
     {
+      "id": "US-EVANSVILLE",
+      "country": "US",
+      "region": "에번스빌",
+      "regionEn": "EVANSVILLE",
+      "population": 119943,
+      "lat": 37.97476,
+      "lng": -87.55585,
+      "radiusKm": 14,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 19.31,
+      "surcharges": [],
+      "note": "에번스빌 지역 공항(EVV) 누리집에 실린 택시 회사 요금입니다: 데이브스 택시(Dave’s Taxi)는 타는 값 3달러, 마일당 2달러, 대기 분당 0.40달러이고, 라힘 택시(Raheem Taxi)도 마일당 2달러(최소 5마일), 대기 분당 0.40달러입니다. 시가 정한 요금이 아니라 회사 요금이라 회사마다 다를 수 있습니다.",
+      "source": "https://flyevv.com/passenger-services/transportation",
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Indiana",
+          "IN"
+        ],
+        "cities": [
+          "Evansville",
+          "Newburgh"
+        ]
+      }
+    },
+    {
       "id": "MX-CHETUMAL",
       "country": "MX",
       "region": "체투말",
@@ -194785,6 +194826,9 @@
           "Santa Cruz Xoxocotlán",
           "Santa Lucía del Camino",
           "San Jacinto Amilpas"
+        ],
+        "exclude": [
+          "Santa Lucía"
         ]
       }
     },
