@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 437,
+  "version": 438,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -123827,33 +123827,57 @@
       "symbol": "€",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 3.1,
+      "baseFare": 3.24,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 40.98,
+          "unitM": 38.17,
           "fare": 0.05
         }
       ],
-      "timeUnitSec": 8.11,
+      "timeUnitSec": 7.59,
       "timeFare": 0.05,
-      "slowSpeedKmh": 18.19,
+      "slowSpeedKmh": 18.09,
       "surcharges": [
         {
-          "name": "Mòdul 3",
-          "startHour": 21,
-          "endHour": 7,
+          "name": "Mòdul 3 (divendres nit)",
+          "startHour": 22,
+          "endHour": 24,
           "days": [
-            0,
-            6
+            5
           ],
-          "percent": 27.05,
-          "baseFare": 4.2
+          "percent": 26.72,
+          "timePercent": 0.63,
+          "baseFare": 4.38
         },
         {
-          "name": "Mòdul 2",
+          "name": "Mòdul 3 (dissabte i diumenge, nit)",
+          "startHour": 0,
+          "endHour": 7,
+          "days": [
+            6,
+            0
+          ],
+          "percent": 26.72,
+          "timePercent": 0.63,
+          "baseFare": 4.38
+        },
+        {
+          "name": "Mòdul 3 (dissabte i diumenge, nit)",
           "startHour": 21,
+          "endHour": 24,
+          "days": [
+            6,
+            0
+          ],
+          "percent": 26.72,
+          "timePercent": 0.63,
+          "baseFare": 4.38
+        },
+        {
+          "name": "Mòdul 2 (nit feiner)",
+          "startHour": 0,
           "endHour": 7,
           "days": [
             1,
@@ -123862,14 +123886,52 @@
             4,
             5
           ],
-          "percent": 5.74,
-          "baseFare": 3.35
+          "percent": 6.11,
+          "timePercent": 1.27,
+          "baseFare": 3.43
+        },
+        {
+          "name": "Mòdul 2 (nit feiner)",
+          "startHour": 21,
+          "endHour": 24,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "percent": 6.11,
+          "timePercent": 1.27,
+          "baseFare": 3.43
+        },
+        {
+          "name": "Mòdul 2 (divendres 21-22h)",
+          "startHour": 21,
+          "endHour": 22,
+          "days": [
+            5
+          ],
+          "percent": 6.11,
+          "timePercent": 1.27,
+          "baseFare": 3.43
+        },
+        {
+          "name": "Mòdul 2 (dissabte i diumenge, dia)",
+          "startHour": 7,
+          "endHour": 21,
+          "days": [
+            6,
+            0
+          ],
+          "percent": 6.11,
+          "timePercent": 1.27,
+          "baseFare": 3.43
         }
       ],
-      "note": "테라사 택시 요금(참고용)입니다(2025 기준). 기본 3.10유로, km당 1.22유로, 대기 시간당 22.20유로입니다. 월·화·수·목·금요일 21~7시 기본 3.35유로, km당 1.29유로 / 일·토요일 21~7시 기본 4.20유로, km당 1.55유로. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 기본요금은 2025년, km당·대기 요금은 2023년 값이라 실제는 조금 더 비쌀 수 있습니다. 집 앞 호출은 2.55유로, 5명 이상은 4.30유로가 더 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.diarideterrassa.com/terrassa/2023/12/11/terrassa-puja-les-tarifes-del-taxi-i-dels-aparcaments/",
-      "effective": "2025",
-      "confidence": "low",
+      "note": "테라사 시 택시 요금입니다(시의회 2025-12-19 의결, 바르셀로나주 관보 2026-01-12 게재, 부가세 10% 포함해 환산). 모듈 1(월~금 7~21시): 기본 3.24유로, km당 1.31유로, 대기 시간당 23.70유로. 모듈 2(월~금 0~7시, 월~목 21~24시, 금 21~22시, 토·일·공휴일 7~21시): 기본 3.43유로, km당 1.39유로, 시간당 24.00유로. 모듈 3(금 22~24시, 토·일·공휴일 0~7시·21~24시): 기본 4.38유로, km당 1.66유로, 시간당 23.85유로. 앱은 공휴일을 따로 알지 못합니다. 집 앞 호출 2.75유로, 5명 이상 4.82유로, 개 1.05유로, 축제 밤 2.04유로(모두 부가세 포함)는 반영하지 않았습니다.",
+      "source": "https://bop.diba.cat/anuncio/3884344",
+      "effective": "2025-12-20",
+      "confidence": "high",
       "match": {
         "regions": [
           "Catalonia",
@@ -123880,7 +123942,9 @@
           "Terrassa",
           "Tarrasa"
         ]
-      }
+      },
+      "source2": "https://www.diarideterrassa.com/terrassa/2023/12/11/terrassa-puja-les-tarifes-del-taxi-i-dels-aparcaments/",
+      "verified": "2026-12-22"
     },
     {
       "id": "ES-BARAKALDO",
