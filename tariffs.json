@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 407,
+  "version": 408,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -108276,14 +108276,30 @@
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 16.36,
+      "timeUnitSec": 12.86,
       "timeFare": 0.1,
-      "slowSpeedKmh": 12.72,
-      "surcharges": [],
-      "note": "리미니시 택시의 새 미터 요금입니다(2026년 3월 말 시 결정, 지역 신문 보도 기준). 기본 5.30유로, km당 1.73유로이고 정차 시간당 약 22유로는 예전 요금으로 어림한 값입니다. 밤·휴일 추가금은 금액을 확인하지 못해 넣지 않았으니 그 시간에는 실제 요금이 더 나올 수 있습니다. 호출 2.50유로, 짐 0.65유로, 역↔인페르미 병원 정액 10유로, 밤에 여성 승객 15% 할인은 반영하지 않았습니다.",
+      "slowSpeedKmh": 16.18,
+      "surcharges": [
+        {
+          "name": "NOTTURNO",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 25
+        },
+        {
+          "name": "FESTIVO",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 10
+        }
+      ],
+      "note": "리미니시 택시의 새 미터 요금입니다(2026년 3월 말 시 결정, 지역 신문 보도와 2025년 12월 교통규제청 의견서 기준). 기본 5.30유로, km당 1.73유로, 정차 시간당 28유로. 밤 22~06시는 25%, 휴일은 10%가 더 붙습니다. 시 밖으로 나가면 30%가 더 붙습니다. 정차·밤·휴일 값은 의견서에 실린 시의 안입니다. 호출 2~2.50유로, 짐 0.65유로, 동물 1.50유로, 5번째 승객부터 3유로, 역↔인페르미 병원 정액 10유로, 밤에 여성 승객 15% 할인은 반영하지 않았습니다. 공항(미라마레)은 요금표가 따로 있습니다.",
       "source": "https://www.ilrestodelcarlino.it/rimini/cronaca/i-taxi-diventano-piu-cari-3e37c4f6",
       "effective": "2026-03",
-      "confidence": "low",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Emilia-Romagna"
@@ -108302,7 +108318,9 @@
           "Cesenatico",
           "San Marino"
         ]
-      }
+      },
+      "source2": "https://www.autorita-trasporti.it/wp-content/uploads/2025/12/Parere-n.-41_2025_signed.pdf",
+      "verified": "2026-12-22"
     },
     {
       "id": "IT-CAGLIARI",
@@ -113440,8 +113458,24 @@
       "timeFare": 0.1,
       "slowSpeedKmh": 25.29,
       "minFare": 7.72,
-      "surcharges": [],
-      "note": "팔코나라마리티마시 택시의 참고 요금입니다. 이탈리아 교통규제청에 등록된 기본요금·최저요금과 표준 주행 가격 두 가지로 거꾸로 계산한 값입니다(2026년 요금). 기본 2.76유로, km당 약 1.11유로, 정차 시간당 약 28유로, 최저 7.72유로입니다. 밤·휴일 추가금은 금액을 확인하지 못해 넣지 않았으니 그 시간에는 실제 요금이 더 나올 수 있습니다.",
+      "surcharges": [
+        {
+          "name": "NOTTURNO",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 30
+        },
+        {
+          "name": "FESTIVO",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "flat": 1.09
+        }
+      ],
+      "note": "팔코나라마리티마시 택시의 참고 요금입니다. 이탈리아 교통규제청에 등록된 기본요금·최저요금과 표준 주행 가격 두 가지로 거꾸로 계산한 값입니다(2026년 요금). 기본 2.76유로, km당 약 1.11유로, 정차 시간당 약 28유로, 최저 7.72유로입니다. 밤 22~06시 30%와 휴일 1.09유로 추가는 2026년 4월 교통규제청 의견서에 실린 시의 안입니다. 같은 안은 기본 2.69유로, km당 1.59유로, 정차 시간당 19.90유로였는데 최종 요금표를 확인하지 못했습니다. 눈·안개 때 50%, 짐 0.90유로, 동물 1유로는 반영하지 않았습니다.",
       "source": "https://bdt.autorita-trasporti.it/wp-content/uploads/dcat/D34-Prezzo-TAXI-corsa-standard-lunga-breve-2024-v2.csv",
       "effective": "2026",
       "confidence": "low",
@@ -113453,7 +113487,9 @@
         "cities": [
           "Falconara Marittima"
         ]
-      }
+      },
+      "source2": "https://www.autorita-trasporti.it/wp-content/uploads/2026/04/Parere-n.-27_2026_signed.pdf",
+      "verified": "2026-12-22"
     },
     {
       "id": "IT-CARLOFORTE",
