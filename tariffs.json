@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 348,
+  "version": 349,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -68418,11 +68418,11 @@
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 9.73,
+      "timeUnitSec": 8.57,
       "timeFare": 0.1,
-      "slowSpeedKmh": 13.21,
+      "slowSpeedKmh": 15,
       "surcharges": [],
-      "note": "우나 군(뤼넨·우나·슈베르테·카멘 등) 택시 요금입니다. 군의회가 2026-06-23에 의결해 2026년 8월부터 밤낮 구분 없이 기본 5유로, km당 2.80유로입니다. 5km까지는 19유로 정액을 미리 약속할 수 있습니다. 대기 요금은 새 값이 보도되지 않아 이전 값(시간당 37유로)을 그대로 썼습니다.",
+      "note": "우나 군(뤼넨·우나·슈베르테·카멘 등) 택시 요금(2026-08-01 시행)입니다. 밤낮 구분 없이 기본 5유로, km당 2.80유로, 대기 시간당 42유로. 5km까지는 19유로 정액을 미리 약속할 수 있습니다. 기본·km 요금은 군의회 의결 보도와 요금 안내 자료가 일치하고, 대기 요금은 요금 안내 자료의 값입니다.",
       "source": "https://www.werne-plus.de/gesellschaftlich/2026/taxifahrten-im-kreis-unna-neue-tarife-ab-august-2026-geplant",
       "effective": "2026-08-01",
       "verified": "2026-12-21",
@@ -68450,11 +68450,7 @@
           "Frondenberg"
         ]
       },
-      "source2": "https://www.antenneunna.de/artikel/kreis-unna-taxifahrten-werden-teurer-2684636",
-      "review": {
-        "on": "2027-02-01",
-        "why": "우나 군 새 요금(2026년 8월)의 대기 요금과 정확한 시행일을 군 요금표 원문으로 확인합니다."
-      }
+      "source2": "https://www.taxi-calculator.com/taxi-rate-unna/5"
     },
     {
       "id": "DE-KREIS-GUETERSLOH",
@@ -69642,39 +69638,28 @@
       "symbol": "€",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 4.8,
+      "baseFare": 5.2,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
+          "uptoM": 5000,
+          "unitM": 32.26,
+          "fare": 0.1
+        },
+        {
           "uptoM": null,
-          "unitM": 38.46,
+          "unitM": 33.33,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 9,
+      "timeUnitSec": 8.18,
       "timeFare": 0.1,
-      "slowSpeedKmh": 15.38,
-      "surcharges": [
-        {
-          "name": "Nacht",
-          "startHour": 22,
-          "endHour": 6,
-          "percent": 11.54
-        },
-        {
-          "name": "Sonn- und Feiertage (holidays)",
-          "startHour": 0,
-          "endHour": 24,
-          "days": [
-            0
-          ],
-          "percent": 11.54
-        }
-      ],
-      "note": "에르켈렌츠 택시 요금입니다(2023-02-15 기준). 기본 4.80유로, km당 2.60유로, 대기 시간당 40유로입니다. 22~6시 km당 2.90유로 / 일요일 하루 종일 km당 2.90유로. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://mittlerer-niederrhein.ihk.de/fileadmin/IHK_Mittlerer_Niederrhein/Dokumente/Verkehr_Mobilitaet_Logistik/taxitarife_nrw.pdf",
-      "effective": "2023-02-15",
-      "verified": "2026-12-16",
+      "slowSpeedKmh": 14.19,
+      "surcharges": [],
+      "note": "하인스베르크 군(에르켈렌츠·하인스베르크·휘켈호벤 등) 택시 요금 규정(2026-05-05 제정, 2026-07-01 시행)입니다. 기본 5.20유로, 5km까지 km당 3.10유로, 그 뒤 km당 3유로, 대기 시간당 44유로. 밤·휴일 할증은 없어졌습니다. 군 안에서만 적용되고, 미터기에 표시된 금액만 냅니다. 대형 택시·휠체어 택시 추가금 5유로는 반영하지 않았습니다.",
+      "source": "https://www.taxischmitz.de/content/taxi-tarif.html",
+      "effective": "2026-07-01",
+      "verified": "2026-12-21",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -102528,46 +102513,46 @@
       "symbol": "€",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 6.4,
-      "baseDistanceM": 1000,
+      "baseFare": 6.9,
+      "baseDistanceM": 800,
       "distanceTiers": [
         {
           "uptoM": 5000,
-          "unitM": 116.01,
+          "unitM": 105,
           "fare": 0.2
         },
         {
           "uptoM": null,
-          "unitM": 133.96,
+          "unitM": 124,
           "fare": 0.2
         }
       ],
-      "timeUnitSec": 24,
+      "timeUnitSec": 20.57,
       "timeFare": 0.2,
-      "slowSpeedKmh": 17.4,
+      "slowSpeedKmh": 18.38,
       "surcharges": [
         {
-          "name": "Nachttarif 21-6",
+          "name": "NACHT",
           "startHour": 21,
           "endHour": 6,
-          "percent": 10.14,
-          "baseFare": 7.2
+          "percent": 9.38,
+          "baseFare": 7.7
         },
         {
-          "name": "Sonn- und Feiertag",
-          "startHour": 6,
-          "endHour": 21,
+          "name": "SONN-/FEIERTAG",
+          "startHour": 0,
+          "endHour": 24,
           "days": [
             0
           ],
-          "percent": 10.14,
-          "baseFare": 7.2
+          "percent": 9.38,
+          "baseFare": 7.7
         }
       ],
-      "note": "벨스 택시 요금입니다(2022-06-13 기준). 기본 6.40유로(1000m 포함), 5km까지 km당 1.72유로, 그 뒤 km당 1.49유로, 대기 시간당 30유로입니다. 21~6시 기본 7.20유로, 5km까지 km당 1.91유로, 그 뒤 km당 1.64유로 / 일요일 6~21시 기본 7.20유로, 5km까지 km당 1.91유로, 그 뒤 km당 1.64유로. 오버외스터라이히 주지사가 정한 벨스 시내 택시 요금입니다: 평일 6~21시는 처음 1km 6.40유로(전화로 부르면 7.10유로), 그 뒤 5km까지 116m마다 0.20유로(km당 약 1.72유로), 5km를 넘으면 134m마다 0.20유로, 대기 시간당 30유로. 밤 21~6시와 일요일·공휴일은 처음 1km 7.20유로(전화 호출 7.90유로), 105m마다 0.20유로(km당 약 1.90유로), 대기 시간당 33유로입니다. 벨스 안에서 타고 내리는 경우에 적용됩니다. 2022년 6월 13일 시행분이며, 같은 주의 린츠는 2025년에 요금이 올랐기 때문에 벨스도 그사이 올랐을 수 있습니다(새 요금령은 찾지 못했습니다). 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://land-oberoesterreich.gv.at/Mediendateien/Formulare/Dokumente%20SVD%20Abt_Verk/Tarifverordnung_Wels.pdf",
-      "effective": "2022-06-13",
-      "verified": "2026-12-22",
+      "note": "벨스 시내 택시 요금(2025-03-10 시행)입니다. 승차장·길에서 탈 때 기본 6.90유로(처음 800m·3분 포함), 5km까지 105m마다·그 뒤 124m마다 0.20유로, 대기 시간당 35유로. 평일 밤 21~6시와 일요일·공휴일은 기본 7.70유로에 96m·112m마다 0.20유로. 벨스와 린츠는 같은 요금을 함께 정해 왔고, 요금 안내 자료의 벨스 새 값(기본·대기·밤 단가)이 린츠의 2025년 요금과 같아 린츠 요금표의 거리 단위를 썼습니다. 전화 호출 기본요금은 더 비싸고, 시 밖으로 가는 요금은 자유롭게 정합니다.",
+      "source": "https://www.taxi-calculator.com/taxi-rate-wels/185",
+      "effective": "2025-03-10",
+      "verified": "2026-12-21",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -102577,7 +102562,8 @@
         "cities": [
           "Wels"
         ]
-      }
+      },
+      "source2": "https://newsletter.wko.at/Media/896bf1d9-abd3-458d-a304-c201a72724a2/auszug-aus-linzer-taxitarif---kleber-2025.pdf"
     },
     {
       "id": "IT-ROME",
