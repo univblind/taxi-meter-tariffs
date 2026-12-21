@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 354,
+  "version": 355,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -94333,7 +94333,8 @@
         ],
         "exclude": [
           "Alsheim",
-          "Berg"
+          "Berg",
+          "Hausen"
         ]
       }
     },
@@ -169695,6 +169696,113 @@
           "Moncton",
           "Dieppe",
           "Riverview"
+        ]
+      }
+    },
+    {
+      "id": "RS-KRALJEVO",
+      "country": "RS",
+      "region": "크랄레보",
+      "regionEn": "KRALJEVO",
+      "population": 112000,
+      "lat": 43.7234,
+      "lng": 20.687,
+      "radiusKm": 10,
+      "currency": "RSD",
+      "symbol": "din",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 200,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 68.49,
+          "fare": 5
+        }
+      ],
+      "timeUnitSec": 36,
+      "timeFare": 5,
+      "slowSpeedKmh": 6.85,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 noć 22-06",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 36.99,
+          "baseFare": 200
+        },
+        {
+          "name": "Tarifa 2 nedelja i praznici",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 36.99,
+          "baseFare": 200
+        }
+      ],
+      "note": "크랄레보시가 2022년 7월 정한 요금입니다(그 뒤 올랐을 수 있어 참고용): 기본 200디나르, km당 73디나르, 대기 시간당 500디나르. 두 번째 요금은 택시 회사 공시로 km당 100디나르이며, 적용 시간은 세르비아의 일반 기준(밤 22~06시, 일요일·공휴일)으로 보았습니다. 회사 공시에는 기본요금에 첫 1km가 포함된다고 적혀 있어 실제로는 조금 덜 나올 수 있습니다. 기본 250디나르, km당 78디나르로 적은 자료도 있습니다.",
+      "source": "https://www.krug.rs/poskupljuje-taksi-prevoz-u-kraljevu-ovo-su-nove-cene/",
+      "source2": "https://premiertaxi.rs/kraljevo/",
+      "effective": "2022-07",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Raška",
+          "Raški okrug",
+          "Central Serbia",
+          "Serbia"
+        ],
+        "cities": [
+          "Kraljevo",
+          "Краљево"
+        ]
+      }
+    },
+    {
+      "id": "RS-PANCEVO",
+      "country": "RS",
+      "region": "판체보",
+      "regionEn": "PANCEVO",
+      "population": 115000,
+      "lat": 44.8708,
+      "lng": 20.6403,
+      "radiusKm": 8,
+      "currency": "RSD",
+      "symbol": "din",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 180,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 55.56,
+          "fare": 5
+        }
+      ],
+      "timeUnitSec": 22.5,
+      "timeFare": 5,
+      "slowSpeedKmh": 8.89,
+      "surcharges": [],
+      "note": "판체보시가 정해 모든 택시가 똑같이 받는 요금이라고 택시 회사가 공시한 값입니다(날짜가 없어 그 뒤 올랐을 수 있으니 참고용): 기본 180디나르, km당 90디나르, 대기 시간당 800디나르. 밤·휴일 요금은 확인하지 못했습니다.",
+      "source": "https://premiertaxi.rs/pancevo/",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Vojvodina",
+          "South Banat",
+          "Južnobanatski okrug",
+          "Serbia"
+        ],
+        "cities": [
+          "Pančevo",
+          "Pancevo",
+          "Панчево"
         ]
       }
     }
