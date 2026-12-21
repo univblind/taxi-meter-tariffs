@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 392,
+  "version": 393,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -183104,6 +183104,197 @@
           "Jackson Hole"
         ],
         "exclude": []
+      }
+    },
+    {
+      "country": "ES",
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "verified": "2026-12-21",
+      "id": "ES-ALCOY",
+      "region": "알코이·코센타이나",
+      "regionEn": "ALCOY COCENTAINA",
+      "population": 81000,
+      "lat": 38.7055,
+      "lng": -0.4743,
+      "radiusKm": 12,
+      "baseFare": 3.75,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 8.7,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.54,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 20.3,
+      "minFare": 5.4,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 (noche)",
+          "startHour": 21,
+          "endHour": 7,
+          "percent": 8.7,
+          "baseFare": 4
+        },
+        {
+          "name": "Tarifa 2 (sábados, domingos y festivos)",
+          "startHour": 7,
+          "endHour": 21,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 8.7,
+          "baseFare": 4
+        }
+      ],
+      "note": "알코이아·콤타트 공동 요금 구역의 2026년 시내 택시 요금입니다(발렌시아 주정부 승인): 평일 낮 기본 3.75유로, km당 1.15유로, 대기 시간당 23.34유로, 최저 5.40유로. 밤·주말·공휴일은 기본 4유로, km당 1.25유로, 시간당 27.24유로, 최저 6.45유로입니다. 밤 시간은 기사에 없어 발렌시아 주의 다른 구역과 같은 21~7시로 넣었습니다. 전화·앱으로 부르면 도착할 때까지 최대 5.10유로가 붙을 수 있습니다(미반영).",
+      "source": "https://alicanteplaza.es/alicanteplaza/alcoy-el-comtat/nuevas-tarifas-del-taxi-en-alcoia-comtat-reducen-la-desigualdad-pero-siguen-un-20-por-debajo-de-otras-areas",
+      "effective": "2026-01",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Valencian Community",
+          "Comunidad Valenciana",
+          "Comunitat Valenciana"
+        ],
+        "cities": [
+          "Alcoy",
+          "Alcoi",
+          "Cocentaina",
+          "Muro de Alcoy",
+          "Muro del Alcoy",
+          "Muro d'Alcoi"
+        ],
+        "exclude": []
+      }
+    },
+    {
+      "country": "ES",
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "verified": "2026-12-21",
+      "id": "ES-TORRELAVEGA",
+      "region": "토렐라베가",
+      "regionEn": "TORRELAVEGA",
+      "population": 55000,
+      "lat": 43.3494,
+      "lng": -4.0479,
+      "radiusKm": 6,
+      "baseFare": 4.5,
+      "baseDistanceM": 1544,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 8.93,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.67,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 19.2,
+      "surcharges": [
+        {
+          "name": "Tarifa nocturna",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 24.11,
+          "baseFare": 5
+        },
+        {
+          "name": "Tarifa (sábados, domingos y festivos)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 24.11,
+          "baseFare": 5
+        }
+      ],
+      "note": "토렐라베가 시의 2026년 시내 택시 요금입니다(현지 라디오택시가 공시한 시 공식 요금): 평일 낮(6~22시) 4.50유로에 처음 1,544m가 포함되고, 그 뒤 km당 1.12유로, 대기 시간당 21.50유로. 밤·주말·공휴일은 5유로(1,544m 포함), km당 1.39유로, 시간당 28.56유로입니다. 짐·역 승차 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.radiotaxitorrelavega88.com/tarifas.html",
+      "effective": "2026",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Cantabria"
+        ],
+        "cities": [
+          "Torrelavega"
+        ],
+        "exclude": []
+      }
+    },
+    {
+      "country": "ES",
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "verified": "2026-12-21",
+      "id": "ES-R-CANTABRIA",
+      "region": "칸타브리아",
+      "regionEn": "CANTABRIA",
+      "population": 590000,
+      "lat": 43.2,
+      "lng": -4,
+      "radiusKm": 0.1,
+      "baseFare": 1.7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 6.49,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.98,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 11.78,
+      "minFare": 3.57,
+      "surcharges": [
+        {
+          "name": "Tarifa nocturna",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 14.29,
+          "baseFare": 2.05
+        },
+        {
+          "name": "Tarifa (sábados, domingos y festivos)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 14.29,
+          "baseFare": 2.05
+        }
+      ],
+      "note": "자체 시내 요금이 없는 칸타브리아 시·읍에서 쓰는 주 정부의 시외(interurbano) 택시 요금입니다(Orden FOM/19/2025). 평일 낮(6~22시)은 기본 1.70유로, 주행 km당 0.77유로를 출발지까지 돌아오는 거리로 계산하므로 편도 승객은 km당 약 1.54유로, 대기 시간당 18.14유로, 최저 3.57유로입니다. 밤·주말·공휴일은 기본 2.05유로, km당 0.88유로(편도 약 1.76유로), 시간당 20.38유로, 최저 3.89유로입니다.",
+      "source": "https://www.radiotaxitorrelavega88.com/tarifas.html",
+      "effective": "2026-01",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Cantabria"
+        ],
+        "exclude": [
+          "Santander",
+          "Torrelavega"
+        ],
+        "rural": true,
+        "manual": true
       }
     }
   ]
