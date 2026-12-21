@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 389,
+  "version": 390,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -167493,7 +167493,7 @@
           "percent": 20
         }
       ],
-      "note": "창녕군 중형택시 요금(2023-08-01 시행). 기본 2km 5,000원은 군 발표 값입니다. 거리·시간 단가는 군 발표에 \"소폭 인상\"으로만 적혀 있어, 2023년 경남도 기준(130m·31초)에 창녕군이 2019년부터 받아 온 150원(복합할증 50%)을 적용했습니다. 심야 할증 22~4시 20%, 창녕군 밖으로 나가면 그 구간에 시계외 할증 30%.",
+      "note": "창녕군 중형택시 요금(2023-08-01 시행). 기본 2km 5,000원은 군 발표 값입니다. 거리·시간 단가는 군 발표에 \"소폭 인상\"으로만 적혀 있어, 2023년 경남도 기준(130m·31초)에 창녕군이 2019년부터 받아 온 150원(복합할증 50%)을 적용했습니다. 심야 할증 22~4시 20%, 창녕군 밖으로 나가면 그 구간에 시계외 할증 30%. 2027년 1월 1일부터 기본 5,500원, 128m당, 30초당으로 오를 예정입니다(2026-12-18 물가대책위원회 의결).",
       "source": "https://www.cng.go.kr/01541/01552.web?amode=view&gcode=1016&idx=549784",
       "source2": "https://www.cng.go.kr/01541/01552.web?amode=view&gcode=1016&idx=512935",
       "effective": "2023-08-01",
@@ -167515,9 +167515,27 @@
         "unit": "city"
       },
       "review": {
-        "on": "2027-01-31",
-        "why": "창녕군이 2026년 경남도 인상(기본 4,600원)에 맞춘 새 요금을 검토 중이라 확정 여부를 다시 확인합니다."
-      }
+        "on": "2027-01-05",
+        "why": "창녕군 새 요금(5,500원·128m·30초)이 2027-01-01 고시·시행됐는지, 단가 150원이 그대로인지 확인"
+      },
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "baseFare": 5500,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 128,
+                "fare": 150
+              }
+            ],
+            "timeUnitSec": 30,
+            "source": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2425636",
+            "note": "창녕군 중형택시 요금(2027-01-01 시행 예정, 2026-12-18 물가대책위원회 의결). 기본 2km 5,500원, 128m당, 30초당 요금이 붙습니다. 한 번에 오르는 금액은 군 발표에 없어 지금까지 받아 온 150원(복합할증 50%)을 그대로 적용했습니다. 심야 할증 22~4시 20%, 창녕군 밖으로 나가면 그 구간에 시계외 할증 30%."
+          }
+        }
+      ]
     },
     {
       "id": "KR-GN-GEOCHANG",
@@ -182682,6 +182700,45 @@
         "cities": [
           "El Alto"
         ]
+      }
+    },
+    {
+      "id": "US-LANCASTER-PA",
+      "country": "US",
+      "region": "랭커스터(펜실베이니아)",
+      "regionEn": "LANCASTER PA",
+      "population": 60000,
+      "lat": 40.0379,
+      "lng": -76.3055,
+      "radiusKm": 15,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.75,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 1609.34,
+          "fare": 3.25
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 0.55,
+      "slowSpeedKmh": 10,
+      "surcharges": [],
+      "note": "펜실베이니아주 랭커스터 택시 회사 Unique Cab이 공시한 요금입니다: 처음 1마일까지 3.75달러, 그 뒤 1마일마다(1마일이 안 돼도) 3.25달러, 대기 분당 0.55달러. 다른 회사는 요금이 다를 수 있으니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://www.uniquecablancasterpa.com/",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Pennsylvania"
+        ],
+        "cities": [
+          "Lancaster"
+        ],
+        "exclude": []
       }
     }
   ]
