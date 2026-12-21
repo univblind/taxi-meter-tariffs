@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 352,
+  "version": 353,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -92093,6 +92093,9 @@
           "Kirchsahr",
           "Landkreis Ahrweiler",
           "Wehr"
+        ],
+        "exclude": [
+          "Berg"
         ]
       }
     },
@@ -94203,6 +94206,9 @@
           "Böhl-Iggelheim",
           "Hochdorf-Assenheim",
           "Rhein-Pfalz-Kreis"
+        ],
+        "exclude": [
+          "Hausen"
         ]
       }
     },
@@ -168893,6 +168899,11 @@
           "Juárez",
           "Juarez",
           "Ciudad Juarez"
+        ],
+        "exclude": [
+          "Benito Juárez",
+          "Ejido Benito Juárez",
+          "Colonia Juárez"
         ]
       }
     },
@@ -169215,6 +169226,417 @@
         "cities": [
           "Krasnoyarsk",
           "Красноярск"
+        ]
+      }
+    },
+    {
+      "id": "BE-LEUVEN",
+      "country": "BE",
+      "region": "루뱅",
+      "regionEn": "LEUVEN",
+      "population": 104000,
+      "lat": 50.8796,
+      "lng": 4.7009,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 10,
+      "baseDistanceM": 2500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 37.04,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 8,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 16.67,
+      "surcharges": [
+        {
+          "name": "Nachttarief 22-06",
+          "startHour": 22,
+          "endHour": 6,
+          "flat": 2
+        }
+      ],
+      "note": "루뱅시가 게시한 승차장 택시 요금(편도, Tarief B)입니다: 기본 10유로(2.5km 포함), 그 뒤 km당 2.70유로, 대기 시간당 45유로, 밤 22~06시는 최대 2유로 추가. 왕복으로 타면 km당 1.35유로입니다(Tarief A). 길에서 잡거나 앱으로 부르는 택시는 회사가 요금을 따로 정합니다.",
+      "source": "https://leuven.be/taxi",
+      "verified": "2026-12-21",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Flanders",
+          "Vlaanderen",
+          "Flemish Region",
+          "Vlaams Gewest",
+          "Flemish Brabant",
+          "Vlaams-Brabant"
+        ],
+        "cities": [
+          "Leuven",
+          "Louvain",
+          "Heverlee",
+          "Kessel-Lo",
+          "Wijgmaal",
+          "Wilsele"
+        ]
+      }
+    },
+    {
+      "id": "BE-MECHELEN",
+      "country": "BE",
+      "region": "메헬렌",
+      "regionEn": "MECHELEN",
+      "population": 88000,
+      "lat": 51.0257,
+      "lng": 4.4776,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 8.7,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 38.46,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 10.43,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 13.27,
+      "surcharges": [
+        {
+          "name": "Nachttarief 22-06",
+          "startHour": 22,
+          "endHour": 6,
+          "flat": 2.3
+        }
+      ],
+      "note": "메헬렌 택시 회사가 게시한 시내 요금입니다(여러 회사가 같은 값): 기본 8.70유로(2km 포함), 그 뒤 km당 2.60유로, 대기 시간당 34.50유로, 밤 22~06시 2.30유로 추가. 메헬렌 밖으로 가면 km당 2.90유로입니다(반영하지 않음).",
+      "source": "https://www.m-taxi.be/tarieven/",
+      "source2": "https://www.taxidijle.be/",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Flanders",
+          "Vlaanderen",
+          "Flemish Region",
+          "Vlaams Gewest",
+          "Antwerp",
+          "Antwerpen"
+        ],
+        "cities": [
+          "Mechelen",
+          "Malines"
+        ]
+      }
+    },
+    {
+      "id": "PL-OLSZTYN",
+      "country": "PL",
+      "region": "올슈틴",
+      "regionEn": "OLSZTYN",
+      "population": 171000,
+      "lat": 53.7799,
+      "lng": 20.4942,
+      "radiusKm": 10,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 28.57,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 5.14,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 20,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 28.57,
+          "baseFare": 9
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 28.57,
+          "baseFare": 9
+        }
+      ],
+      "note": "올슈틴에서 영업하는 Elf Taxi가 공시한 요금입니다: 기본 9즈워티, 시내 km당 3.50즈워티, 밤 22~06시와 일요일·공휴일은 km당 4.50즈워티, 대기 시간당 70즈워티입니다. 시 구역 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "http://taxiolsztyn.com.pl/cennik",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Warmia-Masuria",
+          "Warmian-Masurian Voivodeship",
+          "Warmińsko-Mazurskie",
+          "Województwo warmińsko-mazurskie"
+        ],
+        "cities": [
+          "Olsztyn"
+        ]
+      }
+    },
+    {
+      "id": "RS-SUBOTICA",
+      "country": "RS",
+      "region": "수보티차",
+      "regionEn": "SUBOTICA",
+      "population": 100000,
+      "lat": 46.1006,
+      "lng": 19.6656,
+      "radiusKm": 10,
+      "currency": "RSD",
+      "symbol": "din",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 210,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 47.62,
+          "fare": 5
+        }
+      ],
+      "timeUnitSec": 16.36,
+      "timeFare": 5,
+      "slowSpeedKmh": 10.48,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 22-06",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 25.71,
+          "baseFare": 270
+        },
+        {
+          "name": "Tarifa 2 nedelja i praznici",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 25.71,
+          "baseFare": 270
+        }
+      ],
+      "note": "수보티차시가 정한 요금입니다(2026년 4월): 기본 210디나르, km당 105디나르, 대기 시간당 1100디나르. 밤 22~06시와 일요일·공휴일은 기본 270디나르, km당 132디나르, 대기 시간당 1350디나르입니다. 짐·호출 추가금은 반영하지 않았습니다.",
+      "source": "https://www.subotica.com/vesti/od-sutra-nove-cene-taksi-prevoza-u-subotici-id54059.html",
+      "source2": "https://www.lovalova.rs/2026/04/nove-cene-taksi-prevoza-u-subotici-visi-start-i-kilometar-uskladjivanje-taksimetara-do-kraja-aprila/",
+      "effective": "2026-04",
+      "verified": "2026-12-21",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Vojvodina",
+          "Severna Bačka",
+          "North Bačka",
+          "Severnobački okrug",
+          "Serbia"
+        ],
+        "cities": [
+          "Subotica",
+          "Суботица",
+          "Palić"
+        ]
+      }
+    },
+    {
+      "id": "RS-LESKOVAC",
+      "country": "RS",
+      "region": "레스코바츠",
+      "regionEn": "LESKOVAC",
+      "population": 95000,
+      "lat": 42.9981,
+      "lng": 21.9461,
+      "radiusKm": 9,
+      "currency": "RSD",
+      "symbol": "din",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 170,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 83.33,
+          "fare": 5
+        }
+      ],
+      "timeUnitSec": 36,
+      "timeFare": 5,
+      "slowSpeedKmh": 8.33,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 22-06",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 16.67,
+          "baseFare": 170
+        },
+        {
+          "name": "Tarifa 2 nedelja i praznici",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 16.67,
+          "baseFare": 170
+        }
+      ],
+      "note": "레스코바츠시가 정한 요금입니다(2024년 보도, 그 뒤 올랐을 수 있어 참고용): 기본 170디나르, km당 60디나르, 두 번째 요금(밤 22~06시·일요일·공휴일로 봄) km당 70디나르, 대기 시간당 500디나르.",
+      "source": "https://www.juznevesti.com/ekonomija/poskupljuje-autobuski-i-taksi-prevoz-u-leskovcu/",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Jablanica",
+          "Jablanički okrug",
+          "Central Serbia",
+          "Serbia"
+        ],
+        "cities": [
+          "Leskovac",
+          "Лесковац"
+        ]
+      }
+    },
+    {
+      "id": "BG-SLIVEN",
+      "country": "BG",
+      "region": "슬리벤",
+      "regionEn": "SLIVEN",
+      "population": 84000,
+      "lat": 42.6858,
+      "lng": 26.3292,
+      "radiusKm": 9,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.35,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 11.49,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Нощна тарифа 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 11.49,
+          "baseFare": 1.35
+        }
+      ],
+      "note": "슬리벤 시의회가 정한 최고 요금입니다(2026년: km당 낮 0.87유로, 밤 0.97유로). 회사에 따라 더 쌀 수 있습니다(최저 0.45유로). 기본요금은 \"최저 km 요금의 2~3배\"라는 규칙의 최댓값이라 근사값이고, 대기 요금은 확인하지 못해 넣지 않았습니다. 밤은 22~06시로 보았습니다. 2027년부터 요금 범위가 오릅니다.",
+      "source": "https://krasivsliven.bg/bg-BG/News/Home/Details/26361/taksitata-v-sliven-s-novi-tarifi-prez-2027-g",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Sliven",
+          "Сливен",
+          "Област Сливен",
+          "Sliven Province"
+        ],
+        "cities": [
+          "Sliven",
+          "Сливен"
+        ]
+      },
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "baseFare": 1.95,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 8.33,
+                "fare": 0.01
+              }
+            ],
+            "surcharges": [
+              {
+                "name": "Нощна тарифа 22-6",
+                "startHour": 22,
+                "endHour": 6,
+                "percent": 25,
+                "baseFare": 1.95
+              }
+            ],
+            "note": "슬리벤 시의회가 정한 2027년 최고 요금입니다: km당 낮 1.20유로, 밤 1.50유로(최저는 0.65·0.88유로). 회사에 따라 더 쌀 수 있습니다. 기본요금은 최저 km 요금의 2~3배로 정해져 있어 최댓값 1.95유로를 썼고, 대기 요금은 확인하지 못해 넣지 않았습니다. 밤은 22~06시로 보았습니다."
+          }
+        }
+      ]
+    },
+    {
+      "id": "CA-LONDON",
+      "country": "CA",
+      "region": "런던(온타리오)",
+      "regionEn": "LONDON ONTARIO",
+      "population": 422000,
+      "lat": 42.9834,
+      "lng": -81.233,
+      "radiusKm": 15,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 42.02,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 9.68,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 15.63,
+      "surcharges": [],
+      "note": "온타리오주 런던은 시가 정한 요금이 없고 회사가 요금을 시에 신고합니다. RideWell 회사의 일반 요금을 참고 요금으로 씁니다: 기본 3.50달러, km당 1.45달러에 분당 0.62달러가 함께 붙습니다. 앱은 분당 요금을 평균 시속 40km로 환산해 km 요금에 합친 근사값입니다. 회사마다 다르니 타기 전에 차에 붙은 요금표를 확인하세요.",
+      "source": "https://ridewelllondonontariotaxi.ca/rates/",
+      "source2": "https://london.ca/by-laws/vehicle-hire-law-l-130-71",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Ontario",
+          "ON"
+        ],
+        "cities": [
+          "London"
         ]
       }
     }
