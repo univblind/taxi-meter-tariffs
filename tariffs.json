@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 355,
+  "version": 356,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -169775,7 +169775,7 @@
       "symbol": "din",
       "symbolAfter": true,
       "decimals": 0,
-      "baseFare": 180,
+      "baseFare": 200,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
@@ -169788,7 +169788,7 @@
       "timeFare": 5,
       "slowSpeedKmh": 8.89,
       "surcharges": [],
-      "note": "판체보시가 정해 모든 택시가 똑같이 받는 요금이라고 택시 회사가 공시한 값입니다(날짜가 없어 그 뒤 올랐을 수 있으니 참고용): 기본 180디나르, km당 90디나르, 대기 시간당 800디나르. 밤·휴일 요금은 확인하지 못했습니다.",
+      "note": "판체보 택시 요금입니다(참고용): 기본 200디나르(2026년 7월 지역 신문), km당 90디나르, 대기 시간당 800디나르. km당 요금과 대기 요금은 택시 회사가 공시한 값인데 날짜가 없어 그 뒤 올랐을 수 있습니다. 밤·휴일 요금은 확인하지 못했습니다.",
       "source": "https://premiertaxi.rs/pancevo/",
       "verified": "2026-12-21",
       "confidence": "low",
@@ -169803,6 +169803,197 @@
           "Pančevo",
           "Pancevo",
           "Панчево"
+        ]
+      },
+      "source2": "https://listzrenjanin.com/povecanje-cene-usluga-taksi-prevoza-na-teritoriji-grada/"
+    },
+    {
+      "id": "RS-ZRENJANIN",
+      "country": "RS",
+      "region": "즈레냐닌",
+      "regionEn": "ZRENJANIN",
+      "population": 106000,
+      "lat": 45.3816,
+      "lng": 20.3909,
+      "radiusKm": 10,
+      "currency": "RSD",
+      "symbol": "din",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 250,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 76.92,
+          "fare": 5
+        }
+      ],
+      "timeUnitSec": 18,
+      "timeFare": 5,
+      "slowSpeedKmh": 15.38,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 noć 22-06",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 23.08,
+          "baseFare": 250
+        },
+        {
+          "name": "Tarifa 2 nedelja i praznici",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 23.08,
+          "baseFare": 250
+        }
+      ],
+      "note": "즈레냐닌시가 정한 요금입니다(2026년 7월 10일부터): 기본 250디나르, km당 65디나르, 두 번째 요금(밤) km당 80디나르, 대기 시간당 1000디나르. 밤은 22~06시로, 일요일·공휴일도 두 번째 요금으로 보았습니다(세르비아의 일반 기준). 시 밖 km당 85디나르와 짐 개당 50디나르는 반영하지 않았습니다.",
+      "source": "https://listzrenjanin.com/povecanje-cene-usluga-taksi-prevoza-na-teritoriji-grada/",
+      "source2": "https://zrenjaninski.com/grad/skuplja-voznja-taksijem-u-zrenjaninu-start-od-danas-250-dinara/",
+      "effective": "2026-07-10",
+      "verified": "2026-12-21",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Vojvodina",
+          "Central Banat",
+          "Srednjobanatski okrug",
+          "Serbia"
+        ],
+        "cities": [
+          "Zrenjanin",
+          "Зрењанин"
+        ]
+      }
+    },
+    {
+      "id": "RS-SMEDEREVO",
+      "country": "RS",
+      "region": "스메데레보",
+      "regionEn": "SMEDEREVO",
+      "population": 97000,
+      "lat": 44.6644,
+      "lng": 20.9276,
+      "radiusKm": 9,
+      "currency": "RSD",
+      "symbol": "din",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 250,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 62.5,
+          "fare": 5
+        }
+      ],
+      "timeUnitSec": 18,
+      "timeFare": 5,
+      "slowSpeedKmh": 12.5,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 noć 22-06",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 12.5,
+          "baseFare": 250
+        },
+        {
+          "name": "Tarifa 2 nedelja i praznici",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 12.5,
+          "baseFare": 250
+        },
+        {
+          "name": "Tarifa 2 subota",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            6
+          ],
+          "percent": 12.5,
+          "baseFare": 250
+        }
+      ],
+      "note": "스메데레보에서 영업하는 SD Gogi TAXI가 공시한 요금입니다: 기본 250디나르, 시내 km당 80디나르, 밤 22~06시와 주말·공휴일 km당 90디나르, 대기 시간당 1000디나르. 시 밖은 km당 100디나르입니다(반영하지 않음). 회사마다 다르니 타기 전에 확인하세요.",
+      "source": "https://sdgogitaxi.rs/",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Podunavlje",
+          "Podunavski okrug",
+          "Central Serbia",
+          "Serbia"
+        ],
+        "cities": [
+          "Smederevo",
+          "Смедерево"
+        ]
+      }
+    },
+    {
+      "id": "BE-SINTNIKLAAS",
+      "country": "BE",
+      "region": "신트니클라스",
+      "regionEn": "SINT-NIKLAAS",
+      "population": 81000,
+      "lat": 51.1651,
+      "lng": 4.1437,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 38.46,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 15,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 9.23,
+      "surcharges": [
+        {
+          "name": "Nachttoeslag 22-06",
+          "startHour": 22,
+          "endHour": 6,
+          "flat": 2.5
+        }
+      ],
+      "note": "신트니클라스는 회사마다 요금이 다릅니다. Taxi Ilam의 공시 요금을 참고 요금으로 씁니다: 기본 5유로, km당 2유로에 분당 0.40유로가 함께 붙고, 밤 22~06시 2.50유로 추가. 앱은 분당 요금을 평균 시속 40km로 환산해 km당 2.60유로로 넣었습니다(10km·15분이면 회사 예시와 같은 31유로). 다른 회사는 기본 5.95유로, km당 2.95유로로 더 비쌉니다.",
+      "source": "https://www.taxi-ilam.com/ritprijs-berekenen",
+      "source2": "https://www.feniks-taxi-sint-niklaas.be/prijzen",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Flanders",
+          "Vlaanderen",
+          "Flemish Region",
+          "Vlaams Gewest",
+          "East Flanders",
+          "Oost-Vlaanderen"
+        ],
+        "cities": [
+          "Sint-Niklaas",
+          "Saint-Nicolas",
+          "Belsele",
+          "Nieuwkerken-Waas",
+          "Sinaai"
         ]
       }
     }
