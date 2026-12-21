@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 323,
+  "version": 324,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -81667,6 +81667,61 @@
           "Bad Suderode",
           "Auderath",
           "Süderdorf"
+        ]
+      }
+    },
+    {
+      "id": "DE-COTTBUS",
+      "country": "DE",
+      "region": "코트부스",
+      "regionEn": "COTTBUS",
+      "population": 98000,
+      "lat": 51.7563,
+      "lng": 14.3329,
+      "radiusKm": 11,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 2000,
+          "unitM": 38.46,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 50,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 11.54,
+      "surcharges": [
+        {
+          "name": "Nachttarif 22:00-06:00",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 6.35,
+          "baseFare": 3.4
+        }
+      ],
+      "note": "코트부스 택시 요금입니다(2021-06-20 기준). 기본 3.40유로, 2km까지 km당 2.60유로, 그 뒤 km당 2유로, 대기 시간당 30유로입니다. 22~6시 2km까지 km당 2.80유로, 그 뒤 km당 2.10유로. 코트부스 시 택시 조례의 요금표입니다(2021년 6월 20일 시행, 시 공식 문서 확인). 기본 3.40유로, 처음 2km까지 km당 2.60유로, 그 뒤 km당 2.00유로, 대기 시간당 30유로. 밤 10시~아침 6시에는 처음 2km까지 km당 2.80유로, 그 뒤 2.10유로입니다. 트렁크에 싣는 짐은 개당 1유로, 5명 이상 타면 5유로가 붙습니다(반영하지 않음). 2022년에 기본요금을 4유로로 올리자는 요청이 있었지만 시행된 기록은 찾지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://cottbus.de/satzungen/21_Taxiordnung-2.pdf",
+      "effective": "2021-06-20",
+      "verified": "2026-12-28",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Brandenburg"
+        ],
+        "cities": [
+          "Cottbus",
+          "Chóśebuz",
+          "Cottbus/Chóśebuz"
         ]
       }
     },
