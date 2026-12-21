@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 421,
+  "version": 422,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -114682,6 +114682,123 @@
         "cities": [
           "Amalfi",
           "Atrani"
+        ]
+      }
+    },
+    {
+      "id": "IT-POSITANO",
+      "region": "포시타노·프라이아노",
+      "regionEn": "POSITANO",
+      "population": 4421,
+      "lat": 40.62811,
+      "lng": 14.48498,
+      "radiusKm": 3,
+      "country": "IT",
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseDistanceM": 0,
+      "verified": "2026-12-22",
+      "baseFare": 6,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.63
+        }
+      ],
+      "timeUnitSec": 75.6,
+      "timeFare": 0.63,
+      "slowSpeedKmh": 4.76,
+      "surcharges": [
+        {
+          "name": "Supplemento notturno",
+          "startHour": 22,
+          "endHour": 6,
+          "flat": 5
+        },
+        {
+          "name": "Supplemento festivo",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "flat": 4
+        }
+      ],
+      "note": "포시타노와 프라이아노의 현행 시 요금표 원문은 확인하지 못해, 바로 이웃인 아말피 시가 2023년 3월에 정한 미터 요금을 참고로 씁니다: 기본 6유로, km당 6.30유로, 대기 분당 0.50유로, 밤 5유로·공휴일 4유로 추가(밤은 22~6시로 넣음). 이 지역은 구간별 정액 요금을 받는 경우가 많습니다. 예를 들어 아말피 시가 정한 아말피–포시타노 정액은 4명까지 120유로, 아말피–프라이아노는 80유로입니다. 실제 요금은 다를 수 있으니 타기 전에 값을 꼭 확인하세요.",
+      "source": "https://archivio.comune.amalfi.sa.it/wp-content/uploads/2023/04/Delibera-G.C.-n.-33-Adeguamento-tariffe.pdf",
+      "effective": "2023-03-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Campania"
+        ],
+        "cities": [
+          "Positano",
+          "Praiano"
+        ]
+      }
+    },
+    {
+      "id": "IT-CAPRI",
+      "region": "카프리섬",
+      "regionEn": "CAPRI",
+      "population": 13000,
+      "lat": 40.5525,
+      "lng": 14.228,
+      "radiusKm": 5,
+      "country": "IT",
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseDistanceM": 0,
+      "verified": "2026-12-22",
+      "baseFare": 7.5,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 70,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 21,
+      "minFare": 10,
+      "surcharges": [
+        {
+          "name": "Supplemento notturno",
+          "startHour": 22,
+          "endHour": 6,
+          "flat": 3
+        },
+        {
+          "name": "Supplemento festivo",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "flat": 3
+        }
+      ],
+      "note": "카프리섬(카프리·아나카프리) 택시의 미터 요금입니다(카프리 시 제공 2024년 요금, 기본·최저 요금은 교통규제청의 아나카프리 2025년 자료와 일치). 기본 7.50유로, 70m마다 0.30유로(km당 약 4.29유로), 정차 12초마다 0.30유로, 최저 10유로입니다. 밤 22~6시와 공휴일에는 3유로가 더해집니다. 다만 자주 다니는 구간은 정액입니다(1~4명 / 5~6명): 마리나그란데–카프리 25/30유로, 마리나그란데–아나카프리 30/35유로, 카프리–아나카프리 25/30유로, 카프리–마리나피콜라 20/25유로, 카프리–푸른동굴 45/50유로. 타기 전에 정액인지 미터인지 확인하세요. 5번째 승객부터 1명 3유로, 큰 짐·반려동물·전화 호출 각 3유로, 예약 10유로는 반영하지 않았습니다.",
+      "source": "https://capri.com/en/e/getting-around",
+      "source2": "https://bdt.autorita-trasporti.it/wp-content/uploads/dcat/D33-Importi-fissi-tariffario-TAXI-2025.csv",
+      "effective": "2024",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Campania"
+        ],
+        "cities": [
+          "Capri",
+          "Anacapri",
+          "Isola di Capri"
         ]
       }
     },
