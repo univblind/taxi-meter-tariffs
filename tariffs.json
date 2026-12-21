@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 376,
+  "version": 377,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -175480,14 +175480,6 @@
           "Cuzco",
           "Cusco Region"
         ],
-        "cities": [
-          "Cusco",
-          "Cuzco",
-          "Wanchaq",
-          "Santiago",
-          "San Sebastián",
-          "San Jerónimo"
-        ],
         "wholeRegion": true
       }
     },
@@ -175717,6 +175709,91 @@
         ],
         "exclude": [
           "Malayo-an"
+        ]
+      }
+    },
+    {
+      "id": "MU-RODRIGUES",
+      "country": "MU",
+      "region": "로드리게스 섬",
+      "regionEn": "RODRIGUES ISLAND",
+      "population": 43538,
+      "lat": -19.7086,
+      "lng": 63.4272,
+      "radiusKm": 15,
+      "currency": "MUR",
+      "symbol": "Rs",
+      "symbolAfter": false,
+      "decimals": 0,
+      "baseFare": 1200,
+      "baseDistanceM": 7000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 125,
+          "fare": 10
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "로드리게스 섬 택시는 미터기가 없습니다. 섬 택시 안내소의 공항 구역 정액(승객 1명)으로 어림한 참고 요금입니다: 7km까지 1,200루피, 15km 전까지 1,500루피, 15km부터 2,000루피(포르마튀랭 2,000루피). 한 명 늘 때마다 150루피가 붙고, 저녁 5시 이후에는 더 비쌉니다. 공항이 아닌 곳의 짧은 거리는 기사와 값을 정하며 이보다 쌀 수 있습니다.",
+      "source": "https://roulerodrig.com/taxi",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Rodrigues",
+          "Rodrigues Island",
+          "Rodrigues Islands"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "CL-RAPANUI",
+      "country": "CL",
+      "region": "이스터섬(라파누이)",
+      "regionEn": "EASTER ISLAND",
+      "population": 7750,
+      "lat": -27.1493,
+      "lng": -109.4323,
+      "radiusKm": 20,
+      "currency": "CLP",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 0,
+      "baseFare": 6000,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 111.11,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "이스터섬 택시는 미터기가 없고 타기 전에 값을 정합니다. 2026년 안내 자료로 어림한 참고 요금입니다: 항가로아 마을 안 6,000페소(저녁 8시까지, 그 뒤는 더 비쌈), 공항→마을 10,000페소쯤. 조금 오래된 자료는 마을 안을 2,000~3,000페소로 적고 있으니 흥정해 보세요. 앱은 3km까지 6,000페소, 그 뒤 km당 900페소로 계산합니다.",
+      "source": "https://destinoymaleta.com/destinos/america/rapa-nui/taxis-rapa-nui/",
+      "source2": "https://dondeandaran.com/isla-de-pascua/",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Valparaíso",
+          "Valparaiso",
+          "Región de Valparaíso",
+          "Valparaíso Region"
+        ],
+        "cities": [
+          "Isla de Pascua",
+          "Easter Island",
+          "Hanga Roa",
+          "Rapa Nui"
         ]
       }
     }
