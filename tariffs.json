@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 329,
+  "version": 330,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -82177,7 +82177,8 @@
           "Vogt",
           "Oberrot",
           "Hausen",
-          "Boll"
+          "Boll",
+          "Wald"
         ]
       }
     },
@@ -82254,7 +82255,8 @@
           "Hohentengen",
           "Hausen",
           "Engen",
-          "Tengen"
+          "Tengen",
+          "Wald"
         ]
       }
     },
@@ -82452,7 +82454,8 @@
           "Hausen",
           "Hardt",
           "Weissach",
-          "Sülzbach"
+          "Sülzbach",
+          "Wald"
         ]
       },
       "upcoming": [
@@ -82585,7 +82588,8 @@
           "Zell",
           "Schönau",
           "Engen",
-          "Boll"
+          "Boll",
+          "Wald"
         ]
       }
     },
@@ -82674,7 +82678,8 @@
           "Rangendingen",
           "Immendingen",
           "Gutach",
-          "Allmendingen"
+          "Allmendingen",
+          "Wald"
         ]
       }
     },
@@ -82795,7 +82800,8 @@
           "Erbach",
           "Engen",
           "Urbach",
-          "Ottenhofen"
+          "Ottenhofen",
+          "Wald"
         ]
       }
     },
@@ -83068,6 +83074,952 @@
           "Dettingen",
           "Bräunlingen",
           "Biberach"
+        ]
+      }
+    },
+    {
+      "id": "DE-OSTALBKREIS",
+      "country": "DE",
+      "region": "오스트알프(알렌)",
+      "regionEn": "OSTALBKREIS",
+      "population": 316000,
+      "lat": 48.8374,
+      "lng": 10.0933,
+      "radiusKm": 24,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.8,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 30.3,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 8.57,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 12.73,
+      "surcharges": [
+        {
+          "name": "Nacht 23-5",
+          "startHour": 23,
+          "endHour": 5,
+          "baseFare": 4.4
+        }
+      ],
+      "note": "오스트알프(알렌) 택시 요금입니다(2026-09-01 기준). 기본 3.80유로, km당 3.30유로, 대기 시간당 42유로입니다. 23~5시 기본 4.40유로. 오스트알프 군(알렌·슈베비슈그뮌트·엘방겐 등)이 정한 택시 요금입니다(2026년 9월 1일 시행, 군 규정 원문 확인): 기본 3.80유로, km당 3.30유로, 대기 시간당 42유로. 밤 23~5시는 기본 4.40유로입니다. 출발한 곳으로 돌아오는 왕복은 km당 1.80유로, 부른 곳까지 오는 거리는 km당 0.60유로입니다(반영하지 않음). 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.ostalbkreis.de/sixcms/media.php/26/RVO-Taxitarif-LRAOAK-01092026.pdf",
+      "effective": "2026-09-01",
+      "verified": "2026-12-28",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Baden-Wurttemberg",
+          "Baden-Württemberg"
+        ],
+        "cities": [
+          "Wört",
+          "Westhausen",
+          "Waldstetten",
+          "Unterschneidheim",
+          "Tannhausen",
+          "Täferrot",
+          "Stödtlen",
+          "Spraitbach",
+          "Schwäbisch Gmünd",
+          "Schechingen",
+          "Ruppertshofen",
+          "Oberkochen",
+          "Obergröningen",
+          "Neuler",
+          "Neresheim",
+          "Mutlangen",
+          "Mögglingen",
+          "Leinzell",
+          "Lauchheim",
+          "Kirchheim am Ries",
+          "Jagstzell",
+          "Iggingen",
+          "Hüttlingen",
+          "Heuchlingen",
+          "Heubach",
+          "Gschwend",
+          "Göggingen",
+          "Essingen",
+          "Eschach",
+          "Ellwangen",
+          "Ellenberg",
+          "Durlangen",
+          "Bopfingen",
+          "Bartholomä",
+          "Adelmannsfelden",
+          "Abtsgmünd",
+          "Aalen",
+          "Böbingen an der Rems",
+          "Ostalbkreis",
+          "Lorch"
+        ],
+        "exclude": [
+          "Zell",
+          "Wangen",
+          "Wald",
+          "Singen",
+          "Niedereschach",
+          "Hausen"
+        ]
+      }
+    },
+    {
+      "id": "DE-HOHENLOHEKREIS",
+      "country": "DE",
+      "region": "호엔로에(퀸첼스아우)",
+      "regionEn": "HOHENLOHEKREIS",
+      "population": 114000,
+      "lat": 49.2817,
+      "lng": 9.6897,
+      "radiusKm": 18,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 5.3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 35.71,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 10.71,
+      "surcharges": [],
+      "note": "호엔로에(퀸첼스아우) 택시 요금입니다(2022-10-01 기준). 기본 5.30유로, km당 2.80유로, 대기 시간당 30유로입니다. 호엔로에 군(퀸첼스아우·외링겐 등)이 정한 택시 요금입니다(2022년 10월 1일 시행, 군 규정 원문 확인): 기본 5.30유로, km당 2.80유로, 대기 시간당 30유로. 밤낮 요금이 같습니다. 출발한 곳으로 돌아오는 왕복은 km당 1.40유로, 5명 이상 대형 택시는 기본 7.50유로에 km당 3.40유로, 큰 짐은 1~5유로입니다(반영하지 않음). 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.hohenlohekreis.de/site/Hohenlohekreis/get/documents_E471255202/hohenlohekreis/Dateien/Satzungen/RV_Festsetzung_Befoerderungsentgelte_Gelegenheitsverkehr_Taxen.pdf",
+      "effective": "2022-10-01",
+      "verified": "2026-12-28",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Baden-Wurttemberg",
+          "Baden-Württemberg"
+        ],
+        "cities": [
+          "Zweiflingen",
+          "Weißbach",
+          "Waldenburg",
+          "Pfedelbach",
+          "Öhringen",
+          "Niedernhall",
+          "Mulfingen",
+          "Kupferzell",
+          "Künzelsau",
+          "Krautheim",
+          "Ingelfingen",
+          "Forchtenberg",
+          "Dörzbach",
+          "Bretzfeld",
+          "Hohenlohekreis"
+        ],
+        "exclude": [
+          "Zell",
+          "Wald",
+          "Vöhringen"
+        ]
+      }
+    },
+    {
+      "id": "DE-LK-SCHWAEBISCH-HALL",
+      "country": "DE",
+      "region": "슈베비슈할",
+      "regionEn": "LANDKREIS SCHWABISCH HALL",
+      "population": 200000,
+      "lat": 49.1127,
+      "lng": 9.7391,
+      "radiusKm": 24,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.2,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 38.46,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 10.29,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 13.46,
+      "surcharges": [],
+      "note": "슈베비슈할 택시 요금입니다(2023-03-01 기준). 기본 4.20유로, km당 2.60유로, 대기 시간당 35유로입니다. 슈베비슈할 군(슈베비슈할·크라일스하임·가일도르프 등)이 정한 택시 요금입니다(2023년 3월 1일 시행, 군 규정 원문 확인): 기본 4.20유로, km당 2.60유로, 대기 시간당 35유로. 밤낮 요금이 같고 추가금은 받을 수 없습니다. 출발한 곳으로 돌아오는 왕복은 km당 1.40유로입니다(반영하지 않음). 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.lrasha.de/fileadmin/Website/Dateien/01_Landkreis/Satzungen_und_Verordnungen/Rechtsverordnung_Taxentarif_ab_01.03.2023.pdf",
+      "effective": "2023-03-01",
+      "verified": "2026-12-28",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Baden-Wurttemberg",
+          "Baden-Württemberg"
+        ],
+        "cities": [
+          "Wolpertshausen",
+          "Wallhausen",
+          "Vellberg",
+          "Untermünkheim",
+          "Stimpfach",
+          "Schwäbisch Hall",
+          "Schrozberg",
+          "Satteldorf",
+          "Rot am See",
+          "Obersontheim",
+          "Oberrot",
+          "Michelfeld",
+          "Michelbach an der Bilz",
+          "Mainhardt",
+          "Langenburg",
+          "Kirchberg an der Jagst",
+          "Ilshofen",
+          "Gerabronn",
+          "Gaildorf",
+          "Fichtenberg",
+          "Crailsheim",
+          "Bühlerzell",
+          "Bühlertann",
+          "Braunsbach",
+          "Blaufelden",
+          "Landkreis Schwäbisch Hall"
+        ],
+        "exclude": [
+          "Zell",
+          "Lauf",
+          "Hausen",
+          "Hardt"
+        ]
+      }
+    },
+    {
+      "id": "DE-ZOLLERNALBKREIS",
+      "country": "DE",
+      "region": "촐러른알프(발링겐)",
+      "regionEn": "ZOLLERNALBKREIS",
+      "population": 191000,
+      "lat": 48.2753,
+      "lng": 8.8546,
+      "radiusKm": 18,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 35.71,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12.86,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 10,
+      "surcharges": [
+        {
+          "name": "Nacht 23-6",
+          "startHour": 23,
+          "endHour": 6,
+          "percent": 7.14,
+          "baseFare": 4
+        },
+        {
+          "name": "Sonn- und Feiertage (holidays)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 7.14,
+          "baseFare": 4
+        }
+      ],
+      "note": "촐러른알프(발링겐) 택시 요금입니다(2022-08-01 기준). 기본 4유로, km당 2.80유로, 대기 시간당 28유로입니다. 23~6시 km당 3유로 / 일요일 하루 종일 km당 3유로. 촐러른알프 군(발링겐·알프슈타트·헤힝겐 등)이 정한 택시 요금입니다(2022년 8월 1일 시행, 군 규정 원문 확인): 기본 4.00유로, km당 2.80유로, 대기 시간당 28유로. 밤 23~6시와 일요일·공휴일은 km당 3.00유로입니다. 5명 이상 대형 택시는 기본 5.00유로에 km당 3.10유로입니다(반영하지 않음). 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.zollernalbkreis.de/site/LRA-ZAK-2017/get/documents_E-1479452214/lra_zak/LRA-ZAK-2018-Objekte/Amt/Verkehrsamt/Stra%C3%9Fenverkehr/TaxiTarif%20ab%2001.08.22.pdf",
+      "effective": "2022-08-01",
+      "verified": "2026-12-28",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Baden-Wurttemberg",
+          "Baden-Württemberg"
+        ],
+        "cities": [
+          "Zimmern unter der Burg",
+          "Winterlingen",
+          "Weilen unter den Rinnen",
+          "Straßberg",
+          "Schömberg",
+          "Rosenfeld",
+          "Ratshausen",
+          "Rangendingen",
+          "Obernheim",
+          "Nusplingen",
+          "Meßstetten",
+          "Jungingen",
+          "Hechingen",
+          "Hausen am Tann",
+          "Haigerloch",
+          "Grosselfingen",
+          "Geislingen",
+          "Dotternhausen",
+          "Dormettingen",
+          "Dautmergen",
+          "Burladingen",
+          "Bitz",
+          "Bisingen",
+          "Balingen",
+          "Albstadt",
+          "Zollernalbkreis",
+          "Ebingen",
+          "Tailfingen"
+        ],
+        "exclude": [
+          "Singen",
+          "Neckartailfingen",
+          "Hausen"
+        ]
+      }
+    },
+    {
+      "id": "DE-LK-CALW",
+      "country": "DE",
+      "region": "칼프",
+      "regionEn": "LANDKREIS CALW",
+      "population": 162000,
+      "lat": 48.7143,
+      "lng": 8.7363,
+      "radiusKm": 20,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 34.48,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 13.79,
+      "surcharges": [
+        {
+          "name": "Nacht 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 3.45,
+          "baseFare": 7
+        }
+      ],
+      "note": "칼프 택시 요금입니다(2026-07-01 기준). 기본 5유로, km당 2.90유로, 대기 시간당 40유로입니다. 22~6시 기본 7유로, km당 3유로. 칼프 군(칼프·나골트·바트빌트바트 등) 택시 요금입니다(2026년 7월 1일 시행, 인상 공고는 군 누리집에서 확인): 기본 5.00유로, km당 2.90유로, 대기 시간당 40유로. 밤 22~6시는 기본 7.00유로, km당 3.00유로입니다. 금액은 택시 업계 자료의 값이고, 군 규정 원문은 직접 읽지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.taxi-rechner.de/taxitarif-landkreis-calw/598",
+      "effective": "2026-07-01",
+      "verified": "2026-12-28",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Baden-Wurttemberg",
+          "Baden-Württemberg"
+        ],
+        "cities": [
+          "Wildberg",
+          "Bad Wildbad",
+          "Unterreichenbach",
+          "Simmozheim",
+          "Simmersfeld",
+          "Schömberg",
+          "Rohrdorf",
+          "Ostelsheim",
+          "Oberreichenbach",
+          "Neuweiler",
+          "Neubulach",
+          "Nagold",
+          "Monakam",
+          "Holzbronn",
+          "Höfen an der Enz",
+          "Haiterbach",
+          "Gechingen",
+          "Enzklösterle",
+          "Egenhausen",
+          "Ebhausen",
+          "Dobel",
+          "Calw",
+          "Bad Liebenzell",
+          "Bad Herrenalb",
+          "Althengstett",
+          "Altensteig",
+          "Bad Teinach-Zavelstein",
+          "Landkreis Calw"
+        ],
+        "exclude": [
+          "Zell",
+          "Reichenbach",
+          "Hausen",
+          "Rohr"
+        ]
+      }
+    },
+    {
+      "id": "DE-MAIN-TAUBER-KREIS",
+      "country": "DE",
+      "region": "마인타우버(바트메르겐트하임)",
+      "regionEn": "MAIN-TAUBER-KREIS",
+      "population": 134000,
+      "lat": 49.4926,
+      "lng": 9.7731,
+      "radiusKm": 25,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 2000,
+          "unitM": 35.71,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 38.46,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 10.29,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 12.49,
+      "surcharges": [
+        {
+          "name": "Nacht 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "baseFare": 5.5
+        },
+        {
+          "name": "Sonn- und Feiertage (holidays)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "baseFare": 5.5
+        }
+      ],
+      "note": "마인타우버(바트메르겐트하임) 택시 요금입니다(2023-07-01 기준). 기본 4.50유로, 2km까지 km당 2.80유로, 그 뒤 km당 2.60유로, 대기 시간당 35유로입니다. 22~6시 기본 5.50유로 / 일요일 하루 종일 기본 5.50유로. 마인타우버 군(바트메르겐트하임·타우버비쇼프스하임·베르트하임 등) 택시 요금입니다(2023년 7월부터, 규정의 존재는 군 누리집에서 확인): 기본 4.50유로, 2km까지 km당 2.80유로, 그 뒤 2.60유로, 대기 시간당 35유로. 밤 22~6시와 일요일·공휴일은 기본 5.50유로입니다. 금액은 택시 업계 자료의 값이고, 군 규정 원문은 직접 읽지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.main-tauber-kreis.de/Landratsamt/Verwaltung/Aemter-und-Dezernate/Dezernat-3-Kreisentwicklung-und-Bildung/Verkehrsamt/verkehrsamt-dokumente/?La=1&kuo=2&ofs_10=25&sub=0",
+      "effective": "2023-07-01",
+      "verified": "2026-12-28",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Baden-Wurttemberg",
+          "Baden-Württemberg"
+        ],
+        "cities": [
+          "Wertheim",
+          "Werbach",
+          "Weikersheim",
+          "Tauberbischofsheim",
+          "Niederstetten",
+          "Külsheim",
+          "Königheim",
+          "Igersheim",
+          "Grünsfeld",
+          "Großrinderfeld",
+          "Freudenberg",
+          "Creglingen",
+          "Buch am Ahorn",
+          "Boxberg",
+          "Bad Mergentheim",
+          "Assamstadt",
+          "Lauda-Königshofen",
+          "Main-Tauber-Kreis"
+        ]
+      }
+    },
+    {
+      "id": "DE-NECKAR-ODENWALD-KREIS",
+      "country": "DE",
+      "region": "네카어오덴발트(모스바흐)",
+      "regionEn": "NECKAR-ODENWALD-KREIS",
+      "population": 145000,
+      "lat": 49.3536,
+      "lng": 9.1511,
+      "radiusKm": 22,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 3000,
+          "unitM": 35.71,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 41.67,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 14.28,
+      "surcharges": [],
+      "note": "네카어오덴발트(모스바흐) 택시 요금입니다(2024-02-01 기준). 기본 4.50유로, 3km까지 km당 2.80유로, 그 뒤 km당 2.40유로, 대기 시간당 40유로입니다. 네카어오덴발트 군(모스바흐·부헨·발뒤른 등) 택시 요금입니다(2024년 2월 1일부터, 택시 업계 자료 두 곳이 같은 값을 싣고 있음): 기본 4.50유로, 3km까지 km당 2.80유로, 그 뒤 2.40유로, 대기 시간당 40유로. 밤낮 요금이 같습니다. 군 규정 원문은 찾지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.derinnenspiegel.de/taxitarife/uebersicht/baden-wuerttemberg.php",
+      "effective": "2024-02-01",
+      "verified": "2026-12-28",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Baden-Wurttemberg",
+          "Baden-Württemberg"
+        ],
+        "cities": [
+          "Zwingenberg",
+          "Walldürn",
+          "Unterschefflenz",
+          "Seckach",
+          "Osterburken",
+          "Obrigheim",
+          "Oberschefflenz",
+          "Neunkirchen",
+          "Neckarzimmern",
+          "Neckargerach",
+          "Mudau",
+          "Mosbach",
+          "Mittelschefflenz",
+          "Limbach",
+          "Hüffenhardt",
+          "Höpfingen",
+          "Haßmersheim",
+          "Hardheim",
+          "Fahrenbach",
+          "Buchen in Odenwald",
+          "Binau",
+          "Billigheim",
+          "Aglasterhausen",
+          "Adelsheim",
+          "Schwarzach",
+          "Neckar-Odenwald-Kreis",
+          "Buchen (Odenwald)"
+        ],
+        "exclude": [
+          "Hausen",
+          "Hardt",
+          "Wald"
+        ]
+      }
+    },
+    {
+      "id": "DE-LK-SIGMARINGEN",
+      "country": "DE",
+      "region": "지그마링겐",
+      "regionEn": "LANDKREIS SIGMARINGEN",
+      "population": 132000,
+      "lat": 48.0878,
+      "lng": 9.2303,
+      "radiusKm": 22,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 38.46,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 15.38,
+      "surcharges": [
+        {
+          "name": "Nacht 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "baseFare": 7
+        }
+      ],
+      "note": "지그마링겐 택시 요금입니다(2022-07-01 기준). 기본 4.70유로, km당 2.60유로, 대기 시간당 40유로입니다. 22~6시 기본 7유로. 지그마링겐 군(지그마링겐·바트자울가우·멩겐·풀렌도르프 등) 택시 요금입니다(2022년 7월부터, 규정의 존재는 군 누리집에서 확인): 기본 4.70유로, km당 2.60유로, 대기 시간당 40유로. 밤 22~6시는 기본 7.00유로입니다. 금액은 택시 업계 자료의 값이고, 군 규정 원문은 직접 읽지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.landkreis-sigmaringen.de/de/Landratsamt/Kreisverwaltung/Fachbereiche/Kommunales-Nahverkehr/Nahverkehr/Taxiverkehr",
+      "effective": "2022-07-01",
+      "verified": "2026-12-28",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Baden-Wurttemberg",
+          "Baden-Württemberg"
+        ],
+        "cities": [
+          "Veringenstadt",
+          "Stetten am Kalten Markt",
+          "Sigmaringendorf",
+          "Sigmaringen",
+          "Schwenningen",
+          "Scheer",
+          "Bad Saulgau",
+          "Sauldorf",
+          "Pfullendorf",
+          "Ostrach",
+          "Meßkirch",
+          "Mengen",
+          "Leibertingen",
+          "Krauchenwies",
+          "Inzigkofen",
+          "Illmensee",
+          "Hohentengen",
+          "Hettingen",
+          "Herbertingen",
+          "Gammertingen",
+          "Ennetach",
+          "Bingen",
+          "Beuron",
+          "Herdwangen-Schönach",
+          "Landkreis Sigmaringen"
+        ],
+        "exclude": [
+          "Wangen",
+          "Tengen",
+          "Ertingen",
+          "Engen"
+        ]
+      }
+    },
+    {
+      "id": "DE-ALB-DONAU-KREIS",
+      "country": "DE",
+      "region": "알프도나우(에힝겐)",
+      "regionEn": "ALB-DONAU-KREIS",
+      "population": 200000,
+      "lat": 48.283,
+      "lng": 9.7236,
+      "radiusKm": 24,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 3000,
+          "unitM": 33.33,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 35.71,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 9.23,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 13,
+      "surcharges": [],
+      "note": "알프도나우(에힝겐) 택시 요금입니다(2022-11-01 기준). 기본 4유로, 3km까지 km당 3유로, 그 뒤 km당 2.80유로, 대기 시간당 39유로입니다. 알프도나우 군(에힝겐·라이힝겐·블라우보이렌·랑게나우 등, 울름 시는 따로) 택시 요금입니다(2022년 11월부터, 규정의 존재는 군 누리집에서 확인): 기본 4.00유로, 3km까지 km당 3.00유로, 그 뒤 2.80유로, 대기 시간당 39유로. 밤낮 요금이 같습니다. 금액은 택시 업계 자료의 값이고, 군 규정 원문은 직접 읽지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.derinnenspiegel.de/taxitarife/uebersicht/baden-wuerttemberg.php",
+      "effective": "2022-11-01",
+      "verified": "2026-12-28",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Baden-Wurttemberg",
+          "Baden-Württemberg"
+        ],
+        "cities": [
+          "Westerstetten",
+          "Westerheim",
+          "Weidenstetten",
+          "Unterwachingen",
+          "Unterstadion",
+          "Untermarchtal",
+          "Staig",
+          "Setzingen",
+          "Schnürpflingen",
+          "Schelklingen",
+          "Rottenacker",
+          "Rechtenstein",
+          "Rammingen",
+          "Pappelau",
+          "Öpfingen",
+          "Öllingen",
+          "Oberstadion",
+          "Obermarchtal",
+          "Oberdischingen",
+          "Nerenstetten",
+          "Nellingen",
+          "Neenstetten",
+          "Munderkingen",
+          "Merklingen",
+          "Lonsee",
+          "Lauterach",
+          "Langenau",
+          "Laichingen",
+          "Klingenstein",
+          "Illerrieden",
+          "Hüttisheim",
+          "Holzkirch",
+          "Hausen am Bussen",
+          "Grundsheim",
+          "Griesingen",
+          "Ersingen",
+          "Erbach",
+          "Emerkingen",
+          "Emeringen",
+          "Ehingen",
+          "Dietenheim",
+          "Dettingen",
+          "Breitingen",
+          "Börslingen",
+          "Blaubeuren",
+          "Bernstadt",
+          "Berghülen",
+          "Beimerstetten",
+          "Ballendorf",
+          "Asselfingen",
+          "Amstetten",
+          "Allmendingen",
+          "Albeck",
+          "Blaustein",
+          "Alb-Donau-Kreis",
+          "Ehingen (Donau)",
+          "Dornstadt"
+        ],
+        "exclude": [
+          "Winterbach",
+          "Wehingen",
+          "Singen",
+          "Lauterbach/Schwarzwald",
+          "Hausen",
+          "Dischingen",
+          "Affalterbach",
+          "Mühlhausen-Ehingen",
+          "Dettingen unter Teck",
+          "Dettingen an der Erms",
+          "Beuren"
+        ]
+      }
+    },
+    {
+      "id": "DE-LK-NORDWESTMECKLENBURG",
+      "country": "DE",
+      "region": "노르트베스트메클렌부르크(비스마르)",
+      "regionEn": "LANDKREIS NORDWESTMECKLENBURG",
+      "population": 158000,
+      "lat": 53.8917,
+      "lng": 11.4648,
+      "radiusKm": 28,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 2000,
+          "unitM": 30.3,
+          "fare": 0.1
+        },
+        {
+          "uptoM": 4000,
+          "unitM": 35.71,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 43.48,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 12.12,
+      "surcharges": [
+        {
+          "name": "Nacht 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 7.38,
+          "baseFare": 4.7
+        },
+        {
+          "name": "Sonn- und Feiertage (holidays)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 7.38,
+          "baseFare": 4.7
+        }
+      ],
+      "note": "노르트베스트메클렌부르크(비스마르) 택시 요금입니다(2026-06-01 기준). 기본 4.30유로, 2km까지 km당 3.30유로, 4km까지 km당 2.80유로, 그 뒤 km당 2.30유로, 대기 시간당 40유로입니다. 22~6시 기본 4.70유로, 2km까지 km당 3.50유로, 4km까지 km당 3유로, 그 뒤 km당 2.50유로 / 일요일 하루 종일 기본 4.70유로, 2km까지 km당 3.50유로, 4km까지 km당 3유로, 그 뒤 km당 2.50유로. 노르트베스트메클렌부르크 군(비스마르·그레베스뮐렌 등)이 정한 택시 요금입니다(2026년 6월 1일 시행, 군 규정 원문 확인): 기본 4.30유로, 2km까지 km당 3.30유로, 4km까지 2.80유로, 그 뒤 2.30유로, 대기 시간당 40유로. 밤 22~6시와 일요일·공휴일은 기본 4.70유로에 km당 3.50·3.00·2.50유로입니다. 5명 이상이거나 대형 택시를 부르면 8유로가 붙습니다(반영하지 않음). 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.nordwestmecklenburg.de/de/datei/anzeigen/id/203864,1105/taxenordnung_2026.pdf",
+      "effective": "2026-06-01",
+      "verified": "2026-12-28",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Mecklenburg-Vorpommern",
+          "Mecklenburg-Western Pomerania"
+        ],
+        "cities": [
+          "Zurow",
+          "Zierow",
+          "Zickhusen",
+          "Wismar",
+          "Weitendorf",
+          "Warin",
+          "Ventschow",
+          "Veelböken",
+          "Upahl",
+          "Testorf-Steinfort",
+          "Selmsdorf",
+          "Seehof",
+          "Schlagsdorf",
+          "Rüting",
+          "Roggendorf",
+          "Rehna",
+          "Pötenitz",
+          "Pokrent",
+          "Plüschow",
+          "Pingelshagen",
+          "Ostseebad Boltenhagen",
+          "Neukloster",
+          "Mühlen Eichsen",
+          "Dorf Mecklenburg",
+          "Mallentin",
+          "Lützow",
+          "Lübstorf",
+          "Lübow",
+          "Krusenhagen",
+          "Krembz",
+          "Klütz",
+          "Klein Trebbow",
+          "Kalkhorst",
+          "Jesendorf",
+          "Hornstorf",
+          "Hohen Viecheln",
+          "Güstow",
+          "Groß Stieten",
+          "Groß Krankow",
+          "Grevesmühlen",
+          "Gramkow",
+          "Gottesgabe",
+          "Glasin",
+          "Gadebusch",
+          "Elmenhorst",
+          "Dragun",
+          "Dassow",
+          "Damshagen",
+          "Cramonshagen",
+          "Carlow",
+          "Brüsewitz",
+          "Börzow",
+          "Boiensdorf",
+          "Bobitz",
+          "Blowatz",
+          "Benz",
+          "Beidendorf",
+          "Barnekow",
+          "Bad Kleinen",
+          "Alt Meteln",
+          "Landkreis Nordwestmecklenburg",
+          "Schönberg (Mecklenburg)"
+        ],
+        "exclude": [
+          "Elmenhorst/Lichtenhagen"
+        ]
+      }
+    },
+    {
+      "id": "DE-IDAR-OBERSTEIN",
+      "country": "DE",
+      "region": "이다어오버슈타인",
+      "regionEn": "IDAR-OBERSTEIN",
+      "population": 28000,
+      "lat": 49.7114,
+      "lng": 7.3131,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 1000,
+          "unitM": 35.71,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 38.46,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 14.28,
+      "surcharges": [
+        {
+          "name": "Nacht 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 3.71,
+          "baseFare": 4.5
+        },
+        {
+          "name": "Sonn- und Feiertage (holidays)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 3.71,
+          "baseFare": 4.5
+        }
+      ],
+      "note": "이다어오버슈타인 택시 요금입니다(2026-01-01 기준). 기본 4.50유로, 1km까지 km당 2.80유로, 그 뒤 km당 2.60유로, 대기 시간당 40유로입니다. 22~6시 1km까지 km당 2.90유로, 그 뒤 km당 2.70유로 / 일요일 하루 종일 1km까지 km당 2.90유로, 그 뒤 km당 2.70유로. 이다어오버슈타인 시가 정한 택시 요금입니다(2026년 1월 1일 시행, 시 규정 원문 확인): 기본 4.50유로, 첫 1km 2.80유로, 그 뒤 km당 2.60유로, 대기 시간당 40유로. 밤 22~6시와 일요일·공휴일은 첫 1km 2.90유로, 그 뒤 2.70유로입니다. 5명 이상은 더 비쌉니다(반영하지 않음). 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.idar-oberstein.de/:translation/en/idar-oberstein/politik-verwaltung/ortsrecht/taxi/02-taxitarifordnung-260101.pdf?cid=bhz",
+      "effective": "2026-01-01",
+      "verified": "2026-12-28",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Rheinland-Pfalz",
+          "Rhineland-Palatinate"
+        ],
+        "cities": [
+          "Idar-Oberstein"
         ]
       }
     },
