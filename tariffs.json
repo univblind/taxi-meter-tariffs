@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 434,
+  "version": 435,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -130183,9 +130183,9 @@
       "timeFare": 0.2,
       "slowSpeedKmh": 17.88,
       "surcharges": [],
-      "note": "멤피스 택시 요금(참고용)입니다. 기본 2달러(179m 포함), 마일당 1.80달러, 대기 시간당 20달러입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.welcomepickups.com/memphis/taxi/",
-      "confidence": "low",
+      "note": "멤피스시가 승인한 택시 미터 요금입니다(멤피스 공항 누리집 게시, 2025년 8월): 처음 1/9마일까지 2달러, 그 뒤 1/9마일마다 0.20달러(마일당 1.80달러), 대기 시간당 20달러. 승객 1명 추가마다 1달러, 기름값에 따라 1회 1~3달러 연료 할증이 붙습니다(반영하지 않음). 공항에서 탈 때는 최저 10달러에 공항 할증 4달러가 더해지고, 주변 도시까지 정액 요금이 있습니다.",
+      "source": "https://flymemphis.com/wp-content/uploads/2025/08/Taxi-Rate-Update-1.pdf",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Tennessee"
@@ -130193,7 +130193,10 @@
         "cities": [
           "Memphis"
         ]
-      }
+      },
+      "source2": "https://www.welcomepickups.com/memphis/taxi/",
+      "effective": "2025-08",
+      "verified": "2026-12-22"
     },
     {
       "id": "US-FORTWORTH",
