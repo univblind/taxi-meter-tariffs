@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 418,
+  "version": 419,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -170159,23 +170159,23 @@
       "currency": "USD",
       "symbol": "$",
       "decimals": 2,
-      "baseFare": 4,
-      "baseDistanceM": 0,
+      "baseFare": 4.5,
+      "baseDistanceM": 160.93,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 50,
-          "fare": 0.1
+          "unitM": 160.93,
+          "fare": 0.35
         }
       ],
-      "timeUnitSec": 8.23,
-      "timeFare": 0.1,
-      "slowSpeedKmh": 21.88,
+      "timeUnitSec": 30,
+      "timeFare": 0.35,
+      "slowSpeedKmh": 19.31,
       "surcharges": [],
-      "note": "매디슨 택시의 공식 요금표를 찾지 못해 이용자 제보 평균을 참고값으로 씁니다: 기본 4달러, km당 2달러, 대기 1시간 43.75달러. 실제와 다를 수 있으니 타기 전에 값을 확인하세요.",
-      "source": "https://www.numbeo.com/taxi-fare/in/Madison",
-      "verified": "2026-12-21",
-      "confidence": "low",
+      "note": "매디슨 택시 요금입니다(공항이 안내하는 택시 회사 Madison Taxi의 공시, 1~4명): 첫 1/10마일까지 4.50달러, 그 뒤 1/10마일마다 0.35달러(마일당 3.50달러), 멈춰 있으면 30초마다 0.35달러(1분 0.70달러). 큰 차 요금은 기본 5달러, 마일당 4.50달러, 1분 0.90달러입니다. 다른 회사는 요금이 다를 수 있습니다.",
+      "source": "https://www.madtaxi.com/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Wisconsin"
@@ -170186,7 +170186,8 @@
           "Fitchburg",
           "Monona"
         ]
-      }
+      },
+      "source2": "https://www.msnairport.com/parking_transportation/ground_transportation"
     },
     {
       "id": "RU-KRASNOYARSK",
