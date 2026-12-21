@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 339,
+  "version": 340,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -41887,7 +41887,10 @@
           "Germiston",
           "Benoni",
           "Krugersdorp",
-          "Vereeniging"
+          "Vereeniging",
+          "Vanderbijlpark",
+          "Meyerton",
+          "Sebokeng"
         ]
       },
       "lat": -26.2041,
@@ -46050,6 +46053,10 @@
           "Southam",
           "Hampton"
         ]
+      },
+      "review": {
+        "on": "2027-01-05",
+        "why": "사우샘프턴 인상안(낮 4.60, 밤 5.60, 처음 98야드) 의견 마감 2026-12-18, 시행 여부 확인"
       }
     },
     {
@@ -93758,7 +93765,9 @@
           "Schwerbach",
           "Schwarzenborn",
           "Schornsheim",
-          "Heckenmünster"
+          "Heckenmünster",
+          "Hausen",
+          "Berg"
         ]
       }
     },
@@ -123702,8 +123711,8 @@
     {
       "id": "NO-MAKSPRIS",
       "country": "NO",
-      "region": "노르웨이(오슬로·베르겐 밖)",
-      "regionEn": "NORWAY (OUTSIDE OSLO, BERGEN)",
+      "region": "노르웨이(큰 도시 밖)",
+      "regionEn": "NORWAY (OUTSIDE LARGE CITIES)",
       "population": 217000,
       "lat": 63.4305,
       "lng": 10.3951,
@@ -123778,7 +123787,7 @@
           "percent": 21
         }
       ],
-      "note": "노르웨이 경쟁청이 정한 택시 최고 요금입니다(2026년 12월 1일 시행: 길·승강장에서 탈 때 기본 62크로네, 10km까지 km당 13.10크로네, 그 뒤 km당 22.80크로네, 여기에 탄 시간만큼 시간당 544크로네가 함께 붙고, 최저 137크로네). 평일 저녁 21%, 밤·주말 30~35%, 공휴일 45%가 더 붙습니다. 이 상한은 인구 2만 명 미만이거나 인구 밀도가 낮은 지역에 적용됩니다. 트론헤임·스타방에르 같은 큰 도시는 회사가 값을 자유롭게 정하므로 이보다 비쌀 수 있어, 그런 곳에서는 참고용으로만 보세요. 예약하면 기본요금이 104크로네까지 올라갑니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "note": "노르웨이 경쟁청이 정한 택시 최고 요금입니다(2026년 12월 1일 시행: 길·승강장에서 탈 때 기본 62크로네, 10km까지 km당 13.10크로네, 그 뒤 km당 22.80크로네, 여기에 탄 시간만큼 시간당 544크로네가 함께 붙고, 최저 137크로네). 평일 저녁 21%, 밤·주말 30~35%, 공휴일 45%가 더 붙습니다. 이 상한은 인구 2만 명 미만이거나 인구 밀도가 낮은 지역에 적용됩니다. 그 밖의 큰 도시는 회사가 값을 자유롭게 정하므로 이보다 비쌀 수 있어, 그런 곳에서는 참고용으로만 보세요. 예약하면 기본요금이 104크로네까지 올라갑니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
       "source": "https://lovdata.no/dokument/SF/forskrift/2010-09-30-1307",
       "effective": "2026-12-01",
       "verified": "2026-12-20",
@@ -152168,6 +152177,10 @@
         "exclude": [
           "Calimita"
         ]
+      },
+      "review": {
+        "on": "2027-01-05",
+        "why": "칼리 2027 요금안(기본 4,200, 최저 8,000) 시장령 서명 여부 확인"
       }
     },
     {
@@ -163934,7 +163947,8 @@
         "exclude": [
           "Zell",
           "Großbettlingen",
-          "Wald"
+          "Wald",
+          "Hausen"
         ]
       }
     },
@@ -165597,6 +165611,728 @@
           "Courtrai",
           "Kuurne",
           "Harelbeke"
+        ],
+        "exclude": [
+          "Kortrijk-Dutsel"
+        ]
+      }
+    },
+    {
+      "id": "NO-STAVANGER",
+      "country": "NO",
+      "region": "스타방에르",
+      "regionEn": "STAVANGER",
+      "population": 240000,
+      "lat": 58.97,
+      "lng": 5.7331,
+      "radiusKm": 20,
+      "currency": "NOK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 65,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 30.35,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 1,
+      "slowSpeedKmh": 18.21,
+      "minFare": 150,
+      "surcharges": [
+        {
+          "name": "KVELD",
+          "startHour": 18,
+          "endHour": 24,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "percent": 20,
+          "baseFare": 78
+        },
+        {
+          "name": "HELG",
+          "startHour": 6,
+          "endHour": 24,
+          "days": [
+            6,
+            0
+          ],
+          "percent": 20,
+          "baseFare": 78
+        },
+        {
+          "name": "NATT",
+          "startHour": 0,
+          "endHour": 6,
+          "percent": 25.02,
+          "baseFare": 81
+        }
+      ],
+      "note": "노르웨이 큰 도시는 요금 자율제라 스타방에르 택시(Stavanger Taxi)가 공시한 요금(1~4인, 길·승강장 탑승)을 썼습니다: 기본 65크로네, km당 16.7크로네와 분당 10크로네가 동시에 붙습니다. 최저 150크로네. 저녁·주말 약 20%, 0~6시 약 25% 비쌉니다. 통행료, 공휴일 요금, 5인 이상 차 요금은 반영하지 않았습니다. 다른 회사는 값이 다를 수 있습니다.",
+      "source": "https://www.stavanger-taxi.no/priser/",
+      "effective": "2026-10-01",
+      "verified": "2026-12-21",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Rogaland"
+        ],
+        "cities": [
+          "Stavanger",
+          "Sandnes",
+          "Sola",
+          "Randaberg"
+        ]
+      }
+    },
+    {
+      "id": "NO-TRONDHEIM",
+      "country": "NO",
+      "region": "트론헤임",
+      "regionEn": "TRONDHEIM",
+      "population": 215000,
+      "lat": 63.4305,
+      "lng": 10.3951,
+      "radiusKm": 15,
+      "currency": "NOK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 55,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 29.86,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 5.22,
+      "timeFare": 1,
+      "slowSpeedKmh": 20.6,
+      "minFare": 149,
+      "surcharges": [
+        {
+          "name": "KVELD",
+          "startHour": 18,
+          "endHour": 24,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "percent": 19.3,
+          "baseFare": 68
+        },
+        {
+          "name": "HELG",
+          "startHour": 6,
+          "endHour": 24,
+          "days": [
+            6,
+            0
+          ],
+          "percent": 19.3,
+          "baseFare": 68
+        },
+        {
+          "name": "NATT",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "percent": 33.03,
+          "baseFare": 76
+        },
+        {
+          "name": "HELG NATT",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            6,
+            0
+          ],
+          "percent": 48.82,
+          "baseFare": 84
+        }
+      ],
+      "note": "노르웨이 큰 도시는 요금 자율제라 노르게스택시(Norgestaxi)가 공시한 요금(1~4인, 길·승강장 탑승)을 썼습니다: 기본 55크로네, km당 14.8크로네와 분당 11.5크로네가 동시에 붙습니다. 최저 149크로네. 저녁·주말 약 19%, 평일 밤 약 33%, 주말 밤 약 49% 비쌉니다. 통행료, 공휴일 요금, 5인 이상 차 요금은 반영하지 않았습니다. 다른 회사는 값이 다를 수 있습니다.",
+      "source": "https://www.norgestaxi.no/trondheim",
+      "effective": "2025-01-15",
+      "verified": "2026-12-21",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Trøndelag"
+        ],
+        "cities": [
+          "Trondheim",
+          "Malvik"
+        ]
+      }
+    },
+    {
+      "id": "NO-KRISTIANSAND",
+      "country": "NO",
+      "region": "크리스티안산",
+      "regionEn": "KRISTIANSAND",
+      "population": 116000,
+      "lat": 58.1467,
+      "lng": 7.9956,
+      "radiusKm": 15,
+      "currency": "NOK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 89,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 28.85,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 5.85,
+      "timeFare": 1,
+      "slowSpeedKmh": 17.75,
+      "minFare": 150,
+      "surcharges": [
+        {
+          "name": "KVELD/NATT",
+          "startHour": 20,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "percent": 27.57,
+          "baseFare": 116
+        },
+        {
+          "name": "HELG",
+          "startHour": 6,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "percent": 27.57,
+          "baseFare": 116
+        },
+        {
+          "name": "HELG",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 27.57,
+          "baseFare": 116
+        },
+        {
+          "name": "HELG NATT",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1
+          ],
+          "percent": 27.57,
+          "baseFare": 116
+        }
+      ],
+      "note": "노르웨이 큰 도시는 요금 자율제라 택시 쇠르(Taxi Sør)가 공시한 요금(1~4인, 길·승강장 탑승)을 썼습니다: 기본 89크로네, km당 18크로네와 분당 10.25크로네가 동시에 붙습니다. 최저 150크로네. 평일 20~6시와 금요일 20시~월요일 6시는 기본 116크로네, 약 28% 비쌉니다. 통행료, 공휴일 요금, 5인 이상 차 요금은 반영하지 않았습니다. 다른 회사는 값이 다를 수 있습니다.",
+      "source": "https://www.taxisor.no/2022/12/19/priser-kristiansand-sogne-og-nedre-del-av-songdalen/",
+      "effective": "2026-02-01",
+      "verified": "2026-12-21",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Agder"
+        ],
+        "cities": [
+          "Kristiansand"
+        ]
+      }
+    },
+    {
+      "id": "NO-DRAMMEN",
+      "country": "NO",
+      "region": "드람멘",
+      "regionEn": "DRAMMEN",
+      "population": 104000,
+      "lat": 59.744,
+      "lng": 10.2045,
+      "radiusKm": 12,
+      "currency": "NOK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 59,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 29.54,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 7.14,
+      "timeFare": 1,
+      "slowSpeedKmh": 14.89,
+      "minFare": 139,
+      "surcharges": [
+        {
+          "name": "KVELD",
+          "startHour": 17,
+          "endHour": 23,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "percent": 30
+        },
+        {
+          "name": "NATT",
+          "startHour": 23,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "percent": 40
+        },
+        {
+          "name": "HELG",
+          "startHour": 17,
+          "endHour": 24,
+          "days": [
+            5
+          ],
+          "percent": 50
+        },
+        {
+          "name": "HELG",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            6,
+            0
+          ],
+          "percent": 50
+        },
+        {
+          "name": "HELG",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1
+          ],
+          "percent": 50
+        }
+      ],
+      "note": "노르웨이 큰 도시는 요금 자율제라 엘베뷔엔 택시(Elvebyen Taxi)가 공시한 요금(1~4인, 길·승강장 탑승)을 썼습니다: 기본 59크로네, km당 20.2크로네와 분당 8.4크로네가 동시에 붙습니다. 최저 139크로네. 월~목 17~23시 30%, 23~6시 40%, 금요일 17시~월요일 6시 50%가 더 붙습니다. 통행료, 공휴일 요금, 5인 이상 차 요금은 반영하지 않았습니다. 다른 회사는 값이 다를 수 있습니다.",
+      "source": "https://elvebyentaxi.no/priser-2/",
+      "effective": "2025-12-01",
+      "verified": "2026-12-21",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Buskerud"
+        ],
+        "cities": [
+          "Drammen"
+        ]
+      }
+    },
+    {
+      "id": "NO-FREDRIKSTAD",
+      "country": "NO",
+      "region": "프레드릭스타",
+      "regionEn": "FREDRIKSTAD",
+      "population": 85000,
+      "lat": 59.2181,
+      "lng": 10.9298,
+      "radiusKm": 12,
+      "currency": "NOK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 95,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 26.67,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 5,
+      "timeFare": 1,
+      "slowSpeedKmh": 19.2,
+      "minFare": 182,
+      "surcharges": [
+        {
+          "name": "Tariff 2",
+          "startHour": 6,
+          "endHour": 10,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "percent": 26.33,
+          "baseFare": 119
+        },
+        {
+          "name": "Tariff 2",
+          "startHour": 14,
+          "endHour": 18,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "percent": 26.33,
+          "baseFare": 119
+        },
+        {
+          "name": "KVELD",
+          "startHour": 18,
+          "endHour": 24,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "percent": 30.67,
+          "baseFare": 124
+        },
+        {
+          "name": "HELG",
+          "startHour": 6,
+          "endHour": 24,
+          "days": [
+            6,
+            0
+          ],
+          "percent": 30.67,
+          "baseFare": 124
+        },
+        {
+          "name": "NATT",
+          "startHour": 0,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 143
+        }
+      ],
+      "note": "노르웨이 큰 도시는 요금 자율제라 프레드릭스타 택시가 속한 택시 1(Taxi 1)가 공시한 요금(1~4인, 길·승강장 탑승)을 썼습니다: 기본 95크로네, km당 18크로네와 분당 12크로네가 동시에 붙습니다. 최저 182크로네. 이 값은 평일 10~14시 요금이고, 6~10시·14~18시 약 26%, 저녁·주말 약 31%, 0~6시 약 50% 비쌉니다. 통행료, 공휴일 요금, 5인 이상 차 요금은 반영하지 않았습니다. 다른 회사는 값이 다를 수 있습니다.",
+      "source": "https://taxi1.no/aktuelt/priser",
+      "effective": "2026-04-29",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Østfold"
+        ],
+        "cities": [
+          "Fredrikstad"
+        ]
+      }
+    },
+    {
+      "id": "US-ELPASO",
+      "country": "US",
+      "region": "엘패소",
+      "regionEn": "EL PASO",
+      "population": 679000,
+      "lat": 31.7619,
+      "lng": -106.485,
+      "radiusKm": 25,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 1.65,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 71.53,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 13.33,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 19.31,
+      "surcharges": [],
+      "note": "엘패소 택시 요금입니다. 기본 1.65달러, 마일당 2.25달러(km당 1.40달러), 대기 시간당 27달러입니다. 엘패소 체커 택시(Checker Taxi)가 공시한 요금입니다. 다른 회사는 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://checkertaxielpaso.com/",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Texas",
+          "TX"
+        ],
+        "cities": [
+          "El Paso"
+        ]
+      }
+    },
+    {
+      "id": "US-ALBUQUERQUE",
+      "country": "US",
+      "region": "앨버커키",
+      "regionEn": "ALBUQUERQUE",
+      "population": 565000,
+      "lat": 35.0844,
+      "lng": -106.6504,
+      "radiusKm": 25,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 45.98,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 10.29,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 16.09,
+      "surcharges": [],
+      "note": "앨버커키 택시 요금입니다. 기본 4.00달러, 마일당 3.50달러(km당 2.17달러), 대기 시간당 35달러입니다. ABQ 메트로 택시가 공시한 요금(세금 포함)입니다. 공항에서 타면 4.50달러, 두 번째 손님부터 1.50달러가 붙습니다. 다른 회사는 이보다 쌀 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://abqmetrotaxi.com/taxi-rates/",
+      "effective": "2026",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "New Mexico",
+          "NM"
+        ],
+        "cities": [
+          "Albuquerque",
+          "Rio Rancho"
+        ]
+      }
+    },
+    {
+      "id": "US-AUSTIN",
+      "country": "US",
+      "region": "오스틴",
+      "regionEn": "AUSTIN",
+      "population": 974000,
+      "lat": 30.2672,
+      "lng": -97.7431,
+      "radiusKm": 25,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 2.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 67.06,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 15,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 16.09,
+      "surcharges": [],
+      "note": "오스틴 택시 요금입니다. 기본 2.50달러, 마일당 2.40달러(km당 1.49달러), 대기 시간당 24달러입니다. 오스틴은 회사가 요금을 정해 차에 붙여 둡니다. 이 값은 요금 비교 사이트의 값이라 참고용이니, 타기 전에 차에 붙은 요금표를 확인하세요. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://calculatetaxifare.com/taxi/austin/",
+      "effective": "2026-04-12",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Texas",
+          "TX"
+        ],
+        "cities": [
+          "Austin"
+        ]
+      }
+    },
+    {
+      "id": "US-JACKSONVILLE",
+      "country": "US",
+      "region": "잭슨빌",
+      "regionEn": "JACKSONVILLE",
+      "population": 1010000,
+      "lat": 30.3322,
+      "lng": -81.6557,
+      "radiusKm": 35,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 2.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 80.47,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 15,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 19.31,
+      "surcharges": [],
+      "note": "잭슨빌 택시 요금입니다. 기본 2.50달러, 마일당 2.00달러(km당 1.24달러), 대기 시간당 24달러입니다. 요금 비교 사이트의 값이고 사이트마다 마일당 1.85~2.50달러로 달라 참고용입니다. 타기 전에 차에 붙은 요금표를 확인하세요. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://calculatetaxifare.com/taxi/jacksonville/",
+      "effective": "2026-04-02",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Florida",
+          "FL"
+        ],
+        "cities": [
+          "Jacksonville"
+        ],
+        "exclude": [
+          "Jacksonville Beach"
+        ]
+      }
+    },
+    {
+      "id": "BR-TERESOPOLIS",
+      "country": "BR",
+      "region": "테레조폴리스",
+      "regionEn": "TERESOPOLIS",
+      "population": 165000,
+      "lat": -22.4121,
+      "lng": -42.9656,
+      "radiusKm": 10,
+      "currency": "BRL",
+      "symbol": "R$",
+      "decimals": 2,
+      "baseFare": 6.3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 19.38,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 10,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 6.98,
+      "surcharges": [
+        {
+          "name": "Bandeira 2",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 19.96,
+          "baseFare": 6.3
+        },
+        {
+          "name": "Bandeira 2 (domingo)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 19.96,
+          "baseFare": 6.3
+        }
+      ],
+      "note": "테레조폴리스 시 법령 6.584호(2026-01-14)가 정한 요금입니다: 기본 6.30헤알, km당 5.16헤알, 대기 시간당 36헤알, 할증(Bandeira 2) km당 6.19헤알. 할증 시간은 기사에 정확히 나오지 않아 22~6시와 일요일로 넣었습니다. 12월 2일부터 1월 2일까지는 하루 종일 할증 요금을 받을 수 있습니다(자동 반영하지 않음).",
+      "source": "https://netdiario.com.br/noticias/corridas-de-taxi-em-teresopolis-ja-estao-com-bandeira-2/",
+      "effective": "2026-01-14",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Rio de Janeiro",
+          "State of Rio de Janeiro",
+          "Estado de Rio de Janeiro",
+          "Estado do Rio de Janeiro",
+          "Estado da Rio de Janeiro",
+          "RJ"
+        ],
+        "cities": [
+          "Teresópolis"
+        ]
+      }
+    },
+    {
+      "id": "ZA-VAALTRIANGLE",
+      "country": "ZA",
+      "region": "페레니힝·판데르베일파르크",
+      "regionEn": "VEREENIGING, VANDERBIJLPARK",
+      "population": 800000,
+      "lat": -26.6736,
+      "lng": 27.9319,
+      "radiusKm": 25,
+      "currency": "ZAR",
+      "symbol": "R",
+      "decimals": 2,
+      "baseFare": 6.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 45.45,
+          "fare": 0.5
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 0.5,
+      "slowSpeedKmh": 5.45,
+      "minFare": 30,
+      "surcharges": [],
+      "note": "페레니힝·판데르베일파르크(세디벵 지역) 미터 택시 요금입니다: 기본 6.50랜드, km당 11랜드, 대기 시간당 60랜드, 최저 30랜드. 현지 회사가 \"지역 택시 협회 소속 회사는 모두 같은 요금\"이라고 공시한 값인데 날짜가 없어 참고용입니다.",
+      "source": "https://www.taljaardtaxi.co.za/rates/",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Gauteng"
+        ],
+        "cities": [
+          "Vereeniging",
+          "Vanderbijlpark",
+          "Meyerton",
+          "Sebokeng"
         ]
       }
     }
