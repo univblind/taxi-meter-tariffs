@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 415,
+  "version": 416,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -110326,19 +110326,35 @@
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 98.36,
+          "unitM": 105.26,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 13.85,
+      "timeUnitSec": 9,
       "timeFare": 0.1,
-      "slowSpeedKmh": 25.57,
+      "slowSpeedKmh": 42.1,
       "minFare": 10,
-      "surcharges": [],
-      "note": "예솔로시 택시의 참고 요금입니다. 이탈리아 교통규제청에 등록된 기본요금·최저요금과 표준 주행 가격 두 가지로 거꾸로 계산한 값입니다(2023년 요금). 기본 3.50유로, km당 약 1.02유로, 정차 시간당 약 26유로, 최저 10.00유로입니다. 밤·휴일 추가금은 금액을 확인하지 못해 넣지 않았으니 그 시간에는 실제 요금이 더 나올 수 있습니다.",
-      "source": "https://bdt.autorita-trasporti.it/wp-content/uploads/dcat/D34-Prezzo-TAXI-corsa-standard-lunga-breve-2024-v2.csv",
-      "effective": "2023",
-      "confidence": "low",
+      "surcharges": [
+        {
+          "name": "NOTTURNO",
+          "startHour": 22,
+          "endHour": 7,
+          "percent": 20
+        },
+        {
+          "name": "FESTIVO",
+          "startHour": 7,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 20
+        }
+      ],
+      "note": "예솔로시 공식 택시 요금입니다(시 결의 제124호, 2023년 5월 1일부터): 기본 3.50유로, km당 0.95유로, 정차 1시간 40유로, 최저 10유로. 밤 22~7시와 일요일·공휴일에는 미터 금액에 20%가 더해집니다. 밤에 미리 부르면 6.50유로, 짐 1유로, 다섯 번째 승객부터 한 사람에 3유로는 반영하지 않았습니다.",
+      "source": "https://www.comune.jesolo.ve.it/servizio-taxi",
+      "effective": "2023-05-01",
+      "confidence": "high",
       "match": {
         "regions": [
           "Veneto"
@@ -110346,7 +110362,8 @@
         "cities": [
           "Jesolo"
         ]
-      }
+      },
+      "verified": "2026-12-22"
     },
     {
       "id": "IT-CHIOGGIA",
@@ -110545,25 +110562,42 @@
       "baseDistanceM": 0,
       "distanceTiers": [
         {
-          "uptoM": 5000,
-          "unitM": 48.08,
-          "fare": 0.1
-        },
-        {
           "uptoM": null,
-          "unitM": 53.02,
+          "unitM": 50,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 12,
+      "timeUnitSec": 12.5,
       "timeFare": 0.1,
-      "slowSpeedKmh": 15.91,
+      "slowSpeedKmh": 14.4,
       "minFare": 8.5,
-      "surcharges": [],
-      "note": "리바델가르다시 택시의 참고 요금입니다. 이탈리아 교통규제청에 등록된 기본요금·최저요금과 표준 주행 가격 두 가지로 거꾸로 계산한 값입니다(2022년 요금). 기본 3.50유로, 5km까지 km당 약 2.08유로, 그 뒤 약 1.89유로, 정차 시간당 약 30유로, 최저 8.50유로입니다. 밤·휴일 추가금은 금액을 확인하지 못해 넣지 않았으니 그 시간에는 실제 요금이 더 나올 수 있습니다.",
-      "source": "https://bdt.autorita-trasporti.it/wp-content/uploads/dcat/D34-Prezzo-TAXI-corsa-standard-lunga-breve-2024-v2.csv",
+      "surcharges": [
+        {
+          "name": "NOTTURNO",
+          "startHour": 22,
+          "endHour": 1,
+          "percent": 10
+        },
+        {
+          "name": "NOTTURNO",
+          "startHour": 1,
+          "endHour": 6,
+          "percent": 20
+        },
+        {
+          "name": "FESTIVO",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 12
+        }
+      ],
+      "note": "리바델가르다시가 승인한 택시 요금입니다(현지 택시 회사 공시): 기본 3.50유로, km당 2유로, 정차 1분 0.48유로, 최저 8.50유로. 밤 22~1시 10%, 1~6시 20%, 일요일·공휴일 12%가 더해집니다.",
+      "source": "https://www.taxialtogarda.it/taxi-alto-garda",
       "effective": "2022",
-      "confidence": "low",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Trentino",
@@ -110575,7 +110609,8 @@
         "cities": [
           "Riva del Garda"
         ]
-      }
+      },
+      "verified": "2026-12-22"
     },
     {
       "id": "IT-ALGHERO",
@@ -111348,25 +111383,36 @@
       "baseDistanceM": 0,
       "distanceTiers": [
         {
-          "uptoM": 5000,
-          "unitM": 56.18,
-          "fare": 0.1
-        },
-        {
           "uptoM": null,
-          "unitM": 61.73,
-          "fare": 0.1
+          "unitM": 100,
+          "fare": 0.18
         }
       ],
-      "timeUnitSec": 12,
+      "timeUnitSec": 15,
       "timeFare": 0.1,
-      "slowSpeedKmh": 18.52,
+      "slowSpeedKmh": 13.3,
       "minFare": 7,
-      "surcharges": [],
-      "note": "비엘라시 택시의 참고 요금입니다. 이탈리아 교통규제청에 등록된 기본요금·최저요금과 표준 주행 가격 두 가지로 거꾸로 계산한 값입니다(2015년 요금). 기본 3.50유로, 5km까지 km당 약 1.78유로, 그 뒤 약 1.62유로, 정차 시간당 약 30유로, 최저 7.00유로입니다. 밤·휴일 추가금은 금액을 확인하지 못해 넣지 않았으니 그 시간에는 실제 요금이 더 나올 수 있습니다.",
-      "source": "https://bdt.autorita-trasporti.it/wp-content/uploads/dcat/D34-Prezzo-TAXI-corsa-standard-lunga-breve-2024-v2.csv",
-      "effective": "2015",
-      "confidence": "low",
+      "surcharges": [
+        {
+          "name": "NOTTURNO",
+          "startHour": 22,
+          "endHour": 6,
+          "flat": 3
+        },
+        {
+          "name": "FESTIVO",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "flat": 2
+        }
+      ],
+      "note": "비엘라시 택시 요금입니다(2015년 시 결의, 지역 신문 보도): 기본 3.50유로, 편도 100m마다 0.18유로(km당 1.80유로), 정차 1분 0.40유로, 최저 7유로. 밤 22~6시 3유로, 일요일·공휴일 2유로가 더해집니다. 왕복이면 km당 0.90유로입니다. 짐 0.50유로와 눈길 50%는 반영하지 않았습니다. 그 뒤에 오른 요금이 있는지는 확인하지 못했습니다.",
+      "source": "https://laprovinciadibiella.it/attualita/taxi-aumentano-l/",
+      "effective": "2015-02-23",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Piedmont",
@@ -111375,7 +111421,8 @@
         "cities": [
           "Biella"
         ]
-      }
+      },
+      "verified": "2026-12-22"
     },
     {
       "id": "IT-PARMA",
@@ -111633,6 +111680,11 @@
       "baseDistanceM": 0,
       "distanceTiers": [
         {
+          "uptoM": 3571,
+          "unitM": 71.43,
+          "fare": 0.1
+        },
+        {
           "uptoM": null,
           "unitM": 64.52,
           "fare": 0.1
@@ -111642,11 +111694,27 @@
       "timeFare": 0.1,
       "slowSpeedKmh": 19.35,
       "minFare": 10,
-      "surcharges": [],
-      "note": "키에티시 택시의 참고 요금입니다. 이탈리아 교통규제청에 등록된 기본요금·최저요금과 표준 주행 가격 두 가지로 거꾸로 계산한 값입니다(2024년 요금). 기본 4.00유로, km당 약 1.55유로, 정차 시간당 약 30유로, 최저 10.00유로입니다. 밤·휴일 추가금은 금액을 확인하지 못해 넣지 않았으니 그 시간에는 실제 요금이 더 나올 수 있습니다.",
-      "source": "https://bdt.autorita-trasporti.it/wp-content/uploads/dcat/D34-Prezzo-TAXI-corsa-standard-lunga-breve-2024-v2.csv",
-      "effective": "2024",
-      "confidence": "low",
+      "surcharges": [
+        {
+          "name": "NOTTURNO",
+          "startHour": 22,
+          "endHour": 6,
+          "flat": 3
+        },
+        {
+          "name": "FESTIVO",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "flat": 2
+        }
+      ],
+      "note": "키에티시 택시 요금입니다(2024년 새 요금, 지역 신문 보도): 기본 4유로, 미터가 9유로가 될 때까지 km당 1.40유로, 그 뒤 1.55유로. 밤에는 3유로, 일요일·공휴일에는 2유로가 더해집니다. 최저 10유로와 정차 1시간 약 30유로는 교통규제청 자료로 계산했고, 밤 시간은 기사에 없어 22~6시로 넣었습니다. 공항까지는 키에티스칼로 25유로, 시내 30유로 정액입니다.",
+      "source": "https://www.ilcentro.it/chieti/taxi-ecco-le-nuove-tariffe-sconti-a-disabili-e-studenti-1.3239162",
+      "effective": "2024-01",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Abruzzo"
@@ -111657,7 +111725,8 @@
         "exclude": [
           "San Vito Chietino"
         ]
-      }
+      },
+      "verified": "2026-12-22"
     },
     {
       "id": "IT-CIVITAVECCHIA",
@@ -112729,19 +112798,35 @@
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 93.63,
+          "unitM": 43.48,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 13.33,
+      "timeUnitSec": 10.91,
       "timeFare": 0.1,
-      "slowSpeedKmh": 25.28,
+      "slowSpeedKmh": 14.3,
       "minFare": 7,
-      "surcharges": [],
-      "note": "페스키에라델가르다시 택시의 참고 요금입니다. 이탈리아 교통규제청에 등록된 기본요금·최저요금과 표준 주행 가격 두 가지로 거꾸로 계산한 값입니다(2025년 요금). 기본 4.00유로, km당 약 1.07유로, 정차 시간당 약 27유로, 최저 7.00유로입니다. 밤·휴일 추가금은 금액을 확인하지 못해 넣지 않았으니 그 시간에는 실제 요금이 더 나올 수 있습니다. 호출 1.00유로는 반영하지 않았습니다.",
-      "source": "https://bdt.autorita-trasporti.it/wp-content/uploads/dcat/D34-Prezzo-TAXI-corsa-standard-lunga-breve-2024-v2.csv",
+      "surcharges": [
+        {
+          "name": "NOTTURNO",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 20
+        },
+        {
+          "name": "FESTIVO",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 20
+        }
+      ],
+      "note": "페스키에라델가르다 콜택시가 공시한 요금입니다: 기본 4유로, km당 1.15유로에 돌아오는 길 1.15유로를 더해 2.30유로, 정차 1시간 33유로, 최저 7유로. 밤 22~6시와 일요일·공휴일에는 20%가 더해집니다. 역에서 시르미오네 35유로, 바르돌리노 37유로 같은 정액도 있습니다. 호출 1유로와 짐 0.50유로는 반영하지 않았습니다.",
+      "source": "https://www.taxipeschiera.it/wp/listino-prezzi/",
       "effective": "2025",
-      "confidence": "low",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Veneto"
@@ -112752,7 +112837,8 @@
         "exclude": [
           "Garda"
         ]
-      }
+      },
+      "verified": "2026-12-22"
     },
     {
       "id": "IT-ALBENGA",
@@ -112858,20 +112944,21 @@
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 93.17,
+          "unitM": 93.46,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 12.86,
+      "timeUnitSec": 9.09,
       "timeFare": 0.1,
-      "slowSpeedKmh": 26.09,
+      "slowSpeedKmh": 37,
       "minFare": 9,
       "surcharges": [
         {
           "name": "NOTTURNO",
           "startHour": 22,
           "endHour": 6,
-          "percent": 30
+          "percent": 30,
+          "baseFare": 5.5
         },
         {
           "name": "FESTIVO",
@@ -112880,13 +112967,14 @@
           "days": [
             0
           ],
-          "percent": 20
+          "percent": 20,
+          "baseFare": 5.5
         }
       ],
-      "note": "데센차노델가르다시 택시의 참고 요금입니다. 교통규제청에 등록된 2025년 기본요금 5.50유로·최저 9유로와 표준 주행 가격으로 계산하면 km당 약 1.07유로, 정차 시간당 약 28유로입니다. 규제청 의견서(2024년 9월)로 밤 22~06시 30%, 휴일 20% 추가를 확인했습니다. 시의 원래 안은 km당 1.10유로, 정차 시간당 40유로, 최저 10유로였습니다. 호출 2유로(주민 제외), 짐 0.50유로, 동물 1유로, 5번째 좌석부터 30%, 시르미오네 옛 시가지 추가금은 반영하지 않았습니다.",
-      "source": "https://www.autorita-trasporti.it/wp-content/uploads/2024/09/Parere-n.-43_2024_signed.pdf",
-      "effective": "2025",
-      "confidence": "low",
+      "note": "데센차노델가르다시 공식 택시 요금입니다(시 결의 제190호, 2025년. 현지 택시 회사 공시): 기본 5.50유로, 시내 km당 1.07유로, 정차 1시간 39.60유로, 최저 9유로. 밤 22~6시에는 30%, 일요일·공휴일에는 20%가 더해지며 기본요금에는 붙지 않습니다. 시 밖으로 나가면 50%가 더 붙고, 시르미오네까지 보통 29~35유로입니다. 짐 0.50유로는 반영하지 않았습니다.",
+      "source": "https://taxidesenzano.com/tariffe-taxi/tariffe-comunali-taxi/",
+      "effective": "2025-05-06",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Lombardy",
@@ -114043,23 +114131,23 @@
       "symbolAfter": true,
       "decimals": 2,
       "baseFare": 4,
-      "baseDistanceM": 0,
+      "baseDistanceM": 111,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 130.43,
+          "unitM": 111.11,
           "fare": 0.1
         }
       ],
       "timeUnitSec": 18,
       "timeFare": 0.1,
-      "slowSpeedKmh": 26.09,
+      "slowSpeedKmh": 22.2,
       "minFare": 8,
       "surcharges": [],
-      "note": "라퀼라시 택시의 참고 요금입니다. 이탈리아 교통규제청에 등록된 기본요금·최저요금과 표준 주행 가격 두 가지로 거꾸로 계산한 값입니다(2018년 요금). 기본 4.00유로, km당 약 0.77유로, 정차 시간당 약 20유로, 최저 8.00유로입니다. 밤·휴일 추가금은 금액을 확인하지 못해 넣지 않았으니 그 시간에는 실제 요금이 더 나올 수 있습니다.",
-      "source": "https://bdt.autorita-trasporti.it/wp-content/uploads/dcat/D34-Prezzo-TAXI-corsa-standard-lunga-breve-2024-v2.csv",
-      "effective": "2018",
-      "confidence": "low",
+      "note": "라퀼라시 택시 요금입니다(2018년 12월 시 결의, 2019년 1월 1일부터. 지역 신문 보도): 첫 111m까지 4유로, 시내 km당 0.90유로, 최저 8유로. 시 밖으로 나가면 km당 1.80유로입니다. 정차 1시간 약 20유로는 교통규제청 자료로 계산했습니다. 밤·휴일 추가금은 금액을 확인하지 못해 넣지 않았으니 그 시간에는 요금이 더 나올 수 있습니다.",
+      "source": "https://www.ilcentro.it/l-aquila/aumento-di-fine-anno-per-le-tariffe-dei-taxi-1.2121828",
+      "effective": "2019-01-01",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Abruzzo"
@@ -114067,7 +114155,8 @@
         "cities": [
           "L'Aquila"
         ]
-      }
+      },
+      "verified": "2026-12-22"
     },
     {
       "id": "IT-MANTOVA",
@@ -114087,18 +114176,34 @@
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 106.61,
+          "unitM": 111.11,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 15,
+      "timeUnitSec": 13.33,
       "timeFare": 0.1,
-      "slowSpeedKmh": 25.59,
+      "slowSpeedKmh": 30,
       "minFare": 6,
-      "surcharges": [],
-      "note": "만토바시 택시의 참고 요금입니다. 이탈리아 교통규제청에 등록된 기본요금·최저요금과 표준 주행 가격 두 가지로 거꾸로 계산한 값입니다(2014년 요금). 기본 2.50유로, km당 약 0.94유로, 정차 시간당 약 24유로, 최저 6.00유로입니다. 밤·휴일 추가금은 금액을 확인하지 못해 넣지 않았으니 그 시간에는 실제 요금이 더 나올 수 있습니다.",
-      "source": "https://bdt.autorita-trasporti.it/wp-content/uploads/dcat/D34-Prezzo-TAXI-corsa-standard-lunga-breve-2024-v2.csv",
-      "effective": "2014",
+      "surcharges": [
+        {
+          "name": "NOTTURNO",
+          "startHour": 21,
+          "endHour": 6,
+          "percent": 20
+        },
+        {
+          "name": "FESTIVO",
+          "startHour": 6,
+          "endHour": 21,
+          "days": [
+            0
+          ],
+          "percent": 10
+        }
+      ],
+      "note": "만토바 택시 요금입니다(2014년 6월부터, 지역 안내 누리집): 기본 2.50유로, 정차 1시간 27유로, 최저 6유로(밤·휴일 7유로). km당 요금은 1.80유로와 0.90유로 두 가지인데, 교통규제청 자료에 맞춰 0.90유로로 계산했습니다. 편도로 멀리 가면 1.80유로가 적용돼 더 나올 수 있습니다. 밤 21~6시에는 20%, 일요일·공휴일에는 10%가 더해집니다. 짐 0.50유로는 반영하지 않았습니다.",
+      "source": "https://www.mantovanotizie.com/guida-mantova/taxi-mantova",
+      "effective": "2014-06-01",
       "confidence": "low",
       "match": {
         "regions": [
@@ -114116,7 +114221,8 @@
           "Volta Mantovana",
           "Borgo Mantovano"
         ]
-      }
+      },
+      "verified": "2026-12-22"
     },
     {
       "id": "IT-TRAPANI",
