@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 340,
+  "version": 341,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -18494,7 +18494,11 @@
         "percent": 35,
         "unit": "region"
       },
-      "population": 2360000
+      "population": 2360000,
+      "review": {
+        "on": "2027-01-15",
+        "why": "대구 택시요금 인상안(업계안 기본 5,200~5,600원, 1.5km) 확정 여부 확인"
+      }
     },
     {
       "id": "KR-GWANGJU",
@@ -36443,6 +36447,10 @@
           "Pimpri-Chinchwad",
           "पिंपरी-चिंचवड"
         ]
+      },
+      "review": {
+        "on": "2027-01-20",
+        "why": "케랄라주 2027년 1월 요금 개편(위원회 검토 중) 확인"
       }
     },
     {
@@ -92357,7 +92365,8 @@
         ],
         "exclude": [
           "Sankt Goar",
-          "Hausen"
+          "Hausen",
+          "Berg"
         ]
       }
     },
@@ -92899,7 +92908,8 @@
           "Immert",
           "Erden",
           "Gau-Odernheim",
-          "Berg"
+          "Berg",
+          "Hausen"
         ]
       }
     },
@@ -165691,6 +165701,9 @@
           "Sandnes",
           "Sola",
           "Randaberg"
+        ],
+        "exclude": [
+          "Sand"
         ]
       }
     },
@@ -166335,6 +166348,166 @@
           "Sebokeng"
         ]
       }
+    },
+    {
+      "id": "CO-PALMIRA",
+      "country": "CO",
+      "region": "팔미라",
+      "regionEn": "PALMIRA",
+      "population": 358000,
+      "lat": 3.5394,
+      "lng": -76.3036,
+      "radiusKm": 10,
+      "currency": "COP",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 0,
+      "baseFare": 1000,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 80,
+          "fare": 166.67
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "minFare": 6500,
+      "surcharges": [],
+      "note": "팔미라 시 2026년 2월 13일 결의의 택시 요금입니다: 기본 1,000페소, 최저 6,500페소(80m 단위 33개, 2,640m까지). 80m 단위의 값은 최저요금에서 계산한 약 167페소입니다(km당 약 2,083페소). 대기 요금과 밤·일요일 추가금은 확인하지 못해 반영하지 않았습니다.",
+      "source": "https://palmira.gov.co/wp-content/uploads/2026/03/20260213-Resolucion-Definicion-Tarifas-TPI-2026-1.pdf",
+      "effective": "2026-02-13",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Valle del Cauca",
+          "Valle del Cauca Department"
+        ],
+        "cities": [
+          "Palmira"
+        ]
+      }
+    },
+    {
+      "id": "CO-VALLEDUPAR",
+      "country": "CO",
+      "region": "바예두파르",
+      "regionEn": "VALLEDUPAR",
+      "population": 532000,
+      "lat": 10.4631,
+      "lng": -73.2532,
+      "radiusKm": 10,
+      "currency": "COP",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 0,
+      "baseFare": 8300,
+      "baseDistanceM": 8000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Recargo nocturno",
+          "startHour": 21,
+          "endHour": 6,
+          "flat": 1200
+        }
+      ],
+      "note": "바예두파르 택시는 시내 정액 요금입니다(시장령 001989호, 2023년 12월): 시내 어디든 8,300페소, 밤(21~6시)에는 1,200페소를 더해 9,500페소, 공항은 10,100페소입니다. 앱은 8km까지 8,300페소로 보여 주고, 그보다 먼 시외 요금은 정해진 값이 없어 km당 1,000페소로 어림합니다. 2027년 초에 거리별 요금으로 바뀔 예정입니다.",
+      "source": "https://quintopoder.com.co/valledupar-implementara-tarifa-por-distancia-para-taxis/",
+      "source2": "https://elpilon.com.co/politica/a-inicios-del-2027-actualizaran-la-tarifa-del-taxi-en-valledupar",
+      "effective": "2023-12",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Cesar",
+          "Cesar Department"
+        ],
+        "cities": [
+          "Valledupar"
+        ]
+      },
+      "review": {
+        "on": "2027-01-20",
+        "why": "바예두파르 2027년 초 거리별 요금 시장령 확인"
+      }
+    },
+    {
+      "id": "KR-CB-DANYANG",
+      "country": "KR",
+      "region": "충북 단양",
+      "regionEn": "DANYANG",
+      "match": {
+        "regions": [
+          "충청북도",
+          "Chungcheongbuk-do",
+          "North Chungcheong"
+        ],
+        "cities": [
+          "단양군",
+          "Danyang"
+        ]
+      },
+      "lat": 36.9845,
+      "lng": 128.3655,
+      "radiusKm": 12,
+      "currency": "KRW",
+      "symbol": "₩",
+      "decimals": 0,
+      "baseFare": 4700,
+      "baseDistanceM": 1800,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 125,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 100,
+      "slowSpeedKmh": 15,
+      "surcharges": [
+        {
+          "name": "심야",
+          "startHour": 22,
+          "endHour": 23,
+          "percent": 20
+        },
+        {
+          "name": "심야",
+          "startHour": 23,
+          "endHour": 2,
+          "percent": 40
+        },
+        {
+          "name": "심야",
+          "startHour": 2,
+          "endHour": 4,
+          "percent": 20
+        }
+      ],
+      "note": "충청북도 단양 중형택시 요금 (2026-12-19 0시 시행: 충북 11개 시·군이 함께 기본 4,700원, 125m·30초당 100원으로 인상). 심야 할증 22~23시 20%, 23~2시 40%, 2~4시 20%. 사업구역 밖으로 나가면 그 구간에 시계외 할증 20%가 붙습니다(심야 할증과 합산). 단양군의 복합할증률은 확인하지 못해 반영하지 않았으니 실제 요금은 이보다 비쌀 수 있습니다.",
+      "verified": "2026-12-21",
+      "source": "https://www.gukjenews.com/news/articleView.html?idxno=3761587",
+      "effective": "2026-12-19",
+      "confidence": "medium",
+      "outOfArea": {
+        "percent": 20,
+        "unit": "city"
+      },
+      "population": 27000
     }
   ]
 }
