@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 410,
+  "version": 411,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -191700,6 +191700,150 @@
           "Copper Mountain"
         ]
       }
+    },
+    {
+      "id": "MX-CHETUMAL",
+      "country": "MX",
+      "region": "체투말",
+      "regionEn": "CHETUMAL",
+      "population": 169028,
+      "lat": 18.51957,
+      "lng": -88.30397,
+      "radiusKm": 12,
+      "currency": "MXN",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 21,
+      "baseDistanceM": 1900,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 31.58,
+      "timeFare": 1,
+      "slowSpeedKmh": 5,
+      "surcharges": [],
+      "note": "체투말 택시는 미터기가 아니라 33개 구역별 정액 요금입니다. 앱은 구역 지도를 갖고 있지 않아, 주 정부가 정한 최저 21페소(가까운 구역)와 최고 88페소(시 경계)에 맞춰 2km까지 21페소, 그 뒤 km당 10페소로 어림합니다. 시내에서 88페소를 넘게 나오면 88페소가 공식 최고 요금입니다. 공항은 57페소, 새벽에는 9페소(전화로 부르면 12페소)가 더 붙고, 대기는 1시간 114페소입니다. 2019년 8월에 정한 요금이며, 2026년 6월에도 주 교통청은 인상을 허가하지 않았다고 밝혔습니다. 다만 2026년 초부터 30~60페소를 부르는 기사가 있습니다.",
+      "source": "https://rcacancun.gob.mx/ultimas-noticias/listas-nuevas-tarifas-de-taxi-en-qroo",
+      "source2": "https://laverdadnoticias.com/ultimas-noticias/mexico/buscan-aumentar-9-pesos-la-tarifa-a-taxista-y-2-pesos-a-combis-en-chetumal",
+      "effective": "2019-08-08",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Quintana Roo"
+        ],
+        "cities": [
+          "Chetumal",
+          "Calderitas",
+          "Subteniente López"
+        ]
+      }
+    },
+    {
+      "id": "TH-R-PROVINCES",
+      "country": "TH",
+      "region": "태국 지방(춤폰·펫차부리·쁘라쭈압)",
+      "regionEn": "THAILAND PROVINCES",
+      "lat": 11.1,
+      "lng": 99.1797,
+      "radiusKm": 7,
+      "currency": "THB",
+      "symbol": "฿",
+      "decimals": 0,
+      "baseFare": 40,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": 10000,
+          "unitM": 166.67,
+          "fare": 1
+        },
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 20,
+      "timeFare": 1,
+      "slowSpeedKmh": 30,
+      "surcharges": [],
+      "note": "방콕이 아닌 지방에 등록된 미터 택시의 공통 요금으로 계산한 참고 요금입니다(2017년 3월 고시): 처음 2km 40밧, 10km까지 km당 6밧, 그 뒤 km당 10밧, 대기 1시간 180밧(참고값). 이 지역에는 미터 택시가 드물고 툭툭이나 썽태우는 타기 전에 값을 정하므로 실제로는 더 비쌀 수 있습니다.",
+      "source": "https://www.nationthailand.com/in-focus/30308364",
+      "effective": "2017-03-08",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Chumphon",
+          "ชุมพร",
+          "Changwat Chumphon",
+          "Chang Wat Chumphon",
+          "Phetchaburi",
+          "เพชรบุรี",
+          "Changwat Phetchaburi",
+          "Chang Wat Phetchaburi",
+          "Prachuap Khiri Khan",
+          "ประจวบคีรีขันธ์",
+          "Changwat Prachuap Khiri Khan",
+          "Chang Wat Prachuap Khiri Khan"
+        ],
+        "exclude": [
+          "Cha-am",
+          "ชะอำ",
+          "Amphoe Cha-am",
+          "Pran Buri",
+          "ปราณบุรี",
+          "Amphoe Pran Buri",
+          "Hua Hin",
+          "หัวหิน"
+        ],
+        "rural": true,
+        "manual": true
+      },
+      "population": 400000
+    },
+    {
+      "id": "MX-R-YUCATAN",
+      "country": "MX",
+      "region": "유카탄주",
+      "regionEn": "YUCATAN",
+      "lat": 20.55,
+      "lng": -88.85,
+      "radiusKm": 12,
+      "currency": "MXN",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 40,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 166.67,
+          "fare": 0.5
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "유카탄주(메리다·바야돌리드 등)의 공식 택시 요금표를 찾지 못해, 옆 캄페체시의 공식 구역 요금(40~60페소)을 빌려 어림한 참고 요금입니다: 3km까지 40페소, 그 뒤 km당 3페소. 이 지역 택시는 대개 미터기 없이 구역이나 행선지별로 값을 받으며 실제로는 더 비쌀 수 있습니다. 타기 전에 값을 정하세요.",
+      "source": "https://www.lajornadamaya.mx/campeche/238272/conoce-las-nuevas-tarifas-de-taxi-en-la-capital-de-campeche",
+      "effective": "2024-10",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Yucatán",
+          "Yucatan"
+        ],
+        "rural": true,
+        "manual": true
+      },
+      "verified": "2026-12-22"
     }
   ]
 }
