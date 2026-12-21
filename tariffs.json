@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 333,
+  "version": 334,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -102355,10 +102355,10 @@
           "baseFare": 7
         }
       ],
-      "note": "베로나시 택시 미터 요금(시 집행부 결의 제210호, 2017-06-01)입니다. 정류장·길에서 타면 기본 5유로, 처음 1km는 km당 1.50유로, 6km까지 1.20유로, 그 뒤 1.60유로, 시속 27km 미만·정차는 시간당 32.40유로이고, 밤 22~06시와 일요일·공휴일은 기본 7유로입니다. 전화 호출 1.50유로, 공항 정류장 승차 기본 8유로(밤·휴일 10유로), 짐 1유로는 반영하지 않았습니다.",
+      "note": "베로나시 택시 미터 요금(시 집행부 결의 제210호, 2017-06-01)입니다. 정류장·길에서 타면 기본 5유로, 처음 1km는 km당 1.50유로, 6km까지 1.20유로, 그 뒤 1.60유로, 시속 27km 미만·정차는 시간당 32.40유로이고, 밤 22~06시와 일요일·공휴일은 기본 7유로입니다. 전화 호출 1.50유로, 공항 정류장 승차 기본 8유로(밤·휴일 10유로), 짐 1유로는 반영하지 않았습니다. 시가 기본 6.20유로(밤·휴일 8.60유로), km당 1.80/1.50/2.00유로로 올리는 안을 2026년 8월에 냈으나 10월 말까지는 이 요금이 그대로였습니다.",
       "source": "https://radiotaxiverona.it/calcolo-tariffe/",
       "effective": "2017-06-01",
-      "verified": "2026-12-16",
+      "verified": "2026-12-21",
       "confidence": "high",
       "match": {
         "regions": [
@@ -102378,6 +102378,11 @@
           "San Bonifacio",
           "Vicenza"
         ]
+      },
+      "source2": "https://www.autorita-trasporti.it/wp-content/uploads/2026/10/Parere-n.-69_2026_signed.pdf",
+      "review": {
+        "on": "2027-01-20",
+        "why": "베로나 인상안(6.20, 1km 1.80, 6km 1.50, 2.00, 40/h) 시행 여부 확인"
       }
     },
     {
@@ -103769,10 +103774,10 @@
           "distanceOnly": true
         }
       ],
-      "note": "라스페치아시 택시의 미터 요금입니다(시 집행부 결의 제349호, 2020-12-07). 기본 4유로, 34m마다 0.05유로(km당 1.47유로), 정차 시간당 36유로, 최저 8유로이며 밤이나 일요일·공휴일에는 4유로가 더해집니다. 시 밖은 km당 1.90유로이고, 3번째 승객부터 1인 1유로·전화 호출 1유로·크루즈선 승강장 5유로·짐 0.50~2유로는 반영하지 않았습니다. 시 밖 구간은 시외 요율로 계산합니다.",
+      "note": "라스페치아시 택시의 미터 요금입니다(시 집행부 결의 제349호, 2020-12-07). 기본 4유로, 34m마다 0.05유로(km당 1.47유로), 정차 시간당 36유로, 최저 8유로이며 밤이나 일요일·공휴일에는 4유로가 더해집니다. 시 밖은 km당 1.90유로이고, 3번째 승객부터 1인 1유로·전화 호출 1유로·크루즈선 승강장 5유로·짐 0.50~2유로는 반영하지 않았습니다. 시 밖 구간은 시외 요율로 계산합니다. 시가 km당 1.65유로, 최저 9유로로 올리는 안을 2026년에 냈으나 시행은 확인하지 못했습니다.",
       "source": "https://www.radiotaxilaspezia.com/it/tariffe/tariffe-urbane",
       "effective": "2020-12-07",
-      "verified": "2026-12-16",
+      "verified": "2026-12-21",
       "confidence": "high",
       "match": {
         "regions": [
@@ -103792,6 +103797,11 @@
           "Carrara",
           "Massa"
         ]
+      },
+      "source2": "https://www.autorita-trasporti.it/wp-content/uploads/2026/10/Parere-n.-72_2026_signed.pdf",
+      "review": {
+        "on": "2027-01-20",
+        "why": "라스페치아 인상안(km 1.65, 최저 9, 시외 2.20) 시행 여부 확인"
       }
     },
     {
@@ -104602,13 +104612,13 @@
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 90.91,
+          "unitM": 83.33,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 12,
+      "timeUnitSec": 11.25,
       "timeFare": 0.1,
-      "slowSpeedKmh": 27.27,
+      "slowSpeedKmh": 26.67,
       "minFare": 7,
       "surcharges": [
         {
@@ -104624,7 +104634,7 @@
           "days": [
             0
           ],
-          "flat": 2.5
+          "flat": 3
         }
       ],
       "beyond": [
@@ -104711,14 +104721,14 @@
               "Alta Val Tidone"
             ]
           },
-          "percent": 72.7,
+          "percent": 66.7,
           "distanceOnly": true
         }
       ],
-      "note": "피아첸차시 택시의 미터 요금입니다(시 집행부 결의 제108호, 2021-06-18). 기본 3.60유로, 시내 km당 1.10유로, 정차 시간당 30유로, 최저 7유로이며 밤 22~06시 3유로, 일요일·공휴일 2.50유로가 더해집니다. 시 밖은 km당 1.90유로이고, 예약 2유로·짐 0.50유로와 정액 요금 7건은 반영하지 않았습니다. 시 밖 구간은 시외 요율로 계산합니다.",
+      "note": "피아첸차시 택시의 미터 요금입니다(2026년 7월 말부터, 교통규제청 의견서와 지역 신문에서 확인): 기본 3.60유로, 시내 km당 1.20유로, 정차 시간당 32유로, 최저 7유로이며 밤 22~06시와 일요일·공휴일에는 3유로가 더해집니다. 시 밖은 km당 2유로이고, 예약 2유로·짐 0.50유로와 정액 요금 7건은 반영하지 않았습니다. 시 밖 구간은 시외 요율로 계산합니다.",
       "source": "https://www.autorita-trasporti.it/wp-content/uploads/2026/06/Parere-n.-46_2026_signed.pdf",
-      "effective": "2021-06-18",
-      "verified": "2026-12-16",
+      "effective": "2026-07-31",
+      "verified": "2026-12-21",
       "confidence": "high",
       "match": {
         "regions": [
@@ -104737,7 +104747,8 @@
           "Cremona",
           "Parma"
         ]
-      }
+      },
+      "source2": "https://www.liberta.it/news/attualita/economia-e-lavoro/taxi-in-media-piu-cari-del-7-le-tariffe-erano-ferme-dal-2021/108483"
     },
     {
       "id": "IT-COMO",
@@ -107432,11 +107443,11 @@
           "distanceOnly": true
         }
       ],
-      "note": "칼리아리시 택시의 미터 요금입니다(2017년 요금, 2025년 안내와 교통규제청 자료 기준). 기본 3유로, km당 1.10유로, 정차 시간당 26유로, 최저 6유로이며 밤 22~07시와 일요일·공휴일에는 3유로가 더해집니다. 무전 호출 추가금, 10kg 넘는 짐 0.50유로, 네 번째 승객부터 2유로, 공항 최저 17유로는 반영하지 않았습니다. 시 밖 구간은 시외 요율로 계산합니다.",
-      "source": "https://www.rabbittranspoland.com/post/what-are-taxis-like-in-sardinia",
-      "effective": "2017",
-      "verified": "2026-12-16",
-      "confidence": "medium",
+      "note": "칼리아리시 택시의 미터 요금입니다(시 집행부 결의 제6호, 2017년 2월 7일. 교통규제청 의견서와 현지 콜택시 요금표에서 확인). 기본 3유로, km당 1.10유로, 정차 시간당 26유로, 최저 6유로이며 밤 22~07시와 일요일·공휴일에는 3유로가 더해집니다. 무전 호출 추가금, 10kg 넘는 짐 0.50유로, 네 번째 승객부터 2유로, 공항 최저 17유로는 반영하지 않았습니다. 시 밖 구간은 시외 요율로 계산합니다. 시가 기본 3.50유로, km당 1.40유로, 최저 8유로로 올리는 안을 2026년에 냈으나 아직 시행을 확인하지 못했습니다.",
+      "source": "https://www.autorita-trasporti.it/wp-content/uploads/2026/06/Parere-n.-40_2026_signed.pdf",
+      "effective": "2017-02-07",
+      "verified": "2026-12-21",
+      "confidence": "high",
       "match": {
         "regions": [
           "Sardinia",
@@ -107455,6 +107466,11 @@
           "Capoterra",
           "Sestu"
         ]
+      },
+      "source2": "https://www.radiotaxirossoblu.com/tariffario/",
+      "review": {
+        "on": "2027-02-01",
+        "why": "칼리아리 시 인상안(3.50/1.40/31.2, 최저 8, 밤·휴일 4) 시행 여부 확인"
       }
     },
     {
@@ -111654,19 +111670,37 @@
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 64.72,
-          "fare": 0.1
+          "unitM": 30.86,
+          "fare": 0.05
         }
       ],
-      "timeUnitSec": 12,
-      "timeFare": 0.1,
-      "slowSpeedKmh": 19.41,
+      "timeUnitSec": 7.35,
+      "timeFare": 0.05,
+      "slowSpeedKmh": 20,
       "minFare": 7,
-      "surcharges": [],
-      "note": "피스토이아시 택시의 참고 요금입니다. 이탈리아 교통규제청에 등록된 기본요금·최저요금과 표준 주행 가격 두 가지로 거꾸로 계산한 값입니다(2025년 요금). 기본 3.90유로, km당 약 1.55유로, 정차 시간당 약 30유로, 최저 7.00유로입니다. 밤·휴일 추가금은 금액을 확인하지 못해 넣지 않았으니 그 시간에는 실제 요금이 더 나올 수 있습니다. 호출 2.19유로는 반영하지 않았습니다.",
-      "source": "https://bdt.autorita-trasporti.it/wp-content/uploads/dcat/D34-Prezzo-TAXI-corsa-standard-lunga-breve-2024-v2.csv",
-      "effective": "2025",
-      "confidence": "low",
+      "surcharges": [
+        {
+          "name": "NOTTURNO",
+          "startHour": 22,
+          "endHour": 6,
+          "baseFare": 5,
+          "percent": 29.6
+        },
+        {
+          "name": "FESTIVO",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "baseFare": 5,
+          "percent": 29.6
+        }
+      ],
+      "note": "피스토이아 시의 공식 택시 요금표입니다(시 집행부 결의 제378호, 2025년 12월 10일): 기본 3.90유로, km당 1.62유로(30.86m마다 0.05유로), 시속 20km 이하·정차는 시간당 24.50유로, 최저 7유로. 밤 22~06시와 일요일·공휴일은 기본 5유로, km당 2.10유로, 시간당 31.85유로입니다. 시 밖은 km당 2.10유로이고, 전화 호출 2.19유로·큰 짐 0.64유로와 피렌체·피사 공항 등 정액 요금은 반영하지 않았습니다.",
+      "source": "https://cloud.municipiumapp.it/s3/5285/allegati/commercio/rev-tariffario-taxi-15_12_2025.pdf",
+      "effective": "2025-12-10",
+      "confidence": "high",
       "match": {
         "regions": [
           "Tuscany",
@@ -111675,7 +111709,9 @@
         "cities": [
           "Pistoia"
         ]
-      }
+      },
+      "verified": "2026-12-21",
+      "source2": "https://www.autorita-trasporti.it/wp-content/uploads/2025/05/Parere-n.-16_2025_signed.pdf"
     },
     {
       "id": "IT-SASSARI",
@@ -113308,6 +113344,58 @@
           "Gragnano"
         ]
       }
+    },
+    {
+      "id": "IT-ISCHIA",
+      "country": "IT",
+      "region": "이스키아",
+      "regionEn": "ISCHIA",
+      "population": 18564,
+      "lat": 40.737,
+      "lng": 13.949,
+      "radiusKm": 5,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 18,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 6.67,
+      "surcharges": [
+        {
+          "name": "NOTTURNO",
+          "startHour": 22,
+          "endHour": 6,
+          "flat": 3
+        }
+      ],
+      "note": "이스키아 시 택시의 미터 요금입니다(2024년 시 집행부 결의 제18호, 섬 안내 사이트와 교통규제청 자료에서 확인): 기본 3유로, km당 3유로, 정차 시간당 20유로, 최저 15유로이며 밤 22~06시에는 3유로가 더해집니다. 손님은 미터 대신 구간별 정액 요금(예: 이스키아 시내 15유로, 섬 일주 100유로)을 고를 수 있으니 타기 전에 물어보세요. 시 밖으로 갈 때 추가금과 짐 추가금은 반영하지 않았습니다.",
+      "source": "https://www.ischia.it/en/how-to-get-ischia/by-train/taxis-in-naples-and-ischia",
+      "effective": "2024",
+      "verified": "2026-12-21",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Campania"
+        ],
+        "cities": [
+          "Ischia",
+          "Ischia Porto",
+          "Ischia Ponte",
+          "Isola d'Ischia"
+        ]
+      },
+      "minFare": 15,
+      "source2": "https://bdt.autorita-trasporti.it/wp-content/uploads/dcat/D33-Importi-fissi-tariffario-TAXI-2025.csv"
     },
     {
       "id": "IT-CASTELLAMMARE",
