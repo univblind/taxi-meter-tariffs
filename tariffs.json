@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 336,
+  "version": 337,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -48132,7 +48132,7 @@
       "currency": "GBP",
       "symbol": "£",
       "decimals": 2,
-      "baseFare": 3.9,
+      "baseFare": 4.5,
       "baseDistanceM": 430,
       "distanceTiers": [
         {
@@ -48150,7 +48150,7 @@
           "startHour": 23,
           "endHour": 6,
           "percent": 25.07,
-          "baseFare": 4.5
+          "baseFare": 5.1
         },
         {
           "name": "Tariff 2 Sunday",
@@ -48160,12 +48160,12 @@
             0
           ],
           "percent": 25.07,
-          "baseFare": 4.5
+          "baseFare": 5.1
         }
       ],
-      "note": "토베이(토키·페인턴·브릭섬) 택시 요금입니다(2024-10-07 기준). 기본 3.90파운드(430m 포함), km당 1.51파운드, 대기 시간당 24파운드입니다. 23~6시 기본 4.50파운드, km당 1.89파운드 / 일요일 6~23시 기본 4.50파운드, km당 1.89파운드. 토베이 의회의 택시 요금표입니다(2024년 10월 7일부터): 처음 430m 3.90파운드, 그 뒤 133m마다 0.20파운드(km당 약 1.51파운드), 대기 30초마다 0.20파운드. 밤·일요일·공휴일은 기본 4.50파운드에 133m마다 0.25파운드입니다(밤 시간은 기사에 없어 23~6시로 넣었습니다). 2026년 8월에 기본요금을 0.60파운드씩 올리는 안(낮 4.50파운드, 밤 5.10파운드)이 공고됐고 10월 1일 시행 예정이었는데, 실제로 시행됐는지 확인하지 못했습니다. 시행됐다면 한 번 탈 때 0.60파운드가 더 나옵니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.taxi-point.co.uk/post/torbay-council-propose-higher-hackney-carriage-fares-including-60p-increase-to-daytime-and-night-tim",
-      "effective": "2024-10-07",
+      "note": "토베이(토키·페인턴·브릭섬) 의회가 정한 택시 요금입니다(2026년 10월 20일 결정, 11월 4일 시행): 처음 430m 4.50파운드, 그 뒤 133m마다 0.20파운드(km당 약 1.51파운드), 대기 30초마다 0.20파운드. 밤·일요일·공휴일은 기본 5.10파운드에 133m마다 0.25파운드입니다(밤 시간은 자료에 없어 23~6시로 넣었습니다). 5~8명은 기본 5.50파운드인 더 비싼 요금을 받으며, 예약료(최대 1파운드)와 함께 반영하지 않았습니다.",
+      "source": "https://opencouncil.network/councils/torbay/decisions/319108",
+      "effective": "2026-11-04",
       "verified": "2026-12-21",
       "confidence": "medium",
       "match": {
@@ -48184,7 +48184,8 @@
         "exclude": [
           "Acomb"
         ]
-      }
+      },
+      "source2": "https://dmnews.co.uk/torbay-cabinet-report-recommends-revised-hackney-carriage-fare-table/"
     },
     {
       "id": "GB-NWLEICS",
@@ -92049,7 +92050,8 @@
           "Lahnstein"
         ],
         "exclude": [
-          "Sankt Goar"
+          "Sankt Goar",
+          "Hausen"
         ]
       }
     },
@@ -92888,7 +92890,8 @@
           "Donnersbergkreis"
         ],
         "exclude": [
-          "Dreis"
+          "Dreis",
+          "Berg"
         ]
       }
     },
@@ -97421,7 +97424,8 @@
           "Landkreis Lüchow-Dannenberg"
         ],
         "exclude": [
-          "Bergen"
+          "Bergen",
+          "Berge"
         ]
       }
     },
@@ -132063,7 +132067,7 @@
       "currency": "CAD",
       "symbol": "$",
       "decimals": 2,
-      "baseFare": 3.25,
+      "baseFare": 4.25,
       "baseDistanceM": 143,
       "distanceTiers": [
         {
@@ -132076,7 +132080,7 @@
       "timeFare": 0.25,
       "slowSpeedKmh": 17.75,
       "surcharges": [],
-      "note": "토론토시 택시의 길거리 승차·승차장 미터 요금(시 조례 546장 부록 A)으로, 기본 $3.25에 2022년 5월 도입된 유류할증료 $1.00이 더해져 미터가 $4.25에서 시작합니다. 4명 초과 승객 1인당 $2.00, 카드 결제 수수료, 피어슨 공항 정액요금은 반영하지 않았습니다. 목적지가 시 경계에서 5km 넘게 떨어져 있으면 출발 전에 기사와 정액 요금을 합의할 수 있습니다(합의가 없으면 미터 요금).",
+      "note": "토론토시 택시의 길거리 승차·승차장 미터 요금(시 조례 546장 부록 A)으로, 미터가 $4.25에서 시작합니다(기본 $3.25 + 2022년 5월 도입된 유류할증료 $1.00). 4명 초과 승객 1인당 $2.00, 카드 결제 수수료, 피어슨 공항 정액요금은 반영하지 않았습니다. 목적지가 시 경계에서 5km 넘게 떨어져 있으면 출발 전에 기사와 정액 요금을 합의할 수 있습니다(합의가 없으면 미터 요금).",
       "extras": [
         {
           "name": "유류할증료",
@@ -132085,7 +132089,7 @@
       ],
       "source": "https://www.toronto.ca/legdocs/municode/toronto-code-546.pdf",
       "effective": "2022-05",
-      "verified": "2026-11-21",
+      "verified": "2026-12-21",
       "confidence": "high",
       "match": {
         "regions": [
@@ -132109,7 +132113,8 @@
           "Oakville"
         ]
       },
-      "population": 6700000
+      "population": 6700000,
+      "source2": "https://www.toronto.ca/city-government/public-notices-bylaws/bylaw-enforcement/taxis-and-limousines/"
     },
     {
       "id": "CA-VANCOUVER",
@@ -139080,16 +139085,16 @@
       "currency": "BRL",
       "symbol": "R$",
       "decimals": 2,
-      "baseFare": 4,
+      "baseFare": 5,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 38.46,
+          "unitM": 32.05,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 9,
+      "timeUnitSec": 7.5,
       "timeFare": 0.1,
       "slowSpeedKmh": 15.38,
       "surcharges": [
@@ -139118,10 +139123,10 @@
           "percent": 32.69
         }
       ],
-      "note": "마나우스 택시 요금(참고용)입니다(2015-05 기준). 기본 4헤알, km당 2.60헤알, 대기 시간당 40헤알입니다. 22~6시 km당 3.45헤알 / 토요일 하루 종일 km당 3.45헤알 / 일요일 하루 종일 km당 3.45헤알. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 공휴일에도 일요일처럼 할증 요금을 받습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.legisweb.com.br/legislacao/?id=284775",
-      "effective": "2015-05",
-      "confidence": "low",
+      "note": "마나우스 시가 정한 택시 요금입니다(시 법령 5.330호, 2022년 6월 20일 시행 — 그 뒤 바뀐 기록을 찾지 못했습니다): 기본 5헤알, 6~22시 km당 3.12헤알, 대기 시간당 48헤알. 밤 22~6시와 토·일요일·공휴일은 하루 종일 km당 4.14헤알입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://fatoamazonico.com.br/tarifa-dos-taximetros-comeca-a-mudar-nesta-segunda-em-manaus/",
+      "effective": "2022-06-20",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Amazonas",
@@ -139134,7 +139139,8 @@
         "cities": [
           "Manaus"
         ]
-      }
+      },
+      "verified": "2026-12-21"
     },
     {
       "id": "BR-SAOLUIS",
@@ -163192,6 +163198,54 @@
           "Inezgane",
           "Aït Melloul",
           "Ait Melloul"
+        ]
+      }
+    },
+    {
+      "id": "AR-GENERALPICO",
+      "country": "AR",
+      "region": "헤네랄피코",
+      "regionEn": "GENERAL PICO",
+      "population": 65000,
+      "lat": -35.6566,
+      "lng": -63.7568,
+      "radiusKm": 8,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 2562.54,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 90,
+          "fare": 196.41
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 394.23,
+      "slowSpeedKmh": 10.84,
+      "surcharges": [
+        {
+          "name": "Tarifa nocturna",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 5.37
+        }
+      ],
+      "note": "헤네랄피코 시의회가 2026년 11월 승인한 택시 요금입니다: 기본 2,562.54페소, 낮에는 90m마다 196.41페소, 밤에는 90m마다 206.95페소, 대기 1분마다 394.23페소. 밤 시간(22~6시)과 정확한 시행일은 확인하지 못했습니다.",
+      "source": "https://www.eldiariodelapampa.com.ar/la-pampa/83089/el-concejo-deliberante-aprobo-tarifas-y-una-aplicacion-para-el-servicio-de-taxis",
+      "effective": "2026-11",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "La Pampa",
+          "La Pampa Province",
+          "Provincia de La Pampa"
+        ],
+        "cities": [
+          "General Pico"
         ]
       }
     }
