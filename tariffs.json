@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 398,
+  "version": 399,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -171279,6 +171279,7 @@
       "match": {
         "regions": [
           "Moravian-Silesian Region",
+          "Moravian-Silesian",
           "Moravskoslezský kraj",
           "Moravskoslezský"
         ],
@@ -171364,7 +171365,8 @@
         "regions": [
           "Ústí nad Labem Region",
           "Ústecký kraj",
-          "Ústecký"
+          "Ústecký",
+          "Ústí nad Labem"
         ],
         "cities": [
           "Chomutov",
@@ -171404,9 +171406,9 @@
       "confidence": "low",
       "match": {
         "regions": [
-          "South Moravian",
           "South Moravian Region",
           "Jihomoravský kraj",
+          "South Moravian",
           "Jihomoravský"
         ],
         "cities": [
@@ -171448,7 +171450,8 @@
         "regions": [
           "Ústí nad Labem Region",
           "Ústecký kraj",
-          "Ústecký"
+          "Ústecký",
+          "Ústí nad Labem"
         ],
         "cities": [
           "Ústí nad Labem",
@@ -184894,6 +184897,3046 @@
         "cities": [
           "Villa de Merlo",
           "Merlo"
+        ]
+      }
+    },
+    {
+      "country": "US",
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "verified": "2026-12-22",
+      "effective": "2026",
+      "id": "US-FREDERICK-MD",
+      "region": "프레더릭",
+      "regionEn": "FREDERICK",
+      "population": 78171,
+      "lat": 39.4143,
+      "lng": -77.4105,
+      "radiusKm": 9,
+      "baseFare": 4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 80.47,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 15,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 24,
+      "surcharges": [
+        {
+          "name": "Night (10 pm–6 am)",
+          "startHour": 22,
+          "endHour": 6,
+          "flat": 2.5
+        }
+      ],
+      "note": "메릴랜드주 프레더릭 시의 정해진 택시 요금입니다: 출발 4달러, 20분의 1마일마다 0.10달러(마일당 2달러), 시속 15마일 아래에서는 15초마다 0.10달러. 밤 10시~오전 6시에 타면 2.50달러가 붙습니다. 승객 한 명 추가 1.50달러, 트렁크 이용 1달러는 따로입니다. 프레더릭 시에서 타서 프레더릭 카운티 안에서 내릴 때의 요금입니다.",
+      "source": "https://agnimantaxi.com/price-list",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Maryland"
+        ],
+        "cities": [
+          "Frederick"
+        ],
+        "exclude": [
+          "Prince Frederick"
+        ]
+      }
+    },
+    {
+      "country": "US",
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "verified": "2026-12-22",
+      "effective": "2026",
+      "id": "US-FRAMINGHAM-MA",
+      "region": "프레이밍햄",
+      "regionEn": "FRAMINGHAM",
+      "population": 72032,
+      "lat": 42.2793,
+      "lng": -71.4162,
+      "radiusKm": 8,
+      "baseFare": 5,
+      "baseDistanceM": 229.92,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 229.92,
+          "fare": 0.55
+        }
+      ],
+      "timeUnitSec": 55,
+      "timeFare": 0.55,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "매사추세츠주 프레이밍햄 시의회가 정한 요금을 토미스 택시가 공시한 값입니다: 처음 7분의 1마일 5달러, 그 뒤 7분의 1마일마다 0.55달러(마일당 3.85달러), 대기 시간당 36달러. 유류 할증 0.25~2달러와 오전 5시 전 예약 10달러는 따로입니다. 보스턴 공항은 정액 요금(약 87달러)입니다.",
+      "source": "https://www.tommystaxicab.com/rates/",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Massachusetts"
+        ],
+        "cities": [
+          "Framingham"
+        ]
+      }
+    },
+    {
+      "country": "US",
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "verified": "2026-12-22",
+      "effective": "2018",
+      "id": "US-BETHEL-AK",
+      "region": "베설",
+      "regionEn": "BETHEL",
+      "population": 6325,
+      "lat": 60.7922,
+      "lng": -161.7558,
+      "radiusKm": 15,
+      "baseFare": 5,
+      "baseDistanceM": 5000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 333.33,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "알래스카주 베설 시의 택시 최고 요금은 미터가 아니라 정액입니다: 시내 5달러(노인 4달러), 공항·툰드라리지 8달러(노인 6달러), 30분 대절 35달러. 2018년 이후 그대로이고, 2달러 올리자는 안은 2026년 12월에 부결됐습니다. 앱은 5km까지 5달러, 그 뒤 공항 요금에 맞춰 어림합니다. 정액표를 기준으로 보세요.",
+      "source": "https://alaskanews.com/c/alaska-news/most-bethel-cab-rides-could-cost-2-more-under-a-plan-the-council-takes-up-tuesday",
+      "source2": "https://www.kdlg.org/alaska-state-news/2026-12-17/bethel-city-council-backs-off-proposed-cab-fare-increases",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Alaska"
+        ],
+        "cities": [
+          "Bethel"
+        ]
+      }
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-BENESOV",
+      "region": "베네쇼프",
+      "regionEn": "BENEŠOV",
+      "population": 17025,
+      "lat": 49.78162,
+      "lng": 14.68697,
+      "baseFare": 20,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 40,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 15,
+      "timeFare": 1,
+      "slowSpeedKmh": 9.6,
+      "note": "베네쇼프의 택시 회사 Vojtěch Plaček Taxi가 받는 요금입니다: 기본 20코루나, km당 25코루나, 대기 분당 4코루나. 다른 회사는 기본 30코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/benesov",
+      "match": {
+        "regions": [
+          "Central Bohemia",
+          "Středočeský kraj",
+          "Středočeský",
+          "Central Bohemian Region"
+        ],
+        "cities": [
+          "Benešov"
+        ]
+      }
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-BEROUN",
+      "region": "베로운",
+      "regionEn": "BEROUN",
+      "population": 21744,
+      "lat": 49.96382,
+      "lng": 14.072,
+      "baseFare": 50,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 31.25,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 10,
+      "timeFare": 1,
+      "slowSpeedKmh": 11.25,
+      "note": "베로운의 택시 회사 Kevin Taxi가 받는 요금입니다: 기본 50코루나, km당 32코루나, 대기 분당 6코루나, 최저 150코루나. 시내 4km까지 150코루나이고 시 밖은 km당 30코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/beroun",
+      "match": {
+        "regions": [
+          "Central Bohemia",
+          "Středočeský kraj",
+          "Středočeský",
+          "Central Bohemian Region"
+        ],
+        "cities": [
+          "Beroun"
+        ]
+      },
+      "minFare": 150
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-BLANSKO",
+      "region": "블란스코",
+      "regionEn": "BLANSKO",
+      "population": 19900,
+      "lat": 49.36304,
+      "lng": 16.64446,
+      "baseFare": 30,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 35.71,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 1,
+      "slowSpeedKmh": 10.71,
+      "note": "블란스코의 택시 회사 Diamond Taxi가 받는 요금입니다: 기본 30코루나, km당 28코루나, 대기 분당 5코루나. 다른 회사는 기본 없이 km당 25코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/blansko",
+      "match": {
+        "regions": [
+          "South Moravian Region",
+          "Jihomoravský kraj",
+          "South Moravian",
+          "Jihomoravský"
+        ],
+        "cities": [
+          "Blansko"
+        ]
+      }
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-BOHUMIN",
+      "region": "보후민",
+      "regionEn": "BOHUMÍN",
+      "population": 20315,
+      "lat": 49.90411,
+      "lng": 18.35755,
+      "baseFare": 10,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 15,
+      "timeFare": 1,
+      "slowSpeedKmh": 8,
+      "note": "보후민의 택시 회사 Komfort taxi가 받는 요금입니다: 기본 10코루나, km당 30코루나, 대기 분당 4코루나. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/bohumin",
+      "match": {
+        "regions": [
+          "Moravian-Silesian Region",
+          "Moravian-Silesian",
+          "Moravskoslezský kraj",
+          "Moravskoslezský"
+        ],
+        "cities": [
+          "Bohumín"
+        ]
+      }
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-BOSKOVICE",
+      "region": "보스코비체",
+      "regionEn": "BOSKOVICE",
+      "population": 12457,
+      "lat": 49.48751,
+      "lng": 16.65997,
+      "baseFare": 30,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 34.48,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 1,
+      "slowSpeedKmh": 10.34,
+      "note": "보스코비체의 택시 회사 Taxi Elite가 받는 요금입니다: 기본 30코루나, km당 29코루나, 대기 분당 5코루나. 회사에 따라 기본 0~50, km당 25~30코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/boskovice",
+      "match": {
+        "regions": [
+          "South Moravian Region",
+          "Jihomoravský kraj",
+          "South Moravian",
+          "Jihomoravský"
+        ],
+        "cities": [
+          "Boskovice"
+        ]
+      }
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [
+        {
+          "name": "Noční",
+          "startHour": 18,
+          "endHour": 8,
+          "percent": 12.5,
+          "baseFare": 60
+        }
+      ],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-BRECLAV",
+      "region": "브르제츨라프",
+      "regionEn": "BŘECLAV",
+      "population": 25789,
+      "lat": 48.75897,
+      "lng": 16.88203,
+      "baseFare": 60,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 1,
+      "slowSpeedKmh": 15,
+      "note": "브르제츨라프의 택시 회사 Najs Taxi가 받는 요금입니다: 기본 60코루나, km당 40코루나, 대기 분당 10코루나. 저녁 6시~아침 8시는 km당 45코루나로 봤습니다. 다른 회사는 기본 없이 km당 35코루나(최저 100)입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/breclav",
+      "match": {
+        "regions": [
+          "South Moravian Region",
+          "Jihomoravský kraj",
+          "South Moravian",
+          "Jihomoravský"
+        ],
+        "cities": [
+          "Břeclav"
+        ]
+      }
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-BUCOVICE",
+      "region": "부초비체",
+      "regionEn": "BUČOVICE",
+      "population": 6859,
+      "lat": 49.14896,
+      "lng": 17.00191,
+      "baseFare": 30,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "note": "부초비체의 택시 회사 Taxi Kochaníček가 받는 요금입니다: 기본 30코루나, km당 30코루나. 다른 회사는 기본 60, km당 36코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/bucovice",
+      "match": {
+        "regions": [
+          "South Moravian Region",
+          "Jihomoravský kraj",
+          "South Moravian",
+          "Jihomoravský"
+        ],
+        "cities": [
+          "Bučovice"
+        ]
+      }
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-CESKALIPA",
+      "region": "체스카리파",
+      "regionEn": "ČESKÁ LÍPA",
+      "population": 36364,
+      "lat": 50.68551,
+      "lng": 14.53764,
+      "baseFare": 30,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 40,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 10,
+      "timeFare": 1,
+      "slowSpeedKmh": 14.4,
+      "note": "체스카리파의 택시 회사 JJ Taxi가 받는 요금입니다: 기본 30코루나, km당 25코루나, 대기 분당 6코루나, 최저 80코루나. 시내는 세 회사 모두 80코루나 정액입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/ceska-lipa",
+      "match": {
+        "regions": [
+          "Liberec Region",
+          "Liberecký kraj",
+          "Liberec"
+        ],
+        "cities": [
+          "Česká Lípa"
+        ]
+      },
+      "minFare": 80
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-CESKATREBOVA",
+      "region": "체스카트르제보바",
+      "regionEn": "ČESKÁ TŘEBOVÁ",
+      "population": 14982,
+      "lat": 49.90436,
+      "lng": 16.44413,
+      "baseFare": 20,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 31.25,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 7.23,
+      "timeFare": 1,
+      "slowSpeedKmh": 15.56,
+      "note": "체스카트르제보바의 택시 회사 Taxi Quick가 받는 요금입니다: 기본 20코루나, km당 32코루나, 대기 분당 8.3코루나, 최저 110코루나. 시내는 110코루나 정액입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/ceska-trebova",
+      "match": {
+        "regions": [
+          "Pardubice Region",
+          "Pardubický kraj",
+          "Pardubický"
+        ],
+        "cities": [
+          "Česká Třebová"
+        ]
+      },
+      "minFare": 110
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-CESKYKRUMLOV",
+      "region": "체스키크룸로프",
+      "regionEn": "ČESKÝ KRUMLOV",
+      "population": 12658,
+      "lat": 48.81091,
+      "lng": 14.31521,
+      "baseFare": 40,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 28.57,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 10,
+      "timeFare": 1,
+      "slowSpeedKmh": 10.29,
+      "note": "체스키크룸로프의 택시 회사 Green Taxi가 받는 요금입니다: 기본 40코루나, km당 35코루나, 대기 분당 6코루나, 최저 80코루나. 다른 회사는 기본 30, km당 낮 30·밤 35코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/cesky-krumlov",
+      "match": {
+        "regions": [
+          "South Bohemian Region",
+          "South Bohemia",
+          "Jihočeský kraj",
+          "Jihočeský"
+        ],
+        "cities": [
+          "Český Krumlov"
+        ]
+      },
+      "minFare": 80
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-CESKYTESIN",
+      "region": "체스키테신",
+      "regionEn": "ČESKÝ TĚŠÍN",
+      "population": 25750,
+      "lat": 49.74613,
+      "lng": 18.62613,
+      "baseFare": 20,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 1,
+      "slowSpeedKmh": 10,
+      "note": "체스키테신의 택시 회사 Taxi Kožusznik가 받는 요금입니다: 기본 20코루나, km당 30코루나, 대기 분당 5코루나. 다른 회사는 기본 15코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/cesky-tesin",
+      "match": {
+        "regions": [
+          "Moravian-Silesian Region",
+          "Moravian-Silesian",
+          "Moravskoslezský kraj",
+          "Moravskoslezský"
+        ],
+        "cities": [
+          "Český Těšín"
+        ]
+      }
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-CHODOV",
+      "region": "호도프",
+      "regionEn": "CHODOV",
+      "population": 50043,
+      "lat": 50.03669,
+      "lng": 14.50444,
+      "baseFare": 30,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 28.57,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "note": "호도프의 택시 회사 Gazela rozvoz가 받는 요금입니다: 기본 30코루나, km당 35코루나. 5km를 넘는 시내 구간은 km당 30코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/chodov",
+      "match": {
+        "regions": [
+          "Karlovy Vary Region",
+          "Karlovarský kraj"
+        ],
+        "cities": [
+          "Chodov"
+        ]
+      }
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-CHRUDIM",
+      "region": "흐루딤",
+      "regionEn": "CHRUDIM",
+      "population": 23562,
+      "lat": 49.95109,
+      "lng": 15.79558,
+      "baseFare": 30,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 28.57,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 10,
+      "timeFare": 1,
+      "slowSpeedKmh": 10.29,
+      "note": "흐루딤의 택시 회사 Happy Taxi가 받는 요금입니다: 기본 30코루나, km당 35코루나, 대기 분당 6코루나, 최저 100코루나. 시내는 100코루나 정액입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/chrudim",
+      "match": {
+        "regions": [
+          "Pardubice Region",
+          "Pardubický kraj",
+          "Pardubický"
+        ],
+        "cities": [
+          "Chrudim"
+        ]
+      },
+      "minFare": 100
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-DECIN",
+      "region": "데친",
+      "regionEn": "DĚČÍN",
+      "population": 46376,
+      "lat": 50.78215,
+      "lng": 14.21478,
+      "baseFare": 20,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 40,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "note": "데친의 택시 회사 Prémium Taxi가 받는 요금입니다: 기본 20코루나, km당 25코루나, 최저 100코루나. 시내 100, 변두리 150코루나 정액이고 그 밖은 기본 20에 km당 25코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/decin",
+      "match": {
+        "regions": [
+          "Ústí nad Labem Region",
+          "Ústecký kraj",
+          "Ústecký",
+          "Ústí nad Labem"
+        ],
+        "cities": [
+          "Děčín"
+        ]
+      },
+      "minFare": 100
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-DOBRIS",
+      "region": "도브르지시",
+      "regionEn": "DOBŘÍŠ",
+      "population": 8828,
+      "lat": 49.78113,
+      "lng": 14.16717,
+      "baseFare": 20,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 41.67,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 1,
+      "slowSpeedKmh": 12.5,
+      "note": "도브르지시의 택시 회사 Taxi Unger가 받는 요금입니다: 기본 20코루나, km당 24코루나, 대기 분당 5코루나, 최저 60코루나. 시내는 60코루나 정액입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/dobris",
+      "match": {
+        "regions": [
+          "Central Bohemia",
+          "Středočeský kraj",
+          "Středočeský",
+          "Central Bohemian Region"
+        ],
+        "cities": [
+          "Dobříš"
+        ]
+      },
+      "minFare": 60
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-DOMAZLICE",
+      "region": "도마즐리체",
+      "regionEn": "DOMAŽLICE",
+      "population": 10973,
+      "lat": 49.44049,
+      "lng": 12.92976,
+      "baseFare": 30,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 29.41,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 1,
+      "slowSpeedKmh": 8.82,
+      "note": "도마즐리체의 택시 회사 Lucky taxi가 받는 요금입니다: 기본 30코루나, km당 34코루나, 대기 분당 5코루나. 시 밖은 km당 26코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/domazlice",
+      "match": {
+        "regions": [
+          "Plzeň Region",
+          "Plzen Region",
+          "Plzeňský kraj",
+          "Pilsen"
+        ],
+        "cities": [
+          "Domažlice"
+        ]
+      }
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-FRYDEKMISTEK",
+      "region": "프리데크미스테크",
+      "regionEn": "FRÝDEK-MÍSTEK",
+      "population": 53590,
+      "lat": 49.68333,
+      "lng": 18.35,
+      "baseFare": 20,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 40,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 10,
+      "timeFare": 1,
+      "slowSpeedKmh": 14.4,
+      "note": "프리데크미스테크의 택시 회사 Taxi Petr Martinák가 받는 요금입니다: 기본 20코루나, km당 25코루나, 대기 분당 6코루나, 최저 90코루나. 다른 회사도 km당 20~25코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/frydek-mistek",
+      "match": {
+        "regions": [
+          "Moravian-Silesian Region",
+          "Moravian-Silesian",
+          "Moravskoslezský kraj",
+          "Moravskoslezský"
+        ],
+        "cities": [
+          "Frýdek-Místek"
+        ]
+      },
+      "minFare": 90
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-HAVLICKUVBROD",
+      "region": "하블리치쿠프브로트",
+      "regionEn": "HAVLÍČKŮV BROD",
+      "population": 23368,
+      "lat": 49.6069,
+      "lng": 15.57937,
+      "baseFare": 20,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 40,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 10,
+      "timeFare": 1,
+      "slowSpeedKmh": 14.4,
+      "note": "하블리치쿠프브로트의 택시 회사 Taxi HB가 받는 요금입니다: 기본 20코루나, km당 25코루나, 대기 분당 6코루나, 최저 70코루나. 시내는 70코루나 정액입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/havlickuv-brod",
+      "match": {
+        "regions": [
+          "Vysocina",
+          "Vysočina",
+          "Kraj Vysočina",
+          "Vysočina Region"
+        ],
+        "cities": [
+          "Havlíčkův Brod"
+        ]
+      },
+      "minFare": 70
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-HOLESOV",
+      "region": "홀레쇼프",
+      "regionEn": "HOLEŠOV",
+      "population": 11544,
+      "lat": 49.33331,
+      "lng": 17.57832,
+      "baseFare": 20,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 40,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 20,
+      "timeFare": 1,
+      "slowSpeedKmh": 7.2,
+      "note": "홀레쇼프의 택시 회사 Okay taxi가 받는 요금입니다: 기본 20코루나, km당 25코루나, 대기 분당 3코루나, 최저 80코루나. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/holesov",
+      "match": {
+        "regions": [
+          "Zlín Region",
+          "Zlin",
+          "Zlínský kraj",
+          "Zlín",
+          "Zlin Region"
+        ],
+        "cities": [
+          "Holešov"
+        ]
+      },
+      "minFare": 80
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-HUMPOLEC",
+      "region": "훔폴레츠",
+      "regionEn": "HUMPOLEC",
+      "population": 11487,
+      "lat": 49.54152,
+      "lng": 15.35932,
+      "baseFare": 20,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 35.71,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "note": "훔폴레츠의 택시 회사 Taxi Pája가 받는 요금입니다: 기본 20코루나, km당 28코루나. 다른 회사는 시내 100코루나 정액입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/humpolec",
+      "match": {
+        "regions": [
+          "Vysocina",
+          "Vysočina",
+          "Kraj Vysočina",
+          "Vysočina Region"
+        ],
+        "cities": [
+          "Humpolec"
+        ]
+      }
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-JABLONECNADNISOU",
+      "region": "야블로네츠나트니소우",
+      "regionEn": "JABLONEC NAD NISOU",
+      "population": 46209,
+      "lat": 50.72431,
+      "lng": 15.17108,
+      "baseFare": 30,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 8.57,
+      "timeFare": 1,
+      "slowSpeedKmh": 10.5,
+      "note": "야블로네츠나트니소우의 택시 회사 Taxi Medic Car가 받는 요금입니다: 기본 30코루나, km당 40코루나, 대기 분당 7코루나. 15km를 넘으면 km당 35코루나, 다른 회사는 km당 28~30코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/jablonec-nad-nisou",
+      "match": {
+        "regions": [
+          "Liberec Region",
+          "Liberecký kraj",
+          "Liberec"
+        ],
+        "cities": [
+          "Jablonec nad Nisou"
+        ]
+      }
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-JICIN",
+      "region": "이친",
+      "regionEn": "JIČÍN",
+      "population": 16052,
+      "lat": 50.43723,
+      "lng": 15.35162,
+      "baseFare": 40,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 40,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 10,
+      "timeFare": 1,
+      "slowSpeedKmh": 14.4,
+      "note": "이친의 택시 회사 Speed Taxi가 받는 요금입니다: 기본 40코루나, km당 25코루나, 대기 분당 6코루나. 다른 회사는 기본 50, km당 35코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/jicin",
+      "match": {
+        "regions": [
+          "Hradec Králové Region",
+          "Královéhradecký kraj",
+          "Královéhradecký"
+        ],
+        "cities": [
+          "Jičín"
+        ]
+      }
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-JINDRICHUVHRADEC",
+      "region": "인드르지후프흐라데츠",
+      "regionEn": "JINDŘICHŮV HRADEC",
+      "population": 20369,
+      "lat": 49.14404,
+      "lng": 15.00301,
+      "baseFare": 25,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 28.57,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 10,
+      "timeFare": 1,
+      "slowSpeedKmh": 10.29,
+      "note": "인드르지후프흐라데츠의 택시 회사 Taxi Martin Lehký가 받는 요금입니다: 기본 25코루나, km당 35코루나, 대기 분당 6코루나. 시 밖은 km당 25코루나, 다른 회사는 시내 99~120코루나 정액입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/jindrichuv-hradec",
+      "match": {
+        "regions": [
+          "South Bohemian Region",
+          "South Bohemia",
+          "Jihočeský kraj",
+          "Jihočeský"
+        ],
+        "cities": [
+          "Jindřichův Hradec"
+        ]
+      }
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-JIRKOV",
+      "region": "이르코프",
+      "regionEn": "JIRKOV",
+      "population": 19067,
+      "lat": 50.49979,
+      "lng": 13.44769,
+      "baseFare": 35,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 29.41,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 1,
+      "slowSpeedKmh": 17.65,
+      "note": "이르코프의 택시 회사 Alfa Taxi가 받는 요금입니다: 기본 35코루나, km당 34코루나, 대기 분당 10코루나. 시 밖은 km당 30코루나, 다른 회사는 최저 100코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/jirkov",
+      "match": {
+        "regions": [
+          "Ústí nad Labem Region",
+          "Ústecký kraj",
+          "Ústecký",
+          "Ústí nad Labem"
+        ],
+        "cities": [
+          "Jirkov"
+        ]
+      }
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "id": "CZ-KLADNO",
+      "region": "클라드노",
+      "regionEn": "KLADNO",
+      "population": 69728,
+      "lat": 50.14734,
+      "lng": 14.10285,
+      "baseFare": 25,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 28.57,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 10,
+      "timeFare": 1,
+      "slowSpeedKmh": 10.29,
+      "note": "클라드노의 택시 회사 Maký Taxi가 받는 요금입니다: 기본 25코루나, km당 35코루나, 대기 분당 6코루나. 다른 회사도 같은 요금입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/kladno",
+      "match": {
+        "regions": [
+          "Central Bohemia",
+          "Středočeský kraj",
+          "Středočeský",
+          "Central Bohemian Region"
+        ],
+        "cities": [
+          "Kladno"
+        ]
+      }
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-KLATOVY",
+      "region": "클라토비",
+      "regionEn": "KLATOVY",
+      "population": 22921,
+      "lat": 49.39552,
+      "lng": 13.29505,
+      "baseFare": 30,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 1,
+      "slowSpeedKmh": 20,
+      "note": "클라토비의 택시 회사 Mayday Taxi가 받는 요금입니다: 기본 30코루나, km당 30코루나, 대기 분당 10코루나. 다른 회사는 기본 20코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/klatovy",
+      "match": {
+        "regions": [
+          "Plzeň Region",
+          "Plzen Region",
+          "Plzeňský kraj",
+          "Pilsen"
+        ],
+        "cities": [
+          "Klatovy"
+        ]
+      }
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-KOPRIVNICE",
+      "region": "코프르지브니체",
+      "regionEn": "KOPŘIVNICE",
+      "population": 21245,
+      "lat": 49.59947,
+      "lng": 18.1448,
+      "baseFare": 25,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 37.04,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 1,
+      "slowSpeedKmh": 11.11,
+      "note": "코프르지브니체의 택시 회사 PinkTaxi가 받는 요금입니다: 기본 25코루나, km당 27코루나, 대기 분당 5코루나. 주말·공휴일은 km당 29코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/koprivnice",
+      "match": {
+        "regions": [
+          "Moravian-Silesian Region",
+          "Moravian-Silesian",
+          "Moravskoslezský kraj",
+          "Moravskoslezský"
+        ],
+        "cities": [
+          "Kopřivnice"
+        ]
+      }
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-KRUPKA",
+      "region": "크루프카",
+      "regionEn": "KRUPKA",
+      "population": 13687,
+      "lat": 50.68449,
+      "lng": 13.85815,
+      "baseFare": 60,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 27.78,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 10,
+      "timeFare": 1,
+      "slowSpeedKmh": 10,
+      "note": "크루프카의 택시 회사 Taxi Krupka가 받는 요금입니다: 기본 60코루나, km당 36코루나, 대기 분당 6코루나. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/krupka",
+      "match": {
+        "regions": [
+          "Ústí nad Labem Region",
+          "Ústecký kraj",
+          "Ústecký",
+          "Ústí nad Labem"
+        ],
+        "cities": [
+          "Krupka"
+        ]
+      }
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-LANSKROUN",
+      "region": "란슈크로운",
+      "regionEn": "LANŠKROUN",
+      "population": 9847,
+      "lat": 49.91217,
+      "lng": 16.6119,
+      "baseFare": 40,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 1,
+      "slowSpeedKmh": 10,
+      "note": "란슈크로운의 택시 회사 Taxi Pavel Rous가 받는 요금입니다: 기본 40코루나, km당 30코루나, 대기 분당 5코루나. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/lanskroun",
+      "match": {
+        "regions": [
+          "Pardubice Region",
+          "Pardubický kraj",
+          "Pardubický"
+        ],
+        "cities": [
+          "Lanškroun"
+        ]
+      }
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-LITOMERICE",
+      "region": "리토메르지체",
+      "regionEn": "LITOMĚŘICE",
+      "population": 24489,
+      "lat": 50.53348,
+      "lng": 14.1318,
+      "baseFare": 25,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 27.78,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 1,
+      "slowSpeedKmh": 8.33,
+      "note": "리토메르지체의 택시 회사 Ema taxi가 받는 요금입니다: 기본 25코루나, km당 36코루나, 대기 분당 5코루나. 시 밖은 km당 32코루나, 다른 회사는 기본 20에 km당 38코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/litomerice",
+      "match": {
+        "regions": [
+          "Ústí nad Labem Region",
+          "Ústecký kraj",
+          "Ústecký",
+          "Ústí nad Labem"
+        ],
+        "cities": [
+          "Litoměřice"
+        ]
+      }
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-LITOMYSL",
+      "region": "리토미슐",
+      "regionEn": "LITOMYŠL",
+      "population": 10411,
+      "lat": 49.86809,
+      "lng": 16.31298,
+      "baseFare": 30,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 27.78,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 10,
+      "timeFare": 1,
+      "slowSpeedKmh": 10,
+      "note": "리토미슐의 택시 회사 Taxi Miloš Leksa가 받는 요금입니다: 기본 30코루나, km당 36코루나, 대기 분당 6코루나. 다른 회사는 km당 30~35코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/litomysl",
+      "match": {
+        "regions": [
+          "Pardubice Region",
+          "Pardubický kraj",
+          "Pardubický"
+        ],
+        "cities": [
+          "Litomyšl"
+        ]
+      }
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-LOUNY",
+      "region": "로우니",
+      "regionEn": "LOUNY",
+      "population": 18061,
+      "lat": 50.35699,
+      "lng": 13.79667,
+      "baseFare": 25,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 8.57,
+      "timeFare": 1,
+      "slowSpeedKmh": 14,
+      "note": "로우니의 택시 회사 Taxi Louny 231가 받는 요금입니다: 기본 25코루나, km당 30코루나, 대기 분당 7코루나, 최저 100코루나. 시내는 100코루나 정액, 다른 회사는 km당 25코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/louny",
+      "match": {
+        "regions": [
+          "Ústí nad Labem Region",
+          "Ústecký kraj",
+          "Ústecký",
+          "Ústí nad Labem"
+        ],
+        "cities": [
+          "Louny"
+        ]
+      },
+      "minFare": 100
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-LYSANADLABEM",
+      "region": "리사나트라벰",
+      "regionEn": "LYSÁ NAD LABEM",
+      "population": 8194,
+      "lat": 50.20143,
+      "lng": 14.83281,
+      "baseFare": 60,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 27.78,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 8.57,
+      "timeFare": 1,
+      "slowSpeedKmh": 11.67,
+      "note": "리사나트라벰의 택시 회사 Taxi MiJa가 받는 요금입니다: 기본 60코루나, km당 36코루나, 대기 분당 7코루나. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/lysa-nad-labem",
+      "match": {
+        "regions": [
+          "Central Bohemia",
+          "Středočeský kraj",
+          "Středočeský",
+          "Central Bohemian Region"
+        ],
+        "cities": [
+          "Lysá nad Labem"
+        ]
+      }
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-MELNIK",
+      "region": "멜니크",
+      "regionEn": "MĚLNÍK",
+      "population": 20301,
+      "lat": 50.3505,
+      "lng": 14.47411,
+      "baseFare": 60,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 27.78,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 1,
+      "slowSpeedKmh": 3.33,
+      "note": "멜니크의 택시 회사 Taxi Pavlína Chuchlíková가 받는 요금입니다: 기본 60코루나, km당 36코루나, 대기 분당 2코루나. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/melnik",
+      "match": {
+        "regions": [
+          "Central Bohemia",
+          "Středočeský kraj",
+          "Středočeský",
+          "Central Bohemian Region"
+        ],
+        "cities": [
+          "Mělník"
+        ]
+      }
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-MIKULOV",
+      "region": "미쿨로프",
+      "regionEn": "MIKULOV",
+      "population": 7552,
+      "lat": 48.80556,
+      "lng": 16.6378,
+      "baseFare": 40,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 30.3,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "note": "미쿨로프의 택시 회사 Fun Taxi가 받는 요금입니다: 기본 40코루나, km당 33코루나. 다른 회사는 같은 요금이거나 기본 60, km당 40코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/mikulov",
+      "match": {
+        "regions": [
+          "South Moravian Region",
+          "Jihomoravský kraj",
+          "South Moravian",
+          "Jihomoravský"
+        ],
+        "cities": [
+          "Mikulov"
+        ]
+      }
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-MILOVICE",
+      "region": "밀로비체",
+      "regionEn": "MILOVICE",
+      "population": 14609,
+      "lat": 50.22596,
+      "lng": 14.88863,
+      "baseFare": 60,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 27.78,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 8.57,
+      "timeFare": 1,
+      "slowSpeedKmh": 11.67,
+      "note": "밀로비체의 택시 회사 Taxi MiJa가 받는 요금입니다: 기본 60코루나, km당 36코루나, 대기 분당 7코루나. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/milovice",
+      "match": {
+        "regions": [
+          "Central Bohemia",
+          "Středočeský kraj",
+          "Středočeský",
+          "Central Bohemian Region"
+        ],
+        "cities": [
+          "Milovice"
+        ]
+      }
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-NYMBURK",
+      "region": "님부르크",
+      "regionEn": "NYMBURK",
+      "population": 15795,
+      "lat": 50.18605,
+      "lng": 15.04167,
+      "baseFare": 60,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 8.57,
+      "timeFare": 1,
+      "slowSpeedKmh": 14,
+      "note": "님부르크의 택시 회사 Taxi MiJa가 받는 요금입니다: 기본 60코루나, km당 30코루나, 대기 분당 7코루나. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/nymburk",
+      "match": {
+        "regions": [
+          "Central Bohemia",
+          "Středočeský kraj",
+          "Středočeský",
+          "Central Bohemian Region"
+        ],
+        "cities": [
+          "Nymburk"
+        ]
+      }
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-NOVYJICIN",
+      "region": "노비이친",
+      "regionEn": "NOVÝ JIČÍN",
+      "population": 22740,
+      "lat": 49.59438,
+      "lng": 18.01028,
+      "baseFare": 20,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 10,
+      "timeFare": 1,
+      "slowSpeedKmh": 12,
+      "note": "노비이친의 택시 회사 Taxi Keisi가 받는 요금입니다: 기본 20코루나, km당 30코루나, 대기 분당 6코루나, 최저 70코루나. 시내 2km까지 70코루나, 다른 회사는 km당 30~32코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/novy-jicin",
+      "match": {
+        "regions": [
+          "Moravian-Silesian Region",
+          "Moravian-Silesian",
+          "Moravskoslezský kraj",
+          "Moravskoslezský"
+        ],
+        "cities": [
+          "Nový Jičín"
+        ]
+      },
+      "minFare": 70
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-PELHRIMOV",
+      "region": "펠흐르지모프",
+      "regionEn": "PELHŘIMOV",
+      "population": 16233,
+      "lat": 49.43134,
+      "lng": 15.22336,
+      "baseFare": 20,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 35.71,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 1,
+      "slowSpeedKmh": 10.71,
+      "note": "펠흐르지모프의 택시 회사 Taxislužba Radek Příhoda가 받는 요금입니다: 기본 20코루나, km당 28코루나, 대기 분당 5코루나. 다른 회사는 시내 km당 25~30코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/pelhrimov",
+      "match": {
+        "regions": [
+          "Vysocina",
+          "Vysočina",
+          "Kraj Vysočina",
+          "Vysočina Region"
+        ],
+        "cities": [
+          "Pelhřimov"
+        ]
+      }
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "id": "CZ-PISEK",
+      "region": "피세크",
+      "regionEn": "PÍSEK",
+      "population": 31002,
+      "lat": 49.3088,
+      "lng": 14.1475,
+      "baseFare": 30,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 7.5,
+      "timeFare": 1,
+      "slowSpeedKmh": 16,
+      "note": "피세크의 택시 회사 Taxi Marek Lasovský가 받는 요금입니다: 기본 30코루나, km당 30코루나, 대기 분당 8코루나. 다른 회사도 같은 요금입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/pisek",
+      "match": {
+        "regions": [
+          "South Bohemian Region",
+          "South Bohemia",
+          "Jihočeský kraj",
+          "Jihočeský"
+        ],
+        "cities": [
+          "Písek"
+        ]
+      }
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-PODEBRADY",
+      "region": "포데브라디",
+      "regionEn": "PODĚBRADY",
+      "population": 15232,
+      "lat": 50.14242,
+      "lng": 15.11881,
+      "baseFare": 40,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "note": "포데브라디의 택시 회사 Taxislužba Roman Koníček가 받는 요금입니다: 기본 40코루나, km당 30코루나, 최저 100코루나. 시내는 100코루나 정액입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/podebrady",
+      "match": {
+        "regions": [
+          "Central Bohemia",
+          "Středočeský kraj",
+          "Středočeský",
+          "Central Bohemian Region"
+        ],
+        "cities": [
+          "Poděbrady"
+        ]
+      },
+      "minFare": 100
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-PRACHATICE",
+      "region": "프라하티체",
+      "regionEn": "PRACHATICE",
+      "population": 11036,
+      "lat": 49.01292,
+      "lng": 13.99752,
+      "baseFare": 0,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 1,
+      "slowSpeedKmh": 10,
+      "note": "프라하티체의 택시 회사 Nonstoptaxi Antonín Šiška가 받는 요금입니다: 기본요금 없이 km당 30코루나, 대기 분당 5코루나. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/prachatice",
+      "match": {
+        "regions": [
+          "South Bohemian Region",
+          "South Bohemia",
+          "Jihočeský kraj",
+          "Jihočeský"
+        ],
+        "cities": [
+          "Prachatice"
+        ]
+      }
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-PRIBRAM",
+      "region": "프르지브람",
+      "regionEn": "PŘÍBRAM",
+      "population": 32773,
+      "lat": 49.68988,
+      "lng": 14.01043,
+      "baseFare": 30,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "note": "프르지브람의 택시 회사 Drink Taxi가 받는 요금입니다: 기본 30코루나, km당 30코루나. 한산한 시간에는 km당 25코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/pribram",
+      "match": {
+        "regions": [
+          "Central Bohemia",
+          "Středočeský kraj",
+          "Středočeský",
+          "Central Bohemian Region"
+        ],
+        "cities": [
+          "Příbram"
+        ]
+      }
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-RAKOVNIK",
+      "region": "라코브니크",
+      "regionEn": "RAKOVNÍK",
+      "population": 15682,
+      "lat": 50.1037,
+      "lng": 13.7334,
+      "baseFare": 30,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 50,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 10,
+      "timeFare": 1,
+      "slowSpeedKmh": 18,
+      "note": "라코브니크의 택시 회사 Taxi Martin Cíl가 받는 요금입니다: 기본 30코루나, km당 20코루나, 대기 분당 6코루나. 시 밖은 km당 25코루나, 다른 회사는 기본 40에 km당 36코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/rakovnik",
+      "match": {
+        "regions": [
+          "Central Bohemia",
+          "Středočeský kraj",
+          "Středočeský",
+          "Central Bohemian Region"
+        ],
+        "cities": [
+          "Rakovník"
+        ]
+      }
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-ROKYCANY",
+      "region": "로키차니",
+      "regionEn": "ROKYCANY",
+      "population": 14248,
+      "lat": 49.7427,
+      "lng": 13.59459,
+      "baseFare": 20,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "note": "로키차니의 택시 회사 Top Taxi가 받는 요금입니다: 기본 20코루나, km당 30코루나, 최저 80코루나. 시내는 80코루나 정액입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/rokycany",
+      "match": {
+        "regions": [
+          "Plzeň Region",
+          "Plzen Region",
+          "Plzeňský kraj",
+          "Pilsen"
+        ],
+        "cities": [
+          "Rokycany"
+        ]
+      },
+      "minFare": 80
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [
+        {
+          "name": "Noční",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 33.33,
+          "baseFare": 60
+        }
+      ],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-ROUDNICENADLABEM",
+      "region": "로우드니체나트라벰",
+      "regionEn": "ROUDNICE NAD LABEM",
+      "population": 12561,
+      "lat": 50.42528,
+      "lng": 14.26175,
+      "baseFare": 60,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 8.57,
+      "timeFare": 1,
+      "slowSpeedKmh": 14,
+      "note": "로우드니체나트라벰의 택시 회사 Taxi Lucie Magomedova가 받는 요금입니다: 기본 60코루나, km당 30코루나, 대기 분당 7코루나. 밤 22~6시는 km당 40코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/roudnice-nad-labem",
+      "match": {
+        "regions": [
+          "Ústí nad Labem Region",
+          "Ústecký kraj",
+          "Ústecký",
+          "Ústí nad Labem"
+        ],
+        "cities": [
+          "Roudnice nad Labem"
+        ]
+      }
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-RUMBURK",
+      "region": "룸부르크",
+      "regionEn": "RUMBURK",
+      "population": 10780,
+      "lat": 50.95151,
+      "lng": 14.55699,
+      "baseFare": 30,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 40,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "note": "룸부르크의 택시 회사 JZ Taxi가 받는 요금입니다: 기본 30코루나, km당 25코루나, 최저 70코루나. 시내는 70코루나 정액입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/rumburk",
+      "match": {
+        "regions": [
+          "Ústí nad Labem Region",
+          "Ústecký kraj",
+          "Ústecký",
+          "Ústí nad Labem"
+        ],
+        "cities": [
+          "Rumburk"
+        ]
+      },
+      "minFare": 70
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-SLANY",
+      "region": "슬라니",
+      "regionEn": "SLANÝ",
+      "population": 17247,
+      "lat": 50.23046,
+      "lng": 14.08693,
+      "baseFare": 25,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 28.57,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 10,
+      "timeFare": 1,
+      "slowSpeedKmh": 10.29,
+      "note": "슬라니의 택시 회사 Maký Taxi가 받는 요금입니다: 기본 25코루나, km당 35코루나, 대기 분당 6코루나. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/slany",
+      "match": {
+        "regions": [
+          "Central Bohemia",
+          "Středočeský kraj",
+          "Středočeský",
+          "Central Bohemian Region"
+        ],
+        "cities": [
+          "Slaný"
+        ],
+        "exclude": [
+          "Lány"
+        ]
+      }
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-SOBESLAV",
+      "region": "소베슬라프",
+      "regionEn": "SOBĚSLAV",
+      "population": 7308,
+      "lat": 49.25993,
+      "lng": 14.71861,
+      "baseFare": 25,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 28.57,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 1,
+      "slowSpeedKmh": 8.57,
+      "note": "소베슬라프의 택시 회사 Kiss Taxi가 받는 요금입니다: 기본 25코루나, km당 35코루나, 대기 분당 5코루나. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/sobeslav",
+      "match": {
+        "regions": [
+          "South Bohemian Region",
+          "South Bohemia",
+          "Jihočeský kraj",
+          "Jihočeský"
+        ],
+        "cities": [
+          "Soběslav"
+        ]
+      }
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-STRAKONICE",
+      "region": "스트라코니체",
+      "regionEn": "STRAKONICE",
+      "population": 22275,
+      "lat": 49.26141,
+      "lng": 13.90237,
+      "baseFare": 20,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 45.45,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 10,
+      "timeFare": 1,
+      "slowSpeedKmh": 16.36,
+      "note": "스트라코니체의 택시 회사 Taxi Strakonice 4U가 받는 요금입니다: 기본 20코루나, km당 22코루나, 대기 분당 6코루나, 최저 70코루나. 시내는 60~70코루나부터입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/strakonice",
+      "match": {
+        "regions": [
+          "South Bohemian Region",
+          "South Bohemia",
+          "Jihočeský kraj",
+          "Jihočeský"
+        ],
+        "cities": [
+          "Strakonice"
+        ]
+      },
+      "minFare": 70
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-SUMPERK",
+      "region": "슘페르크",
+      "regionEn": "ŠUMPERK",
+      "population": 24444,
+      "lat": 49.96528,
+      "lng": 16.97061,
+      "baseFare": 25,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 10,
+      "timeFare": 1,
+      "slowSpeedKmh": 12,
+      "note": "슘페르크의 택시 회사 Taxi Petr가 받는 요금입니다: 기본 25코루나, km당 30코루나, 대기 분당 6코루나, 최저 80코루나. 시내는 80코루나 정액입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/sumperk",
+      "match": {
+        "regions": [
+          "Olomouc Region",
+          "Olomouc",
+          "Olomoucký kraj"
+        ],
+        "cities": [
+          "Šumperk"
+        ]
+      },
+      "minFare": 80
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-SVITAVY",
+      "region": "스비타비",
+      "regionEn": "SVITAVY",
+      "population": 16073,
+      "lat": 49.75594,
+      "lng": 16.46829,
+      "baseFare": 60,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 26.32,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 10,
+      "timeFare": 1,
+      "slowSpeedKmh": 9.47,
+      "note": "스비타비의 택시 회사 Taxi Martin Blaha가 받는 요금입니다: 기본 60코루나, km당 38코루나, 대기 분당 6코루나, 최저 150코루나. 시내는 150코루나 정액입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/svitavy",
+      "match": {
+        "regions": [
+          "Pardubice Region",
+          "Pardubický kraj",
+          "Pardubický"
+        ],
+        "cities": [
+          "Svitavy"
+        ]
+      },
+      "minFare": 150
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-TACHOV",
+      "region": "타호프",
+      "regionEn": "TACHOV",
+      "population": 14308,
+      "lat": 49.79528,
+      "lng": 12.63365,
+      "baseFare": 50,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 22.22,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "note": "타호프의 택시 회사 Taxi Ivan Horbey가 받는 요금입니다: 기본 50코루나, km당 45코루나. 30km를 넘는 거리는 기본 45에 km당 40코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/tachov",
+      "match": {
+        "regions": [
+          "Plzeň Region",
+          "Plzen Region",
+          "Plzeňský kraj",
+          "Pilsen"
+        ],
+        "cities": [
+          "Tachov"
+        ]
+      }
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-TEPLICE",
+      "region": "테플리체",
+      "regionEn": "TEPLICE",
+      "population": 50856,
+      "lat": 50.6404,
+      "lng": 13.82451,
+      "baseFare": 30,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 28.57,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "note": "테플리체의 택시 회사 Taxi Pitrs & Partners가 받는 요금입니다: 기본 30코루나, km당 35코루나, 최저 120코루나. 시 밖은 km당 28코루나, 다른 회사도 최저 100~120코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/teplice",
+      "match": {
+        "regions": [
+          "Ústí nad Labem Region",
+          "Ústecký kraj",
+          "Ústecký",
+          "Ústí nad Labem"
+        ],
+        "cities": [
+          "Teplice"
+        ]
+      },
+      "minFare": 120
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-TREBIC",
+      "region": "트르제비치",
+      "regionEn": "TŘEBÍČ",
+      "population": 34476,
+      "lat": 49.21492,
+      "lng": 15.88166,
+      "baseFare": 30,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 27.03,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 8.57,
+      "timeFare": 1,
+      "slowSpeedKmh": 11.35,
+      "note": "트르제비치의 택시 회사 Taxi Třebíč MK가 받는 요금입니다: 기본 30코루나, km당 37코루나, 대기 분당 7코루나, 최저 100코루나. 밤과 시 밖은 km당 40코루나, 새해 전날은 50~60코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/trebic",
+      "match": {
+        "regions": [
+          "Vysocina",
+          "Vysočina",
+          "Kraj Vysočina",
+          "Vysočina Region"
+        ],
+        "cities": [
+          "Třebíč"
+        ]
+      },
+      "minFare": 100
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-TURNOV",
+      "region": "투르노프",
+      "regionEn": "TURNOV",
+      "population": 14507,
+      "lat": 50.58356,
+      "lng": 15.15186,
+      "baseFare": 20,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 31.25,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 15,
+      "timeFare": 1,
+      "slowSpeedKmh": 7.5,
+      "note": "투르노프의 택시 회사 Taxi Beryl가 받는 요금입니다: 기본 20코루나, km당 32코루나, 대기 분당 4코루나. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/turnov",
+      "match": {
+        "regions": [
+          "Liberec Region",
+          "Liberecký kraj",
+          "Liberec"
+        ],
+        "cities": [
+          "Turnov"
+        ]
+      }
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-UHERSKEHRADISTE",
+      "region": "우헤르스케흐라디슈테",
+      "regionEn": "UHERSKÉ HRADIŠTĚ",
+      "population": 24852,
+      "lat": 49.06975,
+      "lng": 17.45969,
+      "baseFare": 15,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 1,
+      "slowSpeedKmh": 20,
+      "note": "우헤르스케흐라디슈테의 택시 회사 Taxi Michal Malík가 받는 요금입니다: 기본 15코루나, km당 30코루나, 대기 분당 10코루나. 다른 회사는 기본 0~25, km당 30~32코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/uherske-hradiste",
+      "match": {
+        "regions": [
+          "Zlín Region",
+          "Zlin",
+          "Zlínský kraj",
+          "Zlín",
+          "Zlin Region"
+        ],
+        "cities": [
+          "Uherské Hradiště"
+        ]
+      }
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-USTINADORLICI",
+      "region": "우스티나트오를리치",
+      "regionEn": "ÚSTÍ NAD ORLICÍ",
+      "population": 13988,
+      "lat": 49.97387,
+      "lng": 16.39361,
+      "baseFare": 20,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 31.25,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 7.23,
+      "timeFare": 1,
+      "slowSpeedKmh": 15.56,
+      "note": "우스티나트오를리치의 택시 회사 Taxi Quick가 받는 요금입니다: 기본 20코루나, km당 32코루나, 대기 분당 8.3코루나, 최저 110코루나. 시내는 110코루나 정액입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/usti-nad-orlici",
+      "match": {
+        "regions": [
+          "Pardubice Region",
+          "Pardubický kraj",
+          "Pardubický"
+        ],
+        "cities": [
+          "Ústí nad Orlicí"
+        ]
+      },
+      "minFare": 110
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-VALASSKEMEZIRICI",
+      "region": "발라슈스케메지르지치",
+      "regionEn": "VALAŠSKÉ MEZIŘÍČÍ",
+      "population": 22568,
+      "lat": 49.47181,
+      "lng": 17.97113,
+      "baseFare": 15,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 40,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 10,
+      "timeFare": 1,
+      "slowSpeedKmh": 14.4,
+      "note": "발라슈스케메지르지치의 택시 회사 Taxi Team가 받는 요금입니다: 기본 15코루나, km당 25코루나, 대기 분당 6코루나. 다른 회사는 기본 없이 km당 25~30코루나(최저 50~70)입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/valasske-mezirici",
+      "match": {
+        "regions": [
+          "Zlín Region",
+          "Zlin",
+          "Zlínský kraj",
+          "Zlín",
+          "Zlin Region"
+        ],
+        "cities": [
+          "Valašské Meziříčí"
+        ]
+      }
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-VARNSDORF",
+      "region": "바른스도르프",
+      "regionEn": "VARNSDORF",
+      "population": 14645,
+      "lat": 50.91154,
+      "lng": 14.61824,
+      "baseFare": 30,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 15,
+      "timeFare": 1,
+      "slowSpeedKmh": 8,
+      "note": "바른스도르프의 택시 회사 VIP taxi가 받는 요금입니다: 기본 30코루나, km당 30코루나, 대기 분당 4코루나. 다른 회사는 시내 70코루나 정액입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/varnsdorf",
+      "match": {
+        "regions": [
+          "Ústí nad Labem Region",
+          "Ústecký kraj",
+          "Ústecký",
+          "Ústí nad Labem"
+        ],
+        "cities": [
+          "Varnsdorf"
+        ]
+      }
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-VRCHLABI",
+      "region": "브르홀라비",
+      "regionEn": "VRCHLABÍ",
+      "population": 12028,
+      "lat": 50.62697,
+      "lng": 15.60937,
+      "baseFare": 20,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "note": "브르홀라비의 택시 회사 Taxi Nikola가 받는 요금입니다: 기본 20코루나, km당 40코루나, 최저 100코루나. 50km를 넘으면 km당 30코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/vrchlabi",
+      "match": {
+        "regions": [
+          "Hradec Králové Region",
+          "Královéhradecký kraj",
+          "Královéhradecký"
+        ],
+        "cities": [
+          "Vrchlabí"
+        ]
+      },
+      "minFare": 100
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-VSETIN",
+      "region": "브세틴",
+      "regionEn": "VSETÍN",
+      "population": 24974,
+      "lat": 49.33871,
+      "lng": 17.99619,
+      "baseFare": 20,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 27.78,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 8.57,
+      "timeFare": 1,
+      "slowSpeedKmh": 11.67,
+      "note": "브세틴의 택시 회사 Taxi RS가 받는 요금입니다: 기본 20코루나, km당 36코루나, 대기 분당 7코루나. 밤과 공휴일은 km당 42코루나, 15km를 넘으면 34코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/vsetin",
+      "match": {
+        "regions": [
+          "Zlín Region",
+          "Zlin",
+          "Zlínský kraj",
+          "Zlín",
+          "Zlin Region"
+        ],
+        "cities": [
+          "Vsetín"
+        ]
+      }
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-VYSOKEMYTO",
+      "region": "비소케미토",
+      "regionEn": "VYSOKÉ MÝTO",
+      "population": 12849,
+      "lat": 49.9532,
+      "lng": 16.16169,
+      "baseFare": 20,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 28.57,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 7.23,
+      "timeFare": 1,
+      "slowSpeedKmh": 14.23,
+      "note": "비소케미토의 택시 회사 Taxi Quick가 받는 요금입니다: 기본 20코루나, km당 35코루나, 대기 분당 8.3코루나, 최저 150코루나. 시내는 150코루나 정액입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/vysoke-myto",
+      "match": {
+        "regions": [
+          "Pardubice Region",
+          "Pardubický kraj",
+          "Pardubický"
+        ],
+        "cities": [
+          "Vysoké Mýto"
+        ]
+      },
+      "minFare": 150
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-ZDARNADSAZAVOU",
+      "region": "즈댜르나트사자보우",
+      "regionEn": "ŽĎÁR NAD SÁZAVOU",
+      "population": 20247,
+      "lat": 49.56263,
+      "lng": 15.93924,
+      "baseFare": 20,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 20,
+      "timeFare": 1,
+      "slowSpeedKmh": 6,
+      "note": "즈댜르나트사자보우의 택시 회사 Taxi Vysočina가 받는 요금입니다: 기본 20코루나, km당 30코루나, 대기 분당 3코루나. 다른 회사는 km당 28코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.chcitaxi.cz/zdar-nad-sazavou",
+      "match": {
+        "regions": [
+          "Vysocina",
+          "Vysočina",
+          "Kraj Vysočina",
+          "Vysočina Region"
+        ],
+        "cities": [
+          "Žďár nad Sázavou"
+        ]
+      }
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-HODONIN",
+      "region": "호도닌",
+      "regionEn": "HODONÍN",
+      "population": 23344,
+      "lat": 48.84893,
+      "lng": 17.13244,
+      "baseFare": 20,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 15,
+      "timeFare": 1,
+      "slowSpeedKmh": 8,
+      "note": "호도닌의 택시 회사 RB Taxi가 받는 요금입니다: 기본 20코루나, km당 30코루나, 대기 분당 4코루나, 최저 100코루나. 대기 요금은 같은 도시 다른 두 회사의 값(분당 4코루나)입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://taxihodonin.com/sluzby-a-cenik/",
+      "match": {
+        "regions": [
+          "South Moravian Region",
+          "Jihomoravský kraj",
+          "South Moravian",
+          "Jihomoravský"
+        ],
+        "cities": [
+          "Hodonín"
+        ]
+      },
+      "minFare": 100
+    },
+    {
+      "country": "CZ",
+      "radiusKm": 7,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "CZ-KARLOVYVARY",
+      "region": "카를로비바리",
+      "regionEn": "KARLOVY VARY",
+      "population": 49353,
+      "lat": 50.2327,
+      "lng": 12.8712,
+      "baseFare": 140,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 66.67,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 1,
+      "slowSpeedKmh": 0,
+      "note": "카를로비바리의 택시는 거리별 정액 요금을 받습니다. KV 택시: 시내 3km까지 140코루나, 4km 155코루나, 5km 170코루나. 다른 회사는 2km까지 100, 3km까지 125, 5km까지 150코루나이고 근교 10km까지 250코루나, 또 다른 회사는 구역별 185·225·255코루나입니다. 대기는 분당 5코루나입니다. 관광지라 타기 전에 값을 확인하세요.",
+      "source": "https://www.chcitaxi.cz/karlovy-vary",
+      "match": {
+        "regions": [
+          "Karlovy Vary Region",
+          "Karlovarský kraj"
+        ],
+        "cities": [
+          "Karlovy Vary",
+          "Karlsbad"
+        ]
+      }
+    },
+    {
+      "id": "DE-RUESSELSHEIM",
+      "country": "DE",
+      "region": "뤼셀스하임",
+      "regionEn": "RÜSSELSHEIM",
+      "population": 65881,
+      "lat": 49.9896,
+      "lng": 8.4225,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 45.45,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 10.29,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 15.91,
+      "surcharges": [],
+      "note": "뤼셀스하임 시 택시 요금 규정에 따른 요금입니다: 기본 4유로, km당 2.20유로, 대기 시간당 35유로, 밤낮 같음. 다섯 명 이상이 큰 택시를 타면 7유로가 붙습니다. 지역 택시 회사 두 곳이 같은 요금을 공시합니다.",
+      "source": "https://www.taxiruf-ruesselsheim.de/index.php/taxitarif",
+      "source2": "https://xn--taxischnell-rsselsheim-4lc.de/preise",
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Hesse",
+          "Hessen"
+        ],
+        "cities": [
+          "Rüsselsheim",
+          "Rüsselsheim am Main"
         ]
       }
     }
