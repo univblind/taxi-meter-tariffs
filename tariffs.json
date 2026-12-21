@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 360,
+  "version": 361,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -170988,6 +170988,392 @@
         ],
         "cities": [
           "Benidorm"
+        ]
+      }
+    },
+    {
+      "id": "CZ-HRADECKRALOVE",
+      "country": "CZ",
+      "region": "흐라데츠크랄로베",
+      "regionEn": "HRADEC KRALOVE",
+      "population": 93000,
+      "lat": 50.2092,
+      "lng": 15.8328,
+      "radiusKm": 8,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 100,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 8.57,
+      "timeFare": 1,
+      "slowSpeedKmh": 14,
+      "surcharges": [],
+      "note": "흐라데츠크랄로베에는 확인된 시 고정 요금이 없어, 현지 택시 회사들의 요금을 모은 자료에서 대표값을 참고용으로 씁니다: 기본 100코루나(3km 포함), km당 30코루나, 대기 분당 7코루나. 3km까지 100코루나인 회사와 기본 60에 km당 36코루나인 회사가 있습니다. 회사마다 다르니 타기 전에 차에 붙은 요금표를 확인하세요.",
+      "source": "https://www.chcitaxi.cz/hradec-kralove",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Hradec Králové Region",
+          "Královéhradecký kraj",
+          "Královéhradecký"
+        ],
+        "cities": [
+          "Hradec Králové",
+          "Hradec Kralove"
+        ]
+      }
+    },
+    {
+      "id": "CZ-PARDUBICE",
+      "country": "CZ",
+      "region": "파르두비체",
+      "regionEn": "PARDUBICE",
+      "population": 92000,
+      "lat": 50.0343,
+      "lng": 15.7812,
+      "radiusKm": 8,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 45,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 28.57,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 7.5,
+      "timeFare": 1,
+      "slowSpeedKmh": 13.71,
+      "surcharges": [],
+      "note": "파르두비체에는 확인된 시 고정 요금이 없어, 현지 택시 회사들의 요금을 모은 자료에서 대표값을 참고용으로 씁니다: 기본 45코루나, km당 35코루나, 대기 분당 8코루나. 회사별로 기본 40~50코루나, km당 30~40코루나입니다. 회사마다 다르니 타기 전에 차에 붙은 요금표를 확인하세요.",
+      "source": "https://www.chcitaxi.cz/pardubice",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Pardubice Region",
+          "Pardubický kraj",
+          "Pardubický"
+        ],
+        "cities": [
+          "Pardubice"
+        ]
+      }
+    },
+    {
+      "id": "CZ-CESKEBUDEJOVICE",
+      "country": "CZ",
+      "region": "체스케부데요비체",
+      "regionEn": "CESKE BUDEJOVICE",
+      "population": 97000,
+      "lat": 48.9745,
+      "lng": 14.4743,
+      "radiusKm": 8,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 30,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 28.57,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "minFare": 129,
+      "surcharges": [
+        {
+          "name": "Noc 22-06",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 14.29
+        }
+      ],
+      "note": "체스케부데요비체에는 확인된 시 고정 요금이 없어, 현지 택시 회사들의 요금을 모은 자료에서 대표값을 참고용으로 씁니다: 기본 30코루나, km당 35코루나, 최저 129코루나. 밤 22~06시는 km당 40코루나입니다. 시내를 150코루나 안팎의 정액으로 가는 회사도 많습니다. 대기 요금은 확인하지 못했습니다. 회사마다 다르니 타기 전에 차에 붙은 요금표를 확인하세요.",
+      "source": "https://www.chcitaxi.cz/ceske-budejovice",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "South Bohemian Region",
+          "South Bohemia",
+          "Jihočeský kraj",
+          "Jihočeský"
+        ],
+        "cities": [
+          "České Budějovice",
+          "Ceske Budejovice"
+        ]
+      }
+    },
+    {
+      "id": "CZ-JIHLAVA",
+      "country": "CZ",
+      "region": "이흘라바",
+      "regionEn": "JIHLAVA",
+      "population": 53000,
+      "lat": 49.3961,
+      "lng": 15.5912,
+      "radiusKm": 8,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 30,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 31.25,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 1,
+      "slowSpeedKmh": 9.38,
+      "surcharges": [],
+      "note": "이흘라바에는 확인된 시 고정 요금이 없어, 현지 택시 회사들의 요금을 모은 자료에서 대표값을 참고용으로 씁니다: 기본 30코루나, km당 32코루나, 대기 분당 5코루나. 회사별로 기본 20~30코루나, km당 30~35코루나입니다. 회사마다 다르니 타기 전에 차에 붙은 요금표를 확인하세요.",
+      "source": "https://www.chcitaxi.cz/jihlava",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Vysocina",
+          "Vysočina",
+          "Kraj Vysočina",
+          "Vysočina Region"
+        ],
+        "cities": [
+          "Jihlava"
+        ]
+      }
+    },
+    {
+      "id": "CZ-OPAVA",
+      "country": "CZ",
+      "region": "오파바",
+      "regionEn": "OPAVA",
+      "population": 55000,
+      "lat": 49.9387,
+      "lng": 17.9026,
+      "radiusKm": 8,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 20,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 40,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 15,
+      "timeFare": 1,
+      "slowSpeedKmh": 9.6,
+      "surcharges": [],
+      "note": "오파바에는 확인된 시 고정 요금이 없어, 현지 택시 회사들의 요금을 모은 자료에서 대표값을 참고용으로 씁니다: 기본 20코루나, km당 25코루나, 대기 분당 4코루나. 대기 요금은 회사별로 분당 4~7코루나입니다. 회사마다 다르니 타기 전에 차에 붙은 요금표를 확인하세요.",
+      "source": "https://www.chcitaxi.cz/opava",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Moravian-Silesian Region",
+          "Moravskoslezský kraj",
+          "Moravskoslezský"
+        ],
+        "cities": [
+          "Opava"
+        ]
+      }
+    },
+    {
+      "id": "CZ-MLADABOLESLAV",
+      "country": "CZ",
+      "region": "믈라다볼레슬라프",
+      "regionEn": "MLADA BOLESLAV",
+      "population": 46000,
+      "lat": 50.4114,
+      "lng": 14.9032,
+      "radiusKm": 8,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 40,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 10,
+      "timeFare": 1,
+      "slowSpeedKmh": 9,
+      "surcharges": [],
+      "note": "믈라다볼레슬라프에는 확인된 시 고정 요금이 없어, 현지 택시 회사들의 요금을 모은 자료에서 대표값을 참고용으로 씁니다: 기본 40코루나, km당 40코루나, 대기 분당 6코루나. 회사별로 km당 35~42코루나입니다. 회사마다 다르니 타기 전에 차에 붙은 요금표를 확인하세요.",
+      "source": "https://www.chcitaxi.cz/mlada-boleslav",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Central Bohemia",
+          "Středočeský kraj",
+          "Středočeský",
+          "Central Bohemian Region"
+        ],
+        "cities": [
+          "Mladá Boleslav",
+          "Mlada Boleslav"
+        ]
+      }
+    },
+    {
+      "id": "CZ-CHOMUTOV",
+      "country": "CZ",
+      "region": "호무토프",
+      "regionEn": "CHOMUTOV",
+      "population": 47000,
+      "lat": 50.4605,
+      "lng": 13.4178,
+      "radiusKm": 8,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 35,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 29.41,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 1,
+      "slowSpeedKmh": 17.65,
+      "surcharges": [],
+      "note": "호무토프에는 확인된 시 고정 요금이 없어, 현지 택시 회사들의 요금을 모은 자료에서 대표값을 참고용으로 씁니다: 기본 35코루나, km당 34코루나, 대기 분당 10코루나. 회사별로 km당 28~34코루나입니다. 회사마다 다르니 타기 전에 차에 붙은 요금표를 확인하세요.",
+      "source": "https://www.chcitaxi.cz/chomutov",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Ústí nad Labem Region",
+          "Ústecký kraj",
+          "Ústecký"
+        ],
+        "cities": [
+          "Chomutov",
+          "Jirkov"
+        ]
+      }
+    },
+    {
+      "id": "CZ-ZNOJMO",
+      "country": "CZ",
+      "region": "즈노이모",
+      "regionEn": "ZNOJMO",
+      "population": 34000,
+      "lat": 48.8555,
+      "lng": 16.0488,
+      "radiusKm": 8,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 60,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 28.57,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 1,
+      "slowSpeedKmh": 8.57,
+      "surcharges": [],
+      "note": "즈노이모에는 확인된 시 고정 요금이 없어, 현지 택시 회사들의 요금을 모은 자료에서 대표값을 참고용으로 씁니다: 기본 60코루나, km당 35코루나, 대기 분당 5코루나. 회사별로 기본 40~60코루나, km당 30~35코루나입니다. 포도 축제와 공휴일에는 km당 50코루나를 받는 회사도 있습니다. 회사마다 다르니 타기 전에 차에 붙은 요금표를 확인하세요.",
+      "source": "https://www.chcitaxi.cz/znojmo",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "South Moravian",
+          "South Moravian Region",
+          "Jihomoravský kraj",
+          "Jihomoravský"
+        ],
+        "cities": [
+          "Znojmo"
+        ]
+      }
+    },
+    {
+      "id": "CZ-USTINADLABEM",
+      "country": "CZ",
+      "region": "우스티나트라벰",
+      "regionEn": "USTI NAD LABEM",
+      "population": 91000,
+      "lat": 50.6607,
+      "lng": 14.0323,
+      "radiusKm": 8,
+      "currency": "CZK",
+      "symbol": "Kč",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 40,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 10,
+      "timeFare": 1,
+      "slowSpeedKmh": 9,
+      "surcharges": [],
+      "note": "우스티나트라벰에는 확인된 시 고정 요금이 없어, 현지 택시 회사들의 요금을 모은 자료에서 대표값을 참고용으로 씁니다: 기본 40코루나, km당 40코루나, 대기 분당 6코루나. 회사별로 km당 30~45코루나이고, 최저 요금(90~200코루나)을 받는 회사가 많습니다. 회사마다 다르니 타기 전에 차에 붙은 요금표를 확인하세요.",
+      "source": "https://www.chcitaxi.cz/usti-nad-labem",
+      "verified": "2026-12-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Ústí nad Labem Region",
+          "Ústecký kraj",
+          "Ústecký"
+        ],
+        "cities": [
+          "Ústí nad Labem",
+          "Usti nad Labem"
         ]
       }
     }
