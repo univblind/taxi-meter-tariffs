@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 416,
+  "version": 417,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -109688,25 +109688,36 @@
       "baseDistanceM": 0,
       "distanceTiers": [
         {
-          "uptoM": 5000,
-          "unitM": 32.26,
-          "fare": 0.1
-        },
-        {
           "uptoM": null,
-          "unitM": 34.48,
+          "unitM": 33.33,
           "fare": 0.1
         }
       ],
       "timeUnitSec": 12,
       "timeFare": 0.1,
-      "slowSpeedKmh": 10.34,
+      "slowSpeedKmh": 10,
       "minFare": 10,
-      "surcharges": [],
-      "note": "프로치다시 택시의 참고 요금입니다. 이탈리아 교통규제청에 등록된 기본요금·최저요금과 표준 주행 가격 두 가지로 거꾸로 계산한 값입니다(2024년 요금). 기본 5.00유로, 5km까지 km당 약 3.10유로, 그 뒤 약 2.90유로, 정차 시간당 약 30유로, 최저 10.00유로입니다. 밤·휴일 추가금은 금액을 확인하지 못해 넣지 않았으니 그 시간에는 실제 요금이 더 나올 수 있습니다. 호출 2.00유로는 반영하지 않았습니다.",
-      "source": "https://bdt.autorita-trasporti.it/wp-content/uploads/dcat/D34-Prezzo-TAXI-corsa-standard-lunga-breve-2024-v2.csv",
-      "effective": "2024",
-      "confidence": "low",
+      "surcharges": [
+        {
+          "name": "NOTTURNO",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 30
+        },
+        {
+          "name": "FESTIVO",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "flat": 0.8
+        }
+      ],
+      "note": "프로치다 택시 요금입니다(2024년 2월 시가 정한 값, 지역 신문 보도): 기본 5유로, km당 3유로, 정차 1분 0.50유로, 최저 10유로. 밤 22~6시에는 30%, 일요일·공휴일 낮에는 0.80유로가 더해집니다. 마리나그란데 항구에서 키아이올렐라 20유로, 코리첼라·피아차다르미와 포초베키오 15유로는 정액이며 추가금을 받을 수 없습니다(시가 2026년 8월에 다시 알린 값). 호출 2유로와 짐 1유로는 반영하지 않았습니다.",
+      "source": "https://www.ilgolfo24.it/procida-nuove-tariffe-e-divise-per-i-taxi/",
+      "effective": "2024-02",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Campania"
@@ -109717,7 +109728,9 @@
         "exclude": [
           "Monte di Procida"
         ]
-      }
+      },
+      "verified": "2026-12-22",
+      "source2": "https://www.ilgolfo24.it/taxi-a-procida-il-comune-richiama-le-tariffe-ufficiali/"
     },
     {
       "id": "IT-FORTEDEIMARMI",
@@ -111741,23 +111754,39 @@
       "symbol": "€",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 6.18,
-      "baseDistanceM": 0,
+      "baseFare": 8,
+      "baseDistanceM": 1500,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 88.6,
-          "fare": 0.1
+          "unitM": 100,
+          "fare": 0.13
         }
       ],
-      "timeUnitSec": 12.41,
-      "timeFare": 0.1,
-      "slowSpeedKmh": 25.69,
-      "surcharges": [],
-      "note": "치비타베키아시 택시의 참고 요금입니다. 이탈리아 교통규제청에 등록된 표준 주행 가격 두 가지로 거꾸로 계산한 값입니다(2021년 요금). 기본 6.18유로, km당 약 1.13유로, 정차 시간당 약 29유로입니다. 밤·휴일 추가금은 금액을 확인하지 못해 넣지 않았으니 그 시간에는 실제 요금이 더 나올 수 있습니다.",
-      "source": "https://bdt.autorita-trasporti.it/wp-content/uploads/dcat/D34-Prezzo-TAXI-corsa-standard-lunga-breve-2024-v2.csv",
-      "effective": "2021",
-      "confidence": "low",
+      "timeUnitSec": 12,
+      "timeFare": 0.13,
+      "slowSpeedKmh": 20,
+      "surcharges": [
+        {
+          "name": "NOTTURNO",
+          "startHour": 22,
+          "endHour": 7,
+          "baseFare": 12
+        },
+        {
+          "name": "FESTIVO",
+          "startHour": 7,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "baseFare": 12
+        }
+      ],
+      "note": "치비타베키아시 공식 택시 요금입니다(시 결의 제67호, 2021년): 첫 1.5km까지 8유로, 그 뒤 100m마다 0.13유로(km당 1.30유로), 멈추거나 시속 20km 아래면 12초마다 0.13유로. 밤 22~7시와 일요일·공휴일에는 기본 12유로입니다. 기차역·시내에서 크루즈 터미널 20유로, 1번 터미널·페리 16유로, 라르고델라파체 12유로는 정액입니다. 시 밖으로 나가면 요금을 흥정하거나 미터 금액의 두 배를 냅니다. 세 번째 승객부터 1유로는 반영하지 않았습니다.",
+      "source": "https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/2166/allegati/documento-pubblico/allegato-italiano-tradotto-inglese-spagnolo-1.pdf",
+      "effective": "2021-05-20",
+      "confidence": "high",
       "match": {
         "regions": [
           "Lazio",
@@ -111766,7 +111795,8 @@
         "cities": [
           "Civitavecchia"
         ]
-      }
+      },
+      "verified": "2026-12-22"
     },
     {
       "id": "IT-PORDENONE",
@@ -192395,6 +192425,286 @@
         "wholeRegion": true
       },
       "effective": "2026-02-05"
+    },
+    {
+      "country": "IT",
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseDistanceM": 0,
+      "verified": "2026-12-22",
+      "id": "IT-BASSANODELGRAPPA",
+      "region": "바사노델그라파",
+      "regionEn": "BASSANO DEL GRAPPA",
+      "population": 38224,
+      "lat": 45.7666,
+      "lng": 11.7274,
+      "radiusKm": 5,
+      "baseFare": 2,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 62.5,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 14.4,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 15.6,
+      "minFare": 7,
+      "surcharges": [
+        {
+          "name": "NOTTURNO",
+          "startHour": 22,
+          "endHour": 6,
+          "baseFare": 5
+        },
+        {
+          "name": "FESTIVO",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "baseFare": 5
+        }
+      ],
+      "beyond": [
+        {
+          "name": "Tariffa extraurbana",
+          "where": {
+            "regions": [
+              "Piedmont",
+              "Piemonte",
+              "Aosta Valley",
+              "Valle d'Aosta",
+              "Lombardy",
+              "Lombardia",
+              "Trentino",
+              "South Tyrol",
+              "Alto Adige",
+              "Friuli-Venezia Giulia",
+              "Liguria",
+              "Emilia-Romagna",
+              "Tuscany",
+              "Toscana",
+              "Umbria",
+              "Marche",
+              "Lazio",
+              "Latium"
+            ],
+            "subregions": [
+              "Verona",
+              "Belluno",
+              "Treviso",
+              "Venice",
+              "Venezia",
+              "Rovigo",
+              "Padua",
+              "Padova"
+            ],
+            "cities": [
+              "Zovencedo",
+              "Zermeghedo",
+              "Zanè",
+              "Villaverla",
+              "Villaga",
+              "Vicenza",
+              "Valstagna",
+              "Valli del Pasubio",
+              "Valdagno",
+              "Trissino",
+              "Torri di Quartesolo",
+              "Torrebelvicino",
+              "Tonezza del Cimone",
+              "Thiene",
+              "Tezze",
+              "Sossano",
+              "Solagna",
+              "Schio",
+              "Schiavon",
+              "Sarcedo",
+              "San Vito di Leguzzano",
+              "Santorso",
+              "San Nazario",
+              "Sandrigo",
+              "Salcedo",
+              "Rossano Veneto",
+              "Rosà",
+              "Recoaro Terme",
+              "Quinto Vicentino",
+              "Pozzoleone",
+              "Posina",
+              "Poiana Maggiore",
+              "Piovene Rocchette",
+              "Pianezze",
+              "Orgiano",
+              "Noventa Vicentina",
+              "Nove",
+              "San Pietro Mussolino",
+              "Montorso Vicentino",
+              "Monticello Conte Otto",
+              "Monteviale",
+              "Montegaldella",
+              "Monte di Malo",
+              "Montecchio Maggiore-Alte Ceccato",
+              "Montebello Vicentino",
+              "Marostica",
+              "Marano Vicentino",
+              "Malo",
+              "Lusiana",
+              "Lonigo",
+              "Longare",
+              "Lastebasse",
+              "Isola Vicentina",
+              "Grumolo delle Abbadesse",
+              "Grisignano di Zocco",
+              "Gallio",
+              "Foza",
+              "Fara Vicentino",
+              "Dueville",
+              "Crespadoro",
+              "Creazzo",
+              "Costabissara",
+              "Cornedo Vicentino",
+              "Conco",
+              "Cogollo del Cengio",
+              "Cismon del Grappa",
+              "Chiuppano",
+              "Chiampo",
+              "Castelgomberto",
+              "Campiglia dei Berici",
+              "Camisano Vicentino",
+              "Calvene",
+              "Caltrano",
+              "Caldogno-Rettorgole-Cresole",
+              "Bressanvido",
+              "Brendola",
+              "Breganze",
+              "Bolzano Vicentino",
+              "Barbarano Vicentino",
+              "Asiago",
+              "Arzignano",
+              "Arsiero",
+              "Arcugnano-Torri",
+              "Altavilla Vicentina",
+              "Albettone",
+              "Agugliaro",
+              "Romano d'Ezzelino",
+              "Cassola",
+              "Pedemonte",
+              "San Pietro Valdastico",
+              "Velo d'Astico",
+              "Grancona",
+              "Lugo di Vicenza",
+              "Alonte",
+              "Altissimo",
+              "Asigliano Veneto",
+              "Brogliano",
+              "Campolongo sul Brenta",
+              "Carrè",
+              "Enego",
+              "Mason Vicentino",
+              "Montecchio Precalcino",
+              "Montegalda",
+              "Mossano",
+              "Mussolente",
+              "Pove del Grappa",
+              "Sarego",
+              "Cartigliano",
+              "Gambellara",
+              "Gambugliano",
+              "Laghi",
+              "Nogarole Vicentino",
+              "Rotzo",
+              "San Germano dei Berici",
+              "Sovizzo",
+              "Zugliano",
+              "Pederiva",
+              "Mure",
+              "Longhi",
+              "Ponte di Nanto",
+              "Canove di Roana",
+              "Velo",
+              "Ponte di Castegnero"
+            ]
+          },
+          "percent": 18.75,
+          "percentWhenSurcharged": 56.7,
+          "distanceOnly": true
+        }
+      ],
+      "effective": "2025-12",
+      "confidence": "medium",
+      "source": "https://www.taxibassanodelgrappa.it/wp-content/uploads/2025/12/TARIFFE-SERVIZIO-TAXI.pdf",
+      "note": "바사노델그라파시 택시 요금표입니다(현지 택시 누리집에 실린 시 요금표, 2025년 12월): 기본 2유로, 시내 km당 1.60유로, 정차 1시간 25유로, 최저 7유로. 밤 22~6시와 일요일·공휴일에는 기본 5유로, 최저 10유로입니다. 시 밖으로 가면 출발부터 km당 1.90유로로 계산합니다. 호출 1유로, 짐 0.70유로, 세 번째 승객부터 0.70유로는 반영하지 않았습니다.",
+      "match": {
+        "regions": [
+          "Veneto"
+        ],
+        "cities": [
+          "Bassano del Grappa"
+        ]
+      }
+    },
+    {
+      "country": "IT",
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseDistanceM": 0,
+      "verified": "2026-12-22",
+      "id": "IT-SENIGALLIA",
+      "region": "세니갈리아",
+      "regionEn": "SENIGALLIA",
+      "population": 30882,
+      "lat": 43.7163,
+      "lng": 13.2088,
+      "radiusKm": 5,
+      "baseFare": 3.15,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 71.43,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 17.1,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 15,
+      "minFare": 7.01,
+      "surcharges": [
+        {
+          "name": "NOTTURNO",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 30
+        },
+        {
+          "name": "FESTIVO",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "flat": 1.05
+        }
+      ],
+      "effective": "2017-01-03",
+      "confidence": "high",
+      "source": "https://www.feelsenigallia.it/wp-content/uploads/2023/10/tariffe_taxi.pdf",
+      "note": "세니갈리아시 공식 택시 요금입니다(시 결의 제5호, 2017년 1월 3일. 시 관광 누리집): 기본 3.15유로, km당 1.40유로, 정차 1시간 21.05유로, 최저 7.01유로. 밤 22~6시에는 30%, 일요일·공휴일에는 1.05유로가 더해집니다. 손님을 태우고 돌아오는 길은 km당 0.35유로입니다. 짐 0.71유로는 반영하지 않았습니다.",
+      "match": {
+        "regions": [
+          "Marche",
+          "The Marches"
+        ],
+        "cities": [
+          "Senigallia"
+        ]
+      }
     }
   ]
 }
