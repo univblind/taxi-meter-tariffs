@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 408,
+  "version": 409,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -191546,6 +191546,160 @@
         ],
         "exclude": [
           "Santa Domenica Vittoria"
+        ]
+      }
+    },
+    {
+      "id": "CH-ZERMATT",
+      "country": "CH",
+      "region": "체르마트",
+      "regionEn": "ZERMATT",
+      "population": 6629,
+      "lat": 46.01998,
+      "lng": 7.74863,
+      "radiusKm": 3,
+      "currency": "CHF",
+      "symbol": "CHF",
+      "decimals": 2,
+      "baseFare": 15,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 2500,
+          "unitM": 12.5,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 6.25,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "FRÜH-TARIF",
+          "startHour": 7,
+          "endHour": 8,
+          "percent": 25,
+          "baseFare": 18
+        },
+        {
+          "name": "ABEND-TARIF",
+          "startHour": 18,
+          "endHour": 20,
+          "percent": 25,
+          "baseFare": 18
+        },
+        {
+          "name": "NACHT-TARIF",
+          "startHour": 20,
+          "endHour": 7,
+          "percent": 87.5,
+          "baseFare": 22
+        }
+      ],
+      "note": "자동차가 다닐 수 없는 체르마트 마을 안 전기 택시의 최고 요금입니다(2024년 11월 1일 시행, 시 승인): 낮 08~18시 기본 15프랑에 1m마다 0.008프랑(km당 8프랑), 아침 07~08시와 저녁 18~20시 기본 18프랑에 km당 10프랑, 밤 20~07시 기본 22프랑에 km당 15프랑. 2.5km를 넘으면 km 요금이 두 배가 됩니다. 사람 수나 짐에 따른 추가금은 없습니다. 주민 카드가 있으면 20% 이상 깎아 줍니다. 테쉬에서 마을 입구까지 오는 택시는 정액으로 따로 받습니다(한 회사 기준 1명 25프랑, 2명 39프랑).",
+      "source": "https://walliser-zeitung.ch/neuer-taxitarif-in-zermatt-taxameter-werden-eingefuehrt/",
+      "source2": "https://rofel-zermatt.ch/de/gasteinfo",
+      "effective": "2024-11-01",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Valais",
+          "Wallis",
+          "Canton du Valais",
+          "Canton of Valais"
+        ],
+        "cities": [
+          "Zermatt"
+        ],
+        "exclude": [
+          "Täsch"
+        ]
+      }
+    },
+    {
+      "id": "US-BRECKENRIDGE-CO",
+      "country": "US",
+      "region": "브레킨리지(콜로라도)",
+      "regionEn": "BRECKENRIDGE",
+      "population": 4896,
+      "lat": 39.48165,
+      "lng": -106.03835,
+      "radiusKm": 6,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 45.98,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 1,
+      "slowSpeedKmh": 5,
+      "surcharges": [],
+      "note": "브레킨리지의 택시 회사 453택시가 공시한 요금입니다: 브레킨리지를 오가면 기본 9달러(프리스코·딜런·키스톤·실버손·코퍼마운틴을 오가면 18달러), 마일당 3.50달러(km당 약 2.17달러), 90마일을 넘으면 마일당 2달러. 기다리면 처음 5분에 3달러, 그 뒤 1분에 1달러입니다(앱은 1분 1달러로 계산합니다). 짐 추가금은 반영하지 않았습니다. 덴버 공항은 4명까지 350달러 정액입니다. 다른 회사는 요금이 다를 수 있습니다.",
+      "source": "https://453taxi.com/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Colorado"
+        ],
+        "cities": [
+          "Breckenridge",
+          "Blue River"
+        ]
+      }
+    },
+    {
+      "id": "US-SUMMIT-CO",
+      "country": "US",
+      "region": "프리스코·딜런·키스톤(콜로라도)",
+      "regionEn": "FRISCO  SUMMIT COUNTY",
+      "population": 3035,
+      "lat": 39.57443,
+      "lng": -106.09752,
+      "radiusKm": 9,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 18,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 45.98,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 1,
+      "slowSpeedKmh": 5,
+      "surcharges": [],
+      "note": "브레킨리지 택시 회사 453택시의 프리스코·딜런·키스톤·실버손·코퍼마운틴 요금입니다: 기본 18달러, 마일당 3.50달러(km당 약 2.17달러). 브레킨리지 시내를 거치지 않는 이동은 시내부터의 빈 차 거리 1마일당 2달러가 더 붙습니다(반영하지 않았습니다). 기다리면 처음 5분에 3달러, 그 뒤 1분에 1달러입니다(앱은 1분 1달러로 계산합니다). 다른 회사는 요금이 다를 수 있습니다.",
+      "source": "https://453taxi.com/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Colorado"
+        ],
+        "cities": [
+          "Frisco",
+          "Dillon",
+          "Silverthorne",
+          "Keystone",
+          "Copper Mountain"
         ]
       }
     }
