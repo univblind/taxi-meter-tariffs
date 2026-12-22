@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 464,
+  "version": 465,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -58272,18 +58272,18 @@
       "currency": "GBP",
       "symbol": "£",
       "decimals": 2,
-      "baseFare": 2.3,
-      "baseDistanceM": 715,
+      "baseFare": 3,
+      "baseDistanceM": 643.74,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 89.45,
-          "fare": 0.1
+          "unitM": 160.93,
+          "fare": 0.2
         }
       ],
-      "timeUnitSec": 20,
-      "timeFare": 0.1,
-      "slowSpeedKmh": 16.1,
+      "timeUnitSec": 30,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 19.31,
       "surcharges": [
         {
           "name": "Tariff 2 night 22:00-06:00 (+50%)",
@@ -58292,10 +58292,10 @@
           "percent": 50
         }
       ],
-      "note": "콜리 택시 요금입니다(2019-08-20 기준). 기본 2.30파운드(715m 포함), km당 1.12파운드, 대기 시간당 18파운드입니다. 22~6시 50% 추가. 콜리 의회의 택시 요금표입니다(2019년 8월 20일 시행 — 의회 문서에 \"현행 표\"로 실려 있지만 그 뒤 개정됐는지는 확인하지 못해 참고용). 처음 18분의 8마일(약 715m)까지 2.30파운드, 그 뒤 18분의 1마일(약 89m)마다 0.10파운드(마일당 1.80파운드), 대기 20초마다 0.10파운드. 22~06시와 공휴일에는 50%가 더 붙습니다(공휴일은 반영하지 않음). 5명 이상이 실제로 타면 50%가 더 붙고, 동물은 1파운드입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://democracy.chorley.gov.uk/documents/s141948/Appendix%201-%20Current%20Table%20of%20Fares.pdf/",
-      "effective": "2019-08-20",
-      "verified": "2026-12-21",
+      "note": "촐리 택시 요금입니다(의회 요금표, 2022년 5월 11일 시행). 처음 10분의 4마일(약 644m)까지 3.00파운드, 그 뒤 10분의 1마일(약 161m)마다 0.20파운드(마일당 2.00파운드), 대기 30초마다 0.20파운드입니다. 22~06시와 공휴일에는 50%가 더 붙습니다(공휴일은 반영하지 않음). 성탄·새해 일부 시간은 두 배, 5명 이상이 실제로 타면 50% 추가, 동물 1파운드입니다. 그 뒤 개정됐는지는 확인하지 못했습니다. 짐·호출 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://chorley.gov.uk/downloads/file/1276/hackney-carriage-table-of-fares-2022",
+      "effective": "2022-05-11",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -58316,7 +58316,8 @@
           "Cheshire",
           "Macclesfield"
         ]
-      }
+      },
+      "source2": "https://democracy.chorley.gov.uk/documents/s141948/Appendix%201-%20Current%20Table%20of%20Fares.pdf/"
     },
     {
       "id": "GB-DONCASTER",
