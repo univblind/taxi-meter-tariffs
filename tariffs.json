@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 449,
+  "version": 450,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -70454,10 +70454,10 @@
           "baseFare": 4.8
         }
       ],
-      "note": "뒬멘 택시 요금입니다(2024-10-01 기준). 기본 4.30유로, km당 2.60유로, 대기 시간당 40유로입니다. 22~6시 기본 4.80유로, km당 2.70유로 / 일요일 하루 종일 기본 4.80유로, km당 2.70유로. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "note": "뒬멘 택시 요금입니다(2024-10-01 기준). 기본 4.30유로, km당 2.60유로, 대기 시간당 40유로입니다. 22~6시 기본 4.80유로, km당 2.70유로 / 일요일 하루 종일 기본 4.80유로, km당 2.70유로. 짐·호출·공항 같은 추가금은 반영하지 않았습니다. 2027년 3월 1일부터 군 새 요금령(기본 5유로, km당 3유로, 대기 시간당 45유로, 밤낮 같음)으로 바뀝니다.",
       "source": "https://mittlerer-niederrhein.ihk.de/fileadmin/IHK_Mittlerer_Niederrhein/Dokumente/Verkehr_Mobilitaet_Logistik/taxitarife_nrw.pdf",
       "effective": "2024-10-01",
-      "verified": "2026-12-16",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -70481,9 +70481,31 @@
         ]
       },
       "review": {
-        "on": "2027-02-20",
-        "why": "2027-03-01 기본 5.00·km 3.00 (군 공동 인상) — 밤 요금·대기 요금 원문 확인"
-      }
+        "on": "2027-05-02",
+        "why": "2027-03-01 새 요금 적용 확인 후 예전 요금 설명 정리(미터기 교체 기한 5/1)"
+      },
+      "upcoming": [
+        {
+          "effective": "2027-03-01",
+          "set": {
+            "baseFare": 5,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 33.33,
+                "fare": 0.1
+              }
+            ],
+            "timeUnitSec": 8,
+            "timeFare": 0.1,
+            "slowSpeedKmh": 15,
+            "surcharges": [],
+            "note": "코스펠트 군(뒬멘 포함) 택시 요금입니다(군 요금령 2026-12-14, 2027-03-01 시행, 군 관보 2026년 31호): 기본 5유로, km당 3유로, 대기 시간당 45유로. 밤·일요일·공휴일도 같습니다. 택시 미터기 교체 기한이 2027년 5월 1일이라 그때까지는 예전 요금(기본 4.30유로, km당 2.60유로)으로 계산하는 차도 있습니다. 5명 이상 대형 택시는 기본 10유로이고, 부른 곳까지 오는 요금(km당 1.50유로)과 군 밖으로 가는 경우의 자유 합의 요금은 반영하지 않았습니다.",
+            "source": "https://www.kreis-coesfeld.de/media/default/Allgemein/Downloads/Amtsblatt/2026/Amtsblatt_2026_31.pdf",
+            "confidence": "high"
+          }
+        }
+      ]
     },
     {
       "id": "DE-KREIS-STEINFURT",
