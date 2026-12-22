@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 463,
+  "version": 464,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -123397,45 +123397,36 @@
       "symbol": "€",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 3.31,
-      "baseDistanceM": 1000,
+      "baseFare": 2.5,
+      "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 172.41,
-          "fare": 0.2
+          "unitM": 41.67,
+          "fare": 0.05
         }
       ],
-      "timeUnitSec": 36.89,
-      "timeFare": 0.2,
-      "slowSpeedKmh": 16.83,
+      "timeUnitSec": 9.28,
+      "timeFare": 0.05,
+      "slowSpeedKmh": 16.17,
       "surcharges": [
         {
-          "name": "Tarifa 4 (nocturna)",
+          "name": "Tarifa 2 (nit)",
           "startHour": 21,
-          "endHour": 6,
-          "percent": 13.79,
-          "baseFare": 4.25
+          "endHour": 7,
+          "percent": 12.5,
+          "baseFare": 2.85
         },
         {
-          "name": "Tarifa 4 (sábados desde las 14 h)",
-          "startHour": 14,
-          "endHour": 24,
+          "name": "Tarifa 2 (dissabtes, diumenges i festius)",
+          "startHour": 7,
+          "endHour": 21,
           "days": [
+            0,
             6
           ],
-          "percent": 13.79,
-          "baseFare": 4.25
-        },
-        {
-          "name": "Tarifa 4 (domingos y festivos)",
-          "startHour": 0,
-          "endHour": 24,
-          "days": [
-            0
-          ],
-          "percent": 13.79,
-          "baseFare": 4.25
+          "percent": 12.5,
+          "baseFare": 2.85
         }
       ],
       "upcoming": [
@@ -123478,10 +123469,10 @@
           }
         }
       ],
-      "note": "마요르카섬의 시외(interurbano) 택시 요금입니다(2022년 3월 개정). 낮 요금은 기본 3.31유로에 첫 1km가 포함되고 이후 km당 0.58유로를 돌아오는 거리까지 계산해 편도 승객은 km당 약 1.16유로, 대기 시간당 19.52유로이며, 밤 21~06시·토요일 14시 이후·일요일과 공휴일은 기본 4.25유로, 편도 km당 약 1.32유로입니다. 메노르카·이비사·포르멘테라는 섬마다 요금이 달라 이 금액과 다를 수 있습니다.",
-      "source": "https://www.mobipalma.mobi/wp-content/uploads/2024/04/BOIB-circular-informativa-2-4-2022-horaris-interurbans-cast.pdf",
-      "effective": "2022-03-05",
-      "confidence": "low",
+      "note": "마요르카섬 전체에 쓰는 택시 기준 요금입니다(발레아레스 주정부 2025-06-28 관보 고시, 주 시행령 20/2025호). 요금 1은 평일 07~21시(기본 2.50유로, km당 1.20유로, 대기 시간당 19.40유로), 요금 2는 평일 21~07시와 토·일·공휴일(기본 2.85유로, km당 1.35유로, 시간당 21.40유로)입니다. 공항·항구 추가금 4.65유로(공항 출발 최저 16.95유로), 산악 추가금(사칼로브라·포르멘토르곶 8.52유로, 데이아·발데모사 해안 등 4.26유로), 5인 이상 추가금, 성탄·새해 4.75유로, 호출 1.15유로는 반영하지 않았습니다. 메노르카·이비사·포르멘테라는 섬마다 요금이 다릅니다.",
+      "source": "https://www.caib.es/eboibfront/es/2025/12118/702702/resolucio-del-conseller-d-habitatge-territori-i-mo",
+      "effective": "2025-06",
+      "confidence": "high",
       "match": {
         "regions": [
           "Balearic Islands",
@@ -123517,7 +123508,9 @@
         ],
         "rural": true,
         "manual": true
-      }
+      },
+      "source2": "https://www.mobipalma.mobi/wp-content/uploads/2024/04/BOIB-circular-informativa-2-4-2022-horaris-interurbans-cast.pdf",
+      "verified": "2026-12-22"
     },
     {
       "id": "ES-SABADELL",
