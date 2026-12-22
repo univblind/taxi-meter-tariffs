@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 457,
+  "version": 458,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -50959,23 +50959,32 @@
       "currency": "GBP",
       "symbol": "£",
       "decimals": 2,
-      "baseFare": 4,
+      "baseFare": 4.5,
       "baseDistanceM": 1609,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 80.45,
-          "fare": 0.1
+          "unitM": 160.93,
+          "fare": 0.24
         }
       ],
-      "timeUnitSec": 30,
-      "timeFare": 0.1,
-      "slowSpeedKmh": 9.65,
-      "surcharges": [],
-      "note": "포이스(뉴타운·브레컨·웰시풀) 택시 요금(참고용)입니다(2022-01-01 기준). 기본 4파운드(1609m 포함), km당 1.24파운드, 대기 시간당 12파운드입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 포이스 택시 요금(참고용)입니다. 이웃 케레디기온 의회가 2026년에 정리한 비교표의 값입니다(포이스 2022년 요금): 처음 1마일까지 4파운드, 그 뒤 마일당 2파운드(km당 약 1.24파운드), 대기 분당 0.20파운드. 포이스 의회의 요금표 원문은 확인하지 못했고(2026년에 요금 공고가 있었습니다), 밤·공휴일 요금은 넣지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.ceredigion.llyw.cymru/your-council/consultations/closed-campaigns/proposed-taxi-fare-increase-in-ceredigion/",
-      "effective": "2022-01-01",
-      "confidence": "low",
+      "timeUnitSec": 60,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 12.07,
+      "surcharges": [
+        {
+          "name": "Tariff 2 (night 23-06)",
+          "startHour": 23,
+          "endHour": 6,
+          "percent": 45.8,
+          "timePercent": 16.7,
+          "baseFare": 5
+        }
+      ],
+      "note": "포이스(뉴타운·브레컨·웰시풀) 일반 택시(4명 이하)의 요금입니다. 포이스 군의회가 2026-08-14에 낸 요금 변경 공고(2026-08-26 이후 시행)의 값입니다: 낮 6~23시는 처음 1마일(또는 대기 9분)까지 4.50파운드, 그 뒤 176야드마다 0.24파운드(마일당 2.40파운드, km당 약 1.49파운드), 대기 분당 0.30파운드. 밤 23~06시와 공휴일은 처음 1마일 5파운드, 마일당 3.50파운드, 대기 분당 0.35파운드입니다(공고에 「160야드마다 0.35파운드」로도 적혀 있어 마일당 3.50파운드 쪽을 썼습니다). 공휴일 요금과 성탄·새해 요금(처음 1마일 6.50파운드, 마일당 4파운드), 5명 이상 차량 요금(낮 5파운드·마일당 3.50파운드), 오염 청소비 최대 50파운드는 반영하지 않았습니다. 공고 뒤 최종 시행 여부는 군 누리집이 자동 읽기를 막아 확인하지 못했습니다.",
+      "source": "https://publicnoticeportal.uk/notice/traffic-and-roads/6a82e8140f122ad0433be322",
+      "effective": "2026-08-26",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Wales",
@@ -50996,7 +51005,8 @@
           "Crickhowell",
           "Hay-on-Wye"
         ]
-      }
+      },
+      "verified": "2026-12-22"
     },
     {
       "id": "GB-CUMBERLAND",
