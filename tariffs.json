@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 566,
+  "version": 567,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -136623,23 +136623,23 @@
       "currency": "CAD",
       "symbol": "$",
       "decimals": 2,
-      "baseFare": 3.57,
-      "baseDistanceM": 0,
+      "baseFare": 4.09,
+      "baseDistanceM": 50,
       "distanceTiers": [
         {
           "uptoM": null,
           "unitM": 50,
-          "fare": 0.113
+          "fare": 0.125
         }
       ],
       "timeUnitSec": 3600,
       "timeFare": 0,
       "slowSpeedKmh": 0,
       "surcharges": [],
-      "note": "브랜트퍼드 택시 요금입니다(2021-09-20 기준). 기본 3.57캐나다 달러, km당 2.26캐나다 달러입니다. 브랜트퍼드시가 공개한 요금표입니다(2021년 9월 20일 기준: 기본 3.57캐나다달러, 50m마다 0.113캐나다달러). 시가 물가에 맞춰 조정하는 요금이라 그 뒤 조금 올랐을 수 있습니다. 대기 요금은 확인하지 못해 넣지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.brantford.ca/news/posts/taxicab-licensing-tariff-card-cpi-adjustment/",
-      "effective": "2021-09-20",
-      "verified": "2026-12-20",
+      "note": "브랜트퍼드 택시 요금입니다. 시가 마지막으로 정한 요금표(2023년 9월 18일, 물가 2.6% 반영)의 값으로, 기본 4.09캐나다 달러(첫 50m 포함), 그 뒤 50m마다 0.125캐나다 달러(km당 2.50달러)입니다. 1km 6.47달러, 5km 16.47달러가 됩니다. 2024년 7월부터는 시가 요금을 정하지 않고 택시 회사가 각자 정하므로 실제 요금은 회사마다 다를 수 있습니다. 대기 요금은 확인하지 못해 넣지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.brantford.ca/business-and-development/business-licensing/vehicle-for-hire/",
+      "effective": "2023-09-18",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -136648,7 +136648,8 @@
         "cities": [
           "Brantford"
         ]
-      }
+      },
+      "source2": "https://www.brantford.ca/news/posts/taxicab-licensing-tariff-card-cpi-adjustment/"
     },
     {
       "id": "CA-SAULTSTEMARIE",
