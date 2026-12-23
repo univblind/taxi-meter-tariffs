@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 535,
+  "version": 536,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -71129,26 +71129,26 @@
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 8.78,
+      "timeUnitSec": 10.29,
       "timeFare": 0.1,
       "slowSpeedKmh": 12.06,
       "surcharges": [
         {
-          "name": "Nacht",
-          "startHour": 22,
-          "endHour": 6,
-          "percent": 7.11,
+          "name": "Tarifstufe II (werktags 20-5)",
+          "startHour": 20,
+          "endHour": 5,
+          "percent": 6.5,
           "baseFare": 4.5,
           "timePercent": 0
         },
         {
-          "name": "Sonn- und Feiertage (holidays)",
+          "name": "Tarifstufe II (Sonn- und Feiertage)",
           "startHour": 0,
           "endHour": 24,
           "days": [
             0
           ],
-          "percent": 7.11,
+          "percent": 6.5,
           "baseFare": 4.5,
           "timePercent": 0
         }
@@ -71158,33 +71158,52 @@
           "effective": "2027-01-01",
           "set": {
             "baseFare": 5.2,
-            "note": "켐니츠 택시 요금입니다(2027-01-01 기준). 기본 5.20유로, 3km까지 km당 3.40유로, 10km까지 km당 2.80유로, 그 뒤 km당 2.40유로, 대기 시간당 41유로입니다. 22~6시 3km까지 km당 3.60유로, 10km까지 km당 3유로, 그 뒤 km당 2.60유로 / 일요일 하루 종일 3km까지 km당 3.60유로, 10km까지 km당 3유로, 그 뒤 km당 2.60유로. 짐·호출·공항 같은 추가금은 반영하지 않았습니다. 시의회가 2026년 3월 18일 요금령 개정을 의결해 기본요금이 2026년 5월 1일 4유로→4.50유로, 2027년 1월 1일 5.20유로로 오릅니다(시 보도자료, 대형 택시 추가금 7유로→7.50유로). km당 요금은 보도자료에 숫자가 없어 요금령 본문을 아직 대조하지 못했습니다.",
+            "distanceTiers": [
+              {
+                "uptoM": 3000,
+                "unitM": 27.78,
+                "fare": 0.1
+              },
+              {
+                "uptoM": 10000,
+                "unitM": 34.48,
+                "fare": 0.1
+              },
+              {
+                "uptoM": null,
+                "unitM": 38.46,
+                "fare": 0.1
+              }
+            ],
+            "timeFare": 0.1,
+            "timeUnitSec": 9.73,
             "surcharges": [
               {
-                "name": "Nacht",
-                "startHour": 22,
-                "endHour": 6,
-                "percent": 7.11,
+                "name": "Tarifstufe II (werktags 20-5)",
+                "startHour": 20,
+                "endHour": 5,
+                "percent": 7.5,
                 "baseFare": 5.2,
                 "timePercent": 0
               },
               {
-                "name": "Sonn- und Feiertage (holidays)",
+                "name": "Tarifstufe II (Sonn- und Feiertage)",
                 "startHour": 0,
                 "endHour": 24,
                 "days": [
                   0
                 ],
-                "percent": 7.11,
+                "percent": 7.5,
                 "baseFare": 5.2,
                 "timePercent": 0
               }
-            ]
+            ],
+            "note": "켐니츠시 택시 요금령 10차 개정(시 관보 2026-04-09 제15호, 2026-05-01 시행)의 요금입니다. 2027년 1월 1일부터: 기본 5.20유로, 낮(평일 5~20시) km당 3km까지 3.60유로·10km까지 2.90유로·그 뒤 2.60유로, 밤(평일 20~5시)과 일요일·공휴일 종일은 3.80·3.20·2.80유로. 대기는 처음 2분까지 시간당 37유로, 2분이 넘으면 43유로입니다. 앱은 대기를 시간당 37유로로, 밤 요금을 약 7.5% 할증 한 가지로 계산해 구간에 따라 몇십 센트 차이가 날 수 있습니다. 대형 택시 7.50유로는 반영하지 않았습니다."
           }
         }
       ],
-      "note": "켐니츠 택시 요금입니다(2026-05-01 기준). 기본 4.50유로, 3km까지 km당 3.40유로, 10km까지 km당 2.80유로, 그 뒤 km당 2.40유로, 대기 시간당 41유로입니다. 22~6시 3km까지 km당 3.60유로, 10km까지 km당 3유로, 그 뒤 km당 2.60유로 / 일요일 하루 종일 3km까지 km당 3.60유로, 10km까지 km당 3유로, 그 뒤 km당 2.60유로. 짐·호출·공항 같은 추가금은 반영하지 않았습니다. 시의회가 2026년 3월 18일 요금령 개정을 의결해 기본요금이 2026년 5월 1일 4유로→4.50유로, 2027년 1월 1일 5.20유로로 오릅니다(시 보도자료, 대형 택시 추가금 7유로→7.50유로). km당 요금은 보도자료에 숫자가 없어 요금령 본문을 아직 대조하지 못했습니다.",
-      "source": "https://www.chemnitz.de/en/news/press/press-releases/detail/taxi-fares-to-rise-from-may-2026",
+      "note": "켐니츠시 택시 요금령 10차 개정(시 관보 2026-04-09 제15호, 2026-05-01 시행)의 요금입니다. 2026년 12월 31일까지: 기본 4.50유로, 낮(평일 5~20시) km당 3km까지 3.40유로·10km까지 2.80유로·그 뒤 2.40유로, 밤(평일 20~5시)과 일요일·공휴일 종일은 3.60·3.00·2.60유로. 대기는 처음 2분까지 시간당 35유로, 2분이 넘으면 41유로입니다. 앱은 대기를 시간당 35유로로, 밤 요금을 약 6.5% 할증 한 가지로 계산해 구간에 따라 몇십 센트 차이가 날 수 있습니다. 2027년 1월 1일부터 오른 요금으로 자동으로 바뀝니다. 대형 택시 7유로(2027년 7.50유로)는 반영하지 않았습니다.",
+      "source": "https://d2vw8mc5mcb3gm.cloudfront.net/fileadmin/chemnitz/media/aktuell/amtsblatt/pdf/260409_ABC_Ausgabe_15_2026.pdf",
       "effective": "2026-05-01",
       "verified": "2026-12-22",
       "confidence": "medium",
