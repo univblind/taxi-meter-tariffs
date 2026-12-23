@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 526,
+  "version": 527,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -75780,13 +75780,26 @@
           "startHour": 22,
           "endHour": 6,
           "flat": 1
+        },
+        {
+          "name": "Nacht 1-5 Mo-Fr (Zusatzzuschlag)",
+          "startHour": 1,
+          "endHour": 5,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "flat": 4
         }
       ],
-      "note": "쿨름바흐 택시 요금입니다(2023-01-01 기준). 기본 4.50유로, 5km까지 km당 2.30유로, 그 뒤 km당 2.10유로, 대기 시간당 32유로, 최저 4.70유로입니다. 22~6시 1유로 추가. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "note": "쿨름바흐 군 택시 요금령(군청 관보 2022-12-09 제49호)의 요금입니다: 기본 4.50유로(최저 4.70유로), 5km까지 87m마다 0.20유로(km당 2.30유로), 그 뒤 95.2m마다 0.20유로(km당 2.10유로), 대기 22.5초마다 0.20유로(시간당 32유로). 밤 22~6시에는 1유로, 월~금 새벽 1~5시에는 4유로가 더 붙습니다(공휴일 새벽의 4유로 면제는 앱이 구분하지 못합니다). 짐 0.50유로, 동물 0.50유로, 대형 택시 2유로는 반영하지 않았습니다.",
       "source": "https://www.lmg.bayern.de/mam/informationen/kulmbach-lkr.pdf",
       "effective": "2023-01-01",
-      "verified": "2026-12-16",
-      "confidence": "medium",
+      "verified": "2026-12-22",
+      "confidence": "high",
       "match": {
         "regions": [
           "Bavaria",
@@ -76814,11 +76827,11 @@
       "slowSpeedKmh": 13.33,
       "minFare": 4.2,
       "surcharges": [],
-      "note": "존트호펜 택시 요금입니다(2022-05-01 기준). 기본 4유로, km당 2.40유로, 대기 시간당 32유로, 최저 4.20유로입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "note": "오버알고이 군 택시 요금령(2022-04-07, 군청 관보 2022년 16호, 2022-05-01 시행)의 손님 태운 주행(Tarif II) 요금입니다: 첫 105.26m까지 최저 4.20유로, 그 뒤 83.33m마다 0.20유로(km당 2.40유로), 대기 22.5초마다 0.20유로(시간당 32유로). 승차장으로 돌아오는 주행(Tarif I, km당 0.95유로)과 대형 택시(km당 2.90유로)는 반영하지 않았습니다.",
       "source": "https://www.lmg.bayern.de/mam/informationen/oberallgäu-lkr.pdf",
       "effective": "2022-05-01",
-      "verified": "2026-12-16",
-      "confidence": "medium",
+      "verified": "2026-12-22",
+      "confidence": "high",
       "match": {
         "regions": [
           "Bavaria",
