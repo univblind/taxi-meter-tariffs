@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 546,
+  "version": 547,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -18544,9 +18544,9 @@
           "percent": 20
         }
       ],
-      "note": "광주 중형택시 요금 (2025년 10월 22일 시행). 시청 고시 원문이 아닌 언론 보도 3건으로 확인. 사업구역 밖으로 나가면 그 구간에 시계외 할증 35%가 붙습니다(심야 할증과 합산). 귀로 운행과 공항·위례신도시 예외는 반영하지 않았습니다.",
-      "source": "https://www.mt.co.kr/policy/2025/10/13/2025101313451027607",
-      "verified": "2026-11-20",
+      "note": "광주 중형택시 요금(2025년 10월 22일 0시 시행). 기본 1.7km 4,800원, 이후 132m당 100원, 시속 15km 이하일 때 32초당 100원. 심야 할증은 23~24시·2~4시 20%, 0~2시 30%입니다. 시계외 할증은 35%이고, 나주·담양·장성·함평으로 갈 때는 40%(심야와 겹치면 모두 합쳐 50%)입니다. 시청 고시 원문을 열 수 없어 시청 발표를 옮긴 언론 보도 2건으로 확인했습니다. 화순 등 다른 인접 시·군도 40%인지는 확인하지 못해 35%로 두었습니다. 귀로 운행 등 예외는 반영하지 않았습니다.",
+      "source": "https://www.wikitree.co.kr/articles/1087650",
+      "verified": "2026-12-22",
       "effective": "2025-10-22",
       "confidence": "medium",
       "match": {
@@ -18607,10 +18607,37 @@
       },
       "outOfArea": {
         "percent": 35,
-        "unit": "region"
+        "unit": "region",
+        "exempt": [
+          "나주시",
+          "Naju",
+          "담양군",
+          "Damyang",
+          "장성군",
+          "Jangseong",
+          "함평군",
+          "Hampyeong"
+        ]
       },
       "population": 1400000,
       "beyond": [
+        {
+          "name": "시계외(인접 시·군)",
+          "where": {
+            "cities": [
+              "나주시",
+              "Naju",
+              "담양군",
+              "Damyang",
+              "장성군",
+              "Jangseong",
+              "함평군",
+              "Hampyeong"
+            ]
+          },
+          "percent": 40,
+          "percentWhenSurcharged": 50
+        },
         {
           "name": "시계외",
           "where": {
@@ -18625,17 +18652,9 @@
               "Gwangyang",
               "여수시",
               "Yeosu",
-              "나주시",
-              "Naju",
               "무안군",
-              "장성군",
-              "담양군",
               "Muan",
-              "Jangseong",
-              "Damyang",
-              "함평군",
               "강진군",
-              "Hampyeong",
               "Gangjin",
               "영광군",
               "곡성군",
@@ -18664,7 +18683,8 @@
           },
           "percent": 35
         }
-      ]
+      ],
+      "source2": "https://www.mt.co.kr/policy/2025/10/13/2025101313451027607"
     },
     {
       "id": "KR-DAEJEON",
