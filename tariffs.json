@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 537,
+  "version": 538,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -186175,7 +186175,7 @@
       "symbol": "€",
       "symbolAfter": true,
       "decimals": 2,
-      "verified": "2026-12-21",
+      "verified": "2026-12-22",
       "id": "ES-ALCOY",
       "region": "알코이·코센타이나",
       "regionEn": "ALCOY COCENTAINA",
@@ -186216,9 +186216,9 @@
           "baseFare": 4
         }
       ],
-      "note": "알코이아·콤타트 공동 요금 구역의 2026년 시내 택시 요금입니다(발렌시아 주정부 승인): 평일 낮 기본 3.75유로, km당 1.15유로, 대기 시간당 23.34유로, 최저 5.40유로. 밤·주말·공휴일은 기본 4유로, km당 1.25유로, 시간당 27.24유로, 최저 6.45유로입니다. 밤 시간은 기사에 없어 발렌시아 주의 다른 구역과 같은 21~7시로 넣었습니다. 전화·앱으로 부르면 도착할 때까지 최대 5.10유로가 붙을 수 있습니다(미반영).",
-      "source": "https://alicanteplaza.es/alicanteplaza/alcoy-el-comtat/nuevas-tarifas-del-taxi-en-alcoia-comtat-reducen-la-desigualdad-pero-siguen-un-20-por-debajo-de-otras-areas",
-      "effective": "2026-01",
+      "note": "알코이아·엘 콤타트 공동 요금 구역(알코이·코센타이나·무로 등)의 시내 택시 요금입니다(발렌시아 주정부 2025-12-18 결의, 주 관보 DOGV 2025-12-30 게재일부터 시행). 요금 1은 기본 3.75유로, km당 1.15유로, 대기 시간당 23.34유로, 낮 최저 5.40유로이고, 요금 2는 기본 4유로, km당 1.25유로, 시간당 27.24유로, 밤 최저 6.45유로입니다. 결의문에는 요금 2가 적용되는 시간이 적혀 있지 않아 발렌시아 주의 다른 구역과 같은 밤 21~7시와 토·일요일로 넣었습니다(가정). 밤에는 앱이 대기 요금도 같은 비율로 올려 조금 높게 나올 수 있습니다. 전화·앱 호출 시 도착 전 요금(최대 5.10유로)은 반영하지 않았습니다.",
+      "source": "https://dogv.gva.es/datos/2025/12/30/pdf/2025_52504_es.pdf",
+      "effective": "2025-12-30",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -186235,6 +186235,80 @@
           "Muro d'Alcoi"
         ],
         "exclude": []
+      },
+      "source2": "https://alicanteplaza.es/alicanteplaza/alcoy-el-comtat/nuevas-tarifas-del-taxi-en-alcoia-comtat-reducen-la-desigualdad-pero-siguen-un-20-por-debajo-de-otras-areas"
+    },
+    {
+      "country": "ES",
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "verified": "2026-12-22",
+      "id": "ES-SAGUNTO",
+      "region": "사군토·카네트(캄프 데 모르베드레)",
+      "regionEn": "SAGUNTO CAMP DE MORVEDRE",
+      "population": 80000,
+      "lat": 39.6797,
+      "lng": -0.2784,
+      "radiusKm": 6,
+      "baseFare": 2.15,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 8.33,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.72,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 17.39,
+      "minFare": 5.5,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 (noche)",
+          "startHour": 21,
+          "endHour": 7,
+          "percent": 20,
+          "baseFare": 2.85
+        },
+        {
+          "name": "Tarifa 2 (sábados, domingos y festivos)",
+          "startHour": 7,
+          "endHour": 21,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 20,
+          "baseFare": 2.85
+        }
+      ],
+      "note": "캄프 데 모르베드레 공동 요금 구역(사군토·카네트 덴 베렝게르 등)의 시내 택시 요금입니다(발렌시아 주정부 2025-12-18 결의, 주 관보 DOGV 2025-12-30 게재일부터 시행). 요금 1은 기본 2.15유로, km당 1.20유로, 대기 시간당 20.87유로, 낮 최저 5.50유로이고, 요금 2는 기본 2.85유로, km당 1.44유로, 시간당 22.20유로, 밤 최저 7.10유로입니다. 결의문에는 요금 2가 적용되는 시간이 적혀 있지 않아 발렌시아 주의 다른 구역과 같은 밤 21~7시와 토·일요일로 넣었습니다(가정). 밤에는 앱이 대기 요금도 20% 올려 실제(22.20유로)보다 높게 나올 수 있습니다. 전화·앱 호출 시 도착 전 요금(A구역 5유로, B구역 6.05유로, 레스 바이스·푸솔 등 7.20유로, 바로니아 알타 11.05유로)은 반영하지 않았습니다.",
+      "source": "https://dogv.gva.es/datos/2025/12/30/pdf/2025_52513_es.pdf",
+      "effective": "2025-12-30",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Valencian Community",
+          "Comunidad Valenciana",
+          "Comunitat Valenciana"
+        ],
+        "cities": [
+          "Sagunto",
+          "Sagunt",
+          "Canet d'En Berenguer",
+          "Canet de Berenguer"
+        ],
+        "exclude": [
+          "Puçol",
+          "Puzol",
+          "El Puig de Santa Maria",
+          "Puig",
+          "Almenara",
+          "Moncofa"
+        ]
       }
     },
     {
