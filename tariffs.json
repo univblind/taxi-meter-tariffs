@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 617,
+  "version": 618,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -158032,6 +158032,45 @@
       "verified": "2026-12-22"
     },
     {
+      "id": "KG-TOKMOK",
+      "country": "KG",
+      "currency": "KGS",
+      "symbol": "сом",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 35,
+      "baseDistanceM": 500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 71.43,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 20,
+      "timeFare": 1,
+      "slowSpeedKmh": 12.86,
+      "minFare": 35,
+      "surcharges": [],
+      "note": "키르기스스탄은 법으로 정한 택시 요금이 없어, 토크모크에서 가장 많이 쓰는 Yandex Go '이코노미' 공시 요금을 참고값으로 씁니다: 최소 35솜(0.5km·0.8분 포함), 이후 km당 8솜 + 분당 3솜. 거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다. 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://taxi.yandex.ru/tokmok/tariff",
+      "confidence": "low",
+      "region": "토크모크",
+      "regionEn": "TOKMOK",
+      "match": {
+        "cities": [
+          "Tokmok",
+          "Tokmak",
+          "Токмок"
+        ],
+        "exclude": []
+      },
+      "lat": 42.8421,
+      "lng": 75.3015,
+      "radiusKm": 15,
+      "verified": "2026-12-22"
+    },
+    {
       "id": "TJ-DUSHANBE",
       "country": "TJ",
       "currency": "TJS",
@@ -162071,6 +162110,123 @@
         "exclude": []
       },
       "minFare": 1.7,
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "GE-GORI",
+      "country": "GE",
+      "region": "고리",
+      "regionEn": "GORI",
+      "lat": 41.9842,
+      "lng": 44.1158,
+      "radiusKm": 15,
+      "currency": "GEL",
+      "symbol": "₾",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.6,
+      "baseDistanceM": 1500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 16.67,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 10,
+      "surcharges": [],
+      "note": "조지아는 법으로 정한 택시 요금이 없어, 고리에서 가장 많이 쓰는 Yandex Go '이코노미' 공시 요금을 참고값으로 씁니다: 최소 1.60라리(1.5km·3분 포함), 이후 km당 0.40라리 + 분당 0.10라리. 거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다. 혼잡할 때는 수요 배율로 더 오를 수 있습니다. 길에서 잡는 택시는 미터기가 없으니 타기 전에 값을 정하세요.",
+      "source": "https://taxi.yandex.com.ge/ru_ge/gori/tariff/",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Gori",
+          "Гори",
+          "გორი"
+        ],
+        "exclude": []
+      },
+      "minFare": 1.6,
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "GE-TELAVI",
+      "country": "GE",
+      "region": "텔라비",
+      "regionEn": "TELAVI",
+      "lat": 41.9198,
+      "lng": 45.4731,
+      "radiusKm": 15,
+      "currency": "GEL",
+      "symbol": "₾",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.5,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 13.33,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 8,
+      "surcharges": [],
+      "note": "조지아는 법으로 정한 택시 요금이 없어, 텔라비에서 가장 많이 쓰는 Yandex Go '이코노미' 공시 요금을 참고값으로 씁니다: 최소 2.50라리(2km·5분 포함), 이후 km당 0.55라리 + 분당 0.10라리. 거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다. 혼잡할 때는 수요 배율로 더 오를 수 있습니다. 길에서 잡는 택시는 미터기가 없으니 타기 전에 값을 정하세요.",
+      "source": "https://taxi.yandex.com.ge/ru_ge/telavi/tariff/",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Telavi",
+          "Телави",
+          "თელავი"
+        ],
+        "exclude": []
+      },
+      "minFare": 2.5,
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "GE-ZUGDIDI",
+      "country": "GE",
+      "region": "주그디디",
+      "regionEn": "ZUGDIDI",
+      "lat": 42.5088,
+      "lng": 41.8709,
+      "radiusKm": 15,
+      "currency": "GEL",
+      "symbol": "₾",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.6,
+      "baseDistanceM": 1700,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 14.29,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 8.57,
+      "surcharges": [],
+      "note": "조지아는 법으로 정한 택시 요금이 없어, 주그디디에서 가장 많이 쓰는 Yandex Go '이코노미' 공시 요금을 참고값으로 씁니다: 최소 1.60라리(1.7km·4분 포함), 이후 km당 0.50라리 + 분당 0.10라리. 거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다. 혼잡할 때는 수요 배율로 더 오를 수 있습니다. 길에서 잡는 택시는 미터기가 없으니 타기 전에 값을 정하세요.",
+      "source": "https://taxi.yandex.com.ge/ru_ge/zugdidi/tariff/",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Zugdidi",
+          "Зугдиди",
+          "ზუგდიდი"
+        ],
+        "exclude": []
+      },
+      "minFare": 1.6,
       "verified": "2026-12-22"
     },
     {
