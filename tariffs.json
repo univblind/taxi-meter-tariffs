@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 622,
+  "version": 623,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -161021,6 +161021,84 @@
       },
       "lat": 42.8421,
       "lng": 75.3015,
+      "radiusKm": 15,
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "KG-BALYKCHY",
+      "country": "KG",
+      "currency": "KGS",
+      "symbol": "сом",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 23,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 76.92,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 20,
+      "timeFare": 1,
+      "slowSpeedKmh": 13.85,
+      "minFare": 23,
+      "surcharges": [],
+      "note": "키르기스스탄은 법으로 정한 택시 요금이 없어, 발릭치에서 가장 많이 쓰는 Yandex Go '이코노미' 공시 요금을 참고값으로 씁니다: 승차 23솜에 처음부터 km당 7솜 + 분당 3솜. 거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다. 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://taxi.yandex.com/ru_kg/balykchy/tariff/",
+      "confidence": "low",
+      "region": "발릭치",
+      "regionEn": "BALYKCHY",
+      "match": {
+        "cities": [
+          "Balykchy",
+          "Balykchi",
+          "Балыкчы",
+          "Балыкчи"
+        ],
+        "exclude": []
+      },
+      "lat": 42.4603,
+      "lng": 76.187,
+      "radiusKm": 15,
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "KG-TALAS",
+      "country": "KG",
+      "currency": "KGS",
+      "symbol": "сом",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 50,
+      "baseDistanceM": 500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 58.82,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 20,
+      "timeFare": 1,
+      "slowSpeedKmh": 10.59,
+      "minFare": 50,
+      "surcharges": [],
+      "note": "키르기스스탄은 법으로 정한 택시 요금이 없어, 탈라스에서 가장 많이 쓰는 Yandex Go '이코노미' 공시 요금을 참고값으로 씁니다: 최소 50솜(0.5km·1분 포함), 이후 km당 11솜 + 분당 3솜. 거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다. 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://taxi.yandex.com/ru_kg/talas/tariff/",
+      "confidence": "low",
+      "region": "탈라스",
+      "regionEn": "TALAS",
+      "match": {
+        "cities": [
+          "Talas",
+          "Талас"
+        ],
+        "exclude": []
+      },
+      "lat": 42.5228,
+      "lng": 72.2427,
       "radiusKm": 15,
       "verified": "2026-12-22"
     },
