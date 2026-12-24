@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 607,
+  "version": 608,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -152105,22 +152105,22 @@
       "symbol": "₸",
       "symbolAfter": true,
       "decimals": 0,
-      "baseFare": 310,
+      "baseFare": 280,
       "baseDistanceM": 1000,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 8.93,
+          "unitM": 11.11,
           "fare": 1
         }
       ],
-      "timeUnitSec": 2.31,
+      "timeUnitSec": 3.33,
       "timeFare": 1,
-      "slowSpeedKmh": 13.92,
-      "minFare": 310,
+      "slowSpeedKmh": 12,
+      "minFare": 280,
       "surcharges": [],
-      "note": "카자흐스탄은 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 심켄트 '이코노미' 최대 요금을 참고값으로 씁니다: 처음 1km 310텡게, 이후 km당 60텡게 + 분당 26텡게(분당 요금은 이 도시 값을 확인하지 못해 아스타나 값을 썼습니다). 거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다. 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
-      "source": "https://www.nur.kz/society/2312583-skolko-stoit-poezdka-na-taksi-v-gorodah-kazahstana/",
+      "note": "카자흐스탄은 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 쉼켄트 '이코노미' 요금을 참고값으로 씁니다: 최소 280텡게(1km·3분 포함), 이후 km당 54텡게 + 분당 18텡게. 거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다. 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://taxi.yandex.kz/ru_kz/chimkent/tariff/",
       "effective": "2025-11",
       "confidence": "low",
       "match": {
@@ -152129,7 +152129,8 @@
           "Шымкент",
           "Чимкент"
         ]
-      }
+      },
+      "verified": "2026-12-22"
     },
     {
       "id": "KZ-AKTOBE",
@@ -152168,6 +152169,125 @@
           "Aqtobe",
           "Актобе",
           "Ақтөбе"
+        ]
+      },
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "KZ-RUDNY",
+      "country": "KZ",
+      "region": "루드니",
+      "regionEn": "RUDNY",
+      "population": 500757,
+      "lat": 52.9729,
+      "lng": 63.1168,
+      "radiusKm": 15,
+      "currency": "KZT",
+      "symbol": "₸",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 230,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 9.8,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3,
+      "timeFare": 1,
+      "slowSpeedKmh": 11.76,
+      "minFare": 230,
+      "surcharges": [],
+      "note": "카자흐스탄은 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 루드니 '이코노미' 요금을 참고값으로 씁니다: 최소 230텡게(1km·3분 포함), 이후 km당 62텡게 + 분당 20텡게. 거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다. 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://taxi.yandex.kz/ru_kz/rudny/tariff/",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Rudny",
+          "Rudnyy",
+          "Рудный",
+          "Рудный"
+        ]
+      },
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "KZ-TEMIRTAU",
+      "country": "KZ",
+      "region": "테미르타우",
+      "regionEn": "TEMIRTAU",
+      "population": 500757,
+      "lat": 50.0547,
+      "lng": 72.9647,
+      "radiusKm": 15,
+      "currency": "KZT",
+      "symbol": "₸",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 260,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 8.47,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 2.5,
+      "timeFare": 1,
+      "slowSpeedKmh": 12.2,
+      "minFare": 260,
+      "surcharges": [],
+      "note": "카자흐스탄은 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 테미르타우 '이코노미' 요금을 참고값으로 씁니다: 최소 260텡게(1km·3분 포함), 이후 km당 70텡게 + 분당 24텡게. 거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다. 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://taxi.yandex.kz/ru_kz/temirtau/tariff/",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Temirtau",
+          "Теміртау",
+          "Темиртау"
+        ]
+      },
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "KZ-AKTAU",
+      "country": "KZ",
+      "region": "악타우",
+      "regionEn": "AKTAU",
+      "population": 500757,
+      "lat": 43.6411,
+      "lng": 51.1986,
+      "radiusKm": 15,
+      "currency": "KZT",
+      "symbol": "₸",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 255,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 9.09,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 2.22,
+      "timeFare": 1,
+      "slowSpeedKmh": 14.73,
+      "minFare": 255,
+      "surcharges": [],
+      "note": "카자흐스탄은 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 악타우 '이코노미' 요금을 참고값으로 씁니다: 최소 255텡게(1km·3분 포함), 이후 km당 56텡게 + 분당 27텡게. 거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다. 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://taxi.yandex.kz/ru_kz/aktau/tariff/",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Aktau",
+          "Aqtau",
+          "Актау",
+          "Ақтау"
         ]
       },
       "verified": "2026-12-22"
