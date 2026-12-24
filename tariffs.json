@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 619,
+  "version": 620,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -130079,6 +130079,1360 @@
       "lat": 57.6261,
       "lng": 39.8845,
       "radiusKm": 20,
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "RU-ALEKSIN",
+      "country": "RU",
+      "currency": "RUB",
+      "symbol": "₽",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 109,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 37.04,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 1,
+      "slowSpeedKmh": 11.11,
+      "minFare": 109,
+      "surcharges": [],
+      "note": "러시아는 법으로 정한 택시 요금이 없습니다. 연방 택시법(580-FZ, 2023-09-01 시행) 24조에 따라 요금은 운송사·호출 서비스가 정합니다. 그래서 알렉신에서 가장 많이 쓰는 Yandex Go '이코노미' 공시 요금을 참고값으로 씁니다: 최소 109₽(0km·0분 포함), 이후 17₽/km + 5₽/분 (거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다). 실제 요금은 수요 배율(서지)과 사전 확정가로 정해져 달라질 수 있습니다.",
+      "source": "https://taxi.yandex.ru/aleksin/tariff",
+      "confidence": "low",
+      "region": "알렉신",
+      "regionEn": "ALEKSIN",
+      "match": {
+        "regions": [
+          "Tula Oblast",
+          "Tul'skaya oblast'",
+          "Тульская область"
+        ],
+        "cities": [
+          "Aleksin",
+          "Алексин"
+        ],
+        "exclude": []
+      },
+      "lat": 54.5,
+      "lng": 37.0667,
+      "radiusKm": 15,
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "RU-AZOV",
+      "country": "RU",
+      "currency": "RUB",
+      "symbol": "₽",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 70,
+      "baseDistanceM": 500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 42.55,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 10,
+      "timeFare": 1,
+      "slowSpeedKmh": 15.32,
+      "minFare": 70,
+      "surcharges": [],
+      "note": "러시아는 법으로 정한 택시 요금이 없습니다. 연방 택시법(580-FZ, 2023-09-01 시행) 24조에 따라 요금은 운송사·호출 서비스가 정합니다. 그래서 아조프에서 가장 많이 쓰는 Yandex Go '이코노미' 공시 요금을 참고값으로 씁니다: 최소 70₽(0.5km·2.5분 포함), 이후 11.5₽/km + 6₽/분 (거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다). 실제 요금은 수요 배율(서지)과 사전 확정가로 정해져 달라질 수 있습니다.",
+      "source": "https://taxi.yandex.ru/azov/tariff",
+      "confidence": "low",
+      "region": "아조프",
+      "regionEn": "AZOV",
+      "match": {
+        "regions": [
+          "Rostov Oblast",
+          "Rostovskaya oblast'",
+          "Ростовская область"
+        ],
+        "cities": [
+          "Azov",
+          "Азов"
+        ],
+        "exclude": []
+      },
+      "lat": 47.1078,
+      "lng": 39.4165,
+      "radiusKm": 15,
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "RU-BALASHOV",
+      "country": "RU",
+      "currency": "RUB",
+      "symbol": "₽",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 70,
+      "baseDistanceM": 500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 43.48,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 15,
+      "timeFare": 1,
+      "slowSpeedKmh": 10.43,
+      "minFare": 70,
+      "surcharges": [],
+      "note": "러시아는 법으로 정한 택시 요금이 없습니다. 연방 택시법(580-FZ, 2023-09-01 시행) 24조에 따라 요금은 운송사·호출 서비스가 정합니다. 그래서 발라쇼프에서 가장 많이 쓰는 Yandex Go '이코노미' 공시 요금을 참고값으로 씁니다: 최소 70₽(0.5km·1분 포함), 이후 15₽/km + 4₽/분 (거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다). 실제 요금은 수요 배율(서지)과 사전 확정가로 정해져 달라질 수 있습니다.",
+      "source": "https://taxi.yandex.ru/balashov/tariff",
+      "confidence": "low",
+      "region": "발라쇼프",
+      "regionEn": "BALASHOV",
+      "match": {
+        "regions": [
+          "Saratov Oblast",
+          "Saratovskaya oblast'",
+          "Саратовская область"
+        ],
+        "cities": [
+          "Balashov",
+          "Балашов"
+        ],
+        "exclude": []
+      },
+      "lat": 51.5536,
+      "lng": 43.1631,
+      "radiusKm": 15,
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "RU-BELEBEY",
+      "country": "RU",
+      "currency": "RUB",
+      "symbol": "₽",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 80,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 50,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 15,
+      "timeFare": 1,
+      "slowSpeedKmh": 12,
+      "minFare": 80,
+      "surcharges": [],
+      "note": "러시아는 법으로 정한 택시 요금이 없습니다. 연방 택시법(580-FZ, 2023-09-01 시행) 24조에 따라 요금은 운송사·호출 서비스가 정합니다. 그래서 벨레베이에서 가장 많이 쓰는 Yandex Go '이코노미' 공시 요금을 참고값으로 씁니다: 최소 80₽(1km·2분 포함), 이후 12₽/km + 4₽/분 (거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다). 실제 요금은 수요 배율(서지)과 사전 확정가로 정해져 달라질 수 있습니다.",
+      "source": "https://taxi.yandex.ru/belebey/tariff",
+      "confidence": "low",
+      "region": "벨레베이",
+      "regionEn": "BELEBEY",
+      "match": {
+        "regions": [
+          "Republic of Bashkortostan",
+          "Bashkortostan",
+          "Respublika Bashkortostan",
+          "Республика Башкортостан"
+        ],
+        "cities": [
+          "Belebey",
+          "Белебей"
+        ],
+        "exclude": []
+      },
+      "lat": 54.1036,
+      "lng": 54.1133,
+      "radiusKm": 15,
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "RU-BELORECHENSK",
+      "country": "RU",
+      "currency": "RUB",
+      "symbol": "₽",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 69,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 44.44,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 10.91,
+      "timeFare": 1,
+      "slowSpeedKmh": 14.67,
+      "minFare": 69,
+      "surcharges": [],
+      "note": "러시아는 법으로 정한 택시 요금이 없습니다. 연방 택시법(580-FZ, 2023-09-01 시행) 24조에 따라 요금은 운송사·호출 서비스가 정합니다. 그래서 벨로레첸스크에서 가장 많이 쓰는 Yandex Go '이코노미' 공시 요금을 참고값으로 씁니다: 최소 69₽(1km·2분 포함), 이후 11.5₽/km + 5.5₽/분 (거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다). 실제 요금은 수요 배율(서지)과 사전 확정가로 정해져 달라질 수 있습니다.",
+      "source": "https://taxi.yandex.ru/belorechensk/tariff",
+      "confidence": "low",
+      "region": "벨로레첸스크",
+      "regionEn": "BELORECHENSK",
+      "match": {
+        "regions": [
+          "Krasnodar Krai",
+          "Krasnodarskiy kray",
+          "Краснодарский край"
+        ],
+        "cities": [
+          "Belorechensk",
+          "Белореченск"
+        ],
+        "exclude": []
+      },
+      "lat": 44.765,
+      "lng": 39.874,
+      "radiusKm": 15,
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "RU-BELORETSK",
+      "country": "RU",
+      "currency": "RUB",
+      "symbol": "₽",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 75,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 48.78,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 1,
+      "slowSpeedKmh": 14.63,
+      "minFare": 75,
+      "surcharges": [],
+      "note": "러시아는 법으로 정한 택시 요금이 없습니다. 연방 택시법(580-FZ, 2023-09-01 시행) 24조에 따라 요금은 운송사·호출 서비스가 정합니다. 그래서 벨로레츠크에서 가장 많이 쓰는 Yandex Go '이코노미' 공시 요금을 참고값으로 씁니다: 최소 75₽(1km·2분 포함), 이후 10.5₽/km + 5₽/분 (거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다). 실제 요금은 수요 배율(서지)과 사전 확정가로 정해져 달라질 수 있습니다.",
+      "source": "https://taxi.yandex.ru/beloretsk/tariff",
+      "confidence": "low",
+      "region": "벨로레츠크",
+      "regionEn": "BELORETSK",
+      "match": {
+        "regions": [
+          "Republic of Bashkortostan",
+          "Bashkortostan",
+          "Respublika Bashkortostan",
+          "Республика Башкортостан"
+        ],
+        "cities": [
+          "Beloretsk",
+          "Белорецк"
+        ],
+        "exclude": []
+      },
+      "lat": 53.9675,
+      "lng": 58.4108,
+      "radiusKm": 15,
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "RU-BORISOGLEBSK",
+      "country": "RU",
+      "currency": "RUB",
+      "symbol": "₽",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 60,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 55.56,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 20,
+      "timeFare": 1,
+      "slowSpeedKmh": 10,
+      "minFare": 60,
+      "surcharges": [],
+      "note": "러시아는 법으로 정한 택시 요금이 없습니다. 연방 택시법(580-FZ, 2023-09-01 시행) 24조에 따라 요금은 운송사·호출 서비스가 정합니다. 그래서 보리소글렙스크에서 가장 많이 쓰는 Yandex Go '이코노미' 공시 요금을 참고값으로 씁니다: 최소 60₽(0km·0분 포함), 이후 12₽/km + 3₽/분 (거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다). 실제 요금은 수요 배율(서지)과 사전 확정가로 정해져 달라질 수 있습니다.",
+      "source": "https://taxi.yandex.ru/borisoglebsk/tariff",
+      "confidence": "low",
+      "region": "보리소글렙스크",
+      "regionEn": "BORISOGLEBSK",
+      "match": {
+        "regions": [
+          "Voronezh Oblast",
+          "Voronezhskaya oblast'",
+          "Воронежская область"
+        ],
+        "cities": [
+          "Borisoglebsk",
+          "Борисоглебск"
+        ],
+        "exclude": []
+      },
+      "lat": 51.3667,
+      "lng": 42.0833,
+      "radiusKm": 15,
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "RU-BUGULMA",
+      "country": "RU",
+      "currency": "RUB",
+      "symbol": "₽",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 85,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 50,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 15,
+      "timeFare": 1,
+      "slowSpeedKmh": 12,
+      "minFare": 85,
+      "surcharges": [],
+      "note": "러시아는 법으로 정한 택시 요금이 없습니다. 연방 택시법(580-FZ, 2023-09-01 시행) 24조에 따라 요금은 운송사·호출 서비스가 정합니다. 그래서 부굴마에서 가장 많이 쓰는 Yandex Go '이코노미' 공시 요금을 참고값으로 씁니다: 최소 85₽(1km·3분 포함), 이후 12₽/km + 4₽/분 (거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다). 실제 요금은 수요 배율(서지)과 사전 확정가로 정해져 달라질 수 있습니다.",
+      "source": "https://taxi.yandex.ru/bugulma/tariff",
+      "confidence": "low",
+      "region": "부굴마",
+      "regionEn": "BUGULMA",
+      "match": {
+        "regions": [
+          "Republic of Tatarstan",
+          "Tatarstan",
+          "Respublika Tatarstan",
+          "Республика Татарстан"
+        ],
+        "cities": [
+          "Bugulma",
+          "Bugul'ma",
+          "Бугульма"
+        ],
+        "exclude": []
+      },
+      "lat": 54.5378,
+      "lng": 52.7985,
+      "radiusKm": 15,
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "RU-CHAPAYEVSK",
+      "country": "RU",
+      "currency": "RUB",
+      "symbol": "₽",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 65,
+      "baseDistanceM": 500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 45.45,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 15,
+      "timeFare": 1,
+      "slowSpeedKmh": 10.91,
+      "minFare": 65,
+      "surcharges": [],
+      "note": "러시아는 법으로 정한 택시 요금이 없습니다. 연방 택시법(580-FZ, 2023-09-01 시행) 24조에 따라 요금은 운송사·호출 서비스가 정합니다. 그래서 차파옙스크에서 가장 많이 쓰는 Yandex Go '이코노미' 공시 요금을 참고값으로 씁니다: 최소 65₽(0.5km·1분 포함), 이후 14₽/km + 4₽/분 (거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다). 실제 요금은 수요 배율(서지)과 사전 확정가로 정해져 달라질 수 있습니다.",
+      "source": "https://taxi.yandex.ru/chapaevsk/tariff",
+      "confidence": "low",
+      "region": "차파옙스크",
+      "regionEn": "CHAPAYEVSK",
+      "match": {
+        "regions": [
+          "Samara Oblast",
+          "Samarskaya oblast'",
+          "Самарская область"
+        ],
+        "cities": [
+          "Chapayevsk",
+          "Chapaevsk",
+          "Чапаевск"
+        ],
+        "exclude": []
+      },
+      "lat": 52.9772,
+      "lng": 49.7086,
+      "radiusKm": 15,
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "RU-CHISTOPOL",
+      "country": "RU",
+      "currency": "RUB",
+      "symbol": "₽",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 80,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 47.62,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 17.14,
+      "timeFare": 1,
+      "slowSpeedKmh": 10,
+      "minFare": 80,
+      "surcharges": [],
+      "note": "러시아는 법으로 정한 택시 요금이 없습니다. 연방 택시법(580-FZ, 2023-09-01 시행) 24조에 따라 요금은 운송사·호출 서비스가 정합니다. 그래서 치스토폴에서 가장 많이 쓰는 Yandex Go '이코노미' 공시 요금을 참고값으로 씁니다: 최소 80₽(1km·2분 포함), 이후 14₽/km + 3.5₽/분 (거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다). 실제 요금은 수요 배율(서지)과 사전 확정가로 정해져 달라질 수 있습니다.",
+      "source": "https://taxi.yandex.ru/chistopol/tariff",
+      "confidence": "low",
+      "region": "치스토폴",
+      "regionEn": "CHISTOPOL",
+      "match": {
+        "regions": [
+          "Republic of Tatarstan",
+          "Tatarstan",
+          "Respublika Tatarstan",
+          "Республика Татарстан"
+        ],
+        "cities": [
+          "Chistopol",
+          "Chistopol'",
+          "Чистополь"
+        ],
+        "exclude": []
+      },
+      "lat": 55.3648,
+      "lng": 50.6407,
+      "radiusKm": 15,
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "RU-YEFREMOV",
+      "country": "RU",
+      "currency": "RUB",
+      "symbol": "₽",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 105,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 39.22,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 10.91,
+      "timeFare": 1,
+      "slowSpeedKmh": 12.94,
+      "minFare": 105,
+      "surcharges": [],
+      "note": "러시아는 법으로 정한 택시 요금이 없습니다. 연방 택시법(580-FZ, 2023-09-01 시행) 24조에 따라 요금은 운송사·호출 서비스가 정합니다. 그래서 예프레모프에서 가장 많이 쓰는 Yandex Go '이코노미' 공시 요금을 참고값으로 씁니다: 최소 105₽(1km·0분 포함), 이후 14.5₽/km + 5.5₽/분 (거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다). 실제 요금은 수요 배율(서지)과 사전 확정가로 정해져 달라질 수 있습니다.",
+      "source": "https://taxi.yandex.ru/efremov/tariff",
+      "confidence": "low",
+      "region": "예프레모프",
+      "regionEn": "YEFREMOV",
+      "match": {
+        "regions": [
+          "Tula Oblast",
+          "Tul'skaya oblast'",
+          "Тульская область"
+        ],
+        "cities": [
+          "Yefremov",
+          "Efremov",
+          "Ефремов"
+        ],
+        "exclude": []
+      },
+      "lat": 53.1462,
+      "lng": 38.0918,
+      "radiusKm": 15,
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "RU-YELABUGA",
+      "country": "RU",
+      "currency": "RUB",
+      "symbol": "₽",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 85,
+      "baseDistanceM": 800,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 40.82,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 10,
+      "timeFare": 1,
+      "slowSpeedKmh": 14.69,
+      "minFare": 85,
+      "surcharges": [],
+      "note": "러시아는 법으로 정한 택시 요금이 없습니다. 연방 택시법(580-FZ, 2023-09-01 시행) 24조에 따라 요금은 운송사·호출 서비스가 정합니다. 그래서 옐라부가에서 가장 많이 쓰는 Yandex Go '이코노미' 공시 요금을 참고값으로 씁니다: 최소 85₽(0.8km·2.5분 포함), 이후 12.5₽/km + 6₽/분 (거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다). 실제 요금은 수요 배율(서지)과 사전 확정가로 정해져 달라질 수 있습니다.",
+      "source": "https://taxi.yandex.ru/elabuga/tariff",
+      "confidence": "low",
+      "region": "옐라부가",
+      "regionEn": "YELABUGA",
+      "match": {
+        "regions": [
+          "Republic of Tatarstan",
+          "Tatarstan",
+          "Respublika Tatarstan",
+          "Республика Татарстан"
+        ],
+        "cities": [
+          "Yelabuga",
+          "Elabuga",
+          "Елабуга"
+        ],
+        "exclude": []
+      },
+      "lat": 55.7564,
+      "lng": 52.0545,
+      "radiusKm": 15,
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "RU-GUKOVO",
+      "country": "RU",
+      "currency": "RUB",
+      "symbol": "₽",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 90,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 31.25,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 8.57,
+      "timeFare": 1,
+      "slowSpeedKmh": 13.13,
+      "minFare": 90,
+      "surcharges": [],
+      "note": "러시아는 법으로 정한 택시 요금이 없습니다. 연방 택시법(580-FZ, 2023-09-01 시행) 24조에 따라 요금은 운송사·호출 서비스가 정합니다. 그래서 구코보에서 가장 많이 쓰는 Yandex Go '이코노미' 공시 요금을 참고값으로 씁니다: 최소 90₽(1km·3분 포함), 이후 18₽/km + 7₽/분 (거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다). 실제 요금은 수요 배율(서지)과 사전 확정가로 정해져 달라질 수 있습니다.",
+      "source": "https://taxi.yandex.ru/gukovo/tariff",
+      "confidence": "low",
+      "region": "구코보",
+      "regionEn": "GUKOVO",
+      "match": {
+        "regions": [
+          "Rostov Oblast",
+          "Rostovskaya oblast'",
+          "Ростовская область"
+        ],
+        "cities": [
+          "Gukovo",
+          "Гуково"
+        ],
+        "exclude": []
+      },
+      "lat": 48.06,
+      "lng": 39.94,
+      "radiusKm": 15,
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "RU-ISHIMBAY",
+      "country": "RU",
+      "currency": "RUB",
+      "symbol": "₽",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 65,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 43.48,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 1,
+      "slowSpeedKmh": 13.04,
+      "minFare": 65,
+      "surcharges": [],
+      "note": "러시아는 법으로 정한 택시 요금이 없습니다. 연방 택시법(580-FZ, 2023-09-01 시행) 24조에 따라 요금은 운송사·호출 서비스가 정합니다. 그래서 이심바이에서 가장 많이 쓰는 Yandex Go '이코노미' 공시 요금을 참고값으로 씁니다: 최소 65₽(1km·3분 포함), 이후 13₽/km + 5₽/분 (거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다). 실제 요금은 수요 배율(서지)과 사전 확정가로 정해져 달라질 수 있습니다.",
+      "source": "https://taxi.yandex.ru/ishimbay/tariff",
+      "confidence": "low",
+      "region": "이심바이",
+      "regionEn": "ISHIMBAY",
+      "match": {
+        "regions": [
+          "Republic of Bashkortostan",
+          "Bashkortostan",
+          "Respublika Bashkortostan",
+          "Республика Башкортостан"
+        ],
+        "cities": [
+          "Ishimbay",
+          "Ишимбай"
+        ],
+        "exclude": []
+      },
+      "lat": 53.4545,
+      "lng": 56.0438,
+      "radiusKm": 15,
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "RU-KROPOTKIN",
+      "country": "RU",
+      "currency": "RUB",
+      "symbol": "₽",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 69,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 47.62,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 15,
+      "timeFare": 1,
+      "slowSpeedKmh": 11.43,
+      "minFare": 69,
+      "surcharges": [],
+      "note": "러시아는 법으로 정한 택시 요금이 없습니다. 연방 택시법(580-FZ, 2023-09-01 시행) 24조에 따라 요금은 운송사·호출 서비스가 정합니다. 그래서 크로폿킨에서 가장 많이 쓰는 Yandex Go '이코노미' 공시 요금을 참고값으로 씁니다: 최소 69₽(1km·2.5분 포함), 이후 13₽/km + 4₽/분 (거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다). 실제 요금은 수요 배율(서지)과 사전 확정가로 정해져 달라질 수 있습니다.",
+      "source": "https://taxi.yandex.ru/kropotkin/tariff",
+      "confidence": "low",
+      "region": "크로폿킨",
+      "regionEn": "KROPOTKIN",
+      "match": {
+        "regions": [
+          "Krasnodar Krai",
+          "Krasnodarskiy kray",
+          "Краснодарский край"
+        ],
+        "cities": [
+          "Kropotkin",
+          "Кропоткин"
+        ],
+        "exclude": []
+      },
+      "lat": 45.4375,
+      "lng": 40.5756,
+      "radiusKm": 15,
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "RU-KRYMSK",
+      "country": "RU",
+      "currency": "RUB",
+      "symbol": "₽",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 75,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 47.62,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 17.14,
+      "timeFare": 1,
+      "slowSpeedKmh": 10,
+      "minFare": 75,
+      "surcharges": [],
+      "note": "러시아는 법으로 정한 택시 요금이 없습니다. 연방 택시법(580-FZ, 2023-09-01 시행) 24조에 따라 요금은 운송사·호출 서비스가 정합니다. 그래서 크림스크에서 가장 많이 쓰는 Yandex Go '이코노미' 공시 요금을 참고값으로 씁니다: 최소 75₽(1km·2분 포함), 이후 14₽/km + 3.5₽/분 (거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다). 실제 요금은 수요 배율(서지)과 사전 확정가로 정해져 달라질 수 있습니다.",
+      "source": "https://taxi.yandex.ru/krymsk/tariff",
+      "confidence": "low",
+      "region": "크림스크",
+      "regionEn": "KRYMSK",
+      "match": {
+        "regions": [
+          "Krasnodar Krai",
+          "Krasnodarskiy kray",
+          "Краснодарский край"
+        ],
+        "cities": [
+          "Krymsk",
+          "Крымск"
+        ],
+        "exclude": []
+      },
+      "lat": 44.9289,
+      "lng": 37.9922,
+      "radiusKm": 15,
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "RU-KUMERTAU",
+      "country": "RU",
+      "currency": "RUB",
+      "symbol": "₽",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 59,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 47.62,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 15,
+      "timeFare": 1,
+      "slowSpeedKmh": 11.43,
+      "minFare": 59,
+      "surcharges": [],
+      "note": "러시아는 법으로 정한 택시 요금이 없습니다. 연방 택시법(580-FZ, 2023-09-01 시행) 24조에 따라 요금은 운송사·호출 서비스가 정합니다. 그래서 쿠메르타우에서 가장 많이 쓰는 Yandex Go '이코노미' 공시 요금을 참고값으로 씁니다: 최소 59₽(1km·1.5분 포함), 이후 13₽/km + 4₽/분 (거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다). 실제 요금은 수요 배율(서지)과 사전 확정가로 정해져 달라질 수 있습니다.",
+      "source": "https://taxi.yandex.ru/kumertau/tariff",
+      "confidence": "low",
+      "region": "쿠메르타우",
+      "regionEn": "KUMERTAU",
+      "match": {
+        "regions": [
+          "Republic of Bashkortostan",
+          "Bashkortostan",
+          "Respublika Bashkortostan",
+          "Республика Башкортостан"
+        ],
+        "cities": [
+          "Kumertau",
+          "Кумертау"
+        ],
+        "exclude": []
+      },
+      "lat": 52.7643,
+      "lng": 55.7868,
+      "radiusKm": 15,
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "RU-KURCHATOV",
+      "country": "RU",
+      "currency": "RUB",
+      "symbol": "₽",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 90,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 45.45,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 1,
+      "slowSpeedKmh": 13.64,
+      "minFare": 90,
+      "surcharges": [],
+      "note": "러시아는 법으로 정한 택시 요금이 없습니다. 연방 택시법(580-FZ, 2023-09-01 시행) 24조에 따라 요금은 운송사·호출 서비스가 정합니다. 그래서 쿠르차토프에서 가장 많이 쓰는 Yandex Go '이코노미' 공시 요금을 참고값으로 씁니다: 최소 90₽(1km·2분 포함), 이후 12₽/km + 5₽/분 (거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다). 실제 요금은 수요 배율(서지)과 사전 확정가로 정해져 달라질 수 있습니다.",
+      "source": "https://taxi.yandex.ru/kurchatov/tariff",
+      "confidence": "low",
+      "region": "쿠르차토프",
+      "regionEn": "KURCHATOV",
+      "match": {
+        "regions": [
+          "Kursk Oblast",
+          "Kurskaya oblast'",
+          "Курская область"
+        ],
+        "cities": [
+          "Kurchatov",
+          "Курчатов"
+        ],
+        "exclude": []
+      },
+      "lat": 51.6604,
+      "lng": 35.6572,
+      "radiusKm": 15,
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "RU-LABINSK",
+      "country": "RU",
+      "currency": "RUB",
+      "symbol": "₽",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 69,
+      "baseDistanceM": 500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 43.48,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 15,
+      "timeFare": 1,
+      "slowSpeedKmh": 10.43,
+      "minFare": 69,
+      "surcharges": [],
+      "note": "러시아는 법으로 정한 택시 요금이 없습니다. 연방 택시법(580-FZ, 2023-09-01 시행) 24조에 따라 요금은 운송사·호출 서비스가 정합니다. 그래서 라빈스크에서 가장 많이 쓰는 Yandex Go '이코노미' 공시 요금을 참고값으로 씁니다: 최소 69₽(0.5km·1분 포함), 이후 15₽/km + 4₽/분 (거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다). 실제 요금은 수요 배율(서지)과 사전 확정가로 정해져 달라질 수 있습니다.",
+      "source": "https://taxi.yandex.ru/labinsk/tariff",
+      "confidence": "low",
+      "region": "라빈스크",
+      "regionEn": "LABINSK",
+      "match": {
+        "regions": [
+          "Krasnodar Krai",
+          "Krasnodarskiy kray",
+          "Краснодарский край"
+        ],
+        "cities": [
+          "Labinsk",
+          "Лабинск"
+        ],
+        "exclude": []
+      },
+      "lat": 44.6346,
+      "lng": 40.7244,
+      "radiusKm": 15,
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "RU-MOZDOK",
+      "country": "RU",
+      "currency": "RUB",
+      "symbol": "₽",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 55,
+      "baseDistanceM": 500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 52.63,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 15,
+      "timeFare": 1,
+      "slowSpeedKmh": 12.63,
+      "minFare": 55,
+      "surcharges": [],
+      "note": "러시아는 법으로 정한 택시 요금이 없습니다. 연방 택시법(580-FZ, 2023-09-01 시행) 24조에 따라 요금은 운송사·호출 서비스가 정합니다. 그래서 모즈도크에서 가장 많이 쓰는 Yandex Go '이코노미' 공시 요금을 참고값으로 씁니다: 최소 55₽(0.5km·1분 포함), 이후 11₽/km + 4₽/분 (거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다). 실제 요금은 수요 배율(서지)과 사전 확정가로 정해져 달라질 수 있습니다.",
+      "source": "https://taxi.yandex.ru/mozdok/tariff",
+      "confidence": "low",
+      "region": "모즈도크",
+      "regionEn": "MOZDOK",
+      "match": {
+        "regions": [
+          "Republic of North Ossetia-Alania",
+          "North Ossetia–Alania",
+          "Respublika Severnaya Osetiya-Alaniya",
+          "Республика Северная Осетия — Алания"
+        ],
+        "cities": [
+          "Mozdok",
+          "Моздок"
+        ],
+        "exclude": []
+      },
+      "lat": 43.7375,
+      "lng": 44.6539,
+      "radiusKm": 15,
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "RU-MTSENSK",
+      "country": "RU",
+      "currency": "RUB",
+      "symbol": "₽",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 100,
+      "baseDistanceM": 500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 43.48,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 13.33,
+      "timeFare": 1,
+      "slowSpeedKmh": 11.74,
+      "minFare": 100,
+      "surcharges": [],
+      "note": "러시아는 법으로 정한 택시 요금이 없습니다. 연방 택시법(580-FZ, 2023-09-01 시행) 24조에 따라 요금은 운송사·호출 서비스가 정합니다. 그래서 므첸스크에서 가장 많이 쓰는 Yandex Go '이코노미' 공시 요금을 참고값으로 씁니다: 최소 100₽(0.5km·0분 포함), 이후 14₽/km + 4.5₽/분 (거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다). 실제 요금은 수요 배율(서지)과 사전 확정가로 정해져 달라질 수 있습니다.",
+      "source": "https://taxi.yandex.ru/mtsensk/tariff",
+      "confidence": "low",
+      "region": "므첸스크",
+      "regionEn": "MTSENSK",
+      "match": {
+        "regions": [
+          "Oryol Oblast",
+          "Orlovskaya oblast'",
+          "Орловская область"
+        ],
+        "cities": [
+          "Mtsensk",
+          "Мценск"
+        ],
+        "exclude": []
+      },
+      "lat": 53.2788,
+      "lng": 36.5749,
+      "radiusKm": 15,
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "RU-ROSLAVL",
+      "country": "RU",
+      "currency": "RUB",
+      "symbol": "₽",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 85,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 52.63,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 1,
+      "slowSpeedKmh": 6.32,
+      "minFare": 85,
+      "surcharges": [],
+      "note": "러시아는 법으로 정한 택시 요금이 없습니다. 연방 택시법(580-FZ, 2023-09-01 시행) 24조에 따라 요금은 운송사·호출 서비스가 정합니다. 그래서 로슬라블에서 가장 많이 쓰는 Yandex Go '이코노미' 공시 요금을 참고값으로 씁니다: 최소 85₽(1km·0분 포함), 이후 15₽/km + 2₽/분 (거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다). 실제 요금은 수요 배율(서지)과 사전 확정가로 정해져 달라질 수 있습니다.",
+      "source": "https://taxi.yandex.ru/roslavl/tariff",
+      "confidence": "low",
+      "region": "로슬라블",
+      "regionEn": "ROSLAVL",
+      "match": {
+        "regions": [
+          "Smolensk Oblast",
+          "Smolenskaya oblast'",
+          "Смоленская область"
+        ],
+        "cities": [
+          "Roslavl",
+          "Roslavl'",
+          "Рославль"
+        ],
+        "exclude": []
+      },
+      "lat": 53.951,
+      "lng": 32.8627,
+      "radiusKm": 15,
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "RU-ROSSOSH",
+      "country": "RU",
+      "currency": "RUB",
+      "symbol": "₽",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 70,
+      "baseDistanceM": 500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 43.48,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 1,
+      "slowSpeedKmh": 13.04,
+      "minFare": 70,
+      "surcharges": [],
+      "note": "러시아는 법으로 정한 택시 요금이 없습니다. 연방 택시법(580-FZ, 2023-09-01 시행) 24조에 따라 요금은 운송사·호출 서비스가 정합니다. 그래서 로소시에서 가장 많이 쓰는 Yandex Go '이코노미' 공시 요금을 참고값으로 씁니다: 최소 70₽(0.5km·1.5분 포함), 이후 13₽/km + 5₽/분 (거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다). 실제 요금은 수요 배율(서지)과 사전 확정가로 정해져 달라질 수 있습니다.",
+      "source": "https://taxi.yandex.ru/rossosh/tariff",
+      "confidence": "low",
+      "region": "로소시",
+      "regionEn": "ROSSOSH",
+      "match": {
+        "regions": [
+          "Voronezh Oblast",
+          "Voronezhskaya oblast'",
+          "Воронежская область"
+        ],
+        "cities": [
+          "Rossosh",
+          "Rossosh'",
+          "Россошь"
+        ],
+        "exclude": []
+      },
+      "lat": 50.1983,
+      "lng": 39.5673,
+      "radiusKm": 15,
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "RU-SALSK",
+      "country": "RU",
+      "currency": "RUB",
+      "symbol": "₽",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 69,
+      "baseDistanceM": 500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 47.62,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 15,
+      "timeFare": 1,
+      "slowSpeedKmh": 11.43,
+      "minFare": 69,
+      "surcharges": [],
+      "note": "러시아는 법으로 정한 택시 요금이 없습니다. 연방 택시법(580-FZ, 2023-09-01 시행) 24조에 따라 요금은 운송사·호출 서비스가 정합니다. 그래서 살스크에서 가장 많이 쓰는 Yandex Go '이코노미' 공시 요금을 참고값으로 씁니다: 최소 69₽(0.5km·1분 포함), 이후 13₽/km + 4₽/분 (거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다). 실제 요금은 수요 배율(서지)과 사전 확정가로 정해져 달라질 수 있습니다.",
+      "source": "https://taxi.yandex.ru/salsk/tariff",
+      "confidence": "low",
+      "region": "살스크",
+      "regionEn": "SALSK",
+      "match": {
+        "regions": [
+          "Rostov Oblast",
+          "Rostovskaya oblast'",
+          "Ростовская область"
+        ],
+        "cities": [
+          "Salsk",
+          "Sal'sk",
+          "Сальск"
+        ],
+        "exclude": []
+      },
+      "lat": 46.4753,
+      "lng": 41.5411,
+      "radiusKm": 15,
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "RU-SHEBEKINO",
+      "country": "RU",
+      "currency": "RUB",
+      "symbol": "₽",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 90,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 45.45,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 1,
+      "slowSpeedKmh": 13.64,
+      "minFare": 90,
+      "surcharges": [],
+      "note": "러시아는 법으로 정한 택시 요금이 없습니다. 연방 택시법(580-FZ, 2023-09-01 시행) 24조에 따라 요금은 운송사·호출 서비스가 정합니다. 그래서 셰베키노에서 가장 많이 쓰는 Yandex Go '이코노미' 공시 요금을 참고값으로 씁니다: 최소 90₽(1km·3분 포함), 이후 12₽/km + 5₽/분 (거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다). 실제 요금은 수요 배율(서지)과 사전 확정가로 정해져 달라질 수 있습니다.",
+      "source": "https://taxi.yandex.ru/shebekino/tariff",
+      "confidence": "low",
+      "region": "셰베키노",
+      "regionEn": "SHEBEKINO",
+      "match": {
+        "regions": [
+          "Belgorod Oblast",
+          "Belgorodskaya oblast'",
+          "Белгородская область"
+        ],
+        "cities": [
+          "Shebekino",
+          "Шебекино"
+        ],
+        "exclude": []
+      },
+      "lat": 50.4097,
+      "lng": 36.8944,
+      "radiusKm": 15,
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "RU-TIMASHEVSK",
+      "country": "RU",
+      "currency": "RUB",
+      "symbol": "₽",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 90,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 38.46,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 1,
+      "slowSpeedKmh": 11.54,
+      "minFare": 90,
+      "surcharges": [],
+      "note": "러시아는 법으로 정한 택시 요금이 없습니다. 연방 택시법(580-FZ, 2023-09-01 시행) 24조에 따라 요금은 운송사·호출 서비스가 정합니다. 그래서 티마숍스크에서 가장 많이 쓰는 Yandex Go '이코노미' 공시 요금을 참고값으로 씁니다: 최소 90₽(1km·3분 포함), 이후 16₽/km + 5₽/분 (거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다). 실제 요금은 수요 배율(서지)과 사전 확정가로 정해져 달라질 수 있습니다.",
+      "source": "https://taxi.yandex.ru/timashevsk/tariff",
+      "confidence": "low",
+      "region": "티마숍스크",
+      "regionEn": "TIMASHEVSK",
+      "match": {
+        "regions": [
+          "Krasnodar Krai",
+          "Krasnodarskiy kray",
+          "Краснодарский край"
+        ],
+        "cities": [
+          "Timashevsk",
+          "Тимашёвск",
+          "Тимашевск"
+        ],
+        "exclude": []
+      },
+      "lat": 45.6153,
+      "lng": 38.9367,
+      "radiusKm": 15,
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "RU-TUYMAZY",
+      "country": "RU",
+      "currency": "RUB",
+      "symbol": "₽",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 80,
+      "baseDistanceM": 500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 34.48,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 10,
+      "timeFare": 1,
+      "slowSpeedKmh": 12.41,
+      "minFare": 80,
+      "surcharges": [],
+      "note": "러시아는 법으로 정한 택시 요금이 없습니다. 연방 택시법(580-FZ, 2023-09-01 시행) 24조에 따라 요금은 운송사·호출 서비스가 정합니다. 그래서 투이마지에서 가장 많이 쓰는 Yandex Go '이코노미' 공시 요금을 참고값으로 씁니다: 최소 80₽(0.5km·2분 포함), 이후 17₽/km + 6₽/분 (거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다). 실제 요금은 수요 배율(서지)과 사전 확정가로 정해져 달라질 수 있습니다.",
+      "source": "https://taxi.yandex.ru/tuymazy/tariff",
+      "confidence": "low",
+      "region": "투이마지",
+      "regionEn": "TUYMAZY",
+      "match": {
+        "regions": [
+          "Republic of Bashkortostan",
+          "Bashkortostan",
+          "Respublika Bashkortostan",
+          "Республика Башкортостан"
+        ],
+        "cities": [
+          "Tuymazy",
+          "Туймазы"
+        ],
+        "exclude": []
+      },
+      "lat": 54.6,
+      "lng": 53.7,
+      "radiusKm": 15,
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "RU-UGLICH",
+      "country": "RU",
+      "currency": "RUB",
+      "symbol": "₽",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 105,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 34.48,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 10,
+      "timeFare": 1,
+      "slowSpeedKmh": 12.41,
+      "minFare": 105,
+      "surcharges": [],
+      "note": "러시아는 법으로 정한 택시 요금이 없습니다. 연방 택시법(580-FZ, 2023-09-01 시행) 24조에 따라 요금은 운송사·호출 서비스가 정합니다. 그래서 우글리치에서 가장 많이 쓰는 Yandex Go '이코노미' 공시 요금을 참고값으로 씁니다: 최소 105₽(0km·0분 포함), 이후 17₽/km + 6₽/분 (거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다). 실제 요금은 수요 배율(서지)과 사전 확정가로 정해져 달라질 수 있습니다.",
+      "source": "https://taxi.yandex.ru/uglich/tariff",
+      "confidence": "low",
+      "region": "우글리치",
+      "regionEn": "UGLICH",
+      "match": {
+        "regions": [
+          "Yaroslavl Oblast",
+          "Yaroslavskaya oblast'",
+          "Ярославская область"
+        ],
+        "cities": [
+          "Uglich",
+          "Углич"
+        ],
+        "exclude": []
+      },
+      "lat": 57.5274,
+      "lng": 38.3307,
+      "radiusKm": 15,
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "RU-VOLSK",
+      "country": "RU",
+      "currency": "RUB",
+      "symbol": "₽",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 65,
+      "baseDistanceM": 500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 43.48,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 10.91,
+      "timeFare": 1,
+      "slowSpeedKmh": 14.35,
+      "minFare": 65,
+      "surcharges": [],
+      "note": "러시아는 법으로 정한 택시 요금이 없습니다. 연방 택시법(580-FZ, 2023-09-01 시행) 24조에 따라 요금은 운송사·호출 서비스가 정합니다. 그래서 볼스크에서 가장 많이 쓰는 Yandex Go '이코노미' 공시 요금을 참고값으로 씁니다: 최소 65₽(0.5km·1.5분 포함), 이후 12₽/km + 5.5₽/분 (거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다). 실제 요금은 수요 배율(서지)과 사전 확정가로 정해져 달라질 수 있습니다.",
+      "source": "https://taxi.yandex.ru/volsk/tariff",
+      "confidence": "low",
+      "region": "볼스크",
+      "regionEn": "VOLSK",
+      "match": {
+        "regions": [
+          "Saratov Oblast",
+          "Saratovskaya oblast'",
+          "Саратовская область"
+        ],
+        "cities": [
+          "Volsk",
+          "Vol'sk",
+          "Вольск"
+        ],
+        "exclude": []
+      },
+      "lat": 52.0459,
+      "lng": 47.3874,
+      "radiusKm": 15,
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "RU-VYAZMA",
+      "country": "RU",
+      "currency": "RUB",
+      "symbol": "₽",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 79,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 47.62,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 24,
+      "timeFare": 1,
+      "slowSpeedKmh": 7.14,
+      "minFare": 79,
+      "surcharges": [],
+      "note": "러시아는 법으로 정한 택시 요금이 없습니다. 연방 택시법(580-FZ, 2023-09-01 시행) 24조에 따라 요금은 운송사·호출 서비스가 정합니다. 그래서 뱌지마에서 가장 많이 쓰는 Yandex Go '이코노미' 공시 요금을 참고값으로 씁니다: 최소 79₽(0km·0분 포함), 이후 16₽/km + 2.5₽/분 (거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다). 실제 요금은 수요 배율(서지)과 사전 확정가로 정해져 달라질 수 있습니다.",
+      "source": "https://taxi.yandex.ru/vyazma/tariff",
+      "confidence": "low",
+      "region": "뱌지마",
+      "regionEn": "VYAZMA",
+      "match": {
+        "regions": [
+          "Smolensk Oblast",
+          "Smolenskaya oblast'",
+          "Смоленская область"
+        ],
+        "cities": [
+          "Vyazma",
+          "Vyaz'ma",
+          "Вязьма"
+        ],
+        "exclude": []
+      },
+      "lat": 55.2116,
+      "lng": 34.2951,
+      "radiusKm": 15,
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "RU-ZELENODOLSK",
+      "country": "RU",
+      "currency": "RUB",
+      "symbol": "₽",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 65,
+      "baseDistanceM": 500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 43.48,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 1,
+      "slowSpeedKmh": 13.04,
+      "minFare": 65,
+      "surcharges": [],
+      "note": "러시아는 법으로 정한 택시 요금이 없습니다. 연방 택시법(580-FZ, 2023-09-01 시행) 24조에 따라 요금은 운송사·호출 서비스가 정합니다. 그래서 젤레노돌스크에서 가장 많이 쓰는 Yandex Go '이코노미' 공시 요금을 참고값으로 씁니다: 최소 65₽(0.5km·1.5분 포함), 이후 13₽/km + 5₽/분 (거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다). 실제 요금은 수요 배율(서지)과 사전 확정가로 정해져 달라질 수 있습니다.",
+      "source": "https://taxi.yandex.ru/zelenodolsk/tariff",
+      "confidence": "low",
+      "region": "젤레노돌스크",
+      "regionEn": "ZELENODOLSK",
+      "match": {
+        "regions": [
+          "Republic of Tatarstan",
+          "Tatarstan",
+          "Respublika Tatarstan",
+          "Республика Татарстан"
+        ],
+        "cities": [
+          "Zelenodolsk",
+          "Зеленодольск"
+        ],
+        "exclude": []
+      },
+      "lat": 55.8467,
+      "lng": 48.5011,
+      "radiusKm": 15,
       "verified": "2026-12-22"
     },
     {
