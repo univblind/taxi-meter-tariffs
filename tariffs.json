@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 621,
+  "version": 622,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -159639,6 +159639,45 @@
       "verified": "2026-12-22"
     },
     {
+      "id": "KZ-SHU",
+      "country": "KZ",
+      "region": "슈",
+      "regionEn": "SHU",
+      "lat": 43.5983,
+      "lng": 73.7614,
+      "radiusKm": 15,
+      "currency": "KZT",
+      "symbol": "₸",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 200,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 10.53,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3,
+      "timeFare": 1,
+      "slowSpeedKmh": 12.63,
+      "minFare": 200,
+      "surcharges": [],
+      "note": "카자흐스탄은 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 슈 '이코노미' 요금을 참고값으로 씁니다: 최소 200텡게(1km·3분 포함), 이후 km당 55텡게 + 분당 20텡게. 거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다. 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://taxi.yandex.kz/ru_kz/shu/tariff/",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Shu",
+          "Chu",
+          "Шу",
+          "Шу"
+        ]
+      },
+      "verified": "2026-12-22"
+    },
+    {
       "id": "KZ-ZHANAOZEN",
       "country": "KZ",
       "region": "자나오젠",
@@ -164678,6 +164717,45 @@
           "Slutsk",
           "Слуцк",
           "Слуцк"
+        ]
+      },
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "BY-VOLKOVYSK",
+      "country": "BY",
+      "region": "볼코비스크",
+      "regionEn": "VOLKOVYSK",
+      "lat": 53.1561,
+      "lng": 24.4513,
+      "radiusKm": 15,
+      "currency": "BYN",
+      "symbol": "р.",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.4,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 11.63,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 4.29,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 9.77,
+      "minFare": 3.4,
+      "surcharges": [],
+      "note": "벨라루스는 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 볼코비스크 '이코노미' 요금을 참고값으로 씁니다: 최소 3.4루블(1km·3분 포함), 이후 km당 0.58루블 + 분당 0.14루블(거리·시간 동시 부과라 시속 30km로 어림해 계산). 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://taxi.yandex.by/volkovysk/tariff",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Volkovysk",
+          "Vawkavysk",
+          "Волковыск",
+          "Ваўкавыск"
         ]
       },
       "verified": "2026-12-22"
