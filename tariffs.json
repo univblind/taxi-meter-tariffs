@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 624,
+  "version": 625,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -160832,6 +160832,83 @@
           "Термиз"
         ]
       }
+    },
+    {
+      "id": "UZ-DENAU",
+      "country": "UZ",
+      "region": "데나우",
+      "regionEn": "DENAU",
+      "lat": 38.2667,
+      "lng": 67.8986,
+      "radiusKm": 15,
+      "currency": "UZS",
+      "symbol": "so'm",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 3100,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 50
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "minFare": 3100,
+      "surcharges": [],
+      "note": "우즈베키스탄은 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 데나우 가장 싼 등급('스타트') 요금을 참고값으로 씁니다: 최소 3,100숨(1km 포함), 이후 km당 1,500숨. 시간 요금은 공시돼 있지 않습니다. 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://taxi.yandex.uz/denau/tariff",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Denau",
+          "Denov",
+          "Денау",
+          "Денов"
+        ]
+      },
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "UZ-ZARAFSHAN",
+      "country": "UZ",
+      "region": "자라프샨",
+      "regionEn": "ZARAFSHAN",
+      "lat": 41.5667,
+      "lng": 64.2,
+      "radiusKm": 15,
+      "currency": "UZS",
+      "symbol": "so'm",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 2000,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 35.21,
+          "fare": 50
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "minFare": 2000,
+      "surcharges": [],
+      "note": "우즈베키스탄은 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 자라프샨 가장 싼 등급('스타트') 요금을 참고값으로 씁니다: 승차 2,000숨에 처음부터 km당 1,420숨. 시간 요금은 공시돼 있지 않습니다. 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://taxi.yandex.uz/zarafshan/tariff",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Zarafshan",
+          "Zarafshon",
+          "Зарафшан"
+        ]
+      },
+      "verified": "2026-12-22"
     },
     {
       "id": "UZ-JIZZAKH",
