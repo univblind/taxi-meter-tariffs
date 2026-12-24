@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 608,
+  "version": 609,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -152912,7 +152912,7 @@
       "slowSpeedKmh": 6.56,
       "minFare": 2500,
       "surcharges": [],
-      "note": "우즈베키스탄은 법으로 정한 택시 요금이 없어, 우르겐치에서 가장 많이 쓰는 Yandex Go '이코노미' 공시 요금을 참고값으로 씁니다: '스타트' 등급(가장 싼 등급) 탑승 2,500숨, 처음부터 km당 1,000숨 + 분당 140숨(시 밖 km당 2,100숨). 거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다. 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "note": "우즈베키스탄은 법으로 정한 택시 요금이 없어, 우르겐치에서 가장 많이 쓰는 Yandex Go 가장 싼 등급('스타트') 공시 요금을 참고값으로 씁니다: 탑승 2,500숨, 처음부터 km당 1,000숨 + 분당 140숨(시 밖 km당 2,100숨). 거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다. 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
       "source": "https://taxi.yandex.uz/ru_uz/urgench/tariff/",
       "confidence": "low",
       "region": "우르겐치",
@@ -152935,6 +152935,45 @@
       "lat": 41.55,
       "lng": 60.6333,
       "radiusKm": 20,
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "UZ-KHIVA",
+      "country": "UZ",
+      "currency": "UZS",
+      "symbol": "so'm",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 2500,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 40.98,
+          "fare": 50
+        }
+      ],
+      "timeUnitSec": 27.27,
+      "timeFare": 50,
+      "slowSpeedKmh": 5.41,
+      "minFare": 2500,
+      "surcharges": [],
+      "note": "우즈베키스탄은 법으로 정한 택시 요금이 없어, 히바에서 가장 많이 쓰는 Yandex Go 가장 싼 등급('스타트') 공시 요금을 참고값으로 씁니다: 탑승 2,500숨, 처음부터 km당 1,000숨 + 분당 110숨(시 밖 km당 2,100숨). 거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다. 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://taxi.yandex.uz/ru_uz/khiva/tariff/",
+      "confidence": "low",
+      "region": "히바",
+      "regionEn": "KHIVA",
+      "match": {
+        "cities": [
+          "Khiva",
+          "Xiva",
+          "Хива"
+        ],
+        "exclude": []
+      },
+      "lat": 41.3783,
+      "lng": 60.3639,
+      "radiusKm": 10,
       "verified": "2026-12-22"
     },
     {
