@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 632,
+  "version": 633,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -168113,6 +168113,45 @@
           "Vawkavysk",
           "Волковыск",
           "Ваўкавыск"
+        ]
+      },
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "BY-STOLBTSY",
+      "country": "BY",
+      "region": "스톨프치",
+      "regionEn": "STOLBTSY",
+      "lat": 53.4785,
+      "lng": 26.7434,
+      "radiusKm": 15,
+      "currency": "BYN",
+      "symbol": "р.",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 12.5,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 7.5,
+      "minFare": 3,
+      "surcharges": [],
+      "note": "벨라루스는 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 스톨프치 '이코노미' 요금을 참고값으로 씁니다: 최소 3루블(0.5km·1분 포함), 이후 km당 0.6루블 + 분당 0.1루블(거리·시간 동시 부과라 시속 30km로 어림해 계산). 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://taxi.yandex.by/stolbtsy/tariff",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Stolbtsy",
+          "Stowbtsy",
+          "Столбцы",
+          "Стоўбцы"
         ]
       },
       "verified": "2026-12-22"
