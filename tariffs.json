@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 623,
+  "version": 624,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -136392,6 +136392,49 @@
       "verified": "2026-12-22"
     },
     {
+      "id": "RU-BELOKURIKHA",
+      "country": "RU",
+      "currency": "RUB",
+      "symbol": "₽",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 119,
+      "baseDistanceM": 1200,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 52.63,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "minFare": 119,
+      "surcharges": [],
+      "note": "러시아는 법으로 정한 택시 요금이 없습니다. 연방 택시법(580-FZ, 2023-09-01 시행) 24조에 따라 요금은 운송사·호출 서비스가 정합니다. 그래서 벨로쿠리하에서 가장 많이 쓰는 Yandex Go '이코노미' 공시 요금을 참고값으로 씁니다: 최소 119₽(1.2km 포함), 이후 19₽/km. 시간 요금은 공시돼 있지 않습니다. 실제 요금은 수요 배율(서지)과 사전 확정가로 정해져 달라질 수 있습니다.",
+      "source": "https://taxi.yandex.ru/belokurikha/tariff",
+      "confidence": "low",
+      "region": "벨로쿠리하",
+      "regionEn": "BELOKURIKHA",
+      "match": {
+        "regions": [
+          "Altai Krai",
+          "Altayskiy kray",
+          "Алтайский край"
+        ],
+        "cities": [
+          "Belokurikha",
+          "Белокуриха"
+        ],
+        "exclude": []
+      },
+      "lat": 51.9961,
+      "lng": 84.9839,
+      "radiusKm": 10,
+      "verified": "2026-12-22"
+    },
+    {
       "id": "RU-BLAGOVESHCHENSK",
       "country": "RU",
       "currency": "RUB",
@@ -161103,6 +161146,44 @@
       "verified": "2026-12-22"
     },
     {
+      "id": "KG-NARYN",
+      "country": "KG",
+      "currency": "KGS",
+      "symbol": "сом",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 60,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 71.43,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "minFare": 60,
+      "surcharges": [],
+      "note": "키르기스스탄은 법으로 정한 택시 요금이 없어, 나린에서 가장 많이 쓰는 Yandex Go '이코노미' 공시 요금을 참고값으로 씁니다: 승차 60솜에 처음부터 km당 14솜. 시간 요금은 공시돼 있지 않습니다. 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://taxi.yandex.com/ru_kg/naryn/tariff/",
+      "confidence": "low",
+      "region": "나린",
+      "regionEn": "NARYN",
+      "match": {
+        "cities": [
+          "Naryn",
+          "Нарын"
+        ],
+        "exclude": []
+      },
+      "lat": 41.4287,
+      "lng": 75.9911,
+      "radiusKm": 15,
+      "verified": "2026-12-22"
+    },
+    {
       "id": "TJ-DUSHANBE",
       "country": "TJ",
       "currency": "TJS",
@@ -165414,6 +165495,45 @@
       },
       "lat": 40.8128,
       "lng": 44.4883,
+      "radiusKm": 15,
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "AM-KAPAN",
+      "country": "AM",
+      "currency": "AMD",
+      "symbol": "֏",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 300,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 10,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "minFare": 300,
+      "surcharges": [],
+      "note": "아르메니아는 법으로 정한 택시 요금이 없어, 카판에서 가장 많이 쓰는 Yandex Go '이코노미' 공시 요금을 참고값으로 씁니다: 최소 300드람(3km 포함), 이후 km당 100드람. 시간 요금은 공시돼 있지 않습니다. 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://taxi.yandex.com/ru_am/kapan/tariff/",
+      "confidence": "low",
+      "region": "카판",
+      "regionEn": "KAPAN",
+      "match": {
+        "cities": [
+          "Kapan",
+          "Капан",
+          "Կապան"
+        ],
+        "exclude": []
+      },
+      "lat": 39.2075,
+      "lng": 46.4058,
       "radiusKm": 15,
       "verified": "2026-12-22"
     },
