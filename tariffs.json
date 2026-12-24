@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 596,
+  "version": 597,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -50834,24 +50834,40 @@
       "currency": "GBP",
       "symbol": "£",
       "decimals": 2,
-      "baseFare": 3.5,
+      "baseFare": 3.7,
       "baseDistanceM": 805,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 73.15,
-          "fare": 0.1
+          "unitM": 160.93,
+          "fare": 0.25
         }
       ],
-      "timeUnitSec": 24,
-      "timeFare": 0.1,
-      "slowSpeedKmh": 10.97,
-      "surcharges": [],
-      "note": "케레디기온(애버리스트위스·카디건) 택시 요금입니다(2022-01-01 기준). 기본 3.50파운드(805m 포함), km당 1.37파운드, 대기 시간당 15파운드입니다. 케레디기온 의회가 정한 택시 최고 요금입니다(2022년부터의 현행 값, 의회의 2026년 의견 수렴 페이지에서 확인): 처음 반 마일(약 805m)까지 3.50파운드, 그 뒤 마일당 2.20파운드(km당 약 1.37파운드), 대기 분당 0.25파운드. 의회가 2026년에 7% 인상을 승인했는데 새 요금표와 시행일은 확인하지 못했습니다. 인상이 시행됐다면 실제 요금은 이보다 조금 더 나옵니다. 밤·공휴일 요금은 넣지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.ceredigion.llyw.cymru/your-council/consultations/closed-campaigns/proposed-taxi-fare-increase-in-ceredigion/",
-      "effective": "2022-01-01",
-      "verified": "2026-12-21",
-      "confidence": "medium",
+      "timeUnitSec": 60,
+      "timeFare": 0.25,
+      "slowSpeedKmh": 9.66,
+      "surcharges": [
+        {
+          "name": "Tariff 2 (21:00-24:00)",
+          "startHour": 21,
+          "endHour": 24,
+          "percent": 0,
+          "baseFare": 4.2
+        },
+        {
+          "name": "Tariff 3 (00:00-06:00)",
+          "startHour": 0,
+          "endHour": 6,
+          "percent": 20,
+          "baseFare": 4.2,
+          "timePercent": 0
+        }
+      ],
+      "note": "케레디기온(애버리스트위스·카디건) 택시 최고 요금입니다(의회 공식 요금 카드, 2026년 7월 8일 시행, 7% 인상분). 6~21시: 처음 반 마일(약 805m) 3.70파운드, 그 뒤 0.1마일(약 161m)마다 0.25파운드(km당 약 1.55파운드), 대기 분당 0.25파운드. 21~24시와 공휴일 6~24시는 처음 반 마일 4.20파운드(이후 같음), 0~6시는 처음 반 마일 4.20파운드에 0.1마일마다 0.30파운드입니다. 공휴일 요금, 크리스마스·새해 첫날 요금(처음 반 마일 6.40파운드, 0.1마일마다 0.40파운드), 추가 승객(1인 0.25파운드)·짐 추가금은 반영하지 않았습니다. 5~8인승 미니버스는 더 비쌉니다.",
+      "source": "https://www.ceredigion.llyw.cymru/media/kxgbrexx/taxi-tariff-card-2026.jpg",
+      "effective": "2026-07-08",
+      "verified": "2026-12-22",
+      "confidence": "high",
       "match": {
         "regions": [
           "Wales",
@@ -50867,7 +50883,8 @@
           "Llandysul",
           "Borth"
         ]
-      }
+      },
+      "source2": "https://www.ceredigion.llyw.cymru/business/licences-permits/hackney-carriage-private-hire/"
     },
     {
       "id": "GB-CARMARTHENSHIRE",
