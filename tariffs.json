@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 637,
+  "version": 638,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -174892,20 +174892,20 @@
       "symbolAfter": true,
       "decimals": 2,
       "baseFare": 100,
-      "baseDistanceM": 0,
+      "baseDistanceM": 1000,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 100,
-          "fare": 2
+          "unitM": 50,
+          "fare": 1
         }
       ],
-      "timeUnitSec": 60,
-      "timeFare": 3.6,
-      "slowSpeedKmh": 10.75,
+      "timeUnitSec": 20,
+      "timeFare": 1,
+      "slowSpeedKmh": 9,
       "surcharges": [],
-      "note": "우크라이나는 법으로 정한 택시 요금이 없고 택시 회사·앱(Uklon·Bolt·Uber 등)이 요금을 정합니다. 2026년 10월 정부와 앱 회사들의 협약으로, 키이우에서 공습경보 중에는 기본요금보다 75% 넘게 올릴 수 없습니다. 참고 요금(이용자 제보 평균, 2026-11): 기본 100흐리우냐 + 20흐리우냐/km, 대기 시간당 215흐리우냐.",
-      "source": "https://fakty.com.ua/ua/ukraine/20261027-ne-bilshe-75-kabmin-obmezhyv-zrostannya-tsin-na-taksi-v-kyyevi-pid-chas-tryvog/",
+      "note": "키이우 택시 요금(참고용)입니다. 택시 회사 SkyTaxi가 공개한 시내 이코노미 요금으로, 기본 100흐리우냐(1km 포함), km당 20흐리우냐, 대기 1분당 3흐리우냐입니다. 시 밖으로 나가면 km당 30흐리우냐입니다. 우크라이나는 법으로 정한 택시 요금이 없어 회사와 시간대에 따라 다를 수 있습니다. 2026년 10월 정부와 앱 회사들의 협약으로, 공습경보 중에는 기본요금보다 75% 넘게 올릴 수 없습니다.",
+      "source": "https://skytaxi.ua/cities/kyiv/",
       "confidence": "low",
       "region": "키이우",
       "regionEn": "KYIV",
@@ -174919,7 +174919,53 @@
       },
       "lat": 50.4501,
       "lng": 30.5234,
-      "radiusKm": 30
+      "radiusKm": 30,
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "UA-BILATSERKVA",
+      "country": "UA",
+      "region": "빌라체르크바",
+      "regionEn": "BILA TSERKVA",
+      "population": 207000,
+      "lat": 49.7968,
+      "lng": 30.1311,
+      "radiusKm": 10,
+      "currency": "UAH",
+      "symbol": "грн",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 100,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 50,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 20,
+      "timeFare": 1,
+      "slowSpeedKmh": 9,
+      "surcharges": [],
+      "note": "빌라체르크바 택시 요금(참고용)입니다. 택시 회사 SkyTaxi가 공개한 시내 이코노미 요금으로, 기본 100흐리우냐(1km 포함), km당 20흐리우냐, 대기 1분당 3흐리우냐입니다. 시 밖으로 나가면 km당 30흐리우냐입니다. 우크라이나는 법으로 정한 택시 요금이 없어 회사와 시간대에 따라 다를 수 있습니다.",
+      "source": "https://skytaxi.ua/cities/bila-tserkva/",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Київська область",
+          "Киевская область",
+          "Kyiv Oblast",
+          "Kyivska oblast",
+          "Kyivs'ka oblast"
+        ],
+        "cities": [
+          "Bila Tserkva",
+          "Біла Церква",
+          "Белая Церковь"
+        ]
+      },
+      "verified": "2026-12-22"
     },
     {
       "id": "UA-ZOLOTONOSHA",
