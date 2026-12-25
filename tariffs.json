@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 636,
+  "version": 637,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -171645,7 +171645,7 @@
       ],
       "timeUnitSec": 8.82,
       "timeFare": 0.1,
-      "slowSpeedKmh": 10,
+      "slowSpeedKmh": 12.95,
       "surcharges": [],
       "note": "라파스 시(GAMLP)는 2013년에 무선호출 택시 구역 요금(8~25볼리비아노)을 정했지만 지금은 지켜지지 않고, 미터기 없이 타기 전에 값을 정합니다. 그래서 호출 앱 Yango가 공시한 일반 콜택시(Radio Taxi) 요금(2026-12-21 확인)을 참고값으로 씁니다: 최소 9볼리비아노(1km 포함) + km당 최대 1.52볼리비아노 + 분당 최대 0.68볼리비아노. 길에서 잡으면 더 비쌀 수 있습니다(2024년 현지 보도: 짧은 거리도 10볼리비아노 이상, 엘프라도에서 칼라코토까지 20~25볼리비아노).",
       "source": "https://yango.com/la_paz/tariff/start/",
@@ -171690,7 +171690,7 @@
       ],
       "timeUnitSec": 15,
       "timeFare": 0.1,
-      "slowSpeedKmh": 2.96,
+      "slowSpeedKmh": 14.04,
       "surcharges": [],
       "note": "코차밤바에는 거리로 정한 공식 택시 요금이 없어 호출 앱 Yango가 공시한 이코노미 요금(2026-12-21 확인)을 참고값으로 씁니다: 최소 4.14볼리비아노(1km 포함) + km당 최대 0.75볼리비아노 + 분당 최대 0.4볼리비아노. 길에서 잡는 택시는 더 비싼 편이고 미터기가 거의 없으니 타기 전에 값을 정하세요.",
       "source": "https://yango.com/cochabamba/tariff/econom/",
@@ -171709,6 +171709,175 @@
       },
       "minFare": 4.14,
       "verified": "2026-12-21"
+    },
+    {
+      "id": "BO-TARIJA",
+      "country": "BO",
+      "region": "타리하",
+      "regionEn": "TARIJA",
+      "population": 230000,
+      "lat": -21.5355,
+      "lng": -64.7296,
+      "radiusKm": 12,
+      "currency": "BOB",
+      "symbol": "Bs",
+      "symbolAfter": false,
+      "decimals": 2,
+      "baseFare": 4.5,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 60.24,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 15,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 14.46,
+      "surcharges": [],
+      "note": "택시를 혼자 빌리는 요금은 정해진 공식 요금표가 없어 호출 앱 Yango가 공시한 타리하 이코노미 요금(2026-12-25 확인)을 참고값으로 씁니다: 최소 4.5볼리비아노(1km·3분 포함) + km당 0.7볼리비아노 + 분당 0.4볼리비아노. 길에서 잡는 택시는 더 비쌀 수 있으니 타기 전에 값을 정하세요. 수요가 몰릴 때 붙는 배율은 반영하지 못했습니다.",
+      "source": "https://yango.com/tarija/tariff/",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Tarija",
+          "Tarija Department",
+          "Departamento de Tarija"
+        ],
+        "cities": [
+          "Tarija"
+        ]
+      },
+      "minFare": 4.5,
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "BO-ORURO",
+      "country": "BO",
+      "region": "오루로",
+      "regionEn": "ORURO",
+      "population": 290000,
+      "lat": -17.9833,
+      "lng": -67.15,
+      "radiusKm": 12,
+      "currency": "BOB",
+      "symbol": "Bs",
+      "symbolAfter": false,
+      "decimals": 2,
+      "baseFare": 4.5,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 60.24,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 15,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 14.46,
+      "surcharges": [],
+      "note": "택시를 혼자 빌리는 요금은 정해진 공식 요금표가 없어 호출 앱 Yango가 공시한 오루로 이코노미 요금(2026-12-25 확인)을 참고값으로 씁니다: 최소 4.5볼리비아노(1km·3분 포함) + km당 0.7볼리비아노 + 분당 0.4볼리비아노. 길에서 잡는 택시는 더 비쌀 수 있으니 타기 전에 값을 정하세요. 수요가 몰릴 때 붙는 배율은 반영하지 못했습니다.",
+      "source": "https://yango.com/oruro/tariff/",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Oruro",
+          "Oruro Department",
+          "Departamento de Oruro"
+        ],
+        "cities": [
+          "Oruro"
+        ]
+      },
+      "minFare": 4.5,
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "BO-SUCRE",
+      "country": "BO",
+      "region": "수크레",
+      "regionEn": "SUCRE",
+      "population": 290000,
+      "lat": -19.0333,
+      "lng": -65.2627,
+      "radiusKm": 12,
+      "currency": "BOB",
+      "symbol": "Bs",
+      "symbolAfter": false,
+      "decimals": 2,
+      "baseFare": 4.5,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 60.24,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 15,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 14.46,
+      "surcharges": [],
+      "note": "택시를 혼자 빌리는 요금은 정해진 공식 요금표가 없어 호출 앱 Yango가 공시한 수크레 이코노미 요금(2026-12-25 확인)을 참고값으로 씁니다: 최소 4.5볼리비아노(1km·3분 포함) + km당 0.7볼리비아노 + 분당 0.4볼리비아노. 길에서 잡는 택시는 더 비쌀 수 있으니 타기 전에 값을 정하세요. 수요가 몰릴 때 붙는 배율은 반영하지 못했습니다.",
+      "source": "https://yango.com/sucre/tariff/",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Chuquisaca",
+          "Chuquisaca Department",
+          "Departamento de Chuquisaca"
+        ],
+        "cities": [
+          "Sucre"
+        ]
+      },
+      "minFare": 4.5,
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "BO-SANTACRUZ",
+      "country": "BO",
+      "region": "산타크루스",
+      "regionEn": "SANTA CRUZ DE LA SIERRA",
+      "population": 1600000,
+      "lat": -17.7863,
+      "lng": -63.1812,
+      "radiusKm": 18,
+      "currency": "BOB",
+      "symbol": "Bs",
+      "symbolAfter": false,
+      "decimals": 2,
+      "baseFare": 6,
+      "baseDistanceM": 1200,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 45.37,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 11.76,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 13.88,
+      "surcharges": [],
+      "note": "택시를 혼자 빌리는 요금은 정해진 공식 요금표가 없어 호출 앱 Yango가 공시한 산타크루스 이코노미 요금(2026-12-25 확인)을 참고값으로 씁니다: 최소 6볼리비아노(1.2km·3.3분 포함) + km당 0.98볼리비아노 + 분당 0.51볼리비아노. 길에서 잡는 택시는 더 비쌀 수 있으니 타기 전에 값을 정하세요. 수요가 몰릴 때 붙는 배율은 반영하지 못했습니다.",
+      "source": "https://yango.com/santa_cruz_de_la_sierra/tariff/",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Santa Cruz",
+          "Santa Cruz Department",
+          "Departamento de Santa Cruz"
+        ],
+        "cities": [
+          "Santa Cruz de la Sierra",
+          "Santa Cruz"
+        ]
+      },
+      "minFare": 6,
+      "verified": "2026-12-22"
     },
     {
       "id": "PY-ASUNCION",
@@ -199053,6 +199222,134 @@
       }
     },
     {
+      "id": "CM-NGAOUNDERE",
+      "country": "CM",
+      "region": "응가운데레",
+      "regionEn": "NGAOUNDERE",
+      "population": 230000,
+      "lat": 7.3277,
+      "lng": 13.5847,
+      "radiusKm": 12,
+      "currency": "XAF",
+      "symbol": "FCFA",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 430,
+      "baseDistanceM": 1800,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 5
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 5,
+      "slowSpeedKmh": 10,
+      "minFare": 430,
+      "surcharges": [],
+      "note": "택시를 혼자 빌리는 요금은 정해진 공식 요금표가 없어 호출 앱 Yango가 공시한 응가운데레 이코노미 요금(2026-12-25 확인)을 참고값으로 씁니다: 최소 430세파프랑(1.8km·5분 포함) + km당 90세파프랑 + 분당 25세파프랑. 길에서 잡는 택시는 더 비쌀 수 있으니 타기 전에 값을 정하세요. 수요가 몰릴 때 붙는 배율은 반영하지 못했습니다.",
+      "source": "https://yango.com/ngaoundere/tariff/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Adamaoua",
+          "Adamawa",
+          "Adamaoua Region"
+        ],
+        "cities": [
+          "Ngaoundéré",
+          "Ngaoundere",
+          "N'Gaoundéré"
+        ]
+      }
+    },
+    {
+      "id": "CM-GAROUA",
+      "country": "CM",
+      "region": "가루아",
+      "regionEn": "GAROUA",
+      "population": 440000,
+      "lat": 9.3014,
+      "lng": 13.3977,
+      "radiusKm": 12,
+      "currency": "XAF",
+      "symbol": "FCFA",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 430,
+      "baseDistanceM": 1800,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 5
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 5,
+      "slowSpeedKmh": 10,
+      "minFare": 430,
+      "surcharges": [],
+      "note": "택시를 혼자 빌리는 요금은 정해진 공식 요금표가 없어 호출 앱 Yango가 공시한 가루아 이코노미 요금(2026-12-25 확인)을 참고값으로 씁니다: 최소 430세파프랑(1.8km·5분 포함) + km당 90세파프랑 + 분당 25세파프랑. 길에서 잡는 택시는 더 비쌀 수 있으니 타기 전에 값을 정하세요. 수요가 몰릴 때 붙는 배율은 반영하지 못했습니다.",
+      "source": "https://yango.com/garoua/tariff/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "North",
+          "North Region",
+          "Nord"
+        ],
+        "cities": [
+          "Garoua"
+        ]
+      }
+    },
+    {
+      "id": "CM-BAFOUSSAM",
+      "country": "CM",
+      "region": "바푸삼",
+      "regionEn": "BAFOUSSAM",
+      "population": 350000,
+      "lat": 5.4778,
+      "lng": 10.4176,
+      "radiusKm": 12,
+      "currency": "XAF",
+      "symbol": "FCFA",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 500,
+      "baseDistanceM": 1200,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 19.53,
+          "fare": 5
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 5,
+      "slowSpeedKmh": 11.72,
+      "minFare": 500,
+      "surcharges": [],
+      "note": "택시를 혼자 빌리는 요금은 정해진 공식 요금표가 없어 호출 앱 Yango가 공시한 바푸삼 이코노미 요금(2026-12-25 확인)을 참고값으로 씁니다: 최소 500세파프랑(1.2km·4분 포함) + km당 136세파프랑 + 분당 50세파프랑. 시 밖은 km당 272세파프랑입니다. 길에서 잡는 택시는 더 비쌀 수 있으니 타기 전에 값을 정하세요. 수요가 몰릴 때 붙는 배율은 반영하지 못했습니다.",
+      "source": "https://yango.com/bafoussam/tariff/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "West",
+          "West Region",
+          "Ouest"
+        ],
+        "cities": [
+          "Bafoussam"
+        ]
+      }
+    },
+    {
       "id": "AO-BENGUELA",
       "country": "AO",
       "region": "벵겔라·로비투",
@@ -199133,6 +199430,47 @@
         ],
         "cities": [
           "Beira"
+        ]
+      }
+    },
+    {
+      "id": "MZ-NAMPULA",
+      "country": "MZ",
+      "region": "남풀라",
+      "regionEn": "NAMPULA",
+      "population": 740000,
+      "lat": -15.1165,
+      "lng": 39.2666,
+      "radiusKm": 12,
+      "currency": "MZN",
+      "symbol": "MT",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 73,
+      "baseDistanceM": 1500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 45.05,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 20,
+      "timeFare": 1,
+      "slowSpeedKmh": 8.11,
+      "minFare": 73,
+      "surcharges": [],
+      "note": "택시를 혼자 빌리는 요금은 정해진 공식 요금표가 없어 호출 앱 Yango가 공시한 남풀라 이코노미 요금(2026-12-25 확인)을 참고값으로 씁니다: 최소 73메티칼(1.5km·3.5분 포함) + km당 15메티칼 + 분당 3메티칼. 시 밖은 km당 30메티칼입니다. 길에서 잡는 택시는 더 비쌀 수 있으니 타기 전에 값을 정하세요. 수요가 몰릴 때 붙는 배율은 반영하지 못했습니다.",
+      "source": "https://yango.com/nampula/tariff/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Nampula",
+          "Nampula Province"
+        ],
+        "cities": [
+          "Nampula"
         ]
       }
     },
@@ -199263,6 +199601,47 @@
       }
     },
     {
+      "id": "SN-ZIGUINCHOR",
+      "country": "SN",
+      "region": "지갱쇼르",
+      "regionEn": "ZIGUINCHOR",
+      "population": 210000,
+      "lat": 12.5833,
+      "lng": -16.2719,
+      "radiusKm": 12,
+      "currency": "XOF",
+      "symbol": "FCFA",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 600,
+      "baseDistanceM": 1100,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 13.74,
+          "fare": 5
+        }
+      ],
+      "timeUnitSec": 5,
+      "timeFare": 5,
+      "slowSpeedKmh": 9.89,
+      "minFare": 600,
+      "surcharges": [],
+      "note": "택시를 혼자 빌리는 요금은 정해진 공식 요금표가 없어 호출 앱 Yango가 공시한 지갱쇼르 이코노미 요금(2026-12-25 확인)을 참고값으로 씁니다: 최소 600세파프랑(1.1km·4분 포함) + km당 220세파프랑 + 분당 60세파프랑. 길에서 잡는 택시는 더 비쌀 수 있으니 타기 전에 값을 정하세요. 수요가 몰릴 때 붙는 배율은 반영하지 못했습니다.",
+      "source": "https://yango.com/ziguinchor/tariff/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Ziguinchor",
+          "Ziguinchor Region"
+        ],
+        "cities": [
+          "Ziguinchor"
+        ]
+      }
+    },
+    {
       "id": "SN-MBOUR",
       "country": "SN",
       "region": "음부르·살리",
@@ -199345,6 +199724,47 @@
         ],
         "cities": [
           "Lubumbashi"
+        ]
+      }
+    },
+    {
+      "id": "CD-KOLWEZI",
+      "country": "CD",
+      "region": "콜웨지",
+      "regionEn": "KOLWEZI",
+      "population": 570000,
+      "lat": -10.7167,
+      "lng": 25.4667,
+      "radiusKm": 12,
+      "currency": "CDF",
+      "symbol": "FC",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 3850,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 32.68,
+          "fare": 50
+        }
+      ],
+      "timeUnitSec": 9.23,
+      "timeFare": 50,
+      "slowSpeedKmh": 12.75,
+      "minFare": 3850,
+      "surcharges": [],
+      "note": "택시를 혼자 빌리는 요금은 정해진 공식 요금표가 없어 호출 앱 Yango가 공시한 콜웨지 이코노미 요금(2026-12-25 확인)을 참고값으로 씁니다: 최소 3,850프랑(1km·2분 포함) + km당 750프랑 + 분당 325프랑. 시 밖은 km당 1,080프랑입니다. 길에서 잡는 택시는 더 비쌀 수 있으니 타기 전에 값을 정하세요. 수요가 몰릴 때 붙는 배율은 반영하지 못했습니다.",
+      "source": "https://yango.com/kolwezi/tariff/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Lualaba",
+          "Katanga"
+        ],
+        "cities": [
+          "Kolwezi"
         ]
       }
     },
