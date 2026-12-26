@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 642,
+  "version": 643,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -215634,6 +215634,100 @@
         "cities": [
           "Geel",
           "Dessel"
+        ]
+      }
+    },
+    {
+      "id": "AR-RIOCUARTO",
+      "country": "AR",
+      "region": "리오콰르토",
+      "regionEn": "RIO CUARTO",
+      "population": 157010,
+      "lat": -33.1307,
+      "lng": -64.3499,
+      "radiusKm": 10,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 2250,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 112
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Tarifa nocturna",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 8.93,
+          "baseFare": 2450
+        }
+      ],
+      "note": "리오콰르토 택시·레미스 요금입니다(2026년 4월 시가 승인, 현지 방송 보도): 기본 2,250페소, 한 칸 112페소. 밤은 기본 2,450페소, 한 칸 122페소입니다. 한 칸 거리는 이 도시의 예전 고시 기준인 100m로 보았고, 밤 시간대는 근처 도시 기준인 22~06시로 넣었습니다. 대기 요금은 확인하지 못했습니다. 그 뒤 올랐을 수 있습니다.",
+      "source": "https://www.lv16.com.ar/sg/nota-214401/los-taxis-subieron-sus-tarifas-en-un-16-",
+      "effective": "2026-04-21",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Córdoba",
+          "Cordoba",
+          "Córdoba Province",
+          "Provincia de Córdoba"
+        ],
+        "cities": [
+          "Río Cuarto",
+          "Rio Cuarto"
+        ]
+      }
+    },
+    {
+      "id": "LV-DAUGAVPILS",
+      "country": "LV",
+      "region": "다우가프필스",
+      "regionEn": "DAUGAVPILS",
+      "population": 78000,
+      "lat": 55.88333,
+      "lng": 26.53333,
+      "radiusKm": 11,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.19,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 14.29,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 7.5,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 6.86,
+      "minFare": 3,
+      "surcharges": [],
+      "note": "다우가프필스의 호출 앱 Bolt가 공시한 요금을 참고값으로 씁니다(2025년 2월 갱신): 기본 1.19유로, km당 0.54유로에 분당 0.08유로가 함께 올라가고 최저 3유로입니다. 시속 30km로 달린다고 보고 km당 0.70유로로 계산합니다. 라트비아는 회사가 요금을 정하니 길에서 잡는 택시는 차창의 요금표를 확인하세요.",
+      "source": "https://bolt.eu/en/cities/daugavpils/",
+      "effective": "2025-02-19",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Daugavpils",
+          "Augšdaugava",
+          "Augšdaugavas novads"
+        ],
+        "cities": [
+          "Daugavpils"
         ]
       }
     }
