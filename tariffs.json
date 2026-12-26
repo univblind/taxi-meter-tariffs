@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 654,
+  "version": 655,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -35570,7 +35570,7 @@
     {
       "id": "VN-LONGXUYEN",
       "country": "VN",
-      "region": "롱쑤옌·락자(안장성)",
+      "region": "롱쑤옌(안장성)",
       "regionEn": "LONG XUYEN",
       "population": 286140,
       "lat": 10.38639,
@@ -35598,7 +35598,7 @@
       "timeFare": 0,
       "slowSpeedKmh": 0,
       "surcharges": [],
-      "note": "롱쑤옌·락자(안장성) 택시 요금(참고용)입니다(2026 기준). 기본 0동, 20km까지 km당 12,000동, 그 뒤 km당 8,500동입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 롱쑤옌의 현지 택시 회사 두 곳이 공개한 참고 요금입니다(km당 12,000동, 20km를 넘는 구간은 8,500동). 회사에 따라 기본요금 10,000~15,000동이 따로 붙을 수 있습니다. 락자·쩌우독도 비슷한 수준입니다. 대기 요금은 확인하지 못해 넣지 않았습니다. 장거리 구간은 정액으로 받는 일이 많습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "note": "롱쑤옌(안장성) 택시 요금(참고용)입니다(2026 기준). 기본 0동, 20km까지 km당 12,000동, 그 뒤 km당 8,500동입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 롱쑤옌의 현지 택시 회사 두 곳이 공개한 참고 요금입니다(km당 12,000동, 20km를 넘는 구간은 8,500동). 회사에 따라 기본요금 10,000~15,000동이 따로 붙을 수 있습니다. 쩌우독도 비슷한 수준입니다. 대기 요금은 확인하지 못해 넣지 않았습니다. 장거리 구간은 정액으로 받는 일이 많습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
       "source": "https://www.taxilongxuyen.net/blog/so-sanh-taxi-dien-long-xuyen",
       "effective": "2026",
       "confidence": "low",
@@ -35606,25 +35606,372 @@
         "regions": [
           "An Giang",
           "Tỉnh An Giang",
-          "An Giang Province",
-          "Kien Giang",
-          "Kiên Giang",
-          "Tỉnh Kiên Giang",
-          "Kien Giang Province"
+          "An Giang Province"
         ],
         "cities": [
           "Long Xuyen",
           "Long Xuyên",
           "Thành phố Long Xuyên",
+          "Chau Doc",
+          "Châu Đốc"
+        ]
+      }
+    },
+    {
+      "id": "VN-SONLA",
+      "country": "VN",
+      "region": "손라",
+      "regionEn": "SON LA",
+      "population": 106052,
+      "lat": 21.327,
+      "lng": 103.914,
+      "radiusKm": 12,
+      "currency": "VND",
+      "symbol": "₫",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 20000,
+      "baseDistanceM": 800,
+      "distanceTiers": [
+        {
+          "uptoM": 30000,
+          "unitM": 7.58,
+          "fare": 100
+        },
+        {
+          "uptoM": null,
+          "unitM": 8.7,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "source": "https://www.grab.com/vn/blog/driver/taxi/grabtaxi-2026/",
+      "effective": "2026-01-28",
+      "confidence": "medium",
+      "note": "손라 택시 요금입니다. 그랩이 공시한 그랩택시 4인승 미터 요금(2026년 1월 28일부터)입니다: 처음 800m까지 20,000동, 30km까지 1km에 13,200동, 그 뒤 11,500동. 미터 요금은 택시 회사마다 조금씩 다르고, 대기 요금과 통행료·공항 출입료는 반영하지 않았습니다.",
+      "match": {
+        "regions": [
+          "Son La",
+          "Sơn La",
+          "Tỉnh Sơn La",
+          "Son La Province"
+        ],
+        "wholeRegion": true
+      },
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "VN-DIENBIENPHU",
+      "country": "VN",
+      "region": "디엔비엔푸",
+      "regionEn": "DIEN BIEN PHU",
+      "population": 80366,
+      "lat": 21.386,
+      "lng": 103.017,
+      "radiusKm": 12,
+      "currency": "VND",
+      "symbol": "₫",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 20000,
+      "baseDistanceM": 800,
+      "distanceTiers": [
+        {
+          "uptoM": 30000,
+          "unitM": 7.58,
+          "fare": 100
+        },
+        {
+          "uptoM": null,
+          "unitM": 8.7,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "source": "https://www.grab.com/vn/blog/driver/taxi/grabtaxi-2026/",
+      "effective": "2026-01-28",
+      "confidence": "medium",
+      "note": "디엔비엔푸 택시 요금입니다. 그랩이 공시한 그랩택시 4인승 미터 요금(2026년 1월 28일부터)입니다: 처음 800m까지 20,000동, 30km까지 1km에 13,200동, 그 뒤 11,500동. 미터 요금은 택시 회사마다 조금씩 다르고, 대기 요금과 통행료·공항 출입료는 반영하지 않았습니다.",
+      "match": {
+        "regions": [
+          "Dien Bien",
+          "Điện Biên",
+          "Tỉnh Điện Biên",
+          "Dien Bien Province"
+        ],
+        "wholeRegion": true
+      },
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "VN-LAICHAU",
+      "country": "VN",
+      "region": "라이쩌우",
+      "regionEn": "LAI CHAU",
+      "population": 52557,
+      "lat": 22.396,
+      "lng": 103.458,
+      "radiusKm": 12,
+      "currency": "VND",
+      "symbol": "₫",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 20000,
+      "baseDistanceM": 800,
+      "distanceTiers": [
+        {
+          "uptoM": 30000,
+          "unitM": 7.58,
+          "fare": 100
+        },
+        {
+          "uptoM": null,
+          "unitM": 8.7,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "source": "https://www.grab.com/vn/blog/driver/taxi/grabtaxi-2026/",
+      "effective": "2026-01-28",
+      "confidence": "medium",
+      "note": "라이쩌우 택시 요금입니다. 그랩이 공시한 그랩택시 4인승 미터 요금(2026년 1월 28일부터)입니다: 처음 800m까지 20,000동, 30km까지 1km에 13,200동, 그 뒤 11,500동. 미터 요금은 택시 회사마다 조금씩 다르고, 대기 요금과 통행료·공항 출입료는 반영하지 않았습니다.",
+      "match": {
+        "regions": [
+          "Lai Chau",
+          "Lai Châu",
+          "Tỉnh Lai Châu",
+          "Lai Chau Province"
+        ],
+        "wholeRegion": true
+      },
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "VN-CAOBANG",
+      "country": "VN",
+      "region": "까오방",
+      "regionEn": "CAO BANG",
+      "population": 84421,
+      "lat": 22.666,
+      "lng": 106.258,
+      "radiusKm": 12,
+      "currency": "VND",
+      "symbol": "₫",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 15000,
+      "baseDistanceM": 300,
+      "distanceTiers": [
+        {
+          "uptoM": 30000,
+          "unitM": 7.69,
+          "fare": 100
+        },
+        {
+          "uptoM": null,
+          "unitM": 9.09,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "source": "https://www.grab.com/vn/blog/driver/taxi/grabtaxi-2026/",
+      "effective": "2026-01-28",
+      "confidence": "medium",
+      "note": "까오방 택시 요금입니다. 그랩이 공시한 그랩택시 4인승 미터 요금(2026년 1월 28일부터)입니다: 처음 300m까지 15,000동, 30km까지 1km에 13,000동, 그 뒤 11,000동. 미터 요금은 택시 회사마다 조금씩 다르고, 대기 요금과 통행료·공항 출입료는 반영하지 않았습니다.",
+      "match": {
+        "regions": [
+          "Cao Bang",
+          "Cao Bằng",
+          "Tỉnh Cao Bằng",
+          "Cao Bang Province"
+        ],
+        "wholeRegion": true
+      },
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "VN-BACKAN",
+      "country": "VN",
+      "region": "박깐",
+      "regionEn": "BAC KAN",
+      "population": 56818,
+      "lat": 22.147,
+      "lng": 105.835,
+      "radiusKm": 12,
+      "currency": "VND",
+      "symbol": "₫",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 15000,
+      "baseDistanceM": 300,
+      "distanceTiers": [
+        {
+          "uptoM": 30000,
+          "unitM": 7.69,
+          "fare": 100
+        },
+        {
+          "uptoM": null,
+          "unitM": 9.09,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "source": "https://www.grab.com/vn/blog/driver/taxi/grabtaxi-2026/",
+      "effective": "2026-01-28",
+      "confidence": "medium",
+      "note": "박깐 택시 요금입니다. 그랩이 공시한 그랩택시 4인승 미터 요금(2026년 1월 28일부터)입니다: 처음 300m까지 15,000동, 30km까지 1km에 13,000동, 그 뒤 11,000동. 미터 요금은 택시 회사마다 조금씩 다르고, 대기 요금과 통행료·공항 출입료는 반영하지 않았습니다.",
+      "match": {
+        "regions": [
+          "Bac Kan",
+          "Bắc Kạn",
+          "Tỉnh Bắc Kạn",
+          "Bac Kan Province",
+          "Thai Nguyen",
+          "Thái Nguyên",
+          "Tỉnh Thái Nguyên",
+          "Thai Nguyen Province"
+        ],
+        "cities": [
+          "Bac Kan",
+          "Bắc Kạn",
+          "Thành phố Bắc Kạn",
+          "Phường Bắc Kạn",
+          "Đức Xuân"
+        ]
+      },
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "VN-PHANRANG",
+      "country": "VN",
+      "region": "판랑탑짬",
+      "regionEn": "PHAN RANG",
+      "population": 167394,
+      "lat": 11.565,
+      "lng": 108.99,
+      "radiusKm": 13,
+      "currency": "VND",
+      "symbol": "₫",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 6000,
+      "baseDistanceM": 500,
+      "distanceTiers": [
+        {
+          "uptoM": 30000,
+          "unitM": 6.67,
+          "fare": 100
+        },
+        {
+          "uptoM": null,
+          "unitM": 9.52,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "판랑탑짬(옛 닌투언성) 택시 요금(참고용)입니다. 현지 회사 라비(La Vi) 택시의 4인승 요금을 Green SM 안내 글(2025년 2월)에서 옮겼습니다: 처음 500m까지 6,000동, 30km까지 1km에 15,000동, 그 뒤 10,500동. 다른 회사도 기본 5,000~8,500동에 1km 15,000~17,000동으로 비슷합니다. 그 뒤 올랐을 수 있고, 대기 요금은 반영하지 않았습니다.",
+      "source": "https://www.greensm.com/vn-vi/news/taxi-phan-rang",
+      "effective": "2025-02",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Ninh Thuan",
+          "Ninh Thuận",
+          "Tỉnh Ninh Thuận",
+          "Ninh Thuan Province",
+          "Khanh Hoa",
+          "Khánh Hòa",
+          "Tỉnh Khánh Hòa",
+          "Khanh Hoa Province"
+        ],
+        "cities": [
+          "Phan Rang",
+          "Phan Rang-Tháp Chàm",
+          "Phan Rang–Tháp Chàm",
+          "Phan Rang - Tháp Chàm",
+          "Thành phố Phan Rang-Tháp Chàm",
+          "Thành phố Phan Rang - Tháp Chàm",
+          "Đô Vinh",
+          "Ninh Chử"
+        ]
+      },
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "VN-RACHGIA",
+      "country": "VN",
+      "region": "락자",
+      "regionEn": "RACH GIA",
+      "population": 227527,
+      "lat": 10.01,
+      "lng": 105.08,
+      "radiusKm": 14,
+      "currency": "VND",
+      "symbol": "₫",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 9000,
+      "baseDistanceM": 600,
+      "distanceTiers": [
+        {
+          "uptoM": 20000,
+          "unitM": 7.14,
+          "fare": 100
+        },
+        {
+          "uptoM": null,
+          "unitM": 8.33,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 100,
+      "slowSpeedKmh": 2.14,
+      "surcharges": [],
+      "note": "락자(옛 끼엔장성) 택시 요금(참고용)입니다. 현지 회사 남탕(Nam Thắng) 택시의 소형 세단 요금을 Green SM 안내 글(2025년 2월)에서 옮겼습니다: 처음 600m까지 9,000동, 20km까지 1km에 14,000동, 그 뒤 12,000동, 대기 3분에 1,500동. 더 작은 차는 1km 13,000동, 비오스급은 15,000동, 7인승은 17,000동입니다. 그 뒤 올랐을 수 있습니다.",
+      "source": "https://www.greensm.com/vn-vi/news/taxi-rach-gia",
+      "effective": "2025-02",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Kien Giang",
+          "Kiên Giang",
+          "Tỉnh Kiên Giang",
+          "Kien Giang Province",
+          "An Giang",
+          "An Giang",
+          "Tỉnh An Giang",
+          "An Giang Province"
+        ],
+        "cities": [
           "Rach Gia",
           "Rạch Giá",
           "Thành phố Rạch Giá",
-          "Chau Doc",
-          "Châu Đốc",
           "Ha Tien",
-          "Hà Tiên"
+          "Hà Tiên",
+          "Thành phố Hà Tiên"
         ]
-      }
+      },
+      "verified": "2026-12-22"
     },
     {
       "id": "ID-JAKARTA",
@@ -203625,7 +203972,7 @@
       "slowSpeedKmh": 10,
       "minFare": 430,
       "surcharges": [],
-      "note": "택시를 혼자 빌리는 요금은 정해진 공식 요금표가 없어 호출 앱 Yango가 공시한 응가운데레 이코노미 요금(2026-12-25 확인)을 참고값으로 씁니다: 최소 430세파프랑(1.8km·5분 포함) + km당 90세파프랑 + 분당 25세파프랑. 길에서 잡는 택시는 더 비쌀 수 있으니 타기 전에 값을 정하세요. 수요가 몰릴 때 붙는 배율은 반영하지 못했습니다.",
+      "note": "택시를 혼자 빌리는 요금은 상공부가 정한 상한(낮 3,000세파프랑, 밤 22~5시 3,500프랑) 안에서 타기 전에 흥정하는 정액이라, 거리 요금은 호출 앱 Yango가 공시한 응가운데레 이코노미 요금(2026-12-25 확인)을 참고값으로 씁니다: 최소 430세파프랑(1.8km·5분 포함) + km당 90세파프랑 + 분당 25세파프랑. 길에서 잡는 택시는 더 비쌀 수 있으니 타기 전에 값을 정하세요. 수요가 몰릴 때 붙는 배율은 반영하지 못했습니다.",
       "source": "https://yango.com/ngaoundere/tariff/",
       "verified": "2026-12-22",
       "confidence": "low",
@@ -203669,7 +204016,7 @@
       "slowSpeedKmh": 10,
       "minFare": 430,
       "surcharges": [],
-      "note": "택시를 혼자 빌리는 요금은 정해진 공식 요금표가 없어 호출 앱 Yango가 공시한 가루아 이코노미 요금(2026-12-25 확인)을 참고값으로 씁니다: 최소 430세파프랑(1.8km·5분 포함) + km당 90세파프랑 + 분당 25세파프랑. 길에서 잡는 택시는 더 비쌀 수 있으니 타기 전에 값을 정하세요. 수요가 몰릴 때 붙는 배율은 반영하지 못했습니다.",
+      "note": "택시를 혼자 빌리는 요금은 상공부가 정한 상한(낮 3,000세파프랑, 밤 22~5시 3,500프랑) 안에서 타기 전에 흥정하는 정액이라, 거리 요금은 호출 앱 Yango가 공시한 가루아 이코노미 요금(2026-12-25 확인)을 참고값으로 씁니다: 최소 430세파프랑(1.8km·5분 포함) + km당 90세파프랑 + 분당 25세파프랑. 길에서 잡는 택시는 더 비쌀 수 있으니 타기 전에 값을 정하세요. 수요가 몰릴 때 붙는 배율은 반영하지 못했습니다.",
       "source": "https://yango.com/garoua/tariff/",
       "verified": "2026-12-22",
       "confidence": "low",
@@ -203711,7 +204058,7 @@
       "slowSpeedKmh": 11.72,
       "minFare": 500,
       "surcharges": [],
-      "note": "택시를 혼자 빌리는 요금은 정해진 공식 요금표가 없어 호출 앱 Yango가 공시한 바푸삼 이코노미 요금(2026-12-25 확인)을 참고값으로 씁니다: 최소 500세파프랑(1.2km·4분 포함) + km당 136세파프랑 + 분당 50세파프랑. 시 밖은 km당 272세파프랑입니다. 길에서 잡는 택시는 더 비쌀 수 있으니 타기 전에 값을 정하세요. 수요가 몰릴 때 붙는 배율은 반영하지 못했습니다.",
+      "note": "택시를 혼자 빌리는 요금은 상공부가 정한 상한(낮 3,000세파프랑, 밤 22~5시 3,500프랑) 안에서 타기 전에 흥정하는 정액이라, 거리 요금은 호출 앱 Yango가 공시한 바푸삼 이코노미 요금(2026-12-25 확인)을 참고값으로 씁니다: 최소 500세파프랑(1.2km·4분 포함) + km당 136세파프랑 + 분당 50세파프랑. 시 밖은 km당 272세파프랑입니다. 길에서 잡는 택시는 더 비쌀 수 있으니 타기 전에 값을 정하세요. 수요가 몰릴 때 붙는 배율은 반영하지 못했습니다.",
       "source": "https://yango.com/bafoussam/tariff/",
       "verified": "2026-12-22",
       "confidence": "low",
@@ -213654,6 +214001,300 @@
           "Newburgh"
         ]
       }
+    },
+    {
+      "id": "US-PRINCEWILLIAM-VA",
+      "country": "US",
+      "region": "프린스윌리엄 카운티",
+      "regionEn": "PRINCE WILLIAM COUNTY",
+      "population": 482204,
+      "lat": 38.7,
+      "lng": -77.42,
+      "radiusKm": 16,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 160.93,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 32,
+      "timeFare": 0.25,
+      "slowSpeedKmh": 18.1,
+      "surcharges": [],
+      "note": "프린스윌리엄 카운티(버지니아, 우드브리지·데일시티·매너서스 일대)가 정한 택시 요금입니다(카운티 조례 22-28호, 2022년 6월): 처음 10분의 1마일 4.00달러, 그 뒤 10분의 1마일마다 0.25달러(마일당 2.50달러), 대기 32초마다 0.25달러. 4살 이상 추가 승객 1명에 1달러가 더해지지만 반영하지 않았습니다.",
+      "source": "https://novachecker.com/rates/",
+      "source2": "https://yellowcabpw.com/rates_reservations.php",
+      "effective": "2022-06-28",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Virginia",
+          "VA"
+        ],
+        "subregions": [
+          "Prince William County",
+          "Prince William",
+          "Manassas",
+          "Manassas City",
+          "Manassas Park"
+        ],
+        "cities": [
+          "Woodbridge",
+          "Dale City",
+          "Manassas",
+          "Manassas Park",
+          "Lake Ridge",
+          "Dumfries",
+          "Triangle",
+          "Gainesville",
+          "Haymarket",
+          "Bristow",
+          "Linton Hall",
+          "Montclair",
+          "Occoquan",
+          "Bull Run",
+          "Buckhall",
+          "Potomac Mills",
+          "Quantico"
+        ]
+      },
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "US-JACKSONVILLE-NC",
+      "country": "US",
+      "region": "잭슨빌(노스캐롤라이나)",
+      "regionEn": "JACKSONVILLE  NORTH CAROLINA",
+      "population": 72723,
+      "lat": 34.754,
+      "lng": -77.43,
+      "radiusKm": 13,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 160.93,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 11.59,
+      "surcharges": [],
+      "note": "잭슨빌시(노스캐롤라이나)가 정한 택시 요금입니다(2026년 7월 1일 시행 수수료표): 처음 10분의 1마일 3.50달러, 그 뒤 10분의 1마일마다 0.25달러(마일당 2.50달러). 대기 1분에 0.30달러는 승객이 부탁해 멈출 때만 받을 수 있어, 막히는 길에서는 앱이 조금 높게 나올 수 있습니다. 주 교통세 1.5%가 따로 더해집니다.",
+      "source": "https://jacksonvillenc.gov/DocumentCenter/View/9492/Adopted-Fee-Schedule-2026-27",
+      "effective": "2026-07-01",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "North Carolina",
+          "NC"
+        ],
+        "cities": [
+          "Jacksonville",
+          "Camp Lejeune"
+        ]
+      },
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "US-GREENVILLE-NC",
+      "country": "US",
+      "region": "그린빌(노스캐롤라이나)",
+      "regionEn": "GREENVILLE  NORTH CAROLINA",
+      "population": 90597,
+      "lat": 35.6127,
+      "lng": -77.3664,
+      "radiusKm": 13,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 2.75,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 268.22,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 19.31,
+      "surcharges": [
+        {
+          "name": "Night",
+          "startHour": 23,
+          "endHour": 6,
+          "flat": 0.5
+        }
+      ],
+      "note": "그린빌시(노스캐롤라이나)가 정한 미터 요금입니다(2025년 8월 시 요금표): 기본 2.75달러, 6분의 1마일마다 0.25달러(마일당 1.50달러), 밤 23~6시에는 승객 1명당 0.50달러(앱은 1명으로 계산). 대기 1분에 0.30달러는 승객이 부탁해 기다릴 때의 값입니다. 회사에 따라 미터 대신 시가 정한 구역 요금을 쓰기도 하니 타기 전에 확인하세요.",
+      "source": "https://www.greenvillenc.gov/316/Manual-of-Fees-PDF",
+      "effective": "2025-08-11",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "North Carolina",
+          "NC"
+        ],
+        "cities": [
+          "Greenville",
+          "Winterville"
+        ]
+      },
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "US-PALMSPRINGS",
+      "country": "US",
+      "region": "팜스프링스·코첼라 밸리",
+      "regionEn": "PALM SPRINGS  COACHELLA VALLEY",
+      "population": 380000,
+      "lat": 33.77,
+      "lng": -116.4,
+      "radiusKm": 32,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 40.23,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 15,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 9.66,
+      "surcharges": [
+        {
+          "name": "Night 22-06",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 25,
+          "baseFare": 4
+        }
+      ],
+      "note": "코첼라 밸리(팜스프링스·팜데저트·인디오 등) 택시 요금입니다. 관리 기관 SunLine 홈페이지에 실린 택시 회사 세 곳이 모두 같습니다(2026-12-26 확인): 기본 4달러, 마일당 4달러(밤 22~6시 5달러), 대기 1시간 24달러. SunLine이 정한 최고 요금은 이보다 높아(마일당 12달러까지) 회사가 값을 바꿀 수 있으니 타기 전에 확인하세요. 팜스프링스 공항에서 타면 4달러가 더해지거나 4마일까지 25달러 정액이고, 음악 축제 날에는 행사장 출발에 35달러가 더해질 수 있습니다.",
+      "source": "https://www.sunline.org/services/taxi-services",
+      "effective": "2025-08-23",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "California",
+          "CA"
+        ],
+        "cities": [
+          "Palm Springs",
+          "Cathedral City",
+          "Palm Desert",
+          "Indio",
+          "La Quinta",
+          "Coachella",
+          "Desert Hot Springs",
+          "Rancho Mirage",
+          "Indian Wells",
+          "Thousand Palms",
+          "Thermal",
+          "Bermuda Dunes"
+        ]
+      },
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "US-SALEM-OR",
+      "country": "US",
+      "region": "세일럼(오리건)",
+      "regionEn": "SALEM  OREGON",
+      "population": 175535,
+      "lat": 44.9429,
+      "lng": -123.0351,
+      "radiusKm": 14,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 40.23,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 16.09,
+      "minFare": 15,
+      "surcharges": [],
+      "note": "세일럼(오리건)은 택시 회사마다 요금이 다릅니다. 세일럼·카이저에서 영업하는 A6 택시의 공시 요금을 참고값으로 씁니다(2026-12-26 확인): 기본 4달러, 마일당 4달러, 대기 1시간 40달러, 최저 15달러. 다른 회사는 값이 다를 수 있으니 타기 전에 확인하세요.",
+      "source": "https://a6taxi.com/rates/",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Oregon",
+          "OR"
+        ],
+        "cities": [
+          "Salem",
+          "Keizer"
+        ]
+      },
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "US-BILOXI",
+      "country": "US",
+      "region": "빌럭시",
+      "regionEn": "BILOXI",
+      "population": 49449,
+      "lat": 30.396,
+      "lng": -88.8853,
+      "radiusKm": 14,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 160.93,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 0.25,
+      "slowSpeedKmh": 19.31,
+      "surcharges": [],
+      "note": "빌럭시(미시시피) 일대의 택시 회사 John’s Lucky Cab이 공시한 요금을 참고값으로 씁니다(2026-12-26 확인): 처음 10분의 1마일 3.50달러, 그 뒤 10분의 1마일마다 0.25달러(마일당 2.50달러), 대기 1시간 30달러. 시 조례의 요금표는 확인하지 못했고 회사마다 값이 다를 수 있습니다.",
+      "source": "https://johnsluckycab.com/",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Mississippi",
+          "MS"
+        ],
+        "cities": [
+          "Biloxi",
+          "D'Iberville",
+          "Ocean Springs"
+        ]
+      },
+      "verified": "2026-12-22"
     },
     {
       "id": "MX-CHETUMAL",
