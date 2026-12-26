@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 653,
+  "version": 654,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -31049,6 +31049,54 @@
           "Nantou",
           "南投縣",
           "南投县"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "TW-PENGHU",
+      "country": "TW",
+      "region": "펑후",
+      "regionEn": "PENGHU",
+      "population": 107000,
+      "lat": 23.5654,
+      "lng": 119.58627,
+      "radiusKm": 25,
+      "currency": "TWD",
+      "symbol": "NT$",
+      "decimals": 0,
+      "baseFare": 120,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 200,
+          "fare": 5
+        }
+      ],
+      "timeUnitSec": 90,
+      "timeFare": 5,
+      "slowSpeedKmh": 5,
+      "surcharges": [
+        {
+          "name": "Night 23-06",
+          "startHour": 23,
+          "endHour": 6,
+          "percent": 11.1,
+          "baseFare": 120
+        }
+      ],
+      "note": "펑후현 공식 택시 요금입니다(2022년 5월 13일 현 공고, 펑후 공항 홈페이지 게시). 낮 6~23시: 처음 1km 120대만달러, 그 뒤 200m마다 5대만달러, 시속 5km 이하로 갈 때 90초마다 5대만달러. 밤 23~6시: 처음 834m 120대만달러, 그 뒤 180m마다 5대만달러(앱은 낮 요금의 11.1% 추가로 계산해 5대만달러쯤 차이 날 수 있습니다). 설 연휴와 태풍이 온 날에는 50대만달러가 더해지지만 반영하지 않았습니다.",
+      "source": "https://www.mkport.gov.tw/DefPage/index.aspx?MenuID=BECAF90FB8FC0DA3",
+      "effective": "2022-05-13",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Penghu County",
+          "Penghu",
+          "澎湖縣",
+          "澎湖县"
         ],
         "wholeRegion": true
       }
@@ -204140,6 +204188,52 @@
       }
     },
     {
+      "id": "BO-POTOSI",
+      "country": "BO",
+      "region": "포토시",
+      "regionEn": "POTOSÍ",
+      "population": 141251,
+      "lat": -19.58361,
+      "lng": -65.75306,
+      "radiusKm": 10,
+      "currency": "BOB",
+      "symbol": "Bs",
+      "symbolAfter": false,
+      "decimals": 2,
+      "baseFare": 8,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 1000000,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 0,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "포토시 택시는 미터기 없이 시내 정액으로 받습니다. 2026년 9월 시가 임시로 정한 최고 요금은 낮 8볼리비아노, 밤 10볼리비아노입니다. 밤이 몇 시부터인지 확인하지 못해 앱은 8볼리비아노로 계산합니다. 시청은 이 값을 승객 1명당 요금이라고 설명하므로, 여럿이 타면 사람 수만큼 낼 수 있습니다. 시내 밖은 따로 값을 정합니다.",
+      "source": "https://www.reduno.com.bo/noticias/potosi-y-sucre-fijan-tarifas-transitorias-para-el-transporte-publico-20269231211",
+      "source2": "https://radiokollasuyo.bo/2026/09/21/intervinieron-a-mas-de-300-taxis-para-que-cobren-los-8-bolivianos-establecidos/",
+      "effective": "2026-09-23",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Potosí",
+          "Potosi",
+          "Potosí Department",
+          "Potosi Department",
+          "Departamento de Potosí"
+        ],
+        "cities": [
+          "Potosí",
+          "Potosi"
+        ]
+      }
+    },
+    {
       "id": "US-LANCASTER-PA",
       "country": "US",
       "region": "랭커스터(펜실베이니아)",
@@ -206042,6 +206136,95 @@
           "Sepsiszentgyörgy"
         ]
       }
+    },
+    {
+      "id": "RO-HUNEDOARA",
+      "country": "RO",
+      "region": "후네도아라",
+      "regionEn": "HUNEDOARA",
+      "population": 69136,
+      "lat": 45.75,
+      "lng": 22.9,
+      "radiusKm": 7,
+      "currency": "RON",
+      "symbol": "lei",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.99,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 2.506,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 0.902,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 10,
+      "surcharges": [],
+      "note": "후네도아라 택시 회사(Mobyl Taxi)가 공시한 요금입니다(2026-12-26 확인): 기본 3.99레우, km당 3.99레우. 대기 요금은 루마니아에서 흔한 방식(시간당 km 요금의 10배)으로 어림했습니다. 밤 요금은 더 비쌀 수 있고 회사마다 값이 다르니 차 문에 적힌 값을 확인하세요.",
+      "source": "https://www.mobyltaxihunedoara.ro/ro/services",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Hunedoara County"
+        ],
+        "cities": [
+          "Hunedoara"
+        ]
+      },
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "RO-ZALAU",
+      "country": "RO",
+      "region": "절러우",
+      "regionEn": "ZALĂU",
+      "population": 52359,
+      "lat": 47.2,
+      "lng": 23.05,
+      "radiusKm": 7,
+      "currency": "RON",
+      "symbol": "lei",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.89,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 2.571,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 0.925,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 10,
+      "surcharges": [
+        {
+          "name": "Noapte",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 7.71
+        }
+      ],
+      "note": "절러우 택시 회사(Alo Taxi)가 공시한 요금입니다(2026-12-26 확인): 낮 기본 3.89레우, km당 3.89레우, 대기 1시간 38.90레우. 밤에는 4.19레우·4.19레우·41.90레우이고, 시 밖은 4.49레우·4.49레우·44.90레우입니다. 밤 시간대가 적혀 있지 않아 루마니아에서 흔한 22~6시로 계산합니다. 회사마다 값이 달라 차 문에 적힌 값을 확인하세요.",
+      "source": "https://alo-taxi.ro/",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Sălaj County",
+          "Salaj County",
+          "Sălaj",
+          "Salaj"
+        ],
+        "cities": [
+          "Zalău",
+          "Zalau"
+        ]
+      },
+      "verified": "2026-12-22"
     },
     {
       "id": "BG-SMOLYAN",
@@ -213707,6 +213890,218 @@
       }
     },
     {
+      "id": "MX-CHILPANCINGO",
+      "country": "MX",
+      "region": "칠판싱고",
+      "regionEn": "CHILPANCINGO",
+      "population": 187251,
+      "lat": 17.55228,
+      "lng": -99.50124,
+      "radiusKm": 10,
+      "currency": "MXN",
+      "symbol": "$",
+      "decimals": 2,
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "baseFare": 60,
+      "baseDistanceM": 2500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 500,
+          "fare": 5
+        }
+      ],
+      "surcharges": [],
+      "note": "게레로주 교통위원회가 정한 칠판싱고 택시 요금입니다(2026년 10월): 2.5km까지 60페소, 그 뒤 500m마다 5페소. 미터기가 없어 거리표로 받으니 타기 전에 값을 확인하세요. 정해진 요금보다 많이 받으면 처벌 대상입니다.",
+      "source": "https://www.elsoldechilpancingo.mx/2026/10/06/fijan-en-60-pesos-tarifa-minima-de-taxis-en-chilpancingo/",
+      "source2": "https://www.pulsoinformativoguerrero.com/2026/10/07/92544-rqetdm/",
+      "effective": "2026-10-06",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Guerrero"
+        ],
+        "cities": [
+          "Chilpancingo",
+          "Chilpancingo de los Bravo"
+        ]
+      },
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "MX-IGUALA",
+      "country": "MX",
+      "region": "이괄라",
+      "regionEn": "IGUALA",
+      "population": 118468,
+      "lat": 18.34479,
+      "lng": -99.53768,
+      "radiusKm": 8,
+      "currency": "MXN",
+      "symbol": "$",
+      "decimals": 2,
+      "timeUnitSec": 0,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "baseFare": 40,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 1000000,
+          "fare": 1
+        }
+      ],
+      "surcharges": [],
+      "note": "게레로주 교통위원회 북부 지부가 정한 이괄라 택시 요금입니다(2026년 5월 11일부터): 순환도로(Periférico) 안쪽은 40페소 정액. 순환도로 밖으로 나가면 정해진 값이 없어 기사와 타기 전에 값을 정해야 합니다.",
+      "source": "https://diario21.com.mx/este-lunes-aumentara-la-tarifa-de-transporte-publico/",
+      "source2": "https://www.interaccionnoticias.com.mx/?p=103165",
+      "effective": "2026-05-11",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Guerrero"
+        ],
+        "cities": [
+          "Iguala",
+          "Iguala de la Independencia"
+        ],
+        "exclude": [
+          "Igualapa"
+        ]
+      },
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "MX-MONCLOVA",
+      "country": "MX",
+      "region": "몽클로바",
+      "regionEn": "MONCLOVA",
+      "population": 215271,
+      "lat": 26.90687,
+      "lng": -101.42056,
+      "radiusKm": 8,
+      "currency": "MXN",
+      "symbol": "$",
+      "decimals": 2,
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "baseFare": 40,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 200,
+          "fare": 1
+        }
+      ],
+      "surcharges": [],
+      "note": "몽클로바시 교통국이 2026년 11월 30일에 밝힌 택시 요금입니다: 기본 40페소(가까운 거리는 이 값만), 거리에 따라 올라 시내에서 가장 먼 곳이 90페소쯤입니다. km당 값은 공개되지 않아 앱은 2km까지 40페소, 그 뒤 km당 5페소로 어림합니다. 시내에서 90페소보다 높게 나오면 90페소를 기준으로 보세요.",
+      "source": "https://eltiempomx.com/noticia/2026/advierten-sanciones-a-taxistas-por-cobros-excesivos-en-monclova.html",
+      "effective": "2026-11-30",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Coahuila",
+          "Coahuila de Zaragoza"
+        ],
+        "cities": [
+          "Monclova"
+        ]
+      },
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "MX-PIEDRASNEGRAS",
+      "country": "MX",
+      "region": "피에드라스네그라스",
+      "regionEn": "PIEDRAS NEGRAS",
+      "population": 150178,
+      "lat": 28.70007,
+      "lng": -100.52353,
+      "radiusKm": 10,
+      "currency": "MXN",
+      "symbol": "$",
+      "decimals": 2,
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "baseFare": 60,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 200,
+          "fare": 1
+        }
+      ],
+      "surcharges": [],
+      "note": "피에드라스네그라스시가 2026년 2월 3일에 확인한 택시 요금입니다: 거리에 따라 60 / 70 / 80페소이고 80페소가 최고입니다. 구역 경계가 공개되지 않아 앱은 3km까지 60페소, 그 뒤 km당 5페소로 어림합니다. 시내에서 80페소보다 높게 나오면 80페소를 기준으로 보세요.",
+      "source": "https://eltiempopiedrasnegras.mx/noticia/2026/ayuntamiento-niega-aumento-en-tarifas-de-taxi-y-llama-a-denunciar-abusos.html",
+      "effective": "2026-02-03",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Coahuila",
+          "Coahuila de Zaragoza"
+        ],
+        "cities": [
+          "Piedras Negras"
+        ]
+      },
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "MX-CARMEN",
+      "country": "MX",
+      "region": "시우다드델카르멘",
+      "regionEn": "CIUDAD DEL CARMEN",
+      "population": 191238,
+      "lat": 18.64592,
+      "lng": -91.82991,
+      "radiusKm": 12,
+      "currency": "MXN",
+      "symbol": "$",
+      "decimals": 2,
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "baseFare": 50,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 166.67,
+          "fare": 0.5
+        }
+      ],
+      "surcharges": [
+        {
+          "name": "NOCTURNA",
+          "startHour": 23,
+          "endHour": 6,
+          "percent": 10
+        }
+      ],
+      "note": "시우다드델카르멘 택시는 캄페체주 교통청이 정한 구역별 정액 요금입니다(2025년 1월): A구역(도심) 50페소, B구역 60페소, C구역 70페소. 앱은 구역 지도를 갖고 있지 않아 3km까지 50페소, 그 뒤 km당 3페소로 어림합니다. 시내에서 70페소보다 높게 나오면 구역 요금을 기준으로 보세요. 밤 23시부터 10%가 더해지며, 끝나는 시각은 공개되지 않아 6시로 봤습니다. 앱으로 부르면 밤에 10페소가 더해집니다.",
+      "source": "https://www.poresto.com/campeche/ciudad-carmen/2025/1/3/nuevas-tarifas-de-taxis-en-ciudad-del-carmen-iet-publica-ajustes-por-zona-y-horario-.html",
+      "effective": "2025-01",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Campeche"
+        ],
+        "cities": [
+          "Ciudad del Carmen",
+          "Carmen"
+        ]
+      },
+      "verified": "2026-12-22"
+    },
+    {
       "id": "IN-ODISHA",
       "country": "IN",
       "region": "오디샤주",
@@ -214083,6 +214478,70 @@
         "cities": [
           "Mazara del Vallo",
           "Mazara II"
+        ]
+      }
+    },
+    {
+      "id": "IT-MARSALA",
+      "country": "IT",
+      "region": "마르살라",
+      "regionEn": "MARSALA",
+      "population": 77915,
+      "lat": 37.7992,
+      "lng": 12.4367,
+      "radiusKm": 8,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.56,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 2000,
+          "unitM": 93.46,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 56.18,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 15.15,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 13.35,
+      "minFare": 7.13,
+      "surcharges": [
+        {
+          "name": "NOTTURNO",
+          "startHour": 22,
+          "endHour": 6,
+          "flat": 2
+        },
+        {
+          "name": "FESTIVO",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "flat": 1.5
+        }
+      ],
+      "note": "마르살라 택시 회사가 공시한 요금입니다(2024년 11월 물가 반영): 기본 3.56유로, 최저 7.13유로, 옛 시가지 안 km당 1.07유로, 그 밖은 km당 1.78유로, 정차 1시간 23.76유로. 앱은 처음 2km를 시가지 요금으로 보고 그 뒤를 바깥 요금으로 계산합니다. 밤 2유로와 일요일·공휴일 1.50유로 추가는 다른 회사가 올린 예전 공식 표의 값입니다(휴일 밤은 2.50유로). 전화 호출은 1.78유로가 더해지고, 비르지 공항은 35유로 정액입니다.",
+      "source": "https://www.taximarsala.it/",
+      "source2": "https://www.marsalataxiservice.it/",
+      "effective": "2024-11",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Sicily",
+          "Sicilia"
+        ],
+        "cities": [
+          "Marsala"
         ]
       }
     },
