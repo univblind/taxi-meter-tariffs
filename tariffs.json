@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 652,
+  "version": 653,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -173896,9 +173896,25 @@
       "timeUnitSec": 3600,
       "timeFare": 0,
       "slowSpeedKmh": 0,
-      "surcharges": [],
-      "note": "바랑카베르메하 택시는 구역별 정액 요금입니다(2026년 Decreto 044): 시내 다섯 구역 7,800~9,700페소. 앱은 구역 지도를 갖고 있지 않아 3km까지 7,800페소, 그 뒤 km당 400페소로 어림합니다. 시내에서는 공식 요금 중 가장 비싼 9,700페소보다 높게 나오면 정해진 요금을 기준으로 보세요. 공항은 30,000페소, 엘센트로는 40,000페소입니다.",
-      "source": "https://www.corrillos.com.co/alcaldia-de-barrancabermeja-fijo-nuevas-tarifas-oficiales-de-taxi/",
+      "surcharges": [
+        {
+          "name": "Recargo nocturno",
+          "startHour": 20,
+          "endHour": 5,
+          "flat": 500
+        },
+        {
+          "name": "Recargo dominical/festivo",
+          "startHour": 5,
+          "endHour": 20,
+          "days": [
+            0
+          ],
+          "flat": 500
+        }
+      ],
+      "note": "바랑카베르메하 택시는 구역별 정액 요금입니다(2026년 Decreto 044): 시내 다섯 구역 7,800~9,700페소. 앱은 구역 지도를 갖고 있지 않아 3km까지 7,800페소, 그 뒤 km당 400페소로 어림합니다. 시내에서는 공식 요금 중 가장 비싼 9,700페소보다 높게 나오면 정해진 요금을 기준으로 보세요. 밤과 일요일·공휴일, 앱·무전 호출에는 500페소가 더해집니다(밤 시간은 2024년 시장령의 20~5시로 계산). 공항은 30,000페소, 엘센트로는 40,000페소입니다.",
+      "source": "https://www.barrancabermeja.gov.co/publicaciones/3866/la-alcaldia-distrital-establecio-las-nuevas-tarifas-para-el-servicio-publico-de-taxi-en-el-distrito/",
       "effective": "2026-02",
       "confidence": "low",
       "match": {
@@ -173909,7 +173925,9 @@
         "cities": [
           "Barrancabermeja"
         ]
-      }
+      },
+      "verified": "2026-12-22",
+      "source2": "https://www.corrillos.com.co/alcaldia-de-barrancabermeja-fijo-nuevas-tarifas-oficiales-de-taxi/"
     },
     {
       "id": "CO-RIOHACHA",
@@ -195339,6 +195357,338 @@
       "source2": "https://periodismopublico.com/tarifas-de-transporte-entre-soacha-y-bogota-por-la-autopista-sur"
     },
     {
+      "id": "CO-CARTAGO",
+      "country": "CO",
+      "region": "카르타고",
+      "regionEn": "CARTAGO",
+      "population": 134972,
+      "lat": 4.7454,
+      "lng": -75.91247,
+      "radiusKm": 9,
+      "currency": "COP",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 0,
+      "baseFare": 7000,
+      "baseDistanceM": 2500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 130,
+          "fare": 160
+        }
+      ],
+      "timeUnitSec": 34.29,
+      "timeFare": 160,
+      "slowSpeedKmh": 13.65,
+      "surcharges": [
+        {
+          "name": "Recargo nocturno",
+          "startHour": 20,
+          "endHour": 5,
+          "flat": 1400
+        },
+        {
+          "name": "Recargo dominical/festivo",
+          "startHour": 5,
+          "endHour": 20,
+          "days": [
+            0
+          ],
+          "flat": 1400
+        }
+      ],
+      "note": "카르타고 시장령 096호(2026년 3월 10일) 원문을 확인했습니다. 기본 3,000페소에 2,500m까지 100m마다 160페소라서 처음 2,500m는 최저 요금 7,000페소이고, 그 뒤 130m마다 160페소, 대기 30초마다 140페소입니다. 밤 20~5시와 일요일·공휴일에는 1,400페소가 더해집니다. 공항으로 가면 2,500페소가 더해집니다(반영하지 않음).",
+      "source": "https://cartago.gov.co/wp-content/uploads/2026/03/DECRETO-No.-096-POR-MEDIO-DEL-CUAL-SE-FIJAN-LAS-TARIFAS-PARA-EL-SERVICIO-PUBLICO-DE-TRANSPORTE.pdf",
+      "effective": "2026-04-06",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Valle del Cauca",
+          "Valle del Cauca Department"
+        ],
+        "cities": [
+          "Cartago"
+        ]
+      }
+    },
+    {
+      "id": "CO-SOGAMOSO",
+      "country": "CO",
+      "region": "소가모소",
+      "regionEn": "SOGAMOSO",
+      "population": 111336,
+      "lat": 5.71434,
+      "lng": -72.93391,
+      "radiusKm": 9,
+      "currency": "COP",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 0,
+      "baseFare": 6800,
+      "baseDistanceM": 2400,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 81.08,
+      "timeFare": 100,
+      "slowSpeedKmh": 4.44,
+      "surcharges": [
+        {
+          "name": "Recargo nocturno",
+          "startHour": 20,
+          "endHour": 5,
+          "flat": 500
+        },
+        {
+          "name": "Recargo dominical/festivo",
+          "startHour": 5,
+          "endHour": 20,
+          "days": [
+            0
+          ],
+          "flat": 500
+        }
+      ],
+      "note": "소가모소 결정 0926호(2026년 3월 31일)의 택시 요금입니다(지역 신문에 실린 내용을 확인). 처음 2,400m까지 6,800페소, 그 뒤 100m마다 100페소, 대기 1분에 74페소. 밤 20~5시와 공휴일에는 500페소가 더해집니다(일요일도 같다고 보고 계산합니다). 한 시간 대절은 25,000페소입니다.",
+      "source": "https://boyaca7dias.com.co/2026/04/10/sogamoso-inicio-la-implementacion-del-taximetro-con-periodo-pedagogico-hasta-mayo/",
+      "effective": "2026-04-05",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Boyacá",
+          "Boyaca",
+          "Boyacá Department",
+          "Boyaca Department"
+        ],
+        "cities": [
+          "Sogamoso"
+        ]
+      }
+    },
+    {
+      "id": "CO-DUITAMA",
+      "country": "CO",
+      "region": "두이타마",
+      "regionEn": "DUITAMA",
+      "population": 92040,
+      "lat": 5.8245,
+      "lng": -73.03408,
+      "radiusKm": 8,
+      "currency": "COP",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 0,
+      "baseFare": 7000,
+      "baseDistanceM": 2500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Tarifa nocturna",
+          "startHour": 19,
+          "endHour": 6,
+          "flat": 500
+        }
+      ],
+      "note": "두이타마 택시는 구역별 정액 요금입니다(시장령 033호, 2026년 1월 16일). 낮/밤(19~6시): 1구역 7,000/7,500페소, 2구역 7,900/8,600, 특별 구역 8,600/9,200, 3구역 10,200/10,900, 4구역 12,600/13,100페소, 바깥 노선 15,000~23,300페소. 앱은 구역 지도를 갖고 있지 않아 2.5km까지 7,000페소, 그 뒤 km당 1,000페소로 어림합니다. 시내에서 4구역 요금보다 높게 나오면 정해진 요금을 기준으로 보세요. 성목요일·성금요일과 12월 16~31일에는 600페소가 더해집니다. 한 시간 대절은 36,100페소입니다.",
+      "source": "https://github.com/sebasgao05/duitama-taxi-pricing",
+      "effective": "2026-01-16",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Boyacá",
+          "Boyaca",
+          "Boyacá Department",
+          "Boyaca Department"
+        ],
+        "cities": [
+          "Duitama"
+        ]
+      }
+    },
+    {
+      "id": "CO-PITALITO",
+      "country": "CO",
+      "region": "피탈리토",
+      "regionEn": "PITALITO",
+      "population": 135711,
+      "lat": 1.85371,
+      "lng": -76.05071,
+      "radiusKm": 9,
+      "currency": "COP",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 0,
+      "baseFare": 7500,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 125,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Recargo nocturno",
+          "startHour": 20,
+          "endHour": 5,
+          "flat": 500
+        },
+        {
+          "name": "Recargo dominical/festivo",
+          "startHour": 5,
+          "endHour": 20,
+          "days": [
+            0
+          ],
+          "flat": 500
+        }
+      ],
+      "note": "피탈리토 택시는 구역별 정액 요금입니다(결정 010호, 2026년 1월 26일): 시내 기본 7,500페소, 먼 구역 8,700·9,200·12,200페소, 공항 16,500페소. 밤 20~5시와 일요일·공휴일에는 500페소가 더해집니다. 앱은 구역 지도를 갖고 있지 않아 3km까지 7,500페소, 그 뒤 km당 800페소로 어림합니다. 시내에서 12,200페소보다 높게 나오면 정해진 요금을 기준으로 보세요.",
+      "source": "https://hjdoblekpitalito.com/post/pitalito-actualiza-sus-tarifas-de-taxi-ajustandose-a-la-inflacion-y-las-condiciones-de-movilidad-las-nuevas-tarifas-ya-estan-en-vigor",
+      "effective": "2026-01-26",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Huila",
+          "Huila Department"
+        ],
+        "cities": [
+          "Pitalito"
+        ]
+      }
+    },
+    {
+      "id": "CO-OCANA",
+      "country": "CO",
+      "region": "오카냐",
+      "regionEn": "OCAÑA",
+      "population": 101158,
+      "lat": 8.23773,
+      "lng": -73.35604,
+      "radiusKm": 8,
+      "currency": "COP",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 0,
+      "baseFare": 10000,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Tarifa nocturna",
+          "startHour": 20,
+          "endHour": 5,
+          "flat": 2000
+        }
+      ],
+      "note": "오카냐 택시는 구역별 정액 요금입니다(시장령 005호, 2026년 1월 26일 시행): 시내 낮 10,000페소, 밤 12,000페소, 시우다델라 노르테·버스터미널 12,000페소, 대학교·바타욘 산탄데르 14,000페소, 주변 마을 24,000페소. 앱은 3km까지 10,000페소, 그 뒤 km당 1,000페소로 어림합니다. 밤 요금 시간이 발표에 없어 콜롬비아에서 흔한 20~5시로 가정했습니다.",
+      "source": "https://ocananortedesantander.micolombiadigital.gov.co/noticias/alcaldia-de-ocana-fija-nuevas-tarifas-del-transporte",
+      "source2": "https://www.laopinion.co/ocana/alzas-en-las-tarifas-del-transporte-desatan-polemica-en-ocana",
+      "effective": "2026-01-26",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Norte de Santander",
+          "Norte de Santander Department",
+          "North Santander"
+        ],
+        "cities": [
+          "Ocaña",
+          "Ocana"
+        ]
+      }
+    },
+    {
+      "id": "CO-FACATATIVA",
+      "country": "CO",
+      "region": "파카타티바",
+      "regionEn": "FACATATIVÁ",
+      "population": 141762,
+      "lat": 4.81367,
+      "lng": -74.35453,
+      "radiusKm": 8,
+      "currency": "COP",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 0,
+      "baseFare": 7000,
+      "baseDistanceM": 6000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Tarifa nocturna",
+          "startHour": 18,
+          "endHour": 6,
+          "flat": 850
+        },
+        {
+          "name": "Tarifa dominical/festiva",
+          "startHour": 6,
+          "endHour": 18,
+          "days": [
+            0
+          ],
+          "flat": 850
+        }
+      ],
+      "note": "파카타티바 택시는 시내 정액 요금입니다(시장령 125호, 2026년 5월 21일, 공식 요금표 사진 확인): 월~토 6~18시 7,000페소, 밤 18~6시와 일요일·공휴일 종일 7,850페소. 전화로 부르면 낮에도 7,850페소입니다. 앱은 6km까지 정액으로 보여 주고, 그보다 먼 시외 요금은 정해진 값을 찾지 못해 km당 1,000페소로 어림합니다.",
+      "source": "https://www.mutantes.tv/2026/05/22/polemica-en-facatativa-por-aumento-de-la-tarifa-del-transporte-publico/",
+      "effective": "2026-05-21",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Cundinamarca",
+          "Cundinamarca Department"
+        ],
+        "cities": [
+          "Facatativá",
+          "Facatativa"
+        ]
+      }
+    },
+    {
       "id": "PT-MADEIRA",
       "country": "PT",
       "region": "마데이라 제도(푼샬)",
@@ -205643,6 +205993,57 @@
       }
     },
     {
+      "id": "RO-SFANTUGHEORGHE",
+      "country": "RO",
+      "region": "스픈투게오르게",
+      "regionEn": "SFÂNTU GHEORGHE",
+      "population": 50080,
+      "lat": 45.86667,
+      "lng": 25.78333,
+      "radiusKm": 8,
+      "currency": "RON",
+      "symbol": "lei",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 2.174,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 0.783,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 10,
+      "surcharges": [
+        {
+          "name": "Noapte",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50
+        }
+      ],
+      "note": "스픈투게오르게 시의회가 2023년 10월 26일에 정한 택시 최고 요금입니다: 낮 km당 4.60레우, 밤 6.90레우(지역 신문 확인, 그 뒤 바뀌었다는 발표는 찾지 못했습니다). 회사에 따라 이보다 쌀 수 있습니다. 시작·대기 요금은 루마니아 택시법의 계산법을 따랐습니다. 밤 시간은 22~6시로 계산합니다.",
+      "source": "https://covasnamedia.ro/actualitate/s-a-aprobat-majorarea-tarifului-maximal-la-taxi-in-sfantu-gheorghe",
+      "effective": "2023-10-26",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Covasna",
+          "Covasna County",
+          "Județul Covasna"
+        ],
+        "cities": [
+          "Sfântu Gheorghe",
+          "Sfantu Gheorghe",
+          "Sepsiszentgyörgy"
+        ]
+      }
+    },
+    {
       "id": "BG-SMOLYAN",
       "country": "BG",
       "region": "스몰랸",
@@ -206008,6 +206409,132 @@
           "Nova Iguaçu",
           "Nova Iguacu"
         ]
+      }
+    },
+    {
+      "id": "BR-LIMEIRA",
+      "country": "BR",
+      "region": "리메이라",
+      "regionEn": "LIMEIRA",
+      "population": 291869,
+      "lat": -22.56472,
+      "lng": -47.40167,
+      "radiusKm": 10,
+      "currency": "BRL",
+      "symbol": "R$",
+      "decimals": 2,
+      "baseFare": 5.9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 19.61,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 9.47,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 7.45,
+      "surcharges": [
+        {
+          "name": "Bandeira 2",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 27.45,
+          "baseFare": 5.9
+        },
+        {
+          "name": "Bandeira 2 (domingo/feriado)",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 27.45,
+          "baseFare": 5.9
+        }
+      ],
+      "note": "리메이라 시장령 214호(2025년 8월 21일)의 택시 요금입니다(시 관보 내용을 검색으로 확인). 기본 5.90헤알, km당 5.10헤알(반데이라 1)·6.50헤알(반데이라 2), 대기 시간당 38헤알. 반데이라 2 시간은 자료에 없어 밤 22~6시와 일요일로 가정했습니다.",
+      "source": "https://ecrie.com.br/Sistema/Conteudos/DiarioOficial/upload/u_137_28082025171521.pdf",
+      "effective": "2025-08-21",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "São Paulo",
+          "State of São Paulo",
+          "Estado de São Paulo",
+          "Estado do São Paulo",
+          "Estado da São Paulo",
+          "SP"
+        ],
+        "cities": [
+          "Limeira"
+        ]
+      }
+    },
+    {
+      "id": "BR-POCOSDECALDAS",
+      "country": "BR",
+      "region": "포수스지칼다스",
+      "regionEn": "POÇOS DE CALDAS",
+      "population": 172339,
+      "lat": -21.78778,
+      "lng": -46.56139,
+      "radiusKm": 11,
+      "currency": "BRL",
+      "symbol": "R$",
+      "decimals": 2,
+      "baseFare": 8.22,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 20.37,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 22.47,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 3.26,
+      "surcharges": [
+        {
+          "name": "Bandeira 2",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 33.81,
+          "baseFare": 8.22
+        },
+        {
+          "name": "Bandeira 2 (domingo/feriado)",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 33.81,
+          "baseFare": 8.22
+        }
+      ],
+      "note": "포수스지칼다스 시장령 14.413호(2023년 9월)의 택시 요금으로, 확인된 가장 최근 값입니다. 기본 8.22헤알, km당 4.91헤알(반데이라 1)·6.57헤알(반데이라 2), 대기 시간당 16.02헤알. 반데이라 2는 밤과 일요일·공휴일에 쓰며, 정확한 시간을 찾지 못해 22~6시로 가정했습니다. 시의회에서 요금 규칙을 바꾸는 법안을 심사하고 있습니다.",
+      "source": "https://pocosdecaldas.mg.gov.br/noticias/aprovada-novas-tarifas-para-os-servicos-de-taxi/",
+      "effective": "2023-09",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Minas Gerais",
+          "State of Minas Gerais",
+          "MG"
+        ],
+        "cities": [
+          "Poços de Caldas",
+          "Pocos de Caldas"
+        ]
+      },
+      "review": {
+        "on": "2027-02-15",
+        "why": "포수스지칼다스 택시 법안(PL 14/2026) 통과와 새 요금 확인"
       }
     },
     {
@@ -213502,6 +214029,64 @@
       }
     },
     {
+      "id": "IT-MAZARA",
+      "country": "IT",
+      "region": "마차라델발로",
+      "regionEn": "MAZARA DEL VALLO",
+      "population": 51534,
+      "lat": 37.65535,
+      "lng": 12.58986,
+      "radiusKm": 8,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 7,
+      "baseDistanceM": 7000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 24,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 15,
+      "surcharges": [
+        {
+          "name": "NOTTURNO",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 20
+        },
+        {
+          "name": "FESTIVO",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 20
+        }
+      ],
+      "note": "마차라델발로시 공식 사이트의 택시 요금표를 확인했습니다. 처음 7km까지 최저 요금 7유로(출발 요금 3유로 포함), 그 뒤 km당 1유로, 정차 1시간 15유로(1분 0.25유로). 밤 22~6시와 일요일·공휴일에는 20%가 더해집니다. 정액 요금: 룽고마레 마치니 승차장과 팔레르모·공항행 버스 정류장·병원·톤나렐라 해변 사이 10유로(6~22시), 비르지 공항 60유로+통행료 1유로, 60세 이상과 밤에 타는 여성은 시내 10유로. 두 번째 짐부터 1유로, 반려동물 2유로는 반영하지 않았습니다.",
+      "source": "https://www.comune.mazaradelvallo.tp.it/it/page/taxi",
+      "effective": "2025-05-19",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Sicily",
+          "Sicilia"
+        ],
+        "cities": [
+          "Mazara del Vallo",
+          "Mazara II"
+        ]
+      }
+    },
+    {
       "id": "GB-CORBY",
       "country": "GB",
       "region": "노스노샘프턴셔(코비·케터링·웰링버러)",
@@ -213869,6 +214454,66 @@
         "cities": [
           "Świdnica",
           "Swidnica"
+        ]
+      }
+    },
+    {
+      "id": "PL-ZGIERZ",
+      "country": "PL",
+      "region": "즈기에시",
+      "regionEn": "ZGIERZ",
+      "population": 58036,
+      "lat": 51.85561,
+      "lng": 19.40623,
+      "radiusKm": 5,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 11,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 7.2,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 16.67,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 33.33,
+          "baseFare": 11
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 33.33,
+          "baseFare": 11
+        }
+      ],
+      "note": "즈기에시 택시 회사 Taxi Omega가 공시한 요금입니다: 기본 11즈워티, km당 3즈워티, 밤 22~6시와 일요일·공휴일 km당 4즈워티, 대기 시간당 50즈워티. 시 밖은 km당 6즈워티(밤·휴일 8즈워티)로 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://www.taxizgierz.pl/cennik-uslug/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Łódź Voivodeship",
+          "Lodz Voivodeship",
+          "Łódzkie",
+          "Województwo łódzkie"
+        ],
+        "cities": [
+          "Zgierz"
         ]
       }
     },
@@ -216492,6 +217137,55 @@
         "cities": [
           "Río Cuarto",
           "Rio Cuarto"
+        ]
+      }
+    },
+    {
+      "id": "AR-ZARATE",
+      "country": "AR",
+      "region": "사라테",
+      "regionEn": "ZÁRATE",
+      "population": 99061,
+      "lat": -34.09584,
+      "lng": -59.02423,
+      "radiusKm": 9,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 2700,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 140
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Tarifa nocturna",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 20
+        }
+      ],
+      "note": "사라테 시장령 150/25호의 택시 요금입니다(2025년 4월 1일 시행). 낮 기본 2,700페소, 100m마다 140페소, 밤 기본 3,240페소, 100m마다 168페소. 그 뒤 새 요금 발표를 찾지 못했고 물가가 많이 올라 실제 요금은 더 높을 수 있습니다. 밤 요금 시간이 기사에 없어 22~6시로 가정했고, 대기 요금은 나와 있지 않아 더하지 않습니다.",
+      "source": "https://impactolocal.com.ar/actualizaron-las-tarifas-de-taxis-en-zarate-2",
+      "effective": "2025-04-01",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Buenos Aires",
+          "Buenos Aires Province",
+          "Provincia de Buenos Aires"
+        ],
+        "cities": [
+          "Zárate",
+          "Zarate"
         ]
       }
     },
