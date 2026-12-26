@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 650,
+  "version": 651,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -104143,7 +104143,8 @@
       },
       "lat": 44.4056,
       "lng": 8.9463,
-      "radiusKm": 12
+      "radiusKm": 12,
+      "minFarePlusFlat": true
     },
     {
       "id": "IT-VERONA",
@@ -104839,7 +104840,8 @@
           "Maserà di Padova",
           "Terrassa Padovana"
         ]
-      }
+      },
+      "minFarePlusFlat": true
     },
     {
       "id": "IT-MODENA",
@@ -105263,7 +105265,8 @@
           "Bolzano",
           "Tione di Trento"
         ]
-      }
+      },
+      "minFarePlusFlat": true
     },
     {
       "id": "IT-TRIESTE",
@@ -105372,7 +105375,8 @@
           "Koper",
           "Gorizia"
         ]
-      }
+      },
+      "minFarePlusFlat": true
     },
     {
       "id": "IT-FERRARA",
@@ -107311,7 +107315,8 @@
           "Ferrara",
           "Padova"
         ]
-      }
+      },
+      "minFarePlusFlat": true
     },
     {
       "id": "IT-LECCO",
@@ -194939,7 +194944,7 @@
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 19.61,
+          "unitM": 16.29,
           "fare": 100
         }
       ],
@@ -194947,10 +194952,10 @@
       "timeFare": 0,
       "slowSpeedKmh": 0,
       "surcharges": [],
-      "note": "서칼리만탄주(폰티아낙) 참고 요금입니다. 이 지역 미터 택시의 요금표는 찾지 못해, 이 주의 자체 결정(2026년)은 원문을 확인하지 못했고, 정부가 자바·수마트라·발리 밖에 정한 전국 기준 앱 호출 택시 요금(km당 최저 3,700~최고 6,500루피아)의 가운데 값인 km당 5,100루피아로 어림합니다. km당 최고 요금을 넘게 부르면 비싼 값입니다. 앱 회사의 이용료·통행료·주차비는 따로 붙을 수 있습니다.",
-      "source": "https://katadata.co.id/digital/startup/6863a5d9714bd/aturan-lengkap-tarif-ojol-dan-taksi-online-antar-penumpang-makanan-barang",
-      "effective": "2018",
-      "verified": "2026-12-21",
+      "note": "서칼리만탄주(폰티아낙) 참고 요금입니다. 이 지역 미터 택시의 요금표는 찾지 못해, 주지사가 정한(2026년 7월 14일 결정 767/DISHUB/2026호) 앱 호출 택시 요금(km당 최저 5,580~최고 6,696루피아)의 가운데 값인 km당 약 6,140루피아로 어림합니다. km당 최고 요금을 넘게 부르면 비싼 값입니다. 앱 회사의 이용료·통행료·주차비는 따로 붙을 수 있습니다.",
+      "source": "https://dishub.kalbarprov.go.id/post/keputusan-gubernur-kalimantan-barat-nomor-767-dishub-2026-tentang-tarif-penyelenggaraan-layanan-angkutan-sewa-khusus-berbasis-aplikasi",
+      "effective": "2026-07-14",
+      "verified": "2026-12-22",
       "confidence": "low",
       "match": {
         "regions": [
@@ -218441,6 +218446,109 @@
         ],
         "rural": true,
         "manual": true
+      }
+    },
+    {
+      "id": "ID-R-SUMATRA",
+      "country": "ID",
+      "region": "수마트라(잠비·벵쿨루·아체·방카블리퉁)",
+      "regionEn": "JAMBI  SUMATRA",
+      "population": 635000,
+      "lat": -1.6101,
+      "lng": 103.6131,
+      "radiusKm": 60,
+      "currency": "IDR",
+      "symbol": "Rp",
+      "decimals": 0,
+      "baseFare": 0,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 21.05,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "수마트라(잠비·벵쿨루·아체·방카블리퉁) 참고 요금입니다. 이 지역 미터 택시의 요금표와 주지사 결정은 찾지 못해, 정부가 수마트라·자바·발리에 정한 전국 기준 앱 호출 택시 요금(km당 최저 3,500~최고 6,000루피아)의 가운데 값인 km당 4,750루피아로 어림합니다. km당 최고 요금을 넘게 부르면 비싼 값입니다. 앱 회사의 이용료·통행료·주차비는 따로 붙을 수 있습니다.",
+      "source": "https://katadata.co.id/digital/startup/6863a5d9714bd/aturan-lengkap-tarif-ojol-dan-taksi-online-antar-penumpang-makanan-barang",
+      "effective": "2018",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Jambi",
+          "Bengkulu",
+          "Aceh",
+          "Bangka Belitung",
+          "Bangka-Belitung",
+          "Bangka-Belitung Islands",
+          "Bangka Belitung Islands",
+          "Kepulauan Bangka Belitung"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "ID-R-JABAR",
+      "country": "ID",
+      "region": "서자바·반튼(타식말라야·치르본·세랑)",
+      "regionEn": "TASIKMALAYA  WEST JAVA",
+      "population": 771000,
+      "lat": -7.3274,
+      "lng": 108.2207,
+      "radiusKm": 60,
+      "currency": "IDR",
+      "symbol": "Rp",
+      "decimals": 0,
+      "baseFare": 0,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 21.05,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "서자바·반튼(타식말라야·치르본·세랑) 참고 요금입니다. 이 지역 미터 택시의 요금표와 주지사 결정은 찾지 못해, 정부가 수마트라·자바·발리에 정한 전국 기준 앱 호출 택시 요금(km당 최저 3,500~최고 6,000루피아)의 가운데 값인 km당 4,750루피아로 어림합니다. km당 최고 요금을 넘게 부르면 비싼 값입니다. 앱 회사의 이용료·통행료·주차비는 따로 붙을 수 있습니다.",
+      "source": "https://katadata.co.id/digital/startup/6863a5d9714bd/aturan-lengkap-tarif-ojol-dan-taksi-online-antar-penumpang-makanan-barang",
+      "effective": "2018",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "West Java",
+          "Jawa Barat",
+          "Banten"
+        ],
+        "cities": [
+          "Serang",
+          "Cilegon",
+          "Pandeglang",
+          "Rangkasbitung",
+          "Lebak",
+          "Tasikmalaya",
+          "Cirebon",
+          "Sukabumi",
+          "Garut",
+          "Ciamis",
+          "Kuningan",
+          "Majalengka",
+          "Indramayu",
+          "Subang",
+          "Sumedang",
+          "Purwakarta",
+          "Karawang",
+          "Cianjur",
+          "Pangandaran"
+        ]
       }
     }
   ]
