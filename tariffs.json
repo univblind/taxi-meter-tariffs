@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 655,
+  "version": 656,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -146697,23 +146697,23 @@
       "currency": "USD",
       "symbol": "$",
       "decimals": 2,
-      "baseFare": 3.5,
+      "baseFare": 4.35,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 178.82,
-          "fare": 0.38
+          "unitM": 160.93,
+          "fare": 0.46
         }
       ],
-      "timeUnitSec": 45.6,
-      "timeFare": 0.38,
-      "slowSpeedKmh": 14.12,
+      "timeUnitSec": 45,
+      "timeFare": 0.46,
+      "slowSpeedKmh": 12.87,
       "surcharges": [],
-      "note": "리노 택시 요금입니다(2023-01-23 기준). 기본 3.50달러, km당 2.13달러, 대기 시간당 30달러입니다. 네바다주 교통당국이 승인한 Whittlesea Checker Taxi 회사의 요금입니다(2023년 1월). 다른 회사는 조금 다를 수 있습니다. 공항 출발은 공항 이용료, 카드 결제는 3달러가 붙고, 3% 운송 부담금이 더해집니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://nta.nv.gov/uploadedFiles/ntanvgov/content/Carriers/Tariffs/T_to/Whittlesea_Taxi_Platinum_Series_2118-tar.pdf",
-      "effective": "2023-01-23",
-      "verified": "2026-12-19",
+      "note": "리노·스파크스 택시 요금입니다. 네바다주 교통당국이 승인한 리노-스파크스캡과 옐로캡·스타·디럭스 택시의 요금표가 모두 같습니다(2024-07-11 시행): 기본 4.35달러, 10분의 1마일마다 0.46달러(마일당 4.60달러), 대기 1시간 36.80달러. 휘틀시 체커 택시는 2023년 요금(기본 3.50달러, 9분의 1마일마다 0.38달러, 대기 1시간 30달러)으로 조금 쌉니다. 공항에서 타면 공항 이용료, 카드로 내면 3달러가 더해집니다.",
+      "source": "https://www.nta.nv.gov/siteassets/carriers/tariffs/tar---p-to-s/Reno_Sparks_Cab_Co_1025-tar.pdf",
+      "effective": "2024-07-11",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -177527,6 +177527,187 @@
           "شیراز"
         ]
       }
+    },
+    {
+      "id": "IR-YAZD",
+      "country": "IR",
+      "region": "야즈드",
+      "regionEn": "YAZD",
+      "population": 529673,
+      "lat": 31.8974,
+      "lng": 54.3569,
+      "radiusKm": 20,
+      "currency": "IRR",
+      "symbol": "ریال",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "baseFare": 200000,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 41.67,
+          "fare": 5000
+        }
+      ],
+      "timeUnitSec": 14.17,
+      "timeFare": 5000,
+      "slowSpeedKmh": 10.59,
+      "note": "야즈드의 무전·전화 택시 요금입니다(이란력 1405년, 야즈드시 교통국장 발표, 이란 국영방송 2026년 5월): 기본 200,000리알, 1km에 120,000리알, 대기 1분에 21,170리알. 길에서 잡아 여럿이 타는 합승 택시는 처음 1km 90,000리알, 그 뒤 1km에 30,000리알로 훨씬 쌉니다.",
+      "source": "https://www.iribnews.ir/fa/news/5799638/",
+      "effective": "2026-05-20",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Yazd",
+          "Yazd Province",
+          "استان یزد",
+          "یزد"
+        ],
+        "cities": [
+          "Yazd",
+          "یزد"
+        ],
+        "wholeRegion": true
+      },
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "IR-MIYANEH",
+      "country": "IR",
+      "region": "미야네",
+      "regionEn": "MIYANEH",
+      "population": 98973,
+      "lat": 37.4211,
+      "lng": 47.715,
+      "radiusKm": 8,
+      "currency": "IRR",
+      "symbol": "ریال",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "baseFare": 700000,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 125,
+          "fare": 10000
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "note": "미야네 시의회가 정한 전화 택시 구역 요금입니다(2026-09-23 시행). 같은 구역 안 700,000리알, 이웃 구역 800,000~900,000리알, 시내를 가로지르면 900,000~950,000리알, 시 외곽 1,050,000~1,500,000리알이고 낮과 밤이 같습니다. 앱은 거리로 어림하므로 정확한 값은 구역 요금표를 따르세요. 가는 길에 들르거나 길을 바꾸면 250,000리알이 더해집니다.",
+      "source": "https://vom.ir/miyanehtaxi/posts/153493",
+      "effective": "2026-09-23",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "East Azerbaijan",
+          "East Azerbaijan Province",
+          "استان آذربایجان شرقی",
+          "آذربایجان شرقی"
+        ],
+        "cities": [
+          "Miyaneh",
+          "Mianeh",
+          "Meyaneh",
+          "میانه"
+        ]
+      },
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "IR-MAHABAD",
+      "country": "IR",
+      "region": "마하바드",
+      "regionEn": "MAHABAD",
+      "population": 168393,
+      "lat": 36.7631,
+      "lng": 45.7222,
+      "radiusKm": 10,
+      "currency": "IRR",
+      "symbol": "ریال",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "baseFare": 700000,
+      "baseDistanceM": 5000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 250,
+          "fare": 10000
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "note": "마하바드 전화 택시 요금입니다(2026-09-23 시행): 시내 700,000리알. 온라인 콜센터(1830)는 더 가는 1km마다 40,000리알, 기다리는 1분마다 14,000리알이 붙습니다. 앱은 5km까지를 시내로 보고 계산하며 대기 요금은 넣지 않았습니다. 여럿이 타는 순환 합승 택시는 200,000리알입니다.",
+      "source": "https://balviz.ir/26429/",
+      "effective": "2026-09-23",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "West Azerbaijan",
+          "West Azerbaijan Province",
+          "استان آذربایجان غربی",
+          "آذربایجان غربی"
+        ],
+        "cities": [
+          "Mahabad",
+          "Mahābād",
+          "مهاباد"
+        ]
+      },
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "IR-GERASH",
+      "country": "IR",
+      "region": "게라시",
+      "regionEn": "GERASH",
+      "population": 34469,
+      "lat": 27.667,
+      "lng": 54.137,
+      "radiusKm": 6,
+      "currency": "IRR",
+      "symbol": "ریال",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "baseFare": 400000,
+      "baseDistanceM": 6000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 52.63,
+          "fare": 5000
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "note": "게라시 시의회가 정한 시내 택시 정액 요금입니다(이란력 1405년): 시내는 낮과 밤 모두 400,000리알. 시 밖 요금은 정해진 표를 찾지 못해, 앱은 6km를 넘으면 같은 주 시라즈의 승인 요율(1km에 95,000리알)로 어림합니다. 시 밖으로 나가면 타기 전에 값을 정하세요.",
+      "source": "https://7berkeh.ir/archives/172633",
+      "effective": "2026-03-21",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Fars",
+          "Fars Province",
+          "استان فارس",
+          "فارس"
+        ],
+        "cities": [
+          "Gerash",
+          "Gerāsh",
+          "گراش"
+        ]
+      },
+      "verified": "2026-12-22"
     },
     {
       "id": "IQ-BAGHDAD",
@@ -214297,6 +214478,388 @@
       "verified": "2026-12-22"
     },
     {
+      "id": "US-CARSONCITY",
+      "country": "US",
+      "region": "카슨시티",
+      "regionEn": "CARSON CITY",
+      "population": 58639,
+      "lat": 39.1638,
+      "lng": -119.7674,
+      "radiusKm": 12,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "surcharges": [],
+      "baseFare": 4.35,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.46
+        }
+      ],
+      "timeUnitSec": 45,
+      "timeFare": 0.46,
+      "slowSpeedKmh": 12.87,
+      "note": "카슨시티 택시 요금입니다. 네바다주 교통당국이 승인한 캐피톨캡(Capitol Cab) 요금표와 같습니다(2024-07-11 시행): 기본 4.35달러, 10분의 1마일마다 0.46달러(마일당 4.60달러), 대기 1시간 36.80달러. 카드로 내면 3달러가 더해집니다.",
+      "source": "https://www.nta.nv.gov/siteassets/carriers/tariffs/tar---p-to-s/Roy_Street_Capitol_Cab_2445-tar.pdf",
+      "effective": "2024-07-11",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Nevada",
+          "NV"
+        ],
+        "cities": [
+          "Carson City"
+        ]
+      },
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "US-ELKO",
+      "country": "US",
+      "region": "엘코",
+      "regionEn": "ELKO",
+      "population": 20564,
+      "lat": 40.8324,
+      "lng": -115.7631,
+      "radiusKm": 14,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "surcharges": [],
+      "baseFare": 6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 8046.7,
+          "unitM": 100.58,
+          "fare": 0.25
+        },
+        {
+          "uptoM": null,
+          "unitM": 146.3,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 20,
+      "timeFare": 0.25,
+      "slowSpeedKmh": 18.1,
+      "note": "엘코 택시 요금입니다. 네바다주 교통당국이 승인한 엘코 택시(Elko Taxi Service) 요금표와 같습니다(2022-01-13 접수): 기본 6달러, 5마일까지 마일당 4달러, 그 뒤 마일당 2.75달러, 대기 1분에 0.75달러. 카드로 내면 3달러가 더해지고, 시 밖으로 나가면 추가금이 있으니 부를 때 물어보세요.",
+      "source": "https://www.nta.nv.gov/siteassets/carriers/tariffs/tar---d-to-g/Elko_Taxi_Service_1046-tar.pdf",
+      "effective": "2022-01-13",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Nevada",
+          "NV"
+        ],
+        "cities": [
+          "Elko",
+          "Spring Creek"
+        ]
+      },
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "US-PAHRUMP",
+      "country": "US",
+      "region": "패럼프",
+      "regionEn": "PAHRUMP",
+      "population": 44738,
+      "lat": 36.2083,
+      "lng": -115.9839,
+      "radiusKm": 20,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "surcharges": [],
+      "baseFare": 5.25,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 134.11,
+          "fare": 0.29
+        }
+      ],
+      "timeUnitSec": 32.2,
+      "timeFare": 0.29,
+      "slowSpeedKmh": 14.9,
+      "note": "패럼프 택시 요금입니다. 네바다주 교통당국이 승인한 인테그리티 택시(Integrity Taxi) 요금표와 같습니다(2026-01-16 접수): 기본 5.25달러, 12분의 1마일마다 0.29달러(마일당 약 3.50달러), 대기 1시간 32.40달러. 라스베이거스 공항까지는 135달러 정액이고, 카드로 내면 3달러, 주 운송세 3%가 따로 더해집니다.",
+      "source": "https://www.nta.nv.gov/siteassets/carriers/tariffs/tar---h-to-l/Integrity_Taxi_1121-tar.pdf",
+      "effective": "2026-01-16",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Nevada",
+          "NV"
+        ],
+        "cities": [
+          "Pahrump"
+        ]
+      },
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "US-MINDEN",
+      "country": "US",
+      "region": "민든·가드너빌",
+      "regionEn": "MINDEN  GARDNERVILLE",
+      "population": 25000,
+      "lat": 38.9541,
+      "lng": -119.7657,
+      "radiusKm": 12,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "surcharges": [],
+      "baseFare": 3.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 107.29,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 33,
+      "timeFare": 0.25,
+      "slowSpeedKmh": 11.7,
+      "note": "민든·가드너빌(네바다 더글러스 카운티) 택시 요금입니다. 네바다주 교통당국에 올라 있는 민든 택시(Minden Taxi) 요금표를 씁니다(2017-02-28 접수): 기본 3.50달러, 15분의 1마일마다 0.25달러(마일당 3.75달러), 대기 33초마다 0.25달러. 오래된 표라 실제는 더 비쌀 수 있습니다.",
+      "source": "https://www.nta.nv.gov/siteassets/carriers/tariffs/tar---m-to-o/Minden_Taxi_Ltd_1067-tar.pdf",
+      "effective": "2017-02-28",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Nevada",
+          "NV"
+        ],
+        "cities": [
+          "Minden",
+          "Gardnerville",
+          "Gardnerville Ranchos",
+          "Genoa"
+        ]
+      },
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "US-GRANDISLAND",
+      "country": "US",
+      "region": "그랜드아일랜드·헤이스팅스",
+      "regionEn": "GRAND ISLAND  HASTINGS",
+      "population": 53131,
+      "lat": 40.925,
+      "lng": -98.342,
+      "radiusKm": 12,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "surcharges": [],
+      "baseFare": 3.7,
+      "baseDistanceM": 229.9,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 229.9,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 36,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 22.99,
+      "note": "그랜드아일랜드·헤이스팅스 시내 미터 택시 요금입니다. 네브래스카주 공공서비스위원회가 정한 액션캡(Action Cab) 요금표와 같습니다(2019-12-03 시행): 처음 7분의 1마일 3.70달러, 그 뒤 7분의 1마일마다 0.30달러(마일당 2.10달러), 대기 1분에 0.50달러. 추가 승객 1명에 1달러가 더해지고, 시 밖으로 나가면 마일당 1.75달러입니다(앱에는 반영하지 않음).",
+      "source": "https://psc.nebraska.gov/sites/default/files/doc/B-1517%20Comstock%20Action%20Cab%20-%20Rate%20Sheet.pdf",
+      "effective": "2019-12-03",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Nebraska",
+          "NE"
+        ],
+        "cities": [
+          "Grand Island",
+          "Hastings"
+        ]
+      },
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "US-NORFOLK-NE",
+      "country": "US",
+      "region": "노퍽·콜럼버스(네브래스카)",
+      "regionEn": "NORFOLK  COLUMBUS  NEBRASKA",
+      "population": 24955,
+      "lat": 42.0283,
+      "lng": -97.417,
+      "radiusKm": 12,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "surcharges": [],
+      "baseFare": 3.25,
+      "baseDistanceM": 178.82,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 178.82,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 0.25,
+      "slowSpeedKmh": 21.46,
+      "note": "노퍽·콜럼버스(네브래스카) 시내 택시 요금입니다. 네브래스카주 공공서비스위원회가 정한 체커캡(Checker Cab) 요금표와 같습니다(2021-05-25 시행): 탑승료 3.00달러에 9분의 1마일마다 0.25달러(마일당 2.25달러), 대기 1분에 0.50달러. 첫 9분의 1마일 몫은 출발할 때 바로 더해집니다. 12살 넘는 추가 승객 1명에 1달러가 더해지고, 시 밖은 1명에 마일당 2.10달러입니다(앱에는 반영하지 않음).",
+      "source": "https://psc.nebraska.gov/sites/default/files/doc/B-1433%20Checker%20Cab%20Company%20-%20Rate%20Sheet.pdf",
+      "effective": "2021-05-25",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Nebraska",
+          "NE"
+        ],
+        "cities": [
+          "Norfolk",
+          "Columbus"
+        ]
+      },
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "US-NORTHPLATTE",
+      "country": "US",
+      "region": "노스플랫",
+      "regionEn": "NORTH PLATTE",
+      "population": 23390,
+      "lat": 41.1239,
+      "lng": -100.7654,
+      "radiusKm": 12,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "surcharges": [],
+      "baseFare": 3.55,
+      "baseDistanceM": 201.17,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 229.9,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "note": "노스플랫 택시 요금입니다. 네브래스카주 공공서비스위원회에 올라 있는 옐로캡(E&M Yellow Cab) 요금표를 씁니다(2010-01-26 시행): 처음 8분의 1마일 2.80달러, 그 뒤 7분의 1마일마다 0.30달러(마일당 2.10달러). 여기에 연료 추가금 0.75달러(기름값이 갤런당 3달러 이상이면 0.85달러)가 붙어 앱은 기본요금을 3.55달러로 계산합니다. 대기 요금은 표에 없습니다.",
+      "source": "https://psc.nebraska.gov/sites/default/files/doc/B-1546%20E&M%20Yellow%20Cab%20Co.%20-%20Rate%20Sheet.pdf",
+      "effective": "2010-01-26",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Nebraska",
+          "NE"
+        ],
+        "cities": [
+          "North Platte"
+        ]
+      },
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "US-SIOUXCITY",
+      "country": "US",
+      "region": "수시티",
+      "regionEn": "SIOUX CITY",
+      "population": 85797,
+      "lat": 42.4963,
+      "lng": -96.4049,
+      "radiusKm": 14,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "surcharges": [],
+      "baseFare": 1.95,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 24,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 24.14,
+      "minFare": 6,
+      "note": "수시티 일대 택시 요금(참고용)입니다. 수시티의 이지캡(E Z Cabs)이 네브래스카주에서 승인받은 요금표를 씁니다(2018-08-14 시행): 기본 1.95달러, 마일당 2달러, 대기 1시간 30달러. 사우스수시티 안은 구역에 따라 최저 6~7달러, 다코타시티는 최저 16달러입니다. 아이오와 쪽 수시티 안의 요금은 따로 확인하지 못했습니다.",
+      "source": "https://psc.nebraska.gov/sites/default/files/doc/B-1894%20E%20Z%20Cabs,%20Inc.%20-%20Rate%20Sheet.pdf",
+      "effective": "2018-08-14",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Iowa",
+          "IA",
+          "Nebraska",
+          "NE"
+        ],
+        "cities": [
+          "Sioux City",
+          "South Sioux City",
+          "Dakota City",
+          "Sergeant Bluff"
+        ]
+      },
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "US-CHARLESTON-WV",
+      "country": "US",
+      "region": "찰스턴(웨스트버지니아)",
+      "regionEn": "CHARLESTON  WEST VIRGINIA",
+      "population": 48864,
+      "lat": 38.3498,
+      "lng": -81.6326,
+      "radiusKm": 18,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "surcharges": [],
+      "baseFare": 3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 34.29,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 16.9,
+      "note": "찰스턴(웨스트버지니아)의 C&H 택시가 홈페이지에 공시한 요금입니다(2026-12-26 확인, 시행일은 적혀 있지 않음): 기본 3.00달러, 10분의 1마일마다 0.20달러(마일당 2.00달러), 대기·정체 1분에 0.35달러. 공항은 최저 20달러, 눈 오는 날은 최저 10달러이고 연료 추가금이 붙을 수 있습니다. 시간 보장 호출은 기본 15달러입니다.",
+      "source": "https://www.chtaxi.com/rates.html",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "West Virginia",
+          "WV"
+        ],
+        "cities": [
+          "Charleston",
+          "South Charleston",
+          "Dunbar",
+          "Nitro",
+          "St. Albans",
+          "Saint Albans",
+          "Cross Lanes"
+        ]
+      },
+      "verified": "2026-12-22"
+    },
+    {
       "id": "MX-CHETUMAL",
       "country": "MX",
       "region": "체투말",
@@ -220252,6 +220815,48 @@
           "Kamging",
           "Seppa"
         ]
+      }
+    },
+    {
+      "id": "IN-SHIMLA",
+      "country": "IN",
+      "region": "심라·히마찰프라데시",
+      "regionEn": "SHIMLA  HIMACHAL PRADESH",
+      "population": 169578,
+      "lat": 31.1044,
+      "lng": 77.1734,
+      "radiusKm": 20,
+      "currency": "INR",
+      "symbol": "₹",
+      "decimals": 0,
+      "baseFare": 350,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 181.82,
+          "fare": 10
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "심라 버스터미널(ISBT 투티칸디)에서 타는 선불 택시의 주 교통국 요금입니다(2026-02-04 고시): 차카르·캄나데비 350루피, 투투·타라홀 400, 서머힐·산카트모찬 450, 산자울리 550, IGMC 병원 650, 자쿠 리프트 700, 자쿠 사원 900, 타라데비 1,050, 쿠프리 1,150, 주바르하티 공항 1,500, 날데라 1,650, 찬디가르 3,000루피. 큰 차는 200루피가 더해집니다. 앱은 이 표를 거리로 어림하므로 표에 있는 곳은 표의 값을 따르세요. 히마찰프라데시의 다른 도시에서는 참고값입니다.",
+      "source": "https://thenewshimachal.com/2026/08/shimla-pre-paid-taxi-service-offers-fixed-fares-to-tourists-and-locals/",
+      "effective": "2026-02-04",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Himachal Pradesh",
+          "हिमाचल प्रदेश"
+        ],
+        "cities": [
+          "Shimla",
+          "शिमला"
+        ],
+        "wholeRegion": true
       }
     },
     {
