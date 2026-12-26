@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 648,
+  "version": 649,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -152254,6 +152254,56 @@
       }
     },
     {
+      "id": "MX-CUERNAVACA",
+      "country": "MX",
+      "region": "쿠에르나바카",
+      "regionEn": "CUERNAVACA",
+      "lat": 18.9242,
+      "lng": -99.2216,
+      "radiusKm": 14,
+      "currency": "MXN",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 8.74,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 250,
+          "fare": 1.07
+        }
+      ],
+      "timeUnitSec": 45,
+      "timeFare": 1.07,
+      "slowSpeedKmh": 20,
+      "surcharges": [
+        {
+          "name": "NOCTURNA",
+          "startHour": 23,
+          "endHour": 6,
+          "percent": 20
+        }
+      ],
+      "note": "쿠에르나바카 택시의 최저 요금은 35페소입니다(모렐로스주 교통조정국, 2026년 5월에 올리지 않기로 확인). 미터기를 쓰지 않고 거리에 따라 값을 부르는데, 공식 거리 요금표는 없습니다. 앱은 최저 35페소에, 가까운 멕시코시티의 거리 요금을 빌려 어림합니다. 실제는 이보다 높을 수 있으니 타기 전에 페소로 값을 정하세요.",
+      "source": "https://www.diariodemorelos.com/noticias/no-sube-taxi-en-morelos-tarifa-minima-se-queda-en-35-pesos",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Morelos"
+        ],
+        "cities": [
+          "Cuernavaca",
+          "Jiutepec",
+          "Temixco",
+          "Emiliano Zapata"
+        ]
+      },
+      "population": 380000,
+      "minFare": 35,
+      "effective": "2026-05"
+    },
+    {
       "id": "MX-MONTERREY",
       "country": "MX",
       "currency": "MXN",
@@ -154239,12 +154289,11 @@
           "PR"
         ],
         "cities": [
-          "Curitiba"
+          "Curitiba",
+          "Pinhais"
         ],
         "exclude": [
-          "São José dos Pinhais (CWB Airport)",
           "Colombo",
-          "Pinhais",
           "Araucária",
           "Almirante Tamandaré",
           "Campo Largo",
@@ -154304,6 +154353,78 @@
           }
         }
       ]
+    },
+    {
+      "id": "BR-SAOJOSEDOSPINHAIS",
+      "country": "BR",
+      "region": "상조제두스피냐이스",
+      "regionEn": "SAO JOSE DOS PINHAIS",
+      "population": 330000,
+      "lat": -25.5313,
+      "lng": -49.2031,
+      "radiusKm": 9,
+      "currency": "BRL",
+      "symbol": "R$",
+      "decimals": 2,
+      "baseFare": 4.9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 29.15,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Bandeira II",
+          "startHour": 20,
+          "endHour": 6,
+          "percent": 14.87,
+          "baseFare": 4.9
+        },
+        {
+          "name": "Bandeira II (domingo/feriado)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 14.87,
+          "baseFare": 4.9
+        }
+      ],
+      "beyond": [
+        {
+          "name": "Bandeira III / IV (fora do município)",
+          "outside": {
+            "cities": [
+              "São José dos Pinhais"
+            ]
+          },
+          "percent": 42.86,
+          "percentWhenSurcharged": 58.6
+        }
+      ],
+      "note": "쿠리치바 공항(아폰수페나)이 있는 상조제두스피냐이스 택시 요금입니다(시 법령을 전한 지역 보도): 기본 4.90헤알, 시내 km당 3.43헤알, 밤(20~6시)과 휴일 3.94헤알. 쿠리치바처럼 시 밖으로 나가면 km당 4.90헤알, 밤과 휴일에는 5.44헤알입니다. 공항 택시에도 적용됩니다. 대기 요금은 확인하지 못해 넣지 않았고, 그 뒤 오른 요금이 있는지도 확인하지 못해 실제가 더 높을 수 있습니다.",
+      "source": "https://ric.com.br/economia/tarifas-de-taxi-em-sao-jose-dos-pinhais-aumentam-em-212-veja-novos-valores/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Paraná",
+          "Parana",
+          "State of Paraná",
+          "Estado do Paraná",
+          "PR"
+        ],
+        "cities": [
+          "São José dos Pinhais"
+        ]
+      }
     },
     {
       "id": "BR-CAMPOGRANDE",
@@ -172192,6 +172313,7 @@
       "timeFare": 159,
       "slowSpeedKmh": 15,
       "minFare": 8000,
+      "minFarePlusFlat": true,
       "surcharges": [
         {
           "name": "RECARGO NOCTURNO",
@@ -172263,6 +172385,7 @@
       "timeFare": 150,
       "slowSpeedKmh": 5.76,
       "minFare": 7100,
+      "minFarePlusFlat": true,
       "surcharges": [
         {
           "name": "Night 19:00-06:00 surcharge (12 units)",
@@ -172382,6 +172505,7 @@
       "timeFare": 96,
       "slowSpeedKmh": 3.6,
       "minFare": 9100,
+      "minFarePlusFlat": true,
       "surcharges": [
         {
           "name": "Recargo nocturno 19:00-05:00",
@@ -172434,6 +172558,7 @@
       "timeFare": 133,
       "slowSpeedKmh": 6.68,
       "minFare": 5800,
+      "minFarePlusFlat": true,
       "surcharges": [
         {
           "name": "Nocturno 20-5",
@@ -172493,6 +172618,7 @@
       "timeFare": 105,
       "slowSpeedKmh": 6.17,
       "minFare": 6600,
+      "minFarePlusFlat": true,
       "surcharges": [
         {
           "name": "Recargo nocturno",
@@ -172590,6 +172716,7 @@
       "timeFare": 137,
       "slowSpeedKmh": 5.86,
       "minFare": 6300,
+      "minFarePlusFlat": true,
       "surcharges": [
         {
           "name": "Recargo nocturno",
@@ -172622,6 +172749,69 @@
       }
     },
     {
+      "id": "CO-FLORENCIA",
+      "country": "CO",
+      "region": "플로렌시아",
+      "regionEn": "FLORENCIA",
+      "population": 170000,
+      "lat": 1.6144,
+      "lng": -75.6062,
+      "radiusKm": 10,
+      "currency": "COP",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 0,
+      "baseFare": 7400,
+      "baseDistanceM": 1818,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 70,
+          "fare": 154
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Recargo nocturno",
+          "startHour": 20,
+          "endHour": 5,
+          "flat": 1100
+        },
+        {
+          "name": "Recargo dominical/festivo",
+          "startHour": 5,
+          "endHour": 20,
+          "days": [
+            0
+          ],
+          "flat": 1100
+        }
+      ],
+      "note": "콜롬비아 카케타주 플로렌시아 택시 요금입니다(시 명령 1000-22호, 2026-01-22, 12개월 유효): 기본 3,400콜롬비아 페소, 최저 7,400콜롬비아 페소(1,818m까지). 밤 20~5시와 일요일·공휴일은 1,100콜롬비아 페소가 더 붙습니다(공휴일은 자동으로 반영되지 않습니다). 거리 요금은 최저 요금에서 거꾸로 셈한 값으로 km당 약 2,200콜롬비아 페소입니다. 서 있을 때 요금은 확인하지 못해 넣지 않았습니다. 시내 밖으로 나가면 7,400콜롬비아 페소, 공항과 앱 호출도 추가금이 붙는데 반영하지 않았습니다.",
+      "source": "https://www.lindastereo.com/el-alcalde-acordo-con-transportadores-las-nuevas-tarifas-que-regiran-en-el-ano-2026-en-el-servicio-publico-individual/",
+      "source2": "https://lenteregional.com/activan-ruta-temporal-de-buseta-hacia-cofema-y-definen-tarifas-de-servicio-publico-durante-la-feria/",
+      "effective": "2026-01-22",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Caquetá",
+          "Caquetá Department",
+          "Caqueta"
+        ],
+        "cities": [
+          "Florencia"
+        ]
+      },
+      "review": {
+        "on": "2027-01-22",
+        "why": "플로렌시아 2027년 택시 요금 명령"
+      }
+    },
+    {
       "id": "CO-PEREIRA",
       "country": "CO",
       "region": "페레이라",
@@ -172647,6 +172837,7 @@
       "timeFare": 175,
       "slowSpeedKmh": 4.11,
       "minFare": 7300,
+      "minFarePlusFlat": true,
       "surcharges": [
         {
           "name": "Recargo nocturno",
@@ -172697,6 +172888,7 @@
       "timeFare": 120,
       "slowSpeedKmh": 9.6,
       "minFare": 6700,
+      "minFarePlusFlat": true,
       "surcharges": [
         {
           "name": "Recargo nocturno",
@@ -172754,6 +172946,7 @@
       "timeFare": 121,
       "slowSpeedKmh": 4.8,
       "minFare": 6900,
+      "minFarePlusFlat": true,
       "surcharges": [
         {
           "name": "Recargo nocturno",
@@ -172811,6 +173004,7 @@
       "timeFare": 83,
       "slowSpeedKmh": 7.2,
       "minFare": 8000,
+      "minFarePlusFlat": true,
       "surcharges": [
         {
           "name": "Recargo nocturno",
@@ -172870,6 +173064,7 @@
       "timeFare": 121,
       "slowSpeedKmh": 10.8,
       "minFare": 8600,
+      "minFarePlusFlat": true,
       "surcharges": [
         {
           "name": "Recargo nocturno",
@@ -172927,6 +173122,7 @@
       "timeFare": 164,
       "slowSpeedKmh": 5.76,
       "minFare": 6600,
+      "minFarePlusFlat": true,
       "surcharges": [
         {
           "name": "Recargo nocturno",
@@ -173094,6 +173290,7 @@
       "timeFare": 0,
       "slowSpeedKmh": 0,
       "minFare": 6300,
+      "minFarePlusFlat": true,
       "surcharges": [
         {
           "name": "Recargo nocturno",
@@ -173227,6 +173424,78 @@
         ],
         "cities": [
           "Montería"
+        ]
+      }
+    },
+    {
+      "id": "CO-SINCELEJO",
+      "country": "CO",
+      "region": "신셀레호",
+      "regionEn": "SINCELEJO",
+      "population": 290000,
+      "lat": 9.3047,
+      "lng": -75.3978,
+      "radiusKm": 9,
+      "currency": "COP",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 0,
+      "baseFare": 7000,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": 3400,
+          "unitM": 140,
+          "fare": 100
+        },
+        {
+          "uptoM": 5000,
+          "unitM": 80,
+          "fare": 100
+        },
+        {
+          "uptoM": 7000,
+          "unitM": 100,
+          "fare": 100
+        },
+        {
+          "uptoM": null,
+          "unitM": 1000000,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 0,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Recargo nocturno",
+          "startHour": 21,
+          "endHour": 6,
+          "flat": 1000
+        },
+        {
+          "name": "Dominical y festivo",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "flat": 1000
+        }
+      ],
+      "note": "신셀레호 택시는 미터기 대신 거리별 정액을 받습니다(시 결의 3267호, 2024년 12월): 2km까지 7,000콜롬비아 페소, 3.4km까지 8,000, 5km까지 10,000, 시내 가장 먼 곳 12,000콜롬비아 페소. 앱은 이 정액에 맞춰 거리로 이어서 셈합니다. 일요일·공휴일 1,000, 밤(21~6시) 1,000콜롬비아 페소가 더 붙습니다(공휴일은 자동으로 반영되지 않습니다). 그 뒤 새 결의가 있는지는 확인하지 못해 실제가 더 높을 수 있습니다. 시 밖은 목적지마다 따로 정한 값입니다.",
+      "source": "https://www.alcaldiadesincelejo.gov.co/Transparencia/Normatividad/RESOLUCION%203267%20DE%202024.pdf",
+      "effective": "2024-12-30",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Sucre",
+          "Sucre Department"
+        ],
+        "cities": [
+          "Sincelejo"
         ]
       }
     },
@@ -186867,6 +187136,71 @@
       }
     },
     {
+      "id": "BR-NOVAFRIBURGO",
+      "country": "BR",
+      "region": "노바프리부르고",
+      "regionEn": "NOVA FRIBURGO",
+      "population": 190000,
+      "lat": -22.2819,
+      "lng": -42.5311,
+      "radiusKm": 12,
+      "currency": "BRL",
+      "symbol": "R$",
+      "decimals": 2,
+      "baseFare": 6.78,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 23.31,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 16.04,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 5.23,
+      "surcharges": [
+        {
+          "name": "Bandeira 2",
+          "startHour": 20,
+          "endHour": 6,
+          "percent": 30.77,
+          "baseFare": 6.78,
+          "timePercent": 0
+        },
+        {
+          "name": "Bandeira 2 (sábado/domingo)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 30.77,
+          "baseFare": 6.78,
+          "timePercent": 0
+        }
+      ],
+      "note": "노바프리부르고 택시 요금입니다(시 법령 2.335호, 2023년 8월, 그 뒤 인상 소식은 찾지 못했습니다): 기본 6.78헤알, km당 4.29헤알, 대기 시간당 22.45헤알. 밤 20~6시와 토·일요일·공휴일은 km당 5.61헤알(반데이라 2)입니다. 12월에는 하루 종일 반데이라 2를 받을 수 있는데 자동으로 반영하지 않았습니다. 짐·호출 추가금은 반영하지 않았습니다.",
+      "source": "https://avozdaserra.com.br/noticias/aumentam-os-valores-das-corridas-de-taxi-em-friburgo",
+      "effective": "2023-08",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Rio de Janeiro",
+          "State of Rio de Janeiro",
+          "Estado de Rio de Janeiro",
+          "Estado do Rio de Janeiro",
+          "Estado da Rio de Janeiro",
+          "RJ"
+        ],
+        "cities": [
+          "Nova Friburgo"
+        ]
+      }
+    },
+    {
       "id": "ZA-VAALTRIANGLE",
       "country": "ZA",
       "region": "페레니힝·판데르베일파르크",
@@ -194762,6 +195096,7 @@
       "timeFare": 159,
       "slowSpeedKmh": 15,
       "minFare": 8000,
+      "minFarePlusFlat": true,
       "surcharges": [
         {
           "name": "RECARGO NOCTURNO",
