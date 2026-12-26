@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 641,
+  "version": 642,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -213105,6 +213105,2535 @@
         "cities": [
           "Szombathely",
           "Kőszeg"
+        ]
+      }
+    },
+    {
+      "id": "DK-ESBJERG",
+      "country": "DK",
+      "region": "에스비에르",
+      "regionEn": "ESBJERG",
+      "population": 72000,
+      "lat": 55.4703,
+      "lng": 8.4519,
+      "radiusKm": 14,
+      "currency": "DKK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 45,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 49.01,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 8.67,
+      "timeFare": 1,
+      "slowSpeedKmh": 20.35,
+      "surcharges": [
+        {
+          "name": "AFTEN/NAT",
+          "startHour": 18,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "percent": 9.78,
+          "baseFare": 55
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 18,
+          "endHour": 24,
+          "days": [
+            5
+          ],
+          "percent": 9.78,
+          "baseFare": 55
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "percent": 9.78,
+          "baseFare": 55
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 9.78,
+          "baseFare": 55
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1
+          ],
+          "percent": 9.78,
+          "baseFare": 55
+        }
+      ],
+      "note": "택시 회사 Esbjerg Taxa가 공시한 요금입니다(2026-03-31 시행): 주간(월~금 06~18시) 기본 45kr + 12.1kr/km + 분당 6.92kr, 저녁·밤·주말 기본 55kr + 13.1kr/km + 분당 7.75kr. 거리와 시간이 함께 붙는 요금이라 평균 속도를 가정한 근사값이고, 덴마크는 회사마다 요금이 다릅니다(정부는 상한만 정함). 공휴일·성탄절 요금은 반영하지 않았습니다.",
+      "source": "https://www.esbjergtaxa.dk/da/forside/priser.aspx",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "South Denmark",
+          "Region of Southern Denmark",
+          "Syddanmark",
+          "Region Syddanmark"
+        ],
+        "cities": [
+          "Esbjerg",
+          "Varde",
+          "Ribe",
+          "Bramming"
+        ]
+      }
+    },
+    {
+      "id": "DK-KOLDING",
+      "country": "DK",
+      "region": "콜딩",
+      "regionEn": "KOLDING",
+      "population": 62000,
+      "lat": 55.4904,
+      "lng": 9.4722,
+      "radiusKm": 11,
+      "currency": "DKK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 44,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 46.29,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 8.37,
+      "timeFare": 1,
+      "slowSpeedKmh": 19.91,
+      "surcharges": [
+        {
+          "name": "AFTEN/NAT",
+          "startHour": 18,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "percent": 12,
+          "baseFare": 53
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 18,
+          "endHour": 24,
+          "days": [
+            5
+          ],
+          "percent": 12,
+          "baseFare": 53
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "percent": 12,
+          "baseFare": 53
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 12,
+          "baseFare": 53
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1
+          ],
+          "percent": 12,
+          "baseFare": 53
+        }
+      ],
+      "note": "택시 회사 Taxa Syd가 콜딩에 공시한 요금입니다: 주간(월~금 06~18시) 기본 44kr + 13kr/km + 분당 7.17kr, 저녁·밤·주말 기본 53kr + 15.28kr/km + 분당 7.43kr. 거리와 시간이 함께 붙는 요금이라 평균 속도를 가정한 근사값이고, 덴마크는 회사마다 요금이 다릅니다(정부는 상한만 정함). 공휴일·성탄절 요금은 반영하지 않았습니다.",
+      "source": "https://taxasyd.dk/taxa-kolding/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "South Denmark",
+          "Region of Southern Denmark",
+          "Syddanmark",
+          "Region Syddanmark"
+        ],
+        "cities": [
+          "Kolding"
+        ]
+      }
+    },
+    {
+      "id": "DK-FREDERICIA",
+      "country": "DK",
+      "region": "프레데리시아",
+      "regionEn": "FREDERICIA",
+      "population": 41000,
+      "lat": 55.5657,
+      "lng": 9.7526,
+      "radiusKm": 8,
+      "currency": "DKK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 49,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 49.25,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 1,
+      "slowSpeedKmh": 19.7,
+      "surcharges": [
+        {
+          "name": "AFTEN/NAT",
+          "startHour": 18,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 18,
+          "endHour": 24,
+          "days": [
+            5
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1
+          ],
+          "percent": 12,
+          "baseFare": 59
+        }
+      ],
+      "note": "단택시(Dantaxi)가 유틀란트·퓐·보른홀름에 공시한 요금입니다: 주간(월~금 06~18시) 기본 49kr + 12.3kr/km + 분당 6.67kr, 저녁·밤·주말 기본 59kr + 13.74kr/km + 분당 7.5kr. 거리와 시간이 함께 붙는 요금이라 평균 속도를 가정한 근사값이고, 덴마크는 회사마다 요금이 다릅니다(정부는 상한만 정함). 공휴일·성탄절 요금은 반영하지 않았습니다.",
+      "source": "https://dantaxi.dk/taxa-pris/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "South Denmark",
+          "Region of Southern Denmark",
+          "Syddanmark",
+          "Region Syddanmark"
+        ],
+        "cities": [
+          "Fredericia"
+        ]
+      }
+    },
+    {
+      "id": "DK-VEJLE",
+      "country": "DK",
+      "region": "바일레",
+      "regionEn": "VEJLE",
+      "population": 60000,
+      "lat": 55.7093,
+      "lng": 9.5357,
+      "radiusKm": 12,
+      "currency": "DKK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 49,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 49.25,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 1,
+      "slowSpeedKmh": 19.7,
+      "surcharges": [
+        {
+          "name": "AFTEN/NAT",
+          "startHour": 18,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 18,
+          "endHour": 24,
+          "days": [
+            5
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1
+          ],
+          "percent": 12,
+          "baseFare": 59
+        }
+      ],
+      "note": "단택시(Dantaxi)가 유틀란트·퓐·보른홀름에 공시한 요금입니다: 주간(월~금 06~18시) 기본 49kr + 12.3kr/km + 분당 6.67kr, 저녁·밤·주말 기본 59kr + 13.74kr/km + 분당 7.5kr. 거리와 시간이 함께 붙는 요금이라 평균 속도를 가정한 근사값이고, 덴마크는 회사마다 요금이 다릅니다(정부는 상한만 정함). 공휴일·성탄절 요금은 반영하지 않았습니다.",
+      "source": "https://dantaxi.dk/taxa-pris/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "South Denmark",
+          "Region of Southern Denmark",
+          "Syddanmark",
+          "Region Syddanmark"
+        ],
+        "cities": [
+          "Vejle",
+          "Jelling"
+        ]
+      }
+    },
+    {
+      "id": "DK-BILLUND",
+      "country": "DK",
+      "region": "빌룬",
+      "regionEn": "BILLUND",
+      "population": 7000,
+      "lat": 55.7308,
+      "lng": 9.1153,
+      "radiusKm": 12,
+      "currency": "DKK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 49,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 49.25,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 1,
+      "slowSpeedKmh": 19.7,
+      "surcharges": [
+        {
+          "name": "AFTEN/NAT",
+          "startHour": 18,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 18,
+          "endHour": 24,
+          "days": [
+            5
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1
+          ],
+          "percent": 12,
+          "baseFare": 59
+        }
+      ],
+      "note": "단택시(Dantaxi)가 유틀란트·퓐·보른홀름에 공시한 요금입니다: 주간(월~금 06~18시) 기본 49kr + 12.3kr/km + 분당 6.67kr, 저녁·밤·주말 기본 59kr + 13.74kr/km + 분당 7.5kr. 거리와 시간이 함께 붙는 요금이라 평균 속도를 가정한 근사값이고, 덴마크는 회사마다 요금이 다릅니다(정부는 상한만 정함). 공휴일·성탄절 요금은 반영하지 않았습니다.",
+      "source": "https://dantaxi.dk/taxa-pris/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "South Denmark",
+          "Region of Southern Denmark",
+          "Syddanmark",
+          "Region Syddanmark"
+        ],
+        "cities": [
+          "Billund",
+          "Grindsted"
+        ]
+      }
+    },
+    {
+      "id": "DK-SONDERBORG",
+      "country": "DK",
+      "region": "쇤데르보르",
+      "regionEn": "SONDERBORG",
+      "population": 28000,
+      "lat": 54.909,
+      "lng": 9.7892,
+      "radiusKm": 14,
+      "currency": "DKK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 49,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 49.25,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 1,
+      "slowSpeedKmh": 19.7,
+      "surcharges": [
+        {
+          "name": "AFTEN/NAT",
+          "startHour": 18,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 18,
+          "endHour": 24,
+          "days": [
+            5
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1
+          ],
+          "percent": 12,
+          "baseFare": 59
+        }
+      ],
+      "note": "단택시(Dantaxi)가 유틀란트·퓐·보른홀름에 공시한 요금입니다: 주간(월~금 06~18시) 기본 49kr + 12.3kr/km + 분당 6.67kr, 저녁·밤·주말 기본 59kr + 13.74kr/km + 분당 7.5kr. 거리와 시간이 함께 붙는 요금이라 평균 속도를 가정한 근사값이고, 덴마크는 회사마다 요금이 다릅니다(정부는 상한만 정함). 공휴일·성탄절 요금은 반영하지 않았습니다.",
+      "source": "https://dantaxi.dk/taxa-pris/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "South Denmark",
+          "Region of Southern Denmark",
+          "Syddanmark",
+          "Region Syddanmark"
+        ],
+        "cities": [
+          "Sønderborg",
+          "Sonderborg",
+          "Nordborg"
+        ]
+      }
+    },
+    {
+      "id": "DK-AABENRAA",
+      "country": "DK",
+      "region": "오벤로",
+      "regionEn": "AABENRAA",
+      "population": 16000,
+      "lat": 55.0443,
+      "lng": 9.4174,
+      "radiusKm": 14,
+      "currency": "DKK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 49,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 49.25,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 1,
+      "slowSpeedKmh": 19.7,
+      "surcharges": [
+        {
+          "name": "AFTEN/NAT",
+          "startHour": 18,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 18,
+          "endHour": 24,
+          "days": [
+            5
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1
+          ],
+          "percent": 12,
+          "baseFare": 59
+        }
+      ],
+      "note": "단택시(Dantaxi)가 유틀란트·퓐·보른홀름에 공시한 요금입니다: 주간(월~금 06~18시) 기본 49kr + 12.3kr/km + 분당 6.67kr, 저녁·밤·주말 기본 59kr + 13.74kr/km + 분당 7.5kr. 거리와 시간이 함께 붙는 요금이라 평균 속도를 가정한 근사값이고, 덴마크는 회사마다 요금이 다릅니다(정부는 상한만 정함). 공휴일·성탄절 요금은 반영하지 않았습니다.",
+      "source": "https://dantaxi.dk/taxa-pris/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "South Denmark",
+          "Region of Southern Denmark",
+          "Syddanmark",
+          "Region Syddanmark"
+        ],
+        "cities": [
+          "Aabenraa",
+          "Åbenrå",
+          "Rødekro"
+        ]
+      }
+    },
+    {
+      "id": "DK-SVENDBORG",
+      "country": "DK",
+      "region": "스벤보르",
+      "regionEn": "SVENDBORG",
+      "population": 27000,
+      "lat": 55.0598,
+      "lng": 10.6068,
+      "radiusKm": 14,
+      "currency": "DKK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 49,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 49.25,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 1,
+      "slowSpeedKmh": 19.7,
+      "surcharges": [
+        {
+          "name": "AFTEN/NAT",
+          "startHour": 18,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 18,
+          "endHour": 24,
+          "days": [
+            5
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1
+          ],
+          "percent": 12,
+          "baseFare": 59
+        }
+      ],
+      "note": "단택시(Dantaxi)가 유틀란트·퓐·보른홀름에 공시한 요금입니다: 주간(월~금 06~18시) 기본 49kr + 12.3kr/km + 분당 6.67kr, 저녁·밤·주말 기본 59kr + 13.74kr/km + 분당 7.5kr. 거리와 시간이 함께 붙는 요금이라 평균 속도를 가정한 근사값이고, 덴마크는 회사마다 요금이 다릅니다(정부는 상한만 정함). 공휴일·성탄절 요금은 반영하지 않았습니다.",
+      "source": "https://dantaxi.dk/taxa-pris/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "South Denmark",
+          "Region of Southern Denmark",
+          "Syddanmark",
+          "Region Syddanmark"
+        ],
+        "cities": [
+          "Svendborg"
+        ]
+      }
+    },
+    {
+      "id": "DK-RANDERS",
+      "country": "DK",
+      "region": "라네르스",
+      "regionEn": "RANDERS",
+      "population": 63000,
+      "lat": 56.4607,
+      "lng": 10.0364,
+      "radiusKm": 14,
+      "currency": "DKK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 49,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 49.25,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 1,
+      "slowSpeedKmh": 19.7,
+      "surcharges": [
+        {
+          "name": "AFTEN/NAT",
+          "startHour": 18,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 18,
+          "endHour": 24,
+          "days": [
+            5
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1
+          ],
+          "percent": 12,
+          "baseFare": 59
+        }
+      ],
+      "note": "단택시(Dantaxi)가 유틀란트·퓐·보른홀름에 공시한 요금입니다: 주간(월~금 06~18시) 기본 49kr + 12.3kr/km + 분당 6.67kr, 저녁·밤·주말 기본 59kr + 13.74kr/km + 분당 7.5kr. 거리와 시간이 함께 붙는 요금이라 평균 속도를 가정한 근사값이고, 덴마크는 회사마다 요금이 다릅니다(정부는 상한만 정함). 공휴일·성탄절 요금은 반영하지 않았습니다.",
+      "source": "https://dantaxi.dk/taxa-pris/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Central Jutland",
+          "Central Denmark Region",
+          "Midtjylland",
+          "Region Midtjylland"
+        ],
+        "cities": [
+          "Randers"
+        ]
+      }
+    },
+    {
+      "id": "DK-HORSENS",
+      "country": "DK",
+      "region": "호르센스",
+      "regionEn": "HORSENS",
+      "population": 61000,
+      "lat": 55.8607,
+      "lng": 9.8503,
+      "radiusKm": 12,
+      "currency": "DKK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 49,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 49.25,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 1,
+      "slowSpeedKmh": 19.7,
+      "surcharges": [
+        {
+          "name": "AFTEN/NAT",
+          "startHour": 18,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 18,
+          "endHour": 24,
+          "days": [
+            5
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1
+          ],
+          "percent": 12,
+          "baseFare": 59
+        }
+      ],
+      "note": "단택시(Dantaxi)가 유틀란트·퓐·보른홀름에 공시한 요금입니다: 주간(월~금 06~18시) 기본 49kr + 12.3kr/km + 분당 6.67kr, 저녁·밤·주말 기본 59kr + 13.74kr/km + 분당 7.5kr. 거리와 시간이 함께 붙는 요금이라 평균 속도를 가정한 근사값이고, 덴마크는 회사마다 요금이 다릅니다(정부는 상한만 정함). 공휴일·성탄절 요금은 반영하지 않았습니다.",
+      "source": "https://dantaxi.dk/taxa-pris/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Central Jutland",
+          "Central Denmark Region",
+          "Midtjylland",
+          "Region Midtjylland"
+        ],
+        "cities": [
+          "Horsens",
+          "Hedensted"
+        ]
+      }
+    },
+    {
+      "id": "DK-HERNING",
+      "country": "DK",
+      "region": "헤르닝",
+      "regionEn": "HERNING",
+      "population": 51000,
+      "lat": 56.1362,
+      "lng": 8.9766,
+      "radiusKm": 16,
+      "currency": "DKK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 49,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 49.25,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 1,
+      "slowSpeedKmh": 19.7,
+      "surcharges": [
+        {
+          "name": "AFTEN/NAT",
+          "startHour": 18,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 18,
+          "endHour": 24,
+          "days": [
+            5
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1
+          ],
+          "percent": 12,
+          "baseFare": 59
+        }
+      ],
+      "note": "단택시(Dantaxi)가 유틀란트·퓐·보른홀름에 공시한 요금입니다: 주간(월~금 06~18시) 기본 49kr + 12.3kr/km + 분당 6.67kr, 저녁·밤·주말 기본 59kr + 13.74kr/km + 분당 7.5kr. 거리와 시간이 함께 붙는 요금이라 평균 속도를 가정한 근사값이고, 덴마크는 회사마다 요금이 다릅니다(정부는 상한만 정함). 공휴일·성탄절 요금은 반영하지 않았습니다.",
+      "source": "https://dantaxi.dk/taxa-pris/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Central Jutland",
+          "Central Denmark Region",
+          "Midtjylland",
+          "Region Midtjylland"
+        ],
+        "cities": [
+          "Herning",
+          "Ikast"
+        ]
+      }
+    },
+    {
+      "id": "DK-SILKEBORG",
+      "country": "DK",
+      "region": "실케보르",
+      "regionEn": "SILKEBORG",
+      "population": 50000,
+      "lat": 56.1697,
+      "lng": 9.5451,
+      "radiusKm": 13,
+      "currency": "DKK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 49,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 49.25,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 1,
+      "slowSpeedKmh": 19.7,
+      "surcharges": [
+        {
+          "name": "AFTEN/NAT",
+          "startHour": 18,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 18,
+          "endHour": 24,
+          "days": [
+            5
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1
+          ],
+          "percent": 12,
+          "baseFare": 59
+        }
+      ],
+      "note": "단택시(Dantaxi)가 유틀란트·퓐·보른홀름에 공시한 요금입니다: 주간(월~금 06~18시) 기본 49kr + 12.3kr/km + 분당 6.67kr, 저녁·밤·주말 기본 59kr + 13.74kr/km + 분당 7.5kr. 거리와 시간이 함께 붙는 요금이라 평균 속도를 가정한 근사값이고, 덴마크는 회사마다 요금이 다릅니다(정부는 상한만 정함). 공휴일·성탄절 요금은 반영하지 않았습니다.",
+      "source": "https://dantaxi.dk/taxa-pris/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Central Jutland",
+          "Central Denmark Region",
+          "Midtjylland",
+          "Region Midtjylland"
+        ],
+        "cities": [
+          "Silkeborg"
+        ]
+      }
+    },
+    {
+      "id": "DK-VIBORG",
+      "country": "DK",
+      "region": "비보르",
+      "regionEn": "VIBORG",
+      "population": 41000,
+      "lat": 56.4532,
+      "lng": 9.402,
+      "radiusKm": 15,
+      "currency": "DKK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 49,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 49.25,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 1,
+      "slowSpeedKmh": 19.7,
+      "surcharges": [
+        {
+          "name": "AFTEN/NAT",
+          "startHour": 18,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 18,
+          "endHour": 24,
+          "days": [
+            5
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1
+          ],
+          "percent": 12,
+          "baseFare": 59
+        }
+      ],
+      "note": "단택시(Dantaxi)가 유틀란트·퓐·보른홀름에 공시한 요금입니다: 주간(월~금 06~18시) 기본 49kr + 12.3kr/km + 분당 6.67kr, 저녁·밤·주말 기본 59kr + 13.74kr/km + 분당 7.5kr. 거리와 시간이 함께 붙는 요금이라 평균 속도를 가정한 근사값이고, 덴마크는 회사마다 요금이 다릅니다(정부는 상한만 정함). 공휴일·성탄절 요금은 반영하지 않았습니다.",
+      "source": "https://dantaxi.dk/taxa-pris/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Central Jutland",
+          "Central Denmark Region",
+          "Midtjylland",
+          "Region Midtjylland"
+        ],
+        "cities": [
+          "Viborg"
+        ]
+      }
+    },
+    {
+      "id": "DK-HOLSTEBRO",
+      "country": "DK",
+      "region": "홀스테브로",
+      "regionEn": "HOLSTEBRO",
+      "population": 37000,
+      "lat": 56.3601,
+      "lng": 8.6161,
+      "radiusKm": 15,
+      "currency": "DKK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 49,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 49.25,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 1,
+      "slowSpeedKmh": 19.7,
+      "surcharges": [
+        {
+          "name": "AFTEN/NAT",
+          "startHour": 18,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 18,
+          "endHour": 24,
+          "days": [
+            5
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1
+          ],
+          "percent": 12,
+          "baseFare": 59
+        }
+      ],
+      "note": "단택시(Dantaxi)가 유틀란트·퓐·보른홀름에 공시한 요금입니다: 주간(월~금 06~18시) 기본 49kr + 12.3kr/km + 분당 6.67kr, 저녁·밤·주말 기본 59kr + 13.74kr/km + 분당 7.5kr. 거리와 시간이 함께 붙는 요금이라 평균 속도를 가정한 근사값이고, 덴마크는 회사마다 요금이 다릅니다(정부는 상한만 정함). 공휴일·성탄절 요금은 반영하지 않았습니다.",
+      "source": "https://dantaxi.dk/taxa-pris/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Central Jutland",
+          "Central Denmark Region",
+          "Midtjylland",
+          "Region Midtjylland"
+        ],
+        "cities": [
+          "Holstebro",
+          "Struer"
+        ]
+      }
+    },
+    {
+      "id": "DK-SKIVE",
+      "country": "DK",
+      "region": "스키베",
+      "regionEn": "SKIVE",
+      "population": 20000,
+      "lat": 56.567,
+      "lng": 9.0271,
+      "radiusKm": 13,
+      "currency": "DKK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 49,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 49.25,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 1,
+      "slowSpeedKmh": 19.7,
+      "surcharges": [
+        {
+          "name": "AFTEN/NAT",
+          "startHour": 18,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 18,
+          "endHour": 24,
+          "days": [
+            5
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1
+          ],
+          "percent": 12,
+          "baseFare": 59
+        }
+      ],
+      "note": "단택시(Dantaxi)가 유틀란트·퓐·보른홀름에 공시한 요금입니다: 주간(월~금 06~18시) 기본 49kr + 12.3kr/km + 분당 6.67kr, 저녁·밤·주말 기본 59kr + 13.74kr/km + 분당 7.5kr. 거리와 시간이 함께 붙는 요금이라 평균 속도를 가정한 근사값이고, 덴마크는 회사마다 요금이 다릅니다(정부는 상한만 정함). 공휴일·성탄절 요금은 반영하지 않았습니다.",
+      "source": "https://dantaxi.dk/taxa-pris/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Central Jutland",
+          "Central Denmark Region",
+          "Midtjylland",
+          "Region Midtjylland"
+        ],
+        "cities": [
+          "Skive"
+        ]
+      }
+    },
+    {
+      "id": "DK-GRENAA",
+      "country": "DK",
+      "region": "그레노",
+      "regionEn": "GRENAA",
+      "population": 14000,
+      "lat": 56.4158,
+      "lng": 10.8783,
+      "radiusKm": 14,
+      "currency": "DKK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 49,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 49.25,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 1,
+      "slowSpeedKmh": 19.7,
+      "surcharges": [
+        {
+          "name": "AFTEN/NAT",
+          "startHour": 18,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 18,
+          "endHour": 24,
+          "days": [
+            5
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1
+          ],
+          "percent": 12,
+          "baseFare": 59
+        }
+      ],
+      "note": "단택시(Dantaxi)가 유틀란트·퓐·보른홀름에 공시한 요금입니다: 주간(월~금 06~18시) 기본 49kr + 12.3kr/km + 분당 6.67kr, 저녁·밤·주말 기본 59kr + 13.74kr/km + 분당 7.5kr. 거리와 시간이 함께 붙는 요금이라 평균 속도를 가정한 근사값이고, 덴마크는 회사마다 요금이 다릅니다(정부는 상한만 정함). 공휴일·성탄절 요금은 반영하지 않았습니다.",
+      "source": "https://dantaxi.dk/taxa-pris/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Central Jutland",
+          "Central Denmark Region",
+          "Midtjylland",
+          "Region Midtjylland"
+        ],
+        "cities": [
+          "Grenaa",
+          "Ebeltoft"
+        ]
+      }
+    },
+    {
+      "id": "DK-HJORRING",
+      "country": "DK",
+      "region": "예링",
+      "regionEn": "HJORRING",
+      "population": 26000,
+      "lat": 57.4642,
+      "lng": 9.9823,
+      "radiusKm": 16,
+      "currency": "DKK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 49,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 49.25,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 1,
+      "slowSpeedKmh": 19.7,
+      "surcharges": [
+        {
+          "name": "AFTEN/NAT",
+          "startHour": 18,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 18,
+          "endHour": 24,
+          "days": [
+            5
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1
+          ],
+          "percent": 12,
+          "baseFare": 59
+        }
+      ],
+      "note": "단택시(Dantaxi)가 유틀란트·퓐·보른홀름에 공시한 요금입니다: 주간(월~금 06~18시) 기본 49kr + 12.3kr/km + 분당 6.67kr, 저녁·밤·주말 기본 59kr + 13.74kr/km + 분당 7.5kr. 거리와 시간이 함께 붙는 요금이라 평균 속도를 가정한 근사값이고, 덴마크는 회사마다 요금이 다릅니다(정부는 상한만 정함). 공휴일·성탄절 요금은 반영하지 않았습니다.",
+      "source": "https://dantaxi.dk/taxa-pris/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "North Denmark",
+          "North Denmark Region",
+          "Nordjylland",
+          "Region Nordjylland"
+        ],
+        "cities": [
+          "Hjørring",
+          "Hjorring",
+          "Hirtshals",
+          "Brønderslev"
+        ]
+      }
+    },
+    {
+      "id": "DK-THISTED",
+      "country": "DK",
+      "region": "티스테드",
+      "regionEn": "THISTED",
+      "population": 13000,
+      "lat": 56.9552,
+      "lng": 8.6949,
+      "radiusKm": 15,
+      "currency": "DKK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 49,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 49.25,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 1,
+      "slowSpeedKmh": 19.7,
+      "surcharges": [
+        {
+          "name": "AFTEN/NAT",
+          "startHour": 18,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 18,
+          "endHour": 24,
+          "days": [
+            5
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1
+          ],
+          "percent": 12,
+          "baseFare": 59
+        }
+      ],
+      "note": "단택시(Dantaxi)가 유틀란트·퓐·보른홀름에 공시한 요금입니다: 주간(월~금 06~18시) 기본 49kr + 12.3kr/km + 분당 6.67kr, 저녁·밤·주말 기본 59kr + 13.74kr/km + 분당 7.5kr. 거리와 시간이 함께 붙는 요금이라 평균 속도를 가정한 근사값이고, 덴마크는 회사마다 요금이 다릅니다(정부는 상한만 정함). 공휴일·성탄절 요금은 반영하지 않았습니다.",
+      "source": "https://dantaxi.dk/taxa-pris/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "North Denmark",
+          "North Denmark Region",
+          "Nordjylland",
+          "Region Nordjylland"
+        ],
+        "cities": [
+          "Thisted",
+          "Nykøbing Mors",
+          "Hanstholm"
+        ]
+      }
+    },
+    {
+      "id": "DK-ROSKILDE",
+      "country": "DK",
+      "region": "로스킬레·쾨게",
+      "regionEn": "ROSKILDE",
+      "population": 90000,
+      "lat": 55.6415,
+      "lng": 12.0804,
+      "radiusKm": 12,
+      "currency": "DKK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 39,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 51.8,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 1,
+      "slowSpeedKmh": 20.72,
+      "surcharges": [
+        {
+          "name": "AFTEN/NAT",
+          "startHour": 18,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "percent": 22.98,
+          "baseFare": 49
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 18,
+          "endHour": 24,
+          "days": [
+            5
+          ],
+          "percent": 22.98,
+          "baseFare": 49
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "percent": 22.98,
+          "baseFare": 49
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 22.98,
+          "baseFare": 49
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1
+          ],
+          "percent": 22.98,
+          "baseFare": 49
+        }
+      ],
+      "note": "단택시(Dantaxi)가 셸란 지역에 공시한 요금입니다: 주간(월~금 06~18시) 기본 39kr + 11.3kr/km + 분당 6.67kr, 저녁·밤·주말 기본 49kr + 14.74kr/km + 분당 7.5kr. 거리와 시간이 함께 붙는 요금이라 평균 속도를 가정한 근사값이고, 덴마크는 회사마다 요금이 다릅니다(정부는 상한만 정함). 공휴일·성탄절 요금은 반영하지 않았습니다.",
+      "source": "https://dantaxi.dk/taxa-pris/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Zealand",
+          "Region Zealand",
+          "Sjælland",
+          "Region Sjælland"
+        ],
+        "cities": [
+          "Roskilde",
+          "Køge",
+          "Lejre",
+          "Greve",
+          "Solrød"
+        ]
+      }
+    },
+    {
+      "id": "DK-SLAGELSE",
+      "country": "DK",
+      "region": "슬라겔세",
+      "regionEn": "SLAGELSE",
+      "population": 47000,
+      "lat": 55.4028,
+      "lng": 11.3546,
+      "radiusKm": 16,
+      "currency": "DKK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 39,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 51.8,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 1,
+      "slowSpeedKmh": 20.72,
+      "surcharges": [
+        {
+          "name": "AFTEN/NAT",
+          "startHour": 18,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "percent": 22.98,
+          "baseFare": 49
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 18,
+          "endHour": 24,
+          "days": [
+            5
+          ],
+          "percent": 22.98,
+          "baseFare": 49
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "percent": 22.98,
+          "baseFare": 49
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 22.98,
+          "baseFare": 49
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1
+          ],
+          "percent": 22.98,
+          "baseFare": 49
+        }
+      ],
+      "note": "단택시(Dantaxi)가 셸란 지역에 공시한 요금입니다: 주간(월~금 06~18시) 기본 39kr + 11.3kr/km + 분당 6.67kr, 저녁·밤·주말 기본 49kr + 14.74kr/km + 분당 7.5kr. 거리와 시간이 함께 붙는 요금이라 평균 속도를 가정한 근사값이고, 덴마크는 회사마다 요금이 다릅니다(정부는 상한만 정함). 공휴일·성탄절 요금은 반영하지 않았습니다.",
+      "source": "https://dantaxi.dk/taxa-pris/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Zealand",
+          "Region Zealand",
+          "Sjælland",
+          "Region Sjælland"
+        ],
+        "cities": [
+          "Slagelse",
+          "Korsør",
+          "Skælskør"
+        ]
+      }
+    },
+    {
+      "id": "DK-HOLBAEK",
+      "country": "DK",
+      "region": "홀베크",
+      "regionEn": "HOLBAEK",
+      "population": 46000,
+      "lat": 55.7175,
+      "lng": 11.7128,
+      "radiusKm": 16,
+      "currency": "DKK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 39,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 51.8,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 1,
+      "slowSpeedKmh": 20.72,
+      "surcharges": [
+        {
+          "name": "AFTEN/NAT",
+          "startHour": 18,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "percent": 22.98,
+          "baseFare": 49
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 18,
+          "endHour": 24,
+          "days": [
+            5
+          ],
+          "percent": 22.98,
+          "baseFare": 49
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "percent": 22.98,
+          "baseFare": 49
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 22.98,
+          "baseFare": 49
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1
+          ],
+          "percent": 22.98,
+          "baseFare": 49
+        }
+      ],
+      "note": "단택시(Dantaxi)가 셸란 지역에 공시한 요금입니다: 주간(월~금 06~18시) 기본 39kr + 11.3kr/km + 분당 6.67kr, 저녁·밤·주말 기본 49kr + 14.74kr/km + 분당 7.5kr. 거리와 시간이 함께 붙는 요금이라 평균 속도를 가정한 근사값이고, 덴마크는 회사마다 요금이 다릅니다(정부는 상한만 정함). 공휴일·성탄절 요금은 반영하지 않았습니다.",
+      "source": "https://dantaxi.dk/taxa-pris/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Zealand",
+          "Region Zealand",
+          "Sjælland",
+          "Region Sjælland"
+        ],
+        "cities": [
+          "Holbæk",
+          "Holbaek",
+          "Kalundborg"
+        ]
+      }
+    },
+    {
+      "id": "DK-NYKOBINGFALSTER",
+      "country": "DK",
+      "region": "뉘쾨빙팔스테르·보르딩보르",
+      "regionEn": "NYKOBING FALSTER",
+      "population": 38000,
+      "lat": 54.8,
+      "lng": 11.89,
+      "radiusKm": 18,
+      "currency": "DKK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 39,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 51.8,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 1,
+      "slowSpeedKmh": 20.72,
+      "surcharges": [
+        {
+          "name": "AFTEN/NAT",
+          "startHour": 18,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "percent": 22.98,
+          "baseFare": 49
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 18,
+          "endHour": 24,
+          "days": [
+            5
+          ],
+          "percent": 22.98,
+          "baseFare": 49
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "percent": 22.98,
+          "baseFare": 49
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 22.98,
+          "baseFare": 49
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1
+          ],
+          "percent": 22.98,
+          "baseFare": 49
+        }
+      ],
+      "note": "단택시(Dantaxi)가 셸란 지역에 공시한 요금입니다: 주간(월~금 06~18시) 기본 39kr + 11.3kr/km + 분당 6.67kr, 저녁·밤·주말 기본 49kr + 14.74kr/km + 분당 7.5kr. 거리와 시간이 함께 붙는 요금이라 평균 속도를 가정한 근사값이고, 덴마크는 회사마다 요금이 다릅니다(정부는 상한만 정함). 공휴일·성탄절 요금은 반영하지 않았습니다.",
+      "source": "https://dantaxi.dk/taxa-pris/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Zealand",
+          "Region Zealand",
+          "Sjælland",
+          "Region Sjælland"
+        ],
+        "cities": [
+          "Nykøbing Falster",
+          "Nykøbing F",
+          "Vordingborg"
+        ]
+      }
+    },
+    {
+      "id": "DK-RONNE",
+      "country": "DK",
+      "region": "보른홀름(뢴네)",
+      "regionEn": "RONNE",
+      "population": 40000,
+      "lat": 55.1009,
+      "lng": 14.7066,
+      "radiusKm": 25,
+      "currency": "DKK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 49,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 49.25,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 1,
+      "slowSpeedKmh": 19.7,
+      "surcharges": [
+        {
+          "name": "AFTEN/NAT",
+          "startHour": 18,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 18,
+          "endHour": 24,
+          "days": [
+            5
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 12,
+          "baseFare": 59
+        },
+        {
+          "name": "WEEKEND",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1
+          ],
+          "percent": 12,
+          "baseFare": 59
+        }
+      ],
+      "note": "단택시(Dantaxi)가 유틀란트·퓐·보른홀름에 공시한 요금입니다: 주간(월~금 06~18시) 기본 49kr + 12.3kr/km + 분당 6.67kr, 저녁·밤·주말 기본 59kr + 13.74kr/km + 분당 7.5kr. 거리와 시간이 함께 붙는 요금이라 평균 속도를 가정한 근사값이고, 덴마크는 회사마다 요금이 다릅니다(정부는 상한만 정함). 공휴일·성탄절 요금은 반영하지 않았습니다.",
+      "source": "https://dantaxi.dk/taxa-pris/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Capital Region",
+          "Capital Region of Denmark",
+          "Hovedstaden",
+          "Region Hovedstaden"
+        ],
+        "cities": [
+          "Rønne",
+          "Ronne",
+          "Nexø",
+          "Bornholm"
+        ]
+      }
+    },
+    {
+      "id": "LV-LIEPAJA",
+      "country": "LV",
+      "region": "리에파야",
+      "regionEn": "LIEPAJA",
+      "population": 67421,
+      "lat": 56.50474,
+      "lng": 21.01085,
+      "radiusKm": 11,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "verified": "2026-12-22",
+      "baseFare": 2,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 7.14,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 2.4,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 10.71,
+      "surcharges": [],
+      "note": "리에파야 택시 회사 Līvu Vikings 공시 요금입니다: 기본 2.00유로, km당 0.90유로에 분당 0.25유로가 함께 올라갑니다. 시속 30km로 달린다고 보고 km당 1.40유로로 계산합니다. 라트비아는 회사가 요금을 정하니 차창의 요금표를 확인하세요.",
+      "source": "https://www.taxiliepaja.lv/",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Liepaja",
+          "Liepāja"
+        ],
+        "cities": [
+          "Liepāja",
+          "Liepaja"
+        ]
+      }
+    },
+    {
+      "id": "LV-JELGAVA",
+      "country": "LV",
+      "region": "옐가바",
+      "regionEn": "JELGAVA",
+      "population": 54834,
+      "lat": 56.65,
+      "lng": 23.71278,
+      "radiusKm": 10,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "verified": "2026-12-22",
+      "baseFare": 1.42,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 7.94,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 4.62,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 6.19,
+      "surcharges": [],
+      "note": "옐가바 시청이 공개한 택시 회사별 요금표에서 여러 회사가 함께 쓰는 최근 요금입니다(2026년 5월·11월 허가): 기본 1.42유로, km당 1.00유로에 분당 0.13유로가 함께 올라갑니다. 시속 30km로 달린다고 보고 km당 1.26유로로 계산합니다. 회사에 따라 기본 1.00~2.25유로, km당 0.39~1.20유로, 분당 0.13~0.50유로로 다르니 차창의 요금표를 확인하세요.",
+      "source": "https://www.jelgava.lv/uznemejdarbiba/atlaujas-licences/jelgavas-valstspilsetas-pasvaldibas-izsniegtas-specialas-atlaujas-licences-pasazieru-komercparvadajumiem-ar-taksometru-un-parvadataju-tarifi/",
+      "effective": "2026-11-16",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Jelgava",
+          "Jelgava Municipality",
+          "Jelgavas novads"
+        ],
+        "cities": [
+          "Jelgava"
+        ],
+        "exclude": [
+          "Jaunjelgava"
+        ]
+      }
+    },
+    {
+      "id": "MK-SHTIP",
+      "country": "MK",
+      "region": "슈티프",
+      "regionEn": "SHTIP",
+      "population": 48279,
+      "lat": 41.74583,
+      "lng": 22.19583,
+      "radiusKm": 9,
+      "currency": "MKD",
+      "symbol": "ден",
+      "symbolAfter": true,
+      "decimals": 0,
+      "verified": "2026-12-22",
+      "baseFare": 70,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 40,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 1,
+      "slowSpeedKmh": 12,
+      "surcharges": [
+        {
+          "name": "Night 22-05",
+          "startHour": 22,
+          "endHour": 5,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "flat": 20
+        },
+        {
+          "name": "Night 22-05",
+          "startHour": 22,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "flat": 20
+        },
+        {
+          "name": "Sunday",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "flat": 30
+        },
+        {
+          "name": "Night 22-05",
+          "startHour": 0,
+          "endHour": 5,
+          "days": [
+            1
+          ],
+          "flat": 20
+        }
+      ],
+      "note": "슈티프 시의회가 정한 요금입니다(2026년 1월부터, 현지 언론 보도): 기본 70데나르, 출발하자마자 km당 25데나르(전에 있던 첫 2km 포함 혜택은 없어짐), 대기 1시간 300데나르. 밤 22~05시 기본 90데나르, 일요일·공휴일 기본 100데나르입니다. 다른 도시나 스코페로 가면 km당 50데나르입니다. 평일 공휴일은 자동으로 반영되지 않습니다.",
+      "source": "https://vostip.mk/штип-донесе-нов-такси-ценовник-укинат/",
+      "effective": "2026-01-01",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Shtip",
+          "Štip",
+          "Штип"
+        ],
+        "cities": [
+          "Shtip",
+          "Štip",
+          "Stip",
+          "Штип"
+        ]
+      }
+    },
+    {
+      "id": "BE-TURNHOUT",
+      "country": "BE",
+      "region": "튀른하우트",
+      "regionEn": "TURNHOUT",
+      "population": 44000,
+      "lat": 51.32254,
+      "lng": 4.94471,
+      "radiusKm": 9,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "verified": "2026-12-22",
+      "baseFare": 7.6,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": 50000,
+          "unitM": 43.48,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 62.5,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 11.25,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 13.91,
+      "surcharges": [
+        {
+          "name": "Nacht 22-06",
+          "startHour": 22,
+          "endHour": 6,
+          "flat": 2.2
+        }
+      ],
+      "note": "튀른하우트 택시 회사 Taxi Jacob 공시 요금입니다(참고용, 시행일 표시 없음): 기본 7.60유로(2km 포함, 밤 22~06시 9.80유로), km당 2.30유로(50km부터 1.60유로), 대기 시간당 32유로. 플랑드르는 회사가 요금을 정해 회사마다 다릅니다.",
+      "source": "https://www.taxijacobturnhout.be/",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Flanders",
+          "Vlaanderen",
+          "Flemish Region",
+          "Vlaams Gewest",
+          "Antwerp",
+          "Antwerpen"
+        ],
+        "cities": [
+          "Turnhout",
+          "Vosselaar",
+          "Beerse"
+        ],
+        "exclude": [
+          "Beersel"
+        ]
+      }
+    },
+    {
+      "id": "BE-GEEL",
+      "country": "BE",
+      "region": "헤일·몰",
+      "regionEn": "GEEL-MOL",
+      "population": 67000,
+      "lat": 51.18,
+      "lng": 5.05,
+      "radiusKm": 10,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "verified": "2026-12-22",
+      "baseFare": 4.8,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 20000,
+          "unitM": 30.77,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 43.48,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 7.5,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 14.77,
+      "surcharges": [
+        {
+          "name": "Nachtsupplement 22-06",
+          "startHour": 22,
+          "endHour": 6,
+          "flat": 3.2
+        }
+      ],
+      "note": "몰에 있는 택시 회사 Taxi @ Office 공시 요금입니다(참고용, 시행일 표시 없음): 기본 4.80유로, km당 3.25유로(20km부터 2.30유로), 대기 시간당 48유로, 밤 22~06시 3.20유로 추가. 플랑드르는 회사가 요금을 정해 회사마다 다릅니다.",
+      "source": "https://www.citytaxkempen.com/taxi-regio-kempen.html",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Flanders",
+          "Vlaanderen",
+          "Flemish Region",
+          "Vlaams Gewest",
+          "Antwerp",
+          "Antwerpen"
+        ],
+        "cities": [
+          "Geel",
+          "Dessel"
         ]
       }
     }
