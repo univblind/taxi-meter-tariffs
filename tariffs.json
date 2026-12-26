@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 659,
+  "version": 660,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -207246,6 +207246,400 @@
       "review": {
         "on": "2027-02-15",
         "why": "포수스지칼다스 택시 법안(PL 14/2026) 통과와 새 요금 확인"
+      }
+    },
+    {
+      "id": "BR-JABOATAO",
+      "country": "BR",
+      "region": "자보아탕두스과라라페스",
+      "regionEn": "JABOATAO DOS GUARARAPES",
+      "population": 683285,
+      "lat": -8.113,
+      "lng": -35.015,
+      "radiusKm": 11,
+      "currency": "BRL",
+      "symbol": "R$",
+      "decimals": 2,
+      "baseFare": 5.12,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 29.85,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 13.5,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 7.96,
+      "surcharges": [
+        {
+          "name": "Bandeira 2",
+          "startHour": 0,
+          "endHour": 24,
+          "percent": 20.9,
+          "baseFare": 5.12
+        }
+      ],
+      "note": "자보아탕두스과라라페스 일반(comum) 택시 요금입니다(2026년 6월 29일 결정, 7월 8일 관보): 기본 5.12헤알, 1km에 3.35헤알, 정차 1시간 26.67헤알. 12월 한 달은 시 규정(시행령 95/1995)에 따라 온종일 할증 요금(1km에 4.05헤알)을 받습니다. 평소에는 밤 10시부터 할증입니다. 미터기를 새 요금으로 맞춘 차부터 받을 수 있어, 아직 옛 요금(1km에 3.11헤알, 정차 1시간 17.64헤알)인 차도 있을 수 있습니다. 호텔·공항 특별 택시와 짐 요금은 반영하지 않았습니다.",
+      "source": "https://eitaxi.com.br/jaboatao-reforca-autorizacao-para-uso-da-bandeira-2-em-dezembro-apos-duvida-de-taxistas/",
+      "effective": "2026-07-08",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Pernambuco",
+          "State of Pernambuco",
+          "Estado de Pernambuco",
+          "Estado do Pernambuco",
+          "PE"
+        ],
+        "cities": [
+          "Jaboatão dos Guararapes"
+        ]
+      },
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "surcharges": [
+              {
+                "name": "Bandeira 2",
+                "startHour": 22,
+                "endHour": 6,
+                "percent": 20.9,
+                "baseFare": 5.12
+              },
+              {
+                "name": "Bandeira 2 (domingo/feriado)",
+                "startHour": 0,
+                "endHour": 24,
+                "days": [
+                  0
+                ],
+                "percent": 20.9,
+                "baseFare": 5.12
+              }
+            ],
+            "note": "자보아탕두스과라라페스 일반(comum) 택시 요금입니다(2026년 6월 29일 결정, 7월 8일 관보): 기본 5.12헤알, 1km에 3.35헤알, 정차 1시간 26.67헤알. 밤 10시부터는 할증 요금(1km에 4.05헤알)입니다. 할증이 끝나는 시각(아침 6시)과 일요일·공휴일 온종일 할증은 이웃 헤시피의 규정을 따라 넣은 것입니다. 12월에는 온종일 할증 요금을 받습니다. 미터기를 새 요금으로 맞춘 차부터 받을 수 있어, 아직 옛 요금(1km에 3.11헤알, 정차 1시간 17.64헤알)인 차도 있을 수 있습니다. 호텔·공항 특별 택시와 짐 요금은 반영하지 않았습니다."
+          }
+        }
+      ]
+    },
+    {
+      "id": "BR-OLINDA",
+      "country": "BR",
+      "region": "올린다",
+      "regionEn": "OLINDA",
+      "population": 365402,
+      "lat": -7.999,
+      "lng": -34.85,
+      "radiusKm": 6,
+      "currency": "BRL",
+      "symbol": "R$",
+      "decimals": 2,
+      "baseFare": 5.12,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 32.15,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 20.41,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 5.67,
+      "surcharges": [
+        {
+          "name": "Bandeira 2",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 20.9,
+          "baseFare": 5.12
+        },
+        {
+          "name": "Bandeira 2 (domingo/feriado)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 20.9,
+          "baseFare": 5.12
+        }
+      ],
+      "note": "올린다 일반(comum) 택시 요금입니다(시행령 078/2024, 2024년 7월 3일): 기본 5.12헤알, 1km에 3.11헤알, 정차 1시간 17.64헤알, 할증 때 1km에 3.76헤알. 할증 시간(밤 10시~아침 6시, 일요일·공휴일)은 이웃 헤시피의 예전 규정을 따라 넣은 것입니다. 12월에는 온종일 할증 요금을 받을 수 있습니다. 헤시피는 2026년에 요금을 올렸고 올린다도 같은 요금(1km에 3.35헤알)으로 바뀔 수 있습니다. 짐 요금은 반영하지 않았습니다.",
+      "source": "https://eitaxi.com.br/prefeitura-de-olinda-pe-reajusta-tarifas-de-taxi-e-libera-as-caminhonetes/",
+      "effective": "2024-07-03",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Pernambuco",
+          "State of Pernambuco",
+          "Estado de Pernambuco",
+          "Estado do Pernambuco",
+          "PE"
+        ],
+        "cities": [
+          "Olinda"
+        ]
+      }
+    },
+    {
+      "id": "BR-PAULISTA",
+      "country": "BR",
+      "region": "파울리스타(페르남부쿠)",
+      "regionEn": "PAULISTA  PERNAMBUCO",
+      "population": 342167,
+      "lat": -7.934,
+      "lng": -34.873,
+      "radiusKm": 8,
+      "currency": "BRL",
+      "symbol": "R$",
+      "decimals": 2,
+      "baseFare": 5.12,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 29.85,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 13.5,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 7.96,
+      "surcharges": [
+        {
+          "name": "Bandeira 2",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 20.9,
+          "baseFare": 5.12
+        },
+        {
+          "name": "Bandeira 2 (domingo/feriado)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 20.9,
+          "baseFare": 5.12
+        }
+      ],
+      "note": "파울리스타 일반(comum) 택시 요금입니다(시행령 144/2026, 2026년 8월 24일): 기본 5.12헤알, 1km에 3.35헤알, 정차 1시간 26.67헤알, 할증 때 1km에 4.05헤알. 할증 시간(밤 10시~아침 6시, 일요일·공휴일)은 시 발표에 없어 이웃 도시의 규정을 따라 넣은 것입니다. 12월에는 온종일 할증 요금을 받을 수 있습니다. 별도 서비스 요금(taxa de atendimento personalizado) 5.12헤알과 짐 요금(개당 0.39헤알)은 반영하지 않았습니다.",
+      "source": "https://paulista.pe.gov.br/paulista-assina-decreto-que-atualiza-tarifas-dos-servicos-de-taxi/",
+      "effective": "2026-08-24",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Pernambuco",
+          "State of Pernambuco",
+          "Estado de Pernambuco",
+          "Estado do Pernambuco",
+          "PE"
+        ],
+        "cities": [
+          "Paulista"
+        ]
+      }
+    },
+    {
+      "id": "BR-TRESLAGOAS",
+      "country": "BR",
+      "region": "트레스라고아스",
+      "regionEn": "TRES LAGOAS",
+      "population": 132152,
+      "lat": -20.7849,
+      "lng": -51.7007,
+      "radiusKm": 12,
+      "currency": "BRL",
+      "symbol": "R$",
+      "decimals": 2,
+      "baseFare": 4.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 18.18,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 9.47,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 6.91,
+      "surcharges": [
+        {
+          "name": "Bandeira 2",
+          "startHour": 20,
+          "endHour": 6,
+          "percent": 18.18,
+          "baseFare": 4.5
+        },
+        {
+          "name": "Bandeira 2 (sábado/domingo/feriado)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 18.18,
+          "baseFare": 4.5
+        }
+      ],
+      "note": "트레스라고아스 택시 요금입니다(시행령 468/2023, 2023년 3월 13일): 기본 4.50헤알, 1km에 5.50헤알, 정차 1시간 38헤알. 평일 저녁 8시부터와 토·일요일·공휴일에는 1km에 6.50헤알입니다. 할증이 끝나는 시각은 조례에 없어 아침 6시로 넣었습니다. 그 뒤 바뀐 기록은 찾지 못했습니다.",
+      "source": "https://leismunicipais.com.br/a/ms/t/tres-lagoas/decreto/2023/47/468/decreto-n-468-2023-autoriza-o-reajuste-de-tarifa-de-taximetro-pela-prestacao-de-servico-de-taxi-no-municipio-de-tres-lagoas-e-da-outras-providencias",
+      "effective": "2023-03-13",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Mato Grosso do Sul",
+          "State of Mato Grosso do Sul",
+          "Estado de Mato Grosso do Sul",
+          "Estado do Mato Grosso do Sul",
+          "MS"
+        ],
+        "cities": [
+          "Três Lagoas"
+        ]
+      }
+    },
+    {
+      "id": "BR-CAMPOS",
+      "country": "BR",
+      "region": "캄푸스두스고이타카지스",
+      "regionEn": "CAMPOS DOS GOYTACAZES",
+      "population": 483540,
+      "lat": -21.7545,
+      "lng": -41.3244,
+      "radiusKm": 15,
+      "currency": "BRL",
+      "symbol": "R$",
+      "decimals": 2,
+      "baseFare": 5.58,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 42.92,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 27.33,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 5.65,
+      "surcharges": [
+        {
+          "name": "Bandeira 2",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 19.31,
+          "baseFare": 5.58
+        },
+        {
+          "name": "Bandeira 2 (domingo/feriado)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 19.31,
+          "baseFare": 5.58
+        }
+      ],
+      "note": "캄푸스두스고이타카지스 택시 요금입니다(시행령 9/2023, 2023년 1월): 기본 5.58헤알, 1km에 2.33헤알, 정차 1시간 13.17헤알, 할증 때 1km에 2.78헤알. 할증 시간(밤 10시~아침 6시, 일요일·공휴일)은 브라질에서 흔히 쓰는 시간으로 넣었습니다. 3년 전 값이라 그 사이 올랐을 수 있습니다.",
+      "source": "https://leismunicipais.com.br/a/rj/c/campos-dos-goytacazes/decreto/2023/1/9/decreto-n-9-2023-dispoe-sobre-o-reajuste-das-tarifas-de-taxi-no-municipio-de-campos-dos-goytacazes-rj-e-da-outras-providencias",
+      "effective": "2023-01",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Rio de Janeiro",
+          "State of Rio de Janeiro",
+          "Estado de Rio de Janeiro",
+          "Estado do Rio de Janeiro",
+          "RJ"
+        ],
+        "cities": [
+          "Campos dos Goytacazes"
+        ]
+      }
+    },
+    {
+      "id": "BR-IBIRAMA",
+      "country": "BR",
+      "region": "이비라마",
+      "regionEn": "IBIRAMA",
+      "population": 19862,
+      "lat": -27.0547,
+      "lng": -49.5195,
+      "radiusKm": 10,
+      "currency": "BRL",
+      "symbol": "R$",
+      "decimals": 2,
+      "baseFare": 6.3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 10.43,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 8.63,
+      "surcharges": [
+        {
+          "name": "Bandeira 2",
+          "startHour": 20,
+          "endHour": 6,
+          "percent": 25,
+          "baseFare": 6.3
+        },
+        {
+          "name": "Bandeira 2 (sábado)",
+          "startHour": 12,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "percent": 25,
+          "baseFare": 6.3
+        },
+        {
+          "name": "Bandeira 2 (domingo/feriado)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 25,
+          "baseFare": 6.3
+        }
+      ],
+      "note": "이비라마 택시 요금입니다(시행령 5155/2023, 2023년 7월 13일): 기본 6.30헤알, 1km에 4헤알, 정차 1시간 34.50헤알. 저녁 8시~아침 6시, 토요일 낮 12시 이후, 일요일·공휴일에는 1km에 5헤알입니다. 그 뒤 바뀐 기록은 찾지 못했습니다.",
+      "source": "https://leismunicipais.com.br/a/sc/i/ibirama/decreto/2023/516/5155/decreto-n-5155-2023-altera-a-tabela-de-precos-para-cobranca-de-tarifas-dos-servicos-de-taxi-do-municipio-de-ibirama-e-da-outras-providencias",
+      "effective": "2023-07-13",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Santa Catarina",
+          "State of Santa Catarina",
+          "Estado de Santa Catarina",
+          "Estado do Santa Catarina",
+          "SC"
+        ],
+        "cities": [
+          "Ibirama"
+        ]
       }
     },
     {
