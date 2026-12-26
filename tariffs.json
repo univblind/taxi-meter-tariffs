@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 640,
+  "version": 641,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -212691,6 +212691,420 @@
         ],
         "cities": [
           "Senigallia"
+        ]
+      }
+    },
+    {
+      "id": "GB-CORBY",
+      "country": "GB",
+      "region": "노스노샘프턴셔(코비·케터링·웰링버러)",
+      "regionEn": "CORBY  KETTERING  WELLINGBOROUGH",
+      "population": 360000,
+      "lat": 52.41,
+      "lng": -0.69,
+      "radiusKm": 13,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.2,
+      "baseDistanceM": 804.67,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 134.11,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 36,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 13.41,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 23-05",
+          "startHour": 23,
+          "endHour": 5,
+          "percent": 50
+        },
+        {
+          "name": "Tariff 2 Sunday",
+          "startHour": 5,
+          "endHour": 23,
+          "days": [
+            0
+          ],
+          "percent": 50
+        }
+      ],
+      "note": "노스노샘프턴셔 의회가 2022년에 하나로 합친 택시 최고 요금입니다(코비·케터링·웰링버러·러시든 공통): 처음 반 마일(약 805m)까지 3.20파운드, 그 뒤 1/12마일(약 134m)마다 0.20파운드(km당 약 1.49파운드), 대기 36초마다 0.20파운드. 밤 23~5시와 일요일·공휴일은 50%, 성탄절·새해 연휴는 100%가 더 붙습니다. 코비의 Sky Cabs는 같은 기본요금에 더 싼 자체 요금(0.10파운드씩)을 받습니다. 성탄절·새해 할증은 반영하지 않았습니다.",
+      "source": "https://skycabscorby.co.uk/",
+      "effective": "2022-11-10",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Corby",
+          "Kettering",
+          "Wellingborough",
+          "Rushden",
+          "Rothwell",
+          "Desborough",
+          "Burton Latimer",
+          "Higham Ferrers",
+          "Irthlingborough",
+          "Raunds",
+          "Thrapston",
+          "Oundle"
+        ]
+      }
+    },
+    {
+      "id": "GB-ASHFORDKENT",
+      "country": "GB",
+      "region": "애시퍼드(켄트)",
+      "regionEn": "ASHFORD KENT",
+      "population": 138000,
+      "lat": 51.1465,
+      "lng": 0.8676,
+      "radiusKm": 14,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.2,
+      "baseDistanceM": 425.65,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 130.48,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 45.5,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 10.32,
+      "surcharges": [
+        {
+          "name": "Night 00-06",
+          "startHour": 0,
+          "endHour": 6,
+          "percent": 50
+        }
+      ],
+      "note": "애시퍼드 시의회가 정한 택시 최고 요금입니다: 처음 465.5야드(약 426m)까지 3.20파운드, 그 뒤 142.7야드(약 130m)마다 또는 대기 45.5초마다 0.20파운드(km당 약 1.53파운드). 시의회 안내의 예시(2마일 7.60파운드, 5마일 15파운드, 10마일 27.40파운드)와 맞습니다. 밤 0~6시와 공휴일은 최대 1.5배, 성탄절·박싱데이·새해 첫날은 최대 2배입니다. 세 번째 승객부터 한 사람에 0.20파운드와 짐값은 반영하지 않았습니다.",
+      "source": "https://www.ashford.gov.uk/licensing/taxis/taxi-customer-information/",
+      "effective": "2025-04-01",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Tenterden"
+        ]
+      }
+    },
+    {
+      "id": "GB-THANET",
+      "country": "GB",
+      "region": "사넷(마게이트·램즈게이트·브로드스테어스)",
+      "regionEn": "MARGATE  RAMSGATE  BROADSTAIRS",
+      "population": 140000,
+      "lat": 51.362,
+      "lng": 1.405,
+      "radiusKm": 9,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.8,
+      "baseDistanceM": 411.48,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 196.6,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 50,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 14.16,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 00-06",
+          "startHour": 0,
+          "endHour": 6,
+          "percent": 50
+        }
+      ],
+      "note": "사넷 의회가 2026년 3월 17일 면허위원회에서 7% 올리기로 한 택시 최고 요금입니다: 처음 450야드(약 411m)까지 3.80파운드, 그 뒤 215야드(약 197m)마다 또는 대기 50초마다 0.30파운드(km당 약 1.53파운드). 1마일 약 5.60파운드, 2마일 약 8파운드입니다. 밤 0~6시와 공휴일은 50%가 더 붙습니다. 짐·호출·성탄절 추가금은 반영하지 않았습니다.",
+      "source": "https://democracy.thanet.gov.uk/ieListDocuments.aspx?CId=116&MeetingId=7151",
+      "effective": "2026-03-17",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Margate",
+          "Ramsgate",
+          "Broadstairs",
+          "Westgate-on-Sea",
+          "Birchington",
+          "Birchington-on-Sea",
+          "Saint Peters",
+          "St Peter's",
+          "Minster"
+        ]
+      }
+    },
+    {
+      "id": "GB-CALDERDALE",
+      "country": "GB",
+      "region": "콜더데일(핼리팩스)",
+      "regionEn": "HALIFAX  CALDERDALE",
+      "population": 208000,
+      "lat": 53.716,
+      "lng": -1.895,
+      "radiusKm": 11,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.22,
+      "baseDistanceM": 621,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 72,
+          "fare": 0.11
+        }
+      ],
+      "timeUnitSec": 18.86,
+      "timeFare": 0.11,
+      "slowSpeedKmh": 13.74,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 23-06",
+          "startHour": 23,
+          "endHour": 6,
+          "percent": 16,
+          "baseFare": 3.35
+        }
+      ],
+      "note": "콜더데일 의회가 2026년 3월 2일에 물가 상승률(15%)만큼 올리기로 한 택시 최고 요금입니다: 처음 621m까지 3.22파운드, 그 뒤 72m마다 약 0.11파운드(km당 약 1.55파운드), 대기 36초마다 0.21파운드. 밤 23~6시는 기본 3.35파운드에 km당 약 16% 비쌉니다. 거리 요금은 2022년 요금(72m마다 0.10파운드)에 인상률을 곱해 셈했으며, 2마일 요금은 영국 전국 비교표(2026년 11월)의 7.22파운드와 맞습니다. 짐과 세 번째 승객부터 0.10파운드씩, 5명 이상 할증은 반영하지 않았습니다.",
+      "source": "https://new.calderdale.gov.uk/business-services/licences/private-hire-hackney/taxi-passenger-information",
+      "effective": "2026-03-02",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Halifax",
+          "Brighouse",
+          "Elland",
+          "Hebden Bridge",
+          "Todmorden",
+          "Sowerby Bridge",
+          "Mytholmroyd"
+        ]
+      }
+    },
+    {
+      "id": "GB-WREXHAM",
+      "country": "GB",
+      "region": "렉섬",
+      "regionEn": "WREXHAM",
+      "population": 136000,
+      "lat": 53.046,
+      "lng": -2.993,
+      "radiusKm": 12,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.6,
+      "baseDistanceM": 1609.34,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 168.25,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 50,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 12.11,
+      "surcharges": [],
+      "note": "렉섬 의회의 택시 요금입니다(이웃 귀네드 의회가 정리한 비교표): 처음 1마일(약 1.6km)까지 3.60파운드, 그 뒤 184야드(약 168m)마다 0.20파운드(km당 약 1.19파운드), 대기 1분마다 0.24파운드. 2마일 요금은 영국 전국 비교표(2026년 11월)의 5.60파운드와 맞습니다. 성탄절·새해 첫날 등은 75%가 더 붙습니다. 밤 요금은 확인하지 못해 넣지 않았으니 밤에는 더 나올 수 있습니다.",
+      "source": "https://democracy.gwynedd.llyw.cymru/documents/s20455/Appendix%202%20Comparison%20table%20for%20Hackney%20Carriage%20Fares.pdf",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Wales"
+        ],
+        "cities": [
+          "Wrexham",
+          "Wrecsam",
+          "Ruabon",
+          "Chirk",
+          "Rhosllanerchrugog",
+          "Gresford",
+          "Llay",
+          "Coedpoeth"
+        ]
+      }
+    },
+    {
+      "id": "SN-SAINTLOUIS",
+      "country": "SN",
+      "region": "생루이",
+      "regionEn": "SAINT-LOUIS",
+      "population": 254000,
+      "lat": 16.0179,
+      "lng": -16.4896,
+      "radiusKm": 12,
+      "currency": "XOF",
+      "symbol": "FCFA",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 500,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 1000000,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 0,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "minFare": 500,
+      "surcharges": [],
+      "note": "생루이 시내 택시(노랑·검정)는 정부가 정한 정액입니다: 낮에는 대부분 500세파프랑, 고쿠음바크·코르·시테 보베르·메디나 쿠르스는 550프랑, 버스터미널(가르 루티에르)과 소르 디아뉴는 600프랑이고, 밤에는 어디든 600프랑입니다(지역 상업국장 확인, 2025년 9월). 거리와 상관없는 정액이라 미터는 500프랑에서 움직이지 않습니다. 더 부르는 기사가 많다고 하니 타기 전에 값을 확인하세요.",
+      "source": "https://www.ndarinfo.com/Saint-Louis-Vers-un-encadrement-strict-des-tarifs-des-taxis-urbains_a41625.html",
+      "effective": "2025-09-25",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Saint-Louis",
+          "Saint-Louis Region",
+          "Saint Louis"
+        ],
+        "cities": [
+          "Saint-Louis",
+          "Saint Louis",
+          "Ndar"
+        ]
+      }
+    },
+    {
+      "id": "PL-SWIDNICA",
+      "country": "PL",
+      "region": "시비드니차",
+      "regionEn": "SWIDNICA",
+      "population": 57000,
+      "lat": 50.8438,
+      "lng": 16.4886,
+      "radiusKm": 9,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 13,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 7.2,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 16.67,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 23-5",
+          "startHour": 23,
+          "endHour": 5,
+          "percent": 50,
+          "baseFare": 13
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 5,
+          "endHour": 23,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 13
+        }
+      ],
+      "note": "시비드니차 택시 회사 Radio Taxi 19-19-0이 공시한 요금입니다: 기본 13즈워티, km당 3즈워티, 밤 23~05시와 일요일·공휴일 km당 4.5즈워티, 대기 시간당 50즈워티. 다른 회사 HALO TAXI도 km당 요금과 대기 요금이 같고 기본요금만 15즈워티입니다. 시 밖은 km당 6즈워티(밤·휴일 9즈워티)이고 반영하지 않았습니다. 두 회사 모두 요금을 정한 날짜는 적지 않았으니 차에 붙은 요금표를 확인하세요.",
+      "source": "http://www.taxi-swidnica.pl/cennik.html",
+      "source2": "https://swidnicataxi.pl/cennik",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Lower Silesia",
+          "Dolnośląskie",
+          "Lower Silesian Voivodeship",
+          "Województwo dolnośląskie"
+        ],
+        "cities": [
+          "Świdnica",
+          "Swidnica"
+        ]
+      }
+    },
+    {
+      "id": "HU-SZOMBATHELY",
+      "country": "HU",
+      "region": "솜버트헤이",
+      "regionEn": "SZOMBATHELY",
+      "population": 78000,
+      "lat": 47.2307,
+      "lng": 16.6218,
+      "radiusKm": 12,
+      "currency": "HUF",
+      "symbol": "Ft",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 1790,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 20.41,
+          "fare": 10
+        }
+      ],
+      "timeUnitSec": 5.45,
+      "timeFare": 10,
+      "slowSpeedKmh": 13.48,
+      "surcharges": [],
+      "note": "솜버트헤이에서 운행하는 Bolt 택시의 공시 요금(일반 등급)입니다: 기본 1,790포린트, km당 490포린트, 시속 15km 아래로 느리게 갈 때 분당 110포린트. 헝가리는 부다페스트 말고는 요금을 회사가 정하므로 다른 택시 회사는 다를 수 있습니다. 타기 전에 차에 붙은 요금표를 확인하세요.",
+      "source": "https://bolt.eu/hu-hu/cities/szombathely/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Vas",
+          "Vas County",
+          "Vas megye",
+          "Vas vármegye"
+        ],
+        "cities": [
+          "Szombathely",
+          "Kőszeg"
         ]
       }
     }
