@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 651,
+  "version": 652,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -216922,6 +216922,886 @@
           "Hunstanton",
           "Downham Market",
           "Heacham"
+        ]
+      }
+    },
+    {
+      "id": "GB-ELMBRIDGE",
+      "country": "GB",
+      "region": "엘름브리지(월턴온템스·웨이브리지)",
+      "regionEn": "ELMBRIDGE  WALTON-ON-THAMES  WEYBRIDGE",
+      "population": 140000,
+      "lat": 51.375,
+      "lng": -0.4,
+      "radiusKm": 6,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 6.1,
+      "baseDistanceM": 1609,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 97.84,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 120,
+      "timeFare": 1,
+      "slowSpeedKmh": 14.68,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 21-06",
+          "startHour": 21,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 8.15
+        },
+        {
+          "name": "Tariff 1 Sunday daytime",
+          "startHour": 6,
+          "endHour": 21,
+          "days": [
+            0
+          ],
+          "baseFare": 7.1
+        }
+      ],
+      "note": "엘름브리지(월턴온템스·웨이브리지) 택시 요금입니다(2023년 6월 인상 공고 뒤 값). 기본 6.10파운드(1609m 포함), km당 2.04파운드, 대기 시간당 30파운드입니다. 엘름브리지 의회 사이트에 실린 택시 최고 요금표 원문을 확인했습니다. 낮(6~21시)에는 처음 1마일(약 1.6km)까지 6.10파운드(일요일은 7.10파운드), 그 뒤 107야드(약 98m)마다 0.20파운드, 대기 2분마다 1파운드. 밤 21~6시와 공휴일에는 처음 1마일 8.15파운드, 107야드마다 0.30파운드입니다(밤에도 대기 요금은 그대로인데 앱에서는 조금 높게 계산될 수 있습니다). 12월 24일 18시~27일 6시와 12월 31일 18시~1월 1일 6시에는 처음 1마일 12.20파운드. 두 번째 승객부터 한 사람에 0.40파운드, 예약 호출 0.60파운드. 엘름브리지 밖으로 나가는 길은 따로 흥정합니다.",
+      "source": "https://www.elmbridge.gov.uk/licensing/licensing/taxi-and-private-hire-licensing/taxi-and-private-hire-policies-and-information",
+      "effective": "2023-06-01",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Walton-on-Thames",
+          "Weybridge",
+          "Esher",
+          "Cobham",
+          "Molesey",
+          "East Molesey",
+          "West Molesey",
+          "Hersham",
+          "Claygate",
+          "Oxshott",
+          "Thames Ditton",
+          "Elmbridge"
+        ]
+      }
+    },
+    {
+      "id": "GB-EASTLOTHIAN",
+      "country": "GB",
+      "region": "이스트로디언(머슬버러·해딩턴)",
+      "regionEn": "EAST LOTHIAN  MUSSELBURGH  HADDINGTON",
+      "population": 113000,
+      "lat": 55.95,
+      "lng": -2.85,
+      "radiusKm": 15,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.8,
+      "baseDistanceM": 653,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 133.96,
+          "fare": 0.27
+        }
+      ],
+      "timeUnitSec": 40,
+      "timeFare": 0.27,
+      "slowSpeedKmh": 12.06,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 18-06",
+          "startHour": 18,
+          "endHour": 6,
+          "baseFare": 5.06
+        }
+      ],
+      "note": "이스트로디언(머슬버러·해딩턴) 택시 요금입니다(2025-06 기준). 기본 3.80파운드(653m 포함), km당 2.02파운드, 대기 시간당 24.30파운드입니다. 이스트로디언 의회가 2025년 6월 30일부터 올린 택시 요금입니다(공고 내용을 검색으로 확인, 전국 비교표의 2마일 요금과 일치). 6~18시: 처음 713.7야드(약 653m)까지 3.80파운드, 그 뒤 146.5야드(약 134m)마다 또는 40초마다 0.27파운드. 18~6시: 기본 5.06파운드, 거리·대기 요금은 같습니다. 성탄·연말연시에는 기본 6.33파운드, 단위마다 0.53파운드입니다.",
+      "source": "https://publicnoticeportal.uk/notice/statutory/6826f03ad0070072673536c1",
+      "effective": "2025-06-30",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Scotland"
+        ],
+        "cities": [
+          "Musselburgh",
+          "Haddington",
+          "Tranent",
+          "Prestonpans",
+          "Dunbar",
+          "North Berwick",
+          "Cockenzie",
+          "Port Seton",
+          "Longniddry",
+          "Gullane",
+          "Ormiston",
+          "East Linton",
+          "Wallyford"
+        ],
+        "exclude": [
+          "Dunbartonshire"
+        ]
+      }
+    },
+    {
+      "id": "GB-WESTBERKS",
+      "country": "GB",
+      "region": "웨스트버크셔(뉴버리·대첨)",
+      "regionEn": "WEST BERKSHIRE  NEWBURY  THATCHAM",
+      "population": 161000,
+      "lat": 51.41,
+      "lng": -1.3,
+      "radiusKm": 12,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 1226,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 222.83,
+          "fare": 0.4
+        }
+      ],
+      "timeUnitSec": 43.636,
+      "timeFare": 0.4,
+      "slowSpeedKmh": 18.38,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 22-06",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 7.5
+        },
+        {
+          "name": "Tariff 2 Sunday",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 7.5
+        }
+      ],
+      "note": "웨스트버크셔(뉴버리·대첨) 택시 요금입니다(2023-06 기준). 기본 5파운드(1226m 포함), km당 1.80파운드, 대기 시간당 33파운드입니다. 웨스트버크셔 의회의 택시 요금 카드 원본을 확인했습니다(2023년 6월 19일 시행, 2024년 검토에서 그대로 유지). 월~토 6~22시: 처음 1,340야드(약 1,226m)까지 5파운드, 그 뒤 244야드(약 223m)마다 또는 43.6초마다 0.40파운드. 밤 22~6시, 일요일, 공휴일과 12월 24·26·31일, 1월 1일에는 기본 7.50파운드에 단위마다 0.60파운드. 성탄절과 12월 26일·1월 1일 새벽에는 두 배입니다. 5명 이상이 타면 이보다 비쌉니다.",
+      "source": "https://www.ave-cabs.com/wp-content/uploads/2026/07/Tariff1.pdf",
+      "effective": "2023-06-19",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Newbury",
+          "Thatcham",
+          "Hungerford",
+          "Pangbourne",
+          "Theale",
+          "Lambourn",
+          "Burghfield Common",
+          "Mortimer Common"
+        ],
+        "exclude": [
+          "Newbury Park"
+        ]
+      }
+    },
+    {
+      "id": "GB-RUNNYMEDE",
+      "country": "GB",
+      "region": "러니미드(애들스톤·에그엄·처치)",
+      "regionEn": "RUNNYMEDE  ADDLESTONE  EGHAM  CHERTSEY",
+      "population": 88000,
+      "lat": 51.395,
+      "lng": -0.53,
+      "radiusKm": 5,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 1609,
+      "distanceTiers": [
+        {
+          "uptoM": 3217,
+          "unitM": 97.5,
+          "fare": 0.2
+        },
+        {
+          "uptoM": null,
+          "unitM": 115,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 35.3,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 9.94,
+      "surcharges": [
+        {
+          "name": "Rate 3 night 00-06",
+          "startHour": 0,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 7.5
+        },
+        {
+          "name": "Rate 2 late evening 22-24",
+          "startHour": 22,
+          "endHour": 24,
+          "percent": 25,
+          "baseFare": 6.25
+        },
+        {
+          "name": "Rate 2 Sunday",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 25,
+          "baseFare": 6.25
+        }
+      ],
+      "note": "러니미드(애들스톤·에그엄·처치) 택시 요금입니다(2024-04 기준). 기본 5파운드(1609m 포함), km당 2.05파운드, 대기 시간당 20.40파운드입니다. 러니미드 의회 사이트의 택시 요금표 원문을 확인했습니다(2024년 4월 8일 시행). 6~22시: 처음 1마일(1,609m)까지 5파운드, 2마일까지는 97.5m마다, 그 뒤는 115m마다 0.20파운드, 대기 35.3초마다 0.20파운드. 일요일과 월~토 늦은 저녁은 1.25배(기본 6.25파운드), 자정~6시와 공휴일은 1.5배(기본 7.50파운드), 성탄절·12월 26일·1월 1일은 두 배입니다. 의회 페이지에는 1.25배 시간이 \"1 pm\"부터로 적혀 있으나 낮 요금이 22시까지로 되어 있어 22시부터로 계산합니다. 세 번째 승객부터 한 사람에 0.30파운드, 짐 0.30파운드.",
+      "source": "https://www.runnymede.gov.uk/taxi-licenses/hackney-carriage-fares-runnymede",
+      "effective": "2024-04-08",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Addlestone",
+          "Egham",
+          "Chertsey",
+          "Virginia Water",
+          "Englefield Green",
+          "Ottershaw",
+          "Runnymede",
+          "Woodham"
+        ]
+      }
+    },
+    {
+      "id": "GB-RIBBLEVALLEY",
+      "country": "GB",
+      "region": "리블밸리(클리더로)",
+      "regionEn": "RIBBLE VALLEY  CLITHEROE",
+      "population": 63000,
+      "lat": 53.87,
+      "lng": -2.39,
+      "radiusKm": 9,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4.5,
+      "baseDistanceM": 1609,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 321.87,
+          "fare": 0.7
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 0.5,
+      "slowSpeedKmh": 13.79,
+      "surcharges": [
+        {
+          "name": "Night 00-06",
+          "startHour": 0,
+          "endHour": 6,
+          "percent": 28.57,
+          "baseFare": 5.5
+        }
+      ],
+      "note": "리블밸리(클리더로) 택시 요금입니다(2024-04 기준). 기본 4.50파운드(1609m 포함), km당 2.17파운드, 대기 시간당 30파운드입니다. 리블밸리 의회의 택시 요금표입니다(2024년 4월 16일 시행, 의회 문서 내용을 검색으로 확인, 전국 비교표의 2마일 요금과 일치). 처음 1마일(약 1.6km)까지 4.50파운드, 그 뒤 5분의 1마일(약 322m)마다 0.70파운드, 대기 1분마다 0.50파운드. 자정~6시에는 처음 1마일 5.50파운드, 5분의 1마일마다 0.90파운드. 성탄·연말연시에는 더 비쌉니다.",
+      "source": "https://www.ribblevalley.gov.uk/downloads/file/1025/hackney-carriage-table-of-fares",
+      "effective": "2024-04-16",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Clitheroe",
+          "Longridge",
+          "Whalley",
+          "Ribchester"
+        ]
+      }
+    },
+    {
+      "id": "GB-WAVERLEY",
+      "country": "GB",
+      "region": "웨이벌리(파넘·고덜밍·해즐미어)",
+      "regionEn": "WAVERLEY  FARNHAM  GODALMING  HASLEMERE",
+      "population": 128000,
+      "lat": 51.17,
+      "lng": -0.66,
+      "radiusKm": 8,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4.96,
+      "baseDistanceM": 1609,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 117.04,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 22,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 19.15,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 23-07",
+          "startHour": 23,
+          "endHour": 7,
+          "percent": 50,
+          "baseFare": 7.43
+        },
+        {
+          "name": "Tariff 1 Sunday daytime",
+          "startHour": 7,
+          "endHour": 23,
+          "days": [
+            0
+          ],
+          "baseFare": 5.56
+        }
+      ],
+      "note": "웨이벌리(파넘·고덜밍·해즐미어) 택시 요금입니다(2022-06 기준). 기본 4.96파운드(1609m 포함), km당 1.71파운드, 대기 시간당 32.73파운드입니다. 웨이벌리 의회 사이트의 택시 요금표입니다(2022년 6월 개정, 내용을 검색으로 확인, 전국 비교표의 2마일 요금과 일치). 7~23시: 처음 1마일(약 1.6km) 4.96파운드(일요일 5.56파운드), 그 뒤 128야드(약 117m)마다 또는 22초마다 0.20파운드. 밤 23~7시와 공휴일에는 1.5배(처음 1마일 7.43파운드), 성탄·새해에는 두 배(9.91파운드). 1마일보다 짧은 길은 실제로 이보다 적게 나올 수 있습니다. 예약 호출 0.60파운드.",
+      "source": "https://www.waverley.gov.uk/services/business-and-licensing/licences-and-registrations/taxi-licensing/taxis-information-for-the-public/taxi-fare-chart",
+      "effective": "2022-06-01",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Farnham",
+          "Godalming",
+          "Haslemere",
+          "Cranleigh",
+          "Milford",
+          "Witley"
+        ],
+        "exclude": [
+          "Farnham Common",
+          "Farnham Royal",
+          "Milford Haven",
+          "Milford on Sea"
+        ]
+      }
+    },
+    {
+      "id": "GB-TAMESIDE",
+      "country": "GB",
+      "region": "테임사이드(애슈턴언더라인·하이드·데턴)",
+      "regionEn": "TAMESIDE  ASHTON-UNDER-LYNE",
+      "population": 231000,
+      "lat": 53.475,
+      "lng": -2.08,
+      "radiusKm": 5.5,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 2.5,
+      "baseDistanceM": 127,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 127.1,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 40,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 11.44,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 23-06",
+          "startHour": 23,
+          "endHour": 6,
+          "percent": 28.7,
+          "baseFare": 3
+        }
+      ],
+      "note": "테임사이드(애슈턴언더라인·하이드·데턴) 택시 요금입니다(2023-03 기준). 기본 2.50파운드(127m 포함), km당 1.57파운드, 대기 시간당 18파운드입니다. 테임사이드 의회의 택시 요금표입니다(2023년 3월 시행, 의회 페이지 내용을 검색으로 확인, 전국 비교표의 2마일 요금과 일치). 6~23시: 처음 139야드(약 127m)까지 2.50파운드, 그 뒤 139야드마다 또는 40초마다 0.20파운드. 밤 23~6시: 기본 3파운드, 108야드(약 99m)마다 또는 32초마다 0.20파운드. 공휴일과 성탄·연말연시에는 91야드마다 0.20파운드. 추가 승객 한 사람에 0.20파운드.",
+      "source": "https://www.tameside.gov.uk/licensing/hackney-carriage-fares",
+      "effective": "2023-03-01",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Ashton-under-Lyne",
+          "Stalybridge",
+          "Dukinfield",
+          "Droylsden",
+          "Audenshaw",
+          "Hyde",
+          "Tameside"
+        ],
+        "exclude": [
+          "Hyde Park",
+          "Hyde Heath"
+        ]
+      }
+    },
+    {
+      "id": "GB-NORTHWARKS",
+      "country": "GB",
+      "region": "노스워릭셔(애서스톤·콜즈힐)",
+      "regionEn": "NORTH WARWICKSHIRE  ATHERSTONE  COLESHILL",
+      "population": 65000,
+      "lat": 52.55,
+      "lng": -1.62,
+      "radiusKm": 7,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 402,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 67.06,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 0.4,
+      "slowSpeedKmh": 16.09,
+      "surcharges": [
+        {
+          "name": "Night 00-06",
+          "startHour": 0,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 4.5
+        },
+        {
+          "name": "Sunday all day",
+          "startHour": 6,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 4.5
+        }
+      ],
+      "note": "노스워릭셔(애서스톤·콜즈힐) 택시 요금입니다(2024-02 기준). 기본 3파운드(402m 포함), km당 1.49파운드, 대기 시간당 24파운드입니다. 노스워릭셔 의회 사이트의 택시 요금표 원문을 확인했습니다(2024년 2월 27일 시행). 6시~자정: 처음 4분의 1마일(약 402m)까지 3파운드, 처음 1마일 4.80파운드, 그 뒤 1마일마다 2.40파운드(km당 약 1.49파운드), 대기 1분에 0.40파운드. 자정~6시와 일요일·공휴일 종일은 1.5배(기본 4.50파운드), 12월 24일 18시~27일 6시와 12월 31일 18시~1월 2일 6시는 두 배입니다.",
+      "source": "https://www.northwarks.gov.uk/licensing/taxi-private-hire-licensing/7",
+      "effective": "2024-02-27",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Atherstone",
+          "Coleshill",
+          "Polesworth",
+          "Water Orton"
+        ]
+      }
+    },
+    {
+      "id": "GB-ISLEOFWIGHT",
+      "country": "GB",
+      "region": "와이트섬(라이드·카우스·뉴포트)",
+      "regionEn": "ISLE OF WIGHT  RYDE  COWES  NEWPORT",
+      "population": 140000,
+      "lat": 50.68,
+      "lng": -1.31,
+      "radiusKm": 16,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 805,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 402.33,
+          "fare": 0.6
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 0.6,
+      "slowSpeedKmh": 24.14,
+      "surcharges": [
+        {
+          "name": "Tariff 3 night 00-06",
+          "startHour": 0,
+          "endHour": 6,
+          "percent": 100,
+          "baseFare": 6.5
+        },
+        {
+          "name": "Tariff 2 06-08",
+          "startHour": 6,
+          "endHour": 8,
+          "percent": 50,
+          "baseFare": 5
+        },
+        {
+          "name": "Tariff 2 evening 20-24",
+          "startHour": 20,
+          "endHour": 24,
+          "percent": 50,
+          "baseFare": 5
+        },
+        {
+          "name": "Tariff 2 Sunday",
+          "startHour": 8,
+          "endHour": 20,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 5
+        }
+      ],
+      "note": "와이트섬(라이드·카우스·뉴포트) 택시 요금입니다(2022-05 기준). 기본 3.50파운드(805m 포함), km당 1.49파운드, 대기 시간당 36파운드입니다. 와이트섬 의회가 2022년 5월에 정한 택시 최고 요금표입니다(현지 택시 회사가 옮겨 실은 의회 표를 확인, 전국 비교표의 2마일 요금과 일치). 8~20시: 처음 반 마일(약 805m)까지 3.50파운드, 그 뒤 4분의 1마일(약 402m)마다 0.60파운드, 대기 1분에 0.60파운드. 6~8시·20시~자정과 일요일·공휴일: 기본 5파운드, 단위마다 0.90파운드. 자정~6시와 성탄절·12월 26일·부활절 일요일: 기본 6.50파운드, 단위마다 1.20파운드. 5명 이상은 한 단계 비싼 요금. 짐 0.20파운드, 반려동물 1파운드.",
+      "source": "https://rydetaxis.co.uk/isle-of-wight-taxi-fares/",
+      "effective": "2022-05-01",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Ryde",
+          "Cowes",
+          "East Cowes",
+          "Sandown",
+          "Shanklin",
+          "Ventnor",
+          "Freshwater",
+          "Bembridge",
+          "Isle of Wight"
+        ]
+      }
+    },
+    {
+      "id": "GB-LANCASTER",
+      "country": "GB",
+      "region": "랭커스터(모어캠·칸퍼스)",
+      "regionEn": "LANCASTER  MORECAMBE  CARNFORTH",
+      "population": 146000,
+      "lat": 54.055,
+      "lng": -2.81,
+      "radiusKm": 9,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.2,
+      "baseDistanceM": 805,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 146.3,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 40,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 13.17,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 00-07",
+          "startHour": 0,
+          "endHour": 7,
+          "percent": 50,
+          "baseFare": 4.8
+        }
+      ],
+      "note": "랭커스터(모어캠·칸퍼스) 택시 요금입니다(2023-04 기준). 기본 3.20파운드(805m 포함), km당 1.37파운드, 대기 시간당 18파운드입니다. 랭커스터 시의회의 택시 요금 카드입니다(2023년 4월 19일 시행, 내용을 검색으로 확인, 전국 비교표의 2마일 요금과 일치. 2026년 검토 보고서도 이 표가 현행이라고 적고 있습니다). 7시~자정: 처음 880야드(약 805m)까지 3.20파운드, 그 뒤 160야드(약 146m)마다 또는 40초마다 0.20파운드. 자정~7시와 공휴일: 1.5배(기본 4.80파운드). 성탄절~12월 27일 7시와 새해에는 두 배(6.40파운드)입니다.",
+      "source": "https://www.lancaster.gov.uk/assets/attach/4950/Fare-card-2023.pdf",
+      "effective": "2023-04-19",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Lancaster",
+          "Morecambe",
+          "Heysham",
+          "Carnforth",
+          "Hest Bank",
+          "Bolton-le-Sands",
+          "Galgate"
+        ]
+      }
+    },
+    {
+      "id": "GB-MELTON",
+      "country": "GB",
+      "region": "멜턴(멜턴모브레이)",
+      "regionEn": "MELTON MOWBRAY",
+      "population": 52000,
+      "lat": 52.766,
+      "lng": -0.887,
+      "radiusKm": 9,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 536,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 64.37,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 18,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 12.87,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 19-07",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 20,
+          "baseFare": 4.2
+        }
+      ],
+      "note": "멜턴(멜턴모브레이) 택시 요금입니다(2025-04 기준). 기본 3.50파운드(536m 포함), km당 1.55파운드, 대기 시간당 20파운드입니다. 멜턴 의회의 택시 요금표입니다(2025년 4월 28일 시행, 의회 문서 내용을 검색으로 확인, 전국 비교표의 2마일 요금과 비슷함). 7~19시: 처음 3분의 1마일(약 536m)까지 3.50파운드, 그 뒤 1마일마다 2.50파운드(km당 약 1.55파운드), 대기 시간당 20파운드. 19~7시: 기본 4.20파운드, 1마일마다 3파운드, 대기 시간당 25파운드. 12월 24·31일은 기본 5파운드, 성탄절·새해·부활절과 5월·8월 공휴일은 기본 6.50파운드입니다.",
+      "source": "https://democracy.melton.gov.uk/documents/s28433/Appendix%207%20-%20New%20table%20of%20fares%20April%202025.pdf",
+      "effective": "2025-04-28",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Melton Mowbray",
+          "Asfordby",
+          "Bottesford"
+        ],
+        "exclude": [
+          "Melton Constable",
+          "Melton Ross"
+        ]
+      }
+    },
+    {
+      "id": "GB-NORTHUMBERLAND",
+      "country": "GB",
+      "region": "노섬벌랜드(블라이스·애싱턴·크램링턴)",
+      "regionEn": "NORTHUMBERLAND  BLYTH  ASHINGTON  CRAMLINGTON  MORPETH",
+      "population": 324000,
+      "lat": 55.14,
+      "lng": -1.62,
+      "radiusKm": 9,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 2.7,
+      "baseDistanceM": 457,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 74.98,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 18,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 23-07",
+          "startHour": 23,
+          "endHour": 7,
+          "percent": 26.15,
+          "baseFare": 3.3
+        },
+        {
+          "name": "Tariff 2 Sunday",
+          "startHour": 7,
+          "endHour": 23,
+          "days": [
+            0
+          ],
+          "percent": 26.15,
+          "baseFare": 3.3
+        }
+      ],
+      "note": "노섬벌랜드(블라이스·애싱턴·크램링턴) 택시 요금입니다(2023-05 기준). 기본 2.70파운드(457m 포함), km당 1.33파운드, 대기 시간당 24파운드입니다. 노섬벌랜드 카운티 의회의 택시 요금표입니다(2023년 5월 22일 시행, 2024년 2월 위원회 자료 내용을 검색으로 확인, 전국 비교표의 2마일 요금과 일치). 7~23시: 처음 500야드(약 457m)까지 2.70파운드, 그 뒤 82야드(약 75m)마다 0.10파운드, 대기 30초마다 0.20파운드. 밤 23~7시와 일요일·공휴일 종일: 기본 3.30파운드, 65야드(약 59m)마다 0.10파운드(대기 요금은 그대로인데 앱에서는 조금 높게 계산될 수 있습니다). 의회 안내 페이지에는 82·65야드가 아니라 86·68야드로 적힌 옛 표가 함께 보여 차이가 조금 날 수 있습니다.",
+      "source": "https://northumberland.moderngov.co.uk/documents/g2814/Public+reports+pack+14th-Feb-2024+13.30+Licensing+Regulatory+Committee.pdf?T=10",
+      "effective": "2023-05-22",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Blyth",
+          "Ashington",
+          "Cramlington",
+          "Morpeth",
+          "Bedlington",
+          "Alnwick",
+          "Hexham",
+          "Prudhoe",
+          "Berwick-upon-Tweed",
+          "Ponteland",
+          "Newbiggin-by-the-Sea",
+          "Seahouses",
+          "Haltwhistle",
+          "Corbridge",
+          "Rothbury",
+          "Wooler"
+        ],
+        "exclude": [
+          "Blythe Bridge",
+          "Blythe Marsh",
+          "Blythburgh",
+          "Washington"
+        ]
+      }
+    },
+    {
+      "id": "GB-OLDHAM",
+      "country": "GB",
+      "region": "올덤(채더턴·로이턴)",
+      "regionEn": "OLDHAM  CHADDERTON  ROYTON",
+      "population": 242000,
+      "lat": 53.548,
+      "lng": -2.1,
+      "radiusKm": 5.5,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 1.7,
+      "baseDistanceM": 350,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 106.98,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 40,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 9.63,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 00-06",
+          "startHour": 0,
+          "endHour": 6,
+          "percent": 20.6
+        }
+      ],
+      "note": "올덤(채더턴·로이턴) 택시 요금입니다(2022-10 기준). 기본 1.70파운드(350m 포함), km당 1.87파운드, 대기 시간당 18파운드입니다. 올덤 의회가 2022년 10월 5일부터 올린 택시 요금입니다(의회 내각 보고서와 지역 신문 내용을 검색으로 확인, 전국 비교표의 현재 2마일 요금 7.10파운드와 일치). 6시~자정: 처음 383야드(약 350m)까지 1.70파운드, 그 뒤 117야드(약 107m)마다 또는 대기 40초마다 0.20파운드. 자정~6시: 97야드(약 89m)마다 0.20파운드. 성탄·새해에는 한 번에 2.50파운드가 더 붙고, 공휴일에도 할증이 있습니다.",
+      "source": "https://committees.oldham.gov.uk/documents/s134218/Hackney%20Fare%20Increase%20-%20cabinet%20report.pdf",
+      "effective": "2022-10-05",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Oldham",
+          "Chadderton",
+          "Royton",
+          "Failsworth",
+          "Uppermill",
+          "Greenfield",
+          "Saddleworth"
+        ],
+        "exclude": [
+          "Greenfields",
+          "Rochdale"
+        ]
+      }
+    },
+    {
+      "id": "GB-NEWARK",
+      "country": "GB",
+      "region": "뉴어크앤셔우드(뉴어크·올러턴)",
+      "regionEn": "NEWARK-ON-TRENT  OLLERTON  SOUTHWELL",
+      "population": 123000,
+      "lat": 53.1,
+      "lng": -0.88,
+      "radiusKm": 11,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.9,
+      "baseDistanceM": 436,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100.58,
+          "fare": 0.12
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 0.11,
+      "slowSpeedKmh": 11.06,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 23-06",
+          "startHour": 23,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 5.85
+        }
+      ],
+      "note": "뉴어크앤셔우드(뉴어크·올러턴) 택시 요금입니다(2022-12 기준). 기본 3.90파운드(436m 포함), km당 1.19파운드, 대기 시간당 13.20파운드입니다. 뉴어크앤셔우드 의회 자료로 맞춘 어림값입니다. 2023년 3월 의회 보고서에 실린 값은 기본 3.90파운드, 1마일 5.30파운드, 2마일 7.22파운드, 대기 30초마다 0.11파운드이고, 밤 23~6시는 1.5배(5.85·7.95·10.83파운드)입니다. 구간별 표 원문은 찾지 못해 이 세 값에 맞게 기본 거리(약 436m)와 km당 요금(약 1.19파운드)을 계산했습니다. 그 뒤 요금이 조금 올랐을 수 있습니다(전국 비교표의 현재 2마일 요금 7.32파운드).",
+      "source": "https://democracy.newark-sherwooddc.gov.uk/documents/g751/Public%20reports%20pack%2002nd-Mar-2023%2018.00%20General%20Purposes%20Committee.pdf?T=10",
+      "effective": "2022-12-01",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Newark on Trent",
+          "Newark-on-Trent",
+          "Ollerton",
+          "Southwell",
+          "Balderton",
+          "New Ollerton",
+          "Edwinstowe",
+          "Clipstone",
+          "Rainworth",
+          "Blidworth"
         ]
       }
     },
