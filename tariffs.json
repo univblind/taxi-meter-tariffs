@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 647,
+  "version": 648,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -42194,6 +42194,54 @@
           "Sharm ash Shaykh",
           "شرم الشيخ",
           "Naama Bay"
+        ]
+      },
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "EG-SOHAG",
+      "country": "EG",
+      "region": "소하그",
+      "regionEn": "SOHAG",
+      "population": 267000,
+      "lat": 26.5569,
+      "lng": 31.6948,
+      "radiusKm": 35,
+      "currency": "EGP",
+      "symbol": "E£",
+      "decimals": 2,
+      "baseFare": 28.6,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.5
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "소하그주 시내 택시 요금입니다. 2026년 3월 주 요금표는 소하그 시내 서쪽 안에서 26이집트 파운드, 동쪽에서 서쪽으로 건너가면 35파운드인데, 2026년 12월 10일 주지사가 모든 요금을 10% 올려 각각 28.60파운드와 38.50파운드로 계산했습니다. 앱은 3km까지 28.60파운드, 그 뒤로 km당 5파운드를 더해 두 정액에 맞춰 어림합니다. 같은 구역 안에서 이보다 높게 나오면 정액을 기준으로 보세요. 먼 곳은 타기 전에 값을 정하세요.",
+      "source": "https://shbabbek.com/show/267594",
+      "effective": "2026-12-10",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Sohag",
+          "Suhag",
+          "Sohag Governorate",
+          "سوهاج",
+          "محافظة سوهاج"
+        ],
+        "wholeRegion": true,
+        "exclude": [
+          "Asyut",
+          "أسيوط",
+          "Qena",
+          "Qina",
+          "قنا"
         ]
       },
       "verified": "2026-12-22"
@@ -164590,7 +164638,7 @@
       "symbol": "DH",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 2.5,
+      "baseFare": 1.4,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
@@ -164611,8 +164659,8 @@
           "percent": 50
         }
       ],
-      "note": "라바트 택시 요금(참고용)입니다(2025 기준). 기본 2.50디르함, km당 3디르함, 최저 7디르함입니다. 20~6시 50% 추가. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 라바트 프티 택시(소형 시내 택시)의 참고 요금입니다(2025년 여행 안내 자료). 공식 고시는 찾지 못했습니다. 최소 요금 7디르함은 이용자 제보 값입니다. 공항에서는 정액 요금을 받습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://moroccotravelandtourism.com/petit-taxi-morocco/",
+      "note": "라바트 프티 택시(소형 시내 택시)의 참고 요금입니다. 기본 1.40디르함과 최저 7디르함은 현지 보도에 나온 값입니다. km당 3디르함은 여행 안내 자료의 값이라 실제는 더 낮을 수 있습니다(2026년 10월 택시 노조가 기본 1.50, 100m마다 0.30, 최저 8디르함으로 올려 달라고 요구했고 아직 승인되지 않았습니다). 밤 20~6시는 50%를 더합니다. 공항에서는 정액을 받습니다. 짐 값은 반영하지 않았습니다.",
+      "source": "https://lavieeco.com/societe/la-wilaya-de-casablanca-veut-mettre-de-lordre-dans-le-transport-par-petits-taxis",
       "effective": "2025",
       "confidence": "low",
       "match": {
@@ -164625,7 +164673,8 @@
           "Rabat",
           "الرباط"
         ]
-      }
+      },
+      "verified": "2026-12-22"
     },
     {
       "id": "MA-FES",
@@ -164640,18 +164689,18 @@
       "symbol": "DH",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 2,
+      "baseFare": 1.5,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 71.43,
+          "unitM": 80,
           "fare": 0.2
         }
       ],
-      "timeUnitSec": 3600,
-      "timeFare": 0,
-      "slowSpeedKmh": 0,
+      "timeUnitSec": 60,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 4.8,
       "surcharges": [
         {
           "name": "Nuit 20:00-06:00 +50%",
@@ -164660,10 +164709,10 @@
           "percent": 50
         }
       ],
-      "note": "페스 택시 요금(참고용)입니다(2025 기준). 기본 2디르함, km당 2.80디르함입니다. 20~6시 50% 추가. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 페스 프티 택시(소형 시내 택시)의 참고 요금입니다(2025년 여행 안내 자료). 공식 고시는 찾지 못했습니다. 공항에서는 정액 요금을 받습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://moroccotravelandtourism.com/petit-taxi-morocco/",
-      "effective": "2025",
-      "confidence": "low",
+      "note": "페스 프티 택시(소형 시내 택시)의 공식 미터 요금입니다(페스 도지사 결정 제25호, 2023년 6월): 기본 1.50디르함, 80m마다 0.20디르함(km당 2.50), 멈춰 있을 때 분당 0.20디르함, 최저 6디르함. 밤 20~6시는 50%를 더합니다. 밤 최저 요금은 9디르함이라는 보도와 낮과 같은 6디르함이라는 보도가 엇갈려, 앱은 6디르함으로 둡니다. 공항에서는 정액을 받을 수 있습니다. 짐 값은 반영하지 않았습니다.",
+      "source": "https://al3omk.com/848122.html",
+      "effective": "2023-06",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Fès-Meknès",
@@ -164676,7 +164725,9 @@
           "Fès",
           "Fez"
         ]
-      }
+      },
+      "minFare": 6,
+      "verified": "2026-12-22"
     },
     {
       "id": "MA-TANGIER",
@@ -164712,9 +164763,9 @@
           "percent": 50
         }
       ],
-      "note": "탕헤르 택시 요금(참고용)입니다(2025 기준). 기본 2.50디르함, km당 3.20디르함, 최저 7디르함입니다. 20~6시 50% 추가. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 탕헤르 프티 택시(소형 시내 택시)의 참고 요금입니다(2025년 여행 안내 자료). 공식 고시는 찾지 못했습니다. 최소 요금 7디르함은 이용자 제보 값입니다. 공항에서는 정액 요금을 받습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://moroccotravelandtourism.com/petit-taxi-morocco/",
-      "effective": "2025",
+      "note": "탕헤르 프티 택시(소형 시내 택시) 요금입니다. 최저 7디르함은 공식 값입니다(탕헤르아실라 도지사 결정 제744호, 2025년 7월 1일 시행). 기본 2.50디르함과 km당 3.20디르함은 여행 안내 자료의 참고 값이라 실제와 다를 수 있습니다(공식 값은 2006년 결정 제259호 그대로인데 금액을 찾지 못했습니다). 밤 20~6시는 50%를 더합니다. 공항에서는 정액을 받습니다. 짐 값은 반영하지 않았습니다.",
+      "source": "https://tanjanews.com/175426.html",
+      "effective": "2025-07-01",
       "confidence": "low",
       "match": {
         "regions": [
@@ -164727,7 +164778,8 @@
           "طنجة",
           "Tanger"
         ]
-      }
+      },
+      "verified": "2026-12-22"
     },
     {
       "id": "TN-TUNIS",
@@ -172443,19 +172495,25 @@
       "minFare": 6600,
       "surcharges": [
         {
+          "name": "Recargo nocturno",
+          "startHour": 19,
+          "endHour": 6,
+          "flat": 1000
+        },
+        {
           "name": "Dominical y festivo",
-          "startHour": 0,
-          "endHour": 24,
+          "startHour": 6,
+          "endHour": 19,
           "days": [
             0
           ],
           "flat": 850
         }
       ],
-      "note": "이바게 택시 요금입니다(2025-12-16 기준). 기본 4,500콜롬비아 페소, km당 1,312.5콜롬비아 페소, 대기 시간당 8,100콜롬비아 페소, 최저 6,600콜롬비아 페소입니다. 일요일 하루 종일 850콜롬비아 페소 추가. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "note": "이바게 택시 요금입니다(2025-12-16 기준). 기본 4,500콜롬비아 페소, km당 1,312.5콜롬비아 페소, 대기 시간당 8,100콜롬비아 페소, 최저 6,600콜롬비아 페소입니다. 밤 19~6시 1,000콜롬비아 페소, 일요일 낮 850콜롬비아 페소가 더 붙습니다(공휴일도 같지만 자동으로 반영되지 않습니다). 전화·앱 호출 800콜롬비아 페소와 공항 추가금은 반영하지 않았습니다. 2027년부터 기본 4,600, 최저 7,000콜롬비아 페소로 오릅니다.",
       "source": "https://www.elcarrocolombiano.com/?p=303260",
       "effective": "2025-12-16",
-      "verified": "2026-12-16",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -172465,7 +172523,46 @@
         "cities": [
           "Ibagué"
         ]
-      }
+      },
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "baseFare": 4600,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 80,
+                "fare": 120
+              }
+            ],
+            "timeUnitSec": 40,
+            "timeFare": 110,
+            "slowSpeedKmh": 6.6,
+            "minFare": 7000,
+            "surcharges": [
+              {
+                "name": "Recargo nocturno",
+                "startHour": 19,
+                "endHour": 6,
+                "flat": 1000
+              },
+              {
+                "name": "Dominical y festivo",
+                "startHour": 6,
+                "endHour": 19,
+                "days": [
+                  0
+                ],
+                "flat": 900
+              }
+            ],
+            "note": "이바게 택시 요금입니다(시 명령 1000-0845호, 2026-12-21, 2027년 적용): 기본 4,600콜롬비아 페소, 80m마다 120(km당 1,500), 대기 40초마다 110, 최저 7,000콜롬비아 페소. 밤 19~6시 1,000, 일요일 낮 900콜롬비아 페소가 더 붙습니다(공휴일도 같지만 자동으로 반영되지 않습니다). 전화·앱 호출 800, 공항 7,000콜롬비아 페소 추가금은 반영하지 않았습니다. 미터기를 아직 고치지 않은 택시는 예전 요금(최저 6,600)만 받을 수 있습니다.",
+            "source": "https://www.elnuevodia.com.co/ibague/asi-quedaron-las-tarifas-de-taxi-en-ibague-para-2027-542413",
+            "confidence": "medium"
+          }
+        }
+      ]
     },
     {
       "id": "CO-NEIVA",
@@ -187783,6 +187880,70 @@
           "flat": 20
         }
       ]
+    },
+    {
+      "id": "AE-AJMAN",
+      "country": "AE",
+      "region": "아지만",
+      "regionEn": "AJMAN",
+      "population": 490000,
+      "lat": 25.4052,
+      "lng": 55.5136,
+      "radiusKm": 12,
+      "currency": "AED",
+      "symbol": "AED",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 267.38,
+          "fare": 0.5
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 0.5,
+      "slowSpeedKmh": 16.04,
+      "minFare": 10,
+      "surcharges": [],
+      "note": "아지만 택시 요금입니다: 기본 4디르함, km당 1.87디르함(2026년 12월), 멈춰 있을 때 분당 0.50디르함(처음 6분은 무료인데 앱은 처음부터 더합니다), 최저 10디르함. km당 요금은 기름값에 따라 매달 바뀝니다. 아지만 교통청 안내에는 길에서 잡으면 14디르함, 앱으로 부르면 13디르함이라는 값도 있어 실제 최저 요금이 더 높을 수 있습니다. 두바이·아부다비·알아인으로 가면 20디르함이 더 붙습니다. 호텔에서 타면 10디르함이 더 붙는데 반영하지 않았습니다.",
+      "source": "https://wow-ajman.com/ajman-taxi/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Ajman",
+          "عجمان",
+          "إمارة عجمان"
+        ],
+        "wholeRegion": true,
+        "exclude": [
+          "Dubai",
+          "Sharjah",
+          "Umm Al Quwain",
+          "Fujairah",
+          "Ras Al Khaimah"
+        ]
+      },
+      "beyond": [
+        {
+          "name": "Dubai / Abu Dhabi / Al Ain fee",
+          "where": {
+            "regions": [
+              "Dubai",
+              "دبي",
+              "إمارة دبي",
+              "Abu Dhabi",
+              "أبو ظبي",
+              "أبوظبي",
+              "إمارة أبو ظبي"
+            ]
+          },
+          "flat": 20
+        }
+      ],
+      "effective": "2026-12-01"
     },
     {
       "id": "IL-EILAT",
