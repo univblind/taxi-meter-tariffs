@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 660,
+  "version": 661,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -156648,7 +156648,7 @@
           "timePercent": 0
         }
       ],
-      "note": "산투안드레 택시 요금입니다(2025-04-30 기준). 기본 6헤알, km당 4.55헤알, 대기 시간당 49헤알입니다. 18~6시 km당 5.45헤알 / 일요일 하루 종일 km당 5.45헤알. 공휴일에도 일요일처럼 할증 요금을 받습니다. 12월에는 하루 종일 할증 요금(Bandeira 2)을 받을 수 있습니다. 대기 요금은 같은 ABC 지역 요금표를 쓰는 상베르나르두두캄푸 값입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "note": "산투안드레 택시 요금입니다(2025-04-30 기준). 기본 6헤알, km당 4.55헤알, 대기 시간당 49헤알입니다. 18~6시 km당 5.45헤알 / 일요일 하루 종일 km당 5.45헤알. 공휴일에도 일요일처럼 할증 요금을 받습니다. 12월에는 하루 종일 할증 요금(Bandeira 2)을 받을 수 있습니다. 대기 요금은 같은 ABC 지역 요금표를 쓰는 상베르나르두두캄푸 값입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다. ABC 지역 시장 협의체가 2025년 4월 1일 요금을 통일하기로 해, 상카에타누두술·마우아·히베이랑피리스·히우그란지다세하에도 같은 값을 씁니다(히베이랑피리스는 시행령 7.456/2025로 확인).",
       "source": "https://www.jusbrasil.com.br/legislacao/4241852620/decreto-18415-25-sp-santo-andre",
       "effective": "2025-04-30",
       "verified": "2026-12-17",
@@ -156663,7 +156663,11 @@
           "SP"
         ],
         "cities": [
-          "Santo André"
+          "Santo André",
+          "São Caetano do Sul",
+          "Mauá",
+          "Ribeirão Pires",
+          "Rio Grande da Serra"
         ]
       }
     },
@@ -156727,7 +156731,8 @@
           "SP"
         ],
         "cities": [
-          "São Bernardo do Campo"
+          "São Bernardo do Campo",
+          "Diadema"
         ]
       }
     },
@@ -185141,6 +185146,163 @@
           "Inezgane",
           "Aït Melloul",
           "Ait Melloul"
+        ]
+      }
+    },
+    {
+      "id": "MA-BERRECHID",
+      "country": "MA",
+      "region": "베레시드",
+      "regionEn": "BERRECHID",
+      "population": 148957,
+      "lat": 33.2655,
+      "lng": -7.5876,
+      "radiusKm": 8,
+      "currency": "MAD",
+      "symbol": "DH",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 7,
+      "baseDistanceM": 8000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 0,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Nuit 20:00-06:00",
+          "startHour": 20,
+          "endHour": 6,
+          "percent": 0,
+          "baseFare": 10
+        }
+      ],
+      "note": "베레시드·드루아·가라 시내 프티 택시(소형 택시)의 공식 정액입니다(베레시드 도지사 결정, 2026년 2월 보도): 시내에서는 거리와 상관없이 한 명 7디르함, 두 명 8디르함, 세 명 10디르함입니다. 밤에는 인원과 상관없이 10디르함입니다(10~4월 20~6시, 5~9월 21~5시). 앱은 한 명 요금을 보여 줍니다. 시내를 벗어나면 타기 전에 값을 정하세요(앱은 8km부터 km당 3디르함으로 어림합니다).",
+      "source": "https://www.berrechidnews.com/2026/02/9861.html",
+      "effective": "2026-02",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Casablanca-Settat",
+          "الدار البيضاء سطات"
+        ],
+        "cities": [
+          "Berrechid",
+          "برشيد",
+          "Deroua",
+          "الدروة",
+          "El Gara",
+          "الكارة"
+        ]
+      }
+    },
+    {
+      "id": "MA-ESSAOUIRA",
+      "country": "MA",
+      "region": "에사우이라",
+      "regionEn": "ESSAOUIRA",
+      "population": 77966,
+      "lat": 31.5131,
+      "lng": -9.7698,
+      "radiusKm": 5,
+      "currency": "MAD",
+      "symbol": "DH",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 8,
+      "baseDistanceM": 8000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 0,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Nuit",
+          "startHour": 20,
+          "endHour": 6,
+          "percent": 0,
+          "baseFare": 9
+        }
+      ],
+      "note": "에사우이라 시내 프티 택시(소형 택시)가 받는 정액입니다: 시내에서는 거리와 상관없이 낮 8디르함, 밤 9디르함(2025년 8월 보도). 보도에 따르면 원래 낮 7·밤 8디르함인데 기사들이 1디르함을 올려 받고 있습니다. 미터는 쓰지 않습니다. 밤 시간(20~6시)은 다른 도시를 따라 넣었습니다. 시내를 벗어나면 타기 전에 값을 정하세요(디아바트까지 30디르함 정도).",
+      "source": "https://anfapress.ma/2025/08/19/%D8%A7%D9%84%D8%B5%D9%88%D9%8A%D8%B1%D8%A9-%D9%85%D8%B9%D8%A7%D9%86%D8%A7%D8%A9-%D9%85%D8%AA%D8%AC%D8%AF%D8%AF%D8%A9-%D9%85%D8%B9-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%AC%D8%B1/",
+      "effective": "2025-08",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Marrakesh-Safi",
+          "Marrakech-Safi",
+          "مراكش آسفي"
+        ],
+        "cities": [
+          "Essaouira",
+          "الصويرة"
+        ]
+      }
+    },
+    {
+      "id": "MA-KENITRA",
+      "country": "MA",
+      "region": "케니트라",
+      "regionEn": "KENITRA",
+      "population": 470949,
+      "lat": 34.261,
+      "lng": -6.5802,
+      "radiusKm": 12,
+      "currency": "MAD",
+      "symbol": "DH",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 66.67,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 0,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "minFare": 8,
+      "surcharges": [
+        {
+          "name": "Nuit 20:00-06:00 +50%",
+          "startHour": 20,
+          "endHour": 6,
+          "percent": 50
+        }
+      ],
+      "note": "케니트라 프티 택시(소형 시내 택시) 요금입니다. 2026년 12월부터 최저 8디르함(세 명은 10디르함)이고, 미터 기본요금은 낮 1.50·밤 2.25디르함으로 보도되었습니다. km당 요금은 보도에 없어 이웃 라바트의 참고값(km당 3디르함)을 썼으니 먼 거리는 실제와 다를 수 있습니다. 밤 시간(20~6시)도 다른 도시를 따라 넣었습니다.",
+      "source": "https://hona24.net/177607/%D8%A7%D9%84%D9%82%D9%86%D9%8A%D8%B7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D9%84-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%AD%D9%85%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D8%B2%D9%8A%D8%AF-%D9%8A%D9%88%D9%82/",
+      "effective": "2026-12",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Rabat-Salé-Kénitra",
+          "Rabat-Sale-Kenitra",
+          "الرباط سلا القنيطرة"
+        ],
+        "cities": [
+          "Kenitra",
+          "Kénitra",
+          "القنيطرة"
         ]
       }
     },
@@ -222784,6 +222946,302 @@
           "Alushta"
         ]
       }
+    },
+    {
+      "id": "UA-DONETSK",
+      "country": "UA",
+      "region": "도네츠크",
+      "regionEn": "DONETSK",
+      "population": 901645,
+      "lat": 48.023,
+      "lng": 37.8022,
+      "radiusKm": 20,
+      "currency": "RUB",
+      "symbol": "₽",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 210,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 28.57,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "06:00–09:00",
+          "startHour": 6,
+          "endHour": 9,
+          "percent": 7.14
+        },
+        {
+          "name": "17:00–18:00",
+          "startHour": 17,
+          "endHour": 18,
+          "percent": 14.29
+        },
+        {
+          "name": "18:00–20:00",
+          "startHour": 18,
+          "endHour": 20,
+          "percent": 21.43
+        },
+        {
+          "name": "20:00–21:00",
+          "startHour": 20,
+          "endHour": 21,
+          "percent": 28.57
+        },
+        {
+          "name": "21:00–04:00",
+          "startHour": 21,
+          "endHour": 4,
+          "percent": 42.86
+        }
+      ],
+      "note": "이 지역에서는 러시아 루블로 냅니다. 공식 요금표가 없어 현지 호출 회사(택시 666)가 2026년 12월 20일 기준으로 공시한 이코노미 요금을 씁니다: 낮에 처음 2km까지 210루블, 그 뒤 km당 35루블. 시간대마다 달라 밤 9시~새벽 4시에는 300루블 + km당 50루블입니다. 세워 두면 분당 약 10루블, 궂은 날씨에는 웃돈이 붙습니다(반영하지 않음). 다른 회사는 더 쌉니다(택시 977: 200루블 + km당 25루블, 택시 555: 160루블 + km당 24루블부터).",
+      "source": "https://taxi666.ru/tarify.html",
+      "effective": "2026-12-20",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Donetsk",
+          "Донецк",
+          "Донецьк",
+          "Makiyivka",
+          "Makiivka",
+          "Макеевка",
+          "Макіївка",
+          "Horlivka",
+          "Горловка",
+          "Горлівка",
+          "Yenakiyeve",
+          "Yenakiieve",
+          "Енакиево",
+          "Khartsyzk",
+          "Харцызск",
+          "Yasynuvata",
+          "Ясиноватая",
+          "Shakhtarsk",
+          "Шахтёрск",
+          "Snizhne",
+          "Снежное",
+          "Ilovaisk",
+          "Иловайск",
+          "Debaltseve",
+          "Дебальцево"
+        ]
+      }
+    },
+    {
+      "id": "UA-MARIUPOL",
+      "country": "UA",
+      "region": "마리우폴",
+      "regionEn": "MARIUPOL",
+      "population": 230000,
+      "lat": 47.0971,
+      "lng": 37.5434,
+      "radiusKm": 14,
+      "currency": "RUB",
+      "symbol": "₽",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 200,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 35.71,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "이 지역에서는 러시아 루블로 냅니다. 공식 요금표가 없어 현지 호출 회사(택시 666)가 2026년 12월 20일 기준으로 공시한 이코노미 요금을 씁니다: 하루 종일 기본(배차) 200루블 + km당 28루블. 시 밖은 km당 35루블입니다(반영하지 않음). 궂은 날씨에는 웃돈이 붙고 회사마다 요금이 다릅니다.",
+      "source": "https://taxi666.ru/tarify.html",
+      "effective": "2026-12-20",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Mariupol",
+          "Мариуполь",
+          "Маріуполь"
+        ]
+      }
+    },
+    {
+      "id": "UA-LUHANSK",
+      "country": "UA",
+      "region": "루한스크",
+      "regionEn": "LUHANSK",
+      "population": 398000,
+      "lat": 48.574,
+      "lng": 39.3078,
+      "radiusKm": 18,
+      "currency": "RUB",
+      "symbol": "₽",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 230,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 29.41,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 20,
+      "timeFare": 1,
+      "slowSpeedKmh": 5.29,
+      "surcharges": [
+        {
+          "name": "19:00–09:00",
+          "startHour": 19,
+          "endHour": 9,
+          "percent": 0,
+          "baseFare": 250,
+          "timePercent": 0
+        }
+      ],
+      "note": "이 지역에서는 러시아 루블로 냅니다. 공식 요금표가 없어 현지 호출 회사(통합택시 7272)가 공시한 요금을 씁니다: 기본(배차) 230루블 + km당 28루블 + 분당 3루블, 저녁 7시~아침 9시에는 기본 250루블. 거리와 시간을 함께 받는 요금이라 앱은 시속 30km로 달릴 때를 기준으로 km당 34루블로 계산합니다. 회사마다 요금이 다릅니다.",
+      "source": "https://estlugansk.ru/tarifs/",
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Luhansk",
+          "Луганск",
+          "Луганськ",
+          "Alchevsk",
+          "Алчевск",
+          "Siverskodonetsk",
+          "Северодонецк",
+          "Lysychansk",
+          "Лисичанск",
+          "Khrustalnyi",
+          "Красный Луч",
+          "Dovzhansk",
+          "Свердловск",
+          "Kadiivka",
+          "Стаханов",
+          "Rovenky",
+          "Ровеньки"
+        ]
+      }
+    },
+    {
+      "id": "UA-MELITOPOL",
+      "country": "UA",
+      "region": "멜리토폴",
+      "regionEn": "MELITOPOL",
+      "population": 148851,
+      "lat": 46.8489,
+      "lng": 35.3675,
+      "radiusKm": 12,
+      "currency": "RUB",
+      "symbol": "₽",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 300,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "이 지역에서는 러시아 루블로 냅니다. 공식 요금표가 없어 현지 호출 회사(판택시)가 공시한 요금을 참고값으로 씁니다: 처음 3km까지 300루블, 그 뒤 km당 40루블. 시 밖은 km당 55루블, 세워 두면 분당 10루블입니다(반영하지 않음). 공시한 날짜가 적혀 있지 않고, 붐비는 시간·공휴일·궂은 날씨에는 10~100%가 더 붙을 수 있습니다.",
+      "source": "https://www.pantaxi.ru/tarif-melitopol/",
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Melitopol",
+          "Мелитополь",
+          "Мелітополь",
+          "Enerhodar",
+          "Энергодар",
+          "Tokmak",
+          "Токмак"
+        ]
+      }
+    },
+    {
+      "id": "UA-KRAMATORSK",
+      "country": "UA",
+      "region": "크라마토르스크",
+      "regionEn": "KRAMATORSK",
+      "population": 147145,
+      "lat": 48.7389,
+      "lng": 37.5848,
+      "radiusKm": 35,
+      "currency": "UAH",
+      "symbol": "грн",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 100,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 50,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 20,
+      "timeFare": 1,
+      "slowSpeedKmh": 9,
+      "surcharges": [],
+      "note": "크라마토르스크·슬로뱐스크 쪽 요금표는 찾지 못해 하르키우 요금을 참고값으로 씁니다. 하르키우 택시 요금(참고용)입니다. 택시 회사 SkyTaxi가 공개한 시내 이코노미 요금으로, 기본 100흐리우냐(1km 포함), km당 20흐리우냐, 대기 1분당 3흐리우냐입니다. 시 밖으로 나가면 km당 30흐리우냐입니다. 우크라이나는 법으로 정한 택시 요금이 없어 회사와 시간대에 따라 다를 수 있습니다.",
+      "source": "https://skytaxi.ua/cities/kharkiv/",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Донецька область",
+          "Донецкая область",
+          "Donetsk Oblast",
+          "Donetsk",
+          "Donets'ka oblast"
+        ],
+        "cities": [
+          "Kramatorsk",
+          "Краматорськ",
+          "Краматорск",
+          "Sloviansk",
+          "Slovyansk",
+          "Слов'янськ",
+          "Druzhkivka",
+          "Дружківка",
+          "Kostyantynivka",
+          "Kostiantynivka",
+          "Костянтинівка",
+          "Pokrovsk",
+          "Покровськ",
+          "Myrnohrad",
+          "Мирноград",
+          "Dobropillya",
+          "Dobropillia",
+          "Добропілля"
+        ]
+      },
+      "verified": "2026-12-22"
     },
     {
       "id": "IN-SRINAGAR",
