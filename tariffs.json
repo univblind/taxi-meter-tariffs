@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 685,
+  "version": 686,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -188286,23 +188286,23 @@
       "symbol": "kr",
       "symbolAfter": true,
       "decimals": 0,
-      "baseFare": 49,
+      "baseFare": 90,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 39.67,
+          "unitM": 28.17,
           "fare": 1
         }
       ],
-      "timeUnitSec": 6.33,
+      "timeUnitSec": 4.86,
       "timeFare": 1,
-      "slowSpeedKmh": 22.55,
+      "slowSpeedKmh": 20.85,
       "surcharges": [],
-      "note": "셸레프테오 택시 요금의 참고용 값입니다(요금 비교 사이트 값): 기본 49크로나, km당 11크로나, 시간당 568.50크로나. 거리와 시간 요금이 함께 붙습니다. 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
-      "source": "https://www.taxipris.com/europe/sweden/vasterbottens/skelleftea",
-      "verified": "2026-12-21",
-      "confidence": "low",
+      "note": "셸레프테오 택시 회사 Din Taxi i Norr의 공시 요금입니다(2026년 12월 확인): 하루 종일 기본 90크로나, km당 17크로나, 시간당 740크로나(10km·15분 445크로나). 다른 회사 Nordtaxi는 km당 14크로나, 시간당 700크로나로 10km·15분에 384크로나입니다. 거리와 시간 요금이 함께 붙습니다. 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
+      "source": "https://taxinorr.se/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Västerbotten County",
@@ -188311,7 +188311,8 @@
         "cities": [
           "Skellefteå"
         ]
-      }
+      },
+      "source2": "https://www.nordtaxi-skelleftea.net/v%C3%A5ra-priser"
     },
     {
       "id": "SE-LULEA",
@@ -188661,7 +188662,7 @@
       "timeFare": 1,
       "slowSpeedKmh": 17.14,
       "surcharges": [],
-      "note": "헬싱보리 택시 요금의 참고용 값입니다(요금 비교 사이트 값): 기본 60크로나, km당 20크로나, 시간당 600크로나. 거리와 시간 요금이 함께 붙습니다. 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
+      "note": "헬싱보리 택시 요금의 참고용 값입니다(요금 비교 사이트 값): 기본 60크로나, km당 20크로나, 시간당 600크로나. 전화로 부르면 기본 30크로나, km당 14크로나, 시간당 240크로나를 받는다고 공시한 싼 회사(Taxi Cab)도 있습니다. 거리와 시간 요금이 함께 붙습니다. 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
       "source": "https://www.taxipris.com/europe/sweden/skane/helsingborg",
       "verified": "2026-12-21",
       "confidence": "low",
@@ -188780,7 +188781,7 @@
       "timeFare": 1,
       "slowSpeedKmh": 19.4,
       "surcharges": [],
-      "note": "할름스타드 택시 요금의 참고용 값입니다(요금 비교 사이트 값): 기본 51크로나, km당 14.30크로나, 시간당 539크로나. 거리와 시간 요금이 함께 붙습니다. 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
+      "note": "할름스타드 택시 요금의 참고용 값입니다(요금 비교 사이트 값): 기본 51크로나, km당 14.30크로나, 시간당 539크로나. 할름스타드 회사 Junuz Taxi는 시내를 기본 45크로나, km당 14크로나, 최저 99크로나로 공시합니다. 거리와 시간 요금이 함께 붙습니다. 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
       "source": "https://www.taxipris.com/europe/sweden/halland/halmstad",
       "verified": "2026-12-21",
       "confidence": "low",
@@ -188846,23 +188847,31 @@
       "symbol": "kr",
       "symbolAfter": true,
       "decimals": 0,
-      "baseFare": 51,
+      "baseFare": 55,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 25.13,
+          "unitM": 26.32,
           "fare": 1
         }
       ],
-      "timeUnitSec": 4.55,
+      "timeUnitSec": 4.5,
       "timeFare": 1,
-      "slowSpeedKmh": 19.9,
-      "surcharges": [],
-      "note": "순스발 택시 요금의 참고용 값입니다(요금 비교 사이트 값): 기본 51크로나, km당 20크로나, 시간당 792크로나. 거리와 시간 요금이 함께 붙습니다. 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
-      "source": "https://www.taxipris.com/europe/sweden/vasternorrland/sundsvall",
-      "verified": "2026-12-21",
-      "confidence": "low",
+      "slowSpeedKmh": 21.05,
+      "surcharges": [
+        {
+          "name": "Övrig tid",
+          "startHour": 15,
+          "endHour": 9,
+          "percent": 9.21,
+          "baseFare": 55
+        }
+      ],
+      "note": "순스발·팀로 택시 회사 MiljöTaxi의 공시 요금입니다(2026년 12월 확인): 9~15시 기본 55크로나, km당 18크로나, 시간당 800크로나. 그 밖의 시간은 km당 19크로나, 시간당 900크로나입니다. 순스발 시내~공항은 498크로나 정액입니다. 거리와 시간 요금이 함께 붙습니다. 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
+      "source": "https://xn--miljtaxi-q4a.se/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Västernorrland County",
@@ -188935,7 +188944,7 @@
       "timeFare": 1,
       "slowSpeedKmh": 17.14,
       "surcharges": [],
-      "note": "칼스타드 택시 요금의 참고용 값입니다(요금 비교 사이트 값): 기본 50크로나, km당 25크로나, 시간당 750크로나. 이보다 훨씬 싼 회사도 있습니다. 거리와 시간 요금이 함께 붙습니다. 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
+      "note": "칼스타드 택시 요금의 참고용 값입니다(요금 비교 사이트 값): 기본 50크로나, km당 25크로나, 시간당 750크로나. 훨씬 싼 회사도 있습니다: FBK Taxi는 기본 55크로나(17~22시 62크로나, 밤·주말 80크로나)에 시내 km당 11크로나, 최저 95크로나라고 공시합니다. 거리와 시간 요금이 함께 붙습니다. 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
       "source": "https://www.taxipris.com/europe/sweden/varmland/karlstad",
       "verified": "2026-12-21",
       "confidence": "low",
@@ -188998,12 +189007,12 @@
       "symbol": "kr",
       "symbolAfter": true,
       "decimals": 0,
-      "baseFare": 54,
+      "baseFare": 56,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 45.37,
+          "unitM": 43.48,
           "fare": 1
         }
       ],
@@ -189011,9 +189020,9 @@
       "timeFare": 0,
       "slowSpeedKmh": 0,
       "surcharges": [],
-      "note": "외스테르순드 택시 요금의 참고용 값입니다(이용자들이 올린 물가 자료): 기본 54크로나, km당 약 22크로나. 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
-      "source": "https://www.numbeo.com/taxi-fare/in/Ostersund-%C3%96stersund-Sweden",
-      "verified": "2026-12-21",
+      "note": "외스테르순드 택시 요금의 참고용 값입니다(Plaza Taxi 공시): 기본 56크로나, km당 23크로나. 시간 요금은 공개되지 않아 앱은 거리만 계산합니다. 오레와 산악 지역은 정액입니다. 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
+      "source": "https://www.plazataxi.se/",
+      "verified": "2026-12-22",
       "confidence": "low",
       "match": {
         "regions": [
@@ -253700,6 +253709,1581 @@
           "Adelboden",
           "Kandersteg",
           "Reichenbach im Kandertal"
+        ]
+      }
+    },
+    {
+      "id": "PL-PRUSZKOW",
+      "country": "PL",
+      "region": "프루슈쿠프",
+      "regionEn": "PRUSZKÓW",
+      "population": 55371,
+      "lat": 52.17072,
+      "lng": 20.81214,
+      "radiusKm": 7,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 10,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 7.2,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 12.5,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 15,
+          "baseFare": 10,
+          "timePercent": 0
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 15,
+          "baseFare": 10,
+          "timePercent": 0
+        }
+      ],
+      "note": "프루슈쿠프·브르비누프에서 영업하는 Lajk Taxi의 공시 요금입니다(2026년 12월 확인): 기본 10즈워티, 월~토 06~22시 km당 4즈워티, 밤 22~06시와 일요일·공휴일 km당 4.60즈워티, 대기 시간당 50즈워티(밤 60즈워티). 3구역 요금은 km당 5즈워티(밤 8즈워티)입니다. 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://lajktaxi.pl/cennik/",
+      "source2": "http://fairplaytaxi.pl/cennik-lajk-taxi-pruszkow-brwinow/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Mazovia",
+          "Mazowieckie",
+          "Masovian Voivodeship",
+          "Województwo mazowieckie"
+        ],
+        "cities": [
+          "Pruszków",
+          "Brwinów",
+          "Piastów"
+        ]
+      }
+    },
+    {
+      "id": "PL-LEGIONOWO",
+      "country": "PL",
+      "region": "레기오노보",
+      "regionEn": "LEGIONOWO",
+      "population": 50786,
+      "lat": 52.40149,
+      "lng": 20.92664,
+      "radiusKm": 6,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 10,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 7.2,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 12.5,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 10,
+          "timePercent": 0
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 10,
+          "timePercent": 0
+        }
+      ],
+      "note": "레기오노보의 한 택시(Twoje Taxi)가 공시한 요금입니다(2026년 12월 확인): 기본 10즈워티, 낮 06~22시 km당 4즈워티, 밤 22~06시와 일요일·공휴일 km당 6즈워티, 대기 시간당 50즈워티. 시 밖은 km당 6즈워티(밤 8즈워티)입니다. 다른 택시는 기본 10즈워티에 km당 5즈워티를 받습니다. 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://www.twojetaxipowiatlegionowo.pl/",
+      "source2": "https://legionowotaxi.pl/cennik",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Mazovia",
+          "Mazowieckie",
+          "Masovian Voivodeship",
+          "Województwo mazowieckie"
+        ],
+        "cities": [
+          "Legionowo"
+        ]
+      }
+    },
+    {
+      "id": "PL-NOWYDWORMAZ",
+      "country": "PL",
+      "region": "노비드부르 마조비에츠키",
+      "regionEn": "NOWY DWÓR MAZOWIECKI",
+      "population": 27633,
+      "lat": 52.43022,
+      "lng": 20.71652,
+      "radiusKm": 7,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 10,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 20,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 7.2,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 10,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 30,
+          "baseFare": 10,
+          "timePercent": 0
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 30,
+          "baseFare": 10,
+          "timePercent": 0
+        }
+      ],
+      "note": "레기오노보의 택시(Twoje Taxi)가 노비드부르에서 출발할 때 받는다고 공시한 요금입니다(2026년 12월 확인): 기본 10즈워티, 낮 06~22시 km당 5즈워티, 밤 22~06시와 일요일·공휴일 km당 6.50즈워티, 대기 시간당 50즈워티. 시 밖은 km당 9즈워티(밤 10즈워티)입니다. 바르샤바 모들린 공항이 이 시에 있습니다. 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://www.twojetaxipowiatlegionowo.pl/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Mazovia",
+          "Mazowieckie",
+          "Masovian Voivodeship",
+          "Województwo mazowieckie"
+        ],
+        "cities": [
+          "Nowy Dwór Mazowiecki"
+        ]
+      }
+    },
+    {
+      "id": "PL-GRODZISKMAZ",
+      "country": "PL",
+      "region": "그로지스크 마조비에츠키",
+      "regionEn": "GRODZISK MAZOWIECKI",
+      "population": 26684,
+      "lat": 52.10387,
+      "lng": 20.6337,
+      "radiusKm": 7,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 10,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 7.2,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 12.5,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 10,
+          "timePercent": 0
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 10,
+          "timePercent": 0
+        }
+      ],
+      "note": "그로지스크 마조비에츠키·밀라누베크·포트코바레시나 택시 요금입니다(Taxi WGM과 PZGO Taxi가 같은 값을 공시, 2026년 12월 확인): 기본 10즈워티, 낮 06~22시 km당 4즈워티, 밤 22~06시와 일요일·공휴일 km당 6즈워티, 대기 시간당 50즈워티. 시 밖은 km당 8즈워티(밤 12즈워티)입니다. 다른 택시는 대기 시간당 60즈워티에 최저 15즈워티를 받습니다. 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://www.taxiwgm.com/taxi-cennik.html",
+      "source2": "https://pzgotaxi.pl/en.html",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Mazovia",
+          "Mazowieckie",
+          "Masovian Voivodeship",
+          "Województwo mazowieckie"
+        ],
+        "cities": [
+          "Grodzisk Mazowiecki",
+          "Milanówek",
+          "Podkowa Leśna"
+        ]
+      }
+    },
+    {
+      "id": "PL-SKAWINA",
+      "country": "PL",
+      "region": "스카비나",
+      "regionEn": "SKAWINA",
+      "population": 23647,
+      "lat": 49.97524,
+      "lng": 19.82869,
+      "radiusKm": 5,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6.55,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 13.75,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 9,
+          "timePercent": 0
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 9,
+          "timePercent": 0
+        }
+      ],
+      "note": "스카비나 택시 회사 Taxi Maciek이 공시한 최고 요금입니다(2026년 12월 확인): 기본 9즈워티, 평일 낮 06~22시 km당 4즈워티, 밤 22~06시와 일요일·공휴일 km당 6즈워티, 대기 시간당 55즈워티. 2구역은 km당 8즈워티(밤 12즈워티)입니다. 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://taximaciek.pl/cennik-taxi-skawina/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Lesser Poland",
+          "Małopolskie",
+          "Lesser Poland Voivodeship",
+          "Województwo małopolskie"
+        ],
+        "cities": [
+          "Skawina"
+        ]
+      }
+    },
+    {
+      "id": "PL-ANDRYCHOW",
+      "country": "PL",
+      "region": "안드리후프",
+      "regionEn": "ANDRYCHÓW",
+      "population": 21954,
+      "lat": 49.85497,
+      "lng": 19.33834,
+      "radiusKm": 6,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 10,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 20,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 12,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 40,
+          "baseFare": 10,
+          "timePercent": 0
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 40,
+          "baseFare": 10,
+          "timePercent": 0
+        }
+      ],
+      "note": "안드리후프의 택시(Bogdan Prochownik)가 공시한 요금입니다(2026년 12월 확인): 기본 10즈워티, 낮 06~22시 km당 5즈워티, 밤 22~06시와 일요일·공휴일 km당 7즈워티, 대기 시간당 60즈워티. 시 밖은 km당 9즈워티(밤 10즈워티)입니다. 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://taxiandrychow.pl/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Lesser Poland",
+          "Małopolskie",
+          "Lesser Poland Voivodeship",
+          "Województwo małopolskie"
+        ],
+        "cities": [
+          "Andrychów"
+        ]
+      }
+    },
+    {
+      "id": "PL-WADOWICE",
+      "country": "PL",
+      "region": "바도비체",
+      "regionEn": "WADOWICE",
+      "population": 19238,
+      "lat": 49.88335,
+      "lng": 19.49292,
+      "radiusKm": 6,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 10,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 20,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 12,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 40,
+          "baseFare": 10,
+          "timePercent": 0
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 40,
+          "baseFare": 10,
+          "timePercent": 0
+        }
+      ],
+      "note": "바도비체의 택시가 공시한 요금입니다(2026년 12월 확인): 기본 10즈워티, 월~토 06~22시 km당 5즈워티, 밤 22~06시와 일요일·공휴일 km당 7즈워티, 대기 시간당 60즈워티(시작한 시간마다). 시 밖은 km당 9즈워티(밤 10즈워티)입니다. 거리는 코시치우슈코 광장의 택시 정류장부터 잽니다. 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://taxiwadowice.pl/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Lesser Poland",
+          "Małopolskie",
+          "Lesser Poland Voivodeship",
+          "Województwo małopolskie"
+        ],
+        "cities": [
+          "Wadowice"
+        ]
+      }
+    },
+    {
+      "id": "PL-SUCHABESKIDZKA",
+      "country": "PL",
+      "region": "수하베스키츠카",
+      "regionEn": "SUCHA BESKIDZKA",
+      "population": 9801,
+      "lat": 49.74188,
+      "lng": 19.59429,
+      "radiusKm": 9,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 10,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 20,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 40,
+          "baseFare": 10,
+          "timePercent": 0
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 40,
+          "baseFare": 10,
+          "timePercent": 0
+        }
+      ],
+      "note": "수하베스키츠카 택시 회사의 공시 요금입니다(2026년 12월 확인): 기본 10즈워티, 평일 낮 06~22시 km당 5즈워티, 밤 22~06시 km당 7즈워티. 시 밖은 km당 9즈워티(밤·일요일·공휴일 10즈워티)입니다. 시내의 일요일·공휴일도 밤 요금으로 보았고, 대기 요금은 확인하지 못해 앱은 거리만 계산합니다. 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://taxisuchabeskidzka.pl/cennik",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Lesser Poland",
+          "Małopolskie",
+          "Lesser Poland Voivodeship",
+          "Województwo małopolskie"
+        ],
+        "cities": [
+          "Sucha Beskidzka",
+          "Maków Podhalański"
+        ]
+      }
+    },
+    {
+      "id": "PL-KETY",
+      "country": "PL",
+      "region": "켕티",
+      "regionEn": "KĘTY",
+      "population": 19249,
+      "lat": 49.88214,
+      "lng": 19.22333,
+      "radiusKm": 6,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 10,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 15,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 12.5,
+          "baseFare": 10,
+          "timePercent": 0
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 12.5,
+          "baseFare": 10,
+          "timePercent": 0
+        }
+      ],
+      "note": "켕티 택시 회사 Taxi Jedynka의 공시 요금입니다(2026년 12월 확인): 기본 10즈워티, 평일 낮 km당 4즈워티, 밤과 일요일 km당 4.50즈워티, 대기 시간당 60즈워티. 시 밖은 km당 5즈워티(밤 6.50즈워티)입니다. 밤 시간은 적혀 있지 않아 22~06시로 넣었습니다. 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://taxijedynkakety.pl/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Lesser Poland",
+          "Małopolskie",
+          "Lesser Poland Voivodeship",
+          "Województwo małopolskie"
+        ],
+        "cities": [
+          "Kęty"
+        ]
+      }
+    },
+    {
+      "id": "PL-SWIEBODZIN",
+      "country": "PL",
+      "region": "시비에보진",
+      "regionEn": "ŚWIEBODZIN",
+      "population": 21757,
+      "lat": 52.24751,
+      "lng": 15.53355,
+      "radiusKm": 6,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 20,
+      "baseDistanceM": 3500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 20,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 24.5,
+          "timePercent": 0
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 24.5,
+          "timePercent": 0
+        }
+      ],
+      "note": "시비에보진 택시 회사 Tele Taxi의 공시 요금입니다(2026년 12월 확인): 시내 3.5km까지 20즈워티, 그 뒤 km당 3즈워티. 밤 22~06시와 일요일·공휴일은 2.5km까지 20즈워티, 그 뒤 km당 4.50즈워티입니다(앱은 밤에 3.5km까지 24.50즈워티로 계산합니다). 대기와 시속 20km 아래로 갈 때는 1분당 1즈워티입니다. 시 밖은 미리 값을 정합니다. 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://taxi.swiebodzin.pl/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Lubusz",
+          "Lubuskie",
+          "Lubusz Voivodeship",
+          "Województwo lubuskie"
+        ],
+        "cities": [
+          "Świebodzin"
+        ]
+      }
+    },
+    {
+      "id": "PL-STAROGARD",
+      "country": "PL",
+      "region": "스타로가르트 그단스키",
+      "regionEn": "STAROGARD GDAŃSKI",
+      "population": 47272,
+      "lat": 53.96396,
+      "lng": 18.52638,
+      "radiusKm": 7,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 8,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 21.74,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 7.2,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 10.87,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 8,
+          "timePercent": 0
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 8,
+          "timePercent": 0
+        }
+      ],
+      "note": "스타로가르트 그단스키 택시 요금의 참고용 값입니다. StarTaxi 공시: 기본 8즈워티, km당 4.60즈워티, 대기 시간당 50즈워티, 비싼 단계는 6.90·9.20·13.80즈워티. 앱은 6.90즈워티를 밤 22~06시와 일요일·공휴일에 적용합니다. 다른 택시는 2019년 공시로 기본 8즈워티, km당 3즈워티(밤·휴일 4.50즈워티)입니다. 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://startaxi.pl/",
+      "source2": "https://taxistarogard.wixsite.com/taxi/our-services",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Pomerania",
+          "Pomorskie",
+          "Pomeranian Voivodeship",
+          "Województwo pomorskie"
+        ],
+        "cities": [
+          "Starogard Gdański"
+        ]
+      }
+    },
+    {
+      "id": "PL-TOMASZOWLUB",
+      "country": "PL",
+      "region": "토마슈프 루벨스키",
+      "regionEn": "TOMASZÓW LUBELSKI",
+      "population": 20261,
+      "lat": 50.44767,
+      "lng": 23.41616,
+      "radiusKm": 6,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 50,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 8,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 22.5,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 9,
+          "timePercent": 0
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 9,
+          "timePercent": 0
+        }
+      ],
+      "note": "토마슈프 루벨스키 택시 회사 Taxi Nova의 공시 요금입니다(2026년 12월 확인): 기본 9즈워티, 시내 낮 06~22시 km당 2즈워티, 밤과 공휴일 km당 3즈워티, 대기 시간당 40~50즈워티(앱은 45즈워티). 시 밖은 밤낮 모두 km당 4즈워티입니다. 일요일도 비싼 요금으로 보았습니다. 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://www.taxinova24.pl/?cennik-taxi-nova-tomaszow-lubelski=",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Lublin",
+          "Lubelskie",
+          "Lublin Voivodeship",
+          "Województwo lubelskie"
+        ],
+        "cities": [
+          "Tomaszów Lubelski"
+        ]
+      }
+    },
+    {
+      "id": "PL-OPOCZNO",
+      "country": "PL",
+      "region": "오포치노",
+      "regionEn": "OPOCZNO",
+      "population": 22592,
+      "lat": 51.37569,
+      "lng": 20.27827,
+      "radiusKm": 6,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 8,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 13.33,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 8,
+          "timePercent": 0
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 8,
+          "timePercent": 0
+        }
+      ],
+      "note": "오포치노 택시 회사 DominTaxi가 2026년 1월 기준으로 공시한 요금입니다: 기본 8즈워티부터, 평일 낮 06~22시 km당 3즈워티부터, 밤 22~06시와 일요일·공휴일 km당 4.50즈워티부터, 대기 시간당 40즈워티부터. 시 밖은 km당 6즈워티(밤 9즈워티)입니다. 모두 최저값이라 더 나올 수 있습니다. 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://taxi.opoczno.pl/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Łódź Voivodeship",
+          "Lodz Voivodeship",
+          "Łódzkie",
+          "Województwo łódzkie"
+        ],
+        "cities": [
+          "Opoczno"
+        ]
+      }
+    },
+    {
+      "id": "PL-KONSKIE",
+      "country": "PL",
+      "region": "콘스키에",
+      "regionEn": "KOŃSKIE",
+      "population": 20756,
+      "lat": 51.19166,
+      "lng": 20.40607,
+      "radiusKm": 6,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 10,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 15,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 10,
+          "timePercent": 0
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 10,
+          "timePercent": 0
+        }
+      ],
+      "note": "콘스키에 택시 회사 Radio Taxi Końskie의 공시 요금입니다(2026년 12월 확인): 기본 10즈워티, 월~토 06~22시 km당 4즈워티, 밤과 일요일·공휴일 km당 6즈워티, 대기 시간당 60즈워티. 시 밖은 km당 8즈워티(밤 12즈워티)입니다. 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://radiotaxi-konskie.pl/cennik/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Świętokrzyskie",
+          "Swietokrzyskie",
+          "Świętokrzyskie Voivodeship",
+          "Holy Cross",
+          "Województwo świętokrzyskie"
+        ],
+        "cities": [
+          "Końskie"
+        ]
+      }
+    },
+    {
+      "id": "PL-BUSKO",
+      "country": "PL",
+      "region": "부스코즈드루이",
+      "regionEn": "BUSKO-ZDRÓJ",
+      "population": 17095,
+      "lat": 50.47078,
+      "lng": 20.71884,
+      "radiusKm": 6,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 12,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 40,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 7.2,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 20,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 12,
+          "timePercent": 0
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 12,
+          "timePercent": 0
+        }
+      ],
+      "note": "부스코즈드루이 지역 소식 사이트 Halo Busko가 정리한 택시 요금입니다: 기본 12즈워티, 낮 06~22시 km당 2.50즈워티, 밤 22~06시와 일요일·공휴일 km당 3.75즈워티, 대기 시간당 50즈워티. 현지 기사 말로는 낮에 시내에서 평균 20즈워티를 넘지 않는다고 합니다. 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://halobusko.pl/taxi-busko-zdroj/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Świętokrzyskie",
+          "Swietokrzyskie",
+          "Świętokrzyskie Voivodeship",
+          "Holy Cross",
+          "Województwo świętokrzyskie"
+        ],
+        "cities": [
+          "Busko-Zdrój"
+        ]
+      }
+    },
+    {
+      "id": "PL-PRUDNIK",
+      "country": "PL",
+      "region": "프루드니크",
+      "regionEn": "PRUDNIK",
+      "population": 23343,
+      "lat": 50.32124,
+      "lng": 17.57461,
+      "radiusKm": 6,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 7,
+          "timePercent": 0
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 7,
+          "timePercent": 0
+        }
+      ],
+      "note": "프루드니크 택시(Tomasz Łomozik)의 공시 요금입니다(2026년 12월 확인): 기본 7즈워티, 평일 낮 06~22시 시내 km당 3즈워티, 밤 22~06시와 일요일·공휴일 km당 4.50즈워티. 시 밖은 미리 값을 정합니다. 대기 요금은 적혀 있지 않아 앱은 거리만 계산합니다. 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "http://taxi24prudnik.pl/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Opole Voivodeship",
+          "Opole",
+          "Opolskie",
+          "Województwo opolskie"
+        ],
+        "cities": [
+          "Prudnik"
+        ]
+      }
+    },
+    {
+      "id": "PL-SRODAWLKP",
+      "country": "PL",
+      "region": "시로다 비엘코폴스카",
+      "regionEn": "ŚRODA WIELKOPOLSKA",
+      "population": 21757,
+      "lat": 52.22843,
+      "lng": 17.27617,
+      "radiusKm": 6,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 8,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 19.84,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 5.14,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 13.89,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 30.95,
+          "baseFare": 8,
+          "timePercent": 0
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 30.95,
+          "baseFare": 8,
+          "timePercent": 0
+        }
+      ],
+      "note": "시로다 비엘코폴스카 택시 회사 Halo Taxi의 공시 요금입니다(2026년 12월 확인): 기본 8즈워티, 평일 06~22시 km당 5.04즈워티, 2단계 6.60즈워티, 3단계 5.52즈워티, 4단계 6.80즈워티, 대기 시간당 70즈워티. 앱은 2단계를 밤 22~06시와 일요일·공휴일 요금으로 보았습니다. 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://srodataxi.pl/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Greater Poland",
+          "Wielkopolskie",
+          "Greater Poland Voivodeship",
+          "Województwo wielkopolskie"
+        ],
+        "cities": [
+          "Środa Wielkopolska"
+        ]
+      }
+    },
+    {
+      "id": "PL-DARLOWO",
+      "country": "PL",
+      "region": "다르워보",
+      "regionEn": "DARŁOWO",
+      "population": 13324,
+      "lat": 54.42095,
+      "lng": 16.4107,
+      "radiusKm": 6,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 12,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 15,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 12,
+          "timePercent": 0
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 12,
+          "timePercent": 0
+        }
+      ],
+      "note": "다르워보 택시 회사 Lex Taxi의 공시 요금입니다(2026년 12월 확인): 기본 12즈워티, 1구역 평일 06~22시 km당 4즈워티, 밤과 일요일·공휴일 km당 6즈워티, 시간 요금 1분당 1즈워티. 2구역은 km당 8즈워티(밤·휴일 12즈워티)이고, 더 먼 곳은 미리 값을 정합니다. 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://lextaxidarlowo.pl/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "West Pomerania",
+          "Zachodniopomorskie",
+          "West Pomeranian Voivodeship",
+          "Województwo zachodniopomorskie"
+        ],
+        "cities": [
+          "Darłowo",
+          "Darłówko"
+        ]
+      }
+    },
+    {
+      "id": "PL-USTRON",
+      "country": "PL",
+      "region": "우스트론·비스와·스코추프",
+      "regionEn": "USTROŃ",
+      "population": 15637,
+      "lat": 49.72153,
+      "lng": 18.80198,
+      "radiusKm": 9,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 20,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 7.2,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 10,
+      "surcharges": [],
+      "note": "우스트론·비스와·스코추프에서 영업하는 Taxi Stela의 공시 요금입니다(2026년 12월 확인): 기본 7즈워티, 밤낮과 시 안팎 구분 없이 km당 5즈워티, 대기 시간당 50즈워티. 국경일과 종교 공휴일에는 km당 7즈워티, 대기 70즈워티입니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://ustron-taxi.pl/cennik/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Silesia",
+          "Śląskie",
+          "Silesian Voivodeship",
+          "Województwo śląskie"
+        ],
+        "cities": [
+          "Ustroń",
+          "Skoczów",
+          "Wisła"
+        ]
+      }
+    },
+    {
+      "id": "SE-VARBERG",
+      "country": "SE",
+      "region": "바르베리",
+      "regionEn": "VARBERG",
+      "population": 34248,
+      "lat": 57.10557,
+      "lng": 12.25078,
+      "radiusKm": 20,
+      "currency": "SEK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 60,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 6.21,
+      "timeFare": 1,
+      "slowSpeedKmh": 19.33,
+      "surcharges": [
+        {
+          "name": "Övrig tid",
+          "startHour": 16,
+          "endHour": 9,
+          "percent": 15,
+          "baseFare": 65
+        },
+        {
+          "name": "Helg",
+          "startHour": 9,
+          "endHour": 16,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 15,
+          "baseFare": 65
+        }
+      ],
+      "note": "바르베리 택시 회사 Varbergs Taxi의 공시 요금입니다(2026년 12월 확인): 평일 9~16시 기본 60크로나, km당 15.50크로나, 시간당 580크로나(10km·15분 360크로나). 그 밖의 시간과 주말은 기본 65크로나, km당 18.20크로나, 시간당 652크로나(410크로나), 큰 명절은 427크로나입니다. 시내 밖에서 타거나 내리면 기본요금이 150크로나입니다. 거리와 시간 요금이 함께 붙습니다. 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
+      "source": "https://www.varbergstaxi.se/priser.php",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Halland County",
+          "Hallands län"
+        ],
+        "cities": [
+          "Varberg"
+        ]
+      }
+    },
+    {
+      "id": "SE-ENKOPING",
+      "country": "SE",
+      "region": "엔셰핑",
+      "regionEn": "ENKÖPING",
+      "population": 22553,
+      "lat": 59.63607,
+      "lng": 17.07768,
+      "radiusKm": 18,
+      "currency": "SEK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 69,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 27.99,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 6.07,
+      "timeFare": 1,
+      "slowSpeedKmh": 16.6,
+      "surcharges": [
+        {
+          "name": "Övrig tid",
+          "startHour": 18,
+          "endHour": 6,
+          "percent": 18.68,
+          "baseFare": 73.5
+        },
+        {
+          "name": "Helg",
+          "startHour": 6,
+          "endHour": 18,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 18.68,
+          "baseFare": 73.5
+        }
+      ],
+      "note": "엔셰핑 택시 회사 Taxi Enköping의 공시 요금입니다(2026년 12월 확인): 평일 6~18시 기본 69크로나, km당 20.90크로나, 시간당 593크로나(10km·15분 426크로나). 그 밖의 시간은 기본 73.50크로나, km당 22.50크로나, 시간당 796크로나(497크로나)입니다. 거리와 시간 요금이 함께 붙습니다. 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
+      "source": "https://taxienkoping.se/pages/priser",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Uppsala County",
+          "Uppsala",
+          "Uppsala län"
+        ],
+        "cities": [
+          "Enköping"
+        ]
+      }
+    },
+    {
+      "id": "SE-PITEA",
+      "country": "SE",
+      "region": "피테오",
+      "regionEn": "PITEÅ",
+      "population": 23067,
+      "lat": 65.31717,
+      "lng": 21.47944,
+      "radiusKm": 25,
+      "currency": "SEK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 95,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25.35,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 4.74,
+      "timeFare": 1,
+      "slowSpeedKmh": 19.24,
+      "surcharges": [
+        {
+          "name": "Övrig tid",
+          "startHour": 19,
+          "endHour": 7,
+          "percent": 2.54,
+          "baseFare": 95
+        },
+        {
+          "name": "Helg",
+          "startHour": 7,
+          "endHour": 19,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 2.54,
+          "baseFare": 95
+        }
+      ],
+      "note": "피테오 Sverigetaxi의 공시 요금입니다(2026년 12월 확인): 평일 7~19시 기본 95크로나, km당 20.47크로나, 시간당 759크로나(10km·15분 489크로나). 밤과 휴일은 시간당 799크로나(499크로나)입니다. 거리와 시간 요금이 함께 붙습니다. 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
+      "source": "https://www.pitetaxi.se/priser/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Norrbotten County",
+          "Norrbottens län"
+        ],
+        "cities": [
+          "Piteå"
+        ]
+      }
+    },
+    {
+      "id": "SE-ORNSKOLDSVIK",
+      "country": "SE",
+      "region": "외른셸스비크",
+      "regionEn": "ÖRNSKÖLDSVIK",
+      "population": 32493,
+      "lat": 63.29091,
+      "lng": 18.71525,
+      "radiusKm": 30,
+      "currency": "SEK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 53,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 36.63,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 4.92,
+      "timeFare": 1,
+      "slowSpeedKmh": 26.81,
+      "surcharges": [
+        {
+          "name": "Övrig tid",
+          "startHour": 14,
+          "endHour": 11,
+          "percent": 17.58,
+          "baseFare": 62
+        },
+        {
+          "name": "Helg",
+          "startHour": 11,
+          "endHour": 14,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 17.58,
+          "baseFare": 62
+        }
+      ],
+      "note": "외른셸스비크 택시 회사 Taxi Örnstaden의 공시 요금입니다(2026년 12월 확인): 평일 11~14시 기본 53크로나, km당 9크로나, 시간당 732크로나(10km·15분 326크로나). 그 밖의 시간은 기본 62크로나, km당 10.60크로나, 시간당 860크로나(383크로나)입니다. 시내 밖에서 타서 시내 밖에서 내리면 오는 거리 km당 13크로나가 더 붙습니다. 거리와 시간 요금이 함께 붙습니다. 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
+      "source": "https://prosalario.se/taxiornstaden/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Västernorrland County",
+          "Västernorrlands län"
+        ],
+        "cities": [
+          "Örnsköldsvik"
+        ]
+      }
+    },
+    {
+      "id": "SE-KARLSHAMN",
+      "country": "SE",
+      "region": "칼스함",
+      "regionEn": "KARLSHAMN",
+      "population": 20112,
+      "lat": 56.1706,
+      "lng": 14.86188,
+      "radiusKm": 18,
+      "currency": "SEK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 100,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 27.03,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 6.43,
+      "timeFare": 1,
+      "slowSpeedKmh": 15.14,
+      "surcharges": [
+        {
+          "name": "Övrig tid",
+          "startHour": 18,
+          "endHour": 7,
+          "percent": 9.46,
+          "baseFare": 120,
+          "minFare": 150
+        },
+        {
+          "name": "Helg",
+          "startHour": 7,
+          "endHour": 18,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 9.46,
+          "baseFare": 120,
+          "minFare": 150
+        }
+      ],
+      "note": "칼스함 택시 회사 Karlshamns Taxi의 공시 요금입니다(2026년 12월 확인): 평일 7~18시 기본 100크로나, km당 23크로나, 시간당 560크로나, 최저 140크로나(10km·15분 470크로나). 밤 18~7시와 주말은 기본 120크로나, km당 26크로나, 시간당 580크로나, 최저 150크로나입니다. 큰 명절과 축제 때는 기본 150크로나, km당 28크로나입니다. 거리와 시간 요금이 함께 붙습니다. 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
+      "source": "https://karlshamnstaxi.se/pris/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Blekinge County",
+          "Blekinge län"
+        ],
+        "cities": [
+          "Karlshamn"
+        ]
+      },
+      "minFare": 140
+    },
+    {
+      "id": "SE-LERUM",
+      "country": "SE",
+      "region": "레룸·알링소스",
+      "regionEn": "LERUM",
+      "population": 26913,
+      "lat": 57.77051,
+      "lng": 12.26904,
+      "radiusKm": 14,
+      "currency": "SEK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 66,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 34.87,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 7.27,
+      "timeFare": 1,
+      "slowSpeedKmh": 17.26,
+      "surcharges": [
+        {
+          "name": "Övrig tid",
+          "startHour": 15,
+          "endHour": 9,
+          "percent": 11.25,
+          "baseFare": 66
+        },
+        {
+          "name": "Helg",
+          "startHour": 9,
+          "endHour": 15,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 11.25,
+          "baseFare": 66
+        }
+      ],
+      "note": "레룸 지역 택시 회사 Stannum Taxi가 2022년 5월 1일부터 받는 요금입니다(2026년 12월에도 공시 중): 평일 9~15시 기본 66크로나, km당 16.30크로나, 시간당 495크로나(10km·15분 353크로나). 그 밖의 시간은 km당 18크로나, 시간당 556크로나(385크로나)입니다. 거리와 시간 요금이 함께 붙습니다. 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
+      "source": "https://www.stannumtaxi.se/priser-tjanster",
+      "verified": "2026-12-22",
+      "effective": "2022-05-01",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Västra Götaland County",
+          "Västra Götaland",
+          "Västra Götalands län"
+        ],
+        "cities": [
+          "Lerum",
+          "Alingsås",
+          "Gråbo"
+        ]
+      }
+    },
+    {
+      "id": "SE-NYKOPING",
+      "country": "SE",
+      "region": "뉘셰핑·옥셀뢰순드",
+      "regionEn": "NYKÖPING",
+      "population": 38780,
+      "lat": 58.753,
+      "lng": 17.00788,
+      "radiusKm": 18,
+      "currency": "SEK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 49,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 43.48,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "뉘셰핑 택시 회사 Taxilink가 정액 구간이 아닌 곳에 받는다고 공시한 미터 요금입니다(2026년 12월 확인): 기본 49크로나, km당 23크로나, 밤 할증 없음. 정액 구간은 뉘셰핑~스카브스타 공항 299크로나, 뉘셰핑~옥셀뢰순드 399크로나입니다. 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
+      "source": "https://www.taxilink.se/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Södermanland County",
+          "Södermanlands län"
+        ],
+        "cities": [
+          "Nyköping",
+          "Oxelösund"
         ]
       }
     }
