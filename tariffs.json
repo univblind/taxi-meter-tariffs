@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 684,
+  "version": 685,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -179513,22 +179513,21 @@
       "symbol": "CHF",
       "symbolAfter": false,
       "decimals": 2,
-      "baseFare": 1.52,
+      "baseFare": 6,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 100,
-          "fare": 0.5
+          "unitM": 28.57,
+          "fare": 0.1
         }
       ],
-      "timeUnitSec": 60,
-      "timeFare": 0.12,
-      "slowSpeedKmh": 5,
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
       "surcharges": [],
-      "note": "리히텐슈타인은 법으로 정한 택시 요금이 없습니다. 택시는 경제청 영업허가만 받는 일반 영업이고 여객운송법은 버스 등 대중교통만 다루어, 회사마다 요금을 정합니다. 그래서 Numbeo 이용자 제보 평균을 참고 요금으로 씁니다 (2026-11-20 기준): 기본 1.52프랑 + km당 5프랑, 대기 1시간 7.01프랑. 기본요금·대기 요금은 제보가 적어 실제보다 낮을 수 있습니다. 바두츠 주민 전용 마을 택시(Ortstaxi)는 시내 어디든 한 번에 5프랑(시가 정한 값, 6~24시)입니다.",
-      "source": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Liechtenstein&displayCurrency=CHF",
-      "effective": "2026-11-20",
+      "note": "리히텐슈타인은 법으로 정한 택시 요금이 없어 회사마다 요금을 정합니다. 앱은 트리젠베르크의 Alpha Taxi가 공시한 요금을 씁니다: 기본 6프랑, 하루 종일 km당 3.50프랑부터. 대기 요금은 적혀 있지 않아 거리만 계산합니다. 타기 전에 요금을 확인하세요. 바두츠 주민 전용 마을 택시(Ortstaxi)는 시내 어디든 한 번에 5프랑(시가 정한 값, 6~24시)입니다.",
+      "source": "https://www.alphataxi.li/",
       "confidence": "low",
       "region": "파두츠",
       "regionEn": "VADUZ",
@@ -179537,7 +179536,8 @@
       },
       "lat": 47.141,
       "lng": 9.5209,
-      "radiusKm": 15
+      "radiusKm": 15,
+      "verified": "2026-12-22"
     },
     {
       "id": "SM-SAN-MARINO",
@@ -187858,7 +187858,9 @@
         ],
         "exclude": [
           "Niederrohrdorf",
-          "Oberrohrdorf"
+          "Oberrohrdorf",
+          "Buchs ZH",
+          "Buchs SG"
         ]
       }
     },
@@ -188410,7 +188412,7 @@
     {
       "id": "SE-SKOVDE",
       "country": "SE",
-      "region": "셰브데·리드셰핑",
+      "region": "셰브데·리드셰핑·팔셰핑",
       "regionEn": "SKOVDE",
       "population": 97000,
       "lat": 58.3903,
@@ -188452,7 +188454,7 @@
           "baseFare": 65
         }
       ],
-      "note": "셰브데·리드셰핑 택시 요금의 참고용 값입니다(택시 회사 공시): 평일 6~18시 기본 62크로나, km당 32크로나, 시간당 600크로나. 밤과 주말은 기본 65크로나, km당 34크로나, 시간당 660크로나. 거리와 시간 요금이 함께 붙습니다(10km·15분 약 532크로나). 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
+      "note": "셰브데·리드셰핑·스카라·팔셰핑 택시 요금의 참고용 값입니다(택시 회사 공시): 평일 6~18시 기본 62크로나, km당 32크로나, 시간당 600크로나. 밤과 주말은 기본 65크로나, km당 34크로나, 시간당 660크로나. 거리와 시간 요금이 함께 붙습니다(10km·15분 약 532크로나). 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
       "source": "https://taxiskovde.se/priser/",
       "source2": "https://taxilidkoping.se/priser/",
       "verified": "2026-12-21",
@@ -188464,7 +188466,10 @@
         ],
         "cities": [
           "Skövde",
-          "Lidköping"
+          "Lidköping",
+          "Skara",
+          "Falköping",
+          "Götene"
         ]
       }
     },
@@ -250606,6 +250611,3095 @@
           "Karawang",
           "Cianjur",
           "Pangandaran"
+        ]
+      }
+    },
+    {
+      "id": "BE-ROESELARE",
+      "country": "BE",
+      "region": "루셀라러",
+      "regionEn": "ROESELARE",
+      "population": 56016,
+      "lat": 50.94653,
+      "lng": 3.12269,
+      "radiusKm": 8,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 40,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 10.43,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 13.8,
+      "surcharges": [
+        {
+          "name": "Nachttoeslag",
+          "startHour": 22,
+          "endHour": 6,
+          "flat": 2.3
+        }
+      ],
+      "note": "루셀라러 택시 요금의 참고용 값입니다. 택시 회사 Euro Taxi 공시: 작은 순환도로 안은 10유로 정액, 큰 순환도로 안은 12유로 정액, 그 밖은 기본 2.50유로에 km당 2.50유로(오전 7시~밤 10시 운행). 앱은 최저 10유로로 계산합니다. 대기 시간당 34.50유로와 밤 추가 2.30유로는 다른 회사 Snel Taxi의 공시값이며(이 회사는 시내 10유로, km당 2.60유로), 밤 시간은 적혀 있지 않아 22~6시로 넣었습니다. 플랑드르는 회사가 요금을 정해 회사마다 다르니 타기 전에 확인하세요.",
+      "source": "https://www.taxi-roeselare.be/",
+      "source2": "https://www.sneltaxiroeselare.be/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Flanders",
+          "Vlaanderen",
+          "Flemish Region",
+          "Vlaams Gewest",
+          "West Flanders",
+          "West-Vlaanderen"
+        ],
+        "cities": [
+          "Roeselare",
+          "Roulers",
+          "Rumbeke",
+          "Izegem"
+        ]
+      },
+      "minFare": 10
+    },
+    {
+      "id": "BE-BERINGEN",
+      "country": "BE",
+      "region": "베링언·회스덴졸더르",
+      "regionEn": "BERINGEN",
+      "population": 40930,
+      "lat": 51.04954,
+      "lng": 5.22606,
+      "radiusKm": 11,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 43.1,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 11.25,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 13.79,
+      "surcharges": [
+        {
+          "name": "Nachttoeslag",
+          "startHour": 22,
+          "endHour": 6,
+          "flat": 3
+        }
+      ],
+      "note": "베링언·회스덴졸더르 택시 회사들이 공시한 요금입니다(Plustaxi, TaxiGo): 3km까지 8.50유로 정액, 그보다 멀면 기본 2.40유로에 km당 2.32유로, 대기 시간당 32유로, 밤 22~6시 3유로 추가. 같은 차로 돌아오면 km당 1.16유로입니다. 3km 안쪽 정액에는 밤 추가금이 없습니다. 플랑드르는 회사가 요금을 정해 회사마다 다르니 타기 전에 확인하세요.",
+      "source": "https://plustaxi.be/",
+      "source2": "https://taxiheusdenzolder.be/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Flanders",
+          "Vlaanderen",
+          "Flemish Region",
+          "Vlaams Gewest",
+          "Limburg"
+        ],
+        "cities": [
+          "Beringen",
+          "Koersel",
+          "Paal",
+          "Heusden-Zolder",
+          "Zolder",
+          "Houthalen-Helchteren",
+          "Houthalen",
+          "Helchteren"
+        ]
+      },
+      "minFare": 8.5
+    },
+    {
+      "id": "BE-DIEST",
+      "country": "BE",
+      "region": "디스트",
+      "regionEn": "DIEST",
+      "population": 22516,
+      "lat": 50.98923,
+      "lng": 5.05062,
+      "radiusKm": 8,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 43.1,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 11.25,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 13.79,
+      "surcharges": [
+        {
+          "name": "Nachttoeslag",
+          "startHour": 22,
+          "endHour": 6,
+          "flat": 3
+        }
+      ],
+      "note": "디스트 택시 회사들이 공시한 요금입니다: 기본 2.40유로, km당 2.32유로, 대기 시간당 32유로, 밤 22~6시 3유로 추가. 같은 차로 돌아오면 km당 1.16유로입니다. 3km 안쪽은 정액인데 Plustaxi는 8.50유로, Taxi Diest는 15유로로 회사마다 다릅니다(앱은 8.50유로). 플랑드르는 회사가 요금을 정해 회사마다 다르니 타기 전에 확인하세요.",
+      "source": "https://plustaxi.be/",
+      "source2": "https://taxidiest.be/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Flanders",
+          "Vlaanderen",
+          "Flemish Region",
+          "Vlaams Gewest",
+          "Flemish Brabant",
+          "Vlaams-Brabant"
+        ],
+        "cities": [
+          "Diest",
+          "Schaffen",
+          "Scherpenheuvel-Zichem",
+          "Scherpenheuvel"
+        ]
+      },
+      "minFare": 8.5
+    },
+    {
+      "id": "BE-TONGEREN",
+      "country": "BE",
+      "region": "통에런",
+      "regionEn": "TONGEREN",
+      "population": 29816,
+      "lat": 50.78054,
+      "lng": 5.46484,
+      "radiusKm": 8,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 43.1,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 12.93,
+      "surcharges": [
+        {
+          "name": "Nachttoeslag",
+          "startHour": 22,
+          "endHour": 6,
+          "flat": 3
+        }
+      ],
+      "note": "통에런 택시 회사 UFO Taxi가 공시한 요금입니다(3명까지): 시내 3km까지 10유로 정액, 그보다 멀면 기본 2.40유로에 km당 2.32유로, 대기 시간당 30유로, 밤 3유로 추가. 같은 차로 돌아오면 km당 1.16유로입니다. 밤 시간은 공시에 없어 22~6시로 넣었고, 3km 안쪽 정액에는 밤 추가금이 없습니다. 플랑드르는 회사가 요금을 정해 회사마다 다르니 타기 전에 확인하세요.",
+      "source": "https://www.ufo-taxi.be/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Flanders",
+          "Vlaanderen",
+          "Flemish Region",
+          "Vlaams Gewest",
+          "Limburg"
+        ],
+        "cities": [
+          "Tongeren",
+          "Tongres",
+          "Tongeren-Borgloon",
+          "Borgloon"
+        ]
+      },
+      "minFare": 10
+    },
+    {
+      "id": "BE-LANAKEN",
+      "country": "BE",
+      "region": "라나컨",
+      "regionEn": "LANAKEN",
+      "population": 24771,
+      "lat": 50.89318,
+      "lng": 5.6468,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.2,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 27.4,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 8.22,
+      "surcharges": [
+        {
+          "name": "Nachttoeslag",
+          "startHour": 22,
+          "endHour": 6,
+          "flat": 5
+        }
+      ],
+      "note": "라나컨 택시 회사 Taxi Derman이 2025년 7월 1일부터 받는 요금입니다(1~2명): 기본 4.20유로, km당 2.65유로에 분당 0.50유로가 함께 붙고, 밤 22~6시에는 5유로가 더해집니다. 앱은 시속 30km로 합쳐 계산합니다. 3~4명은 기본 5.20유로, km당 2.85유로, 분당 0.55유로입니다. 플랑드르는 회사가 요금을 정해 회사마다 다르니 타기 전에 확인하세요.",
+      "source": "https://www.taxiderman.be/diensten-en-tarieven",
+      "verified": "2026-12-22",
+      "effective": "2025-07-01",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Flanders",
+          "Vlaanderen",
+          "Flemish Region",
+          "Vlaams Gewest",
+          "Limburg"
+        ],
+        "cities": [
+          "Lanaken"
+        ]
+      }
+    },
+    {
+      "id": "BE-MAASMECHELEN",
+      "country": "BE",
+      "region": "마스메헬런·마세이크",
+      "regionEn": "MAASMECHELEN",
+      "population": 36251,
+      "lat": 50.96545,
+      "lng": 5.69452,
+      "radiusKm": 15,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.9,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "마스메헬런 택시 회사 Taxi MR Group이 바로 부를 때 받는 미터 요금입니다: 기본 5유로, km당 2.95유로. 대기 요금은 공개되지 않아 앱은 거리만 계산합니다. 하루 전에 예약하는 공항 이동은 정액입니다. 플랑드르는 회사가 요금을 정해 회사마다 다르니 타기 전에 확인하세요.",
+      "source": "https://taxi-mrgroup.be/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Flanders",
+          "Vlaanderen",
+          "Flemish Region",
+          "Vlaams Gewest",
+          "Limburg"
+        ],
+        "cities": [
+          "Maasmechelen",
+          "Dilsen-Stokkem",
+          "Dilsen",
+          "Stokkem",
+          "Maaseik"
+        ]
+      }
+    },
+    {
+      "id": "BE-MOL",
+      "country": "BE",
+      "region": "몰·발런",
+      "regionEn": "MOL",
+      "population": 32659,
+      "lat": 51.19188,
+      "lng": 5.11662,
+      "radiusKm": 9,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 43.1,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 11.25,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 13.79,
+      "surcharges": [
+        {
+          "name": "Nachttoeslag",
+          "startHour": 22,
+          "endHour": 6,
+          "flat": 3
+        }
+      ],
+      "note": "몰의 택시 회사 Taxi-Mol이 공시한 요금입니다: 순환도로(R71) 안은 8.50유로 정액, 그 밖은 기본 2.40유로에 km당 2.32유로, 대기 시간당 32유로, 밤 22~6시 3유로 추가. 출발지로 돌아오면 km당 1.16유로입니다. 이와 별도로 첫 3km 15유로, 그 뒤 km당 3.50유로인 야간 요금도 있어 밤에는 더 나올 수 있습니다. 다른 회사 Taxi@Office는 기본 4.80유로, km당 3.25유로입니다. 플랑드르는 회사가 요금을 정해 회사마다 다르니 타기 전에 확인하세요.",
+      "source": "https://taxi-mol.be/",
+      "source2": "https://www.citytaxkempen.com/taxi-regio-kempen.html",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Flanders",
+          "Vlaanderen",
+          "Flemish Region",
+          "Vlaams Gewest",
+          "Antwerp",
+          "Antwerpen"
+        ],
+        "cities": [
+          "Mol",
+          "Balen"
+        ]
+      },
+      "minFare": 8.5
+    },
+    {
+      "id": "BE-HERENTALS",
+      "country": "BE",
+      "region": "헤렌탈스·올런·베스테를로",
+      "regionEn": "HERENTALS",
+      "population": 25912,
+      "lat": 51.17655,
+      "lng": 4.83248,
+      "radiusKm": 10,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 15,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": 10000,
+          "unitM": 50,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 41.67,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 12.5,
+      "surcharges": [],
+      "note": "헤렌탈스·올런·베스테를로를 도는 Taxi-Bart가 공시한 요금입니다: 같은 시·군 안의 짧은 길은 3km까지 15유로, 그 뒤 km당 2유로이고, 그 밖의 길은 기본 5유로에 km당 2.40유로, 대기 시간당 30유로입니다. 앱은 10km까지 앞의 요금, 그 뒤 km당 2.40유로로 계산합니다(10km에서 두 요금이 29유로로 같습니다). 월~토요일 7~22시에 운행하고 일요일은 예약제입니다. 플랑드르는 회사가 요금을 정해 회사마다 다르니 타기 전에 확인하세요.",
+      "source": "https://www.taxi-bart.be/taxi.html",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Flanders",
+          "Vlaanderen",
+          "Flemish Region",
+          "Vlaams Gewest",
+          "Antwerp",
+          "Antwerpen"
+        ],
+        "cities": [
+          "Herentals",
+          "Olen",
+          "Westerlo"
+        ],
+        "exclude": [
+          "Molenstede",
+          "Molenbeersel",
+          "Molenbeek-Wersbeek",
+          "Molenbeek-Saint-Jean",
+          "Sint-Jans-Molenbeek"
+        ]
+      }
+    },
+    {
+      "id": "BE-HEISTOPDENBERG",
+      "country": "BE",
+      "region": "헤이스트옵덴베르흐",
+      "regionEn": "HEIST-OP-DEN-BERG",
+      "population": 37873,
+      "lat": 51.07537,
+      "lng": 4.72827,
+      "radiusKm": 9,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 20000,
+          "unitM": 33.33,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 37.04,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 7.2,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 16.67,
+      "surcharges": [
+        {
+          "name": "Nachttoeslag",
+          "startHour": 22,
+          "endHour": 6,
+          "flat": 5
+        }
+      ],
+      "note": "헤이스트옵덴베르흐 택시 회사 Taxi VIP Service가 반경 10km 안에서 받는 요금입니다: 기본 5유로(밤 22~6시 10유로), km당 3유로(20km를 넘으면 2.70유로), 대기 시간당 50유로. 공휴일은 기본 20유로, 행사·유흥 이동은 기본 10유로에 km당 3.65유로입니다. 플랑드르는 회사가 요금을 정해 회사마다 다르니 타기 전에 확인하세요.",
+      "source": "https://taxivipservice.be/tarieven/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Flanders",
+          "Vlaanderen",
+          "Flemish Region",
+          "Vlaams Gewest",
+          "Antwerp",
+          "Antwerpen"
+        ],
+        "cities": [
+          "Heist-op-den-Berg",
+          "Itegem"
+        ]
+      }
+    },
+    {
+      "id": "BE-LIER",
+      "country": "BE",
+      "region": "리르",
+      "regionEn": "LIER",
+      "population": 33272,
+      "lat": 51.13128,
+      "lng": 4.57041,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 40,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Nachttoeslag",
+          "startHour": 22,
+          "endHour": 6,
+          "flat": 2.5
+        }
+      ],
+      "note": "리르 택시 회사 Taxi Zimmer가 공시한 요금입니다(사이트를 직접 열지 못해 검색 결과로 확인): 낮 기본 5유로부터, 밤 기본 7.50유로부터, km당 2.50유로. 밤 시간은 확인하지 못해 22~6시로 넣었고, 대기 요금은 알 수 없어 거리만 계산합니다. 플랑드르는 회사가 요금을 정해 회사마다 다르니 타기 전에 확인하세요.",
+      "source": "https://taxizimmer.be/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Flanders",
+          "Vlaanderen",
+          "Flemish Region",
+          "Vlaams Gewest",
+          "Antwerp",
+          "Antwerpen"
+        ],
+        "cities": [
+          "Lier",
+          "Lierre"
+        ],
+        "exclude": [
+          "Lierde"
+        ]
+      }
+    },
+    {
+      "id": "BE-BEVEREN",
+      "country": "BE",
+      "region": "베버런·템서·크라위베커",
+      "regionEn": "BEVEREN",
+      "population": 45179,
+      "lat": 51.21187,
+      "lng": 4.25633,
+      "radiusKm": 12,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 6.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 35.71,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 8,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 16.07,
+      "surcharges": [],
+      "note": "바슬란트 지역(베버런·템서·신트니클라스)을 도는 Taxi Waaslander가 공시한 요금입니다: 기본 6.50유로, km당 2.80유로, 시간당 45유로. 밤 할증은 적혀 있지 않습니다. 미리 정액으로 약속할 수도 있습니다. 플랑드르는 회사가 요금을 정해 회사마다 다르니 타기 전에 확인하세요.",
+      "source": "https://www.taxiwaaslander.be/tarieven/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Flanders",
+          "Vlaanderen",
+          "Flemish Region",
+          "Vlaams Gewest",
+          "East Flanders",
+          "Oost-Vlaanderen"
+        ],
+        "cities": [
+          "Beveren",
+          "Beveren-Waas",
+          "Melsele",
+          "Temse",
+          "Tamise",
+          "Kruibeke"
+        ]
+      }
+    },
+    {
+      "id": "BE-LOKEREN",
+      "country": "BE",
+      "region": "로케런",
+      "regionEn": "LOKEREN",
+      "population": 41438,
+      "lat": 51.10364,
+      "lng": 3.99339,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 6.95,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6.55,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 18.33,
+      "surcharges": [
+        {
+          "name": "Nachttarief",
+          "startHour": 22,
+          "endHour": 5,
+          "flat": 2
+        }
+      ],
+      "note": "로케런 택시 회사 Lokertaxi가 첫 화면에 올린 요금입니다(사이트를 직접 열지 못해 검색 결과로 확인): 로케런에서 출발하거나 도착하면 처음 2km까지 6.95유로, 그 뒤 km당 3유로, 대기 시간당 55유로. 밤 22~5시에는 8.95유로부터 시작합니다. 축제·클럽 이동은 기본 9.95유로, km당 4유로입니다. 같은 회사의 다른 쪽에는 더 싼 요금도 적혀 있어 부를 때 확인하세요. 플랑드르는 회사가 요금을 정해 회사마다 다르니 타기 전에 확인하세요.",
+      "source": "https://lokertaxi.be/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Flanders",
+          "Vlaanderen",
+          "Flemish Region",
+          "Vlaams Gewest",
+          "East Flanders",
+          "Oost-Vlaanderen"
+        ],
+        "cities": [
+          "Lokeren",
+          "Eksaarde"
+        ]
+      }
+    },
+    {
+      "id": "BE-RONSE",
+      "country": "BE",
+      "region": "론서",
+      "regionEn": "RONSE",
+      "population": 24204,
+      "lat": 50.74574,
+      "lng": 3.6005,
+      "radiusKm": 9,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 15,
+      "baseDistanceM": 9500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 66.67,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "론서 택시 회사 IBO Taxi가 공시한 요금입니다: 론서와 반경 10km 안의 이웃 마을은 한 번에 15유로 정액, 그 밖은 km당 1.50유로, 돌아올 때까지 기다리면 시간당 35유로. 앱은 9.5km까지 15유로, 그 뒤 km당 1.50유로로 어림합니다. 다른 회사 H-allo & Go는 기본 15유로에 km당 2.50유로, 밤 4.80유로 추가로 더 비쌉니다. 플랑드르는 회사가 요금을 정해 회사마다 다르니 타기 전에 확인하세요.",
+      "source": "https://www.ibotaxi.be/pricing/",
+      "source2": "https://www.halloandgotaxi.be/tarieven/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Flanders",
+          "Vlaanderen",
+          "Flemish Region",
+          "Vlaams Gewest",
+          "East Flanders",
+          "Oost-Vlaanderen"
+        ],
+        "cities": [
+          "Ronse",
+          "Renaix"
+        ]
+      }
+    },
+    {
+      "id": "BE-MENEN",
+      "country": "BE",
+      "region": "메넌",
+      "regionEn": "MENEN",
+      "population": 31916,
+      "lat": 50.79722,
+      "lng": 3.12245,
+      "radiusKm": 8,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 40,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "메넌 택시 요금의 참고용 값입니다(메넌·코르트레이크·바레험을 도는 Taxi Flanders 공시): 기본 5유로, km당 2.50유로, 밤과 주말에도 같습니다. 대기 요금은 적혀 있지 않아 거리만 계산합니다. 플랑드르는 회사가 요금을 정해 회사마다 다르니 타기 전에 확인하세요.",
+      "source": "https://taxi-flanders.be/prijzen/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Flanders",
+          "Vlaanderen",
+          "Flemish Region",
+          "Vlaams Gewest",
+          "West Flanders",
+          "West-Vlaanderen"
+        ],
+        "cities": [
+          "Menen",
+          "Menin",
+          "Wevelgem"
+        ]
+      }
+    },
+    {
+      "id": "BE-WAREGEM",
+      "country": "BE",
+      "region": "바레험",
+      "regionEn": "WAREGEM",
+      "population": 35896,
+      "lat": 50.88898,
+      "lng": 3.42756,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 40,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "바레험 택시 요금의 참고용 값입니다(메넌·코르트레이크·바레험을 도는 Taxi Flanders 공시): 기본 5유로, km당 2.50유로, 밤과 주말에도 같습니다. 대기 요금은 적혀 있지 않아 거리만 계산합니다. 현지 회사 Taxi Waregem City는 기본요금 없이 km당 2유로(밤 2.30유로), 대기 시간당 45유로로 더 쌉니다. 플랑드르는 회사가 요금을 정해 회사마다 다르니 타기 전에 확인하세요.",
+      "source": "https://taxi-flanders.be/prijzen/",
+      "source2": "https://www.taxiwaregemcity.be/en/prices",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Flanders",
+          "Vlaanderen",
+          "Flemish Region",
+          "Vlaams Gewest",
+          "West Flanders",
+          "West-Vlaanderen"
+        ],
+        "cities": [
+          "Waregem"
+        ]
+      }
+    },
+    {
+      "id": "BE-KAPELLEN",
+      "country": "BE",
+      "region": "카펠런·스호턴",
+      "regionEn": "KAPELLEN",
+      "population": 26410,
+      "lat": 51.31377,
+      "lng": 4.43539,
+      "radiusKm": 8,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 40,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Tarief B (weekend)",
+          "startHour": 22,
+          "endHour": 24,
+          "days": [
+            5
+          ],
+          "percent": 40,
+          "baseFare": 10
+        },
+        {
+          "name": "Tarief B (weekend)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            6,
+            0
+          ],
+          "percent": 40,
+          "baseFare": 10
+        },
+        {
+          "name": "Tarief B (weekend)",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1
+          ],
+          "percent": 40,
+          "baseFare": 10
+        }
+      ],
+      "note": "안트베르펀 북쪽 카펠런·스호턴을 도는 A-Taxi가 공시한 요금입니다: 기본 5유로, km당 2.50유로. 금요일 밤 10시부터 월요일 아침 6시까지는 기본 10유로, km당 3.50유로입니다(행사와 미니버스도 같음). 대기 요금은 적혀 있지 않아 거리만 계산합니다. 플랑드르는 회사가 요금을 정해 회사마다 다르니 타기 전에 확인하세요.",
+      "source": "https://www.a-taxi.be/taxi-kapellen/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Flanders",
+          "Vlaanderen",
+          "Flemish Region",
+          "Vlaams Gewest",
+          "Antwerp",
+          "Antwerpen"
+        ],
+        "cities": [
+          "Kapellen",
+          "Schoten"
+        ]
+      }
+    },
+    {
+      "id": "BE-BRECHT",
+      "country": "BE",
+      "region": "브레흐트",
+      "regionEn": "BRECHT",
+      "population": 14007,
+      "lat": 51.35024,
+      "lng": 4.63829,
+      "radiusKm": 8,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 40,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 16,
+      "surcharges": [
+        {
+          "name": "Nachttoeslag",
+          "startHour": 22,
+          "endHour": 6,
+          "flat": 2.5
+        }
+      ],
+      "note": "브레흐트 택시 회사 Beo Tax가 공시한 요금입니다: 브레흐트와 신트레나르츠 안에서 움직이면 기본 3.50유로(밤 22~6시 6유로), km당 2.50유로, 대기 시간당 40유로. 출발지나 도착지가 브레흐트 밖이면 기본 6.95유로(밤 9.45유로), km당 2.80유로입니다. 플랑드르는 회사가 요금을 정해 회사마다 다르니 타기 전에 확인하세요.",
+      "source": "https://beotax.be/taxi-brasschaat-2/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Flanders",
+          "Vlaanderen",
+          "Flemish Region",
+          "Vlaams Gewest",
+          "Antwerp",
+          "Antwerpen"
+        ],
+        "cities": [
+          "Brecht",
+          "Sint-Lenaarts"
+        ]
+      }
+    },
+    {
+      "id": "BE-DEPANNE",
+      "country": "BE",
+      "region": "더판너·퓌르너",
+      "regionEn": "DE PANNE",
+      "population": 9799,
+      "lat": 51.09793,
+      "lng": 2.59368,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 12.5,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 37.04,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Nachttoeslag",
+          "startHour": 22,
+          "endHour": 6,
+          "flat": 2.5
+        }
+      ],
+      "note": "더판너 택시 회사 Taxi Thomas가 공시한 요금입니다: 처음 3km까지 12.50유로(밤 22~6시 15유로), 그 뒤 km당 2.70유로. 같은 손님이 왕복하면 km당 1.50유로입니다. 더판너에서 퓌르너 병원까지는 25유로 정액입니다. 대기 요금은 적혀 있지 않아 거리만 계산합니다. 플랑드르는 회사가 요금을 정해 회사마다 다르니 타기 전에 확인하세요.",
+      "source": "https://www.taxithomas.be/taxi-thomas",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Flanders",
+          "Vlaanderen",
+          "Flemish Region",
+          "Vlaams Gewest",
+          "West Flanders",
+          "West-Vlaanderen"
+        ],
+        "cities": [
+          "De Panne",
+          "La Panne",
+          "Adinkerke",
+          "Veurne",
+          "Furnes"
+        ]
+      }
+    },
+    {
+      "id": "BE-KOKSIJDE",
+      "country": "BE",
+      "region": "콕세이더",
+      "regionEn": "KOKSIJDE",
+      "population": 21957,
+      "lat": 51.11642,
+      "lng": 2.63772,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 12,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 40,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12.86,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 11.2,
+      "surcharges": [],
+      "note": "콕세이더 택시 회사 Taxi Patrick이 공시한 요금입니다(날짜가 적혀 있지 않음): 군 안에서는 처음 3km까지 12유로, 그 뒤 km당 2.50유로, 대기 시간당 28유로. 군 밖으로 가거나 5명 이상이면 15유로부터입니다. 지금은 더 비쌀 수 있습니다. 플랑드르는 회사가 요금을 정해 회사마다 다르니 타기 전에 확인하세요.",
+      "source": "http://taxipatrick.com/v2/index.php/nederlands/tarieven",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Flanders",
+          "Vlaanderen",
+          "Flemish Region",
+          "Vlaams Gewest",
+          "West Flanders",
+          "West-Vlaanderen"
+        ],
+        "cities": [
+          "Koksijde",
+          "Coxyde",
+          "Oostduinkerke"
+        ]
+      }
+    },
+    {
+      "id": "BE-GRIMBERGEN",
+      "country": "BE",
+      "region": "흐림베르헌",
+      "regionEn": "GRIMBERGEN",
+      "population": 37000,
+      "lat": 50.93409,
+      "lng": 4.37213,
+      "radiusKm": 5,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 8,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 43.48,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "흐림베르헌의 예약제 택시 Grimbergen Taxi가 공시한 요금입니다: 기본 8유로, km당 2.30유로, 최저 25유로. 대기와 밤에는 요금이 달라질 수 있습니다. 이웃한 브뤼셀의 택시는 기본 2.60유로부터라 더 쌀 수 있습니다. 플랑드르는 회사가 요금을 정해 회사마다 다르니 타기 전에 확인하세요.",
+      "source": "https://grimbergen-taxi.be/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Flanders",
+          "Vlaanderen",
+          "Flemish Region",
+          "Vlaams Gewest",
+          "Flemish Brabant",
+          "Vlaams-Brabant"
+        ],
+        "cities": [
+          "Grimbergen",
+          "Strombeek-Bever"
+        ]
+      },
+      "minFare": 25
+    },
+    {
+      "id": "FI-HYVINKAA",
+      "country": "FI",
+      "region": "휘빙캐",
+      "regionEn": "HYVINGE",
+      "population": 43515,
+      "lat": 60.63333,
+      "lng": 24.86667,
+      "radiusKm": 14,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 6.9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 35.4,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 5.5,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 23.15,
+      "surcharges": [
+        {
+          "name": "Muu aika",
+          "startHour": 18,
+          "endHour": 6,
+          "flat": 2
+        },
+        {
+          "name": "Sunnuntai",
+          "startHour": 6,
+          "endHour": 18,
+          "days": [
+            0
+          ],
+          "flat": 2
+        }
+      ],
+      "note": "휘빙캐의 Taksi Hyvinkää가 공시한 요금입니다: 월~토 6~18시 기본 6.90유로, 그 밖의 시간과 일요일·공휴일 8.90유로, km당 1.19유로에 분당 1.09유로, 최저 10유로. 미리 예약하면 6.90유로가 더 붙습니다. 거리와 시간 요금이 함께 붙으며, 앱은 분당 요금을 평균 시속 40km로 환산해 km 요금에 합칩니다. 핀란드는 회사마다 요금이 다릅니다.",
+      "source": "https://www.taksihyvinkaa.fi/hinnasto/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Uusimaa",
+          "Nyland"
+        ],
+        "cities": [
+          "Hyvinkää",
+          "Hyvinge"
+        ]
+      },
+      "minFare": 10
+    },
+    {
+      "id": "FI-VIHTI",
+      "country": "FI",
+      "region": "비흐티·눔멜라",
+      "regionEn": "VIHTI",
+      "population": 28864,
+      "lat": 60.41699,
+      "lng": 24.31965,
+      "radiusKm": 14,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 6.9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 42.55,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6.67,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 22.98,
+      "surcharges": [],
+      "note": "비흐티의 Oman Kylän Taksi가 공시한 요금입니다: 기본 6.90유로, km당 1.00유로에 분당 0.90유로(10km·15분에 30.40유로). 거리와 시간 요금이 함께 붙으며, 앱은 분당 요금을 평균 시속 40km로 환산해 km 요금에 합칩니다. 핀란드는 회사마다 요금이 다릅니다.",
+      "source": "https://taksi-vihti.fi/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Uusimaa",
+          "Nyland"
+        ],
+        "cities": [
+          "Vihti",
+          "Vichtis",
+          "Nummela"
+        ]
+      }
+    },
+    {
+      "id": "FI-MANTSALA",
+      "country": "FI",
+      "region": "맨챌래",
+      "regionEn": "MÄNTSÄLÄ",
+      "population": 20966,
+      "lat": 60.63333,
+      "lng": 25.31667,
+      "radiusKm": 14,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 38.91,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6.12,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 22.88,
+      "surcharges": [
+        {
+          "name": "Muu aika",
+          "startHour": 18,
+          "endHour": 6,
+          "percent": 7.78,
+          "baseFare": 8.2
+        },
+        {
+          "name": "Sunnuntai",
+          "startHour": 6,
+          "endHour": 18,
+          "days": [
+            0
+          ],
+          "percent": 7.78,
+          "baseFare": 8.2
+        }
+      ],
+      "note": "맨챌래 택시 요금입니다. Lähitaksi가 우시마·리히매키 지역에 공시한 요금입니다: 월~토 6~18시 기본 4.50유로, km당 1.10유로에 분당 0.98유로, 그 밖의 시간과 일요일·공휴일은 기본 8.20유로, km당 1.15유로에 분당 1.08유로, 최저 11.50유로. 예약하면 5.50유로가 더 붙습니다. 거리와 시간 요금이 함께 붙으며, 앱은 분당 요금을 평균 시속 40km로 환산해 km 요금에 합칩니다. 핀란드는 회사마다 요금이 다릅니다.",
+      "source": "https://www.lahitaksi.fi/fi/hinnasto/uusimaa-ja-riihimaki/",
+      "source2": "https://taksit.fi/fi/taksi/3121269-8/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Uusimaa",
+          "Nyland"
+        ],
+        "cities": [
+          "Mäntsälä"
+        ]
+      },
+      "minFare": 11.5
+    },
+    {
+      "id": "FI-RIIHIMAKI",
+      "country": "FI",
+      "region": "리히매키",
+      "regionEn": "RIIHIMÄKI",
+      "population": 28610,
+      "lat": 60.73769,
+      "lng": 24.77726,
+      "radiusKm": 14,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 38.91,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6.12,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 22.88,
+      "surcharges": [
+        {
+          "name": "Muu aika",
+          "startHour": 18,
+          "endHour": 6,
+          "percent": 7.78,
+          "baseFare": 8.2
+        },
+        {
+          "name": "Sunnuntai",
+          "startHour": 6,
+          "endHour": 18,
+          "days": [
+            0
+          ],
+          "percent": 7.78,
+          "baseFare": 8.2
+        }
+      ],
+      "note": "리히매키 택시 요금입니다. Lähitaksi가 우시마·리히매키 지역에 공시한 요금입니다: 월~토 6~18시 기본 4.50유로, km당 1.10유로에 분당 0.98유로, 그 밖의 시간과 일요일·공휴일은 기본 8.20유로, km당 1.15유로에 분당 1.08유로, 최저 11.50유로. 예약하면 5.50유로가 더 붙습니다. 거리와 시간 요금이 함께 붙으며, 앱은 분당 요금을 평균 시속 40km로 환산해 km 요금에 합칩니다. 핀란드는 회사마다 요금이 다릅니다.",
+      "source": "https://www.lahitaksi.fi/fi/hinnasto/uusimaa-ja-riihimaki/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Kanta-Häme",
+          "Tavastia Proper",
+          "Egentliga Tavastland"
+        ],
+        "cities": [
+          "Riihimäki",
+          "Hausjärvi",
+          "Loppi"
+        ]
+      },
+      "minFare": 11.5
+    },
+    {
+      "id": "FI-FORSSA",
+      "country": "FI",
+      "region": "포르사",
+      "regionEn": "FORSSA",
+      "population": 16368,
+      "lat": 60.81462,
+      "lng": 23.62146,
+      "radiusKm": 16,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 6.9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 35.4,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 5.5,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 23.15,
+      "surcharges": [
+        {
+          "name": "Muu aika",
+          "startHour": 18,
+          "endHour": 6,
+          "flat": 2
+        },
+        {
+          "name": "Sunnuntai",
+          "startHour": 6,
+          "endHour": 18,
+          "days": [
+            0
+          ],
+          "flat": 2
+        }
+      ],
+      "note": "포르사의 Vorssan Pirssi가 2025년 6월 1일부터 받는 최고 요금입니다: 월~토 6~18시 기본 6.90유로, 그 밖의 시간과 일요일·공휴일 8.90유로, km당 1.19유로에 분당 1.09유로. 예약 요금은 없습니다. 거리와 시간 요금이 함께 붙으며, 앱은 분당 요금을 평균 시속 40km로 환산해 km 요금에 합칩니다. 핀란드는 회사마다 요금이 다릅니다.",
+      "source": "https://www.vorssanpirssi.fi/palvelut---hinnasto",
+      "verified": "2026-12-22",
+      "effective": "2025-06-01",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Kanta-Häme",
+          "Tavastia Proper",
+          "Egentliga Tavastland"
+        ],
+        "cities": [
+          "Forssa",
+          "Tammela",
+          "Jokioinen"
+        ]
+      }
+    },
+    {
+      "id": "FI-VALKEAKOSKI",
+      "country": "FI",
+      "region": "발케아코스키·아카",
+      "regionEn": "VALKEAKOSKI",
+      "population": 20859,
+      "lat": 61.26421,
+      "lng": 24.03122,
+      "radiusKm": 14,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 6.9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.06,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 4.8,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 24.79,
+      "surcharges": [
+        {
+          "name": "Muu aika",
+          "startHour": 20,
+          "endHour": 6,
+          "flat": 2.6
+        },
+        {
+          "name": "Viikonloppu",
+          "startHour": 6,
+          "endHour": 20,
+          "days": [
+            0,
+            6
+          ],
+          "flat": 2.6
+        }
+      ],
+      "note": "발케아코스키·아카를 도는 Taksipalvelu Kivelä가 공시한 요금입니다: 평일 6~20시 기본 6.90유로, 그 밖의 시간 9.50유로, km당 1.15유로에 분당 1.25유로. 다른 회사 Karisalmi는 평일 7~18시 기본 6유로(그 밖 9유로), km당 1.35유로, 분당 1.05유로로 비슷합니다. 거리와 시간 요금이 함께 붙으며, 앱은 분당 요금을 평균 시속 40km로 환산해 km 요금에 합칩니다. 핀란드는 회사마다 요금이 다릅니다.",
+      "source": "https://www.taksipalvelukivela.fi/hinnasto/",
+      "source2": "https://taksiliikennekarisalmi.sivustomme.fi/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Pirkanmaa",
+          "Birkaland"
+        ],
+        "cities": [
+          "Valkeakoski",
+          "Akaa",
+          "Toijala"
+        ]
+      }
+    },
+    {
+      "id": "FI-SASTAMALA",
+      "country": "FI",
+      "region": "사스타말라",
+      "regionEn": "SASTAMALA",
+      "population": 24495,
+      "lat": 61.34942,
+      "lng": 22.90928,
+      "radiusKm": 20,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 37.38,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6.32,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 21.31,
+      "surcharges": [
+        {
+          "name": "Muu aika",
+          "startHour": 18,
+          "endHour": 6,
+          "flat": 4
+        },
+        {
+          "name": "Sunnuntai",
+          "startHour": 6,
+          "endHour": 18,
+          "days": [
+            0
+          ],
+          "flat": 4
+        }
+      ],
+      "note": "사스타말라에서 운행하는 택시(핀란드 택시연맹 누리집에 등록)가 공시한 요금입니다: 월~토 6~18시 기본 5유로, 그 밖의 시간 9유로, km당 1.25유로에 분당 0.95유로, 최저 10유로. 거리와 시간 요금이 함께 붙으며, 앱은 분당 요금을 평균 시속 40km로 환산해 km 요금에 합칩니다. 핀란드는 회사마다 요금이 다릅니다.",
+      "source": "https://taksit.fi/fi/taksi/3398037-5/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Pirkanmaa",
+          "Birkaland"
+        ],
+        "cities": [
+          "Sastamala",
+          "Vammala"
+        ]
+      },
+      "minFare": 10
+    },
+    {
+      "id": "FI-LOIMAA",
+      "country": "FI",
+      "region": "로이마",
+      "regionEn": "LOIMAA",
+      "population": 15248,
+      "lat": 60.84972,
+      "lng": 23.0561,
+      "radiusKm": 20,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.61,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6.06,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 19.97,
+      "surcharges": [
+        {
+          "name": "Muu aika",
+          "startHour": 20,
+          "endHour": 6,
+          "flat": 4
+        },
+        {
+          "name": "Lauantai-ilta",
+          "startHour": 16,
+          "endHour": 20,
+          "days": [
+            6
+          ],
+          "flat": 4
+        },
+        {
+          "name": "Sunnuntai",
+          "startHour": 6,
+          "endHour": 20,
+          "days": [
+            0
+          ],
+          "flat": 4
+        }
+      ],
+      "note": "로이마·알라스타로의 Taksipalvelu Huhtala가 공시한 요금입니다: 평일 6~20시와 토요일 6~16시 기본 4.90유로, 그 밖의 시간 8.90유로, km당 1.49유로에 분당 0.99유로. 거리와 시간 요금이 함께 붙으며, 앱은 분당 요금을 평균 시속 40km로 환산해 km 요금에 합칩니다. 핀란드는 회사마다 요금이 다릅니다.",
+      "source": "https://www.taksipalveluhuhtala.fi/hinnasto.html",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Southwest Finland",
+          "Varsinais-Suomi",
+          "Egentliga Finland"
+        ],
+        "cities": [
+          "Loimaa",
+          "Alastaro"
+        ]
+      }
+    },
+    {
+      "id": "SE-TRELLEBORG",
+      "country": "SE",
+      "region": "트렐레보리",
+      "regionEn": "TRELLEBORG",
+      "population": 29316,
+      "lat": 55.37514,
+      "lng": 13.15691,
+      "radiusKm": 14,
+      "currency": "SEK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 44,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 47.51,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 13.33,
+      "timeFare": 1,
+      "slowSpeedKmh": 12.83,
+      "surcharges": [],
+      "note": "트렐레보리의 Taxi Trelleborg가 공시한 요금입니다: 매일 하루 종일 기본 44크로나, km당 14.30크로나, 시간당 270크로나(10km·15분 약 269크로나). 성탄절·설·부활절·하지 같은 큰 명절에는 기본 54크로나, km당 17.20크로나, 시간당 365크로나입니다. 거리와 시간 요금이 함께 붙습니다. 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
+      "source": "https://taxi-trelleborg.se/prices/?lang=en",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Skåne County",
+          "Skåne",
+          "Skåne län"
+        ],
+        "cities": [
+          "Trelleborg"
+        ]
+      }
+    },
+    {
+      "id": "SE-HASSLEHOLM",
+      "country": "SE",
+      "region": "헤슬레홀름",
+      "regionEn": "HÄSSLEHOLM",
+      "population": 19309,
+      "lat": 56.15905,
+      "lng": 13.76638,
+      "radiusKm": 15,
+      "currency": "SEK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 49,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 31.01,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 8.78,
+      "timeFare": 1,
+      "slowSpeedKmh": 12.71,
+      "surcharges": [],
+      "note": "헤슬레홀름의 Nabbes Taxi가 공시한 요금입니다: 매일 하루 종일 기본 49크로나, km당 22크로나, 시간당 410크로나(10km·15분 약 372크로나). 공휴일에는 기본 60크로나, km당 26크로나, 시간당 560크로나입니다. 거리와 시간 요금이 함께 붙습니다. 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
+      "source": "https://nabbestaxi.se/en/prices",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Skåne County",
+          "Skåne",
+          "Skåne län"
+        ],
+        "cities": [
+          "Hässleholm"
+        ]
+      }
+    },
+    {
+      "id": "SE-BROMOLLA",
+      "country": "SE",
+      "region": "브로묄라",
+      "regionEn": "BROMÖLLA",
+      "population": 7854,
+      "lat": 56.07551,
+      "lng": 14.46958,
+      "radiusKm": 9,
+      "currency": "SEK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 60,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25.16,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 9.23,
+      "timeFare": 1,
+      "slowSpeedKmh": 9.81,
+      "surcharges": [],
+      "note": "브로묄라의 Bromölla Taxi가 공시한 요금입니다: 하루 종일 기본 60크로나, km당 30크로나, 시간당 390크로나(10km·15분 약 458크로나). 밤·주말 추가금은 없습니다. 거리와 시간 요금이 함께 붙습니다. 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
+      "source": "https://bromollataxi.se/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Skåne County",
+          "Skåne",
+          "Skåne län"
+        ],
+        "cities": [
+          "Bromölla"
+        ]
+      }
+    },
+    {
+      "id": "SE-TIERP",
+      "country": "SE",
+      "region": "티에르프",
+      "regionEn": "TIERP",
+      "population": 5826,
+      "lat": 60.34269,
+      "lng": 17.51812,
+      "radiusKm": 20,
+      "currency": "SEK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 57,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 39.52,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 7.48,
+      "timeFare": 1,
+      "slowSpeedKmh": 19.01,
+      "surcharges": [
+        {
+          "name": "Övrig tid",
+          "startHour": 18,
+          "endHour": 6,
+          "percent": 13.5,
+          "baseFare": 63
+        },
+        {
+          "name": "Helg",
+          "startHour": 6,
+          "endHour": 18,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 13.5,
+          "baseFare": 63
+        }
+      ],
+      "note": "티에르프의 Taxi Norra Uppland가 공시한 요금입니다: 평일 6~18시 기본 57크로나, km당 13.28크로나, 시간당 481크로나(10km·15분 약 310크로나). 밤과 주말은 기본 63크로나, km당 15.12크로나, 시간당 544크로나(약 350크로나), 큰 명절은 약 378크로나입니다. 거리와 시간 요금이 함께 붙습니다. 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
+      "source": "https://www.tnuab.se/priser/taxipriser",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Uppsala County",
+          "Uppsala",
+          "Uppsala län"
+        ],
+        "cities": [
+          "Tierp"
+        ]
+      }
+    },
+    {
+      "id": "SE-KUNGALV",
+      "country": "SE",
+      "region": "쿵엘브",
+      "regionEn": "KUNGÄLV",
+      "population": 24101,
+      "lat": 57.87096,
+      "lng": 11.98054,
+      "radiusKm": 10,
+      "currency": "SEK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 39,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 38.46,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 1,
+      "slowSpeedKmh": 15.38,
+      "surcharges": [],
+      "note": "쿵엘브 택시 요금의 참고용 값입니다(Taxi Väst 공시를 검색 결과로 확인): 요금 1은 기본 39크로나, km당 16크로나, 시간당 400크로나(10km·15분 약 299크로나), 요금 2는 km당 18.20크로나, 시간당 440크로나(약 331크로나)입니다. 요금 2가 언제 적용되는지 확인하지 못해 앱은 요금 1로 계산합니다. 거리와 시간 요금이 함께 붙습니다. 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
+      "source": "https://www.taxivast.se/kungalv/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Västra Götaland County",
+          "Västra Götaland",
+          "Västra Götalands län"
+        ],
+        "cities": [
+          "Kungälv"
+        ]
+      }
+    },
+    {
+      "id": "DK-NAESTVED",
+      "country": "DK",
+      "region": "네스트베드",
+      "regionEn": "NÆSTVED",
+      "population": 44331,
+      "lat": 55.22992,
+      "lng": 11.76092,
+      "radiusKm": 16,
+      "currency": "DKK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 39,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 52.64,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 10.29,
+      "timeFare": 1,
+      "slowSpeedKmh": 18.41,
+      "surcharges": [
+        {
+          "name": "Øvrig tid",
+          "startHour": 18,
+          "endHour": 6,
+          "percent": 29.7,
+          "baseFare": 39
+        },
+        {
+          "name": "Weekend",
+          "startHour": 6,
+          "endHour": 18,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 29.7,
+          "baseFare": 39
+        }
+      ],
+      "note": "네스트베드의 Næstved Taxa가 2025년 7월 3일부터 받는 요금입니다: 평일 6~18시 기본 39크로네, km당 12크로네에 분당 5.83크로네, 그 밖의 시간은 기본 39크로네, km당 15.60크로네에 분당 7.53크로네. 공휴일과 12월 24·31일, 1월 1일은 하루 종일 그 밖의 시간 요금입니다. 거리와 시간이 함께 붙어 앱은 평균 시속 50km로 합쳐 계산합니다. 덴마크는 회사마다 요금이 다릅니다(정부는 상한만 정함).",
+      "source": "https://naestvedtaxa.dk/takster.php",
+      "verified": "2026-12-22",
+      "effective": "2025-07-03",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Zealand",
+          "Region Zealand",
+          "Sjælland",
+          "Region Sjælland"
+        ],
+        "cities": [
+          "Næstved",
+          "Naestved"
+        ]
+      }
+    },
+    {
+      "id": "CH-LIESTAL",
+      "country": "CH",
+      "region": "리슈탈·프라텔른",
+      "regionEn": "LIESTAL",
+      "population": 12832,
+      "lat": 47.48455,
+      "lng": 7.73446,
+      "radiusKm": 9,
+      "currency": "CHF",
+      "symbol": "CHF",
+      "decimals": 2,
+      "baseFare": 7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 24.39,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 14.63,
+      "surcharges": [],
+      "note": "리슈탈 지역 AA Taxi의 공시 요금입니다: 기본 7프랑, km당 4.10프랑, 대기 시간당 60프랑. City Cab Taxi도 기본 7프랑, km당 4.10프랑이고 대기는 시간당 70프랑이며, 밤이나 일요일에도 요금이 같습니다.",
+      "source": "https://taxiliestal.ch/",
+      "source2": "http://citycabtaxi.ch/index.html",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Basel-Landschaft",
+          "Basel-Country",
+          "Canton of Basel-Landschaft",
+          "Kanton Basel-Landschaft"
+        ],
+        "cities": [
+          "Liestal",
+          "Pratteln",
+          "Frenkendorf",
+          "Füllinsdorf",
+          "Lausen",
+          "Sissach"
+        ]
+      }
+    },
+    {
+      "id": "CH-DIETIKON",
+      "country": "CH",
+      "region": "디에티콘·슐리에렌",
+      "regionEn": "DIETIKON",
+      "population": 20893,
+      "lat": 47.40165,
+      "lng": 8.40015,
+      "radiusKm": 5,
+      "currency": "CHF",
+      "symbol": "CHF",
+      "decimals": 2,
+      "baseFare": 6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 35.71,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 21.43,
+      "surcharges": [],
+      "note": "디에티콘·우어도르프·슐리에렌의 Regional Taxi Limmattal이 공시한 요금입니다: 기본 6프랑, km당 2.80프랑, 대기 시간당 60프랑. 회사는 디에티콘시 택시 규정에 맞춘 값이라고 밝히지만 날짜가 적혀 있지 않아 지금은 더 비쌀 수 있습니다. 취리히 주는 회사마다 요금이 자유입니다.",
+      "source": "https://www.regitaxi.ch/dienstleistungen/taximetertarif",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Zurich",
+          "Zürich",
+          "Canton of Zurich",
+          "Kanton Zürich"
+        ],
+        "cities": [
+          "Dietikon",
+          "Schlieren",
+          "Urdorf"
+        ]
+      }
+    },
+    {
+      "id": "CH-BUELACH",
+      "country": "CH",
+      "region": "뷜라흐",
+      "regionEn": "BÜLACH",
+      "population": 20443,
+      "lat": 47.52197,
+      "lng": 8.54049,
+      "radiusKm": 5,
+      "currency": "CHF",
+      "symbol": "CHF",
+      "decimals": 2,
+      "baseFare": 6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 29.41,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 17.65,
+      "surcharges": [
+        {
+          "name": "Nacht 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 17.65,
+          "baseFare": 6,
+          "timePercent": 0
+        },
+        {
+          "name": "Sonntag",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 17.65,
+          "baseFare": 6,
+          "timePercent": 0
+        }
+      ],
+      "note": "뷜라흐의 my Taxi 24가 뷜라흐에서 출발할 때 받는 요금입니다(검색 결과로 확인): 기본 6프랑, 6~22시 km당 3.40프랑, 밤 22~6시와 일요일·공휴일 km당 4프랑, 대기 시간당 60프랑. 뷜라흐 밖에서 부르면 낮에도 km당 4프랑입니다. 취리히 주는 회사마다 요금이 자유입니다.",
+      "source": "https://mytaxi24.ch/content/69/65/tarife",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Zurich",
+          "Zürich",
+          "Canton of Zurich",
+          "Kanton Zürich"
+        ],
+        "cities": [
+          "Bülach",
+          "Bachenbülach",
+          "Hochfelden"
+        ]
+      }
+    },
+    {
+      "id": "CH-EMBRACH",
+      "country": "CH",
+      "region": "엠브라흐",
+      "regionEn": "EMBRACH",
+      "population": 7088,
+      "lat": 47.50561,
+      "lng": 8.59406,
+      "radiusKm": 5,
+      "currency": "CHF",
+      "symbol": "CHF",
+      "decimals": 2,
+      "baseFare": 6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 26.32,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 5.45,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 17.37,
+      "surcharges": [
+        {
+          "name": "Nacht 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 26.32,
+          "baseFare": 8,
+          "timePercent": 0
+        },
+        {
+          "name": "Sonntag",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 26.32,
+          "baseFare": 8,
+          "timePercent": 0
+        }
+      ],
+      "note": "엠브라흐의 Asastaxi가 공시한 요금입니다: 기본 6프랑, 6~22시 km당 3.80프랑, 대기 분당 1.10프랑. 밤 22~6시와 일요일·공휴일은 기본 8프랑, km당 4.80프랑입니다. 엠브라흐를 지나지 않는 길은 차가 오는 거리의 절반도 더 받습니다. 취리히 주는 회사마다 요금이 자유입니다.",
+      "source": "https://www.asastaxi.ch/preise/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Zurich",
+          "Zürich",
+          "Canton of Zurich",
+          "Kanton Zürich"
+        ],
+        "cities": [
+          "Embrach",
+          "Rorbas",
+          "Freienstein-Teufen"
+        ]
+      }
+    },
+    {
+      "id": "CH-WOHLEN",
+      "country": "CH",
+      "region": "볼렌",
+      "regionEn": "WOHLEN",
+      "population": 13875,
+      "lat": 47.35066,
+      "lng": 8.27517,
+      "radiusKm": 5,
+      "currency": "CHF",
+      "symbol": "CHF",
+      "decimals": 2,
+      "baseFare": 6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 23.81,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 14.29,
+      "surcharges": [
+        {
+          "name": "Nachttarif",
+          "startHour": 19,
+          "endHour": 6,
+          "percent": 16.67,
+          "baseFare": 6,
+          "timePercent": 0
+        }
+      ],
+      "note": "볼렌의 Taxi Wohlen이 공시한 요금입니다: 기본 6프랑, 낮 6~19시 km당 4.20프랑, 밤 19~6시 4.90프랑, 대기 분당 1프랑. 스위스는 시가 정한 최고 요금이 없으면 회사마다 요금이 다릅니다.",
+      "source": "https://wohlen-taxi.ch/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Aargau",
+          "Canton of Aargau",
+          "Kanton Aargau"
+        ],
+        "cities": [
+          "Wohlen",
+          "Waltenschwil",
+          "Villmergen"
+        ]
+      }
+    },
+    {
+      "id": "CH-MURIAG",
+      "country": "CH",
+      "region": "무리(프라이암트)",
+      "regionEn": "MURI",
+      "population": 6463,
+      "lat": 47.27428,
+      "lng": 8.33854,
+      "radiusKm": 7,
+      "currency": "CHF",
+      "symbol": "CHF",
+      "decimals": 2,
+      "baseFare": 6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 26.32,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 15.79,
+      "surcharges": [
+        {
+          "name": "Nachttarif",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 21.05,
+          "baseFare": 6,
+          "timePercent": 0
+        },
+        {
+          "name": "Sonntag",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 21.05,
+          "baseFare": 6,
+          "timePercent": 0
+        }
+      ],
+      "note": "프라이암트 지역 Freiämter Taxi가 공시한 요금입니다: 기본 6프랑, 월~토 6~22시 편도 km당 3.80프랑, 밤과 일요일·공휴일 km당 4.60프랑, 대기 시간당 60프랑. 다른 곳에 들렀다가 출발지로 바로 돌아오는 길은 km당 4.20프랑입니다. 스위스는 시가 정한 최고 요금이 없으면 회사마다 요금이 다릅니다.",
+      "source": "https://www.freiaemtertaxi.ch/tarife/index.php",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Aargau",
+          "Canton of Aargau",
+          "Kanton Aargau"
+        ],
+        "cities": [
+          "Muri AG",
+          "Boswil",
+          "Sins",
+          "Merenschwand"
+        ]
+      }
+    },
+    {
+      "id": "CH-BRUGG",
+      "country": "CH",
+      "region": "브루크(아르가우)",
+      "regionEn": "BRUGG",
+      "population": 11177,
+      "lat": 47.48096,
+      "lng": 8.20869,
+      "radiusKm": 5,
+      "currency": "CHF",
+      "symbol": "CHF",
+      "decimals": 2,
+      "baseFare": 6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 5.29,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 17,
+      "surcharges": [
+        {
+          "name": "Nachttarif",
+          "startHour": 20,
+          "endHour": 6,
+          "percent": 5,
+          "baseFare": 6,
+          "timePercent": 0
+        },
+        {
+          "name": "Sonntag",
+          "startHour": 6,
+          "endHour": 20,
+          "days": [
+            0
+          ],
+          "percent": 5,
+          "baseFare": 6,
+          "timePercent": 0
+        }
+      ],
+      "note": "브루크의 Brugger Taxi가 2020년 8월 1일부터 받는 요금입니다: 기본 6프랑, 6~20시 km당 4.00프랑, 밤 20~6시와 일요일·공휴일 4.20프랑, 대기 시간당 68프랑. 브루크시는 택시 요금을 조례로 정합니다. 더 새로운 값은 찾지 못했습니다.",
+      "source": "https://bruggertaxi.ch/tarife/",
+      "verified": "2026-12-22",
+      "effective": "2020-08-01",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Aargau",
+          "Canton of Aargau",
+          "Kanton Aargau"
+        ],
+        "cities": [
+          "Brugg",
+          "Windisch",
+          "Hausen AG"
+        ],
+        "exclude": [
+          "Brügg",
+          "Brugge"
+        ]
+      }
+    },
+    {
+      "id": "CH-LENZBURG",
+      "country": "CH",
+      "region": "렌츠부르크",
+      "regionEn": "LENZBURG",
+      "population": 10569,
+      "lat": 47.38853,
+      "lng": 8.17503,
+      "radiusKm": 5,
+      "currency": "CHF",
+      "symbol": "CHF",
+      "decimals": 2,
+      "baseFare": 6.4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 23.81,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 5.45,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 15.71,
+      "surcharges": [
+        {
+          "name": "Nachttarif",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 14.29,
+          "baseFare": 6.4,
+          "timePercent": 0
+        },
+        {
+          "name": "Sonntag",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 14.29,
+          "baseFare": 6.4,
+          "timePercent": 0
+        }
+      ],
+      "note": "렌츠부르크 택시 회사 Lenzburger-Taxi가 공시한 요금입니다(사이트를 직접 열지 못해 검색 결과로 확인): 기본 6.40프랑, 평일 6~22시 km당 4.20프랑, 밤 22~6시와 일요일·공휴일 4.80프랑, 대기 분당 1.10프랑. 다른 회사 Aargauer Taxi는 기본 6프랑, km당 4.40프랑부터입니다. 스위스는 시가 정한 최고 요금이 없으면 회사마다 요금이 다릅니다.",
+      "source": "http://www.lenzburger-taxi.ch/preise.php",
+      "source2": "https://aargauertaxi.ch/en/taxi-lenzburg/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Aargau",
+          "Canton of Aargau",
+          "Kanton Aargau"
+        ],
+        "cities": [
+          "Lenzburg",
+          "Niederlenz",
+          "Staufen"
+        ]
+      }
+    },
+    {
+      "id": "CH-ZOFINGEN",
+      "country": "CH",
+      "region": "초핑겐",
+      "regionEn": "ZOFINGEN",
+      "population": 11655,
+      "lat": 47.28779,
+      "lng": 7.94586,
+      "radiusKm": 5,
+      "currency": "CHF",
+      "symbol": "CHF",
+      "decimals": 2,
+      "baseFare": 8,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 3000,
+          "unitM": 25,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 28.57,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6.67,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 15.43,
+      "surcharges": [
+        {
+          "name": "Nachttarif",
+          "startHour": 20,
+          "endHour": 6,
+          "percent": 11.8,
+          "baseFare": 8,
+          "timePercent": 0
+        },
+        {
+          "name": "Sonntag",
+          "startHour": 6,
+          "endHour": 20,
+          "days": [
+            0
+          ],
+          "percent": 11.8,
+          "baseFare": 8,
+          "timePercent": 0
+        }
+      ],
+      "note": "초핑겐시가 정한 택시 요금입니다(2022년 3월 23일 규정): 기본 8프랑, 낮 6~20시 처음 3km는 km당 4프랑, 그 뒤 3.50프랑, 밤 20~6시와 일요일·공휴일은 처음 3km 4.50프랑, 그 뒤 3.90프랑, 대기 시간당 54프랑. 짐값은 없습니다. 앱은 밤 요금을 약 11.8% 할증으로 계산합니다. 더 새로운 규정은 찾지 못했습니다.",
+      "source": "https://www.zofingen.ch/public/upload/assets/10238/4.1.4_ER.2022.023_Verordnung_Taxireglement.pdf?fp=4",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Aargau",
+          "Canton of Aargau",
+          "Kanton Aargau"
+        ],
+        "cities": [
+          "Zofingen",
+          "Oftringen",
+          "Strengelbach"
+        ]
+      }
+    },
+    {
+      "id": "CH-FRICK",
+      "country": "CH",
+      "region": "프리크",
+      "regionEn": "FRICK",
+      "population": 4583,
+      "lat": 47.51169,
+      "lng": 8.02471,
+      "radiusKm": 6,
+      "currency": "CHF",
+      "symbol": "CHF",
+      "decimals": 2,
+      "baseFare": 7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 21.74,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "프리크 지역 택시 요금의 참고용 값입니다(아라우의 AG Taxi 공시): 기본 7프랑, km당 4.60프랑. 아라우가 아닌 곳으로 갈 때는 아라우에서 오는 길(약 17km) 값이 더해져 훨씬 비싸집니다. 대기 요금은 이 쪽에 없어 거리만 계산합니다. 스위스는 시가 정한 최고 요금이 없으면 회사마다 요금이 다릅니다.",
+      "source": "https://agtaxi.ch/gemeinde-frick.html",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Aargau",
+          "Canton of Aargau",
+          "Kanton Aargau"
+        ],
+        "cities": [
+          "Frick",
+          "Gipf-Oberfrick",
+          "Laufenburg"
+        ]
+      }
+    },
+    {
+      "id": "CH-RHEINFELDEN",
+      "country": "CH",
+      "region": "라인펠덴(스위스)",
+      "regionEn": "RHEINFELDEN",
+      "population": 10733,
+      "lat": 47.55437,
+      "lng": 7.79403,
+      "radiusKm": 5,
+      "currency": "CHF",
+      "symbol": "CHF",
+      "decimals": 2,
+      "baseFare": 5.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 28.57,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6.55,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 15.71,
+      "surcharges": [
+        {
+          "name": "Nachttarif",
+          "startHour": 20,
+          "endHour": 6,
+          "percent": 14.29,
+          "baseFare": 5.5,
+          "timePercent": 0
+        }
+      ],
+      "note": "라인펠덴의 AR Taxi가 시의 택시 요금 규정에 따른다고 공시한 요금입니다(사이트를 직접 열지 못해 검색 결과로 확인): 기본 5.50프랑, 평일 6~20시 km당 3.50프랑, 밤 20~6시 4.00프랑, 대기 시간당 55프랑. 같은 회사의 다른 누리집에는 기본 6.80프랑, km당 4.20프랑부터로 적혀 있어 지금은 더 비쌀 수 있습니다.",
+      "source": "http://www.artaxi.ch/",
+      "source2": "https://spiranc.github.io/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Aargau",
+          "Canton of Aargau",
+          "Kanton Aargau"
+        ],
+        "cities": [
+          "Rheinfelden",
+          "Möhlin",
+          "Magden",
+          "Kaiseraugst"
+        ]
+      }
+    },
+    {
+      "id": "CH-SIERRE",
+      "country": "CH",
+      "region": "시에르",
+      "regionEn": "SIERRE",
+      "population": 16790,
+      "lat": 46.29192,
+      "lng": 7.53559,
+      "radiusKm": 9,
+      "currency": "CHF",
+      "symbol": "CHF",
+      "decimals": 2,
+      "baseFare": 6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 22.73,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 13.64,
+      "surcharges": [
+        {
+          "name": "Tarif de nuit",
+          "startHour": 20,
+          "endHour": 6,
+          "percent": 9.09,
+          "baseFare": 12,
+          "timePercent": 0
+        }
+      ],
+      "note": "시에르시가 정했다고 택시 회사 TaxiSierre가 밝힌 요금입니다: 낮 기본 6프랑, km당 4.40프랑, 밤 기본 12프랑, km당 4.80프랑, 대기 시간당 60프랑(회사의 이전 글). 밤 시간은 적혀 있지 않아 20~6시로 넣었습니다.",
+      "source": "https://taxisierre.ch/en/tarifs/",
+      "source2": "https://taxisierre.ch/taxi-sierre-tarif/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Valais",
+          "Wallis",
+          "Canton of Valais",
+          "Canton du Valais"
+        ],
+        "cities": [
+          "Sierre",
+          "Siders",
+          "Crans-Montana",
+          "Salgesch",
+          "Chippis"
+        ]
+      }
+    },
+    {
+      "id": "CH-MARTIGNY",
+      "country": "CH",
+      "region": "마르티니·풀리",
+      "regionEn": "MARTIGNY-VILLE",
+      "population": 18301,
+      "lat": 46.10276,
+      "lng": 7.07245,
+      "radiusKm": 9,
+      "currency": "CHF",
+      "symbol": "CHF",
+      "decimals": 2,
+      "baseFare": 6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Tarif de nuit",
+          "startHour": 20,
+          "endHour": 6,
+          "percent": 20,
+          "baseFare": 6,
+          "timePercent": 0
+        }
+      ],
+      "note": "마르티니의 Martigny Taxi가 공시한 요금입니다: 기본 6프랑, 6~20시 km당 4프랑, 밤 20~6시 4.80프랑이며 부르러 오는 길은 받지 않습니다. 대기 요금은 적혀 있지 않아 거리만 계산합니다. 다른 회사 Taxi pour tous(풀리)는 기본 5프랑, 낮 km당 4.40프랑, 밤 21~7시와 일요일 5.50프랑, 대기 시간당 50프랑입니다. 스위스는 시가 정한 최고 요금이 없으면 회사마다 요금이 다릅니다.",
+      "source": "https://martigny-taxi.ch/",
+      "source2": "https://taxipourtous.ch/tarifs/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Valais",
+          "Wallis",
+          "Canton of Valais",
+          "Canton du Valais"
+        ],
+        "cities": [
+          "Martigny",
+          "Martigny-Ville",
+          "Martigny-Combe",
+          "Fully",
+          "Saxon",
+          "Vernayaz"
+        ]
+      }
+    },
+    {
+      "id": "CH-VERBIER",
+      "country": "CH",
+      "region": "베르비에",
+      "regionEn": "VERBIER",
+      "population": 2000,
+      "lat": 46.1002,
+      "lng": 7.22651,
+      "radiusKm": 9,
+      "currency": "CHF",
+      "symbol": "CHF",
+      "decimals": 2,
+      "baseFare": 6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Tarif de nuit",
+          "startHour": 20,
+          "endHour": 6,
+          "percent": 20,
+          "baseFare": 6,
+          "timePercent": 0
+        }
+      ],
+      "note": "베르비에의 Taxi Verbier가 공시한 요금입니다: 기본 6프랑, 6~20시 km당 4프랑, 밤 20~6시 4.80프랑이며 부르러 오는 길은 받지 않습니다. 대기 요금은 적혀 있지 않아 거리만 계산합니다. 스키철에는 정액으로 부르는 회사가 많으니 타기 전에 확인하세요. 스위스는 시가 정한 최고 요금이 없으면 회사마다 요금이 다릅니다.",
+      "source": "https://taxi-verbier.ch/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Valais",
+          "Wallis",
+          "Canton of Valais",
+          "Canton du Valais"
+        ],
+        "cities": [
+          "Verbier",
+          "Val de Bagnes",
+          "Le Châble"
+        ]
+      }
+    },
+    {
+      "id": "CH-MONTHEY",
+      "country": "CH",
+      "region": "몽테·생모리스·벡스",
+      "regionEn": "MONTHEY",
+      "population": 17777,
+      "lat": 46.25451,
+      "lng": 6.95406,
+      "radiusKm": 9,
+      "currency": "CHF",
+      "symbol": "CHF",
+      "decimals": 2,
+      "baseFare": 6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Tarif de nuit",
+          "startHour": 20,
+          "endHour": 6,
+          "percent": 20,
+          "baseFare": 6,
+          "timePercent": 0
+        }
+      ],
+      "note": "몽테의 Taxi Monthey가 공시한 요금입니다: 기본 6프랑, km당 4프랑. 부르러 오는 길은 받지 않습니다. 같은 회사가 마르티니에서 밤 20~6시에 km당 4.80프랑을 받아 밤 요금도 그렇게 넣었습니다. 대기 요금은 적혀 있지 않아 거리만 계산합니다. 스위스는 시가 정한 최고 요금이 없으면 회사마다 요금이 다릅니다.",
+      "source": "https://taxi-monthey.ch/en/",
+      "source2": "https://taxi-saintmaurice.ch/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Valais",
+          "Wallis",
+          "Canton of Valais",
+          "Canton du Valais"
+        ],
+        "cities": [
+          "Monthey",
+          "Saint-Maurice",
+          "St-Maurice",
+          "Collombey-Muraz",
+          "Massongex"
+        ]
+      }
+    },
+    {
+      "id": "CH-WOLLERAU",
+      "country": "CH",
+      "region": "볼러라우·페피콘(슈비츠)",
+      "regionEn": "WOLLERAU",
+      "population": 6883,
+      "lat": 47.19478,
+      "lng": 8.71903,
+      "radiusKm": 5,
+      "currency": "CHF",
+      "symbol": "CHF",
+      "decimals": 2,
+      "baseFare": 6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 23.81,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 5.22,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 16.43,
+      "surcharges": [],
+      "note": "볼러라우의 Bahnhof Taxi Wollerau가 공시한 요금입니다: 기본 6프랑, 하루 종일 km당 4.20프랑, 대기 시간당 69프랑. 5명 이상은 km당 5프랑입니다. 스위스는 시가 정한 최고 요금이 없으면 회사마다 요금이 다릅니다.",
+      "source": "https://www.bahnhoftaxiwollerau.ch/preise",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Schwyz",
+          "Canton of Schwyz",
+          "Kanton Schwyz"
+        ],
+        "cities": [
+          "Wollerau",
+          "Freienbach",
+          "Pfäffikon SZ",
+          "Feusisberg",
+          "Schindellegi",
+          "Bäch"
+        ]
+      }
+    },
+    {
+      "id": "CH-SURSEE",
+      "country": "CH",
+      "region": "주르제",
+      "regionEn": "SURSEE",
+      "population": 9953,
+      "lat": 47.17088,
+      "lng": 8.11113,
+      "radiusKm": 6,
+      "currency": "CHF",
+      "symbol": "CHF",
+      "decimals": 2,
+      "baseFare": 6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 28.57,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 5.45,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 18.86,
+      "surcharges": [],
+      "note": "주르제의 Taxi Sursee가 공시한 요금입니다: 기본 6프랑, 요금 1 km당 3.50프랑, 대기 시간당 66프랑. 요금 2는 km당 3.80프랑, 요금 3은 5프랑인데 언제 적용되는지는 적혀 있지 않습니다. 다른 회사 Blitz&Stadi도 기본 6프랑, km당 3.50프랑부터입니다. 스위스는 시가 정한 최고 요금이 없으면 회사마다 요금이 다릅니다.",
+      "source": "https://taxi-sursee.com/",
+      "source2": "https://taxisursee.ch/preise.html",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Lucerne",
+          "Luzern",
+          "Canton of Lucerne",
+          "Kanton Luzern"
+        ],
+        "cities": [
+          "Sursee",
+          "Oberkirch",
+          "Geuensee",
+          "Schenkon"
+        ]
+      }
+    },
+    {
+      "id": "CH-SARGANS",
+      "country": "CH",
+      "region": "자르간스·멜스",
+      "regionEn": "SARGANS",
+      "population": 6134,
+      "lat": 47.04896,
+      "lng": 9.44103,
+      "radiusKm": 6,
+      "currency": "CHF",
+      "symbol": "CHF",
+      "decimals": 2,
+      "baseFare": 10,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 27.78,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "자르간스의 Alvier Taxi가 공시한 요금입니다: 처음 2km까지 10프랑, 그 뒤 km당 3.60프랑. 출발지와 도착지가 모두 자르간스·멜스·방스·필터스 밖이거나 산길이면 정액으로 정합니다. 대기 요금은 적혀 있지 않아 거리만 계산합니다. 스위스는 시가 정한 최고 요금이 없으면 회사마다 요금이 다릅니다.",
+      "source": "https://www.alvier-taxi.ch/taxi-sargans-1",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "St. Gallen",
+          "Saint Gallen",
+          "Sankt Gallen",
+          "Canton of St. Gallen",
+          "Kanton St. Gallen"
+        ],
+        "cities": [
+          "Sargans",
+          "Mels",
+          "Vilters-Wangs",
+          "Wangs",
+          "Vilters"
+        ]
+      }
+    },
+    {
+      "id": "CH-LYSS",
+      "country": "CH",
+      "region": "리스",
+      "regionEn": "LYSS",
+      "population": 10937,
+      "lat": 47.0741,
+      "lng": 7.30655,
+      "radiusKm": 6,
+      "currency": "CHF",
+      "symbol": "CHF",
+      "decimals": 2,
+      "baseFare": 7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 22.22,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 13.33,
+      "surcharges": [
+        {
+          "name": "Nachttarif",
+          "startHour": 18,
+          "endHour": 6,
+          "percent": 22.22,
+          "baseFare": 7,
+          "timePercent": 0
+        }
+      ],
+      "note": "리스의 Taxi Lyss가 공시한 요금입니다: 기본 7프랑, 낮 6~18시 km당 4.50프랑, 밤 18~6시 5.50프랑, 최저 15프랑, 대기 시간당 60프랑. 리스 밖에서 부르는 등 외부 요금이 적용되면 km당 6.50프랑입니다. 스위스는 시가 정한 최고 요금이 없으면 회사마다 요금이 다릅니다.",
+      "source": "https://www.taxilyss.ch/preise-angebote",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Bern",
+          "Berne",
+          "Canton of Bern",
+          "Kanton Bern"
+        ],
+        "cities": [
+          "Lyss",
+          "Aarberg",
+          "Busswil bei Büren"
+        ],
+        "exclude": [
+          "Lyssach"
+        ]
+      },
+      "minFare": 15
+    },
+    {
+      "id": "CH-LANGENTHAL",
+      "country": "CH",
+      "region": "랑겐탈",
+      "regionEn": "LANGENTHAL",
+      "population": 14184,
+      "lat": 47.21526,
+      "lng": 7.79607,
+      "radiusKm": 6,
+      "currency": "CHF",
+      "symbol": "CHF",
+      "decimals": 2,
+      "baseFare": 6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 26.32,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 5.54,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 17.11,
+      "surcharges": [],
+      "note": "랑겐탈의 Taxi Bahnhof Langenthal이 공시한 요금입니다: 기본 6프랑, 요금 2 km당 3.80프랑, 대기 시간당 65프랑. 왕복(요금 1)은 2.50프랑, 요금 3은 4.60프랑, 요금 4는 6프랑인데 요금 2~4가 각각 언제 적용되는지는 적혀 있지 않습니다. 밤에는 더 나올 수 있습니다. 스위스는 시가 정한 최고 요금이 없으면 회사마다 요금이 다릅니다.",
+      "source": "https://www.taxi-bahnhof-langenthal.ch/index.php/ueber-uns/preisliste",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Bern",
+          "Berne",
+          "Canton of Bern",
+          "Kanton Bern"
+        ],
+        "cities": [
+          "Langenthal",
+          "Aarwangen",
+          "Lotzwil"
+        ]
+      }
+    },
+    {
+      "id": "CH-REGENSDORF",
+      "country": "CH",
+      "region": "레겐스도르프",
+      "regionEn": "REGENSDORF",
+      "population": 7531,
+      "lat": 47.4341,
+      "lng": 8.46874,
+      "radiusKm": 5,
+      "currency": "CHF",
+      "symbol": "CHF",
+      "decimals": 2,
+      "baseFare": 6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 20.83,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 12.5,
+      "surcharges": [],
+      "note": "레겐스도르프의 A-10 City Taxi가 공시한 요금입니다: 기본 6프랑, km당 2.80프랑에 분당 1프랑이 함께 붙습니다(대기 시간당 60프랑). 앱은 평균 시속 30km로 합쳐 km당 4.80프랑쯤으로 계산합니다. 취리히 주는 회사마다 요금이 자유입니다.",
+      "source": "https://www.a-10citytaxi.ch/taxi-regensdorf/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Zurich",
+          "Zürich",
+          "Canton of Zurich",
+          "Kanton Zürich"
+        ],
+        "cities": [
+          "Regensdorf",
+          "Dällikon",
+          "Buchs ZH",
+          "Dielsdorf"
+        ]
+      }
+    },
+    {
+      "id": "CH-STMORITZ",
+      "country": "CH",
+      "region": "장크트모리츠·폰트레지나",
+      "regionEn": "ST. MORITZ",
+      "population": 4952,
+      "lat": 46.49937,
+      "lng": 9.84327,
+      "radiusKm": 12,
+      "currency": "CHF",
+      "symbol": "CHF",
+      "decimals": 2,
+      "baseFare": 8,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 26.32,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "장크트모리츠 택시 요금의 참고용 값입니다(엔가딘 관광청 누리집의 Taxi St. Moritz 안내를 검색 결과로 확인): 기본 8프랑, 작은 차 km당 3.80프랑부터, 5인승 이상 5.20프랑부터. 최저 단가라 실제로는 더 나올 수 있고, 대기 요금은 알 수 없어 거리만 계산합니다.",
+      "source": "https://www.engadin.stmoritz.ch/winter/de/taxis/taxi-st-moritz-ag/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Grisons",
+          "Graubünden",
+          "Canton of Grisons",
+          "Kanton Graubünden"
+        ],
+        "cities": [
+          "St. Moritz",
+          "Sankt Moritz",
+          "Saint Moritz",
+          "St Moritz",
+          "Pontresina",
+          "Samedan",
+          "Celerina",
+          "Silvaplana"
+        ]
+      }
+    },
+    {
+      "id": "CH-AIGLE",
+      "country": "CH",
+      "region": "에글",
+      "regionEn": "AIGLE",
+      "population": 10134,
+      "lat": 46.3181,
+      "lng": 6.96457,
+      "radiusKm": 9,
+      "currency": "CHF",
+      "symbol": "CHF",
+      "decimals": 2,
+      "baseFare": 6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 26.32,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Tarif de nuit",
+          "startHour": 20,
+          "endHour": 7,
+          "percent": 26.32,
+          "baseFare": 6,
+          "timePercent": 0
+        }
+      ],
+      "note": "에글의 Taxi Eduard가 공시한 요금입니다(4명까지): 기본 6프랑, 낮 km당 3.80프랑, 밤 20~7시 4.80프랑. 100km부터는 값을 미리 정합니다. 대기 요금은 적혀 있지 않아 거리만 계산합니다. 이웃한 벡스에는 기본 6프랑, km당 4프랑을 받는 회사도 있습니다. 스위스는 시가 정한 최고 요금이 없으면 회사마다 요금이 다릅니다.",
+      "source": "https://www.taxi-eduard.ch/",
+      "source2": "https://www.taxi-romandie.ch/taxi-bex-services-taxi-et-tarifs/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Vaud",
+          "Waadt",
+          "Canton of Vaud",
+          "Canton de Vaud"
+        ],
+        "cities": [
+          "Aigle",
+          "Bex",
+          "Ollon",
+          "Leysin"
+        ]
+      }
+    },
+    {
+      "id": "CH-FRUTIGEN",
+      "country": "CH",
+      "region": "프루티겐·아델보덴",
+      "regionEn": "FRUTIGEN",
+      "population": 6671,
+      "lat": 46.58723,
+      "lng": 7.64945,
+      "radiusKm": 14,
+      "currency": "CHF",
+      "symbol": "CHF",
+      "decimals": 2,
+      "baseFare": 15,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 22.22,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 4.5,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 17.78,
+      "surcharges": [
+        {
+          "name": "Nachttarif",
+          "startHour": 22,
+          "endHour": 7,
+          "percent": 44.44,
+          "baseFare": 15,
+          "timePercent": 0
+        }
+      ],
+      "note": "프루티겐·아델보덴의 AFA Taxi가 공시한 기준 요금입니다(4명까지): 기본 15프랑, 낮 7~22시 km당 4.50프랑, 밤 22~7시 6.50프랑, 대기 15분당 20프랑. 스위스는 시가 정한 최고 요금이 없으면 회사마다 요금이 다릅니다.",
+      "source": "https://afataxi.ch/en/rates/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Bern",
+          "Berne",
+          "Canton of Bern",
+          "Kanton Bern"
+        ],
+        "cities": [
+          "Frutigen",
+          "Adelboden",
+          "Kandersteg",
+          "Reichenbach im Kandertal"
         ]
       }
     }
