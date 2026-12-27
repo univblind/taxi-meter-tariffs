@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 667,
+  "version": 668,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -200852,6 +200852,356 @@
       }
     },
     {
+      "id": "NZ-GISBORNE",
+      "country": "NZ",
+      "region": "기즈번",
+      "regionEn": "GISBORNE",
+      "population": 38100,
+      "lat": -38.65333,
+      "lng": 178.00417,
+      "radiusKm": 15,
+      "currency": "NZD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 23.81,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 4.29,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 20,
+      "surcharges": [],
+      "note": "기즈번 택시 회사 Gisborne Taxis의 공시 요금입니다(2026년 12월 확인, 승용차): 기본 5뉴질랜드 달러, km당 4.20, 멈춰 있을 때 1분 1.40, 최소 12. 공휴일과 특별 행사 때는 km당 5.00입니다. 유류 할증 1.00, 공항 5.00, 카드 결제 2.00은 반영하지 않았습니다.",
+      "source": "https://www.gisbornetaxi.com/copy-of-fleet-1",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Gisborne"
+        ],
+        "cities": [
+          "Gisborne"
+        ]
+      },
+      "minFare": 12
+    },
+    {
+      "id": "NZ-WHANGANUI",
+      "country": "NZ",
+      "region": "황가누이",
+      "regionEn": "WHANGANUI",
+      "population": 49200,
+      "lat": -39.93333,
+      "lng": 175.05,
+      "radiusKm": 15,
+      "currency": "NZD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 21.74,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 13.04,
+      "surcharges": [],
+      "note": "황가누이 택시 회사 River City Cabs의 공시 요금입니다(2026년 12월 확인): 기본 4뉴질랜드 달러, km당 4.60, 대기 1분 1.00. 공휴일은 km당 4.90, 5명 이상 승합차는 5.50, 카드 결제 2.00이 붙는데 반영하지 않았습니다.",
+      "source": "https://www.rivercitycabs.co.nz/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Manawatu-Wanganui",
+          "Manawatū-Whanganui"
+        ],
+        "cities": [
+          "Whanganui",
+          "Wanganui"
+        ]
+      }
+    },
+    {
+      "id": "NZ-LEVIN",
+      "country": "NZ",
+      "region": "레빈",
+      "regionEn": "LEVIN",
+      "population": 19789,
+      "lat": -40.63333,
+      "lng": 175.275,
+      "radiusKm": 12,
+      "currency": "NZD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 23.26,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 13.95,
+      "surcharges": [],
+      "note": "레빈 택시 회사 Levin Taxis의 공시 요금입니다(2026년 12월 확인): 기본 3.90뉴질랜드 달러(레빈 시내에서 타거나 내릴 때), km당 4.30, 대기 1분 1.00. 시내 밖끼리 가는 길은 기본 요금이 훨씬 높을 수 있고, 승합차는 2.50이 붙습니다(미반영).",
+      "source": "https://www.levintaxis.com/fare-pricing",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Manawatu-Wanganui",
+          "Manawatū-Whanganui"
+        ],
+        "cities": [
+          "Levin"
+        ]
+      }
+    },
+    {
+      "id": "NZ-TIMARU",
+      "country": "NZ",
+      "region": "티마루",
+      "regionEn": "TIMARU",
+      "population": 29300,
+      "lat": -44.39672,
+      "lng": 171.25364,
+      "radiusKm": 20,
+      "currency": "NZD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 20.83,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Evening 18:00-06:00",
+          "startHour": 18,
+          "endHour": 6,
+          "percent": 14.58,
+          "baseFare": 6
+        },
+        {
+          "name": "Weekend",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 14.58,
+          "baseFare": 6
+        }
+      ],
+      "note": "티마루 택시 회사 Timaru Taxis의 요금입니다(캔터베리 광역의회 안내, 2026년 10월 갱신): 평일 오전 6시~오후 6시 기본 5.50뉴질랜드 달러, km당 4.80. 평일 저녁·밤과 주말·공휴일은 기본 6.00, km당 5.50입니다(공휴일은 미반영). 5명 이상 승합차는 7.00에 km당 6.00. 대기 요금은 안내에 금액이 없어 넣지 않았습니다.",
+      "source": "https://www.ecan.govt.nz/your-region/living-here/transport/public-transport-services/total-mobility/total-mobility-transport-providers-and-fares-in-canterbury",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Canterbury"
+        ],
+        "cities": [
+          "Timaru",
+          "Temuka",
+          "Geraldine",
+          "Pleasant Point"
+        ]
+      }
+    },
+    {
+      "id": "NZ-ASHBURTON",
+      "country": "NZ",
+      "region": "애시버턴",
+      "regionEn": "ASHBURTON",
+      "population": 21600,
+      "lat": -43.89834,
+      "lng": 171.73011,
+      "radiusKm": 18,
+      "currency": "NZD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 23.81,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "애시버턴 택시 회사 Ashburton Taxis의 요금입니다(캔터베리 광역의회 안내, 2026년 10월 갱신): 평일 오전 7시~오후 6시 기본 5뉴질랜드 달러, km당 4.20이며 예약료 3달러가 붙습니다. 밤과 주말에는 더 비쌀 수 있는데 금액은 안내에 없습니다. 대기 요금도 금액이 없어 넣지 않았습니다.",
+      "source": "https://www.ecan.govt.nz/your-region/living-here/transport/public-transport-services/total-mobility/total-mobility-transport-providers-and-fares-in-canterbury",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Canterbury"
+        ],
+        "cities": [
+          "Ashburton",
+          "Methven",
+          "Tinwald"
+        ]
+      },
+      "extras": [
+        {
+          "name": "예약료",
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "id": "NZ-KAPITI",
+      "country": "NZ",
+      "region": "카피티코스트(파라파라우무)",
+      "regionEn": "KAPITI COAST PARAPARAUMU",
+      "population": 29900,
+      "lat": -40.91667,
+      "lng": 175.01667,
+      "radiusKm": 16,
+      "currency": "NZD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4.6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "파라파라우무 택시 회사 Paraparaumu Taxis의 요금입니다(웰링턴 광역의회 Metlink 안내, 2026년 11월 갱신): 기본 4.60뉴질랜드 달러, km당 4.00. 대기 요금은 안내에 금액이 없어 넣지 않았습니다. 뉴질랜드는 회사마다 요금이 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://www.metlink.org.nz/getting-started/total-mobility",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Wellington",
+          "Te Whanganui-a-Tara"
+        ],
+        "cities": [
+          "Paraparaumu",
+          "Waikanae",
+          "Raumati",
+          "Otaki",
+          "Ōtaki"
+        ]
+      }
+    },
+    {
+      "id": "NZ-MASTERTON",
+      "country": "NZ",
+      "region": "매스터턴(와이라라파)",
+      "regionEn": "MASTERTON WAIRARAPA",
+      "population": 28900,
+      "lat": -40.95972,
+      "lng": 175.6575,
+      "radiusKm": 20,
+      "currency": "NZD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 28.57,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "매스터턴 택시 회사 Masterton Shuttles의 요금입니다(웰링턴 광역의회 Metlink 안내, 2026년 11월 갱신): 기본 5뉴질랜드 달러, km당 3.50. 다른 회사 Masterton Radio Taxis는 거리 대신 시간으로 받습니다(기본 4.00, 1분 3.48). 대기 요금은 금액이 없어 넣지 않았습니다.",
+      "source": "https://www.metlink.org.nz/getting-started/total-mobility",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Wellington",
+          "Te Whanganui-a-Tara"
+        ],
+        "cities": [
+          "Masterton",
+          "Carterton",
+          "Greytown",
+          "Featherston",
+          "Martinborough"
+        ]
+      }
+    },
+    {
+      "id": "NZ-WHANGAREI",
+      "country": "NZ",
+      "region": "황가레이",
+      "regionEn": "WHANGAREI",
+      "population": 50900,
+      "lat": -35.73167,
+      "lng": 174.32391,
+      "radiusKm": 18,
+      "currency": "NZD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 0,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 20,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "황가레이 택시 회사 B W Taxi Service가 공시한 요금입니다(2026년 12월 확인): km당 5뉴질랜드 달러부터, 최소 10달러. 대기 요금은 적혀 있지 않습니다. 다른 회사의 요금표는 확인하지 못했으니 타기 전에 차에 붙은 요금표를 확인하세요.",
+      "source": "https://bwtaxiservice.wixsite.com/b-w-taxi-service",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Northland"
+        ],
+        "cities": [
+          "Whangarei",
+          "Whangārei"
+        ]
+      },
+      "minFare": 10
+    },
+    {
       "id": "TZ-ZANZIBAR",
       "country": "TZ",
       "region": "잔지바르(운구자 섬)",
@@ -222772,11 +223122,11 @@
           "fare": 0.3
         }
       ],
-      "timeUnitSec": 10.8,
-      "timeFare": 0.3,
-      "slowSpeedKmh": 53.64,
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
       "surcharges": [],
-      "note": "메인주 바하버 택시는 목적지별 정액입니다. Coastal Compass Taxi 공시: 바하버 시내 20달러, 오터크리크 30달러, 타운힐 40달러, 실하버·노스이스트하버·공항(트렌턴) 50달러, 사우스웨스트하버 60달러, 엘즈워스 60달러, 뱅고어 150달러, 대기 15분 25달러. Sunrise 2 Sunset Taxi도 거의 같습니다. 앱은 시내 20달러에서 시작해 이 정액들에 맞춰 마일당 3달러로 어림합니다. 정액이 있는 곳은 정액을 따르세요.",
+      "note": "메인주 바하버 택시는 목적지별 정액입니다. Coastal Compass Taxi 공시: 바하버 시내 20달러, 오터크리크 30달러, 타운힐 40달러, 실하버·노스이스트하버·공항(트렌턴) 50달러, 사우스웨스트하버 60달러, 엘즈워스 60달러, 뱅고어 150달러, 대기 15분 25달러. Sunrise 2 Sunset Taxi도 거의 같습니다. 앱은 시내 20달러에서 시작해 이 정액들에 맞춰 마일당 3달러로 어림합니다. 정액이 있는 곳은 정액을 따르세요. 정액이라 신호에 서 있는 시간은 요금에 넣지 않았습니다. 따로 기다리게 하면 위 대기 요금이 붙습니다.",
       "source": "https://coastalcompasstaxi.blogspot.com/",
       "verified": "2026-12-22",
       "confidence": "low",
@@ -222818,11 +223168,11 @@
           "fare": 0.35
         }
       ],
-      "timeUnitSec": 17.5,
-      "timeFare": 0.35,
-      "slowSpeedKmh": 33.11,
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
       "surcharges": [],
-      "note": "마서스비니어드 섬 택시는 구역별 정액이고 두 명까지 같은 값입니다. Stagecoach Taxi 공시: 같은 마을 안 10~30달러, 오크블러프스~에드거타운 19~35달러, 비니어드헤이븐~에드거타운 30~59달러, 공항 30~59달러, 칠마크 47~61달러, 아퀴나 75~80달러. 세 번째 사람부터 1명당 4달러, 대기 1분 1.20달러. 앱은 이 정액들의 범위 안에 들도록 10달러에서 시작해 마일당 3.50달러로 어림합니다. 타기 전에 정액을 확인하세요.",
+      "note": "마서스비니어드 섬 택시는 구역별 정액이고 두 명까지 같은 값입니다. Stagecoach Taxi 공시: 같은 마을 안 10~30달러, 오크블러프스~에드거타운 19~35달러, 비니어드헤이븐~에드거타운 30~59달러, 공항 30~59달러, 칠마크 47~61달러, 아퀴나 75~80달러. 세 번째 사람부터 1명당 4달러, 대기 1분 1.20달러. 앱은 이 정액들의 범위 안에 들도록 10달러에서 시작해 마일당 3.50달러로 어림합니다. 타기 전에 정액을 확인하세요. 정액이라 신호에 서 있는 시간은 요금에 넣지 않았습니다. 따로 기다리게 하면 위 대기 요금이 붙습니다.",
       "source": "https://mvstagecoachtaxi.com/service-rates.php",
       "verified": "2026-12-22",
       "confidence": "low",
@@ -222864,9 +223214,9 @@
           "fare": 0.4
         }
       ],
-      "timeUnitSec": 24,
-      "timeFare": 0.4,
-      "slowSpeedKmh": 40.23,
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
       "surcharges": [
         {
           "name": "After hours",
@@ -222875,7 +223225,7 @@
           "flat": 5
         }
       ],
-      "note": "블록아일랜드(뉴쇼럼 타운)가 정한 2025년 택시 요금입니다: 1명 기본 11달러, 구역 경계를 넘을 때마다 2달러, 추가 승객(6세 이상) 1명당 3달러, 대기 1분 1달러, 새벽 2~5시 5달러 추가, 비포장도로 최대 6달러 추가. 공식 정액 예(올드하버 출발): 뉴하버 11달러, 웨스트비치 17달러, 세틀러스록 19달러. 앱은 구역 대신 거리로 어림하니 정액표를 따르세요. 세금 7%가 들어 있습니다.",
+      "note": "블록아일랜드(뉴쇼럼 타운)가 정한 2025년 택시 요금입니다: 1명 기본 11달러, 구역 경계를 넘을 때마다 2달러, 추가 승객(6세 이상) 1명당 3달러, 대기 1분 1달러, 새벽 2~5시 5달러 추가, 비포장도로 최대 6달러 추가. 공식 정액 예(올드하버 출발): 뉴하버 11달러, 웨스트비치 17달러, 세틀러스록 19달러. 앱은 구역 대신 거리로 어림하니 정액표를 따르세요. 세금 7%가 들어 있습니다. 정액이라 신호에 서 있는 시간은 요금에 넣지 않았습니다. 따로 기다리게 하면 위 대기 요금이 붙습니다.",
       "source": "https://www.newshorehamri.gov/DocumentCenter/View/2070/Taxi-Rates",
       "verified": "2026-12-22",
       "confidence": "medium",
@@ -223103,6 +223453,1135 @@
         ],
         "cities": [
           "Minot"
+        ],
+        "exclude": []
+      }
+    },
+    {
+      "id": "US-PULLMAN",
+      "country": "US",
+      "region": "풀먼·모스코(워싱턴·아이다호)",
+      "regionEn": "PULLMAN MOSCOW",
+      "population": 57876,
+      "lat": 46.73127,
+      "lng": -117.17962,
+      "radiusKm": 20,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 2.75,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.4
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "워싱턴주 풀먼과 아이다호주 모스코를 다니는 택시 회사 College Cabs가 공시한 요금입니다: 기본 2.75달러, 마일당 3.95달러. 주행 중 시간 요금은 받지 않습니다. 다른 회사는 요금이 다를 수 있으니 타기 전에 확인하세요.",
+      "source": "https://www.mycollegecabs.pullmantires.com/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Washington",
+          "WA",
+          "Idaho",
+          "ID"
+        ],
+        "cities": [
+          "Pullman",
+          "Moscow"
+        ],
+        "exclude": []
+      }
+    },
+    {
+      "id": "US-LARAMIE",
+      "country": "US",
+      "region": "래러미(와이오밍)",
+      "regionEn": "LARAMIE",
+      "population": 32158,
+      "lat": 41.31137,
+      "lng": -105.5911,
+      "radiusKm": 15,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 14,
+      "baseDistanceM": 8047,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "와이오밍주 래러미 택시 회사 Snowy Range Taxi가 공시한 요금입니다(2026년 9월 기준): 래러미 안 14달러 정액(5마일까지), 그 뒤 마일당 1달러. 래러미 공항은 25달러 정액, 대기는 5분마다 7달러(처음 5분 무료), 5명 이상 6달러 추가입니다(미반영). Laramie Taxi는 기본 3달러, 마일당 5달러로 다릅니다.",
+      "source": "https://www.snowyrangetaxi.com/standard-rates.html",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Wyoming",
+          "WY"
+        ],
+        "cities": [
+          "Laramie"
+        ],
+        "exclude": []
+      }
+    },
+    {
+      "id": "US-SIERRAVISTA",
+      "country": "US",
+      "region": "시에라비스타(애리조나)",
+      "regionEn": "SIERRA VISTA",
+      "population": 43355,
+      "lat": 31.55454,
+      "lng": -110.30369,
+      "radiusKm": 20,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.4
+        }
+      ],
+      "timeUnitSec": 48,
+      "timeFare": 0.4,
+      "slowSpeedKmh": 12.07,
+      "minFare": 20,
+      "surcharges": [],
+      "note": "애리조나주 시에라비스타 택시 회사 Sierra Vista Taxi가 공시한 요금입니다: 기본 5달러, 마일당 4달러, 최소 20달러, 대기 시간당 30달러. 승합차는 10달러 추가입니다(미반영). 다른 회사는 요금이 다를 수 있으니 타기 전에 확인하세요.",
+      "source": "http://sierravistataxi.com/our-rates/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Arizona",
+          "AZ"
+        ],
+        "cities": [
+          "Sierra Vista",
+          "Fort Huachuca",
+          "Huachuca City",
+          "Hereford"
+        ],
+        "exclude": []
+      }
+    },
+    {
+      "id": "US-BULLHEAD",
+      "country": "US",
+      "region": "불헤드시티(애리조나)",
+      "regionEn": "BULLHEAD CITY",
+      "population": 39445,
+      "lat": 35.14778,
+      "lng": -114.5683,
+      "radiusKm": 20,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 2.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 0.25,
+      "slowSpeedKmh": 19.31,
+      "surcharges": [],
+      "note": "애리조나주 불헤드시티 택시 회사 4 Aces Cab이 공시한 요금입니다: 기본 2.50달러, 마일당 2.50달러, 대기 시간당 30달러. 다른 회사는 요금이 다를 수 있으니 타기 전에 확인하세요.",
+      "source": "https://www.4acescab.net/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Arizona",
+          "AZ"
+        ],
+        "cities": [
+          "Bullhead City",
+          "Fort Mohave",
+          "Mohave Valley"
+        ],
+        "exclude": []
+      }
+    },
+    {
+      "id": "US-KINGMAN",
+      "country": "US",
+      "region": "킹맨(애리조나)",
+      "regionEn": "KINGMAN",
+      "population": 28912,
+      "lat": 35.18944,
+      "lng": -114.05301,
+      "radiusKm": 20,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 0.25,
+      "slowSpeedKmh": 19.31,
+      "surcharges": [],
+      "note": "애리조나주 킹맨 택시 회사 4 Aces Cab이 공시한 요금입니다: 기본 3달러, 마일당 2.50달러, 대기 시간당 30달러. 다른 회사는 요금이 다를 수 있으니 타기 전에 확인하세요.",
+      "source": "https://www.4acescab.net/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Arizona",
+          "AZ"
+        ],
+        "cities": [
+          "Kingman",
+          "New Kingman-Butler",
+          "Golden Valley"
+        ],
+        "exclude": []
+      }
+    },
+    {
+      "id": "US-AUGUSTA-GA",
+      "country": "US",
+      "region": "오거스타(조지아)",
+      "regionEn": "AUGUSTA",
+      "population": 43459,
+      "lat": 33.47097,
+      "lng": -81.97484,
+      "radiusKm": 20,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 268.22,
+          "fare": 0.4
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 0.4,
+      "slowSpeedKmh": 16.09,
+      "minFare": 10,
+      "surcharges": [],
+      "note": "조지아주 오거스타의 승인된 최고 택시 요금입니다: 기본 3.50달러, 6분의 1마일마다 0.40달러(마일당 2.40달러), 최소 10달러, 대기 시간당 24달러. 현지 여러 회사가 같은 금액을 공시하고, Augusta Georgia Cab은 시 위원회와 보안관실이 정한 요금이라고 밝힙니다. 시 홈페이지에는 2012년 금액(기본 2.65달러)이 남아 있습니다. 공항에서 타면 최소 25달러, 2명 넘으면 1명당 2달러, 카운티 밖 5달러 추가는 반영하지 않았습니다.",
+      "source": "https://www.augustageorgiacab.com/taxi-rates-augusta-ga",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Georgia",
+          "GA"
+        ],
+        "cities": [
+          "Augusta",
+          "Martinez",
+          "Evans",
+          "Grovetown",
+          "Hephzibah",
+          "Augusta-Richmond County"
+        ],
+        "exclude": []
+      }
+    },
+    {
+      "id": "US-ELIZABETHTON",
+      "country": "US",
+      "region": "엘리자베스턴·존슨시티(테네시)",
+      "regionEn": "ELIZABETHTON JOHNSON CITY",
+      "population": 79799,
+      "lat": 36.32,
+      "lng": -82.3,
+      "radiusKm": 20,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 7,
+      "baseDistanceM": 8047,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "테네시주 엘리자베스턴 택시의 요금입니다: 처음 5마일까지 7달러, 그 뒤 마일당 2달러(2026년 1월 현지 신문 보도). 이 회사는 존슨시티와 공항까지도 갑니다. 존슨시티의 다른 택시는 더 비쌀 수 있으니 타기 전에 확인하세요.",
+      "source": "https://elizabethton.com/2026/01/15/new-taxi-service-aims-to-keep-elizabethton-moving-safely/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Tennessee",
+          "TN"
+        ],
+        "cities": [
+          "Elizabethton",
+          "Johnson City"
+        ],
+        "exclude": []
+      }
+    },
+    {
+      "id": "US-KALISPELL",
+      "country": "US",
+      "region": "캘리스펠·화이트피시(글레이셔)",
+      "regionEn": "KALISPELL WHITEFISH",
+      "population": 29125,
+      "lat": 48.3,
+      "lng": -114.3,
+      "radiusKm": 35,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.4
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "minFare": 50,
+      "surcharges": [
+        {
+          "name": "Night 9:30pm-7am",
+          "startHour": 21.5,
+          "endHour": 7,
+          "minFare": 65
+        }
+      ],
+      "note": "몬태나주 캘리스펠·화이트피시 택시 회사 Grab A Cab이 공시한 요금입니다: 마일당 4달러에 1명당 3달러, 최소 50달러(밤 9시 30분~오전 7시 최소 65달러). 앱은 승객 1명으로 계산합니다. 공항 출발은 3달러 추가이고, 공항에서 캘리스펠 50달러, 화이트피시 51달러, 빅포크 107달러입니다. 짧은 거리는 더 싼 회사가 있을 수 있으니 확인하세요.",
+      "source": "https://grabacabmt.com/rates/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Montana",
+          "MT"
+        ],
+        "cities": [
+          "Kalispell",
+          "Whitefish",
+          "Columbia Falls",
+          "Bigfork",
+          "Lakeside",
+          "Somers",
+          "Evergreen"
+        ],
+        "exclude": []
+      }
+    },
+    {
+      "id": "US-MUSKOGEE",
+      "country": "US",
+      "region": "머스코기(오클라호마)",
+      "regionEn": "MUSKOGEE",
+      "population": 38456,
+      "lat": 35.74788,
+      "lng": -95.36969,
+      "radiusKm": 15,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 12,
+      "baseDistanceM": 6437,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "오클라호마주 머스코기 택시 회사 HomeTown Taxi가 공시한 요금입니다: 시내 편도 1명 12달러, 시외는 마일당 3달러, 대기 1분 0.50달러. 시내 외곽은 13~15달러, 포트깁슨 카지노 20달러 등 정액이 따로 있습니다. 추가 승객 1명당 2달러, 들르는 곳 2달러는 반영하지 않았습니다. 앱은 약 4마일까지를 시내로 보고 어림합니다. 정액이라 신호에 서 있는 시간은 요금에 넣지 않았습니다. 따로 기다리게 하면 위 대기 요금이 붙습니다.",
+      "source": "https://www.hometowntaximuskogee.com/pricing",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Oklahoma",
+          "OK"
+        ],
+        "cities": [
+          "Muskogee"
+        ],
+        "exclude": []
+      }
+    },
+    {
+      "id": "US-CEDARFALLS",
+      "country": "US",
+      "region": "시더폴스·워털루(아이오와)",
+      "regionEn": "CEDAR FALLS WATERLOO",
+      "population": 109715,
+      "lat": 42.51,
+      "lng": -92.4,
+      "radiusKm": 18,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "아이오와주 시더폴스·워털루 택시 회사 Dolly's Taxi가 공시한 요금입니다: 기본 6달러, 마일당 2달러. 대기 요금은 공시에 없어 반영하지 않았습니다. 몇 년 전에 올린 표라 지금은 더 비쌀 수 있습니다.",
+      "source": "https://dollystaxi.com/our-taxi-rates/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Iowa",
+          "IA"
+        ],
+        "cities": [
+          "Cedar Falls",
+          "Waterloo",
+          "Evansdale"
+        ],
+        "exclude": []
+      }
+    },
+    {
+      "id": "US-PADUCAH",
+      "country": "US",
+      "region": "퍼두커(켄터키)",
+      "regionEn": "PADUCAH",
+      "population": 24864,
+      "lat": 37.08339,
+      "lng": -88.60005,
+      "radiusKm": 18,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 2,
+      "baseDistanceM": 1609,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "minFare": 10,
+      "surcharges": [],
+      "note": "켄터키주 퍼두커 관광청이 안내하는 Blue Dream Taxi 요금입니다: 마일당 2달러, 최소 10달러. 추가 승객 1명당 5달러는 반영하지 않았습니다. 다른 회사는 요금이 다를 수 있으니 타기 전에 확인하세요.",
+      "source": "https://www.paducah.travel/listing/blue-dream-taxi/2413/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Kentucky",
+          "KY"
+        ],
+        "cities": [
+          "Paducah"
+        ],
+        "exclude": []
+      }
+    },
+    {
+      "id": "US-SANDPOINT",
+      "country": "US",
+      "region": "샌드포인트(아이다호)",
+      "regionEn": "SANDPOINT",
+      "population": 7835,
+      "lat": 48.27659,
+      "lng": -116.55325,
+      "radiusKm": 20,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.5
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "아이다호주 샌드포인트 택시 회사 Sandpoint Taxi가 공시한 요금입니다(영업시간 기준): 기본 4달러, 마일당 5달러. 대기 요금은 2달러라고만 적혀 있어 반영하지 않았습니다. 영업시간이 아니면 더 비쌀 수 있습니다.",
+      "source": "https://sandpoint.taxi/pricing-2/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Idaho",
+          "ID"
+        ],
+        "cities": [
+          "Sandpoint",
+          "Ponderay",
+          "Dover"
+        ],
+        "exclude": []
+      }
+    },
+    {
+      "id": "US-PARKCITY",
+      "country": "US",
+      "region": "파크시티(유타)",
+      "regionEn": "PARK CITY",
+      "population": 8128,
+      "lat": 40.64606,
+      "lng": -111.49797,
+      "radiusKm": 20,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 15,
+      "baseDistanceM": 1609,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "유타주 파크시티 택시는 구역별 정액입니다. 649 Taxi 공시(3명까지): 시내 1구역 15달러, 2구역 20달러, 3구역 25달러, 4구역 35달러, 콜빌 60달러, 솔트레이크시티 공항 125달러, 대기 1분 1달러. 앱은 이 정액들에 맞춰 15달러에서 시작해 마일당 3달러로 어림합니다. 타기 전에 정액을 확인하세요. 정액이라 신호에 서 있는 시간은 요금에 넣지 않았습니다. 따로 기다리게 하면 위 대기 요금이 붙습니다.",
+      "source": "https://www.649taxi.com/rates.html",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Utah",
+          "UT"
+        ],
+        "cities": [
+          "Park City",
+          "Snyderville",
+          "Summit Park",
+          "Kimball Junction",
+          "Heber City",
+          "Heber"
+        ],
+        "exclude": []
+      }
+    },
+    {
+      "id": "US-GALLUP",
+      "country": "US",
+      "region": "갤럽(뉴멕시코)",
+      "regionEn": "GALLUP",
+      "population": 23240,
+      "lat": 35.52808,
+      "lng": -108.74258,
+      "radiusKm": 18,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 8,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 48.28,
+      "surcharges": [],
+      "note": "뉴멕시코주 갤럽 택시 회사 A1 Transportation Services가 공시한 요금입니다: 기본 8달러, 마일당 1달러, 멈춰 있을 때 1분 0.50달러. 추가 승객 1명당 1달러, 짐 2달러는 반영하지 않았습니다. 시외는 정액(그랜츠 175달러, 앨버커키 350달러)입니다.",
+      "source": "https://www.a1transportationservicegallup.com/services",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "New Mexico",
+          "NM"
+        ],
+        "cities": [
+          "Gallup"
+        ],
+        "exclude": []
+      }
+    },
+    {
+      "id": "US-KERRVILLE",
+      "country": "US",
+      "region": "커빌(텍사스 힐컨트리)",
+      "regionEn": "KERRVILLE",
+      "population": 23136,
+      "lat": 30.04743,
+      "lng": -99.14032,
+      "radiusKm": 20,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 10,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "텍사스주 커빌 택시 회사 Son Cab Services가 공시한 요금입니다: 시내 기본 10달러에 마일당 2달러, 시외와 공항은 기본 20달러에 마일당 2달러(시외 기본은 미반영). 대기 요금은 공시에 없습니다. 다른 회사는 요금이 다를 수 있으니 타기 전에 확인하세요.",
+      "source": "https://soncab.com/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Texas",
+          "TX"
+        ],
+        "cities": [
+          "Kerrville",
+          "Ingram",
+          "Center Point"
+        ],
+        "exclude": []
+      }
+    },
+    {
+      "id": "US-POTSDAM-NY",
+      "country": "US",
+      "region": "포츠담(뉴욕주)",
+      "regionEn": "POTSDAM NY",
+      "population": 9688,
+      "lat": 44.66978,
+      "lng": -74.98131,
+      "radiusKm": 12,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 18,
+      "baseDistanceM": 6437,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "뉴욕주 포츠담 마을 이사회가 승인한 택시 요금입니다(2026년 5월 1일~2027년 4월 30일): Taxi Zero는 마을 안 편도 18달러 정액(1~2명), 대기 1분 1달러. North Star Taxi는 마을에서 7마일 넘게 나가면 20달러에 마일당 2.50달러입니다. 앱은 약 4마일까지 18달러, 그 뒤 마일당 2.50달러로 어림합니다. 정액이라 신호에 서 있는 시간은 요금에 넣지 않았습니다. 따로 기다리게 하면 위 대기 요금이 붙습니다.",
+      "source": "https://www.northcountrynow.com/stories/taxi-rates-fire-truck-repair-rfq-for-engineering-services-authorized-by-potsdam-village-board,367252",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "New York",
+          "NY"
+        ],
+        "cities": [
+          "Potsdam"
+        ],
+        "exclude": []
+      }
+    },
+    {
+      "id": "US-PORTSMOUTH-NH",
+      "country": "US",
+      "region": "포츠머스(뉴햄프셔)",
+      "regionEn": "PORTSMOUTH NH",
+      "population": 21530,
+      "lat": 43.07704,
+      "lng": -70.75766,
+      "radiusKm": 18,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 201.17,
+          "fare": 0.5
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "minFare": 15,
+      "surcharges": [],
+      "note": "뉴햄프셔주 포츠머스 택시 회사 Annie's Taxi가 공시한 요금입니다: 기본 3달러, 8분의 1마일(약 201m)마다 0.50달러(마일당 4달러), 최소 15달러. 대기 요금은 공시에 없어 반영하지 않았습니다. 다른 회사는 요금이 다를 수 있으니 타기 전에 확인하세요.",
+      "source": "https://anniestaxi.com/rates/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "New Hampshire",
+          "NH",
+          "Maine",
+          "ME"
+        ],
+        "cities": [
+          "Portsmouth",
+          "Kittery",
+          "Rye",
+          "New Castle",
+          "Newington",
+          "Hampton",
+          "Eliot"
+        ],
+        "exclude": []
+      }
+    },
+    {
+      "id": "US-AUGUSTA-ME",
+      "country": "US",
+      "region": "오거스타(메인)",
+      "regionEn": "AUGUSTA ME",
+      "population": 18899,
+      "lat": 44.31062,
+      "lng": -69.77949,
+      "radiusKm": 15,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 1609,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 804.67,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 120,
+      "timeFare": 1,
+      "slowSpeedKmh": 24.14,
+      "surcharges": [
+        {
+          "name": "Midnight-6am",
+          "startHour": 0,
+          "endHour": 6,
+          "flat": 0.5
+        },
+        {
+          "name": "Sunday",
+          "startHour": 6,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "flat": 0.5
+        }
+      ],
+      "note": "메인주 오거스타 시 조례(250-13조, 2022년 7월 개정)가 정한 택시 요금입니다: 처음 1마일까지 3.50달러, 그 뒤 반 마일마다 1달러, 대기 1분 0.50달러. 일요일·공휴일과 자정~오전 6시에는 0.50달러가 붙습니다(공휴일은 미반영). 짐칸 1.50달러는 반영하지 않았습니다.",
+      "source": "https://ecode360.com/28806555",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Maine",
+          "ME"
+        ],
+        "cities": [
+          "Augusta",
+          "Hallowell",
+          "Gardiner"
+        ],
+        "exclude": []
+      }
+    },
+    {
+      "id": "US-BEMIDJI",
+      "country": "US",
+      "region": "버미지(미네소타)",
+      "regionEn": "BEMIDJI",
+      "population": 14594,
+      "lat": 47.47356,
+      "lng": -94.88028,
+      "radiusKm": 18,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.35
+        }
+      ],
+      "timeUnitSec": 10.5,
+      "timeFare": 0.35,
+      "slowSpeedKmh": 55.18,
+      "minFare": 7,
+      "surcharges": [],
+      "note": "미네소타주 버미지 택시 회사 First City Taxi가 공시한 요금입니다: 기본 3.50달러, 10분의 1마일마다 0.35달러(마일당 3.50달러), 대기 1분 2달러, 최소 7달러. 영업시간이 아니면 30달러가 붙습니다(미반영).",
+      "source": "https://218444taxi.com/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Minnesota",
+          "MN"
+        ],
+        "cities": [
+          "Bemidji"
+        ],
+        "exclude": []
+      }
+    },
+    {
+      "id": "US-BRAINERD",
+      "country": "US",
+      "region": "브레이너드(미네소타)",
+      "regionEn": "BRAINERD BAXTER",
+      "population": 13371,
+      "lat": 46.35802,
+      "lng": -94.20083,
+      "radiusKm": 20,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.28
+        }
+      ],
+      "timeUnitSec": 13.44,
+      "timeFare": 0.28,
+      "slowSpeedKmh": 43.89,
+      "surcharges": [],
+      "note": "미네소타주 브레이너드 택시 회사 Brainerd Taxi가 공시한 요금입니다: 기본 6달러, 마일당 2.75달러, 대기 시간당 75달러.",
+      "source": "https://www.brainerd-taxi.com/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Minnesota",
+          "MN"
+        ],
+        "cities": [
+          "Brainerd",
+          "Baxter",
+          "Nisswa"
+        ],
+        "exclude": []
+      }
+    },
+    {
+      "id": "US-LEAVENWORTH-WA",
+      "country": "US",
+      "region": "레번워스(워싱턴)",
+      "regionEn": "LEAVENWORTH WA",
+      "population": 2002,
+      "lat": 47.59623,
+      "lng": -120.66148,
+      "radiusKm": 18,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 2,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.35
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "minFare": 8,
+      "surcharges": [],
+      "note": "워싱턴주 레번워스 택시 회사 Leavenworth Shuttle & Taxi가 공시한 요금입니다: 1명당 기본 2달러, 마일당 3.50달러(1~2명), 시내 최소 8달러. 앱은 1명으로 계산합니다. 영업시간이 아니면 최소 40달러이고, 기차역(아이시클역)은 시내에서 1명당 11달러입니다(미반영).",
+      "source": "https://www.leavenworthshuttle.com/copy-of-winter-shuttle-service",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Washington",
+          "WA"
+        ],
+        "cities": [
+          "Leavenworth",
+          "Peshastin",
+          "Cashmere"
+        ],
+        "exclude": []
+      }
+    },
+    {
+      "id": "US-FRIDAYHARBOR",
+      "country": "US",
+      "region": "프라이데이하버(샌환섬)",
+      "regionEn": "FRIDAY HARBOR SAN JUAN ISLAND",
+      "population": 2340,
+      "lat": 48.53427,
+      "lng": -123.01712,
+      "radiusKm": 14,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 8,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.43
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "워싱턴주 샌환섬 택시는 목적지별 정액입니다. Eco Taxi & Tours 공시(1~2명): 5.9마일 33달러, 8.8마일 40달러, 8.9마일 45달러, 15.3마일 73달러. 앱은 이 정액들에 맞춰 8달러에 마일당 4.30달러로 어림합니다. 사람이 늘면 값이 오르니 타기 전에 정액을 확인하세요.",
+      "source": "https://ecotaxicab.com/destinations/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Washington",
+          "WA"
+        ],
+        "cities": [
+          "Friday Harbor",
+          "Roche Harbor"
+        ],
+        "exclude": []
+      }
+    },
+    {
+      "id": "US-LOMPOC",
+      "country": "US",
+      "region": "롬폭(캘리포니아)",
+      "regionEn": "LOMPOC",
+      "population": 44164,
+      "lat": 34.63915,
+      "lng": -120.45794,
+      "radiusKm": 18,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.45
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "minFare": 15,
+      "surcharges": [],
+      "note": "캘리포니아주 롬폭 택시 회사가 공시한 요금입니다: 기본 3달러, 마일당 4.50달러, 최소 15달러(롬폭 안은 15달러 정액). 밴던버그빌리지·미션힐스 25달러, 샌타마리아 150달러, 샌타바버라 공항 200달러 정액이 있습니다.",
+      "source": "https://www.lompoctaxiservices.com/services-6",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "California",
+          "CA"
+        ],
+        "cities": [
+          "Lompoc",
+          "Vandenberg Village",
+          "Mission Hills"
+        ],
+        "exclude": []
+      }
+    },
+    {
+      "id": "US-EUREKA-CA",
+      "country": "US",
+      "region": "유리카·아카타(캘리포니아)",
+      "regionEn": "EUREKA ARCATA",
+      "population": 27017,
+      "lat": 40.80207,
+      "lng": -124.16367,
+      "radiusKm": 25,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 24,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 24.14,
+      "surcharges": [],
+      "note": "캘리포니아주 유리카·아카타 택시 회사 Cab Louie가 공시한 요금입니다: 기본 5달러, 마일당 3달러, 대기 시간당 45달러. 다른 회사는 요금이 다를 수 있으니 타기 전에 확인하세요.",
+      "source": "http://www.cablouie.com/pricing",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "California",
+          "CA"
+        ],
+        "cities": [
+          "Eureka",
+          "Arcata",
+          "McKinleyville",
+          "Blue Lake",
+          "Trinidad"
+        ],
+        "exclude": []
+      }
+    },
+    {
+      "id": "US-BAYCITY-MI",
+      "country": "US",
+      "region": "베이시티(미시간)",
+      "regionEn": "BAY CITY",
+      "population": 33917,
+      "lat": 43.59447,
+      "lng": -83.88886,
+      "radiusKm": 15,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 10,
+      "baseDistanceM": 4828,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "미시간주 베이시티 택시 회사 Hollywood's Taxi가 2024년 12월 문을 열며 알린 요금입니다: 처음 3마일까지 10달러, 그 뒤 마일당 2달러. 20마일이 넘으면 돌아가는 요금이 붙습니다(미반영). 지금은 달라졌을 수 있습니다.",
+      "source": "https://www.wnem.com/2024/12/19/new-taxi-service-opens-bay-city/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Michigan",
+          "MI"
+        ],
+        "cities": [
+          "Bay City",
+          "Essexville"
+        ],
+        "exclude": []
+      }
+    },
+    {
+      "id": "US-SOUTHWHIDBEY",
+      "country": "US",
+      "region": "사우스위드비섬(워싱턴)",
+      "regionEn": "SOUTH WHIDBEY",
+      "population": 2045,
+      "lat": 48.00954,
+      "lng": -122.52598,
+      "radiusKm": 16,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 20,
+      "baseDistanceM": 9656,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "워싱턴주 위드비섬 남쪽 택시 회사 South Whidbey Taxi가 공시한 요금입니다: 처음 6마일까지 20달러, 그 뒤 마일당 3달러, 대기 시간당 45달러. 섬 끝쪽이나 북쪽은 출발 요금이 25~100달러로 올라갑니다(미반영). 추가 승객 1명당 3달러입니다. 정액이라 신호에 서 있는 시간은 요금에 넣지 않았습니다. 따로 기다리게 하면 위 대기 요금이 붙습니다.",
+      "source": "https://southwhidbeytaxi.com/rates",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Washington",
+          "WA"
+        ],
+        "cities": [
+          "Freeland",
+          "Langley",
+          "Clinton",
+          "Greenbank"
         ],
         "exclude": []
       }
