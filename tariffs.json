@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 671,
+  "version": 672,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -155130,8 +155130,39 @@
       "timeUnitSec": 11.65,
       "timeFare": 0.1,
       "slowSpeedKmh": 8.01,
-      "surcharges": [],
-      "note": "캄푸그란지 택시 요금입니다(2025-09-12 기준). 기본 5헤알, km당 3.86헤알, 대기 시간당 30.91헤알입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "surcharges": [
+        {
+          "name": "Bandeira 2",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 14.26,
+          "baseFare": 5,
+          "timePercent": 0
+        },
+        {
+          "name": "Bandeira 2 (sábado)",
+          "startHour": 13,
+          "endHour": 22,
+          "days": [
+            6
+          ],
+          "percent": 14.26,
+          "baseFare": 5,
+          "timePercent": 0
+        },
+        {
+          "name": "Bandeira 2 (domingo/feriado)",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 14.26,
+          "baseFare": 5,
+          "timePercent": 0
+        }
+      ],
+      "note": "캄푸그란지 택시 요금입니다(2025-09-12 기준). 기본 5헤알, km당 3.86헤알, 대기 시간당 30.91헤알입니다. 밤 22~6시, 토요일 13시부터, 일요일·공휴일에는 km당 4.41헤알(반데이라 2)입니다(시간은 시 교통국 안내). 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
       "source": "https://correiodoestado.com.br/cidades/taxis-tem-reajuste-de-15-e-km-rodado-sobe-para-mais-de-r-440-em/454309/",
       "effective": "2025-09-12",
       "verified": "2026-12-16",
@@ -155252,8 +155283,39 @@
       "timeUnitSec": 14.4,
       "timeFare": 0.1,
       "slowSpeedKmh": 5.82,
-      "surcharges": [],
-      "note": "쿠이아바 시가 정한 택시 요금입니다(시 고시 제12245호, 2026년 7월 16일 — 고시 원문 확인): 기본 6헤알, 낮(반데이라 1)에는 km당 4.30헤알, 대기 시간당 25헤알. 밤·휴일(반데이라 2)에는 km당 6헤알인데, 고시에 적용 시간이 적혀 있지 않아 계산에는 넣지 않았습니다. 밤이나 휴일에는 실제 요금이 이보다 많이 나옵니다.",
+      "surcharges": [
+        {
+          "name": "Bandeira 2",
+          "startHour": 20,
+          "endHour": 6,
+          "percent": 39.56,
+          "baseFare": 6,
+          "timePercent": 0
+        },
+        {
+          "name": "Bandeira 2 (sábado)",
+          "startHour": 12,
+          "endHour": 20,
+          "days": [
+            6
+          ],
+          "percent": 39.56,
+          "baseFare": 6,
+          "timePercent": 0
+        },
+        {
+          "name": "Bandeira 2 (domingo/feriado)",
+          "startHour": 6,
+          "endHour": 20,
+          "days": [
+            0
+          ],
+          "percent": 39.56,
+          "baseFare": 6,
+          "timePercent": 0
+        }
+      ],
+      "note": "쿠이아바 시가 정한 택시 요금입니다(시 고시 제12245호, 2026년 7월 16일 — 고시 원문 확인): 기본 6헤알, 낮(반데이라 1)에는 km당 4.30헤알, 대기 시간당 25헤알. 밤 20~6시, 토요일 12시부터, 일요일·공휴일에는 km당 6헤알(반데이라 2)입니다. 고시에 적용 시간이 없어 2014년 지역 신문이 전한 시간으로 넣었습니다. 12월에는 하루 종일 반데이라 2를 받을 수 있습니다.",
       "source": "https://www.legisweb.com.br/legislacao/?id=498276",
       "effective": "2026-07-16",
       "confidence": "medium",
@@ -155273,9 +155335,8 @@
     {
       "id": "BR-FLORIANOPOLIS",
       "country": "BR",
-      "region": "플로리아노폴리스",
+      "region": "플로리아노폴리스·상조제",
       "regionEn": "FLORIANOPOLIS",
-      "population": 508826,
       "lat": -27.5967,
       "lng": -48.5492,
       "radiusKm": 14,
@@ -155294,8 +155355,28 @@
       "timeUnitSec": 8,
       "timeFare": 0.1,
       "slowSpeedKmh": 10.47,
-      "surcharges": [],
-      "note": "플로리아노폴리스 일반 택시 요금입니다(2025년 10월 10일 시행, 시 교통위원회 승인을 전한 택시 업계 신문 보도): 기본 7헤알, km당 4.30헤알, 대기 시간당 45헤알. 밤과 일요일·공휴일에는 km당 5.10헤알(반데이라 2)인데 정확한 시간을 확인하지 못해 자동으로 더하지 않았습니다. 공항 택시는 기본 10.50헤알, km당 4.80헤알로 더 비쌉니다. 짐·호출 같은 추가금은 반영하지 않았습니다.",
+      "surcharges": [
+        {
+          "name": "Bandeira 2",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 18.63,
+          "baseFare": 7,
+          "timePercent": 0
+        },
+        {
+          "name": "Bandeira 2 (domingo/feriado)",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 18.63,
+          "baseFare": 7,
+          "timePercent": 0
+        }
+      ],
+      "note": "플로리아노폴리스 일반 택시 요금입니다(2025년 10월 10일 시행, 시 교통위원회 승인을 전한 택시 업계 신문 보도): 기본 7헤알, km당 4.30헤알, 대기 시간당 45헤알. 밤과 일요일·공휴일에는 km당 5.10헤알(반데이라 2)입니다. 정확한 시작 시간은 확인하지 못해, 브라질 도시들이 가장 많이 쓰는 밤 22~6시와 일요일로 넣었습니다. 더 이른 저녁이나 토요일부터 받을 수도 있습니다. 공항 택시는 기본 10.50헤알, km당 4.80헤알로 더 비쌉니다. 짐·호출 같은 추가금은 반영하지 않았습니다. 이웃한 상조제시도 2025년 12월부터 금액이 같습니다.",
       "source": "https://taxinforme.com.br/florianopolis-reajusta-tarifas-de-taxi-para-equilibrar-custos-do-setor/",
       "confidence": "medium",
       "match": {
@@ -155306,7 +155387,12 @@
           "SC"
         ],
         "cities": [
-          "Florianópolis"
+          "Florianópolis",
+          "São José"
+        ],
+        "exclude": [
+          "São José do Cedro",
+          "São José do Cerrito"
         ]
       },
       "verified": "2026-12-21",
@@ -155809,8 +155895,39 @@
       "timeUnitSec": 14.75,
       "timeFare": 0.1,
       "slowSpeedKmh": 4.88,
-      "surcharges": [],
-      "note": "캄피나그란지 택시 요금입니다(2026-02-02 기준). 기본 5헤알, km당 5헤알, 대기 시간당 24.40헤알입니다. 밤과 일요일·공휴일에는 km당 6.00헤알(Bandeira 2)인데 정확한 시간을 확인하지 못해 자동으로 더하지 않았습니다. 12월에는 하루 종일 할증 요금(Bandeira 2)을 받을 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "surcharges": [
+        {
+          "name": "Bandeira 2",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 20,
+          "baseFare": 5,
+          "timePercent": 0
+        },
+        {
+          "name": "Bandeira 2 (sábado)",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            6
+          ],
+          "percent": 20,
+          "baseFare": 5,
+          "timePercent": 0
+        },
+        {
+          "name": "Bandeira 2 (domingo/feriado)",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 20,
+          "baseFare": 5,
+          "timePercent": 0
+        }
+      ],
+      "note": "캄피나그란지 택시 요금입니다(2026-02-02 기준). 기본 5헤알, km당 5헤알, 대기 시간당 24.40헤알입니다. 밤 22~6시와 토·일요일·공휴일에는 km당 6헤알(반데이라 2)입니다(시간은 2010년 지역 신문이 전한 검찰 합의). 12월에는 하루 종일 할증 요금(Bandeira 2)을 받을 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
       "source": "https://campinagrande.pb.gov.br/wp-content/uploads/2026/02/SEPARATA-DO-SEMANARIO-OFICIAL-02-DE-FEVEREIRO-DE-2026.pdf",
       "effective": "2026-02-02",
       "verified": "2026-12-17",
@@ -156176,8 +156293,28 @@
       "timeUnitSec": 10.34,
       "timeFare": 0.1,
       "slowSpeedKmh": 7.06,
-      "surcharges": [],
-      "note": "아메리카나 택시 요금입니다(2026-01 기준). 기본 6.96헤알, km당 4.93헤알, 대기 시간당 34.80헤알입니다. 밤과 일요일·공휴일에는 km당 5.80헤알(Bandeira 2)인데 정확한 시간을 확인하지 못해 자동으로 더하지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "surcharges": [
+        {
+          "name": "Bandeira 2",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 17.62,
+          "baseFare": 6.96,
+          "timePercent": 0
+        },
+        {
+          "name": "Bandeira 2 (domingo/feriado)",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 17.62,
+          "baseFare": 6.96,
+          "timePercent": 0
+        }
+      ],
+      "note": "아메리카나 택시 요금입니다(2026-01 기준). 기본 6.96헤알, km당 4.93헤알, 대기 시간당 34.80헤알입니다. 밤과 일요일·공휴일에는 km당 5.80헤알(반데이라 2)입니다. 정확한 시작 시간은 확인하지 못해, 브라질 도시들이 가장 많이 쓰는 밤 22~6시와 일요일로 넣었습니다. 더 이른 저녁이나 토요일부터 받을 수도 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
       "source": "https://tododia.com.br/cidades/taxis-ficam-16-mais-caros-em-americana-com-o-primeiro-reajuste-desde-2022/",
       "effective": "2026-01",
       "verified": "2026-12-17",
@@ -156295,8 +156432,28 @@
       "timeUnitSec": 12.86,
       "timeFare": 0.1,
       "slowSpeedKmh": 7.09,
-      "surcharges": [],
-      "note": "페트롤리나 택시 요금입니다(2022-01-24 기준). 기본 4.75헤알, km당 3.95헤알, 대기 시간당 28헤알입니다. 밤과 일요일·공휴일에는 km당 4.80헤알(Bandeira 2)인데 정확한 시간을 확인하지 못해 자동으로 더하지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "surcharges": [
+        {
+          "name": "Bandeira 2",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 21.54,
+          "baseFare": 4.75,
+          "timePercent": 0
+        },
+        {
+          "name": "Bandeira 2 (domingo/feriado)",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 21.54,
+          "baseFare": 4.75,
+          "timePercent": 0
+        }
+      ],
+      "note": "페트롤리나 택시 요금입니다(2022-01-24 기준). 기본 4.75헤알, km당 3.95헤알, 대기 시간당 28헤알입니다. 밤과 일요일·공휴일에는 km당 4.80헤알(반데이라 2)입니다. 정확한 시작 시간은 확인하지 못해, 브라질 도시들이 가장 많이 쓰는 밤 22~6시와 일요일로 넣었습니다. 더 이른 저녁이나 토요일부터 받을 수도 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
       "source": "https://petrolina.pe.gov.br/wp-content/uploads/2022/03/DECRETO-No-008-TARIFA-TAXI-AMMPLA-ASSINADO.pdf",
       "effective": "2022-01-24",
       "verified": "2026-12-17",
@@ -156996,8 +157153,28 @@
       "timeUnitSec": 12.31,
       "timeFare": 0.1,
       "slowSpeedKmh": 6.88,
-      "surcharges": [],
-      "note": "볼타헤돈다 택시 요금입니다(2026-07-16 기준). 기본 6.75헤알, km당 4.25헤알, 대기 시간당 29.25헤알입니다. 밤과 일요일·공휴일에는 km당 5.25헤알(Bandeira 2)인데 정확한 시간을 확인하지 못해 자동으로 더하지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "surcharges": [
+        {
+          "name": "Bandeira 2",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 23.53,
+          "baseFare": 6.75,
+          "timePercent": 0
+        },
+        {
+          "name": "Bandeira 2 (domingo/feriado)",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 23.53,
+          "baseFare": 6.75,
+          "timePercent": 0
+        }
+      ],
+      "note": "볼타헤돈다 택시 요금입니다(2026-07-16 기준). 기본 6.75헤알, km당 4.25헤알, 대기 시간당 29.25헤알입니다. 밤과 일요일·공휴일에는 km당 5.25헤알(반데이라 2)입니다. 정확한 시작 시간은 확인하지 못해, 브라질 도시들이 가장 많이 쓰는 밤 22~6시와 일요일로 넣었습니다. 더 이른 저녁이나 토요일부터 받을 수도 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
       "source": "https://diariodovale.com.br/destaque/prefeitura-de-volta-redonda-reajusta-tarifas-de-taxi-na-cidade/",
       "effective": "2026-07-16",
       "verified": "2026-12-17",
@@ -157563,8 +157740,28 @@
       "timeUnitSec": 12.62,
       "timeFare": 0.1,
       "slowSpeedKmh": 6.6,
-      "surcharges": [],
-      "note": "페이라지산타나 택시 요금입니다(2026 기준). 기본 5.88헤알, km당 4.32헤알, 대기 시간당 28.52헤알입니다. 밤과 일요일·공휴일에는 km당 5.22헤알(Bandeira 2)인데 정확한 시간을 확인하지 못해 자동으로 더하지 않았습니다. 12월에는 하루 종일 할증 요금(Bandeira 2)을 받을 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "surcharges": [
+        {
+          "name": "Bandeira 2",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 20.84,
+          "baseFare": 5.88,
+          "timePercent": 0
+        },
+        {
+          "name": "Bandeira 2 (domingo/feriado)",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 20.84,
+          "baseFare": 5.88,
+          "timePercent": 0
+        }
+      ],
+      "note": "페이라지산타나 택시 요금입니다(2026 기준). 기본 5.88헤알, km당 4.32헤알, 대기 시간당 28.52헤알입니다. 밤과 일요일·공휴일에는 km당 5.22헤알(반데이라 2)입니다. 정확한 시작 시간은 확인하지 못해, 브라질 도시들이 가장 많이 쓰는 밤 22~6시와 일요일로 넣었습니다. 더 이른 저녁이나 토요일부터 받을 수도 있습니다. 12월에는 하루 종일 할증 요금(Bandeira 2)을 받을 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
       "source": "https://www.acordacidade.com.br/feira-de-santana/prefeitura-autoriza-cobranca-da-bandeira-2-para-taxis-no-mes-de-dezembro-em-feira-de-santana/",
       "effective": "2026",
       "verified": "2026-12-17",
@@ -157813,8 +158010,39 @@
       "timeUnitSec": 14.69,
       "timeFare": 0.1,
       "slowSpeedKmh": 6.28,
-      "surcharges": [],
-      "note": "바우루 택시 요금(참고용)입니다(2016-12-22 기준). 기본 5.50헤알, km당 3.90헤알, 대기 시간당 24.50헤알입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 밤과 일요일·공휴일에는 km당 5.85헤알(Bandeira 2)인데 정확한 시간을 확인하지 못해 자동으로 더하지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "surcharges": [
+        {
+          "name": "Bandeira 2",
+          "startHour": 18,
+          "endHour": 6,
+          "percent": 49.99,
+          "baseFare": 5.5,
+          "timePercent": 0
+        },
+        {
+          "name": "Bandeira 2 (sábado)",
+          "startHour": 13,
+          "endHour": 18,
+          "days": [
+            6
+          ],
+          "percent": 49.99,
+          "baseFare": 5.5,
+          "timePercent": 0
+        },
+        {
+          "name": "Bandeira 2 (domingo/feriado)",
+          "startHour": 6,
+          "endHour": 18,
+          "days": [
+            0
+          ],
+          "percent": 49.99,
+          "baseFare": 5.5,
+          "timePercent": 0
+        }
+      ],
+      "note": "바우루 택시 요금(참고용)입니다(2016-12-22 기준). 기본 5.50헤알, km당 3.90헤알, 대기 시간당 24.50헤알입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 평일 18~6시, 토요일 13시부터, 일요일·공휴일에는 km당 5.85헤알(반데이라 2)입니다(시간은 시 안내). 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
       "source": "https://www2.bauru.sp.gov.br/materia.aspx?n=25158",
       "effective": "2016-12-22",
       "confidence": "low",
@@ -158053,8 +158281,28 @@
       "timeUnitSec": 11.43,
       "timeFare": 0.1,
       "slowSpeedKmh": 7.33,
-      "surcharges": [],
-      "note": "이파칭가 택시 요금입니다(2026-06-09 기준). 기본 7.10헤알, km당 4.30헤알, 대기 시간당 31.50헤알입니다. 밤과 일요일·공휴일에는 km당 5.16헤알(Bandeira 2)인데 정확한 시간을 확인하지 못해 자동으로 더하지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "surcharges": [
+        {
+          "name": "Bandeira 2",
+          "startHour": 23,
+          "endHour": 6,
+          "percent": 20.02,
+          "baseFare": 7.1,
+          "timePercent": 0
+        },
+        {
+          "name": "Bandeira 2 (domingo/feriado)",
+          "startHour": 6,
+          "endHour": 23,
+          "days": [
+            0
+          ],
+          "percent": 20.02,
+          "baseFare": 7.1,
+          "timePercent": 0
+        }
+      ],
+      "note": "이파칭가 택시 요금입니다(2026-06-09 기준). 기본 7.10헤알, km당 4.30헤알, 대기 시간당 31.50헤알입니다. 밤 23~6시와 일요일·공휴일에는 km당 5.16헤알(반데이라 2)입니다. 시간은 1991년 시 규정을 따랐고, 그 뒤에 바뀌었는지는 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
       "source": "https://camaraipatinga.mg.gov.br/normas-juridicas/20420?slug=fixa-os-valores-das-tarifas-do-servico-publico-de-transporte-individual-de-passageiros-servico-de-taxi-no-municipio-de-ipatinga",
       "effective": "2026-06-09",
       "verified": "2026-12-17",
@@ -158097,8 +158345,17 @@
       "timeUnitSec": 22.09,
       "timeFare": 0.1,
       "slowSpeedKmh": 5.43,
-      "surcharges": [],
-      "note": "고베르나도르발라다리스 택시 요금(참고용)입니다(2016 기준). 기본 5.30헤알, km당 3헤알, 대기 시간당 16.30헤알입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 밤과 일요일·공휴일에는 km당 3.60헤알(Bandeira 2)인데 정확한 시간을 확인하지 못해 자동으로 더하지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "surcharges": [
+        {
+          "name": "Bandeira 2",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 19.99,
+          "baseFare": 5.3,
+          "timePercent": 0
+        }
+      ],
+      "note": "고베르나도르발라다리스 택시 요금(참고용)입니다(2016 기준). 기본 5.30헤알, km당 3헤알, 대기 시간당 16.30헤알입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 밤 22~6시에는 km당 3.60헤알(반데이라 2)입니다(시간은 2015년 시 법령). 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
       "source": "https://www.valadares.mg.gov.br/abrir_arquivo.aspx/Decreto_10393_2016?cdLocal=5&arquivo=%7BBE3DDE41-77AB-4BAC-AC88-171AB2BCBBB3%7D.pdf",
       "effective": "2016",
       "confidence": "low",
@@ -158140,8 +158397,28 @@
       "timeUnitSec": 11.25,
       "timeFare": 0.1,
       "slowSpeedKmh": 6.67,
-      "surcharges": [],
-      "note": "타우바테 택시 요금입니다(2023-12-21 기준). 기본 5.50헤알, km당 4.80헤알, 대기 시간당 32헤알입니다. 밤과 일요일·공휴일에는 km당 6.00헤알(Bandeira 2)인데 정확한 시간을 확인하지 못해 자동으로 더하지 않았습니다. 12월에는 하루 종일 할증 요금(Bandeira 2)을 받을 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "surcharges": [
+        {
+          "name": "Bandeira 2",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 24.98,
+          "baseFare": 5.5,
+          "timePercent": 0
+        },
+        {
+          "name": "Bandeira 2 (domingo/feriado)",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 24.98,
+          "baseFare": 5.5,
+          "timePercent": 0
+        }
+      ],
+      "note": "타우바테 택시 요금입니다(2023-12-21 기준). 기본 5.50헤알, km당 4.80헤알, 대기 시간당 32헤알입니다. 밤과 일요일·공휴일에는 km당 6.00헤알(반데이라 2)입니다. 정확한 시작 시간은 확인하지 못해, 브라질 도시들이 가장 많이 쓰는 밤 22~6시와 일요일로 넣었습니다. 더 이른 저녁이나 토요일부터 받을 수도 있습니다. 12월에는 하루 종일 할증 요금(Bandeira 2)을 받을 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
       "source": "https://taubate.sp.gov.br/anexos/decretos/2023/15733%20REAJUSTE%20DA%20TARIFA%20DE%20TAXI.pdf",
       "effective": "2023-12-21",
       "verified": "2026-12-17",
@@ -158248,8 +158525,39 @@
       "timeUnitSec": 10,
       "timeFare": 0.1,
       "slowSpeedKmh": 8.18,
-      "surcharges": [],
-      "note": "상조제두스캄푸스 시 법령(19.452호)이 정한 택시 요금입니다(2023년 11월 1일 시행, 법령 원문 확인): 기본 5.60헤알, km당 4.40헤알, 대기 시간당 36헤알. 밤과 일요일·공휴일에는 km당 5.60헤알(반데이라 2)인데 정확한 시간을 확인하지 못해 자동으로 더하지 않았습니다. 그 뒤에 다시 올랐는지는 확인하지 못했습니다. 짐·호출 같은 추가금은 반영하지 않았습니다.",
+      "surcharges": [
+        {
+          "name": "Bandeira 2",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 27.29,
+          "baseFare": 5.6,
+          "timePercent": 0
+        },
+        {
+          "name": "Bandeira 2 (sábado)",
+          "startHour": 14,
+          "endHour": 22,
+          "days": [
+            6
+          ],
+          "percent": 27.29,
+          "baseFare": 5.6,
+          "timePercent": 0
+        },
+        {
+          "name": "Bandeira 2 (domingo/feriado)",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 27.29,
+          "baseFare": 5.6,
+          "timePercent": 0
+        }
+      ],
+      "note": "상조제두스캄푸스 시 법령(19.452호)이 정한 택시 요금입니다(2023년 11월 1일 시행, 법령 원문 확인): 기본 5.60헤알, km당 4.40헤알, 대기 시간당 36헤알. 밤 22~6시, 토요일 14시부터, 일요일·공휴일에는 km당 5.60헤알(반데이라 2)입니다(시간은 시 교통계획 보고서). 그 뒤에 다시 올랐는지는 확인하지 못했습니다. 짐·호출 같은 추가금은 반영하지 않았습니다.",
       "source": "https://servicos.sjc.sp.gov.br/Legislacao/Arquivos/Decretos/2023/DE_2023_00019452.pdf",
       "effective": "2023-11-01",
       "confidence": "medium",
