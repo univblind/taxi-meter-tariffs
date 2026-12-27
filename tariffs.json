@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 668,
+  "version": 669,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -211254,6 +211254,159 @@
       "verified": "2026-12-22"
     },
     {
+      "id": "RO-CARANSEBES",
+      "country": "RO",
+      "region": "카란세베슈",
+      "regionEn": "CARANSEBEȘ",
+      "population": 27521,
+      "lat": 45.41667,
+      "lng": 22.21667,
+      "radiusKm": 8,
+      "currency": "RON",
+      "symbol": "lei",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.29,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 3.04,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.09,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 10,
+      "surcharges": [
+        {
+          "name": "Tarif noapte 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 12.16,
+          "baseFare": 3.69
+        }
+      ],
+      "note": "카란세베슈 택시 요금입니다(2025년 2월부터): 낮 6~22시 기본 3.29레우, km당 3.29레우, 밤 기본 3.69레우, km당 3.69레우. 다른 콜택시는 낮 3.49레우, 밤 3.99레우입니다. 시 밖은 km당 3.69~3.99레우입니다. 대기 요금은 루마니아에서 흔한 방식대로 시간당 km 요금의 10배로 보았습니다.",
+      "source": "https://vestim.ro/tarife-noi-la-taxi-in-caransebes/",
+      "effective": "2025-02",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Caraș-Severin County",
+          "Caraș-Severin",
+          "Caras-Severin"
+        ],
+        "cities": [
+          "Caransebeș",
+          "Caransebeş",
+          "Caransebes"
+        ]
+      }
+    },
+    {
+      "id": "RO-SLOBOZIA",
+      "country": "RO",
+      "region": "슬로보지아",
+      "regionEn": "SLOBOZIA",
+      "population": 41550,
+      "lat": 44.5647,
+      "lng": 27.3633,
+      "radiusKm": 8,
+      "currency": "RON",
+      "symbol": "lei",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 2.86,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.03,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 10,
+      "surcharges": [
+        {
+          "name": "Tarif noapte 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 3.5
+        }
+      ],
+      "note": "슬로보지아 시가 2022년 택시 규정에서 정한 최고 요금입니다: 기본 3.50레우, 낮 km당 3.50레우, 밤 km당 5.25레우, 대기 시간당 35레우. 규정 문서는 검색 결과에 실린 내용으로 확인했습니다. 회사가 이보다 싸게 받을 수 있고, 그 뒤 올랐는지는 확인하지 못했으니 차 문에 적힌 값을 확인하세요.",
+      "source": "https://municipiulslobozia.ro/",
+      "effective": "2022-09",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Ialomița County",
+          "Ialomița",
+          "Ialomita"
+        ],
+        "cities": [
+          "Slobozia"
+        ]
+      }
+    },
+    {
+      "id": "RO-DROBETA",
+      "country": "RO",
+      "region": "드로베타투르누세베린",
+      "regionEn": "DROBETA-TURNU SEVERIN",
+      "population": 79865,
+      "lat": 44.62693,
+      "lng": 22.65288,
+      "radiusKm": 9,
+      "currency": "RON",
+      "symbol": "lei",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 2.94,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.06,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 10,
+      "surcharges": [
+        {
+          "name": "Tarif noapte 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 41.18,
+          "baseFare": 3.4
+        }
+      ],
+      "note": "드로베타투르누세베린 시의회에 올라온 2022년 12월 최고 요금안입니다: 기본 3.40레우, 낮 km당 3.40레우, 밤 km당 4.80레우. 의결됐는지, 그 뒤 올랐는지는 확인하지 못했습니다. 대기 요금은 루마니아에서 흔한 방식대로 시간당 km 요금의 10배로 보았습니다. 차 문에 적힌 값을 확인하세요.",
+      "source": "https://emol.ro/drobeta-turnuseverin-mh/registru-phcl/86696",
+      "effective": "2022-12",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Mehedinți County",
+          "Mehedinți",
+          "Mehedinti"
+        ],
+        "cities": [
+          "Drobeta-Turnu Severin",
+          "Drobeta Turnu Severin"
+        ]
+      }
+    },
+    {
       "id": "BG-SMOLYAN",
       "country": "BG",
       "region": "스몰랸",
@@ -211348,6 +211501,104 @@
         "cities": [
           "Pamporovo",
           "Пампорово"
+        ]
+      }
+    },
+    {
+      "id": "BG-GOTSEDELCHEV",
+      "country": "BG",
+      "region": "고체델체프",
+      "regionEn": "GOTSE DELCHEV",
+      "population": 20522,
+      "lat": 41.56667,
+      "lng": 23.73333,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 0,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 12.99,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Нощна тарифа 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 32.47
+        }
+      ],
+      "note": "고체델체프 시의회가 정한 2026년 최고 요금입니다(2025년 12월 22일 결정 613호): km당 낮 0.77유로, 밤 1.02유로. 최저는 낮 0.51유로, 밤 0.87유로입니다. 밤 시간대는 불가리아에서 흔한 22~6시로 보았습니다. 기본요금과 대기 요금은 결정문에서 찾지 못해 넣지 않았으니, 실제로는 기본요금만큼 더 나옵니다.",
+      "source": "https://os.gotsedelchev.bg/documents/2026/06/%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D0%B5-%E2%84%96-613-%D0%BE%D1%82-22-12-2025-%D0%B3.pdf",
+      "effective": "2026-01-01",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Blagoevgrad",
+          "Благоевград"
+        ],
+        "cities": [
+          "Gotse Delchev",
+          "Гоце Делчев"
+        ]
+      }
+    },
+    {
+      "id": "BG-PETRICH",
+      "country": "BG",
+      "region": "페트리치",
+      "regionEn": "PETRICH",
+      "population": 30722,
+      "lat": 41.39846,
+      "lng": 23.20702,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 0,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 12.99,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Нощна тарифа 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 6.49
+        }
+      ],
+      "note": "페트리치 시의회가 정한 최고 요금입니다(2025년 1월 1일부터): km당 낮 1.50레프(0.77유로), 밤 1.60레프(0.82유로). 최저는 낮 0.70레프, 밤 0.75레프입니다. 밤 시간대는 불가리아에서 흔한 22~6시로 보았습니다. 기본요금과 대기 요금은 확인하지 못해 넣지 않았으니, 실제로는 기본요금만큼 더 나옵니다. 2026년에 다시 올랐는지는 확인하지 못했습니다.",
+      "source": "https://pirinsko.com/vdignaha-tarifite-na-taksitata-v-petrich-147228/",
+      "effective": "2025-01-01",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Blagoevgrad",
+          "Благоевград"
+        ],
+        "cities": [
+          "Petrich",
+          "Петрич"
         ]
       }
     },
@@ -218475,6 +218726,50 @@
       }
     },
     {
+      "id": "EE-VILJANDI",
+      "country": "EE",
+      "region": "빌랸디",
+      "regionEn": "VILJANDI",
+      "population": 17407,
+      "lat": 58.36319,
+      "lng": 25.59159,
+      "radiusKm": 9,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 10,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.8,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 20,
+      "minFare": 4,
+      "surcharges": [],
+      "note": "빌랸디 택시(Viljandi Takso) 공시 요금입니다(2026년 12월 확인, 언제부터인지는 적혀 있지 않음): 기본 1유로, km당 1유로, 대기 시간당 20유로, 최소 4유로. 다른 회사 Elektest는 km당 낮 1.00유로, 저녁 7시~아침 7시 1.15유로, 대기 시간당 15유로, 최소 4유로입니다. 에스토니아는 회사가 요금을 정하니 차창의 요금표를 확인하세요.",
+      "source": "http://www.viljanditakso.ee/",
+      "source2": "https://elektest.ee/takso/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Viljandi County",
+          "Viljandimaa",
+          "Viljandi maakond",
+          "Viljandi"
+        ],
+        "cities": [
+          "Viljandi"
+        ]
+      }
+    },
+    {
       "currency": "EUR",
       "symbol": "€",
       "symbolAfter": true,
@@ -219148,6 +219443,94 @@
           "Златибор",
           "Čajetina",
           "Чајетина"
+        ]
+      }
+    },
+    {
+      "id": "RS-LOZNICA",
+      "country": "RS",
+      "region": "로즈니차",
+      "regionEn": "LOZNICA",
+      "population": 19515,
+      "lat": 44.53118,
+      "lng": 19.24267,
+      "radiusKm": 8,
+      "currency": "RSD",
+      "symbol": "din",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 200,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 50,
+          "fare": 5
+        }
+      ],
+      "timeUnitSec": 25.71,
+      "timeFare": 5,
+      "slowSpeedKmh": 7,
+      "surcharges": [],
+      "note": "로즈니차 택시 회사 City Taxi의 공시 요금입니다(2026년 12월 확인): 기본 200디나르, km당 100디나르, 대기 시간당 700디나르. 로즈니차 택시 조합이 정한 값이라고 합니다. 다른 회사 Halo Taxi는 1요금 기본 150디나르에 km당 80디나르, 2요금 첫 1km까지 250디나르에 km당 100디나르입니다.",
+      "source": "https://www.taxiloznica.rs/en/",
+      "source2": "https://www.halotaxiloznica.com/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Mačva",
+          "Mačvanski okrug",
+          "Macva",
+          "Central Serbia",
+          "Serbia"
+        ],
+        "cities": [
+          "Loznica",
+          "Лозница"
+        ]
+      }
+    },
+    {
+      "id": "RS-APATIN",
+      "country": "RS",
+      "region": "아파틴",
+      "regionEn": "APATIN",
+      "population": 18320,
+      "lat": 45.6726,
+      "lng": 18.978,
+      "radiusKm": 8,
+      "currency": "RSD",
+      "symbol": "din",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 300,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 71.43,
+          "fare": 5
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "아파틴 관광청이 안내하는 구역별 정액 요금으로 어림했습니다(2026년 12월 확인): 시내 300디나르, 시 물놀이장 400, 바냐 주나코비치 500, 롬스코 나셀레 400, 쿠푸시나·스빌로예보·프리그레비차 800, 손타·솜보르 1,200디나르. 앱은 처음 3km를 300디나르로 보고 그 뒤는 거리에 맞춰 늘립니다. 타기 전에 목적지 값을 물어보세요.",
+      "source": "https://www.apatin.org.rs/put-i-transporti/taksi-sluzba/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Vojvodina",
+          "Војводина",
+          "West Bačka",
+          "Zapadnobački okrug"
+        ],
+        "cities": [
+          "Apatin",
+          "Апатин"
         ]
       }
     },
@@ -221351,6 +221734,170 @@
         ]
       },
       "verified": "2026-12-22"
+    },
+    {
+      "id": "CA-PRINCEALBERT",
+      "country": "CA",
+      "region": "프린스앨버트(서스캐처원)",
+      "regionEn": "PRINCE ALBERT",
+      "population": 35102,
+      "lat": 53.20008,
+      "lng": -105.76772,
+      "radiusKm": 12,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 33,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 7.5,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 15.84,
+      "surcharges": [],
+      "note": "서스캐처원주 프린스앨버트 택시 회사 Checker & Family Taxi의 공시 요금입니다(2026년 12월 확인): 처음 33m까지 3.50캐나다달러, 33m마다 0.10달러(km당 약 3.03달러), 대기 시간당 48달러. 2022년 시의회 자료의 요금과 같습니다.",
+      "source": "https://checkerfamilytaxi.ca/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Saskatchewan",
+          "SK"
+        ],
+        "cities": [
+          "Prince Albert"
+        ]
+      }
+    },
+    {
+      "id": "CA-PEMBROKE",
+      "country": "CA",
+      "region": "펨브로크·페타와와(온타리오)",
+      "regionEn": "PEMBROKE PETAWAWA",
+      "population": 13882,
+      "lat": 45.81681,
+      "lng": -77.11616,
+      "radiusKm": 18,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5.5,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 30.3,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 15,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 7.27,
+      "surcharges": [],
+      "note": "온타리오주 펨브로크 시 조례(2023-88)가 정한 최고 요금입니다: 첫 1km까지 5.50캐나다달러, 이후 km당 3.30달러, 대기 시간당 24달러. 가까운 페타와와는 따로 정한 요금표를 찾지 못해 펨브로크 요금으로 어림합니다.",
+      "source": "https://www.pembroke.ca/media/bekdqsjb/taxi-by-law-2023-88.pdf",
+      "effective": "2023",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Ontario",
+          "ON"
+        ],
+        "cities": [
+          "Pembroke",
+          "Petawawa",
+          "Laurentian Valley"
+        ]
+      }
+    },
+    {
+      "id": "CA-YORKTON",
+      "country": "CA",
+      "region": "욕턴(서스캐처원)",
+      "regionEn": "YORKTON",
+      "population": 16343,
+      "lat": 51.2167,
+      "lng": -102.46766,
+      "radiusKm": 12,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 10,
+      "baseDistanceM": 6000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 83.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "서스캐처원주 욕턴 택시 회사들의 공시 요금입니다(2026년 12월 확인): 시내 어디든 정액 10캐나다달러(BlueStar Taxi, Skyrides). 시외는 Skyrides가 km당 1.20달러부터, 리자이나까지 180달러입니다. 앱은 약 6km까지를 시내로 보고 어림합니다. 정액이라 신호에 서 있는 시간은 넣지 않았습니다.",
+      "source": "https://bluestartaxi.ca/",
+      "source2": "https://skyrides.me/pricing-plan/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Saskatchewan",
+          "SK"
+        ],
+        "cities": [
+          "Yorkton"
+        ]
+      }
+    },
+    {
+      "id": "CA-CHARLOTTETOWN",
+      "country": "CA",
+      "region": "샬럿타운(프린스에드워드아일랜드)",
+      "regionEn": "CHARLOTTETOWN",
+      "population": 38809,
+      "lat": 46.23459,
+      "lng": -63.1256,
+      "radiusKm": 14,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 8.5,
+      "baseDistanceM": 4000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 50,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "프린스에드워드아일랜드주 샬럿타운 택시 회사의 공시 요금으로 어림했습니다(2026년 12월 확인): 시내 8.50캐나다달러부터(구역에 따라 다름), 시외는 km당 2달러. 앱은 약 4km까지를 8.50달러로 봅니다. 공항에서 탈 때는 따로 정한 값이 있어 샬럿타운 23달러, 스트랫퍼드·콘월 35달러, 그 밖은 km당 2.50달러입니다(2026년 11월부터). 크루즈 부두에서 시내는 10달러입니다. 타기 전에 값을 확인하세요.",
+      "source": "https://www.charlottetowntaxi.ca/taxi/",
+      "source2": "https://flyyyg.com/public-notice-updated-taxi-fares-at-yyg/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Prince Edward Island",
+          "PE",
+          "Île-du-Prince-Édouard"
+        ],
+        "cities": [
+          "Charlottetown",
+          "Stratford",
+          "Cornwall"
+        ]
+      }
     },
     {
       "id": "US-TRICITIES-WA",
@@ -224587,6 +225134,285 @@
       }
     },
     {
+      "id": "US-VICTORIA-TX",
+      "country": "US",
+      "region": "빅토리아(텍사스)",
+      "regionEn": "VICTORIA",
+      "population": 67574,
+      "lat": 28.80527,
+      "lng": -97.0036,
+      "radiusKm": 14,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 53.64,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 16.09,
+      "surcharges": [],
+      "note": "텍사스주 빅토리아 시의회가 2022년 5월에 다룬 택시 요금 조례(2022-68호)의 값입니다: 기본 3.00달러, 12분의 1마일마다 0.25달러(마일당 3.00달러), 대기 15분 7.50달러. 최종 의결은 확인하지 못했고, 그 전 요금은 기본 2.50달러에 마일당 2.40달러였습니다.",
+      "source": "https://victoriatx.civicweb.net/document/40886/?record=false&voting=false",
+      "effective": "2022-05",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Texas",
+          "TX"
+        ],
+        "cities": [
+          "Victoria"
+        ]
+      }
+    },
+    {
+      "id": "US-SHERMAN-TX",
+      "country": "US",
+      "region": "셔먼·데니슨(텍사스)",
+      "regionEn": "SHERMAN DENISON",
+      "population": 40667,
+      "lat": 33.63566,
+      "lng": -96.60888,
+      "radiusKm": 12,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 10,
+      "baseDistanceM": 6437,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 67.06,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "텍사스주 셔먼·데니슨 택시 회사들(City Cab of Sherman, Texoma Taxi)이 내건 시내 정액 10달러로 어림했습니다. 검색 결과에 실린 내용으로 확인했습니다. 약 4마일을 넘으면 다른 회사(Sherman Airport Taxi)의 마일당 2.40달러를 더합니다. 타기 전에 값을 확인하세요.",
+      "source": "https://www.texomataxi.com/taxi-denison-tx",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Texas",
+          "TX"
+        ],
+        "cities": [
+          "Sherman",
+          "Denison"
+        ],
+        "exclude": [
+          "Sherman Oaks"
+        ]
+      }
+    },
+    {
+      "id": "US-BARTLESVILLE",
+      "country": "US",
+      "region": "바틀즈빌(오클라호마)",
+      "regionEn": "BARTLESVILLE",
+      "population": 36595,
+      "lat": 36.74731,
+      "lng": -95.98082,
+      "radiusKm": 14,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 10,
+      "baseDistanceM": 8047,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 80.47,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "오클라호마주 바틀즈빌 택시 회사 VIP Taxi가 공시한 요금입니다: 처음 5마일까지 10달러, 이후 마일당 2달러. 검색 결과에 실린 내용으로 확인했습니다. 대기 요금은 나와 있지 않습니다.",
+      "source": "https://vip-taxi-rides.lovable.app/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Oklahoma",
+          "OK"
+        ],
+        "cities": [
+          "Bartlesville"
+        ]
+      }
+    },
+    {
+      "id": "US-FARIBAULT",
+      "country": "US",
+      "region": "패리보(미네소타)",
+      "regionEn": "FARIBAULT",
+      "population": 23650,
+      "lat": 44.29496,
+      "lng": -93.26883,
+      "radiusKm": 10,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 15,
+      "baseDistanceM": 6437,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 80.47,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "미네소타주 패리보의 First Choice Shuttle이 공시한 요금입니다(2026년 12월 확인): 시내 편도 1명 15달러, 시 경계부터 마일당 2달러를 더합니다. 미터 택시가 아니라 불러서 타는 셔틀이며, 함께 타는 사람마다 요금이 따로 붙습니다. 앱은 약 4마일까지를 시내로 보고 어림합니다.",
+      "source": "https://youarriveontime.com/faribault-shuttle/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Minnesota",
+          "MN"
+        ],
+        "cities": [
+          "Faribault"
+        ]
+      }
+    },
+    {
+      "id": "US-WARRENSBURG-MO",
+      "country": "US",
+      "region": "워런스버그(미주리)",
+      "regionEn": "WARRENSBURG",
+      "population": 19927,
+      "lat": 38.76279,
+      "lng": -93.73605,
+      "radiusKm": 10,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 8,
+      "baseDistanceM": 4828,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 67.06,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "미주리주 워런스버그 택시 회사가 공시한 요금입니다(2026년 12월 확인): 워런스버그 시내 정액 8달러, 시외는 10달러에 마일당 1.50달러를 더합니다. 앱은 약 3마일까지를 시내로 보고, 그 뒤는 시외 요금(10마일 25달러)에 닿도록 늘립니다. 타기 전에 값을 확인하세요.",
+      "source": "https://warrensburgtaxi.com/rates.html",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Missouri",
+          "MO"
+        ],
+        "cities": [
+          "Warrensburg"
+        ]
+      }
+    },
+    {
+      "id": "US-SEDALIA",
+      "country": "US",
+      "region": "세달리아(미주리)",
+      "regionEn": "SEDALIA",
+      "population": 21516,
+      "lat": 38.70446,
+      "lng": -93.22826,
+      "radiusKm": 10,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 10,
+      "baseDistanceM": 4828,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 75.2,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "미주리주 세달리아 시내 요금입니다(워런스버그 택시 회사 공시, 2026년 12월 확인): 시내 정액 10달러, 시외는 10달러에 마일당 1.50달러를 더합니다. 앱은 약 3마일까지를 시내로 보고, 그 뒤는 시외 요금(10마일 25달러)에 닿도록 늘립니다. 타기 전에 값을 확인하세요.",
+      "source": "https://warrensburgtaxi.com/rates.html",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Missouri",
+          "MO"
+        ],
+        "cities": [
+          "Sedalia"
+        ]
+      }
+    },
+    {
+      "id": "US-FORTDODGE",
+      "country": "US",
+      "region": "포트도지(아이오와)",
+      "regionEn": "FORT DODGE",
+      "population": 24649,
+      "lat": 42.49747,
+      "lng": -94.16802,
+      "radiusKm": 10,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 13,
+      "baseDistanceM": 4828,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 80.47,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "아이오와주 포트도지 택시 회사 Quick Cabs가 공지한 요금입니다(2026년 5월부터): 시내 편도 13달러, 추가 승객 1명당 3달러, 들르는 곳마다 3달러, 시 밖은 13달러에 마일당 2달러를 더합니다. 회사의 소셜미디어 글이 검색 결과에 실린 내용으로 확인했습니다. 앱은 약 3마일까지를 시내로 봅니다.",
+      "source": "https://www.facebook.com/p/Quick-Cabs-100054981862517/",
+      "effective": "2026-05-01",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Iowa",
+          "IA"
+        ],
+        "cities": [
+          "Fort Dodge"
+        ]
+      }
+    },
+    {
       "id": "MX-CHETUMAL",
       "country": "MX",
       "region": "체투말",
@@ -224631,7 +225457,7 @@
     {
       "id": "TH-R-PROVINCES",
       "country": "TH",
-      "region": "태국 지방(춤폰·펫차부리·쁘라쭈압)",
+      "region": "태국 지방(따로 정한 요금이 없는 곳)",
       "regionEn": "THAILAND PROVINCES",
       "lat": 11.1,
       "lng": 99.1797,
@@ -224675,7 +225501,232 @@
           "Prachuap Khiri Khan",
           "ประจวบคีรีขันธ์",
           "Changwat Prachuap Khiri Khan",
-          "Chang Wat Prachuap Khiri Khan"
+          "Chang Wat Prachuap Khiri Khan",
+          "Ratchaburi",
+          "ราชบุรี",
+          "Changwat Ratchaburi",
+          "Chang Wat Ratchaburi",
+          "จังหวัดราชบุรี",
+          "Kanchanaburi",
+          "กาญจนบุรี",
+          "Changwat Kanchanaburi",
+          "Chang Wat Kanchanaburi",
+          "จังหวัดกาญจนบุรี",
+          "Suphan Buri",
+          "สุพรรณบุรี",
+          "Changwat Suphan Buri",
+          "Chang Wat Suphan Buri",
+          "จังหวัดสุพรรณบุรี",
+          "Samut Songkhram",
+          "สมุทรสงคราม",
+          "Changwat Samut Songkhram",
+          "Chang Wat Samut Songkhram",
+          "จังหวัดสมุทรสงคราม",
+          "Chachoengsao",
+          "ฉะเชิงเทรา",
+          "Changwat Chachoengsao",
+          "Chang Wat Chachoengsao",
+          "จังหวัดฉะเชิงเทรา",
+          "Prachin Buri",
+          "ปราจีนบุรี",
+          "Changwat Prachin Buri",
+          "Chang Wat Prachin Buri",
+          "จังหวัดปราจีนบุรี",
+          "Nakhon Nayok",
+          "นครนายก",
+          "Changwat Nakhon Nayok",
+          "Chang Wat Nakhon Nayok",
+          "จังหวัดนครนายก",
+          "Sa Kaeo",
+          "สระแก้ว",
+          "Changwat Sa Kaeo",
+          "Chang Wat Sa Kaeo",
+          "จังหวัดสระแก้ว",
+          "Chanthaburi",
+          "จันทบุรี",
+          "Changwat Chanthaburi",
+          "Chang Wat Chanthaburi",
+          "จังหวัดจันทบุรี",
+          "Trat",
+          "ตราด",
+          "Changwat Trat",
+          "Chang Wat Trat",
+          "จังหวัดตราด",
+          "Lopburi",
+          "ลพบุรี",
+          "Changwat Lopburi",
+          "Chang Wat Lopburi",
+          "จังหวัดลพบุรี",
+          "Sing Buri",
+          "สิงห์บุรี",
+          "Changwat Sing Buri",
+          "Chang Wat Sing Buri",
+          "จังหวัดสิงห์บุรี",
+          "Ang Thong",
+          "อ่างทอง",
+          "Changwat Ang Thong",
+          "Chang Wat Ang Thong",
+          "จังหวัดอ่างทอง",
+          "Chai Nat",
+          "ชัยนาท",
+          "Changwat Chai Nat",
+          "Chang Wat Chai Nat",
+          "จังหวัดชัยนาท",
+          "Uthai Thani",
+          "อุทัยธานี",
+          "Changwat Uthai Thani",
+          "Chang Wat Uthai Thani",
+          "จังหวัดอุทัยธานี",
+          "Kamphaeng Phet",
+          "กำแพงเพชร",
+          "Changwat Kamphaeng Phet",
+          "Chang Wat Kamphaeng Phet",
+          "จังหวัดกำแพงเพชร",
+          "Tak",
+          "ตาก",
+          "Changwat Tak",
+          "Chang Wat Tak",
+          "จังหวัดตาก",
+          "Sukhothai",
+          "สุโขทัย",
+          "Changwat Sukhothai",
+          "Chang Wat Sukhothai",
+          "จังหวัดสุโขทัย",
+          "Phichit",
+          "พิจิตร",
+          "Changwat Phichit",
+          "Chang Wat Phichit",
+          "จังหวัดพิจิตร",
+          "Phetchabun",
+          "เพชรบูรณ์",
+          "Changwat Phetchabun",
+          "Chang Wat Phetchabun",
+          "จังหวัดเพชรบูรณ์",
+          "Uttaradit",
+          "อุตรดิตถ์",
+          "Changwat Uttaradit",
+          "Chang Wat Uttaradit",
+          "จังหวัดอุตรดิตถ์",
+          "Phrae",
+          "แพร่",
+          "Changwat Phrae",
+          "Chang Wat Phrae",
+          "จังหวัดแพร่",
+          "Nan",
+          "น่าน",
+          "Changwat Nan",
+          "Chang Wat Nan",
+          "จังหวัดน่าน",
+          "Phayao",
+          "พะเยา",
+          "Changwat Phayao",
+          "Chang Wat Phayao",
+          "จังหวัดพะเยา",
+          "Lamphun",
+          "ลำพูน",
+          "Changwat Lamphun",
+          "Chang Wat Lamphun",
+          "จังหวัดลำพูน",
+          "Mae Hong Son",
+          "แม่ฮ่องสอน",
+          "Changwat Mae Hong Son",
+          "Chang Wat Mae Hong Son",
+          "จังหวัดแม่ฮ่องสอน",
+          "Loei",
+          "เลย",
+          "Changwat Loei",
+          "Chang Wat Loei",
+          "จังหวัดเลย",
+          "Nong Khai",
+          "หนองคาย",
+          "Changwat Nong Khai",
+          "Chang Wat Nong Khai",
+          "จังหวัดหนองคาย",
+          "Bueng Kan",
+          "บึงกาฬ",
+          "Changwat Bueng Kan",
+          "Chang Wat Bueng Kan",
+          "จังหวัดบึงกาฬ",
+          "Nong Bua Lamphu",
+          "หนองบัวลำภู",
+          "Changwat Nong Bua Lamphu",
+          "Chang Wat Nong Bua Lamphu",
+          "จังหวัดหนองบัวลำภู",
+          "Nakhon Phanom",
+          "นครพนม",
+          "Changwat Nakhon Phanom",
+          "Chang Wat Nakhon Phanom",
+          "จังหวัดนครพนม",
+          "Mukdahan",
+          "มุกดาหาร",
+          "Changwat Mukdahan",
+          "Chang Wat Mukdahan",
+          "จังหวัดมุกดาหาร",
+          "Kalasin",
+          "กาฬสินธุ์",
+          "Changwat Kalasin",
+          "Chang Wat Kalasin",
+          "จังหวัดกาฬสินธุ์",
+          "Maha Sarakham",
+          "มหาสารคาม",
+          "Changwat Maha Sarakham",
+          "Chang Wat Maha Sarakham",
+          "จังหวัดมหาสารคาม",
+          "Yasothon",
+          "ยโสธร",
+          "Changwat Yasothon",
+          "Chang Wat Yasothon",
+          "จังหวัดยโสธร",
+          "Amnat Charoen",
+          "อำนาจเจริญ",
+          "Changwat Amnat Charoen",
+          "Chang Wat Amnat Charoen",
+          "จังหวัดอำนาจเจริญ",
+          "Si Sa Ket",
+          "ศรีสะเกษ",
+          "Changwat Si Sa Ket",
+          "Chang Wat Si Sa Ket",
+          "จังหวัดศรีสะเกษ",
+          "Chaiyaphum",
+          "ชัยภูมิ",
+          "Changwat Chaiyaphum",
+          "Chang Wat Chaiyaphum",
+          "จังหวัดชัยภูมิ",
+          "Ranong",
+          "ระนอง",
+          "Changwat Ranong",
+          "Chang Wat Ranong",
+          "จังหวัดระนอง",
+          "Phang Nga",
+          "พังงา",
+          "Changwat Phang Nga",
+          "Chang Wat Phang Nga",
+          "จังหวัดพังงา",
+          "Satun",
+          "สตูล",
+          "Changwat Satun",
+          "Chang Wat Satun",
+          "จังหวัดสตูล",
+          "Phatthalung",
+          "พัทลุง",
+          "Changwat Phatthalung",
+          "Chang Wat Phatthalung",
+          "จังหวัดพัทลุง",
+          "Pattani",
+          "ปัตตานี",
+          "Changwat Pattani",
+          "Chang Wat Pattani",
+          "จังหวัดปัตตานี",
+          "Yala",
+          "ยะลา",
+          "Changwat Yala",
+          "Chang Wat Yala",
+          "จังหวัดยะลา",
+          "Narathiwat",
+          "นราธิวาส",
+          "Changwat Narathiwat",
+          "Chang Wat Narathiwat",
+          "จังหวัดนราธิวาส"
         ],
         "exclude": [
           "Cha-am",
@@ -224689,8 +225740,7 @@
         ],
         "rural": true,
         "manual": true
-      },
-      "population": 400000
+      }
     },
     {
       "id": "MX-R-YUCATAN",
@@ -226110,6 +227160,179 @@
         ],
         "cities": [
           "Zgierz"
+        ]
+      }
+    },
+    {
+      "id": "PL-AUGUSTOW",
+      "country": "PL",
+      "region": "아우구스투프",
+      "regionEn": "AUGUSTÓW",
+      "population": 29752,
+      "lat": 53.84321,
+      "lng": 22.97979,
+      "radiusKm": 8,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 12,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 20,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 12,
+          "timePercent": 0
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 12,
+          "timePercent": 0
+        }
+      ],
+      "note": "아우구스투프 택시 회사 Super Taxi의 공시 요금입니다(2026년 12월 확인): 첫 1km까지 12즈워티, 이후 km당 3즈워티, 밤 22~6시와 일요일·공휴일 km당 4.50즈워티, 대기 시간당 60즈워티. 시 밖은 km당 6즈워티(밤 9즈워티)입니다. 언제부터인지 적혀 있지 않으니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://www.supertaxi3333.pl/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Podlasie",
+          "Podlaskie Voivodeship",
+          "Podlaskie",
+          "Województwo podlaskie"
+        ],
+        "cities": [
+          "Augustów",
+          "Augustow"
+        ]
+      }
+    },
+    {
+      "id": "PL-SUWALKI",
+      "country": "PL",
+      "region": "수바우키",
+      "regionEn": "SUWAŁKI",
+      "population": 69222,
+      "lat": 54.11175,
+      "lng": 22.93087,
+      "radiusKm": 9,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 10,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "수바우키 시의회가 2021년 말에 정한 요금입니다(2022년부터): 첫 1km까지 10즈워티, 이후 km당 3즈워티. 밤·휴일 요금과 대기 요금은 확인하지 못해 넣지 않았으니, 밤과 일요일에는 이보다 더 나옵니다(폴란드에서는 보통 1.5배). 그 뒤 올랐는지는 확인하지 못했습니다.",
+      "source": "https://www.suwalki24.pl/mobile/article/1,w-suwalkach-od-2022-roku-drozej-za-parkowanie-przejazdy-autobusami-i-taksowkami-za-odbior-smieci",
+      "effective": "2022",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Podlasie",
+          "Podlaskie Voivodeship",
+          "Podlaskie",
+          "Województwo podlaskie"
+        ],
+        "cities": [
+          "Suwałki",
+          "Suwalki"
+        ]
+      }
+    },
+    {
+      "id": "PL-CIECHANOW",
+      "country": "PL",
+      "region": "치에하누프",
+      "regionEn": "CIECHANÓW",
+      "population": 46438,
+      "lat": 52.88141,
+      "lng": 20.61996,
+      "radiusKm": 8,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 41.67,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 16.67,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 7,
+          "timePercent": 0
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 7,
+          "timePercent": 0
+        }
+      ],
+      "note": "치에하누프 택시 회사(taxiciechanow.pl)의 공시 요금입니다: 기본 7즈워티, km당 2.40즈워티, 밤 22~6시와 일요일·공휴일 km당 3.60즈워티, 대기 시간당 40즈워티. 회사 사이트가 열리지 않아 검색 결과에 실린 내용으로 확인했습니다. 다른 회사는 기본요금 없이 km당 2즈워티라고 광고합니다. 차에 붙은 요금표를 확인하세요.",
+      "source": "https://taxiciechanow.pl/",
+      "source2": "https://www.ciechanow-taxi.pl/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Masovian Voivodeship",
+          "Mazowieckie",
+          "Województwo mazowieckie",
+          "Mazovia",
+          "Masovia",
+          "Mazowsze"
+        ],
+        "cities": [
+          "Ciechanów",
+          "Ciechanow"
         ]
       }
     },
@@ -228568,6 +229791,58 @@
       }
     },
     {
+      "id": "MK-GEVGELIJA",
+      "country": "MK",
+      "region": "게브겔리야",
+      "regionEn": "GEVGELIJA",
+      "population": 20664,
+      "lat": 41.14289,
+      "lng": 22.50108,
+      "radiusKm": 7,
+      "currency": "MKD",
+      "symbol": "ден",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 80,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 30.3,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 10,
+      "timeFare": 1,
+      "slowSpeedKmh": 10.91,
+      "surcharges": [
+        {
+          "name": "Ноќна тарифа 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 6.06,
+          "baseFare": 90
+        }
+      ],
+      "note": "게브겔리야 시의회가 2022년 3월에 정한 택시 요금입니다: 기본 80데나르(첫 1km 포함으로 봄), 이후 km당 33데나르, 대기 1분 6데나르. 밤 22~6시는 기본 90데나르, km당 35데나르이고, 공휴일은 기본 100데나르, km당 40데나르입니다(공휴일은 반영하지 않음). 뉴스 통신사 기사가 검색 결과에 실린 내용으로 확인했으며, 그 뒤 올랐는지는 확인하지 못했습니다.",
+      "source": "https://mia.mk/%D0%B3%D0%B5%D0%B2%D0%B3%D0%B5%D0%BB%D0%B8%D1%81%D0%BA%D0%B8%D1%82%D0%B5-%D1%81%D0%BE%D0%B2%D0%B5%D1%82%D0%BD%D0%B8%D1%86%D0%B8-%D0%B4%D0%BE%D0%BD%D0%B5%D1%81%D0%BE%D0%B0-%D0%BE%D0%B4%D0%BB%D1%83/",
+      "effective": "2022-03",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Gevgelija",
+          "Гевгелија",
+          "Southeastern",
+          "Југоисточен"
+        ],
+        "cities": [
+          "Gevgelija",
+          "Гевгелија"
+        ]
+      }
+    },
+    {
       "id": "BE-TURNHOUT",
       "country": "BE",
       "region": "튀른하우트",
@@ -229690,6 +230965,47 @@
         ],
         "cities": [
           "Daugavpils"
+        ]
+      }
+    },
+    {
+      "id": "LV-VENTSPILS",
+      "country": "LV",
+      "region": "벤츠필스",
+      "regionEn": "VENTSPILS",
+      "population": 32723,
+      "lat": 57.39485,
+      "lng": 21.56121,
+      "radiusKm": 10,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 7.41,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 2.4,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 11.11,
+      "minFare": 6,
+      "surcharges": [],
+      "note": "벤츠필스 택시 회사 Fortūna 2의 공시 요금입니다(2026년 12월 확인): 기본 3.00유로, km당 0.85유로에 분당 0.25유로가 함께 올라가고 최소 6유로입니다. 시속 30km로 달린다고 보고 km당 1.35유로로 계산합니다. 다른 회사 Ventspils Taxi는 기본 3.00유로, km당 0.70유로, 분당 0.15유로, 최소 5유로로 더 쌉니다.",
+      "source": "https://www.taxi-ventspils.lv/",
+      "source2": "https://www.ventspilstaxi.lv/taxi-pakalpojumi",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Ventspils"
+        ],
+        "cities": [
+          "Ventspils"
         ]
       }
     },
