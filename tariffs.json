@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 675,
+  "version": 676,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -124123,10 +124123,10 @@
           "minFare": 4.25
         }
       ],
-      "note": "자체 시내 요금이 없는 카나리아 제도 시·읍에서 쓰는 주 정부의 시외(interurbano, T3) 택시 최고 요금입니다(2023-03-25 시행). 낮 06~22시는 최저 3.85유로에 1,500m가 포함되고 이후 km당 1.35유로, 대기 시간당 18.50유로이며, 밤 22~06시와 일요일·공휴일은 최저 4.25유로, km당 1.55유로입니다. 빈 차로 돌아오는 거리는 따로 받지 않으며, 공항·항구 2.10유로와 콜택시 0.60유로 추가금은 반영하지 않았습니다.",
+      "note": "자체 시내 요금이 없는 카나리아 제도 시·읍에서 쓰는 주 정부의 시외(interurbano, T3) 택시 최고 요금입니다(2023-03-25 시행). 낮 06~22시는 최저 3.85유로에 1,500m가 포함되고 이후 km당 1.35유로, 대기 시간당 18.50유로이며, 밤 22~06시와 일요일·공휴일은 최저 4.25유로, km당 1.55유로입니다. 빈 차로 돌아오는 거리는 따로 받지 않으며, 공항·항구 2.10유로와 콜택시 0.60유로 추가금은 반영하지 않았습니다. 모간, 파하라, 라올리바, 산바르톨로메(란사로테), 이코드데로스비노스도 2022~2023년에 시내 요금을 없애고 이 요금을 씁니다.",
       "source": "https://sede.gobiernodecanarias.org/boc/boc-a-2023-072-1096.pdf",
       "effective": "2023-03-25",
-      "verified": "2026-12-16",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -124141,12 +124141,8 @@
           "Arucas",
           "Gáldar",
           "Ingenio",
-          "Mogán",
-          "La Oliva",
-          "Pájara",
           "Las Palmas de Gran Canaria",
           "Puerto del Rosario",
-          "San Bartolomé",
           "San Bartolomé de Tirajana",
           "Santa Brígida",
           "Santa Lucía de Tirajana",
@@ -124163,11 +124159,8 @@
           "Granadilla de Abona",
           "Guía de Isora",
           "Güímar",
-          "Icod de los Vinos",
           "San Cristóbal de La Laguna",
           "Los Llanos de Aridane",
-          "La Orotava",
-          "Puerto de la Cruz",
           "Los Realejos",
           "El Rosario",
           "San Miguel de Abona",
@@ -126093,41 +126086,44 @@
       "symbol": "€",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 2.4,
-      "baseDistanceM": 1032,
+      "baseFare": 3.85,
+      "baseDistanceM": 1500,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 71.43,
+          "unitM": 37.04,
           "fare": 0.05
         }
       ],
-      "timeUnitSec": 12.41,
+      "timeUnitSec": 9.73,
       "timeFare": 0.05,
-      "slowSpeedKmh": 20.72,
+      "slowSpeedKmh": 13.7,
       "surcharges": [
         {
-          "name": "Nocturna 22-06",
+          "name": "Nocturna",
           "startHour": 22,
           "endHour": 6,
-          "percent": 7.14,
-          "baseFare": 3
+          "percent": 14.81,
+          "baseFare": 4.25,
+          "minFare": 4.25
         },
         {
-          "name": "Festivo (domingo)",
-          "startHour": 6,
-          "endHour": 22,
+          "name": "Domingos y festivos",
+          "startHour": 0,
+          "endHour": 24,
           "days": [
             0
           ],
-          "baseFare": 3
+          "percent": 14.81,
+          "baseFare": 4.25,
+          "minFare": 4.25
         }
       ],
-      "note": "마스팔로마스·플라야델잉글레스(산바르톨로메데티라하나) 택시 요금입니다(2020-11-05 기준). 기본 2.40유로(1032m 포함), km당 0.70유로, 대기 시간당 14.50유로입니다. 22~6시 기본 3유로, km당 0.75유로 / 일요일 6~22시 기본 3유로. 카나리아 정부가 승인한 산바르톨로메데티라하나(마스팔로마스·플라야델잉글레스) 시내 택시 요금입니다(2020년 11월 고시, 그 뒤의 새 고시는 찾지 못해 지금은 더 올랐을 수 있습니다): 낮 6~22시는 처음 약 1km 2.40유로, 그 뒤 km당 0.70유로, 대기 시간당 14.50유로. 밤 22~6시와 공휴일은 기본 3유로이고 밤에는 km당 0.75유로입니다. 전화 호출 0.50유로, 짐 0.40유로가 더 붙습니다. 시내를 벗어나면 시외 요금이 적용됩니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://sede.gobiernodecanarias.org/boc/boc-a-2020-226-4057.pdf",
-      "effective": "2020-11-05",
-      "verified": "2026-12-21",
-      "confidence": "medium",
+      "note": "마스팔로마스·플라야델잉글레스가 있는 산바르톨로메데티라하나는 2022-10-28부터 시내 요금(기본 2.40유로)을 없애고, 카나리아 제도 공통 시외 요금(T3)을 시내에서도 씁니다(카나리아 정부 2022-10-11 명령, 관보 213호). 월~토요일 06~22시는 최저 3.85유로에 처음 1,500m가 포함되고 이후 km당 1.35유로, 대기 시간당 18.50유로이며, 밤 22~06시와 일요일·공휴일은 최저 4.25유로, km당 1.55유로입니다(2023-03-25 시행). 공항·항구 2.10유로와 콜택시 0.60유로 추가금은 반영하지 않았습니다.",
+      "source": "https://sede.gobiernodecanarias.org/boc/boc-a-2023-072-1096.pdf",
+      "effective": "2023-03-25",
+      "verified": "2026-12-22",
+      "confidence": "high",
       "match": {
         "regions": [
           "Canary Islands",
@@ -126146,7 +126142,9 @@
         "exclude": [
           "San Bartolomé"
         ]
-      }
+      },
+      "minFare": 3.85,
+      "source2": "https://www.gobiernodecanarias.org/boc/2022/213/010.html"
     },
     {
       "id": "ES-TEGUISE",
@@ -239320,6 +239318,322 @@
         "cities": [
           "San Andrés del Rabanedo",
           "Trobajo del Camino"
+        ]
+      }
+    },
+    {
+      "id": "ES-AGUIMES",
+      "country": "ES",
+      "region": "아구이메스(그란카나리아)",
+      "regionEn": "AGUIMES",
+      "population": 28924,
+      "lat": 27.90539,
+      "lng": -15.44609,
+      "radiusKm": 5,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 62.5,
+          "fare": 0.05
+        }
+      ],
+      "timeUnitSec": 10.47,
+      "timeFare": 0.05,
+      "slowSpeedKmh": 21.5,
+      "surcharges": [
+        {
+          "name": "Nocturna 22-06",
+          "startHour": 22,
+          "endHour": 6,
+          "baseFare": 3.7
+        },
+        {
+          "name": "Festivo (domingo)",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "baseFare": 3.7
+        }
+      ],
+      "note": "아구이메스(그란카나리아 공항 남쪽) 시내 택시 요금입니다(카나리아 정부 승인, 관보 2024-11-21): 기본 3.00유로(처음 1,000m 포함), 밤 22~06시와 일요일·공휴일은 기본 3.70유로. 그 뒤 km당 0.80유로, 대기 시간당 17.20유로는 밤낮이 같습니다. 시내를 벗어나면 시외 요금이 적용되고, 콜·짐·성탄절 기간 추가금은 반영하지 않았습니다.",
+      "source": "https://aguimes.es/nuevas-tarifas-taxis/",
+      "effective": "2024-11-22",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Canary Islands",
+          "Canarias",
+          "Islas Canarias"
+        ],
+        "cities": [
+          "Agüimes",
+          "Arinaga",
+          "Cruce de Arinaga",
+          "Playa de Arinaga"
+        ],
+        "exclude": [
+          "Ingenio"
+        ]
+      }
+    },
+    {
+      "id": "ES-YAIZA",
+      "country": "ES",
+      "region": "야이사·플라야블랑카(란사로테)",
+      "regionEn": "YAIZA-PLAYA BLANCA",
+      "population": 16289,
+      "lat": 28.95678,
+      "lng": -13.76535,
+      "radiusKm": 9,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.7,
+      "baseDistanceM": 1032,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 66.67,
+          "fare": 0.05
+        }
+      ],
+      "timeUnitSec": 11.69,
+      "timeFare": 0.05,
+      "slowSpeedKmh": 20.53,
+      "surcharges": [
+        {
+          "name": "Nocturna 22-06",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 6.67,
+          "baseFare": 3.4
+        },
+        {
+          "name": "Festivo (domingo)",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "baseFare": 3.4
+        }
+      ],
+      "note": "야이사·플라야블랑카(란사로테) 시내 택시 요금입니다(카나리아 정부 승인, 관보 2022-12-20): 기본 2.70유로(처음 1,032m 포함), km당 0.75유로, 대기 시간당 15.40유로. 밤 22~06시는 기본 3.40유로, km당 0.80유로, 일요일·공휴일은 기본 3.40유로이고 이때 대기는 시간당 17유로입니다. 시의회가 2026-11-30에 km당 1.24유로로 올리는 안을 냈지만 카나리아 정부 승인 전입니다. 시내를 벗어나면 시외 요금이 적용되고, 콜·짐·성탄절 기간 추가금은 반영하지 않았습니다.",
+      "source": "https://yaiza.es/la-tarifa-de-taxi-diurna-en-yaiza-pasa-de-063-a-075-centimos-por-kilometro-recorrido/",
+      "effective": "2022-12-21",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Canary Islands",
+          "Canarias",
+          "Islas Canarias"
+        ],
+        "cities": [
+          "Yaiza",
+          "Playa Blanca"
+        ]
+      },
+      "review": {
+        "on": "2027-02-01",
+        "why": "야이사 km당 1.24유로 인상안(시의회 2026-11-30)의 카나리아 정부 승인과 관보 게재 확인"
+      }
+    },
+    {
+      "id": "ES-TIAS",
+      "country": "ES",
+      "region": "티아스·푸에르토델카르멘(란사로테)",
+      "regionEn": "TIAS-PUERTO DEL CARMEN",
+      "population": 19849,
+      "lat": 28.9611,
+      "lng": -13.64502,
+      "radiusKm": 5,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.65,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 71.43,
+          "fare": 0.05
+        }
+      ],
+      "timeUnitSec": 11.69,
+      "timeFare": 0.05,
+      "slowSpeedKmh": 22,
+      "surcharges": [
+        {
+          "name": "Nocturna 22-06",
+          "startHour": 22,
+          "endHour": 6,
+          "baseFare": 3.35
+        },
+        {
+          "name": "Festivo (domingo)",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "baseFare": 3.35
+        }
+      ],
+      "note": "티아스·푸에르토델카르멘(란사로테) 시내 택시 요금입니다(카나리아 정부 승인, 관보 2022-12-02, 그 뒤의 새 고시는 찾지 못함): 기본 2.65유로(처음 1,000m 포함), 밤 22~06시와 일요일·공휴일은 기본 3.35유로. 그 뒤 km당 0.70유로, 낮 대기 시간당 15.40유로입니다. 시내를 벗어나면 시외 요금이 적용되고, 콜·짐·성탄절 기간 추가금은 반영하지 않았습니다.",
+      "source": "https://www.ayuntamientodetias.es/el-boc-publica-las-nuevas-tarifas-del-taxi-de-tias-efectivas-desde-el-sabado-3-de-diciembre/",
+      "effective": "2022-12-03",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Canary Islands",
+          "Canarias",
+          "Islas Canarias"
+        ],
+        "cities": [
+          "Tías",
+          "Puerto del Carmen"
+        ]
+      }
+    },
+    {
+      "id": "ES-LALINEA",
+      "country": "ES",
+      "region": "라리네아데라콘셉시온",
+      "regionEn": "LA LINEA DE LA CONCEPCION",
+      "population": 64595,
+      "lat": 36.16809,
+      "lng": -5.34777,
+      "radiusKm": 5,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.51,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 12.66,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 2.24,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 20.35,
+      "minFare": 3.87,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 (noche)",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 20.25,
+          "baseFare": 1.78,
+          "minFare": 4.28
+        },
+        {
+          "name": "Tarifa 2 (sábados, domingos y festivos)",
+          "startHour": 6,
+          "endHour": 22,
+          "percent": 20.25,
+          "baseFare": 1.78,
+          "days": [
+            0,
+            6
+          ],
+          "minFare": 4.28
+        }
+      ],
+      "note": "라리네아데라콘셉시온 시내 택시 요금입니다(안달루시아 주정부 2019-02-11 승인, 그 뒤의 새 승인은 찾지 못함). 평일 06~22시는 기본 1.51유로, km당 0.79유로, 대기 시간당 16.08유로, 최저 3.87유로이고, 밤 22~06시와 토·일요일·공휴일은 기본 1.78유로, km당 0.95유로, 시간당 18.72유로, 최저 4.28유로입니다. 지브롤터 국경 정류장 출발 0.65유로, 큰 가방 0.45유로, 반려동물 1.00유로는 반영하지 않았습니다.",
+      "source": "https://www.juntadeandalucia.es/boja/2019/57/32",
+      "effective": "2019-03",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Andalusia",
+          "Andalucía"
+        ],
+        "cities": [
+          "La Línea de la Concepción",
+          "La Línea"
+        ]
+      }
+    },
+    {
+      "id": "ES-ALMONTE",
+      "country": "ES",
+      "region": "알몬테·엘로시오·마탈라스카냐스",
+      "regionEn": "ALMONTE",
+      "population": 25751,
+      "lat": 37.2647,
+      "lng": -6.51667,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 11.11,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.8,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 22.22,
+      "minFare": 5,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 (noche)",
+          "startHour": 21,
+          "endHour": 7,
+          "percent": 65.56,
+          "baseFare": 3,
+          "minFare": 8
+        },
+        {
+          "name": "Tarifa 2 (fines de semana y festivos)",
+          "startHour": 7,
+          "endHour": 21,
+          "percent": 65.56,
+          "baseFare": 3,
+          "days": [
+            0,
+            6
+          ],
+          "minFare": 8
+        }
+      ],
+      "note": "알몬테(엘로시오·마탈라스카냐스 포함) 시내 택시 요금입니다(안달루시아 주정부 2019-03-05 승인, 그 뒤의 새 승인은 찾지 못함). 평일 07~21시는 기본 2.00유로, km당 0.90유로, 대기 시간당 20유로, 최저 5.00유로이고, 밤 21~07시와 주말·공휴일은 기본 3.00유로, km당 1.49유로, 시간당 29유로, 최저 8.00유로입니다. 마을 사이는 정액으로 알몬테~엘로시오와 엘로시오~마탈라스카냐스는 15.50유로(휴일 25.50유로), 알몬테~마탈라스카냐스는 29.00유로(휴일 47.70유로)입니다. 엘로시오 순례 기간 12유로 등 추가금은 반영하지 않았습니다.",
+      "source": "https://www.juntadeandalucia.es/boja/2019/49/29",
+      "effective": "2019-03",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Andalusia",
+          "Andalucía"
+        ],
+        "cities": [
+          "Almonte",
+          "El Rocío",
+          "Matalascañas"
         ]
       }
     },
