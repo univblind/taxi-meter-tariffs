@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 683,
+  "version": 684,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -83062,10 +83062,12 @@
           "name": "Nachttarif 22-6",
           "startHour": 22,
           "endHour": 6,
-          "percent": 8.7
+          "percent": 8.7,
+          "baseFare": 3.6,
+          "timePercent": 0
         }
       ],
-      "note": "알차이보름스 군 택시 요금 규정(군청 공개 원문, 2024년 4월 1일 시행)의 요금입니다: 기본 3.60유로, km당 2.30유로(밤 22~6시는 2.50유로), 대기 시간당 35유로, 미터는 0.15유로씩 오릅니다. 밤에는 앱이 대기 요금에도 같은 비율(약 9%)을 더해 실제보다 조금 높게 나올 수 있습니다. 출발지로 돌아오는 왕복·관광 운행(km당 1.50유로)과 5번째 손님부터 붙는 대형 택시 6유로는 반영하지 않았습니다. 군 밖 구간 요금은 미리 정할 수 있습니다.",
+      "note": "알차이보름스 군 택시 요금 규정(군청 공개 원문, 2024년 4월 1일 시행)의 요금입니다: 기본 3.60유로, km당 2.30유로(밤 22~6시는 2.50유로), 대기 시간당 35유로, 미터는 0.15유로씩 오릅니다. 출발지로 돌아오는 왕복·관광 운행(km당 1.50유로)과 5번째 손님부터 붙는 대형 택시 6유로는 반영하지 않았습니다. 군 밖 구간 요금은 미리 정할 수 있습니다.",
       "source": "https://www.kreis-alzey-worms.de/fileadmin/Politik/Satzungen_Richtlinien/Abteilung_3/Rechtsverordnung_ueber_die_Festsetzung_der_Befoerderungsentgelte_und_Befoerderungsbedingungen_fuer_den_Gelegenheitsverkehr_und_Taxen_im_Landkreis_Alzey-Worms.pdf",
       "effective": "2024-04-01",
       "verified": "2026-12-22",
@@ -171606,7 +171608,7 @@
       "slowSpeedKmh": 10,
       "minFare": 4,
       "surcharges": [],
-      "note": "스플리트 택시 요금(참고용)입니다(2026-12-20 기준). 기본 4유로(2000m 포함), km당 2유로, 최저 4유로입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 크로아티아는 법으로 정한 택시 요금이 없어, 전국 규모 택시 회사 Wizi(옛 Cammeo)가 스플리트 페이지에 올린 요금을 참고 요금으로 씁니다: 2 km까지 4.00 유로, 그 뒤 km당 1.40 유로 + 주행 1분당 0.30 유로, 최소 4.00 유로, 대기는 요청할 때만 분당 0.50 유로. 주행 분당 요금은 평균 시속 30km로 환산해 km 요금에 합쳤습니다. 다른 회사나 Uber·Bolt 요금은 이와 다릅니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다. 2027년 1월 1일부터 크로아티아 전국 택시 최고요금이 생깁니다(교통부 규칙, 관보 NN 111/2026): 기본 10유로, km당 2.50유로, 주행 분당 0.50유로, 대기 분당 0.50유로(7인승 이상은 40% 더). 회사는 이 안에서 요금을 정하고, 차 앞문에 가장 비싼 요금과 5km·15분 최고 금액을 적어야 합니다.",
+      "note": "스플리트 택시 요금(참고용)입니다(2026-12-20 기준). 기본 4유로(2000m 포함), km당 2유로, 최저 4유로입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 크로아티아는 법으로 정한 택시 요금이 없어, 전국 규모 택시 회사 Wizi(옛 Cammeo)가 스플리트 페이지에 올린 요금을 참고 요금으로 씁니다: 2 km까지 4.00 유로, 그 뒤 km당 1.40 유로 + 주행 1분당 0.30 유로, 최소 4.00 유로, 대기는 요청할 때만 분당 0.50 유로. 주행 분당 요금은 평균 시속 30km로 환산해 km 요금에 합쳤습니다. 다른 회사나 Uber·Bolt 요금은 이와 다릅니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다. 2027년 1월 1일부터 크로아티아 전국 택시 최고요금이 생깁니다(교통부 규칙, 관보 NN 111/2026): 기본 10유로, km당 2.50유로, 주행 분당 0.50유로, 대기 분당 0.50유로(7인승 이상은 40% 더). 회사는 이 안에서 요금을 정하고, 차 앞문에 가장 비싼 요금과 5km·15분 최고 금액을 적어야 합니다. 다른 회사 EKO TAXI는 기본 3유로, km당 1.50유로 + 분당 0.10유로, 최저 7유로입니다.",
       "source": "https://wizi.hr/gradovi/split/",
       "effective": "2026-12-20",
       "confidence": "low",
@@ -171668,12 +171670,9 @@
           "Kastav",
           "Viškovo",
           "Kostrena",
-          "Crikvenica",
-          "Novi Vinodolski",
           "Kraljevica",
           "Bakar",
-          "Čavle",
-          "Selce"
+          "Čavle"
         ]
       },
       "source2": "https://narodne-novine.nn.hr/clanci/sluzbeni/2026_09_111_1318.html",
@@ -171840,7 +171839,7 @@
       "slowSpeedKmh": 0,
       "minFare": 4.5,
       "surcharges": [],
-      "note": "두브로브니크 택시 요금(참고용)입니다(2026-12-20 기준). 기본 4.50유로(3000m 포함), km당 1.50유로, 최저 4.50유로입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 크로아티아는 법으로 정한 택시 요금이 없어, 전국 규모 택시 회사 Wizi(옛 Cammeo)가 두브로브니크 페이지에 올린 요금을 참고 요금으로 씁니다: 3 km까지 4.50 유로, 그 뒤 시내 km당 1.50 유로, 최소 4.50 유로. 다른 회사나 Uber·Bolt 요금은 이와 다릅니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다. 2027년 1월 1일부터 크로아티아 전국 택시 최고요금이 생깁니다(교통부 규칙, 관보 NN 111/2026): 기본 10유로, km당 2.50유로, 주행 분당 0.50유로, 대기 분당 0.50유로(7인승 이상은 40% 더). 회사는 이 안에서 요금을 정하고, 차 앞문에 가장 비싼 요금과 5km·15분 최고 금액을 적어야 합니다.",
+      "note": "두브로브니크 택시 요금(참고용)입니다(2026-12-20 기준). 기본 4.50유로(3000m 포함), km당 1.50유로, 최저 4.50유로입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 크로아티아는 법으로 정한 택시 요금이 없어, 전국 규모 택시 회사 Wizi(옛 Cammeo)가 두브로브니크 페이지에 올린 요금을 참고 요금으로 씁니다: 3 km까지 4.50 유로, 그 뒤 시내 km당 1.50 유로, 최소 4.50 유로. 다른 회사나 Uber·Bolt 요금은 이와 다릅니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다. 2027년 1월 1일부터 크로아티아 전국 택시 최고요금이 생깁니다(교통부 규칙, 관보 NN 111/2026): 기본 10유로, km당 2.50유로, 주행 분당 0.50유로, 대기 분당 0.50유로(7인승 이상은 40% 더). 회사는 이 안에서 요금을 정하고, 차 앞문에 가장 비싼 요금과 5km·15분 최고 금액을 적어야 합니다. 다른 회사 EKO TAXI는 2km까지 5.90유로, 그 뒤 km당 2유로입니다.",
       "source": "https://wizi.hr/gradovi/dubrovnik/",
       "effective": "2026-12-20",
       "confidence": "low",
@@ -172184,6 +172183,9 @@
           "Vrbnik",
           "Dobrinj",
           "Šilo"
+        ],
+        "exclude": [
+          "Baška Voda"
         ]
       },
       "source2": "https://narodne-novine.nn.hr/clanci/sluzbeni/2026_09_111_1318.html",
@@ -189197,7 +189199,9 @@
           "name": "Nachttarief",
           "startHour": 22,
           "endHour": 6,
-          "percent": 7.14
+          "percent": 7.14,
+          "baseFare": 10,
+          "timePercent": 0
         }
       ],
       "note": "코르트레이크 택시 요금의 참고용 값입니다(시 허가를 받은 요금이라고 밝힌 택시 회사 공시): 처음 2km까지 10유로, 그 뒤 km당 2.80유로(밤 3유로), 대기 시간당 40유로. 밤 시간은 공시에 없어 22~6시로 넣었습니다. 회사마다 다를 수 있습니다.",
@@ -194643,7 +194647,8 @@
           "name": "Noc 22-06",
           "startHour": 22,
           "endHour": 6,
-          "percent": 14.29
+          "percent": 14.29,
+          "baseFare": 30
         }
       ],
       "note": "체스케부데요비체에는 확인된 시 고정 요금이 없어, 현지 택시 회사들의 요금을 모은 자료에서 대표값을 참고용으로 씁니다: 기본 30코루나, km당 35코루나, 최저 129코루나. 밤 22~06시는 km당 40코루나입니다. 시내를 150코루나 안팎의 정액으로 가는 회사도 많습니다. 대기 요금은 확인하지 못했습니다. 회사마다 다르니 타기 전에 차에 붙은 요금표를 확인하세요.",
@@ -203198,6 +203203,642 @@
         ]
       },
       "source2": "https://narodne-novine.nn.hr/clanci/sluzbeni/2026_09_111_1318.html"
+    },
+    {
+      "id": "HR-ZAPRESIC",
+      "country": "HR",
+      "region": "자프레시치",
+      "regionEn": "ZAPRESIC",
+      "population": 18768,
+      "lat": 45.85639,
+      "lng": 15.80778,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.99,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 5.38,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 2.61,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 7.42,
+      "surcharges": [],
+      "note": "자프레시치에서 다니는 EKO TAXI의 공시 요금입니다: 기본 2.99유로, km당 1.40유로에 주행 분당 0.23유로, 최저 5유로. 낮·밤 같은 요금입니다. 앱은 시속 30km로 합쳐 계산합니다. 크로아티아는 택시 요금을 회사가 정하므로 회사마다 다릅니다. 타기 전에 차에 붙은 요금표를 확인하세요.",
+      "source": "https://ekotaxi.hr/gradovi/zapresic",
+      "minFare": 5,
+      "effective": "2026-09-10",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Zagreb County",
+          "Zagrebačka županija"
+        ],
+        "cities": [
+          "Zaprešić",
+          "Zapresic"
+        ]
+      }
+    },
+    {
+      "id": "HR-SINJ",
+      "country": "HR",
+      "region": "신",
+      "regionEn": "SINJ",
+      "population": 10771,
+      "lat": 43.70361,
+      "lng": 16.63944,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 6.49,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 5,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 4.68,
+      "surcharges": [],
+      "note": "신에서 다니는 EKO TAXI의 공시 요금입니다: 기본 2유로, km당 1.30유로에 주행 분당 0.12유로, 최저 4유로. 낮·밤 같은 요금입니다. 앱은 시속 30km로 합쳐 계산합니다. 크로아티아는 택시 요금을 회사가 정하므로 회사마다 다릅니다. 타기 전에 차에 붙은 요금표를 확인하세요.",
+      "source": "https://ekotaxi.hr/gradovi/sinj",
+      "minFare": 4,
+      "effective": "2026-09-10",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Split-Dalmatia",
+          "Split-Dalmatia County",
+          "Splitsko-dalmatinska županija"
+        ],
+        "cities": [
+          "Sinj"
+        ]
+      }
+    },
+    {
+      "id": "HR-SAMOBOR",
+      "country": "HR",
+      "region": "사모보르",
+      "regionEn": "SAMOBOR",
+      "population": 16911,
+      "lat": 45.80306,
+      "lng": 15.71806,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 7.14,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 4.29,
+      "surcharges": [],
+      "note": "사모보르의 City Taxi가 공시한 요금입니다(심부름·어르신 이동 같은 서비스 표): 3km까지 5유로, 그 뒤 km당 1.40유로, 대기 분당 0.10유로. 일반 승차 요금은 따로 적혀 있지 않습니다. 사모보르에서 자그레브 공항까지는 50유로입니다. 크로아티아는 택시 요금을 회사가 정하므로 회사마다 다릅니다. 타기 전에 차에 붙은 요금표를 확인하세요.",
+      "source": "http://www.citytaxi.hr/hr/4/ostale-usluge/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Zagreb County",
+          "Zagrebačka županija"
+        ],
+        "cities": [
+          "Samobor",
+          "Sveta Nedelja"
+        ]
+      }
+    },
+    {
+      "id": "HR-POZEGA",
+      "country": "HR",
+      "region": "포제가",
+      "regionEn": "POZEGA",
+      "population": 16867,
+      "lat": 45.34028,
+      "lng": 17.68528,
+      "radiusKm": 9,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 5000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 11.11,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Vikend",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 0,
+          "baseFare": 5.5
+        },
+        {
+          "name": "Noćna tarifa",
+          "startHour": 22,
+          "endHour": 6,
+          "baseFare": 5.5,
+          "percent": 0
+        }
+      ],
+      "note": "포제가 근처의 Auto taxi Eva가 공시한 요금입니다: 5km까지 낮 5유로, 밤·주말·공휴일 5.50유로, 그 뒤 km당 0.90유로. 밤 시간은 적혀 있지 않아 22~6시로 계산합니다. 크로아티아는 택시 요금을 회사가 정하므로 회사마다 다릅니다. 타기 전에 차에 붙은 요금표를 확인하세요.",
+      "source": "http://taxieva.hr/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Požega-Slavonia",
+          "Požega-Slavonia County",
+          "Požeško-slavonska županija"
+        ],
+        "cities": [
+          "Požega",
+          "Pozega"
+        ]
+      }
+    },
+    {
+      "id": "HR-KRIZEVCI",
+      "country": "HR",
+      "region": "크리제브치",
+      "regionEn": "KRIZEVCI",
+      "population": 10522,
+      "lat": 46.02194,
+      "lng": 16.5425,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 6.67,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 2.4,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 10,
+      "surcharges": [
+        {
+          "name": "Nedjelja",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 20,
+          "baseFare": 4,
+          "timePercent": 0
+        },
+        {
+          "name": "Noćna tarifa",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 20,
+          "baseFare": 4,
+          "timePercent": 0
+        }
+      ],
+      "note": "크리제브치의 Sinči 택시가 공시한 요금입니다: 낮(6~22시) 기본 3.50유로, km당 1.50유로. 밤과 일요일·공휴일은 기본 4유로, km당 1.80유로이고 하루 전에 예약해야 합니다. 대기 분당 0.25유로. 낮에 시내 2~4km를 가면 6유로 정액도 있습니다. 크로아티아는 택시 요금을 회사가 정하므로 회사마다 다릅니다. 타기 전에 차에 붙은 요금표를 확인하세요.",
+      "source": "https://www.sincitaxi.com/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Koprivnica-Križevci",
+          "Koprivnica-Križevci County",
+          "Koprivničko-križevačka županija"
+        ],
+        "cities": [
+          "Križevci",
+          "Krizevci"
+        ]
+      }
+    },
+    {
+      "id": "HR-METKOVIC",
+      "country": "HR",
+      "region": "메트코비치",
+      "regionEn": "METKOVIC",
+      "population": 13971,
+      "lat": 43.05417,
+      "lng": 17.64833,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 15,
+      "baseDistanceM": 5000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 4,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "메트코비치의 Taxi Damir가 안내하는 요금입니다: 시내 5km까지 15유로 정액, 그 밖에는 기본 10유로에 km당 2.50유로. 오푸젠까지 30유로, 플로체까지 70유로입니다. 앱은 5km까지 15유로, 그 뒤 km당 2.50유로로 계산하므로 먼 길은 실제가 더 비쌉니다. 크로아티아는 택시 요금을 회사가 정하므로 회사마다 다릅니다. 타기 전에 차에 붙은 요금표를 확인하세요.",
+      "source": "https://taxi-metkovic-damir.hr/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Dubrovnik-Neretva",
+          "Dubrovnik-Neretva County",
+          "Dubrovačko-neretvanska županija"
+        ],
+        "cities": [
+          "Metković",
+          "Metkovic",
+          "Opuzen"
+        ]
+      }
+    },
+    {
+      "id": "HR-MAKARSKA",
+      "country": "HR",
+      "region": "마카르스카",
+      "regionEn": "MAKARSKA",
+      "population": 12809,
+      "lat": 43.29694,
+      "lng": 17.01778,
+      "radiusKm": 9,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 5,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Noćna tarifa",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 25,
+          "baseFare": 5
+        }
+      ],
+      "note": "마카르스카의 등록 택시가 CityBest에 공시한 요금입니다(2026-09-10 기준): 기본 5유로, km당 낮 2유로, 밤 2.50유로. 밤 시간은 적혀 있지 않아 22~6시로 계산합니다. 크로아티아는 택시 요금을 회사가 정하므로 회사마다 다릅니다. 타기 전에 차에 붙은 요금표를 확인하세요.",
+      "source": "https://www.citybest.hr/hr/taxi/makarska",
+      "effective": "2026-09-10",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Split-Dalmatia",
+          "Split-Dalmatia County",
+          "Splitsko-dalmatinska županija"
+        ],
+        "cities": [
+          "Makarska",
+          "Tučepi",
+          "Baška Voda"
+        ]
+      }
+    },
+    {
+      "id": "HR-PODGORA",
+      "country": "HR",
+      "region": "포드고라",
+      "regionEn": "PODGORA",
+      "population": 1181,
+      "lat": 43.24333,
+      "lng": 17.07722,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 8.33,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Noćna tarifa",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 25,
+          "baseFare": 4
+        }
+      ],
+      "note": "포드고라의 등록 택시가 CityBest에 공시한 요금입니다(2026-09-10 기준): 낮 기본 3유로, km당 1.20유로, 밤 기본 4유로, km당 1.50유로. 지보고슈체도 같습니다. 밤 시간은 적혀 있지 않아 22~6시로 계산합니다. 크로아티아는 택시 요금을 회사가 정하므로 회사마다 다릅니다. 타기 전에 차에 붙은 요금표를 확인하세요.",
+      "source": "https://www.citybest.hr/hr/taxi/podgora",
+      "effective": "2026-09-10",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Split-Dalmatia",
+          "Split-Dalmatia County",
+          "Splitsko-dalmatinska županija"
+        ],
+        "cities": [
+          "Podgora",
+          "Živogošće",
+          "Igrane",
+          "Drašnice"
+        ]
+      }
+    },
+    {
+      "id": "HR-CRIKVENICA",
+      "country": "HR",
+      "region": "츠리크베니차",
+      "regionEn": "CRIKVENICA",
+      "population": 6239,
+      "lat": 45.17722,
+      "lng": 14.69278,
+      "radiusKm": 9,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 4.35,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "츠리크베니차의 등록 택시가 CityBest에 공시한 요금입니다(2026-09-10 기준): 기본 4유로, km당 2.30유로. 낮·밤 같은 요금입니다. 크로아티아는 택시 요금을 회사가 정하므로 회사마다 다릅니다. 타기 전에 차에 붙은 요금표를 확인하세요.",
+      "source": "https://www.citybest.hr/hr/taxi/crikvenica",
+      "effective": "2026-09-10",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Primorje-Gorski Kotar",
+          "Primorje-Gorski Kotar County",
+          "Primorsko-goranska županija"
+        ],
+        "cities": [
+          "Crikvenica",
+          "Selce",
+          "Novi Vinodolski"
+        ]
+      }
+    },
+    {
+      "id": "HR-NOVALJA",
+      "country": "HR",
+      "region": "노발랴",
+      "regionEn": "NOVALJA",
+      "population": 2415,
+      "lat": 44.55778,
+      "lng": 14.88667,
+      "radiusKm": 10,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 5,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "노발랴의 등록 택시가 CityBest에 공시한 요금입니다(2026-09-10 기준): 기본 5유로, km당 2유로. 낮·밤 같은 요금입니다. 크로아티아는 택시 요금을 회사가 정하므로 회사마다 다릅니다. 타기 전에 차에 붙은 요금표를 확인하세요.",
+      "source": "https://www.citybest.hr/hr/taxi/novalja",
+      "effective": "2026-09-10",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Lika-Senj",
+          "Lika-Senj County",
+          "Ličko-senjska županija"
+        ],
+        "cities": [
+          "Novalja",
+          "Stara Novalja"
+        ]
+      }
+    },
+    {
+      "id": "HR-UMAG",
+      "country": "HR",
+      "region": "우마그",
+      "regionEn": "UMAG",
+      "population": 6751,
+      "lat": 45.43139,
+      "lng": 13.52389,
+      "radiusKm": 10,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 5,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Noćna tarifa",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 5
+        }
+      ],
+      "note": "우마그의 등록 택시가 CityBest에 공시한 요금입니다(2026-09-10 기준): 기본 5유로, km당 낮 2유로, 밤 3유로. 밤 시간은 적혀 있지 않아 22~6시로 계산합니다. 크로아티아는 택시 요금을 회사가 정하므로 회사마다 다릅니다. 타기 전에 차에 붙은 요금표를 확인하세요.",
+      "source": "https://www.citybest.hr/hr/taxi/umag",
+      "effective": "2026-09-10",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Istria",
+          "Istria County",
+          "Istarska županija"
+        ],
+        "cities": [
+          "Umag",
+          "Umago",
+          "Novigrad"
+        ],
+        "exclude": [
+          "Novigrad Podravski"
+        ]
+      }
+    },
+    {
+      "id": "HR-VRSAR",
+      "country": "HR",
+      "region": "브르사르",
+      "regionEn": "VRSAR",
+      "population": 1535,
+      "lat": 45.14917,
+      "lng": 13.60528,
+      "radiusKm": 5,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 4,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Noćna tarifa",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 20,
+          "baseFare": 5
+        }
+      ],
+      "note": "브르사르의 등록 택시가 CityBest에 공시한 요금입니다(2026-09-10 기준): 기본 5유로, km당 낮 2.50유로, 밤 3유로. 밤 시간은 적혀 있지 않아 22~6시로 계산합니다. 크로아티아는 택시 요금을 회사가 정하므로 회사마다 다릅니다. 타기 전에 차에 붙은 요금표를 확인하세요.",
+      "source": "https://www.citybest.hr/hr/taxi/vrsar",
+      "effective": "2026-09-10",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Istria",
+          "Istria County",
+          "Istarska županija"
+        ],
+        "cities": [
+          "Vrsar",
+          "Orsera",
+          "Funtana"
+        ]
+      }
+    },
+    {
+      "id": "HR-NASICE",
+      "country": "HR",
+      "region": "나시체",
+      "regionEn": "NASICE",
+      "population": 7307,
+      "lat": 45.48861,
+      "lng": 18.08778,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 9.09,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "나시체에서 다니는 Wizi 택시의 공시 요금입니다: 3km까지 3.50유로, 그 뒤 km당 1.10유로. 월~목요일은 6~23시만 다니고, 금요일 6시부터 일요일 23시까지는 쉬지 않고 다닙니다. 크로아티아는 택시 요금을 회사가 정하므로 회사마다 다릅니다. 타기 전에 차에 붙은 요금표를 확인하세요.",
+      "source": "https://wizi.hr/en/cities/nasice/",
+      "minFare": 3.5,
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "County of Osijek-Baranja",
+          "Osijek-Baranja",
+          "Osijek-Baranja County",
+          "Osječko-baranjska županija"
+        ],
+        "cities": [
+          "Našice",
+          "Nasice"
+        ]
+      }
     },
     {
       "id": "TH-SAMUI",
@@ -212062,7 +212703,7 @@
       "symbol": "€",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 0,
+      "baseFare": 3.84,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
@@ -212079,10 +212720,11 @@
           "name": "Нощна тарифа 22-6",
           "startHour": 22,
           "endHour": 6,
-          "percent": 11.3
+          "percent": 11.3,
+          "baseFare": 3.84
         }
       ],
-      "note": "네세버르 시의회가 정한 2026년 최고 요금입니다: km당 낮 2.30유로, 밤(22~6시) 2.56유로. 최저는 낮 1.28유로라 더 싸게 받는 회사도 있습니다. 기본요금과 대기 요금은 확인하지 못해 넣지 않았으니, 실제로는 기본요금만큼 더 나옵니다. 서니비치·스베티블라스·라브다도 같은 요금입니다. 부르가스 시내나 공항에서 잡은 택시는 요금이 다릅니다.",
+      "note": "네세버르 시의회가 정한 2026년 최고 요금입니다: km당 낮 2.30유로, 밤(22~6시) 2.56유로. 최저는 낮 1.28유로라 더 싸게 받는 회사도 있습니다. 기본요금 3.84유로는 2026년 여름 네세버르 기사가 방송에서 밝힌 값입니다. 대기 요금은 확인하지 못해 넣지 않았습니다. 서니비치·스베티블라스·라브다도 같은 요금입니다. 부르가스 시내나 공항에서 잡은 택시는 요금이 다릅니다.",
       "source": "https://os-nessebar.eu/protokoli-ot-zasedaniya-na-obshtinski-savet/protokol-22-28112025-g",
       "effective": "2026-01-01",
       "verified": "2026-12-21",
@@ -212108,7 +212750,8 @@
           "Obzor",
           "Обзор"
         ]
-      }
+      },
+      "source2": "https://bntnews.bg/news/po-zritelski-signal-do-bnt-kolko-struvat-taksitata-po-moreto-i-zashto-cenata-nevinagi-se-otchita-s-kasov-aparat-1404720news.html"
     },
     {
       "id": "BG-DIMITROVGRAD",
@@ -213054,7 +213697,9 @@
           "name": "Нощна тарифа 22-6",
           "startHour": 22,
           "endHour": 6,
-          "percent": 14.47
+          "percent": 14.47,
+          "baseFare": 1.53,
+          "timePercent": 0
         }
       ],
       "note": "벨리코터르노보에서 가장 흔한 택시 요금입니다(2026년 10월 보도): 기본 1.53유로, 낮 km당 0.76유로, 밤(22~6시) 0.87유로, 대기 분당 0.20유로. 시의회가 2026년 10월 말 최고 요금을 낮 0.90유로, 밤 1.15유로로 올렸으니 앞으로 더 비싸질 수 있습니다.",
@@ -213158,7 +213803,8 @@
           "name": "Нощна тарифа 22-6",
           "startHour": 22,
           "endHour": 6,
-          "percent": 14.13
+          "percent": 14.13,
+          "baseFare": 3.4
         }
       ],
       "note": "소조폴 택시 요금입니다(2026년 언론 보도): 기본 3.40유로, 낮 km당 1.84유로(시가 허용한 최고값), 밤(22~6시) 2.10유로. 전화로 부르면 호출비가 더 붙습니다. 대기 요금은 확인하지 못해 넣지 않았습니다.",
@@ -219806,7 +220452,8 @@
           "startHour": 22,
           "endHour": 6,
           "percent": 20,
-          "timePercent": 0
+          "timePercent": 0,
+          "baseFare": 20
         }
       ],
       "note": "보티체의 택시 회사 Taxi Marcel Tuček가 받는 요금입니다: 기본 20코루나, km당 25코루나, 대기 분당 5코루나. 밤에는 km당 30코루나입니다(밤 시간이 적혀 있지 않아 22~06시로 보았습니다). 회사마다 요금이 다르니 부를 때 확인하세요.",
@@ -219857,7 +220504,8 @@
           "startHour": 22,
           "endHour": 6,
           "percent": 20,
-          "timePercent": 0
+          "timePercent": 0,
+          "baseFare": 20
         }
       ],
       "note": "세들레츠프르치체의 택시 회사 Taxi Marcel Tuček가 받는 요금입니다: 기본 20코루나, km당 25코루나, 대기 분당 5코루나. 밤에는 km당 30코루나입니다(밤 시간이 적혀 있지 않아 22~06시로 보았습니다). 회사마다 요금이 다르니 부를 때 확인하세요.",
@@ -220085,7 +220733,8 @@
             6
           ],
           "percent": 7.41,
-          "timePercent": 0
+          "timePercent": 0,
+          "baseFare": 25
         }
       ],
       "note": "프르지보르의 택시 회사 PinkTaxi가 받는 요금입니다: 기본 25코루나, km당 27코루나, 대기 분당 5코루나. 주말·공휴일은 km당 29코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
@@ -220140,7 +220789,8 @@
             6
           ],
           "percent": 7.41,
-          "timePercent": 0
+          "timePercent": 0,
+          "baseFare": 25
         }
       ],
       "note": "슈트람베르크의 택시 회사 PinkTaxi가 받는 요금입니다: 기본 25코루나, km당 27코루나, 대기 분당 5코루나. 주말·공휴일은 km당 29코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
@@ -220192,7 +220842,8 @@
           "startHour": 18,
           "endHour": 6,
           "percent": 14.29,
-          "timePercent": 0
+          "timePercent": 0,
+          "baseFare": 50
         }
       ],
       "note": "클림코비체의 택시 회사 Rbs taxi가 받는 요금입니다: 3km까지 180코루나, 그 이상은 기본 50코루나에 km당 35코루나(18~06시는 40코루나). 회사마다 요금이 다르니 부를 때 확인하세요.",
@@ -221460,7 +222111,8 @@
           "startHour": 22,
           "endHour": 6,
           "percent": 33.33,
-          "timePercent": 0
+          "timePercent": 0,
+          "baseFare": 60
         }
       ],
       "note": "부디네나트오흐르지의 택시 회사 Taxi Lucie Magomedova가 받는 요금입니다: 기본 60코루나, km당 30코루나, 대기 분당 7코루나. 밤 22~06시는 km당 40코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
@@ -221511,7 +222163,8 @@
           "startHour": 22,
           "endHour": 6,
           "percent": 50,
-          "timePercent": 0
+          "timePercent": 0,
+          "baseFare": 20
         }
       ],
       "note": "미몬의 택시 회사 Taxi Veselovský가 받는 요금입니다: 기본 20코루나, km당 20코루나, 대기 분당 5코루나. 밤에는 km당 30코루나입니다(밤 시간이 적혀 있지 않아 22~06시로 보았습니다). 회사마다 요금이 다르니 부를 때 확인하세요.",
@@ -227533,6 +228186,199 @@
       }
     },
     {
+      "id": "EE-NARVA",
+      "country": "EE",
+      "region": "나르바",
+      "regionEn": "NARVA",
+      "population": 54409,
+      "lat": 59.37722,
+      "lng": 28.19028,
+      "radiusKm": 9,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 11.76,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "나르바의 Seti Takso는 시내 어디든 3.50유로 정액입니다. 시 밖은 목적지마다 정액입니다: 나르바요에수 12~14유로, 실라매에 19유로, 요흐비 45유로. 앱은 3km까지 3.50유로, 그 뒤 km당 0.85유로로 이 값에 맞춰 어림합니다. 기다리게 하면 시간당 15유로가 더 붙습니다. 에스토니아는 택시 회사가 요금을 정하므로 회사마다 다릅니다. 타기 전에 차에 붙은 요금표를 확인하세요.",
+      "source": "https://narva-taxi.ee/servis/tarify-taxi-narva-takso-estonia",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Ida-Virumaa",
+          "Ida-Viru County",
+          "Ida-Viru maakond"
+        ],
+        "cities": [
+          "Narva",
+          "Нарва",
+          "Narva-Jõesuu"
+        ]
+      }
+    },
+    {
+      "id": "EE-RAKVERE",
+      "country": "EE",
+      "region": "라크베레",
+      "regionEn": "RAKVERE",
+      "population": 14984,
+      "lat": 59.34808,
+      "lng": 26.35784,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 8.33,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.44,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 20.83,
+      "surcharges": [],
+      "note": "라크베레에서 다니는 Cleancar 택시의 공시 요금입니다: 기본 3유로, km당 1.20유로, 대기 시간당 25유로, 최저 5유로. Forus Takso Rakvere는 기본 2.90유로, km당 1.15유로(밤 23~6시 1.25유로)로 안내합니다. 에스토니아는 택시 회사가 요금을 정하므로 회사마다 다릅니다. 타기 전에 차에 붙은 요금표를 확인하세요.",
+      "source": "https://www.cleancar.ee/takso/",
+      "source2": "https://r-takso.ee/taksod/",
+      "minFare": 5,
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Lääne-Virumaa",
+          "Lääne-Viru County",
+          "Lääne-Viru maakond"
+        ],
+        "cities": [
+          "Rakvere"
+        ]
+      }
+    },
+    {
+      "id": "EE-KURESSAARE",
+      "country": "EE",
+      "region": "쿠레사레",
+      "regionEn": "KURESSAARE",
+      "population": 12698,
+      "lat": 58.25382,
+      "lng": 22.49217,
+      "radiusKm": 12,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 8.33,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.64,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 18.33,
+      "surcharges": [],
+      "note": "쿠레사레의 FemTakso가 공시한 일반 손님 요금입니다: 기본 4유로, km당 1.20유로, 대기 시간당 22유로. 단골 손님은 낮 기본 2.90유로, km당 1유로, 밤(22~6시) 기본 3.50유로, km당 1.05유로로 더 쌉니다. Tuuliku Takso도 단골 요금이 비슷합니다. 에스토니아는 택시 회사가 요금을 정하므로 회사마다 다릅니다. 타기 전에 차에 붙은 요금표를 확인하세요.",
+      "source": "https://www.femtakso.ee/",
+      "source2": "https://tuulikutakso.ee/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Saare",
+          "Saare County",
+          "Saaremaa",
+          "Saare maakond"
+        ],
+        "cities": [
+          "Kuressaare",
+          "Saaremaa"
+        ]
+      }
+    },
+    {
+      "id": "EE-HAAPSALU",
+      "country": "EE",
+      "region": "합살루",
+      "regionEn": "HAAPSALU",
+      "population": 9595,
+      "lat": 58.93937,
+      "lng": 23.54127,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 10,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.64,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 22,
+      "surcharges": [
+        {
+          "name": "Nädalavahetus",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 30,
+          "baseFare": 3,
+          "timePercent": 0
+        },
+        {
+          "name": "Öötariif",
+          "startHour": 23,
+          "endHour": 6,
+          "percent": 30,
+          "baseFare": 3,
+          "timePercent": 0
+        }
+      ],
+      "note": "합살루의 ETX 1700 택시가 공시한 요금입니다: 기본 3유로, km당 낮 1유로, 밤·주말·공휴일 1.30유로, 대기 시간당 22유로. 3~4명이 타도 km당 1.30유로입니다. 밤 시간은 적혀 있지 않아 23~6시로 계산합니다. 에스토니아는 택시 회사가 요금을 정하므로 회사마다 다릅니다. 타기 전에 차에 붙은 요금표를 확인하세요.",
+      "source": "https://www.haapsalutakso.eu/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Lääne",
+          "Lääne County",
+          "Läänemaa",
+          "Lääne maakond"
+        ],
+        "cities": [
+          "Haapsalu"
+        ]
+      }
+    },
+    {
       "currency": "EUR",
       "symbol": "€",
       "symbolAfter": true,
@@ -228047,6 +228893,51 @@
         "cities": [
           "Bijeljina",
           "Бијељина"
+        ]
+      }
+    },
+    {
+      "id": "BA-GRADACAC",
+      "country": "BA",
+      "region": "그라다차츠",
+      "regionEn": "GRADACAC",
+      "population": 15659,
+      "lat": 44.87851,
+      "lng": 18.42764,
+      "radiusKm": 7,
+      "currency": "BAM",
+      "symbol": "KM",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 5.56,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "그라다차츠의 M&N Taxi가 미터 요금으로 안내하는 값입니다(날짜 없음): 기본 1.90마르카, km당 1.80마르카. 대기 요금은 확인하지 못해 넣지 않았습니다. 회사마다 다르니 타기 전에 요금을 확인하세요.",
+      "source": "https://mandn-taxi-gradacac-1.jimdosite.com/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Tuzla Canton",
+          "Tuzlanski kanton",
+          "Federation of Bosnia and Herzegovina",
+          "Federacija Bosne i Hercegovine",
+          "Federation of B&H"
+        ],
+        "cities": [
+          "Gradačac",
+          "Gradacac",
+          "Градачац"
         ]
       }
     },
@@ -237697,6 +238588,403 @@
       }
     },
     {
+      "id": "HU-GODOLLO",
+      "country": "HU",
+      "region": "괴될뢰",
+      "regionEn": "GODOLLO",
+      "population": 32357,
+      "lat": 47.59657,
+      "lng": 19.35515,
+      "radiusKm": 7,
+      "currency": "HUF",
+      "symbol": "Ft",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 1300,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 9.62,
+          "fare": 5
+        }
+      ],
+      "timeUnitSec": 2.31,
+      "timeFare": 5,
+      "slowSpeedKmh": 15,
+      "surcharges": [],
+      "note": "괴될뢰 택시 회사 Szabad Taxi Plusz가 공시한 요금입니다: 기본 1300포린트, km당 520포린트, 대기 분당 130포린트. 공휴일은 km당 1040포린트입니다. 지역 신문도 2026년 8월에 이 값으로 오른다고 보도했습니다. 헝가리는 부다페스트 말고는 요금을 회사가 정하므로 회사마다 다릅니다. 타기 전에 차에 붙은 요금표를 확인하세요.",
+      "source": "https://szabadtaxi.com/",
+      "source2": "http://www.godolloihirek.hu/cikkek/2026/07/31/kitekint/augusztustol-dragul-a-szemelytaxizas-godollon",
+      "effective": "2026-08-01",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Pest",
+          "Pest County",
+          "Pest vármegye"
+        ],
+        "cities": [
+          "Gödöllő",
+          "Godollo"
+        ]
+      }
+    },
+    {
+      "id": "HU-DUNAKESZI",
+      "country": "HU",
+      "region": "두나케시",
+      "regionEn": "DUNAKESZI",
+      "population": 42328,
+      "lat": 47.63641,
+      "lng": 19.13864,
+      "radiusKm": 7,
+      "currency": "HUF",
+      "symbol": "Ft",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 1400,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 8.93,
+          "fare": 5
+        }
+      ],
+      "timeUnitSec": 2.14,
+      "timeFare": 5,
+      "slowSpeedKmh": 15,
+      "surcharges": [],
+      "note": "두나케시 택시 회사 Tempo Taxi가 공시한 요금입니다: 기본 1400포린트, km당 560포린트, 대기 분당 140포린트. 헝가리는 부다페스트 말고는 요금을 회사가 정하므로 회사마다 다릅니다. 타기 전에 차에 붙은 요금표를 확인하세요.",
+      "source": "https://tempotaxidunakeszi.hu/araink-taxi-arak-repteri-transzfer/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Pest",
+          "Pest County",
+          "Pest vármegye"
+        ],
+        "cities": [
+          "Dunakeszi",
+          "Göd",
+          "Fót"
+        ]
+      }
+    },
+    {
+      "id": "HU-ERD",
+      "country": "HU",
+      "region": "에르드",
+      "regionEn": "ERD",
+      "population": 71613,
+      "lat": 47.39489,
+      "lng": 18.91361,
+      "radiusKm": 7,
+      "currency": "HUF",
+      "symbol": "Ft",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 1400,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 9.43,
+          "fare": 5
+        }
+      ],
+      "timeUnitSec": 2.31,
+      "timeFare": 5,
+      "slowSpeedKmh": 14.72,
+      "surcharges": [],
+      "note": "에르드 택시(Érdtaxi)가 공시한 요금입니다: 기본 1400포린트, km당 530포린트, 대기 분당 130포린트. 에르드 안에서 2km 이내로 가는 짧은 길은 출장비를 포함해 3500포린트 정액입니다. 헝가리는 부다페스트 말고는 요금을 회사가 정하므로 회사마다 다릅니다. 타기 전에 차에 붙은 요금표를 확인하세요.",
+      "source": "https://www.erdtaxi.com/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Pest",
+          "Pest County",
+          "Pest vármegye"
+        ],
+        "cities": [
+          "Érd",
+          "Erd"
+        ]
+      }
+    },
+    {
+      "id": "HU-SZENTENDRE",
+      "country": "HU",
+      "region": "센텐드레",
+      "regionEn": "SZENTENDRE",
+      "population": 23606,
+      "lat": 47.66943,
+      "lng": 19.07561,
+      "radiusKm": 7,
+      "currency": "HUF",
+      "symbol": "Ft",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 1300,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 7.14,
+          "fare": 5
+        }
+      ],
+      "timeUnitSec": 2.31,
+      "timeFare": 5,
+      "slowSpeedKmh": 11.14,
+      "surcharges": [],
+      "note": "센텐드레 택시가 공시한 기본 요금표입니다: 기본 1300포린트, km당 700포린트, 대기 분당 130포린트, 최저 2500포린트. 전화로 부르면 기본 1200포린트, km당 600포린트로 더 쌉니다. 공휴일은 1400·750, 성탄 전야와 새해 전야는 1900·800포린트입니다. 헝가리는 부다페스트 말고는 요금을 회사가 정하므로 회사마다 다릅니다. 타기 전에 차에 붙은 요금표를 확인하세요.",
+      "source": "https://szentendretaxi.com/viteldijak/",
+      "minFare": 2500,
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Pest",
+          "Pest County",
+          "Pest vármegye"
+        ],
+        "cities": [
+          "Szentendre",
+          "Leányfalu",
+          "Pomáz",
+          "Budakalász"
+        ]
+      }
+    },
+    {
+      "id": "HU-ZALAEGERSZEG",
+      "country": "HU",
+      "region": "절러에게르세그",
+      "regionEn": "ZALAEGERSZEG",
+      "population": 61898,
+      "lat": 46.83695,
+      "lng": 16.84401,
+      "radiusKm": 7,
+      "currency": "HUF",
+      "symbol": "Ft",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 1800,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 10,
+          "fare": 5
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "절러에게르세그 택시는 정액으로 다닙니다(2026년 1월 지역 신문, 현지 기사 설명): 시내 1800포린트, 차치보조크 2400포린트, 언드라시더·포즈버·절러베셰뇌 2900포린트, 버지터·보트퍼 3400포린트. 더 먼 마을은 km당 400포린트입니다. 앱은 3km까지 1800포린트, 그 뒤 km당 500포린트로 이 값에 맞춰 어림합니다. 헝가리는 부다페스트 말고는 요금을 회사가 정하므로 회사마다 다릅니다. 타기 전에 차에 붙은 요금표를 확인하세요.",
+      "source": "https://www.zaol.hu/helyi-kozelet/2026/01/taxis-tapasztalatai-zala-taxisofor",
+      "effective": "2026-01",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Zala",
+          "Zala County",
+          "Zala vármegye"
+        ],
+        "cities": [
+          "Zalaegerszeg"
+        ]
+      }
+    },
+    {
+      "id": "HU-KAZINCBARCIKA",
+      "country": "HU",
+      "region": "커진츠버르치커",
+      "regionEn": "KAZINCBARCIKA",
+      "population": 32396,
+      "lat": 48.25,
+      "lng": 20.63333,
+      "radiusKm": 7,
+      "currency": "HUF",
+      "symbol": "Ft",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 900,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 10,
+          "fare": 5
+        }
+      ],
+      "timeUnitSec": 2.5,
+      "timeFare": 5,
+      "slowSpeedKmh": 14.4,
+      "surcharges": [],
+      "note": "커진츠버르치커 일대에서 다니는 Roland Taxi가 공시한 요금입니다: 기본 900포린트, km당 500포린트, 분당 120포린트. 헝가리는 부다페스트 말고는 요금을 회사가 정하므로 회사마다 다릅니다. 타기 전에 차에 붙은 요금표를 확인하세요.",
+      "source": "https://rolandtaxi.hu/arak",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Borsod-Abaúj-Zemplén",
+          "Borsod-Abaúj-Zemplén County",
+          "Borsod-Abaúj-Zemplén vármegye"
+        ],
+        "cities": [
+          "Kazincbarcika",
+          "Múcsony",
+          "Putnok",
+          "Sajószentpéter"
+        ]
+      }
+    },
+    {
+      "id": "HU-MOSONMAGYAROVAR",
+      "country": "HU",
+      "region": "모숀머져로바르",
+      "regionEn": "MOSONMAGYAROVAR",
+      "population": 30359,
+      "lat": 47.86789,
+      "lng": 17.26994,
+      "radiusKm": 7,
+      "currency": "HUF",
+      "symbol": "Ft",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 1700,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 9.09,
+          "fare": 5
+        }
+      ],
+      "timeUnitSec": 2.31,
+      "timeFare": 5,
+      "slowSpeedKmh": 14.18,
+      "surcharges": [],
+      "note": "모숀머져로바르와 죄르 택시의 2026년 9월 요금으로 지역 신문이 보도한 값입니다: 기본 1700포린트, km당 550~650포린트(앱은 550), 대기 분당 130포린트. 시내를 1800~2000포린트 정액으로 다니는 회사도 있습니다. 시가 정한 요금은 없습니다. 헝가리는 부다페스트 말고는 요금을 회사가 정하므로 회사마다 다릅니다. 타기 전에 차에 붙은 요금표를 확인하세요.",
+      "source": "https://www.kisalfold.hu/helyi-kozelet/2026/09/taxi-tarifa-uzemanyagar-gyor-mosonmagyarovar",
+      "effective": "2026-09",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Győr-Moson-Sopron",
+          "Győr-Moson-Sopron County",
+          "Győr-Moson-Sopron vármegye"
+        ],
+        "cities": [
+          "Mosonmagyaróvár",
+          "Mosonmagyarovar"
+        ]
+      }
+    },
+    {
+      "id": "HU-CELLDOMOLK",
+      "country": "HU",
+      "region": "첼될묄크",
+      "regionEn": "CELLDOMOLK",
+      "population": 11421,
+      "lat": 47.25713,
+      "lng": 17.15027,
+      "radiusKm": 7,
+      "currency": "HUF",
+      "symbol": "Ft",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 2000,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 11.9,
+          "fare": 5
+        }
+      ],
+      "timeUnitSec": 3,
+      "timeFare": 5,
+      "slowSpeedKmh": 14.29,
+      "surcharges": [
+        {
+          "name": "Éjszakai tarifa",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 19.05,
+          "baseFare": 2500,
+          "timePercent": 0
+        }
+      ],
+      "note": "첼될묄크의 Cell Taxi가 공시한 시내 요금입니다: 낮(6~22시) 기본 2000포린트, km당 420포린트, 밤 기본 2500포린트, km당 500포린트, 대기 분당 100포린트. 시 밖으로 나가면 다른 요금이 적용됩니다. 헝가리는 부다페스트 말고는 요금을 회사가 정하므로 회사마다 다릅니다. 타기 전에 차에 붙은 요금표를 확인하세요.",
+      "source": "https://celltaxi.hu/index.html",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Vas",
+          "Vas County",
+          "Vas megye",
+          "Vas vármegye"
+        ],
+        "cities": [
+          "Celldömölk",
+          "Celldomolk"
+        ]
+      }
+    },
+    {
+      "id": "HU-DOMBOVAR",
+      "country": "HU",
+      "region": "돔보바르",
+      "regionEn": "DOMBOVAR",
+      "population": 20748,
+      "lat": 46.37657,
+      "lng": 18.13696,
+      "radiusKm": 7,
+      "currency": "HUF",
+      "symbol": "Ft",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 1600,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 10,
+          "fare": 5
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "돔보바르의 Cél Taxi가 공시한 시내 요금 1600포린트입니다. 시 표지판을 지나면 km 요금이 붙지만 금액은 공개하지 않아, 앱은 3km 뒤부터 가까운 커포슈바르의 km당 500포린트로 어림합니다. 헝가리는 부다페스트 말고는 요금을 회사가 정하므로 회사마다 다릅니다. 타기 전에 차에 붙은 요금표를 확인하세요.",
+      "source": "https://www.celtaxidombovar.hu/arlista/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Tolna",
+          "Tolna County",
+          "Tolna vármegye"
+        ],
+        "cities": [
+          "Dombóvár",
+          "Dombovar"
+        ]
+      }
+    },
+    {
       "id": "DK-ESBJERG",
       "country": "DK",
       "region": "에스비에르",
@@ -241544,6 +242832,89 @@
         ],
         "cities": [
           "Ventspils"
+        ]
+      }
+    },
+    {
+      "id": "LV-SIGULDA",
+      "country": "LV",
+      "region": "시굴다",
+      "regionEn": "SIGULDA",
+      "population": 14757,
+      "lat": 57.15375,
+      "lng": 24.85953,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 4.17,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.5,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 10,
+      "surcharges": [],
+      "note": "시굴다의 에르빈스 택시(Ervīna taksometrs)가 공시한 요금입니다: 기본 4유로, km당 1.60유로에 시간 요금 분당 0.40유로. 앱은 시속 30km로 합쳐 계산합니다. 라트비아는 회사마다 요금이 다르니 타기 전에 확인하세요.",
+      "source": "https://taxisigulda.lv/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Sigulda Municipality",
+          "Siguldas novads"
+        ],
+        "cities": [
+          "Sigulda",
+          "Сигулда"
+        ]
+      }
+    },
+    {
+      "id": "LV-JURMALA",
+      "country": "LV",
+      "region": "유르말라",
+      "regionEn": "JURMALA",
+      "population": 52001,
+      "lat": 56.968,
+      "lng": 23.77038,
+      "radiusKm": 14,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.99,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 5.99,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 2.5,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 8.62,
+      "surcharges": [],
+      "note": "유르말라 택시(jurmalataxi.lv)가 공시한 요금입니다(날짜 없음): 기본 2.99유로, km당 1.19유로에 시간 요금 분당 0.24유로. 앱은 시속 30km로 합쳐 계산합니다. 규격을 넘는 큰 짐은 3유로가 더 붙습니다. 라트비아는 회사마다 요금이 다르니 타기 전에 확인하세요.",
+      "source": "https://jurmalataxi.lv/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Jūrmala",
+          "Jurmala"
+        ],
+        "cities": [
+          "Jūrmala",
+          "Jurmala",
+          "Юрмала"
         ]
       }
     },
