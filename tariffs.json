@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 687,
+  "version": 688,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -72762,34 +72762,26 @@
           "name": "Nacht 22-6",
           "startHour": 22,
           "endHour": 6,
-          "days": [
-            1,
-            2,
-            3,
-            4,
-            5
-          ],
-          "percent": 5.77,
+          "percent": 3,
           "baseFare": 4.8,
           "timePercent": 0
         },
         {
-          "name": "Wochenende/Feiertage (holidays) ganztägig",
-          "startHour": 0,
-          "endHour": 24,
+          "name": "Sonn- und Feiertage (holidays)",
+          "startHour": 6,
+          "endHour": 22,
           "days": [
-            0,
-            6
+            0
           ],
-          "percent": 5.77,
+          "percent": 3,
           "baseFare": 4.8,
           "timePercent": 0
         }
       ],
-      "note": "자를란트 주 전체에 적용되는 택시 요금입니다(주 택시 요금령 2025-10-15, 주 관보 2025년 42호, 2026-01-01부터 적용으로 알려짐). 기본 4.80유로, 3km까지 km당 3.10유로, 10km까지 km당 2.80유로, 그 뒤 km당 2.60유로, 대기 시간당 41유로입니다. 월~금 22~6시와 토·일요일 종일에는 3km 이후 km당 2.90유로입니다. 숫자는 택시 회사 공개 요금표로 확인했고, 주 관보 원문은 파일이 열리지 않아 대조하지 못했습니다. 공휴일 요금은 자동으로 넣지 않았고, 짐·호출·공항 같은 추가금도 반영하지 않았습니다.",
+      "note": "자를란트 주 전체에 적용되는 택시 요금입니다(주 택시 요금령 2025-10-15, 2026-01-01부터). 기본 4.80유로, 3km까지 km당 3.10유로, 10km까지 km당 2.80유로, 그 뒤 km당 2.60유로, 대기 시간당 41유로입니다. 밤 22~6시와 일요일·공휴일에는 3km 이후 km당 2.90유로이며, 앱은 이 차이를 약 3%로 어림합니다. 2027년 1월 1일부터 오릅니다. 숫자는 택시 회사가 올린 공식 요금 비교표로 확인했고, 주 관보 원문은 열리지 않아 대조하지 못했습니다. 다섯 명 이상이 대형 택시를 부르면 10유로가 더 붙습니다(반영하지 않음).",
       "source": "https://www.taxi-steve-schneider.de/taxitarif/",
       "effective": "2026-01-01",
-      "verified": "2026-12-21",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -72797,7 +72789,57 @@
         ],
         "wholeRegion": true
       },
-      "source2": "https://www.amtsblatt.saarland.de/jportal/docs/news_anlage/sl/pdf/VerkBl/ABl/ads_42-2025_teil_I_signed.pdf"
+      "source2": "https://www.amtsblatt.saarland.de/jportal/docs/news_anlage/sl/pdf/VerkBl/ABl/ads_42-2025_teil_I_signed.pdf",
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "baseFare": 5.3,
+            "distanceTiers": [
+              {
+                "uptoM": 3000,
+                "unitM": 29.41,
+                "fare": 0.1
+              },
+              {
+                "uptoM": 10000,
+                "unitM": 32.26,
+                "fare": 0.1
+              },
+              {
+                "uptoM": null,
+                "unitM": 35.71,
+                "fare": 0.1
+              }
+            ],
+            "timeUnitSec": 8,
+            "timeFare": 0.1,
+            "slowSpeedKmh": 13.24,
+            "surcharges": [
+              {
+                "name": "Nacht 22-6",
+                "startHour": 22,
+                "endHour": 6,
+                "percent": 3,
+                "baseFare": 5.3,
+                "timePercent": 0
+              },
+              {
+                "name": "Sonn- und Feiertage (holidays)",
+                "startHour": 6,
+                "endHour": 22,
+                "days": [
+                  0
+                ],
+                "percent": 3,
+                "baseFare": 5.3,
+                "timePercent": 0
+              }
+            ],
+            "note": "자를란트 주 전체에 적용되는 택시 요금입니다(2026-11-03 개정령, 주 관보 2026-11-12, 2027-01-01부터). 기본 5.30유로, 3km까지 km당 3.40유로, 10km까지 km당 3.10유로, 그 뒤 km당 2.80유로, 대기 시간당 45유로입니다. 밤 22~6시와 일요일·공휴일에는 3km 이후 km당 3.20유로이며, 앱은 이 차이를 약 3%로 어림합니다. 숫자는 택시 회사가 올린 공식 요금 비교표로 확인했고, 주 관보 원문은 열리지 않아 대조하지 못했습니다. 다섯 명 이상이 대형 택시를 부르면 11유로가 더 붙습니다(반영하지 않음)."
+          }
+        }
+      ]
     },
     {
       "id": "DE-WUERZBURG",
@@ -88512,7 +88554,7 @@
       "note": "파이네 택시 요금입니다(2026-07-01 기준). 기본 5유로, 3km까지 km당 3.20유로, 그 뒤 km당 2.80유로, 대기 시간당 40유로입니다. 22~6시 기본 5.30유로, 3km까지 km당 3.40유로, 그 뒤 km당 2.80유로 / 일요일 하루 종일 기본 5.30유로, 3km까지 km당 3.40유로, 그 뒤 km당 2.80유로. 파이네 군(파이네·페헬데·렝에데 등) 택시 요금입니다(2026년 7월부터, 택시 업계 자료 두 곳이 같은 값을 싣고 있음): 기본 5.00유로, 3km까지 km당 3.20유로, 그 뒤 2.80유로, 대기 시간당 40유로. 밤 22~6시와 일요일·공휴일은 기본 5.30유로, 3km까지 km당 3.40유로, 그 뒤 2.80유로입니다. 대형 택시와 짐 추가금은 반영하지 않았습니다. 규정 원문은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
       "source": "https://www.derinnenspiegel.de/taxitarife/uebersicht/niedersachsen.php",
       "effective": "2026-07-01",
-      "verified": "2026-12-21",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -88532,7 +88574,52 @@
           "Ilsede",
           "Landkreis Peine"
         ]
-      }
+      },
+      "upcoming": [
+        {
+          "effective": "2027-07-01",
+          "set": {
+            "baseFare": 5.3,
+            "distanceTiers": [
+              {
+                "uptoM": 3000,
+                "unitM": 27.78,
+                "fare": 0.1
+              },
+              {
+                "uptoM": null,
+                "unitM": 32.26,
+                "fare": 0.1
+              }
+            ],
+            "timeUnitSec": 8.57,
+            "timeFare": 0.1,
+            "slowSpeedKmh": 11.67,
+            "surcharges": [
+              {
+                "name": "Nacht 22-6",
+                "startHour": 22,
+                "endHour": 6,
+                "percent": 2.78,
+                "baseFare": 5.7,
+                "timePercent": 0
+              },
+              {
+                "name": "Sonn- und Feiertage (holidays)",
+                "startHour": 0,
+                "endHour": 24,
+                "days": [
+                  0
+                ],
+                "percent": 2.78,
+                "baseFare": 5.7,
+                "timePercent": 0
+              }
+            ],
+            "note": "파이네 군(파이네·페헬데·렝에데 등) 택시 요금입니다(2027년 7월 1일부터, 택시 업계 자료 기준): 기본 5.30유로, 3km까지 km당 3.60유로, 그 뒤 3.10유로, 대기 시간당 42유로. 밤 22~6시와 일요일·공휴일은 기본 5.70유로, 3km까지 km당 3.70유로, 그 뒤 3.10유로입니다. 대형 택시와 짐 추가금은 반영하지 않았습니다. 규정 원문은 확인하지 못했습니다."
+          }
+        }
+      ]
     },
     {
       "id": "DE-LK-HAMELN-PYRMONT",
@@ -105561,7 +105648,8 @@
           "name": "NOTTURNO",
           "startHour": 21.5,
           "endHour": 6,
-          "baseFare": 6
+          "baseFare": 6,
+          "minFare": 9
         },
         {
           "name": "FESTIVO",
@@ -105570,13 +105658,14 @@
           "days": [
             0
           ],
-          "baseFare": 5
+          "baseFare": 5,
+          "minFare": 8
         }
       ],
-      "note": "모데나시 택시의 미터 요금으로 2023-09-21부터 시행 중입니다. 기본 4유로, 10km까지 km당 1.50유로, 30km까지 1.75유로, 그 뒤 1.80유로, 정차 시간당 30유로(30분 뒤 35유로)이며, 기본요금이 밤 21시 30분~06시에는 6유로, 일요일·공휴일 낮에는 5유로입니다. 전화 호출 2~2.50유로, 짐 0.50유로, 5명 이상 20%와 페라리 박물관 등 정액 요금은 반영하지 않았습니다.",
+      "note": "모데나시 택시의 미터 요금으로 2023-09-21부터 시행 중입니다. 기본 4유로, 10km까지 km당 1.50유로, 30km까지 1.75유로, 그 뒤 1.80유로, 정차 시간당 30유로(30분 뒤 35유로)이며, 기본요금이 밤 21시 30분~06시에는 6유로, 일요일·공휴일 낮에는 5유로입니다. 최저 요금은 낮 7유로, 일요일·공휴일 8유로, 밤 9유로입니다. 전화 호출 2~2.50유로, 짐 0.50유로, 5명 이상 20%와 페라리 박물관 등 정액 요금은 반영하지 않았습니다.",
       "source": "https://www.cotamo.it/wp-content/uploads/2025/05/tariffe_modena_it-en.pdf",
       "effective": "2023-09-21",
-      "verified": "2026-12-16",
+      "verified": "2026-12-22",
       "confidence": "high",
       "match": {
         "regions": [
@@ -105641,7 +105730,8 @@
           "startHour": 22,
           "endHour": 6,
           "baseFare": 4.6,
-          "percent": 27.59
+          "percent": 27.59,
+          "minFare": 8.6
         },
         {
           "name": "FESTIVO",
@@ -105651,13 +105741,14 @@
             0
           ],
           "baseFare": 4.1,
-          "percent": 13.79
+          "percent": 13.79,
+          "minFare": 7.5
         }
       ],
-      "note": "레조에밀리아시 택시의 미터 요금으로 2022-12-01부터 시행 중입니다. 낮에는 기본 3.70유로, 5km까지 km당 1.45유로, 15km까지 1.60유로, 그 뒤 1.70유로, 정차 시간당 29유로, 최저 6.40유로입니다. 일요일·공휴일은 기본 4.10유로·km당 1.65유로부터, 밤 22~06시는 기본 4.60유로·km당 1.85유로부터입니다. 전화 호출 1.60~2.50유로, 예약 1유로, 짐 0.30유로와 정액 요금(고속철 메디오파다나역 12유로 등)은 반영하지 않았습니다.",
+      "note": "레조에밀리아시 택시의 미터 요금으로 2022-12-01부터 시행 중입니다. 낮에는 기본 3.70유로, 5km까지 km당 1.45유로, 15km까지 1.60유로, 그 뒤 1.70유로, 정차 시간당 29유로, 최저 6.40유로(일요일·공휴일 7.50유로, 밤 8.60유로)입니다. 일요일·공휴일은 기본 4.10유로·km당 1.65유로부터, 밤 22~06시는 기본 4.60유로·km당 1.85유로부터입니다. 전화 호출 1.60~2.50유로, 예약 1유로, 짐 0.30유로와 정액 요금(고속철 메디오파다나역 12유로 등)은 반영하지 않았습니다.",
       "source": "https://www.radiotaxireggioemilia.it/tariffe/",
       "effective": "2022-12-01",
-      "verified": "2026-12-16",
+      "verified": "2026-12-22",
       "confidence": "high",
       "match": {
         "regions": [
@@ -107824,7 +107915,8 @@
           "name": "NOTTURNO",
           "startHour": 22,
           "endHour": 6,
-          "percent": 10
+          "percent": 10,
+          "minFare": 10
         },
         {
           "name": "FESTIVO",
@@ -107833,13 +107925,14 @@
           "days": [
             0
           ],
-          "percent": 10
+          "percent": 10,
+          "minFare": 10
         }
       ],
-      "note": "쿠네오시 택시 요금입니다. 시내 고원 지구(역·구시가지 등) 안의 주행은 미터 없이 9유로 정액(밤·휴일 10유로, 짐 포함)이고, 그 밖으로 나가면 출발 요금 4유로에 km당 1.70유로(왕복은 0.85유로), 정차 시간당 22유로입니다. 앱은 시외 주행 요율에 최저 9유로로 계산하므로, 시내 주행이 9유로를 넘게 나오면 정액 9유로가 맞습니다.",
+      "note": "쿠네오시 택시 요금입니다. 시내 고원 지구(역·구시가지 등) 안의 주행은 미터 없이 9유로 정액(밤·휴일 10유로, 짐 포함)이고, 그 밖으로 나가면 출발 요금 4유로에 km당 1.70유로(왕복은 0.85유로), 정차 시간당 22유로입니다. 앱은 시외 주행 요율에 최저 9유로(밤·휴일 10유로)로 계산하므로, 시내 주행이 9유로를 넘게 나오면 정액 9유로가 맞습니다.",
       "source": "https://www.comune.cuneo.it/servizio/servizio-taxi/",
       "effective": "2021",
-      "verified": "2026-12-16",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -109009,7 +109102,8 @@
           "name": "NOTTURNO",
           "startHour": 22,
           "endHour": 6,
-          "baseFare": 7.7
+          "baseFare": 7.7,
+          "minFare": 9.7
         },
         {
           "name": "FESTIVO",
@@ -109018,13 +109112,14 @@
           "days": [
             0
           ],
-          "baseFare": 6.1
+          "baseFare": 6.1,
+          "minFare": 8.1
         }
       ],
-      "note": "피렌체시 택시의 새 미터 요금입니다(2024-05-01부터 2단계 요금). 기본 3.80유로, 미터가 8.60유로가 될 때까지 km당 1.10유로, 그 뒤에는 2.10유로이며 정차·서행 시간당 30.10유로, 최저 5.80유로입니다. 밤 22~06시에는 기본 7.70유로, 일요일·공휴일 낮에는 6.10유로입니다. 짐 1.20유로, 네 번째 승객부터 1.20유로, 호출 2.50유로, 공항 출발 3.10유로, 공항↔중심가 정액 28유로(휴일 30·밤 32유로)는 반영하지 않았습니다.",
+      "note": "피렌체시 택시의 새 미터 요금입니다(2024-05-01부터 2단계 요금). 기본 3.80유로, 미터가 8.60유로가 될 때까지 km당 1.10유로, 그 뒤에는 2.10유로이며 정차·서행 시간당 30.10유로, 최저 5.80유로(일요일·공휴일 8.10유로, 밤 9.70유로)입니다. 미터는 0.12유로씩 올라가 실제 금액은 km당 값보다 조금 더 나옵니다. 밤 22~06시에는 기본 7.70유로, 일요일·공휴일 낮에는 6.10유로입니다. 짐 1.20유로, 네 번째 승객부터 1.20유로, 호출 2.50유로, 공항 출발 3.10유로, 공항↔중심가 정액 28유로(휴일 30·밤 32유로)는 반영하지 않았습니다.",
       "source": "https://servizi.comune.fi.it/sites/www.comune.fi.it/files/all._3_tariffe_fase_2-16052023_df.pdf",
       "effective": "2024-05-01",
-      "verified": "2026-12-16",
+      "verified": "2026-12-22",
       "confidence": "high",
       "match": {
         "regions": [
@@ -109092,7 +109187,8 @@
           "name": "NOTTURNO",
           "startHour": 22,
           "endHour": 6,
-          "baseFare": 5.8
+          "baseFare": 5.8,
+          "minFare": 9
         },
         {
           "name": "FESTIVO",
@@ -109101,13 +109197,14 @@
           "days": [
             0
           ],
-          "baseFare": 5.8
+          "baseFare": 5.8,
+          "minFare": 9
         }
       ],
-      "note": "바리시 택시의 새 미터 요금입니다(시 집행부 결의 제50호, 2024-03-01 시행). 기본 3.50유로, 10km까지 km당 0.90유로, 17.5km까지 1.20유로, 그 뒤 1.60유로이며 정차 시간당 약 22유로, 최저 7유로입니다. 밤 22~06시와 일요일·공휴일에는 기본이 5.80유로입니다. 호출 1유로, 둘째 짐부터 1유로, 공항 출발 최저 15유로, 공항 정액 20~40유로, 역↔항구 정액 12유로는 반영하지 않았습니다.",
+      "note": "바리시 택시의 새 미터 요금입니다(시 집행부 결의 제50호, 2024-03-01 시행). 기본 3.50유로, 10km까지 km당 0.90유로, 17.5km까지 1.20유로, 그 뒤 1.60유로이며 정차 시간당 약 22유로, 최저 7유로(밤과 일요일·공휴일 9유로)입니다. 밤 22~06시와 일요일·공휴일에는 기본이 5.80유로입니다. 호출 1유로, 둘째 짐부터 1유로, 공항 출발 최저 15유로, 공항 정액 20~40유로, 역↔항구 정액 12유로는 반영하지 않았습니다.",
       "source": "https://www.taxibari.it/wp-content/uploads/2024/04/Tariffe_Taxi_Bari.pdf",
       "effective": "2024-03-01",
-      "verified": "2026-12-16",
+      "verified": "2026-12-22",
       "confidence": "high",
       "match": {
         "regions": [
@@ -127201,7 +127298,8 @@
             4
           ],
           "percent": 20,
-          "baseFare": 65
+          "baseFare": 65,
+          "minFare": 169
         },
         {
           "name": "KVELD",
@@ -127211,7 +127309,8 @@
             5
           ],
           "percent": 20,
-          "baseFare": 65
+          "baseFare": 65,
+          "minFare": 169
         },
         {
           "name": "HELG",
@@ -127221,7 +127320,8 @@
             6
           ],
           "percent": 20,
-          "baseFare": 65
+          "baseFare": 65,
+          "minFare": 169
         },
         {
           "name": "HELG",
@@ -127231,7 +127331,8 @@
             0
           ],
           "percent": 20,
-          "baseFare": 65
+          "baseFare": 65,
+          "minFare": 169
         },
         {
           "name": "NATT",
@@ -127241,7 +127342,8 @@
             1
           ],
           "percent": 20,
-          "baseFare": 65
+          "baseFare": 65,
+          "minFare": 169
         },
         {
           "name": "HELG NATT",
@@ -127252,14 +127354,15 @@
             6
           ],
           "percent": 40,
-          "baseFare": 75
+          "baseFare": 75,
+          "minFare": 193
         }
       ],
-      "note": "오슬로는 요금 자율제라 최대 회사인 Oslo Taxi의 공시 요금(1~4인, 거리에서 잡거나 승강장 탑승 기준)을 사용: 주간(월~금 06~17시) 기본 52kr + 15.53kr/km + 8.69kr/분(거리·시간 동시 부과), 최저요금 140kr. 저녁·밤·주말 약 20% 할증, 금·토 심야 40% 할증. 공휴일 요금(약 60% 할증), 예약 시 높은 기본요금(75kr)과 예약료, 유료도로 통행료(Oslopakke 3, 약 23kr), 5인 이상 대형차 요금은 반영하지 않음.",
+      "note": "오슬로는 요금 자율제라 최대 회사인 Oslo Taxi의 공시 요금(1~4인, 거리에서 잡거나 승강장 탑승 기준)을 사용: 주간(월~금 06~17시) 기본 52kr + 15.53kr/km + 8.69kr/분(거리·시간 동시 부과), 최저요금 140kr(저녁·밤·주말 169kr, 금·토 심야 193kr). 저녁·밤·주말 약 20% 할증, 금·토 심야 40% 할증. 공휴일 요금(약 60% 할증), 예약 시 높은 기본요금(75kr)과 예약료, 유료도로 통행료(Oslopakke 3, 약 23kr), 5인 이상 대형차 요금은 반영하지 않음.",
       "minFare": 140,
       "source": "https://www.oslotaxi.no/priser",
       "effective": "2024-12-15",
-      "verified": "2026-11-21",
+      "verified": "2026-12-22",
       "confidence": "high",
       "match": {
         "regions": [
@@ -127324,7 +127427,8 @@
             5
           ],
           "percent": 9.45,
-          "baseFare": 111
+          "baseFare": 111,
+          "minFare": 184
         },
         {
           "name": "RUSH",
@@ -127338,7 +127442,8 @@
             5
           ],
           "percent": 9.45,
-          "baseFare": 111
+          "baseFare": 111,
+          "minFare": 184
         },
         {
           "name": "KVELD/NATT",
@@ -127352,7 +127457,8 @@
             5
           ],
           "percent": 19.73,
-          "baseFare": 121
+          "baseFare": 121,
+          "minFare": 201
         },
         {
           "name": "HELG",
@@ -127363,7 +127469,8 @@
             0
           ],
           "percent": 19.73,
-          "baseFare": 121
+          "baseFare": 121,
+          "minFare": 201
         },
         {
           "name": "HELG KVELD/NATT",
@@ -127374,13 +127481,14 @@
             0
           ],
           "percent": 32.5,
-          "baseFare": 134
+          "baseFare": 134,
+          "minFare": 222
         }
       ],
-      "note": "노르웨이 대도시 택시 요금은 자율제라 베르겐 최대 회사인 베르겐 택시(Bergen Taxi)의 2026년 4월 20일 요금(1~4인)을 썼습니다: 평일 09~15시 기본 102kr + km당 10.20kr + 분당 13.30kr(거리·시간 동시 부과), 최저요금 169kr, 모든 승차에 통행료 10kr. 출퇴근 시간·저녁·주말은 더 비싸며, 공항 출발 24kr, 공휴일 요금, 베르겐·아스쾨위·외위가르덴 밖 통행료·페리비는 반영하지 않았습니다.",
+      "note": "노르웨이 대도시 택시 요금은 자율제라 베르겐 최대 회사인 베르겐 택시(Bergen Taxi)의 2026년 4월 20일 요금(1~4인)을 썼습니다: 평일 09~15시 기본 102kr + km당 10.20kr + 분당 13.30kr(거리·시간 동시 부과), 최저요금 169kr(출퇴근 184kr, 저녁·밤과 주말 낮 201kr, 주말 밤 222kr), 모든 승차에 통행료 10kr. 출퇴근 시간·저녁·주말은 더 비싸며, 공항 출발 24kr, 공휴일 요금, 베르겐·아스쾨위·외위가르덴 밖 통행료·페리비는 반영하지 않았습니다.",
       "source": "https://www.bergentaxi.no/priser/",
       "effective": "2026-04-20",
-      "verified": "2026-11-22",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -151895,10 +152003,10 @@
       "timeFare": 0.25,
       "slowSpeedKmh": 15,
       "surcharges": [],
-      "note": "핼리팩스는 택시 회사가 요금을 정해 시의 승인을 받는 방식이라, 가장 큰 회사인 카지노 택시(Casino Taxi)의 2025년 9월 20일 요금을 썼습니다(기본 5.40달러·첫 142m 포함, km당 1.82달러, 시속 15km 미만 대기 시간당 32달러, 부가세 포함). 다른 회사는 다를 수 있고, 공항·항만 요금은 반영하지 않았습니다.",
+      "note": "핼리팩스는 택시 회사가 요금을 정해 시의 승인을 받는 방식이라, 가장 큰 회사인 카지노 택시(Casino Taxi)의 2025년 9월 20일 요금을 썼습니다(기본 5.40달러·첫 142m 포함, 최저 6달러, 한 번 탈 때마다 시스템 이용료 0.50달러, km당 1.82달러, 시속 15km 미만 대기 시간당 32달러, 부가세 포함). 다른 회사는 다를 수 있고, 공항·항만 요금은 반영하지 않았습니다.",
       "source": "https://www.casinotaxi.ca/rates",
       "effective": "2025-09-20",
-      "verified": "2026-11-22",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -151920,7 +152028,14 @@
           "Windsor",
           "Wolfville"
         ]
-      }
+      },
+      "minFare": 6,
+      "extras": [
+        {
+          "name": "Systems Fee",
+          "amount": 0.5
+        }
+      ]
     },
     {
       "id": "CA-WHITEHORSE",
@@ -153459,7 +153574,7 @@
       "note": "사니아(온타리오) 택시 요금입니다(2026-01-01 기준). 기본 5.81캐나다 달러, km당 3.24캐나다 달러, 대기 시간당 22.45캐나다 달러입니다. 사니아 시가 정한 택시 요금입니다(2026년 요금, 세금 포함): 기본 5.81캐나다달러, 100m마다 약 0.32달러(km당 약 3.24달러), 대기 시간당 22.45달러. 65세 이상은 기본요금이 4.70달러입니다. 요금은 매년 1월 1일에 물가에 맞춰 조금씩 바뀝니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
       "source": "https://www.sarnia.ca/living-here/permits-and-licencing/vehicle-for-hire-taxi-licensing-information/",
       "effective": "2026-01-01",
-      "verified": "2026-12-21",
+      "verified": "2026-12-22",
       "confidence": "high",
       "match": {
         "regions": [
@@ -153469,7 +153584,26 @@
           "Sarnia",
           "Point Edward"
         ]
-      }
+      },
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "baseFare": 6.13,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 100,
+                "fare": 0.34
+              }
+            ],
+            "timeFare": 0.34,
+            "timeUnitSec": 51.69,
+            "slowSpeedKmh": 6.96,
+            "note": "사니아 시가 정한 택시 요금입니다(2027년 요금, 세금 포함): 기본 6.13캐나다달러, 100m마다 0.34달러(km당 3.40달러), 대기 시간당 23.68달러. 65세 이상은 기본요금이 4.96달러입니다. 요금은 매년 1월 1일에 물가에 맞춰 바뀝니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다."
+          }
+        }
+      ]
     },
     {
       "id": "MX-CDMX",
@@ -189334,7 +189468,8 @@
             5
           ],
           "percent": 20,
-          "baseFare": 78
+          "baseFare": 78,
+          "minFare": 160
         },
         {
           "name": "HELG",
@@ -189345,20 +189480,22 @@
             0
           ],
           "percent": 20,
-          "baseFare": 78
+          "baseFare": 78,
+          "minFare": 160
         },
         {
           "name": "NATT",
           "startHour": 0,
           "endHour": 6,
           "percent": 25.02,
-          "baseFare": 81
+          "baseFare": 81,
+          "minFare": 170
         }
       ],
-      "note": "노르웨이 큰 도시는 요금 자율제라 스타방에르 택시(Stavanger Taxi)가 공시한 요금(1~4인, 길·승강장 탑승)을 썼습니다: 기본 65크로네, km당 16.7크로네와 분당 10크로네가 동시에 붙습니다. 최저 150크로네. 저녁·주말 약 20%, 0~6시 약 25% 비쌉니다. 통행료, 공휴일 요금, 5인 이상 차 요금은 반영하지 않았습니다. 다른 회사는 값이 다를 수 있습니다.",
+      "note": "노르웨이 큰 도시는 요금 자율제라 스타방에르 택시(Stavanger Taxi)가 공시한 요금(1~4인, 길·승강장 탑승)을 썼습니다: 기본 65크로네, km당 16.7크로네와 분당 10크로네가 동시에 붙습니다. 최저 150크로네(저녁·주말 160, 0~6시 170). 저녁·주말 약 20%, 0~6시 약 25% 비쌉니다. 통행료, 공휴일 요금, 5인 이상 차 요금은 반영하지 않았습니다. 다른 회사는 값이 다를 수 있습니다.",
       "source": "https://www.stavanger-taxi.no/priser/",
       "effective": "2026-10-01",
-      "verified": "2026-12-21",
+      "verified": "2026-12-22",
       "confidence": "high",
       "match": {
         "regions": [
@@ -189414,7 +189551,8 @@
             5
           ],
           "percent": 19.3,
-          "baseFare": 68
+          "baseFare": 68,
+          "minFare": 189
         },
         {
           "name": "HELG",
@@ -189425,7 +189563,8 @@
             0
           ],
           "percent": 19.3,
-          "baseFare": 68
+          "baseFare": 68,
+          "minFare": 189
         },
         {
           "name": "NATT",
@@ -189439,7 +189578,8 @@
             5
           ],
           "percent": 33.03,
-          "baseFare": 76
+          "baseFare": 76,
+          "minFare": 219
         },
         {
           "name": "HELG NATT",
@@ -189450,13 +189590,14 @@
             0
           ],
           "percent": 48.82,
-          "baseFare": 84
+          "baseFare": 84,
+          "minFare": 229
         }
       ],
-      "note": "노르웨이 큰 도시는 요금 자율제라 노르게스택시(Norgestaxi)가 공시한 요금(1~4인, 길·승강장 탑승)을 썼습니다: 기본 55크로네, km당 14.8크로네와 분당 11.5크로네가 동시에 붙습니다. 최저 149크로네. 저녁·주말 약 19%, 평일 밤 약 33%, 주말 밤 약 49% 비쌉니다. 통행료, 공휴일 요금, 5인 이상 차 요금은 반영하지 않았습니다. 다른 회사는 값이 다를 수 있습니다.",
+      "note": "노르웨이 큰 도시는 요금 자율제라 노르게스택시(Norgestaxi)가 공시한 요금(1~4인, 길·승강장 탑승)을 썼습니다: 기본 55크로네, km당 14.8크로네와 분당 11.5크로네가 동시에 붙습니다. 최저 149크로네(저녁·주말 189, 평일 밤 219, 주말 밤 229). 저녁·주말 약 19%, 평일 밤 약 33%, 주말 밤 약 49% 비쌉니다. 통행료, 공휴일 요금, 5인 이상 차 요금은 반영하지 않았습니다. 다른 회사는 값이 다를 수 있습니다.",
       "source": "https://www.norgestaxi.no/trondheim",
       "effective": "2025-01-15",
-      "verified": "2026-12-21",
+      "verified": "2026-12-22",
       "confidence": "high",
       "match": {
         "regions": [
@@ -189507,7 +189648,8 @@
             5
           ],
           "percent": 27.57,
-          "baseFare": 116
+          "baseFare": 116,
+          "minFare": 195
         },
         {
           "name": "HELG",
@@ -189517,7 +189659,8 @@
             6
           ],
           "percent": 27.57,
-          "baseFare": 116
+          "baseFare": 116,
+          "minFare": 195
         },
         {
           "name": "HELG",
@@ -189527,7 +189670,8 @@
             0
           ],
           "percent": 27.57,
-          "baseFare": 116
+          "baseFare": 116,
+          "minFare": 195
         },
         {
           "name": "HELG NATT",
@@ -189537,13 +189681,14 @@
             1
           ],
           "percent": 27.57,
-          "baseFare": 116
+          "baseFare": 116,
+          "minFare": 195
         }
       ],
-      "note": "노르웨이 큰 도시는 요금 자율제라 택시 쇠르(Taxi Sør)가 공시한 요금(1~4인, 길·승강장 탑승)을 썼습니다: 기본 89크로네, km당 18크로네와 분당 10.25크로네가 동시에 붙습니다. 최저 150크로네. 평일 20~6시와 금요일 20시~월요일 6시는 기본 116크로네, 약 28% 비쌉니다. 통행료, 공휴일 요금, 5인 이상 차 요금은 반영하지 않았습니다. 다른 회사는 값이 다를 수 있습니다.",
+      "note": "노르웨이 큰 도시는 요금 자율제라 택시 쇠르(Taxi Sør)가 공시한 요금(1~4인, 길·승강장 탑승)을 썼습니다: 기본 89크로네, km당 18크로네와 분당 10.25크로네가 동시에 붙습니다. 최저 150크로네(저녁·밤·주말 195). 평일 20~6시와 금요일 20시~월요일 6시는 기본 116크로네, 약 28% 비쌉니다. 통행료, 공휴일 요금, 5인 이상 차 요금은 반영하지 않았습니다. 다른 회사는 값이 다를 수 있습니다.",
       "source": "https://www.taxisor.no/2022/12/19/priser-kristiansand-sogne-og-nedre-del-av-songdalen/",
       "effective": "2026-02-01",
-      "verified": "2026-12-21",
+      "verified": "2026-12-22",
       "confidence": "high",
       "match": {
         "regions": [
@@ -189687,7 +189832,8 @@
             5
           ],
           "percent": 26.33,
-          "baseFare": 119
+          "baseFare": 119,
+          "minFare": 228
         },
         {
           "name": "Tariff 2",
@@ -189701,7 +189847,8 @@
             5
           ],
           "percent": 26.33,
-          "baseFare": 119
+          "baseFare": 119,
+          "minFare": 228
         },
         {
           "name": "KVELD",
@@ -189715,7 +189862,8 @@
             5
           ],
           "percent": 30.67,
-          "baseFare": 124
+          "baseFare": 124,
+          "minFare": 237
         },
         {
           "name": "HELG",
@@ -189726,20 +189874,22 @@
             0
           ],
           "percent": 30.67,
-          "baseFare": 124
+          "baseFare": 124,
+          "minFare": 237
         },
         {
           "name": "NATT",
           "startHour": 0,
           "endHour": 6,
           "percent": 50,
-          "baseFare": 143
+          "baseFare": 143,
+          "minFare": 273
         }
       ],
-      "note": "노르웨이 큰 도시는 요금 자율제라 프레드릭스타 택시가 속한 택시 1(Taxi 1)가 공시한 요금(1~4인, 길·승강장 탑승)을 썼습니다: 기본 95크로네, km당 18크로네와 분당 12크로네가 동시에 붙습니다. 최저 182크로네. 이 값은 평일 10~14시 요금이고, 6~10시·14~18시 약 26%, 저녁·주말 약 31%, 0~6시 약 50% 비쌉니다. 통행료, 공휴일 요금, 5인 이상 차 요금은 반영하지 않았습니다. 다른 회사는 값이 다를 수 있습니다.",
+      "note": "노르웨이 큰 도시는 요금 자율제라 프레드릭스타 택시가 속한 택시 1(Taxi 1)가 공시한 요금(1~4인, 길·승강장 탑승)을 썼습니다: 기본 95크로네, km당 18크로네와 분당 12크로네가 동시에 붙습니다. 최저 182크로네(평일 6~10시·14~18시 228, 저녁·주말 237, 0~6시 273). 이 값은 평일 10~14시 요금이고, 6~10시·14~18시 약 26%, 저녁·주말 약 31%, 0~6시 약 50% 비쌉니다. 통행료, 공휴일 요금, 5인 이상 차 요금은 반영하지 않았습니다. 다른 회사는 값이 다를 수 있습니다.",
       "source": "https://taxi1.no/aktuelt/priser",
       "effective": "2026-04-29",
-      "verified": "2026-12-21",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -193159,23 +193309,23 @@
       "currency": "CAD",
       "symbol": "$",
       "decimals": 2,
-      "baseFare": 3.5,
-      "baseDistanceM": 0,
+      "baseFare": 4.5,
+      "baseDistanceM": 155,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 42.02,
+          "unitM": 47.62,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 9.68,
+      "timeUnitSec": 10,
       "timeFare": 0.1,
-      "slowSpeedKmh": 15.63,
+      "slowSpeedKmh": 17.14,
       "surcharges": [],
-      "note": "온타리오주 런던은 시가 정한 요금이 없고 회사가 요금을 시에 신고합니다. RideWell 회사의 일반 요금을 참고 요금으로 씁니다: 기본 3.50달러, km당 1.45달러에 분당 0.62달러가 함께 붙습니다. 앱은 분당 요금을 평균 시속 40km로 환산해 km 요금에 합친 근사값입니다. 회사마다 다르니 타기 전에 차에 붙은 요금표를 확인하세요.",
+      "note": "온타리오주 런던은 시가 정한 요금이 없고 회사가 요금을 시에 신고합니다. RideWell 회사의 미터 요금을 참고 요금으로 씁니다: 기본 4.50달러(첫 155m 포함), km당 2.10달러, 대기 시간당 36달러, 최저 7.50달러. 같은 회사가 기본 3.50달러에 km당 1.45달러와 분당 0.62달러를 함께 받는 요금도 안내합니다. 회사마다 다르니 타기 전에 차에 붙은 요금표를 확인하세요.",
       "source": "https://ridewelllondonontariotaxi.ca/rates/",
       "source2": "https://london.ca/by-laws/vehicle-hire-law-l-130-71",
-      "verified": "2026-12-21",
+      "verified": "2026-12-22",
       "confidence": "low",
       "match": {
         "regions": [
@@ -193187,7 +193337,8 @@
           "Ingersoll",
           "Tillsonburg"
         ]
-      }
+      },
+      "minFare": 7.5
     },
     {
       "id": "CA-MONCTON",
@@ -204155,11 +204306,18 @@
       "timeUnitSec": 3600,
       "timeFare": 0,
       "slowSpeedKmh": 0,
-      "surcharges": [],
-      "note": "이스터섬 택시는 미터기가 없고 타기 전에 값을 정합니다. 2026년 안내 자료로 어림한 참고 요금입니다: 항가로아 마을 안 6,000페소(저녁 8시까지, 그 뒤는 더 비쌈), 공항→마을 10,000페소쯤. 조금 오래된 자료는 마을 안을 2,000~3,000페소로 적고 있으니 흥정해 보세요. 앱은 3km까지 6,000페소, 그 뒤 km당 900페소로 계산합니다.",
+      "surcharges": [
+        {
+          "name": "Noche 0-6",
+          "startHour": 0,
+          "endHour": 6,
+          "baseFare": 8000
+        }
+      ],
+      "note": "이스터섬 택시는 미터기가 없고 타기 전에 값을 정합니다. 2026년 안내 자료로 어림한 참고 요금입니다: 항가로아 마을 안 6,000페소(저녁 8시까지, 그 뒤는 더 비쌈), 자정 이후 8,000~10,000페소, 공항→마을 10,000페소쯤. 조금 오래된 자료는 마을 안을 2,000~3,000페소로 적고 있으니 흥정해 보세요. 앱은 3km까지 6,000페소, 그 뒤 km당 900페소로 계산합니다.",
       "source": "https://destinoymaleta.com/destinos/america/rapa-nui/taxis-rapa-nui/",
       "source2": "https://dondeandaran.com/isla-de-pascua/",
-      "verified": "2026-12-21",
+      "verified": "2026-12-22",
       "confidence": "low",
       "match": {
         "regions": [
@@ -205593,7 +205751,7 @@
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 160.93,
+          "unitM": 163.08,
           "fare": 0.38
         }
       ],
@@ -205612,7 +205770,7 @@
       ],
       "note": "샌타페이 택시 요금입니다. 세이펙스 교통(SAFEX)이 공개한 요금표를 참고 요금으로 씁니다: 기본 3.50달러, 마일당 3.75달러(밤 8시~아침 7시 4.50달러), 최저 25달러. 대기는 15분 무료 뒤 1분에 0.60달러입니다. 세 번째 승객부터 한 명에 5달러가 붙습니다.",
       "source": "https://safextrans.com/rates-tariff-taxi-rates-in-santa-fe-nm/",
-      "verified": "2026-12-21",
+      "verified": "2026-12-22",
       "confidence": "low",
       "match": {
         "regions": [
@@ -208751,7 +208909,7 @@
       "note": "치에신 택시 회사 TeleTaxi가 공시한 요금입니다(최소 12즈워티): 기본 9즈워티, km당 4.2즈워티, 대기 시간당 55즈워티. 밤에도 낮과 같고, 주요 공휴일에는 km당 7즈워티입니다. 다른 회사 Taxi Stela는 기본 7즈워티에 하루 종일 km당 5즈워티입니다. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
       "source": "https://teletaxicieszyn.pl/cennik",
       "source2": "https://taxi.cieszyn.pl/cennik/",
-      "verified": "2026-12-21",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -208763,7 +208921,8 @@
         "cities": [
           "Cieszyn"
         ]
-      }
+      },
+      "minFare": 12
     },
     {
       "id": "PL-ZYWIEC",
@@ -210531,9 +210690,9 @@
       "timeFare": 1,
       "slowSpeedKmh": 12,
       "surcharges": [],
-      "note": "모스트와 리트비노프에서 영업하는 Profi Taxi가 공시한 요금입니다: 기본 35Kč, km당 35Kč, 대기 분당 7Kč. 12월 31일과 1월 1일은 기본 45Kč, km당 45Kč입니다. 체코에서 시가 최고 요금을 정한 곳은 프라하와 브르노뿐이라 회사마다 다릅니다. 차에 붙은 요금표를 확인하세요.",
+      "note": "모스트와 리트비노프에서 영업하는 Profi Taxi가 공시한 요금입니다: 기본 35Kč, km당 35Kč, 대기 분당 7Kč, 최저 100Kč. 12월 31일과 1월 1일은 기본 45Kč, km당 45Kč입니다. 체코에서 시가 최고 요금을 정한 곳은 프라하와 브르노뿐이라 회사마다 다릅니다. 차에 붙은 요금표를 확인하세요.",
       "source": "https://www.taximost.cz/",
-      "verified": "2026-12-21",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -210546,7 +210705,8 @@
           "Litvínov",
           "Litvinov"
         ]
-      }
+      },
+      "minFare": 100
     },
     {
       "id": "CZ-TABOR",
@@ -219114,7 +219274,16 @@
       "symbol": "Kč",
       "symbolAfter": true,
       "decimals": 0,
-      "surcharges": [],
+      "surcharges": [
+        {
+          "name": "Noc (밤, 시간은 어림)",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 8.11,
+          "baseFare": 30,
+          "timePercent": 0
+        }
+      ],
       "effective": "2026",
       "verified": "2026-12-22",
       "confidence": "low",
@@ -219136,7 +219305,7 @@
       "timeUnitSec": 8.57,
       "timeFare": 1,
       "slowSpeedKmh": 11.35,
-      "note": "트르제비치의 택시 회사 Taxi Třebíč MK가 받는 요금입니다: 기본 30코루나, km당 37코루나, 대기 분당 7코루나, 최저 100코루나. 밤과 시 밖은 km당 40코루나, 새해 전날은 50~60코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "note": "트르제비치의 택시 회사 Taxi Třebíč MK가 받는 요금입니다: 기본 30코루나, km당 37코루나, 대기 분당 7코루나, 최저 100코루나. 밤과 시 밖은 km당 40코루나(밤 시간은 적혀 있지 않아 22~6시로 넣음), 새해 전날은 50~60코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
       "source": "https://www.chcitaxi.cz/trebic",
       "match": {
         "regions": [
@@ -219417,7 +219586,16 @@
       "symbol": "Kč",
       "symbolAfter": true,
       "decimals": 0,
-      "surcharges": [],
+      "surcharges": [
+        {
+          "name": "Noc (밤, 시간은 어림)",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 16.67,
+          "baseFare": 20,
+          "timePercent": 0
+        }
+      ],
       "effective": "2026",
       "verified": "2026-12-22",
       "confidence": "low",
@@ -219439,7 +219617,7 @@
       "timeUnitSec": 8.57,
       "timeFare": 1,
       "slowSpeedKmh": 11.67,
-      "note": "브세틴의 택시 회사 Taxi RS가 받는 요금입니다: 기본 20코루나, km당 36코루나, 대기 분당 7코루나. 밤과 공휴일은 km당 42코루나, 15km를 넘으면 34코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "note": "브세틴의 택시 회사 Taxi RS가 받는 요금입니다: 기본 20코루나, km당 36코루나, 대기 분당 7코루나. 밤과 공휴일은 km당 42코루나(밤 시간은 적혀 있지 않아 22~6시로 넣음), 15km를 넘으면 34코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
       "source": "https://www.chcitaxi.cz/vsetin",
       "match": {
         "regions": [
@@ -226983,8 +227161,17 @@
       "timeUnitSec": 18,
       "timeFare": 0.1,
       "slowSpeedKmh": 16.67,
-      "surcharges": [],
-      "note": "레비체 택시 회사 공시 요금입니다. Car Taxi Levice: 기본 0.80유로, km당 1.20유로, 대기 시간당 20유로, 시내 최저 2.50유로. 다른 회사도 시내 2.50유로부터입니다. 슬로바키아는 택시 요금을 법으로 정하지 않아 회사마다 다릅니다. 부를 때 요금을 확인하세요.",
+      "surcharges": [
+        {
+          "name": "Noc (밤, 시간은 어림)",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 16.67,
+          "baseFare": 0.8,
+          "timePercent": 0
+        }
+      ],
+      "note": "레비체 택시 회사 공시 요금입니다. Car Taxi Levice: 기본 0.80유로, km당 1.20유로, 대기 시간당 20유로, 시내 최저 2.50유로. 밤과 공휴일은 km당 1.40유로입니다(밤 시간은 적혀 있지 않아 22~6시로 넣음). 다른 회사도 시내 2.50유로부터입니다. 슬로바키아는 택시 요금을 법으로 정하지 않아 회사마다 다릅니다. 부를 때 요금을 확인하세요.",
       "source": "http://www.taxilevice.sk/cennik.php",
       "effective": "2026",
       "verified": "2026-12-22",
@@ -228768,8 +228955,18 @@
       "timeUnitSec": 7.5,
       "timeFare": 10,
       "slowSpeedKmh": 8.73,
-      "surcharges": [],
-      "note": "타타바니아의 투룰 택시(Turul Taxi) 공시 요금입니다(2026년 12월 확인, 시행일은 적혀 있지 않음): 기본 700포린트, km당 550포린트, 대기 분당 80포린트. 단골 카드가 있으면 km당 500포린트, 다른 요금 구간은 기본 1,000포린트에 km당 600포린트입니다. 회사마다 다를 수 있습니다.",
+      "surcharges": [
+        {
+          "name": "Éjszakai 22-4",
+          "startHour": 22,
+          "endHour": 4,
+          "percent": 9.09,
+          "baseFare": 1000,
+          "timePercent": 12.5,
+          "minFare": 2000
+        }
+      ],
+      "note": "타타바니아의 투룰 택시(Turul Taxi) 공시 요금입니다(2026년 12월 확인, 시행일은 적혀 있지 않음): 기본 700포린트, km당 550포린트, 대기 분당 80포린트. 밤 22~4시는 기본 1,000포린트, km당 600포린트, 대기 분당 90포린트입니다. 2km를 넘지 않는 짧은 거리는 1,800포린트(밤 2,000포린트)를 받습니다. 단골 카드로 30km 넘게 가면 km당 500포린트입니다. 회사마다 다를 수 있습니다.",
       "source": "https://www.turultaxi.hu/",
       "effective": "2026-12-22",
       "verified": "2026-12-22",
@@ -228783,7 +228980,8 @@
         "cities": [
           "Tatabánya"
         ]
-      }
+      },
+      "minFare": 1800
     },
     {
       "id": "BA-ZENICA",
@@ -234440,7 +234638,7 @@
       "timeFare": 0.24,
       "slowSpeedKmh": 20.12,
       "surcharges": [],
-      "note": "노스다코타주 마이넛 택시 요금입니다: 기본 4.75달러(승객 1명), 마일당 2.40달러, 대기 1분 0.50달러. 노스다코타 주 박람회 홈페이지가 안내하는 마이넛 택시 요금입니다. 추가 승객 1명당 1달러, 들르는 곳 0.50달러는 반영하지 않았습니다. 안내문이 오래되어 지금은 더 비쌀 수 있습니다.",
+      "note": "노스다코타주 마이넛 택시 요금입니다: 기본 4.75달러(승객 1명), 마일당 2.40달러, 대기 1분 0.50달러. 노스다코타 주 박람회 홈페이지가 안내하는 마이넛 택시 요금입니다. 추가 승객 1명당 1달러, 들르는 곳 0.50달러는 반영하지 않았습니다. 안내 페이지가 2026년 12월에 없어져 다시 확인하지 못했고, 지금은 더 비쌀 수 있습니다.",
       "source": "https://ndstatefair.com/getting-to-the-fair/",
       "verified": "2026-12-22",
       "confidence": "low",
@@ -234472,7 +234670,7 @@
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 160.93,
+          "unitM": 162.97,
           "fare": 0.4
         }
       ],
@@ -234692,10 +234890,10 @@
       "slowSpeedKmh": 16.09,
       "minFare": 10,
       "surcharges": [],
-      "note": "조지아주 오거스타의 승인된 최고 택시 요금입니다: 기본 3.50달러, 6분의 1마일마다 0.40달러(마일당 2.40달러), 최소 10달러, 대기 시간당 24달러. 현지 여러 회사가 같은 금액을 공시하고, Augusta Georgia Cab은 시 위원회와 보안관실이 정한 요금이라고 밝힙니다. 시 홈페이지에는 2012년 금액(기본 2.65달러)이 남아 있습니다. 공항에서 타면 최소 25달러, 2명 넘으면 1명당 2달러, 카운티 밖 5달러 추가는 반영하지 않았습니다.",
+      "note": "조지아주 오거스타의 승인된 최고 택시 요금입니다: 기본 3.50달러, 6분의 1마일마다 0.40달러(마일당 2.40달러), 최소 10달러, 대기 시간당 24달러. 현지 여러 회사가 같은 금액을 공시하고, Augusta Georgia Cab은 시 위원회와 보안관실이 정한 요금이라고 밝힙니다. 그 회사 홈페이지는 2026년 12월에 닫혀 지금 값인지 다시 확인하지 못했습니다. 시 홈페이지에는 2012년 금액(기본 2.65달러)이 남아 있습니다. 공항에서 타면 최소 25달러, 2명 넘으면 1명당 2달러, 카운티 밖 5달러 추가는 반영하지 않았습니다.",
       "source": "https://www.augustageorgiacab.com/taxi-rates-augusta-ga",
       "verified": "2026-12-22",
-      "confidence": "medium",
+      "confidence": "low",
       "match": {
         "regions": [
           "Georgia",
@@ -235304,7 +235502,7 @@
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 160.93,
+          "unitM": 163.86,
           "fare": 0.28
         }
       ],
@@ -235554,19 +235752,26 @@
       "symbol": "$",
       "decimals": 2,
       "baseFare": 20,
-      "baseDistanceM": 9656,
+      "baseDistanceM": 8046.7,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 160.93,
-          "fare": 0.3
+          "unitM": 268.22,
+          "fare": 0.5
         }
       ],
       "timeUnitSec": 3600,
       "timeFare": 0,
       "slowSpeedKmh": 0,
-      "surcharges": [],
-      "note": "워싱턴주 위드비섬 남쪽 택시 회사 South Whidbey Taxi가 공시한 요금입니다: 처음 6마일까지 20달러, 그 뒤 마일당 3달러, 대기 시간당 45달러. 섬 끝쪽이나 북쪽은 출발 요금이 25~100달러로 올라갑니다(미반영). 추가 승객 1명당 3달러입니다. 정액이라 신호에 서 있는 시간은 요금에 넣지 않았습니다. 따로 기다리게 하면 위 대기 요금이 붙습니다.",
+      "surcharges": [
+        {
+          "name": "NIGHT",
+          "startHour": 21,
+          "endHour": 7,
+          "flat": 5
+        }
+      ],
+      "note": "워싱턴주 위드비섬 남쪽 택시 회사 South Whidbey Taxi가 공시한 요금입니다: 처음 5마일까지 20달러, 그 뒤 마일당 3달러(0.50달러씩), 밤 21~7시 5달러 추가, 대기 시간당 45달러. 섬 끝쪽이나 북쪽은 출발 요금이 25~100달러로 올라갑니다(미반영). 추가 승객 1명당 3달러입니다. 정액이라 신호에 서 있는 시간은 요금에 넣지 않았습니다. 따로 기다리게 하면 위 대기 요금이 붙습니다.",
       "source": "https://southwhidbeytaxi.com/rates",
       "verified": "2026-12-22",
       "confidence": "medium",
