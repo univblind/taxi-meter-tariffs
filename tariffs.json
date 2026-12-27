@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 662,
+  "version": 663,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -207805,6 +207805,388 @@
       }
     },
     {
+      "id": "BR-COTIA",
+      "country": "BR",
+      "region": "코치아",
+      "regionEn": "COTIA",
+      "population": 253608,
+      "lat": -23.6039,
+      "lng": -46.9192,
+      "radiusKm": 12,
+      "currency": "BRL",
+      "symbol": "R$",
+      "decimals": 2,
+      "baseFare": 6.55,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 20.83,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6.49,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 11.56,
+      "surcharges": [
+        {
+          "name": "Bandeira 2",
+          "startHour": 20,
+          "endHour": 6,
+          "percent": 30,
+          "baseFare": 6.55,
+          "timePercent": 0
+        },
+        {
+          "name": "Bandeira 2 (domingo/feriado)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 30,
+          "baseFare": 6.55,
+          "timePercent": 0
+        }
+      ],
+      "note": "코치아 택시 요금입니다(시 규정, 2025-11-18 시행 보도): 기본 6.55헤알, km당 4.80헤알, 대기 시간당 55.50헤알. 밤(20~6시)과 일요일·공휴일에는 km당 6.24헤알(+30%)입니다. 시 밖으로 나가 돌아오는 손님이 없으면 50%가 더 붙을 수 있습니다(반영하지 않음).",
+      "source": "https://www.cotiaecia.com.br/2025/11/tarifa-de-taxi-fica-mais-cara-em-cotia.html",
+      "effective": "2025-11-18",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "São Paulo",
+          "State of São Paulo",
+          "Estado de São Paulo",
+          "Estado do São Paulo",
+          "Estado da São Paulo",
+          "SP"
+        ],
+        "cities": [
+          "Cotia"
+        ]
+      }
+    },
+    {
+      "id": "BR-BARUERI",
+      "country": "BR",
+      "region": "바루에리",
+      "regionEn": "BARUERI",
+      "population": 316473,
+      "lat": -23.5106,
+      "lng": -46.8761,
+      "radiusKm": 7,
+      "currency": "BRL",
+      "symbol": "R$",
+      "decimals": 2,
+      "baseFare": 5.4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 21.74,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 8,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 9.78,
+      "surcharges": [],
+      "note": "바루에리 택시 요금입니다(2022년 8월 13일 시 관보, 시청 안내에도 같은 값): 기본 5.40헤알, km당 4.60헤알, 대기 시간당 45헤알. 밤·휴일 요금(Bandeira II)은 km당 4.70헤알로 차이가 아주 작아 반영하지 않았습니다. 여행 가방 3개째부터는 하나마다 5.40헤알이 붙습니다.",
+      "source": "https://www.jornaldebarueri.com.br/transporte/tarifa-dos-servicos-de-taxis-de-barueri-e-reajustada-e-bandeira-ii-vai-a-r470-por-km-rodado/",
+      "effective": "2022-08-13",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "São Paulo",
+          "State of São Paulo",
+          "Estado de São Paulo",
+          "Estado do São Paulo",
+          "Estado da São Paulo",
+          "SP"
+        ],
+        "cities": [
+          "Barueri"
+        ]
+      }
+    },
+    {
+      "id": "BR-VALINHOS",
+      "country": "BR",
+      "region": "발리뉴스",
+      "regionEn": "VALINHOS",
+      "population": 132258,
+      "lat": -22.9706,
+      "lng": -46.9958,
+      "radiusKm": 7,
+      "currency": "BRL",
+      "symbol": "R$",
+      "decimals": 2,
+      "baseFare": 4.4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 23.53,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 10.29,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 8.24,
+      "surcharges": [
+        {
+          "name": "Bandeira 2",
+          "startHour": 18,
+          "endHour": 6,
+          "percent": 20,
+          "baseFare": 4.4,
+          "timePercent": 0
+        },
+        {
+          "name": "Bandeira 2 (sábado)",
+          "startHour": 12,
+          "endHour": 18,
+          "days": [
+            6
+          ],
+          "percent": 20,
+          "baseFare": 4.4,
+          "timePercent": 0
+        },
+        {
+          "name": "Bandeira 2 (domingo/feriado)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 20,
+          "baseFare": 4.4,
+          "timePercent": 0
+        }
+      ],
+      "note": "발리뉴스 택시의 공식 요금입니다(시청 택시 안내, 시행령 11.738/2023): 기본 4.40헤알, km당 4.25헤알, 대기 시간당 35헤알. 밤(18~6시), 토요일 낮 12시부터, 일요일·공휴일에는 km당 5.10헤알입니다. 다른 도시로 갈 때도 5.10헤알을 받습니다(반영하지 않음).",
+      "source": "https://www.valinhos.sp.gov.br/portal/secretarias-paginas/63/sistema-municipal-de-taxi/",
+      "effective": "2023",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "São Paulo",
+          "State of São Paulo",
+          "Estado de São Paulo",
+          "Estado do São Paulo",
+          "Estado da São Paulo",
+          "SP"
+        ],
+        "cities": [
+          "Valinhos"
+        ]
+      }
+    },
+    {
+      "id": "BR-SANTABARBARADOESTE",
+      "country": "BR",
+      "region": "산타바르바라도에스치",
+      "regionEn": "SANTABARBARADOESTE",
+      "population": 189456,
+      "lat": -22.7536,
+      "lng": -47.4136,
+      "radiusKm": 8,
+      "currency": "BRL",
+      "symbol": "R$",
+      "decimals": 2,
+      "baseFare": 6.93,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 20.37,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 10.4,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 7.05,
+      "surcharges": [
+        {
+          "name": "Bandeira 2",
+          "startHour": 18,
+          "endHour": 6,
+          "percent": 17.52,
+          "baseFare": 6.93,
+          "timePercent": 0
+        },
+        {
+          "name": "Bandeira 2 (sábado)",
+          "startHour": 12,
+          "endHour": 18,
+          "days": [
+            6
+          ],
+          "percent": 17.52,
+          "baseFare": 6.93,
+          "timePercent": 0
+        },
+        {
+          "name": "Bandeira 2 (domingo/feriado)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 17.52,
+          "baseFare": 6.93,
+          "timePercent": 0
+        }
+      ],
+      "note": "산타바르바라도에스치 택시의 공식 요금입니다(시행령 7.770/2026, 2026년 5월): 기본 6.93헤알, km당 4.91헤알, 대기 시간당 34.63헤알. 밤(18~6시), 토요일 낮 12시부터, 일요일·공휴일에는 km당 5.77헤알입니다. 60cm가 넘는 짐은 하나에 3.46헤알, 시간을 정해 부르면 50%가 더 붙습니다. 시내를 벗어나면 왕복 거리로 km당 4.16헤알입니다(반영하지 않음).",
+      "source": "https://www.santabarbara.sp.gov.br/portal/leis_decretos/19873/",
+      "effective": "2026-05-20",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "São Paulo",
+          "State of São Paulo",
+          "Estado de São Paulo",
+          "Estado do São Paulo",
+          "Estado da São Paulo",
+          "SP"
+        ],
+        "cities": [
+          "Santa Bárbara d'Oeste",
+          "Santa Bárbara d’Oeste"
+        ]
+      }
+    },
+    {
+      "id": "BR-SUZANO",
+      "country": "BR",
+      "region": "수자누",
+      "regionEn": "SUZANO",
+      "population": 320261,
+      "lat": -23.5425,
+      "lng": -46.3108,
+      "radiusKm": 8,
+      "currency": "BRL",
+      "symbol": "R$",
+      "decimals": 2,
+      "baseFare": 5.3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 23.26,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 7.2,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 11.63,
+      "surcharges": [
+        {
+          "name": "Bandeira 2 (sexta)",
+          "startHour": 18,
+          "endHour": 24,
+          "days": [
+            5
+          ],
+          "percent": 18.6,
+          "baseFare": 5.3,
+          "timePercent": 0
+        },
+        {
+          "name": "Bandeira 2 (sábado/domingo)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            6,
+            0
+          ],
+          "percent": 18.6,
+          "baseFare": 5.3,
+          "timePercent": 0
+        },
+        {
+          "name": "Bandeira 2 (segunda)",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1
+          ],
+          "percent": 18.6,
+          "baseFare": 5.3,
+          "timePercent": 0
+        }
+      ],
+      "note": "수자누 택시 요금입니다(지역 신문 Diário de Suzano 보도): 기본 5.30헤알, km당 4.30헤알, 대기 시간당 50헤알. 금요일 18시부터 월요일 6시까지는 km당 5.10헤알입니다. 보도 뒤에 요금이 올랐을 수 있습니다.",
+      "source": "https://www.diariodesuzano.com.br/cidades/em-meio-a-concorrencia-com-o-uber-alto-tiete-conta-com-mais-de-640/87013/",
+      "effective": "2025",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "São Paulo",
+          "State of São Paulo",
+          "Estado de São Paulo",
+          "Estado do São Paulo",
+          "Estado da São Paulo",
+          "SP"
+        ],
+        "cities": [
+          "Suzano"
+        ]
+      }
+    },
+    {
+      "id": "BR-ITAQUAQUECETUBA",
+      "country": "BR",
+      "region": "이타콰케세투바",
+      "regionEn": "ITAQUAQUECETUBA",
+      "population": 369275,
+      "lat": -23.4861,
+      "lng": -46.3483,
+      "radiusKm": 7,
+      "currency": "BRL",
+      "symbol": "R$",
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 10,
+      "surcharges": [],
+      "note": "이타콰케세투바 택시 요금입니다(지역 신문 Diário de Suzano 보도): 기본 5헤알, km당 4헤알, 대기 시간당 40헤알. 밤·휴일에도 km당 값은 같습니다. 보도 뒤에 요금이 올랐을 수 있습니다.",
+      "source": "https://www.diariodesuzano.com.br/cidades/em-meio-a-concorrencia-com-o-uber-alto-tiete-conta-com-mais-de-640/87013/",
+      "effective": "2025",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "São Paulo",
+          "State of São Paulo",
+          "Estado de São Paulo",
+          "Estado do São Paulo",
+          "Estado da São Paulo",
+          "SP"
+        ],
+        "cities": [
+          "Itaquaquecetuba"
+        ]
+      }
+    },
+    {
       "id": "AR-VILLAMERLO",
       "country": "AR",
       "region": "비야데메를로",
@@ -217632,6 +218014,172 @@
       "verified": "2026-12-22"
     },
     {
+      "id": "MX-LOSMOCHIS",
+      "country": "MX",
+      "region": "로스모치스",
+      "regionEn": "LOSMOCHIS",
+      "population": 256613,
+      "lat": 25.791,
+      "lng": -108.9983,
+      "radiusKm": 10,
+      "currency": "MXN",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 50,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 200,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 0,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "로스모치스 택시(taxis de sitio)는 구역별 정액입니다(2026년 2월 보도): 시내 중심 안이나 같은 구역 안은 50페소, 중심과 다른 동네 사이는 60페소, 중심을 지나 다른 동네로 가면 70페소. 앱은 구역 지도를 갖고 있지 않아 3km까지 50페소, 그 뒤 km당 5페소로 어림합니다. 시내에서 70페소보다 높게 나오면 정해진 요금을 기준으로 보세요.",
+      "source": "https://www.luznoticias.mx/2026-02-10/sinaloa/que-tan-caro-es-usar-taxi-o-app-de-transporte-en-los-mochis/277683",
+      "effective": "2026-02-10",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Sinaloa"
+        ],
+        "cities": [
+          "Los Mochis",
+          "Ahome"
+        ]
+      }
+    },
+    {
+      "id": "MX-MAZATLAN",
+      "country": "MX",
+      "region": "마사틀란",
+      "regionEn": "MAZATLAN",
+      "population": 381583,
+      "lat": 23.2216,
+      "lng": -106.4189,
+      "radiusKm": 14,
+      "currency": "MXN",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 75,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 142.86,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 0,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "마사틀란의 풀모니아·아우리가·택시는 정해진 요금이 없어 타기 전에 값을 흥정합니다. 2026년 6월 보도에 나온 실제 값은 짧은 거리 70~80페소, 시내 이동 100~130페소, 시간제 관광 1시간 500~700페소입니다. 앱은 이 범위에 맞춰 3km까지 75페소, 그 뒤 km당 7페소로 어림합니다. 시내에서 130페소보다 많이 부르면 비싼 편입니다.",
+      "source": "https://www.luznoticias.mx/2026-06-30/sinaloa/pulmonias-y-aurigas-en-mazatlan-tarifas-y-precios-actualizados-a-junio-2026/294985",
+      "effective": "2026-06-30",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Sinaloa"
+        ],
+        "cities": [
+          "Mazatlán",
+          "Mazatlan"
+        ]
+      }
+    },
+    {
+      "id": "MX-PUEBLA",
+      "country": "MX",
+      "region": "푸에블라",
+      "regionEn": "PUEBLA",
+      "population": 1692181,
+      "lat": 19.0478,
+      "lng": -98.2072,
+      "radiusKm": 16,
+      "currency": "MXN",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 45,
+      "baseDistanceM": 4000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 233.64,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 0,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "푸에블라 택시의 참고 요금입니다. 짧은 거리는 평균 45페소로 흥정합니다(2026년 9월 보도). 미터기를 쓰지 않아 타기 전에 값을 정해야 합니다. 공식 요금표가 없어 거리가 늘 때의 값은 멕시코시티 미터 요금(km당 약 4.3페소)으로 어림했으니, 먼 거리는 이보다 더 부를 수 있습니다.",
+      "source": "https://www.criteriohidalgo.com/noticias/hidalgo/hidalgo-entre-los-estados-con-tarifa-fija-para-los-taxis",
+      "effective": "2026-09-29",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Puebla"
+        ],
+        "cities": [
+          "Puebla",
+          "Heroica Puebla de Zaragoza",
+          "Puebla de Zaragoza",
+          "San Andrés Cholula",
+          "San Pedro Cholula"
+        ]
+      }
+    },
+    {
+      "id": "MX-TLAXCALA",
+      "country": "MX",
+      "region": "틀락스칼라",
+      "regionEn": "TLAXCALA",
+      "population": 84670,
+      "lat": 19.3178,
+      "lng": -98.2385,
+      "radiusKm": 12,
+      "currency": "MXN",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 40,
+      "baseDistanceM": 4000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 233.64,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 0,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "틀락스칼라 택시의 참고 요금입니다. 짧은 거리는 40페소 안팎으로 흥정합니다(2026년 9월 보도). 미터기를 쓰지 않아 타기 전에 값을 정해야 합니다. 공식 요금표가 없어 거리가 늘 때의 값은 멕시코시티 미터 요금(km당 약 4.3페소)으로 어림했으니, 먼 거리는 이보다 더 부를 수 있습니다.",
+      "source": "https://www.criteriohidalgo.com/noticias/hidalgo/hidalgo-entre-los-estados-con-tarifa-fija-para-los-taxis",
+      "effective": "2026-09-29",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Tlaxcala"
+        ],
+        "cities": [
+          "Tlaxcala",
+          "Tlaxcala de Xicohténcatl",
+          "Apizaco",
+          "Chiautempan",
+          "Huamantla"
+        ]
+      }
+    },
+    {
       "id": "IN-ODISHA",
       "country": "IN",
       "region": "오디샤주",
@@ -223242,6 +223790,173 @@
         ]
       },
       "verified": "2026-12-22"
+    },
+    {
+      "id": "UA-NIZHYN",
+      "country": "UA",
+      "region": "니진",
+      "regionEn": "NIZHYN",
+      "population": 66983,
+      "lat": 51.0477,
+      "lng": 31.8884,
+      "radiusKm": 9,
+      "currency": "UAH",
+      "symbol": "грн",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 100,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 52.63,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 1,
+      "slowSpeedKmh": 6.32,
+      "surcharges": [
+        {
+          "name": "Ніч 19:00–06:00",
+          "startHour": 19,
+          "endHour": 6,
+          "percent": 26.32,
+          "baseFare": 120
+        }
+      ],
+      "note": "니진 택시 요금(참고용)입니다. 택시 회사 GOOD TAXI가 2026년 요금으로 공개한 이코노미 값으로, 낮에는 기본 100흐리우냐(1km 포함), km당 19흐리우냐, 대기 1분당 2흐리우냐이고, 밤(19~6시)에는 기본 120흐리우냐, km당 24흐리우냐입니다. 시 밖은 km당 25흐리우냐입니다. 우크라이나는 법으로 정한 택시 요금이 없어 회사와 시간대에 따라 다를 수 있습니다.",
+      "source": "https://goodtaxi.com.ua/taxi-nizhyn",
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Чернігівська область",
+          "Черниговская область",
+          "Chernihiv Oblast",
+          "Chernihiv",
+          "Chernihivs'ka oblast"
+        ],
+        "cities": [
+          "Nizhyn",
+          "Nizhin",
+          "Ніжин",
+          "Нежин"
+        ]
+      }
+    },
+    {
+      "id": "UA-OLEKSANDRIIA",
+      "country": "UA",
+      "region": "올렉산드리야",
+      "regionEn": "OLEKSANDRIIA",
+      "population": 76097,
+      "lat": 48.6747,
+      "lng": 33.1176,
+      "radiusKm": 9,
+      "currency": "UAH",
+      "symbol": "грн",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 100,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 52.63,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 1,
+      "slowSpeedKmh": 6.32,
+      "surcharges": [
+        {
+          "name": "Ніч 19:00–06:00",
+          "startHour": 19,
+          "endHour": 6,
+          "percent": 26.32,
+          "baseFare": 120
+        }
+      ],
+      "note": "올렉산드리야 택시 요금(참고용)입니다. 택시 회사 GOOD TAXI가 2026년 요금으로 공개한 이코노미 값으로, 낮에는 기본 100흐리우냐(1km 포함), km당 19흐리우냐, 대기 1분당 2흐리우냐이고, 밤(19~6시)에는 기본 120흐리우냐, km당 24흐리우냐입니다. 시 밖은 km당 25흐리우냐입니다. 우크라이나는 법으로 정한 택시 요금이 없어 회사와 시간대에 따라 다를 수 있습니다.",
+      "source": "https://goodtaxi.com.ua/taxi-oleksandriia",
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Кіровоградська область",
+          "Кировоградская область",
+          "Kirovohrad Oblast",
+          "Kirovohrad",
+          "Kirovohrads'ka oblast"
+        ],
+        "cities": [
+          "Oleksandriya",
+          "Oleksandriia",
+          "Олександрія",
+          "Александрия"
+        ]
+      }
+    },
+    {
+      "id": "UA-KAMIANETSPODILSKYI",
+      "country": "UA",
+      "region": "카먀네치포딜스키",
+      "regionEn": "KAMIANETSPODILSKYI",
+      "population": 109000,
+      "lat": 48.6788,
+      "lng": 26.5852,
+      "radiusKm": 9,
+      "currency": "UAH",
+      "symbol": "грн",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 100,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 58.82,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 1,
+      "slowSpeedKmh": 17.65,
+      "surcharges": [
+        {
+          "name": "Ніч 19:00–06:00",
+          "startHour": 19,
+          "endHour": 6,
+          "percent": 11.76,
+          "baseFare": 120
+        }
+      ],
+      "note": "카먀네치포딜스키 택시 요금(참고용)입니다. 택시 회사 GOOD TAXI가 2026년 요금으로 공개한 이코노미 값으로, 낮에는 기본 100흐리우냐(1km 포함), km당 17흐리우냐, 대기 1분당 5흐리우냐이고, 밤(19~6시)에는 기본 120흐리우냐, km당 19흐리우냐입니다. 시 밖은 km당 25흐리우냐입니다. 우크라이나는 법으로 정한 택시 요금이 없어 회사와 시간대에 따라 다를 수 있습니다.",
+      "source": "https://goodtaxi.com.ua/taxi-kamianets-podilskyi",
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Хмельницька область",
+          "Хмельницкая область",
+          "Khmelnytskyi Oblast",
+          "Khmelnytskyi",
+          "Khmel'nyts'ka oblast"
+        ],
+        "cities": [
+          "Kamianets-Podilskyi",
+          "Kamyanets-Podilskyi",
+          "Kam'yanets'-Podil's'kyi",
+          "Кам’янець-Подільський",
+          "Кам'янець-Подільський",
+          "Каменец-Подольский"
+        ]
+      }
     },
     {
       "id": "IN-SRINAGAR",
