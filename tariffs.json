@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 680,
+  "version": 681,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -191454,6 +191454,91 @@
       }
     },
     {
+      "id": "AT-AMSTETTEN",
+      "country": "AT",
+      "region": "암슈테텐",
+      "regionEn": "AMSTETTEN",
+      "population": 15630,
+      "lat": 48.1229,
+      "lng": 14.87206,
+      "radiusKm": 8,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 1000,
+          "fare": 3.3
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "암슈테텐 택시 회사 Taxi Amstetten의 공시 요금입니다(2026년 12월 확인): 기본 5유로에 손님을 태우고 달린 1km마다(시작한 km 포함) 3.30유로. 큰 차와 고급차는 km당 4.40유로입니다. 대기 요금과 밤 할증은 적혀 있지 않습니다.",
+      "source": "http://www.amstetten.taxi/rates/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Lower Austria",
+          "Niederösterreich"
+        ],
+        "cities": [
+          "Amstetten"
+        ]
+      }
+    },
+    {
+      "id": "AT-MOEDLING",
+      "country": "AT",
+      "region": "뫼들링",
+      "regionEn": "MOEDLING",
+      "population": 20662,
+      "lat": 48.08605,
+      "lng": 16.28921,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 12,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 27.03,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "뫼들링은 공식 미터 요금이 없는 자유 요금 지역입니다. 택시 회사 Taxi Mühlauer가 안내한 값(2026년 12월 확인): 뫼들링 중심부 12유로, 마리아엔처스도르프 12~18유로, 브룬암게비르게 18~24유로, 페르히톨츠도르프 25~30유로, 리징역 35유로. 앱은 3km까지 12유로, 그 뒤 km당 3.70유로로 이 값에 맞춘 어림입니다. 다른 회사 Taxi26000은 이보다 조금 싼 정액입니다. 밤 22~05시 10유로 추가가 있을 수 있습니다(반영하지 않음).",
+      "source": "https://www.taxi1-md.at/preise",
+      "source2": "https://www.taximanager.at/preisliste/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Lower Austria",
+          "Niederösterreich"
+        ],
+        "cities": [
+          "Mödling",
+          "Maria Enzersdorf",
+          "Hinterbrühl",
+          "Wiener Neudorf",
+          "Brunn am Gebirge"
+        ]
+      }
+    },
+    {
       "id": "CH-FRAUENFELD",
       "country": "CH",
       "region": "프라우엔펠트",
@@ -226150,6 +226235,652 @@
       }
     },
     {
+      "id": "CH-VEVEY",
+      "country": "CH",
+      "region": "브베·몽트뢰(리비에라)",
+      "regionEn": "VEVEY - MONTREUX",
+      "lat": 46.4495,
+      "lng": 6.8774,
+      "radiusKm": 9,
+      "currency": "CHF",
+      "symbol": "CHF",
+      "decimals": 2,
+      "baseFare": 6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 15,
+      "surcharges": [
+        {
+          "name": "Nacht/Nuit",
+          "startHour": 20,
+          "endHour": 6,
+          "percent": 10,
+          "baseFare": 6,
+          "timePercent": 0
+        },
+        {
+          "name": "Sonntag/Dimanche",
+          "startHour": 6,
+          "endHour": 20,
+          "days": [
+            0
+          ],
+          "percent": 10,
+          "baseFare": 6,
+          "timePercent": 0
+        }
+      ],
+      "note": "브베·몽트뢰 등 리비에라 구역(ASR)의 공식 택시 요금입니다(2023-12-01 시행): 기본 6프랑, 편도 낮 06~20시 km당 4프랑, 밤 20~06시와 일요일·공휴일·4명 이상·구역 밖 km당 4.40프랑, 대기 시간당 60프랑. 손님이 같은 차로 되돌아오는 왕복은 낮에 km당 3.40프랑입니다. 짐·스키·개·유아 의자는 하나에 1.50프랑이 더 붙습니다(반영하지 않음).",
+      "source": "https://www.securite-riviera.ch/getattachment/fdebc91a-cc27-44a1-afce-da9caf1bf0a5/prescriptions_applic_reglement_taxis_asr_17_11_2023.pdf",
+      "effective": "2023-12-01",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Vaud",
+          "Canton of Vaud",
+          "Canton de Vaud",
+          "Waadt"
+        ],
+        "cities": [
+          "Vevey",
+          "Montreux",
+          "La Tour-de-Peilz",
+          "Blonay",
+          "Saint-Légier-La Chiésaz",
+          "Blonay - Saint-Légier",
+          "Corsier-sur-Vevey",
+          "Corseaux",
+          "Chardonne",
+          "Jongny",
+          "Veytaux"
+        ]
+      },
+      "beyond": [
+        {
+          "name": "Tarif III (hors ASR)",
+          "percent": 10,
+          "percentWhenSurcharged": 10,
+          "distanceOnly": true
+        }
+      ]
+    },
+    {
+      "id": "CH-NYON",
+      "country": "CH",
+      "region": "니옹",
+      "regionEn": "NYON",
+      "population": 16797,
+      "lat": 46.38318,
+      "lng": 6.23955,
+      "radiusKm": 6,
+      "currency": "CHF",
+      "symbol": "CHF",
+      "decimals": 2,
+      "baseFare": 6.4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 35.71,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 21.43,
+      "surcharges": [
+        {
+          "name": "Nacht/Nuit",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 14.29,
+          "baseFare": 6.4,
+          "timePercent": 0
+        },
+        {
+          "name": "Sonntag/Dimanche",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 14.29,
+          "baseFare": 6.4,
+          "timePercent": 0
+        }
+      ],
+      "note": "니옹 시의 공식 요금으로 택시 회사 Taxis Nyon이 공시한 값입니다(2026년 12월 확인): 기본 6.40프랑, 시 안 낮 06~22시 km당 2.80프랑, 밤 22~06시와 일요일·공휴일 km당 3.20프랑, 대기 시간당 60프랑. 시 밖은 낮 km당 3.80프랑, 밤·휴일 4프랑입니다.",
+      "source": "https://www.taxis-nyon.com/pages/tarifs-taxi-nyon",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Vaud",
+          "Canton of Vaud",
+          "Canton de Vaud",
+          "Waadt"
+        ],
+        "cities": [
+          "Nyon"
+        ]
+      },
+      "beyond": [
+        {
+          "name": "Tarif 2/4 (hors périmètre)",
+          "percent": 35.71,
+          "percentWhenSurcharged": 42.86,
+          "distanceOnly": true
+        }
+      ]
+    },
+    {
+      "id": "CH-OLTEN",
+      "country": "CH",
+      "region": "올텐",
+      "regionEn": "OLTEN",
+      "population": 18362,
+      "lat": 47.34999,
+      "lng": 7.90329,
+      "radiusKm": 6,
+      "currency": "CHF",
+      "symbol": "CHF",
+      "decimals": 2,
+      "baseFare": 7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 22.73,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 13.64,
+      "minFare": 12,
+      "surcharges": [],
+      "note": "올텐 시가 정한 택시 최고 요금입니다(2022-10-01 시행, 이후 바뀐 기록은 찾지 못함): 기본 7프랑, km당 4.40프랑, 최저 12프랑. 밤과 휴일도 같습니다. 대기 시간당 60프랑은 올텐 택시 회사의 공시 값입니다. 회사가 더 싸게 받을 수 있습니다.",
+      "source": "https://www.olten.ch/newsarchiv/1662833",
+      "source2": "https://ringtaxi.ch/",
+      "effective": "2022-10-01",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Solothurn",
+          "Kanton Solothurn",
+          "Canton of Solothurn"
+        ],
+        "cities": [
+          "Olten",
+          "Trimbach",
+          "Starrkirch-Wil"
+        ]
+      }
+    },
+    {
+      "id": "CH-GRENCHEN",
+      "country": "CH",
+      "region": "그렌헨",
+      "regionEn": "GRENCHEN",
+      "population": 15927,
+      "lat": 47.1921,
+      "lng": 7.39586,
+      "radiusKm": 6,
+      "currency": "CHF",
+      "symbol": "CHF",
+      "decimals": 2,
+      "baseFare": 6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 27.78,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 16.67,
+      "surcharges": [],
+      "note": "그렌헨 택시 회사 Taxi Grenchen의 공시 요금입니다(2026년 12월 확인): 기본 6프랑, 1단계 km당 3.60프랑. 2~4단계는 km당 4프랑·4.40프랑·5.60프랑인데 언제 쓰는지 적혀 있지 않아 1단계만 넣었습니다. 대기 시간당 60프랑은 같은 도시 Jura Taxi의 값입니다.",
+      "source": "https://www.taxigrenchen.ch/",
+      "source2": "https://www.jura-taxi.ch/taxidienst",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Solothurn",
+          "Kanton Solothurn",
+          "Canton of Solothurn"
+        ],
+        "cities": [
+          "Grenchen",
+          "Bettlach"
+        ]
+      }
+    },
+    {
+      "id": "CH-BURGDORF",
+      "country": "CH",
+      "region": "부르크도르프",
+      "regionEn": "BURGDORF",
+      "population": 16420,
+      "lat": 47.05901,
+      "lng": 7.62786,
+      "radiusKm": 6,
+      "currency": "CHF",
+      "symbol": "CHF",
+      "decimals": 2,
+      "baseFare": 6.8,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 24.39,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 14.63,
+      "surcharges": [
+        {
+          "name": "Nacht/Nuit",
+          "startHour": 20,
+          "endHour": 6,
+          "percent": 34.15,
+          "baseFare": 6.8,
+          "timePercent": 0
+        },
+        {
+          "name": "Sonntag/Dimanche",
+          "startHour": 6,
+          "endHour": 20,
+          "days": [
+            0
+          ],
+          "percent": 34.15,
+          "baseFare": 6.8,
+          "timePercent": 0
+        }
+      ],
+      "note": "부르크도르프 택시 회사 Taxi Zentrale Burgdorf의 공시 요금입니다(2026년 12월 확인): 기본 6.80프랑, 낮 06~20시 km당 4.10프랑, 밤 20~06시와 일요일·공휴일 km당 5.50프랑, 대기 시간당 60프랑. 다른 회사 Taxi Burgdorf는 기본 6.80프랑, km당 3.20프랑(밤 3.60프랑)으로 더 쌉니다.",
+      "source": "https://mytaxiservice.ch/taxi-tarife.html",
+      "source2": "https://www.taxi-burgdorf.ch/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Bern",
+          "Berne",
+          "Canton of Bern",
+          "Kanton Bern"
+        ],
+        "cities": [
+          "Burgdorf",
+          "Oberburg",
+          "Kirchberg BE",
+          "Lyssach"
+        ]
+      }
+    },
+    {
+      "id": "CH-BADEN",
+      "country": "CH",
+      "region": "바덴·베팅겐",
+      "regionEn": "BADEN - WETTINGEN",
+      "lat": 47.47333,
+      "lng": 8.30592,
+      "radiusKm": 6,
+      "currency": "CHF",
+      "symbol": "CHF",
+      "decimals": 2,
+      "baseFare": 6.8,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 23.81,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 5.14,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 16.67,
+      "surcharges": [
+        {
+          "name": "Nacht/Nuit",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 4.76,
+          "baseFare": 6.8,
+          "timePercent": 0
+        },
+        {
+          "name": "Sonntag/Dimanche",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 4.76,
+          "baseFare": 6.8,
+          "timePercent": 0
+        }
+      ],
+      "note": "바덴·베팅겐 택시 요금입니다(바덴 택시 회사 두 곳이 같은 값을 공시, 2026년 12월 확인): 기본 6.80프랑, 편도 낮 06~22시 km당 4.20프랑, 밤 22~06시와 일요일·공휴일 km당 4.40프랑, 대기 시간당 70프랑. 출발한 곳으로 되돌아오는 왕복은 km당 2프랑 안팎입니다. 20kg 넘는 짐 2프랑은 반영하지 않았습니다.",
+      "source": "https://badenertaxi.ch/tarife/",
+      "source2": "https://www.taxi-fuer-alle.ch/taxi-baden/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Aargau",
+          "Kanton Aargau",
+          "Canton of Aargau"
+        ],
+        "cities": [
+          "Baden",
+          "Wettingen",
+          "Ennetbaden",
+          "Neuenhof",
+          "Obersiggenthal",
+          "Untersiggenthal",
+          "Birmenstorf",
+          "Fislisbach"
+        ]
+      }
+    },
+    {
+      "id": "CH-KREUZLINGEN",
+      "country": "CH",
+      "region": "크로이츨링겐",
+      "regionEn": "KREUZLINGEN",
+      "population": 21997,
+      "lat": 47.65051,
+      "lng": 9.17504,
+      "radiusKm": 5,
+      "currency": "CHF",
+      "symbol": "CHF",
+      "decimals": 2,
+      "baseFare": 5.6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 29.41,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 17.65,
+      "surcharges": [],
+      "note": "크로이츨링겐 택시 회사 Taxi Maan의 공시 요금입니다(2026년 12월 확인): 기본 5.60프랑, km당 3.40프랑, 대기 시간당 60프랑. 시내는 12프랑, 2km 이내 주변은 20프랑 정액으로도 다닙니다. 밤 요금은 따로 적혀 있지 않습니다.",
+      "source": "https://taxi-maan.ch/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Thurgau",
+          "Canton of Thurgau",
+          "Kanton Thurgau"
+        ],
+        "cities": [
+          "Kreuzlingen",
+          "Bottighofen",
+          "Tägerwilen",
+          "Lengwil",
+          "Münsterlingen"
+        ]
+      }
+    },
+    {
+      "id": "CH-LOCARNO",
+      "country": "CH",
+      "region": "로카르노·아스코나",
+      "regionEn": "LOCARNO - ASCONA",
+      "lat": 46.17086,
+      "lng": 8.79953,
+      "radiusKm": 7,
+      "currency": "CHF",
+      "symbol": "CHF",
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 21.74,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 4.5,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 17.39,
+      "surcharges": [
+        {
+          "name": "Nacht/Nuit",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 21.74,
+          "baseFare": 5,
+          "timePercent": 0
+        }
+      ],
+      "note": "로카르노·아스코나 택시 회사 Zero Taxi의 공시 요금입니다(2026년 12월 확인): 기본 5프랑, 낮 km당 4.60프랑, 밤 km당 5.60프랑, 대기 시간당 80프랑. 밤은 로카르노 시 택시 조례의 22~06시로 보았습니다. 다른 회사 Ecotaxi는 미터기 없이 시내 12프랑부터, 로카르노~아스코나 20프랑 정액입니다.",
+      "source": "https://zerotaxi.ch/en/transfer-and-taxi-rates/",
+      "source2": "https://www.ecotaxi.ch/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Ticino",
+          "Canton Ticino",
+          "Tessin"
+        ],
+        "cities": [
+          "Locarno",
+          "Ascona",
+          "Muralto",
+          "Minusio",
+          "Orselina",
+          "Losone",
+          "Tenero-Contra",
+          "Gordola"
+        ]
+      }
+    },
+    {
+      "id": "CH-HORGEN",
+      "country": "CH",
+      "region": "호르겐·탈빌",
+      "regionEn": "HORGEN - THALWIL",
+      "lat": 47.25983,
+      "lng": 8.59778,
+      "radiusKm": 6,
+      "currency": "CHF",
+      "symbol": "CHF",
+      "decimals": 2,
+      "baseFare": 6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 23.81,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 4.51,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 19,
+      "surcharges": [],
+      "note": "호르겐 택시 회사 Taxi Horgen의 공시 요금입니다(2026년 12월 확인): 기본 6프랑, km당 4.20프랑, 대기 시간당 79.80프랑. 밤 할증은 적혀 있지 않습니다. 다른 회사 Abba Taxi는 기본 6프랑, km당 3.80프랑입니다. 취리히 주는 회사마다 요금이 자유입니다.",
+      "source": "https://www.taxi-horgen.ch/service",
+      "source2": "https://www.abbataxihorgen.ch/de/preise/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Zurich",
+          "Zürich",
+          "Canton of Zurich",
+          "Kanton Zürich"
+        ],
+        "cities": [
+          "Horgen",
+          "Thalwil",
+          "Oberrieden",
+          "Hirzel"
+        ]
+      }
+    },
+    {
+      "id": "CH-WAEDENSWIL",
+      "country": "CH",
+      "region": "베덴스빌·리히터스빌",
+      "regionEn": "WAEDENSWIL",
+      "lat": 47.22683,
+      "lng": 8.6687,
+      "radiusKm": 5,
+      "currency": "CHF",
+      "symbol": "CHF",
+      "decimals": 2,
+      "baseFare": 6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 29.41,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6.67,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 15.88,
+      "surcharges": [],
+      "note": "베덴스빌·리히터스빌 택시 회사 1A Regional Taxi의 공시 요금입니다(2026년 12월 확인): 기본 6프랑, 4명까지 km당 3.40프랑, 시간 요금 1분당 0.90프랑. 5명부터는 km당 4프랑, 1분당 1.33프랑입니다. 밤 할증은 적혀 있지 않습니다. 취리히 주는 회사마다 요금이 자유입니다.",
+      "source": "https://www.taxi1a.ch/Tarife.htm",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Zurich",
+          "Zürich",
+          "Canton of Zurich",
+          "Kanton Zürich"
+        ],
+        "cities": [
+          "Wädenswil",
+          "Richterswil",
+          "Samstagern"
+        ]
+      }
+    },
+    {
+      "id": "CH-WETZIKON",
+      "country": "CH",
+      "region": "베치콘",
+      "regionEn": "WETZIKON",
+      "population": 24764,
+      "lat": 47.3264,
+      "lng": 8.79779,
+      "radiusKm": 5,
+      "currency": "CHF",
+      "symbol": "CHF",
+      "decimals": 2,
+      "baseFare": 13,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": 5000,
+          "unitM": 11.11,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 20,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 12,
+      "surcharges": [],
+      "note": "베치콘 택시 회사 Wetziker Stadttaxi의 공시 요금입니다(2026년 12월 확인): 베치콘 안은 4명까지 13프랑 정액이고, 밖으로 나가면 기본 6프랑에 km당 3프랑과 1분당 1프랑을 함께 받습니다. 밤 할증은 없습니다. 앱은 약 3km까지 정액, 그 뒤는 평균 시속 30km로 달린 값으로 계산해 실제와 조금 다를 수 있습니다.",
+      "source": "https://www.wetziker-stadttaxi.ch/rechner.htm",
+      "source2": "https://www.taxi-wetzikon.ch/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Zurich",
+          "Zürich",
+          "Canton of Zurich",
+          "Kanton Zürich"
+        ],
+        "cities": [
+          "Wetzikon"
+        ]
+      }
+    },
+    {
+      "id": "CH-USTER",
+      "country": "CH",
+      "region": "우스터·폴케츠빌",
+      "regionEn": "USTER - VOLKETSWIL",
+      "lat": 47.34713,
+      "lng": 8.72091,
+      "radiusKm": 7,
+      "currency": "CHF",
+      "symbol": "CHF",
+      "decimals": 2,
+      "baseFare": 6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 20,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 12,
+      "surcharges": [],
+      "note": "우스터 옆 폴케츠빌의 택시 회사 Tele Taxi Volketswil의 공시 요금입니다(2026년 12월 확인): 기본 6프랑에 km당 3프랑과 1분당 1프랑을 함께 받습니다. 앱은 평균 시속 30km로 달린 값(km당 약 5프랑)으로 계산해 실제와 조금 다를 수 있습니다. 우스터~취리히 공항은 90프랑 정액입니다. 취리히 주는 회사마다 요금이 자유입니다.",
+      "source": "https://tele-taxi-volketswil.ch/tarife",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Zurich",
+          "Zürich",
+          "Canton of Zurich",
+          "Kanton Zürich"
+        ],
+        "cities": [
+          "Uster",
+          "Volketswil",
+          "Schwerzenbach",
+          "Greifensee",
+          "Nänikon",
+          "Fällanden",
+          "Fehraltorf"
+        ]
+      }
+    },
+    {
       "id": "US-BRECKENRIDGE-CO",
       "country": "US",
       "region": "브레킨리지(콜로라도)",
@@ -231779,6 +232510,415 @@
         ],
         "cities": [
           "Kąty Wrocławskie"
+        ]
+      }
+    },
+    {
+      "id": "PL-SZCZYTNO",
+      "country": "PL",
+      "region": "슈치트노",
+      "regionEn": "SZCZYTNO",
+      "population": 26044,
+      "lat": 53.56259,
+      "lng": 20.98747,
+      "radiusKm": 8,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 10,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 15,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 37.5,
+          "baseFare": 10,
+          "timePercent": 0
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 37.5,
+          "baseFare": 10,
+          "timePercent": 0
+        }
+      ],
+      "note": "슈치트노 택시 회사 Taxi Szczytno의 공시 요금입니다(2026년 12월 확인): 기본 10즈워티, km당 4즈워티, 밤 22~06시와 일요일·공휴일 km당 5.50즈워티, 대기 시간당 60즈워티. 시 밖은 km당 6즈워티(밤 7즈워티)입니다. 올슈틴-마주리 공항까지는 80즈워티부터입니다. 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://www.taxiszczytno.pl/cennik.html",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Warmia-Masuria",
+          "Warmian-Masurian Voivodeship",
+          "Warmińsko-Mazurskie",
+          "Województwo warmińsko-mazurskie"
+        ],
+        "cities": [
+          "Szczytno"
+        ]
+      }
+    },
+    {
+      "id": "PL-RADOMSKO",
+      "country": "PL",
+      "region": "라돔스코",
+      "regionEn": "RADOMSKO",
+      "population": 44700,
+      "lat": 51.06713,
+      "lng": 19.44477,
+      "radiusKm": 8,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 7.2,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 16.67,
+      "minFare": 10,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 6,
+          "timePercent": 0
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 6,
+          "timePercent": 0
+        }
+      ],
+      "note": "라돔스코 택시 회사(Paweł Walaszczyk)의 공시 요금입니다(2026년 12월 확인): 기본 6즈워티, km당 3즈워티, 평일 밤 22~06시와 일요일·공휴일 km당 4.50즈워티, 대기 시간당 50즈워티, 최저 10즈워티. 시 밖은 km당 6즈워티(밤 9즈워티)입니다. 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "http://www.taxiradomskopawel.pl/cennik/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Łódź Voivodeship",
+          "Lodz Voivodeship",
+          "Łódzkie",
+          "Województwo łódzkie"
+        ],
+        "cities": [
+          "Radomsko"
+        ]
+      }
+    },
+    {
+      "id": "PL-LUKOW",
+      "country": "PL",
+      "region": "우쿠프",
+      "regionEn": "LUKOW",
+      "population": 30465,
+      "lat": 51.929,
+      "lng": 22.37956,
+      "radiusKm": 7,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 10,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 7.2,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 16.67,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 10,
+          "timePercent": 0
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 10,
+          "timePercent": 0
+        }
+      ],
+      "note": "우쿠프 택시 회사 Taxi Łuków의 공시 요금입니다(2026년 12월 확인): 기본 10즈워티, km당 3즈워티, 밤 22~06시와 휴일 km당 4.50즈워티, 대기 시간당 50즈워티. 시내는 낮 20즈워티, 밤 30즈워티 정액으로도 안내합니다. 시 밖은 km당 6즈워티(밤 9즈워티)이고 흥정할 수 있습니다. 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://www.lukowtaxi.pl/cennik.html",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Lublin",
+          "Lubelskie",
+          "Lublin Voivodeship",
+          "Województwo lubelskie"
+        ],
+        "cities": [
+          "Łuków"
+        ]
+      }
+    },
+    {
+      "id": "PL-KLUCZBORK",
+      "country": "PL",
+      "region": "클루치보르크",
+      "regionEn": "KLUCZBORK",
+      "population": 25978,
+      "lat": 50.97281,
+      "lng": 18.21816,
+      "radiusKm": 7,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 7.2,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 16.67,
+      "surcharges": [
+        {
+          "name": "Weekend i święta",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 50,
+          "baseFare": 7,
+          "timePercent": 0
+        }
+      ],
+      "note": "클루치보르크 택시 회사 Taxi Kluczbork의 공시 요금입니다(2026년 12월 확인): 기본 7즈워티, 평일 km당 3즈워티, 주말·공휴일 km당 4.50즈워티, 대기 시간당 50즈워티. 시 밖은 평일 km당 6즈워티, 주말 9즈워티입니다. 평일 밤 요금은 따로 적혀 있지 않습니다. 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://taxikluczbork.eu/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Opole Voivodeship",
+          "Opole",
+          "Opolskie",
+          "Województwo opolskie"
+        ],
+        "cities": [
+          "Kluczbork"
+        ]
+      }
+    },
+    {
+      "id": "PL-SWINOUJSCIE",
+      "country": "PL",
+      "region": "시비노우이시치에",
+      "regionEn": "SWINOUJSCIE",
+      "population": 40919,
+      "lat": 53.91053,
+      "lng": 14.24712,
+      "radiusKm": 9,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 12,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 16.67,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 20,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 12,
+          "timePercent": 0
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 12,
+          "timePercent": 0
+        }
+      ],
+      "note": "시비노우이시치에 택시 회사 MyTaxi의 공시 요금입니다(2026년 12월 확인): 기본 12즈워티, 평일 낮 06~22시 km당 6즈워티, 밤·일요일·공휴일 km당 9즈워티, 대기 시간당 120즈워티. 시 밖은 km당 12즈워티(밤 18즈워티)입니다. 역~여객 터미널은 80즈워티 정액입니다. 기본요금이 더 비싼 차(18즈워티)를 탔다는 제보도 있었으니 타기 전에 요금표를 확인하세요.",
+      "source": "http://www.ptumytaxi.pl/cennik/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "West Pomerania",
+          "Zachodniopomorskie",
+          "West Pomeranian Voivodeship",
+          "Województwo zachodniopomorskie"
+        ],
+        "cities": [
+          "Świnoujście",
+          "Swinemünde"
+        ]
+      }
+    },
+    {
+      "id": "PL-BRODNICA",
+      "country": "PL",
+      "region": "브로드니차",
+      "regionEn": "BRODNICA",
+      "population": 27341,
+      "lat": 53.25967,
+      "lng": 19.39653,
+      "radiusKm": 7,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 7,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "브로드니차 택시 기사가 공시한 요금입니다(2026년 12월 확인): 시내는 첫 1km까지 7즈워티, 그 뒤 km당 3즈워티. 밤·휴일 요금과 대기 요금은 흥정이라고 적혀 있어 넣지 않았습니다. 시 밖은 정액입니다(골구프도브진 120즈워티, 토룬 180즈워티 등). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://taxibrodnica.pl/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Kujawsko-Pomorskie",
+          "Kuyavian-Pomeranian Voivodeship",
+          "Województwo kujawsko-pomorskie"
+        ],
+        "cities": [
+          "Brodnica"
+        ]
+      }
+    },
+    {
+      "id": "PL-GOLDAP",
+      "country": "PL",
+      "region": "고우다프",
+      "regionEn": "GOLDAP",
+      "population": 13769,
+      "lat": 54.30631,
+      "lng": 22.30362,
+      "radiusKm": 7,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 12,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.44,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 20.07,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 13.38,
+          "baseFare": 12,
+          "timePercent": 0
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 13.38,
+          "baseFare": 12,
+          "timePercent": 0
+        }
+      ],
+      "note": "고우다프 택시 회사 TOP TAXI의 공시 요금입니다(2026년 12월 확인): 기본 12즈워티, km당 2.99즈워티, 밤 22~06시 km당 3.39즈워티, 대기 1분당 1즈워티. 일요일·공휴일도 밤 요금으로 보았습니다. 시 밖은 km당 4즈워티(밤·휴일 4.50즈워티)입니다. 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://top-taxi.pl/cennik-taxi",
+      "source2": "https://goldap-taxi.pl/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Warmia-Masuria",
+          "Warmian-Masurian Voivodeship",
+          "Warmińsko-Mazurskie",
+          "Województwo warmińsko-mazurskie"
+        ],
+        "cities": [
+          "Gołdap"
         ]
       }
     },
