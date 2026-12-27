@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 682,
+  "version": 683,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -170983,7 +170983,7 @@
           "baseFare": 1.53
         }
       ],
-      "note": "부르가스 택시 요금입니다(2026-11-30 기준). 기본 1.53유로, km당 0.77유로입니다. 22~6시 km당 0.87유로. 택시 회사가 공개한 요금입니다. 회사마다 조금 다르고 대기 요금은 빠져 있습니다. 네세버르와 서니비치(슬런체프 브랴그)에서도 같은 회사가 같은 요금을 받습니다. 휴양지에서는 훨씬 비싸게 받는 차가 있으니 타기 전에 차 문의 요금표를 확인하세요. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "note": "부르가스 택시 요금입니다(2026-11-30 기준). 기본 1.53유로, km당 0.77유로입니다. 22~6시 km당 0.87유로. 택시 회사가 공개한 요금입니다. 회사마다 조금 다르고 대기 요금은 빠져 있습니다. 네세버르와 서니비치(슬런체프 브랴그)에서도 같은 회사가 같은 요금을 받습니다. 휴양지에서는 훨씬 비싸게 받는 차가 있으니 타기 전에 차 문의 요금표를 확인하세요. 짐·호출·공항 같은 추가금은 반영하지 않았습니다. 카르노바트는 자체 요금을 찾지 못해 가까운 부르가스 요금으로 어림합니다.",
       "source": "https://vsichkitaxita.com/firma/eko-taksi-burgas/",
       "effective": "2026-11-30",
       "verified": "2026-12-16",
@@ -170995,7 +170995,9 @@
         ],
         "cities": [
           "Burgas",
-          "Бургас"
+          "Бургас",
+          "Karnobat",
+          "Карнобат"
         ]
       }
     },
@@ -211735,7 +211737,7 @@
           "percent": 6.94
         }
       ],
-      "note": "로베치 시의회가 정한 2026년 최고 요금입니다: km당 낮 0.72유로, 밤(22~6시) 0.77유로. 최저는 낮 0.46유로라 더 싸게 받는 회사도 있습니다. 기본요금과 대기 요금은 확인하지 못해 넣지 않았으니, 실제로는 기본요금만큼 더 나옵니다. 2027년부터 0.85·0.95유로로 오릅니다.",
+      "note": "로베치 시의회가 정한 2026년 최고 요금입니다: km당 낮 0.72유로, 밤(22~6시) 0.77유로. 최저는 낮 0.46유로라 더 싸게 받는 회사도 있습니다. 기본요금과 대기 요금은 확인하지 못해 넣지 않았으니, 실제로는 기본요금만큼 더 나옵니다. 2027년에 0.85·0.95유로로 올리는 결정은 2026년 11월 주지사가 되돌려 보내 아직 시행되지 않습니다.",
       "source": "https://myve.bg/lovech-vdiga-cenite-za-taksi-ot-2027-g-wall89881.html",
       "effective": "2026",
       "verified": "2026-12-21",
@@ -211750,29 +211752,11 @@
           "Ловеч"
         ]
       },
-      "upcoming": [
-        {
-          "effective": "2027-01-01",
-          "set": {
-            "distanceTiers": [
-              {
-                "uptoM": null,
-                "unitM": 11.76,
-                "fare": 0.01
-              }
-            ],
-            "surcharges": [
-              {
-                "name": "Нощна тарифа 22-6",
-                "startHour": 22,
-                "endHour": 6,
-                "percent": 11.76
-              }
-            ],
-            "note": "로베치 시의회가 정한 2027년 최고 요금입니다: km당 낮 0.85유로, 밤(22~6시) 0.95유로. 최저는 낮 0.70유로라 더 싸게 받는 회사도 있습니다. 기본요금과 대기 요금은 확인하지 못해 넣지 않았으니, 실제로는 기본요금만큼 더 나옵니다."
-          }
-        }
-      ]
+      "source2": "https://utroruse.com/article/1337577/",
+      "review": {
+        "on": "2027-01-20",
+        "why": "로베치 2027 최고요금(0.85/0.95) 재의결 여부"
+      }
     },
     {
       "id": "BG-SEVLIEVO",
@@ -213037,6 +213021,1300 @@
         "cities": [
           "Petrich",
           "Петрич"
+        ]
+      }
+    },
+    {
+      "id": "BG-VELIKOTARNOVO",
+      "country": "BG",
+      "region": "벨리코터르노보",
+      "regionEn": "VELIKO TARNOVO",
+      "population": 59166,
+      "lat": 43.08124,
+      "lng": 25.62904,
+      "radiusKm": 8,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.53,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 13.16,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 15.79,
+      "surcharges": [
+        {
+          "name": "Нощна тарифа 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 14.47
+        }
+      ],
+      "note": "벨리코터르노보에서 가장 흔한 택시 요금입니다(2026년 10월 보도): 기본 1.53유로, 낮 km당 0.76유로, 밤(22~6시) 0.87유로, 대기 분당 0.20유로. 시의회가 2026년 10월 말 최고 요금을 낮 0.90유로, 밤 1.15유로로 올렸으니 앞으로 더 비싸질 수 있습니다.",
+      "source": "https://www.24chasa.bg/bulgaria/article/23755207",
+      "effective": "2026-10",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Veliko Tarnovo",
+          "Veliko Tŭrnovo",
+          "Велико Търново"
+        ],
+        "cities": [
+          "Veliko Tarnovo",
+          "Veliko Tŭrnovo",
+          "Велико Търново"
+        ]
+      },
+      "review": {
+        "on": "2027-01-20",
+        "why": "벨리코터르노보 새 한도(0.90/1.15) 이후 회사 요금"
+      }
+    },
+    {
+      "id": "BG-TARGOVISHTE",
+      "country": "BG",
+      "region": "터르고비슈테",
+      "regionEn": "TARGOVISHTE",
+      "population": 34793,
+      "lat": 43.2512,
+      "lng": 26.57215,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 0,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 15.15,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Нощна тарифа 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 7.58
+        }
+      ],
+      "note": "터르고비슈테 택시가 실제로 받는다고 시의회 자료에 적힌 요금입니다(2026년 10월): km당 낮 0.66유로, 밤(22~6시) 0.71유로. 시가 정한 범위는 낮·밤 모두 0.55~0.86유로이고 2027년에도 그대로입니다. 기본요금과 대기 요금은 확인하지 못해 넣지 않았으니, 실제로는 기본요금만큼 더 나옵니다.",
+      "source": "https://novini247.com/novini/obshtinskiyat-savet-v-targovishte-prie-s-25-glasa-za-i_11345114.html",
+      "effective": "2026-10",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Targovishte",
+          "Търговище"
+        ],
+        "cities": [
+          "Targovishte",
+          "Търговище"
+        ]
+      }
+    },
+    {
+      "id": "BG-SOZOPOL",
+      "country": "BG",
+      "region": "소조폴",
+      "regionEn": "SOZOPOL",
+      "population": 4500,
+      "lat": 42.41801,
+      "lng": 27.6956,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 5.43,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Нощна тарифа 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 14.13
+        }
+      ],
+      "note": "소조폴 택시 요금입니다(2026년 언론 보도): 기본 3.40유로, 낮 km당 1.84유로(시가 허용한 최고값), 밤(22~6시) 2.10유로. 전화로 부르면 호출비가 더 붙습니다. 대기 요금은 확인하지 못해 넣지 않았습니다.",
+      "source": "https://www.24chasa.bg/biznes/article/23974572",
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Burgas",
+          "Бургас"
+        ],
+        "cities": [
+          "Sozopol",
+          "Созопол"
+        ]
+      },
+      "source2": "https://bntnews.bg/news/po-zritelski-signal-do-bnt-kolko-struvat-taksitata-po-moreto-i-zashto-cenata-nevinagi-se-otchita-s-kasov-aparat-1404720news.html"
+    },
+    {
+      "id": "BG-SANDANSKI",
+      "country": "BG",
+      "region": "산단스키",
+      "regionEn": "SANDANSKI",
+      "population": 28510,
+      "lat": 41.56667,
+      "lng": 23.28333,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 12.5,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 15,
+      "surcharges": [
+        {
+          "name": "Нощна тарифа 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 18.75,
+          "baseFare": 1.85
+        }
+      ],
+      "note": "산단스키의 OK 택시가 홈페이지 요금 계산기에 쓰는 요금입니다(날짜 없음): 낮 기본 1.70유로, km당 0.80유로, 대기 분당 0.20유로. 밤(22~6시) 기본 1.85유로, km당 0.95유로, 대기 분당 0.25유로. 다른 회사는 기본 1.00유로, km당 0.99유로(밤 1.19유로)로 안내합니다.",
+      "source": "https://taxi-blond.vercel.app/",
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Blagoevgrad",
+          "Благоевград"
+        ],
+        "cities": [
+          "Sandanski",
+          "Сандански"
+        ]
+      },
+      "source2": "https://taxistars.net/bg/taksi-mrezha/sandanski.php"
+    },
+    {
+      "id": "BG-KARDZHALI",
+      "country": "BG",
+      "region": "커르잘리",
+      "regionEn": "KARDZHALI",
+      "population": 44071,
+      "lat": 41.64502,
+      "lng": 25.36578,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 12.2,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "커르잘리는 미터가 아니라 정액으로 다닙니다: 시내 어디든 한 번에 3.00유로(2026년 10월에 2.50유로에서 오름). 시내를 벗어나면 기사와 미리 정해야 합니다. 앱은 3km까지 3.00유로, 그 뒤는 이웃 하스코보의 최고 요금인 km당 0.82유로로 어림합니다.",
+      "source": "https://kardjalinews.bg/news/novo-poskapvane-na-taksitata-v-karjali-tarifata-skochi-na-300-evro-3947news.html",
+      "effective": "2026-10",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Kardzhali",
+          "Кърджали"
+        ],
+        "cities": [
+          "Kardzhali",
+          "Кърджали"
+        ]
+      }
+    },
+    {
+      "id": "BG-VIDIN",
+      "country": "BG",
+      "region": "비딘",
+      "regionEn": "VIDIN",
+      "population": 34797,
+      "lat": 43.99159,
+      "lng": 22.88236,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 10,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "비딘은 구역 정액제입니다(2026-06-15부터): 시내 한 곳에서 한 곳까지 3.00유로, 두 번째 목적지까지 4유로, 세 번째까지 5유로, 옛 화학단지 7유로(일부 동네 출발), 이노보·포크라이나·룹치·카피타노브치 마을 6.50유로. 앱은 3km까지 3.00유로, 그 뒤 km당 1유로로 이 값에 맞춰 어림합니다.",
+      "source": "https://bnrnews.bg/vidin/post/489508/povishavat-se-tsenite-na-taksimetrovite-uslugi-vav-vidin",
+      "effective": "2026-06-15",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Vidin",
+          "Видин"
+        ],
+        "cities": [
+          "Vidin",
+          "Видин"
+        ]
+      }
+    },
+    {
+      "id": "BG-KYUSTENDIL",
+      "country": "BG",
+      "region": "큐스텐딜",
+      "regionEn": "KYUSTENDIL",
+      "population": 46856,
+      "lat": 42.28314,
+      "lng": 22.69224,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 0,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 15.15,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Нощна тарифа 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 16.67
+        }
+      ],
+      "note": "큐스텐딜 시의회가 정한 2026년 최고 요금입니다: km당 낮 0.66유로, 밤(22~6시) 0.77유로. 최저는 낮 0.51유로라 더 싸게 받는 회사도 있습니다. 2027년에 올리는 안은 부결되어 그대로입니다. 기본요금과 대기 요금은 확인하지 못해 넣지 않았으니, 실제로는 기본요금만큼 더 나옵니다.",
+      "source": "https://novini247.com/novini/obshtinskiyat-savet-v-kyustendil-otkaza-da-odobri-napravenoto-predlojenie-za_11439625.html",
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Kyustendil",
+          "Кюстендил"
+        ],
+        "cities": [
+          "Kyustendil",
+          "Кюстендил"
+        ]
+      }
+    },
+    {
+      "id": "BG-SILISTRA",
+      "country": "BG",
+      "region": "실리스트라",
+      "regionEn": "SILISTRA",
+      "population": 29498,
+      "lat": 44.1171,
+      "lng": 27.26056,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 0,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 12.99,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Нощна тарифа 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 6.49
+        }
+      ],
+      "note": "실리스트라 시의회가 정한 2026년 최고 요금입니다: km당 낮 0.77유로, 밤(22~6시) 0.82유로. 최저는 낮 0.66유로라 더 싸게 받는 회사도 있습니다. 2027년부터 낮 1.10유로, 밤 1.20유로로 오릅니다. 기본요금과 대기 요금은 확인하지 못해 넣지 않았으니, 실제로는 기본요금만큼 더 나옵니다.",
+      "source": "https://myve.bg/obshtina-silistra-vdiga-maksimalnite-taksimetrovi-tarifi-ot-2027-g-wall89869.html",
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Silistra",
+          "Силистра"
+        ],
+        "cities": [
+          "Silistra",
+          "Силистра"
+        ]
+      },
+      "source2": "https://www.kvorum-silistra.info/news/71481",
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 9.09,
+                "fare": 0.01
+              }
+            ],
+            "surcharges": [
+              {
+                "name": "Нощна тарифа 22-6",
+                "startHour": 22,
+                "endHour": 6,
+                "percent": 9.09
+              }
+            ],
+            "note": "실리스트라 시의회가 정한 2027년 최고 요금입니다: km당 낮 1.10유로, 밤(22~6시) 1.20유로. 최저는 낮 0.70유로라 더 싸게 받는 회사도 있습니다. 기본요금과 대기 요금은 확인하지 못해 넣지 않았으니, 실제로는 기본요금만큼 더 나옵니다."
+          }
+        }
+      ]
+    },
+    {
+      "id": "BG-GORNAORYAHOVITSA",
+      "country": "BG",
+      "region": "고르나오랴호비차",
+      "regionEn": "GORNA ORYAHOVITSA",
+      "population": 32792,
+      "lat": 43.12778,
+      "lng": 25.70167,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 0,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 10.87,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Нощна тарифа 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 5.43
+        }
+      ],
+      "note": "고르나오랴호비차 시의회가 정한 2026년 최고 요금입니다: km당 낮 0.92유로, 밤(22~6시) 0.97유로. 최저는 낮 0.59유로라 더 싸게 받는 회사도 있습니다. 옛 화폐로 정한 1.80·1.90레프를 공식 환율로 바꾼 값입니다. 기본요금과 대기 요금은 확인하지 못해 넣지 않았으니, 실제로는 기본요금만큼 더 나옵니다.",
+      "source": "https://www.24plovdiv.bg/novini/article/21602526",
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Veliko Tarnovo",
+          "Veliko Tŭrnovo",
+          "Велико Търново"
+        ],
+        "cities": [
+          "Gorna Oryahovitsa",
+          "Горна Оряховица"
+        ]
+      }
+    },
+    {
+      "id": "BG-SVISHTOV",
+      "country": "BG",
+      "region": "스비슈토프",
+      "regionEn": "SVISHTOV",
+      "population": 30157,
+      "lat": 43.61875,
+      "lng": 25.35033,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 0,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 8,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Нощна тарифа 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 8
+        }
+      ],
+      "note": "스비슈토프 시의회가 정한 (2026년 9월 의결) 최고 요금입니다: km당 낮 1.25유로, 밤(22~6시) 1.35유로. 최저는 낮 0.65유로라 더 싸게 받는 회사도 있습니다. 실제 회사 요금은 이보다 쌀 가능성이 큽니다. 기본요금과 대기 요금은 확인하지 못해 넣지 않았으니, 실제로는 기본요금만큼 더 나옵니다.",
+      "source": "https://novini247.com/novini/aktualizirane-na-tsenite-za-taksimetrov-prevoz-na-patnitsi-za-edin_11231635.html",
+      "effective": "2026-09-24",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Veliko Tarnovo",
+          "Veliko Tŭrnovo",
+          "Велико Търново"
+        ],
+        "cities": [
+          "Svishtov",
+          "Свищов"
+        ]
+      }
+    },
+    {
+      "id": "BG-VRATSA",
+      "country": "BG",
+      "region": "브라차",
+      "regionEn": "VRATSA",
+      "population": 49569,
+      "lat": 43.21052,
+      "lng": 23.56312,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 0,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 13.51,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Нощна тарифа 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 10.81
+        }
+      ],
+      "note": "브라차 시의회가 정한 (2025년 1월부터) 최고 요금입니다: km당 낮 0.74유로, 밤(22~6시) 0.82유로. 최저는 낮 0.46유로라 더 싸게 받는 회사도 있습니다. 옛 화폐로 정한 1.45·1.60레프를 공식 환율로 바꾼 값이고, 그 뒤 새 결정은 찾지 못했습니다. 기본요금과 대기 요금은 확인하지 못해 넣지 않았으니, 실제로는 기본요금만큼 더 나옵니다.",
+      "source": "https://bnrnews.bg/vidin/post/147969/po-visoka-cena-na-taksimetrovite-uslugi-vav-vraca-ot-1-anuari",
+      "effective": "2025-01-01",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Vratsa",
+          "Враца"
+        ],
+        "cities": [
+          "Vratsa",
+          "Враца"
+        ]
+      }
+    },
+    {
+      "id": "BG-MEZDRA",
+      "country": "BG",
+      "region": "메즈드라",
+      "regionEn": "MEZDRA",
+      "population": 11975,
+      "lat": 43.1448,
+      "lng": 23.71415,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 0,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 11.49,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Нощна тарифа 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 5.75
+        }
+      ],
+      "note": "메즈드라 시의회가 정한 2026년 최고 요금입니다: km당 낮 0.87유로, 밤(22~6시) 0.92유로. 최저는 낮 0.61유로라 더 싸게 받는 회사도 있습니다. 기본요금과 대기 요금은 확인하지 못해 넣지 않았으니, 실제로는 기본요금만큼 더 나옵니다.",
+      "source": "https://zonanews.bg/regioni/vratsa/obshtinski-fond-shte-podpomaga-finansovo-realiziraneto-na-proekti-programi-i-sabitiya-v-sferata-na-kulturata-v-obshtina-mezdra-",
+      "effective": "2026-01-01",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Vratsa",
+          "Враца"
+        ],
+        "cities": [
+          "Mezdra",
+          "Мездра"
+        ]
+      }
+    },
+    {
+      "id": "BG-NOVAZAGORA",
+      "country": "BG",
+      "region": "노바자고라",
+      "regionEn": "NOVA ZAGORA",
+      "population": 23625,
+      "lat": 42.48333,
+      "lng": 26.01667,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 0,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 11.11,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Нощна тарифа 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 11.11
+        }
+      ],
+      "note": "노바자고라 시의회가 정한 2026년 최고 요금입니다: km당 낮 0.90유로, 밤(22~6시) 1.00유로. 최저는 낮 0.60유로라 더 싸게 받는 회사도 있습니다. 기본요금과 대기 요금은 확인하지 못해 넣지 않았으니, 실제로는 기본요금만큼 더 나옵니다.",
+      "source": "https://utroruse.com/article/1226827/",
+      "effective": "2026-03",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Sliven",
+          "Сливен",
+          "Област Сливен",
+          "Sliven Province"
+        ],
+        "cities": [
+          "Nova Zagora",
+          "Нова Загора"
+        ]
+      }
+    },
+    {
+      "id": "BG-TROYAN",
+      "country": "BG",
+      "region": "트로얀",
+      "regionEn": "TROYAN",
+      "population": 21162,
+      "lat": 42.89427,
+      "lng": 24.71589,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 0,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 7.81,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Нощна тарифа 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 7.81
+        }
+      ],
+      "note": "트로얀 시의회가 정한 (2026년, 2027년도 같음) 최고 요금입니다: km당 낮 1.28유로, 밤(22~6시) 1.38유로. 최저는 낮 0.51유로라 더 싸게 받는 회사도 있습니다. 실제 회사 요금은 이보다 쌀 가능성이 큽니다. 기본요금과 대기 요금은 확인하지 못해 넣지 않았으니, 실제로는 기본요금만큼 더 나옵니다.",
+      "source": "https://novini247.com/novini/minimalnite-i-maksimalnite-tseni-za-taksimetrov-prevoz-na-patnitsi-v_11346206.html",
+      "effective": "2026-01-01",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Lovech",
+          "Ловеч"
+        ],
+        "cities": [
+          "Troyan",
+          "Троян"
+        ]
+      },
+      "source2": "https://troyanexpress.com/2025/10/po-skapo-taksi-v-troyan-obshtinata-predl/"
+    },
+    {
+      "id": "BG-VELINGRAD",
+      "country": "BG",
+      "region": "벨린그라드",
+      "regionEn": "VELINGRAD",
+      "population": 20286,
+      "lat": 42.02754,
+      "lng": 23.99155,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 0,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 6.25,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Нощна тарифа 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 37.5
+        }
+      ],
+      "note": "벨린그라드 시의회가 정한 (2026-10-29 의결) 최고 요금입니다: km당 낮 1.60유로, 밤(22~6시) 2.20유로. 최저는 낮 0.80유로라 더 싸게 받는 회사도 있습니다. 실제 회사 요금은 이보다 쌀 가능성이 큽니다. 기본요금과 대기 요금은 확인하지 못해 넣지 않았으니, 실제로는 기본요금만큼 더 나옵니다.",
+      "source": "https://m.velingrad.bg/?p=76573",
+      "effective": "2026-10-29",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Pazardzhik",
+          "Пазарджик"
+        ],
+        "cities": [
+          "Velingrad",
+          "Велинград"
+        ]
+      }
+    },
+    {
+      "id": "BG-HARMANLI",
+      "country": "BG",
+      "region": "하르만리",
+      "regionEn": "HARMANLI",
+      "population": 18931,
+      "lat": 41.93233,
+      "lng": 25.90172,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 0,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 10.53,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Нощна тарифа 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 10.53
+        }
+      ],
+      "note": "하르만리 시의회가 정한 2026년 최고 요금입니다: km당 낮 0.95유로, 밤(22~6시) 1.05유로. 최저는 낮 0.66유로라 더 싸게 받는 회사도 있습니다. 기본요금과 대기 요금은 확인하지 못해 넣지 않았으니, 실제로는 기본요금만큼 더 나옵니다.",
+      "source": "https://novini247.com/novini/obshtinskiyat-savet-na-harmanli-utvardi-byudjetnata-ramka-na-obshtinata-za_11222310.html",
+      "effective": "2026-09",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Haskovo",
+          "Хасково"
+        ],
+        "cities": [
+          "Harmanli",
+          "Харманли"
+        ]
+      }
+    },
+    {
+      "id": "BG-SVILENGRAD",
+      "country": "BG",
+      "region": "스빌렌그라드",
+      "regionEn": "SVILENGRAD",
+      "population": 16959,
+      "lat": 41.76836,
+      "lng": 26.19775,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 0,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 9.8,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Нощна тарифа 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 15.69
+        }
+      ],
+      "note": "스빌렌그라드 시의회가 정한 (2026년, 2027년도 같음) 최고 요금입니다: km당 낮 1.02유로, 밤(22~6시) 1.18유로. 최저는 낮 0.77유로라 더 싸게 받는 회사도 있습니다. 기본요금과 대기 요금은 확인하지 못해 넣지 않았으니, 실제로는 기본요금만큼 더 나옵니다.",
+      "source": "https://novini247.com/novini/segashnite-deystvashti-tseni-na-taksimetrovite-prevozi-v-obshtina-svilengrad-se_11340892.html",
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Haskovo",
+          "Хасково"
+        ],
+        "cities": [
+          "Svilengrad",
+          "Свиленград"
+        ]
+      }
+    },
+    {
+      "id": "BG-RADNEVO",
+      "country": "BG",
+      "region": "라드네보",
+      "regionEn": "RADNEVO",
+      "population": 14667,
+      "lat": 42.3,
+      "lng": 25.93333,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 0,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 11.49,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "라드네보 시의회가 정한 최고 요금입니다(2026년 10월 의결): km당 0.87유로. 최저는 0.61유로라 더 싸게 받는 회사도 있습니다. 밤 요금은 따로 보도되지 않았습니다. 기본요금과 대기 요금은 확인하지 못해 넣지 않았으니, 실제로는 기본요금만큼 더 나옵니다.",
+      "source": "https://novini247.com/novini/obshtinskiyat-savet-v-radnevo-opredeli-shest-taksimetrovi-stoyanki-maksimalen-broy_11345919.html",
+      "effective": "2026-10",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Stara Zagora",
+          "Стара Загора",
+          "Област Стара Загора"
+        ],
+        "cities": [
+          "Radnevo",
+          "Раднево"
+        ]
+      }
+    },
+    {
+      "id": "BG-KAVARNA",
+      "country": "BG",
+      "region": "카바르나",
+      "regionEn": "KAVARNA",
+      "population": 11205,
+      "lat": 43.43601,
+      "lng": 28.33953,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 0,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 6.25,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Нощна тарифа 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 12.5
+        }
+      ],
+      "note": "카바르나 시의회가 정한 (2026년 10월 의결) 최고 요금입니다: km당 낮 1.60유로, 밤(22~6시) 1.80유로. 최저는 낮 1.00유로라 더 싸게 받는 회사도 있습니다. 기본요금과 대기 요금은 확인하지 못해 넣지 않았으니, 실제로는 기본요금만큼 더 나옵니다.",
+      "source": "https://novini247.com/novini/obshtinskiyat-savet-v-kavarna-opredeli-novi-minimalni-i-maksimalni-tseni_11338809.html",
+      "effective": "2026-10",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Dobrich",
+          "Добрич"
+        ],
+        "cities": [
+          "Kavarna",
+          "Каварна"
+        ]
+      }
+    },
+    {
+      "id": "BG-BALCHIK",
+      "country": "BG",
+      "region": "발치크",
+      "regionEn": "BALCHIK",
+      "population": 13000,
+      "lat": 43.42166,
+      "lng": 28.15848,
+      "radiusKm": 12,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 0,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 6.25,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Нощна тарифа 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 12.5
+        }
+      ],
+      "note": "발치크 시의회가 정한 (2026년 4월 의결) 최고 요금입니다: km당 낮 1.60유로, 밤(22~6시) 1.80유로. 최저는 낮 0.90유로라 더 싸게 받는 회사도 있습니다. 기본요금과 대기 요금은 확인하지 못해 넣지 않았으니, 실제로는 기본요금만큼 더 나옵니다.",
+      "source": "https://utroruse.com/article/1256459/",
+      "effective": "2026-04",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Dobrich",
+          "Добрич"
+        ],
+        "cities": [
+          "Balchik",
+          "Балчик",
+          "Albena",
+          "Албена"
+        ]
+      }
+    },
+    {
+      "id": "BG-GENERALTOSHEVO",
+      "country": "BG",
+      "region": "게네랄토셰보",
+      "regionEn": "GENERAL TOSHEVO",
+      "population": 7758,
+      "lat": 43.70123,
+      "lng": 28.03787,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 0,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 7.41,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Нощна тарифа 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 6.67
+        }
+      ],
+      "note": "게네랄토셰보 시의회가 정한 2027년 최고 요금입니다: km당 낮 1.35유로, 밤(22~6시) 1.44유로. 최저는 낮 0.67유로라 더 싸게 받는 회사도 있습니다. 2026년 말까지는 이보다 쌀 수 있습니다. 기본요금과 대기 요금은 확인하지 못해 넣지 않았으니, 실제로는 기본요금만큼 더 나옵니다.",
+      "source": "https://utroruse.com/article/1349672/",
+      "effective": "2027-01-01",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Dobrich",
+          "Добрич"
+        ],
+        "cities": [
+          "General Toshevo",
+          "Генерал Тошево"
+        ]
+      }
+    },
+    {
+      "id": "BG-KUBRAT",
+      "country": "BG",
+      "region": "쿠브라트",
+      "regionEn": "KUBRAT",
+      "population": 8980,
+      "lat": 43.79658,
+      "lng": 26.50063,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 0,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 8.33,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Нощна тарифа 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 16.67
+        }
+      ],
+      "note": "쿠브라트 시의회가 정한 2027년 최고 요금입니다: km당 낮 1.20유로, 밤(22~6시) 1.40유로. 최저는 낮 0.60유로라 더 싸게 받는 회사도 있습니다. 2026년 말까지는 이보다 쌀 수 있습니다. 기본요금과 대기 요금은 확인하지 못해 넣지 않았으니, 실제로는 기본요금만큼 더 나옵니다.",
+      "source": "https://novini247.com/novini/dnevnata-tarifa-na-taksitata-v-obshtina-kubrat-shte-bade-ot_11319243.html",
+      "effective": "2027-01-01",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Razgrad",
+          "Разград"
+        ],
+        "cities": [
+          "Kubrat",
+          "Кубрат"
+        ]
+      }
+    },
+    {
+      "id": "BG-DULOVO",
+      "country": "BG",
+      "region": "둘로보",
+      "regionEn": "DULOVO",
+      "population": 6788,
+      "lat": 43.81667,
+      "lng": 27.15,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 0,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 13.33,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Нощна тарифа 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 13.33
+        }
+      ],
+      "note": "둘로보 시의회가 정한 2027년 최고 요금입니다: km당 낮 0.75유로, 밤(22~6시) 0.85유로. 최저는 낮 0.65유로라 더 싸게 받는 회사도 있습니다. 2026년 말까지는 이보다 쌀 수 있습니다. 기본요금과 대기 요금은 확인하지 못해 넣지 않았으니, 실제로는 기본요금만큼 더 나옵니다.",
+      "source": "https://utroruse.com/article/1332040/",
+      "effective": "2027-01-01",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Silistra",
+          "Силистра"
+        ],
+        "cities": [
+          "Dulovo",
+          "Дулово"
+        ]
+      }
+    },
+    {
+      "id": "BG-CHERVENBRYAG",
+      "country": "BG",
+      "region": "체르벤브랴크",
+      "regionEn": "CHERVEN BRYAG",
+      "population": 13000,
+      "lat": 43.27884,
+      "lng": 24.08251,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 0,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 12.5,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Нощна тарифа 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 12.5
+        }
+      ],
+      "note": "체르벤브랴크 시의회가 정한 2027년 최고 요금입니다: km당 낮 0.80유로, 밤(22~6시) 0.90유로. 최저는 낮 0.46유로라 더 싸게 받는 회사도 있습니다. 2026년 말까지는 이보다 쌀 수 있습니다. 기본요금과 대기 요금은 확인하지 못해 넣지 않았으니, 실제로는 기본요금만큼 더 나옵니다.",
+      "source": "https://novini247.com/novini/minimalni-i-maksimalni-tseni-za-taksimetrov-prevoz-na-patnitsi-za_11349752.html",
+      "effective": "2027-01-01",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Pleven",
+          "Плевен"
+        ],
+        "cities": [
+          "Cherven Bryag",
+          "Червен бряг"
+        ]
+      }
+    },
+    {
+      "id": "BG-AYTOS",
+      "country": "BG",
+      "region": "아이토스",
+      "regionEn": "AYTOS",
+      "population": 20986,
+      "lat": 42.70322,
+      "lng": 27.25464,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 0,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 5,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Нощна тарифа 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 25
+        }
+      ],
+      "note": "아이토스 시의회가 정한 2027년 최고 요금입니다: km당 낮 2.00유로, 밤(22~6시) 2.50유로. 최저는 낮 0.70유로라 더 싸게 받는 회사도 있습니다. 2026년 말까지는 이보다 쌀 수 있습니다. 실제 회사 요금은 최고값보다 훨씬 쌀 가능성이 큽니다. 기본요금과 대기 요금은 확인하지 못해 넣지 않았으니, 실제로는 기본요금만큼 더 나옵니다.",
+      "source": "https://novini247.com/novini/sled-debati-mestniyat-parlament-prie-po-niskite-tarifi-obshtinskite-savetnitsi-v_11359520.html",
+      "effective": "2027-01-01",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Burgas",
+          "Бургас"
+        ],
+        "cities": [
+          "Aytos",
+          "Айтос"
+        ]
+      }
+    },
+    {
+      "id": "BG-POMORIE",
+      "country": "BG",
+      "region": "포모리에",
+      "regionEn": "POMORIE",
+      "population": 13714,
+      "lat": 42.56326,
+      "lng": 27.62986,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 0,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 4,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Нощна тарифа 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 20
+        }
+      ],
+      "note": "포모리에 시의회가 정한 2027년 최고 요금입니다: km당 낮 2.50유로, 밤(22~6시) 3.00유로. 최저는 낮 2.00유로라 더 싸게 받는 회사도 있습니다. 2026년 말까지는 이보다 쌀 수 있습니다. 기본요금과 대기 요금은 확인하지 못해 넣지 않았으니, 실제로는 기본요금만큼 더 나옵니다.",
+      "source": "https://radiomilena.com/2013/%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BE%D1%82-57-%D1%82%D0%BE-%D0%B7%D0%B0%D1%81%D0%B5%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B0-%D0%BE%D0%B1%D1%89%D0%B8%D0%BD%D1%81%D0%BA%D0%B8-%D1%81/",
+      "effective": "2027-01-01",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Burgas",
+          "Бургас"
+        ],
+        "cities": [
+          "Pomorie",
+          "Поморие"
         ]
       }
     },
