@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 686,
+  "version": 687,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -187120,6 +187120,59 @@
       }
     },
     {
+      "id": "MA-BENGUERIR",
+      "country": "MA",
+      "region": "벤게리르",
+      "regionEn": "BEN GUERIR",
+      "population": 96777,
+      "lat": 32.24088,
+      "lng": -7.95397,
+      "radiusKm": 8,
+      "currency": "MAD",
+      "symbol": "DH",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.8,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.24
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 5,
+      "minFare": 7.5,
+      "surcharges": [
+        {
+          "name": "Nuit 20:00-06:00 +50%",
+          "startHour": 20,
+          "endHour": 6,
+          "percent": 50
+        }
+      ],
+      "note": "벤게리르 프티 택시(소형 시내 택시)의 공식 미터 요금입니다(르함나 도 요금 위원회 2024년 3월 29일 결정, 4월 1일 시행 보도): 기본 1.80디르함, 100m마다 0.24디르함(km당 2.40디르함), 서 있는 시간 1분에 0.20디르함, 최저 7.50디르함. 밤에는 50%가 더 붙습니다(10~4월 20~6시, 5~9월 21~6시). 앱은 20~6시로 계산합니다. 그 뒤 새 결정은 찾지 못했습니다.",
+      "source": "https://albahja24.ma/%D8%A8%D8%B9%D8%AF-%D8%AD%D9%88%D8%A7%D9%84%D9%8A-40-%D8%B3%D9%86%D8%A9-%D8%A5%D9%82%D8%B1%D8%A7%D8%B1-%D8%A7%D8%B3%D8%AA%D8%B9%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A8%D8%B3/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Marrakesh-Safi",
+          "Marrakech-Safi",
+          "مراكش آسفي"
+        ],
+        "cities": [
+          "Ben Guerir",
+          "Benguerir",
+          "ابن جرير",
+          "بن جرير"
+        ]
+      },
+      "effective": "2024-04-01"
+    },
+    {
       "id": "AR-GENERALPICO",
       "country": "AR",
       "region": "헤네랄피코",
@@ -205520,49 +205573,6 @@
           "Champaign",
           "Urbana",
           "Savoy"
-        ]
-      }
-    },
-    {
-      "id": "US-LAFAYETTE-LA",
-      "country": "US",
-      "region": "라피엣(루이지애나)",
-      "regionEn": "LAFAYETTE  LOUISIANA",
-      "population": 121374,
-      "lat": 30.2241,
-      "lng": -92.0198,
-      "radiusKm": 18,
-      "currency": "USD",
-      "symbol": "$",
-      "decimals": 2,
-      "baseFare": 3.5,
-      "baseDistanceM": 0,
-      "distanceTiers": [
-        {
-          "uptoM": null,
-          "unitM": 160.93,
-          "fare": 0.27
-        }
-      ],
-      "timeUnitSec": 24,
-      "timeFare": 0.1,
-      "slowSpeedKmh": 8.84,
-      "surcharges": [],
-      "note": "라피엣 택시 요금입니다. 현지 회사 로코모티브스 택시(Locomotives Taxi)의 공시 요금을 참고 요금으로 씁니다: 기본 3.50달러, 마일당 2.73달러, 대기 1분에 0.25달러, 한 명 늘 때마다 1달러.",
-      "source": "https://locomotivestaxi.wixsite.com/lafayette/rates",
-      "verified": "2026-12-21",
-      "confidence": "low",
-      "match": {
-        "regions": [
-          "Louisiana",
-          "LA"
-        ],
-        "cities": [
-          "Lafayette",
-          "Scott",
-          "Broussard",
-          "Youngsville",
-          "Carencro"
         ]
       }
     },
@@ -235851,6 +235861,344 @@
         "cities": [
           "Fort Dodge"
         ]
+      }
+    },
+    {
+      "id": "US-WILMINGTON-NC",
+      "country": "US",
+      "region": "윌밍턴(노스캐롤라이나)",
+      "regionEn": "WILMINGTON  NORTH CAROLINA",
+      "population": 115933,
+      "lat": 34.23556,
+      "lng": -77.94604,
+      "radiusKm": 18,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 268,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 268.22,
+          "fare": 0.5
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 0.5,
+      "slowSpeedKmh": 16.09,
+      "surcharges": [
+        {
+          "name": "Night 6pm-6am",
+          "startHour": 18,
+          "endHour": 6,
+          "flat": 1
+        }
+      ],
+      "note": "노스캐롤라이나주 윌밍턴 시가 정한 택시 요금입니다(시 조례 4-210조, 시 요금표 2025~26 회계연도판 원문 확인): 시작 4달러, 그 뒤 6분의 1마일(약 268m)마다 0.50달러(마일당 3달러), 대기 시간당 30달러. 저녁 6시부터 아침 6시까지는 한 번에 1달러가 더 붙습니다. 차 안을 더럽히면 청소비가 최대 100달러입니다(미반영).",
+      "source": "https://www.wilmingtonnc.gov/files/assets/city/v/4/finance/adopted-fy26-fee-schedule.pdf",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "North Carolina",
+          "NC"
+        ],
+        "cities": [
+          "Wilmington"
+        ],
+        "exclude": []
+      }
+    },
+    {
+      "id": "US-PUEBLO",
+      "country": "US",
+      "region": "푸에블로(콜로라도)",
+      "regionEn": "PUEBLO  COLORADO",
+      "population": 109412,
+      "lat": 38.25445,
+      "lng": -104.60914,
+      "radiusKm": 18,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.35,
+      "baseDistanceM": 201,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 201.17,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 18,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 5,
+      "surcharges": [],
+      "note": "콜로라도주 푸에블로 택시 회사 City Cab이 공시한 요금입니다: 처음 8분의 1마일(약 201m)까지 3.35달러, 그 뒤 8분의 1마일마다 0.30달러(마일당 2.40달러), 기다리는 시간 1분에 1달러. 승객이 한 명 늘 때마다 1달러, 들르는 곳마다 0.50달러가 붙습니다(미반영). 앱은 차가 거의 멈춰 있을 때만 대기 요금을 더합니다.",
+      "source": "https://www.pueblocitycab.com/faqs",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Colorado",
+          "CO"
+        ],
+        "cities": [
+          "Pueblo"
+        ],
+        "exclude": []
+      }
+    },
+    {
+      "id": "US-GRANDJUNCTION",
+      "country": "US",
+      "region": "그랜드정션(콜로라도)",
+      "regionEn": "GRAND JUNCTION  COLORADO",
+      "population": 60358,
+      "lat": 39.06387,
+      "lng": -108.55065,
+      "radiusKm": 25,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 6,
+      "baseDistanceM": 161,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.4
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 0.4,
+      "slowSpeedKmh": 5,
+      "surcharges": [],
+      "note": "콜로라도주 그랜드정션 택시 회사 Sunshine Taxi의 참고 요금입니다. 회사가 홈페이지에 올린 요금 변경 공고(2022년 7월 29일 시행 예정)의 새 요금입니다: 시작 6달러, 10분의 1마일마다 0.40달러(마일당 4달러), 기다리는 시간 1분에 2달러. 그 전 요금은 4달러, 0.30달러, 1분 1달러였습니다. 주 위원회가 그대로 받아들였는지는 확인하지 못했으니 타기 전에 물어보세요. 승객이 한 명 늘 때마다 3달러가 붙습니다(미반영). 앱은 차가 거의 멈춰 있을 때만 대기 요금을 더합니다.",
+      "source": "https://www.sunshinetaxigj.com/tariff-notice",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Colorado",
+          "CO"
+        ],
+        "cities": [
+          "Grand Junction",
+          "Fruita",
+          "Palisade",
+          "Clifton"
+        ],
+        "exclude": []
+      }
+    },
+    {
+      "id": "US-LUBBOCK",
+      "country": "US",
+      "region": "러벅",
+      "regionEn": "LUBBOCK  TEXAS",
+      "population": 249042,
+      "lat": 33.57786,
+      "lng": -101.85517,
+      "radiusKm": 20,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 161,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 20.57,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 28.16,
+      "surcharges": [],
+      "note": "텍사스주 러벅 택시 회사 Yellow Cab의 참고 요금입니다: 처음 10분의 1마일까지 3달러, 그 뒤 10분의 1마일마다 0.20달러(마일당 2달러), 대기 시간당 35달러. 회사 홈페이지 문구를 검색 결과로 확인했습니다. 승객이 한 명 늘 때마다 1달러(공항에서는 2달러)가 붙습니다(미반영). 다른 회사는 요금이 다를 수 있으니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://yellowcablubbock.com/transport-service/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Texas",
+          "TX"
+        ],
+        "cities": [
+          "Lubbock",
+          "Wolfforth"
+        ],
+        "exclude": []
+      }
+    },
+    {
+      "id": "US-GRANDRAPIDS",
+      "country": "US",
+      "region": "그랜드래피즈(미시간)",
+      "regionEn": "GRAND RAPIDS  MICHIGAN",
+      "population": 195097,
+      "lat": 42.96336,
+      "lng": -85.66809,
+      "radiusKm": 20,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4.3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.19
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "미시간주 그랜드래피즈 택시 회사 Metro Cab의 참고 요금입니다: 기본 4.30달러, 마일당 1.90달러. 지역 교통 안내 사이트(Lakeshore Ride Link)에 실린 2020년 값이라 지금은 더 비쌀 수 있습니다. 대기 요금은 적혀 있지 않아 넣지 않았습니다. 다른 회사는 요금이 다를 수 있으니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://lakeshoreridelink.org/metro-cab-of-grand-rapids",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Michigan",
+          "MI"
+        ],
+        "cities": [
+          "Grand Rapids",
+          "Kentwood",
+          "Grandville",
+          "Walker"
+        ],
+        "exclude": []
+      }
+    },
+    {
+      "id": "US-SANTAROSA-CA",
+      "country": "US",
+      "region": "샌타로자(캘리포니아)",
+      "regionEn": "SANTA ROSA  SONOMA COUNTY",
+      "population": 178127,
+      "lat": 38.44047,
+      "lng": -122.71443,
+      "radiusKm": 25,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 36,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 16.09,
+      "surcharges": [],
+      "note": "캘리포니아주 샌타로자(소노마 카운티) 택시의 참고 요금입니다: 기본 3달러, 마일당 3달러, 대기 시간당 30달러. 업체 안내 사이트에 실린 American Taxi의 요금이며, 소노마 카운티 공항 택시도 기본 3달러, 마일당 3달러로 안내합니다. 두 곳 모두 날짜가 적혀 있지 않아 지금은 더 비쌀 수 있습니다. 다른 회사는 요금이 다를 수 있으니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://www.yelp.com/biz/american-taxi-santa-rosa",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "California",
+          "CA"
+        ],
+        "cities": [
+          "Santa Rosa",
+          "Rohnert Park",
+          "Petaluma",
+          "Sebastopol",
+          "Cotati"
+        ],
+        "exclude": []
+      }
+    },
+    {
+      "id": "US-WINTHROP-MA",
+      "country": "US",
+      "region": "윈스럽(매사추세츠)",
+      "regionEn": "WINTHROP  MASSACHUSETTS",
+      "population": 17618,
+      "lat": 42.3751,
+      "lng": -70.98283,
+      "radiusKm": 3,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 10,
+      "baseDistanceM": 4000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.28
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "매사추세츠주 윈스럽 시내 택시의 정액 요금입니다: 시내 어디든 10달러. 2026년 8월 시의회가 8달러에서 10달러로 올렸습니다. 시내에는 Winthrop Taxi 한 곳뿐입니다. 시 밖으로 가는 요금은 알려지지 않아 앱은 4km부터 이웃 보스턴의 마일당 2.80달러로 어림합니다. 시 밖은 타기 전에 값을 정하세요.",
+      "source": "https://winthroptranscript.com/2026/08/13/town-council-approves-taxi-fare-hike/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Massachusetts",
+          "MA"
+        ],
+        "cities": [
+          "Winthrop"
+        ],
+        "exclude": []
+      }
+    },
+    {
+      "id": "US-ELCENTRO-CA",
+      "country": "US",
+      "region": "엘센트로(캘리포니아)",
+      "regionEn": "EL CENTRO  CALIFORNIA",
+      "population": 43956,
+      "lat": 32.792,
+      "lng": -115.56305,
+      "radiusKm": 10,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 10,
+      "baseDistanceM": 6000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.4
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "캘리포니아주 엘센트로 택시의 참고 요금입니다. 2026년 5월 시의회가 정한 표준 요금은 10달러(노인 5달러), 대기 1분에 0.60달러(한 시간 최대 35달러)입니다. 보도에는 거리 요금이 나오지 않아, 앱은 6km까지 10달러로 하고 그 뒤는 코첼라 밸리의 마일당 4달러로 어림합니다. 대기 요금은 앱이 계산하지 않습니다. 멀리 갈 때는 타기 전에 값을 정하세요.",
+      "source": "https://citizenportal.ai/articles/11635295/California/Imperial-County/El-Centro/Council-sets-new-taxi-fares-after-drivers-describe-rising-costs-and-competition-from-unlicensed-operators",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "California",
+          "CA"
+        ],
+        "cities": [
+          "El Centro"
+        ],
+        "exclude": []
       }
     },
     {
