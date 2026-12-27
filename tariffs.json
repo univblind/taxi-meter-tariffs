@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 665,
+  "version": 666,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -177715,6 +177715,113 @@
       "verified": "2026-12-22"
     },
     {
+      "id": "IR-KHOY",
+      "country": "IR",
+      "region": "호이",
+      "regionEn": "KHOY",
+      "population": 198845,
+      "lat": 38.5503,
+      "lng": 44.9521,
+      "radiusKm": 10,
+      "currency": "IRR",
+      "symbol": "ریال",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 750000,
+      "baseDistanceM": 5000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 250,
+          "fare": 10000
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "شبانه ۲۱ تا ۲۴",
+          "startHour": 21,
+          "endHour": 24,
+          "percent": 0,
+          "baseFare": 900000
+        },
+        {
+          "name": "شبانه ۲۴ تا ۷",
+          "startHour": 0,
+          "endHour": 7,
+          "percent": 0,
+          "baseFare": 1100000
+        }
+      ],
+      "note": "호이 전화 택시(آژانس تلفنی)의 공식 요금입니다(시의회 의결, 2026년 4월 12일 승인): 시내 전체 낮(7~21시) 750,000리알, 21~24시 900,000리알, 0~7시 1,100,000리알. 도심에서 바로 타는 전용 택시(دربستی)는 짧은 길 450,000 / 600,000 / 750,000리알, 긴 길은 전화 택시와 같습니다. 발리아스르 주택단지·아자드대학은 1,100,000 / 1,200,000 / 1,500,000리알, 공항은 2,100,000 / 2,800,000 / 3,200,000리알입니다. 시외로 나가면 타기 전에 값을 정하세요(앱은 5km부터 이웃 도시 마하바드처럼 km당 40,000리알로 어림합니다). 이란에서는 흔히 토만(=10리알)으로 말합니다.",
+      "source": "https://news.khoy.ir/wp-content/uploads/2026/04/%D9%86%D8%B1%D8%AE-%DA%A9%D8%B1%D8%A7%DB%8C%D9%87-%D8%B3%DB%8C%D8%B3%D8%AA%D9%85-%D8%AD%D9%85%D9%84-%D9%88-%D9%86%D9%82%D9%84-%D8%B9%D9%85%D9%88%D9%85%DB%8C.pdf",
+      "effective": "2026-04-12",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "West Azerbaijan",
+          "West Azerbaijan Province",
+          "استان آذربایجان غربی",
+          "آذربایجان غربی"
+        ],
+        "cities": [
+          "Khoy",
+          "Khūy",
+          "Khoi",
+          "خوی"
+        ]
+      }
+    },
+    {
+      "id": "IR-SAQQEZ",
+      "country": "IR",
+      "region": "사케즈",
+      "regionEn": "SAQQEZ",
+      "population": 165258,
+      "lat": 36.2499,
+      "lng": 46.2735,
+      "radiusKm": 10,
+      "currency": "IRR",
+      "symbol": "ریال",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 800000,
+      "baseDistanceM": 5000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 250,
+          "fare": 10000
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "사케즈 전화 택시(آژانس)의 공식 요금입니다(시의회 의결 1110호, 2026년 12월 1일): 시내 전용 이용과 밤 서비스(133번) 모두 800,000리알. 여럿이 함께 타는 시내 합승 택시는 한 사람에 240,000리알입니다. 시외로 나가면 타기 전에 값을 정하세요(앱은 5km부터 이웃 도시 마하바드처럼 km당 40,000리알로 어림합니다). 이란에서는 흔히 토만(=10리알)으로 말합니다.",
+      "source": "https://tabnak.ir/fa/news/4207338/",
+      "effective": "2026-12-01",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Kurdistan",
+          "Kurdistan Province",
+          "Kordestan",
+          "استان کردستان",
+          "کردستان"
+        ],
+        "cities": [
+          "Saqqez",
+          "Saghez",
+          "سقز"
+        ]
+      }
+    },
+    {
       "id": "IQ-BAGHDAD",
       "country": "IQ",
       "currency": "IQD",
@@ -196631,6 +196738,64 @@
         "cities": [
           "Facatativá",
           "Facatativa"
+        ]
+      }
+    },
+    {
+      "id": "CO-PAIPA",
+      "country": "CO",
+      "region": "파이파",
+      "regionEn": "PAIPA",
+      "population": 13554,
+      "lat": 5.7801,
+      "lng": -73.1171,
+      "radiusKm": 6,
+      "currency": "COP",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 0,
+      "baseFare": 7000,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 40,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Recargo nocturno",
+          "startHour": 20,
+          "endHour": 5,
+          "flat": 500
+        },
+        {
+          "name": "Recargo dominical/festivo",
+          "startHour": 5,
+          "endHour": 20,
+          "days": [
+            0
+          ],
+          "flat": 500
+        }
+      ],
+      "note": "파이파 택시는 구역별 정액 요금입니다(2026년 시 명령 004호): 시내 7,000~7,500페소, 공항·온천 풀장 8,000페소, 클루브 밀리타르 11,000페소, 컨벤션센터 15,000페소, 판타노 데 바르가스 27,000페소, 마노아 공원 40,000페소. 밤이나 일요일·공휴일에는 500페소를 더하고(겹쳐도 500페소), 전화로 부르면 500페소가 더 붙습니다. 앱은 구역 지도를 갖고 있지 않아 2km까지 7,000페소, 그 뒤 km당 2,500페소로 어림합니다. 정해진 요금이 있는 곳은 그 요금을 기준으로 보세요. 밤 시간대는 보도에 없어 20~5시로 넣었습니다.",
+      "source": "https://www.boyacaradio.com/noticia.php?id=60619",
+      "effective": "2026-01",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Boyacá",
+          "Boyacá Department",
+          "Boyaca"
+        ],
+        "cities": [
+          "Paipa"
         ]
       }
     },
@@ -222369,6 +222534,526 @@
           "Cutral Co",
           "Cutral-Có",
           "Plaza Huincul"
+        ]
+      }
+    },
+    {
+      "id": "AR-COLONIACAROYA",
+      "country": "AR",
+      "region": "콜로니아카로야·헤수스마리아",
+      "regionEn": "COLONIA CAROYA",
+      "population": 60540,
+      "lat": -31.004,
+      "lng": -64.079,
+      "radiusKm": 7,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 1500,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 135
+        }
+      ],
+      "timeUnitSec": 73.25,
+      "timeFare": 135,
+      "slowSpeedKmh": 4.91,
+      "surcharges": [
+        {
+          "name": "Tarifa nocturna",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 14.81,
+          "baseFare": 1735
+        }
+      ],
+      "note": "콜로니아카로야 택시·레미스의 공식 요금입니다(시 조례 2756/2026호, 2026년 3월 27일 시행): 기본 1,500페소, 100m마다 135페소, 대기 시간당 6,635페소. 밤(22~6시)에는 기본 1,735페소, 100m마다 155페소입니다. 붙어 있는 헤수스마리아는 두 시의회가 함께 요금을 정해 왔으므로 같은 값으로 보여 드립니다.",
+      "source": "https://fm-comunicar.com.ar/contenido/23207/despues-de-18-meses-actualizaron-la-tarifa-de-taxis-y-remises",
+      "effective": "2026-03-27",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Córdoba",
+          "Cordoba",
+          "Córdoba Province",
+          "Provincia de Córdoba"
+        ],
+        "cities": [
+          "Colonia Caroya",
+          "Jesús María",
+          "Jesus Maria"
+        ]
+      }
+    },
+    {
+      "id": "AR-DEANFUNES",
+      "country": "AR",
+      "region": "데안푸네스",
+      "regionEn": "DEÁN FUNES",
+      "population": 20164,
+      "lat": -30.425,
+      "lng": -64.3527,
+      "radiusKm": 7,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 2500,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 150
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 150,
+      "slowSpeedKmh": 6,
+      "surcharges": [
+        {
+          "name": "Tarifa nocturna",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 33.33,
+          "baseFare": 2500
+        },
+        {
+          "name": "Domingos y feriados",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 33.33,
+          "baseFare": 2500
+        }
+      ],
+      "note": "데안푸네스 택시·레미스의 공식 요금입니다(시 명령 158호, 2026년 7월 21일 시행): 기본 2,500페소, 100m마다 150페소, 대기 1분에 150페소. 밤과 일요일·공휴일에는 기본은 같고 100m와 대기 1분마다 200페소입니다. 밤 시간대는 보도에 없어 이 지역에서 흔한 22~6시로 넣었습니다.",
+      "source": "https://todoloquepasa.com.ar/2026/07/22/dean-funes-se-actualizaron-las-tarifas-de-taxis-y-remises-a-partir-de-este-21-de-julio/",
+      "effective": "2026-07-21",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Córdoba",
+          "Cordoba",
+          "Córdoba Province",
+          "Provincia de Córdoba"
+        ],
+        "cities": [
+          "Deán Funes",
+          "Dean Funes"
+        ]
+      }
+    },
+    {
+      "id": "AR-FIRMAT",
+      "country": "AR",
+      "region": "피르마트",
+      "regionEn": "FIRMAT",
+      "population": 18294,
+      "lat": -33.4594,
+      "lng": -61.4832,
+      "radiusKm": 7,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 2200,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 160
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 160,
+      "slowSpeedKmh": 6,
+      "surcharges": [
+        {
+          "name": "Tarifa nocturna",
+          "startHour": 22,
+          "endHour": 5,
+          "percent": 6.25,
+          "baseFare": 2380
+        },
+        {
+          "name": "Domingos y feriados",
+          "startHour": 5,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 6.25,
+          "baseFare": 2380
+        }
+      ],
+      "note": "피르마트 택시·레미스의 공식 요금입니다(시 조례 2037호, 2026년 3월 26일): 월~토 5~22시에는 기본 2,200페소, 100m마다 160페소, 대기 1분에 160페소. 밤(22~5시)과 일요일·공휴일에는 기본 2,380페소, 100m와 대기 1분마다 170페소입니다.",
+      "source": "https://www.firmatweb.ar/ordenanzas/2037%20-%20NUEVA%20TARIFA%20DE%20TAXIS%20Y%20REMISES.pdf",
+      "effective": "2026-03-26",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Santa Fe",
+          "Santa Fe Province",
+          "Provincia de Santa Fe",
+          "Provincia del Santa Fe"
+        ],
+        "cities": [
+          "Firmat"
+        ]
+      }
+    },
+    {
+      "id": "AR-SANLORENZO",
+      "country": "AR",
+      "region": "산로렌소",
+      "regionEn": "SAN LORENZO",
+      "lat": -32.7434,
+      "lng": -60.7361,
+      "radiusKm": 6,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 2092,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 98
+        }
+      ],
+      "timeUnitSec": 45,
+      "timeFare": 98,
+      "slowSpeedKmh": 8,
+      "surcharges": [
+        {
+          "name": "Tarifa nocturna",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 12.24,
+          "baseFare": 2352
+        },
+        {
+          "name": "Domingos y feriados",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 12.24,
+          "baseFare": 2352
+        }
+      ],
+      "note": "산타페주 산로렌소 택시의 공식 요금입니다(시의회 의결, 2026년 6월 8일): 기본 2,092페소, 100m 또는 대기 45초마다 98페소. 밤(22~6시)과 공휴일·일요일에는 기본 2,352페소, 한 칸 110페소입니다. 10월에 기사들이 낮 요금을 20% 내려 달라고 했지만 통과됐다는 소식은 없습니다. 레미스(호출 택시)는 기본 2,980페소, 100m마다 146페소로 더 비쌉니다.",
+      "source": "https://laradio.com.ar/contenido/4261/aumenta-la-tarifa-de-taxis-en-san-lorenzo",
+      "effective": "2026-06-08",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Santa Fe",
+          "Santa Fe Province",
+          "Provincia de Santa Fe",
+          "Provincia del Santa Fe"
+        ],
+        "cities": [
+          "San Lorenzo"
+        ]
+      }
+    },
+    {
+      "id": "AR-CASILDA",
+      "country": "AR",
+      "region": "카실다",
+      "regionEn": "CASILDA",
+      "population": 32002,
+      "lat": -33.0446,
+      "lng": -61.1642,
+      "radiusKm": 7,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 2800,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 140
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Tarifa nocturna",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 7.14,
+          "baseFare": 3100
+        }
+      ],
+      "note": "카실다 택시·레미스의 공식 요금입니다(시의회 의결, 2026년 4월): 기본 2,800페소, 한 칸 140페소. 밤과 공휴일에는 기본 3,100페소, 한 칸 150페소입니다. 최저 연금을 받는 은퇴자는 기본 2,200페소, 한 칸 110페소입니다. 한 칸 거리(100m)와 밤 시간대(22~6시)는 보도에 없어 이 지역에서 흔한 값으로 넣었습니다.",
+      "source": "https://www.casildaplus.com/actualidad/sociedad/nuevo-aumento-en-taxis--ya-rigen-las-tarifas-actualizadas_a69e21efc5284ab00dfcfa61f",
+      "effective": "2026-04",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Santa Fe",
+          "Santa Fe Province",
+          "Provincia de Santa Fe",
+          "Provincia del Santa Fe"
+        ],
+        "cities": [
+          "Casilda"
+        ]
+      }
+    },
+    {
+      "id": "AR-CAPITANBERMUDEZ",
+      "country": "AR",
+      "region": "카피탄베르무데스",
+      "regionEn": "CAPITÁN BERMÚDEZ",
+      "population": 27060,
+      "lat": -32.8226,
+      "lng": -60.7185,
+      "radiusKm": 4,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 2145,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 114
+        }
+      ],
+      "timeUnitSec": 57,
+      "timeFare": 114,
+      "slowSpeedKmh": 6.32,
+      "surcharges": [],
+      "note": "카피탄베르무데스 택시·레미스의 공식 요금입니다(시의회 의결, 2026년 4월 무렵): 낮밤 구분 없이 기본 2,145페소, 100m마다 114페소, 대기 1분에 120페소. 시장의 공포 여부와 정확한 시행일은 확인하지 못했습니다.",
+      "source": "https://11noticias.com/noticias/C.Bermudez/Bermudez--el-Concejo-Municipal-aprobo-por-unanimidad-una-nueva-tarifa-unificada-para-remises_48346.html",
+      "effective": "2026-04",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Santa Fe",
+          "Santa Fe Province",
+          "Provincia de Santa Fe",
+          "Provincia del Santa Fe"
+        ],
+        "cities": [
+          "Capitán Bermúdez",
+          "Capitan Bermudez"
+        ]
+      }
+    },
+    {
+      "id": "AR-PALPALA",
+      "country": "AR",
+      "region": "팔팔라",
+      "regionEn": "PALPALÁ",
+      "population": 48199,
+      "lat": -24.258,
+      "lng": -65.2136,
+      "radiusKm": 6,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 940,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 94
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Tarifa nocturna",
+          "startHour": 22,
+          "endHour": 5,
+          "percent": 23.4,
+          "baseFare": 1160
+        },
+        {
+          "name": "Domingos y feriados",
+          "startHour": 5,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 23.4,
+          "baseFare": 1160
+        }
+      ],
+      "note": "팔팔라 택시의 공식 요금입니다(시 명령, 2026년 1월): 기본 940페소, 밤과 공휴일에는 1,160페소. 100m당 값은 보도에 없어, 그동안의 요금표처럼 기본요금의 10분의 1(94페소, 밤 116페소)로 넣었습니다. 요금은 산살바도르데후후이를 따라가는 편이라(그곳은 2026년 2월부터 기본 1,070페소) 지금은 더 비쌀 수 있습니다. 밤 시간대는 산살바도르데후후이의 22~5시로 넣었습니다.",
+      "source": "https://palpalainforma.com/tag/taxi/",
+      "effective": "2026-01",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Jujuy",
+          "Jujuy Province",
+          "Provincia de Jujuy",
+          "Provincia del Jujuy"
+        ],
+        "cities": [
+          "Palpalá",
+          "Palpala"
+        ]
+      }
+    },
+    {
+      "id": "AR-TARTAGAL",
+      "country": "AR",
+      "region": "타르타갈",
+      "regionEn": "TARTAGAL",
+      "population": 60819,
+      "lat": -22.5168,
+      "lng": -63.8056,
+      "radiusKm": 8,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 2500,
+      "baseDistanceM": 5000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 128
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Tarifa nocturna",
+          "startHour": 0,
+          "endHour": 6,
+          "percent": 0,
+          "baseFare": 3000
+        }
+      ],
+      "note": "타르타갈 택시·레미스의 공식 정액입니다(시의회 의결, 2026년 9월 28일 시행): 시내는 거리와 상관없이 낮(6~24시) 2,500페소, 밤(0~6시) 3,000페소입니다. 시내를 벗어나면 타기 전에 값을 정하세요(앱은 5km부터 살타시 요금인 100m당 128페소로 어림합니다).",
+      "source": "https://fmalba.com.ar/comenzo-a-regir-la-nueva-tarifa-para-taxis-y-remises-en-tartagal/",
+      "effective": "2026-09-28",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Salta",
+          "Salta Province",
+          "Provincia de Salta",
+          "Provincia del Salta"
+        ],
+        "cities": [
+          "Tartagal"
+        ]
+      }
+    },
+    {
+      "id": "AR-CORRIENTES",
+      "country": "AR",
+      "region": "코리엔테스",
+      "regionEn": "CORRIENTES",
+      "population": 346334,
+      "lat": -27.4678,
+      "lng": -58.8344,
+      "radiusKm": 14,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 2000,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "코리엔테스 택시 요금입니다(택시 노조 발표, 2025년 8월 25일): 첫 1km까지 2,000페소, 그 뒤 100m마다 약 100페소. 100m당 값은 직전 요금표(1,900페소일 때 95페소)와 같은 비율로 넣은 어림값입니다. 그 뒤 올랐을 수 있습니다. 레미스(호출 택시)는 2026년 12월 1일부터 첫 1km 2,800페소인 회사가 있고, 시 조례에 따라 1km를 넘으면 첫 1km 값의 70%를 km마다 받으므로 택시보다 비쌉니다.",
+      "source": "https://latinacorrientes.com.ar/2025/08/26/aumento-la-tarifa-de-taxis-en-corrientes-la-minima-paso-de-1900-a-2000/",
+      "effective": "2025-08-25",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Corrientes",
+          "Corrientes Province",
+          "Provincia de Corrientes",
+          "Provincia del Corrientes"
+        ],
+        "cities": [
+          "Corrientes"
+        ]
+      }
+    },
+    {
+      "id": "AR-FORMOSA",
+      "country": "AR",
+      "region": "포르모사",
+      "regionEn": "FORMOSA",
+      "population": 222226,
+      "lat": -26.1849,
+      "lng": -58.1731,
+      "radiusKm": 12,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 1550,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 70
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "포르모사 레미스(호출 택시)·택시 요금입니다(레미스 업계 대표가 밝힌 값, 2025년 말 무렵 보도): 기본 1,550페소, 100m마다 70페소. 요금이 휘발유 값에 맞춰 바뀌게 되어 있어 지금은 더 비쌀 수 있습니다. 밤 할증과 대기 요금은 확인하지 못했습니다.",
+      "source": "https://www.xn--lamaanaonline-lkb.com.ar/noticia/98400/remiseros-lanzan-su-propia-aplicacin-para-competir-con-las-grandes-plataformas/",
+      "effective": "2025",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Formosa",
+          "Formosa Province",
+          "Provincia de Formosa",
+          "Provincia del Formosa"
+        ],
+        "cities": [
+          "Formosa"
         ]
       }
     },
