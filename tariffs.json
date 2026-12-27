@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 670,
+  "version": 671,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -124502,7 +124502,8 @@
           "Cataluña"
         ],
         "cities": [
-          "Sabadell"
+          "Sabadell",
+          "Sant Quirze del Vallès"
         ]
       }
     },
@@ -216455,6 +216456,113 @@
       }
     },
     {
+      "id": "DE-LK-BURGENLANDKREIS",
+      "country": "DE",
+      "region": "부르겐란트크라이스(바이센펠스·나움부르크·차이츠)",
+      "regionEn": "BURGENLANDKREIS",
+      "lat": 51.13,
+      "lng": 11.97,
+      "radiusKm": 20,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 32.26,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 11.61,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 10,
+      "surcharges": [],
+      "note": "부르겐란트크라이스 군의 공식 택시 요금 규정입니다(2014-12-01 시행, 2026년에도 유효): 기본 3.70유로, 편도 km당 3.10유로, 대기 시간당 31유로. 밤·휴일 할증은 없습니다. 탄 곳으로 되돌아오는 왕복은 km당 1.50유로입니다. 대형 택시 7.50유로, 짐 0.50유로, 시 밖 호출 거리 요금은 반영하지 않았습니다.",
+      "source": "https://www.stadt-naumburg.de/Stadt/Burgenlandkreis/Taxientgeltverordnung_BLK.html",
+      "effective": "2014-12-01",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Sachsen-Anhalt",
+          "Saxony-Anhalt"
+        ],
+        "cities": [
+          "Weißenfels",
+          "Naumburg",
+          "Zeitz",
+          "Zorbau",
+          "Würchwitz",
+          "Wohlmirstedt",
+          "Wittgendorf",
+          "Wischroda",
+          "Wetterzeube",
+          "Wethau",
+          "Wengelsdorf",
+          "Uichteritz",
+          "Theißen",
+          "Teuchern",
+          "Taugwitz",
+          "Tagewerben",
+          "Stößen",
+          "Storkau",
+          "Starsiedel",
+          "Schönburg",
+          "Schkortleben",
+          "Schellbach",
+          "Saubach",
+          "Röcken",
+          "Rippach",
+          "Reichardtswerben",
+          "Prittitz",
+          "Osterfeld",
+          "Nonnewitz",
+          "Nebra",
+          "Muschwitz",
+          "Mertendorf",
+          "Memleben",
+          "Meineweh",
+          "Markwerben",
+          "Lützen",
+          "Luckenau",
+          "Leißling",
+          "Laucha",
+          "Kretzschau",
+          "Krauschwitz",
+          "Klosterhäseler",
+          "Karsdorf",
+          "Hohenmölsen",
+          "Herrengosserstedt",
+          "Haynsburg",
+          "Großkorbetha",
+          "Großgörschen",
+          "Gröbitz",
+          "Granschütz",
+          "Goseck",
+          "Görschen",
+          "Gleina",
+          "Freyburg",
+          "Eckartsberga",
+          "Droyßig",
+          "Droßdorf",
+          "Döschwitz",
+          "Dehlitz",
+          "Burgwerben",
+          "Burgscheidungen",
+          "Billroda",
+          "Balgstädt",
+          "Bad Kösen",
+          "Bad Bibra",
+          "Altenroda",
+          "Geußnitz",
+          "Burgenlandkreis"
+        ]
+      }
+    },
+    {
       "id": "SK-BANSKABYSTRICA",
       "country": "SK",
       "region": "반스카비스트리차",
@@ -219416,6 +219524,50 @@
       }
     },
     {
+      "id": "BA-BIJELJINA",
+      "country": "BA",
+      "region": "비옐리나",
+      "regionEn": "BIJELJINA",
+      "population": 37692,
+      "lat": 44.75874,
+      "lng": 19.21437,
+      "radiusKm": 8,
+      "currency": "BAM",
+      "symbol": "KM",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 58.82,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "비옐리나 택시 요금입니다(지역 매체 2025년 1월 보도): 낮 기본 1.90마르카, km당 1.70마르카. 대기 요금과 밤 요금은 확인하지 못해 넣지 않았습니다. 그 뒤 오른 회사도 있을 수 있습니다.",
+      "source": "https://mojabijeljina.com/aktuelno/taxi-u-bijeljini-ubi-poso",
+      "effective": "2025-01",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Republika Srpska",
+          "Republic of Srpska",
+          "Srpska",
+          "Република Српска"
+        ],
+        "cities": [
+          "Bijeljina",
+          "Бијељина"
+        ]
+      }
+    },
+    {
       "id": "RS-POZAREVAC",
       "country": "RS",
       "region": "포자레바츠",
@@ -219703,6 +219855,70 @@
         "cities": [
           "Apatin",
           "Апатин"
+        ]
+      }
+    },
+    {
+      "id": "RS-RUMA",
+      "country": "RS",
+      "region": "루마",
+      "regionEn": "RUMA",
+      "population": 32229,
+      "lat": 45.00806,
+      "lng": 19.82222,
+      "radiusKm": 8,
+      "currency": "RSD",
+      "symbol": "din",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 150,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 16.67,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 4.5,
+      "timeFare": 1,
+      "slowSpeedKmh": 13.33,
+      "surcharges": [
+        {
+          "name": "Tarifa 3 (vikend i praznik)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 66.67,
+          "baseFare": 150,
+          "timePercent": 0
+        },
+        {
+          "name": "Tarifa 2 (22-6)",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 33.33,
+          "baseFare": 150,
+          "timePercent": 0
+        }
+      ],
+      "note": "루마 자치단체가 정한 택시 요금입니다(2023년 1월 결정): 기본 150디나르, 낮 06~22시 km당 60디나르, 밤 22~06시와 읍 밖 km당 80디나르, 주말·공휴일과 궂은 날씨 km당 100디나르, 대기 시간당 800디나르. 20kg 넘는 짐 200디나르는 반영하지 않았습니다. 그 뒤 새로 정한 값은 찾지 못했습니다.",
+      "source": "https://www.sremskenovine.co.rs/2023/01/taksimetar-i-za-rumljane/",
+      "effective": "2023-01",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Vojvodina",
+          "Autonomna Pokrajina Vojvodina",
+          "Војводина"
+        ],
+        "cities": [
+          "Ruma",
+          "Рума"
         ]
       }
     },
@@ -227509,6 +227725,317 @@
       }
     },
     {
+      "id": "PL-CHOJNICE",
+      "country": "PL",
+      "region": "호이니체",
+      "regionEn": "CHOJNICE",
+      "population": 38789,
+      "lat": 53.69554,
+      "lng": 17.55701,
+      "radiusKm": 8,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 7.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 22.22,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 13.33,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 22.22,
+          "baseFare": 7.5,
+          "timePercent": 0
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 22.22,
+          "baseFare": 7.5,
+          "timePercent": 0
+        }
+      ],
+      "note": "호이니체 택시 회사 ecoTAXI의 공시 요금입니다(2026년 12월 확인): 기본 7.50즈워티, km당 4.50즈워티, 밤 22~06시와 일요일·공휴일 km당 5.50즈워티, 대기 시간당 60즈워티. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://www.ecotaxichojnice.com/cennik",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Pomerania",
+          "Pomorskie",
+          "Pomeranian Voivodeship",
+          "Województwo pomorskie"
+        ],
+        "cities": [
+          "Chojnice"
+        ]
+      }
+    },
+    {
+      "id": "PL-NOWYTARG",
+      "country": "PL",
+      "region": "노비타르크",
+      "regionEn": "NOWY TARG",
+      "population": 33763,
+      "lat": 49.47783,
+      "lng": 20.03228,
+      "radiusKm": 7,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 10,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 20,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 12,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 20,
+          "baseFare": 10,
+          "timePercent": 0
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 20,
+          "baseFare": 10,
+          "timePercent": 0
+        }
+      ],
+      "note": "노비타르크 택시 회사 Podhale Taxi의 공시 요금입니다(2026년 12월 확인): 기본 10즈워티, km당 5즈워티, 밤 22~06시와 일요일·공휴일 km당 6즈워티, 대기 시간당 60즈워티. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://podhaletaxi.pl/oferta/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Lesser Poland",
+          "Małopolskie",
+          "Lesser Poland Voivodeship",
+          "Województwo małopolskie"
+        ],
+        "cities": [
+          "Nowy Targ"
+        ]
+      }
+    },
+    {
+      "id": "PL-MINSKMAZOWIECKI",
+      "country": "PL",
+      "region": "민스크마조비에츠키",
+      "regionEn": "MINSK MAZOWIECKI",
+      "population": 37027,
+      "lat": 52.17935,
+      "lng": 21.57251,
+      "radiusKm": 7,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 10,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 7.2,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 16.67,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 10,
+          "timePercent": 0
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 10,
+          "timePercent": 0
+        }
+      ],
+      "note": "민스크마조비에츠키 라디오택시의 공시 요금입니다(2026년 12월 확인): 첫 1km까지 10즈워티, 그 뒤 km당 3즈워티, 밤 22~06시와 일요일·공휴일 km당 4.50즈워티, 대기 시간당 50즈워티. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://radio-taxi-minsk.pl/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Mazovia",
+          "Mazowieckie",
+          "Masovian Voivodeship",
+          "Województwo mazowieckie"
+        ],
+        "cities": [
+          "Mińsk Mazowiecki"
+        ]
+      }
+    },
+    {
+      "id": "PL-OLKUSZ",
+      "country": "PL",
+      "region": "올쿠시",
+      "regionEn": "OLKUSZ",
+      "population": 37744,
+      "lat": 50.2813,
+      "lng": 19.56503,
+      "radiusKm": 7,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 10,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 40,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 40,
+          "baseFare": 10,
+          "timePercent": 0
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 40,
+          "baseFare": 10,
+          "timePercent": 0
+        }
+      ],
+      "note": "올쿠시 택시 회사 tele TAXI의 공시 요금입니다(2026년 12월 확인): 기본 10즈워티, km당 2.50즈워티, 밤 22~06시와 일요일·공휴일 km당 3.50즈워티. 시내는 보통 15~25즈워티라고 안내합니다. 대기 요금은 공시에 없어 넣지 않았습니다. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://teletaxiolkusz.pl/cennik/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Lesser Poland",
+          "Małopolskie",
+          "Lesser Poland Voivodeship",
+          "Województwo małopolskie"
+        ],
+        "cities": [
+          "Olkusz"
+        ]
+      }
+    },
+    {
+      "id": "PL-KATYWROCLAWSKIE",
+      "country": "PL",
+      "region": "콩티브로츠와프스키에",
+      "regionEn": "KATY WROCLAWSKIE",
+      "population": 5418,
+      "lat": 51.03098,
+      "lng": 16.76767,
+      "radiusKm": 7,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 8,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 10,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 33.33,
+          "baseFare": 8,
+          "timePercent": 0
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 33.33,
+          "baseFare": 8,
+          "timePercent": 0
+        }
+      ],
+      "note": "콩티브로츠와프스키에 시의회가 정한 택시 최고 요금입니다(2023-06-29 결정 LXVI/841/23): 기본 8즈워티, km당 3즈워티, 밤 22~06시와 일요일·공휴일 km당 4즈워티, 대기 시간당 30즈워티. 이보다 싸게 받는 회사도 있을 수 있습니다.",
+      "source": "https://bip.katywroclawskie.pl/artykul/uchwala-nr-lxvi-841-23-w-sprawie-cen-maksymalnych-oraz-okreslenia-strefy-cen-stawek-taryfowych",
+      "effective": "2023-07",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Lower Silesia",
+          "Dolnośląskie",
+          "Lower Silesian Voivodeship",
+          "Województwo dolnośląskie"
+        ],
+        "cities": [
+          "Kąty Wrocławskie"
+        ]
+      }
+    },
+    {
       "id": "HU-SZOMBATHELY",
       "country": "HU",
       "region": "솜버트헤이",
@@ -230129,6 +230656,227 @@
         "cities": [
           "Geel",
           "Dessel"
+        ]
+      }
+    },
+    {
+      "id": "BE-KNOKKE",
+      "country": "BE",
+      "region": "크노케헤이스트",
+      "regionEn": "KNOKKE-HEIST",
+      "population": 33781,
+      "lat": 51.35,
+      "lng": 3.26667,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 10,
+      "baseDistanceM": 1500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 8,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 15,
+      "surcharges": [
+        {
+          "name": "Nachttarief",
+          "startHour": 22,
+          "endHour": 6,
+          "flat": 3
+        }
+      ],
+      "note": "크노케헤이스트 택시 회사 Taxi Marc의 공시 요금입니다(2026년 12월 확인): 기본 10유로(1.5km 포함), km당 3유로, 대기 시간당 45유로, 밤 3유로 추가. 다른 회사 Catoosh도 기본·km·대기·밤 값이 같고, Taxi Philippe는 기본 8유로, km당 2.70유로, 대기 시간당 40유로입니다. 밤 시간은 공시에 없어 브루게시 규정처럼 22~6시로 넣었습니다. 플랑드르는 회사가 요금을 정해 회사마다 다릅니다.",
+      "source": "https://www.taximarc-knokke.be/",
+      "source2": "https://taxiphilippe.be/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Flanders",
+          "Vlaanderen",
+          "Flemish Region",
+          "Vlaams Gewest",
+          "West Flanders",
+          "West-Vlaanderen"
+        ],
+        "cities": [
+          "Knokke-Heist",
+          "Knokke",
+          "Heist-aan-Zee",
+          "Duinbergen",
+          "Westkapelle",
+          "Ramskapelle"
+        ]
+      }
+    },
+    {
+      "id": "BE-SINTTRUIDEN",
+      "country": "BE",
+      "region": "신트트라위던",
+      "regionEn": "SINT-TRUIDEN",
+      "population": 37859,
+      "lat": 50.81679,
+      "lng": 5.18647,
+      "radiusKm": 8,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 43.1,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 11.25,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 13.79,
+      "surcharges": [
+        {
+          "name": "Nachttoeslag",
+          "startHour": 22,
+          "endHour": 6,
+          "flat": 3
+        }
+      ],
+      "note": "신트트라위던 택시 요금의 참고용 값입니다(Taxi Sint Truiden 공시, 2026년 12월 확인): 기본 2.40유로, km당 2.32유로, 대기 시간당 32유로, 밤 3유로 추가. 왕복은 km당 1.16유로입니다. 이 값은 3km가 넘는 길에 쓰고, 3km 안쪽은 회사별 정액입니다(TaxiEagle은 10유로). 밤 시간은 공시에 없어 22~6시로 넣었습니다. 플랑드르는 회사가 요금을 정해 회사마다 다릅니다.",
+      "source": "https://taxisinttruiden.be/",
+      "source2": "https://taxieagle.com/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Flanders",
+          "Vlaanderen",
+          "Flemish Region",
+          "Vlaams Gewest",
+          "Limburg"
+        ],
+        "cities": [
+          "Sint-Truiden",
+          "Saint-Trond"
+        ]
+      }
+    },
+    {
+      "id": "BE-PELT",
+      "country": "BE",
+      "region": "펠트",
+      "regionEn": "PELT",
+      "population": 29466,
+      "lat": 51.21038,
+      "lng": 5.41557,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 6,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": 30000,
+          "unitM": 52.63,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 62.5,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 15.79,
+      "surcharges": [
+        {
+          "name": "Nachttoeslag",
+          "startHour": 22,
+          "endHour": 6,
+          "flat": 2
+        }
+      ],
+      "note": "펠트 택시 회사 TAXIPELT의 공시 요금입니다(2026년 12월 확인): 기본 6유로(3km 포함), 30km까지 km당 1.90유로, 그 뒤 1.60유로, 대기 시간당 30유로, 밤 22~06시 2유로 추가. 플랑드르는 회사가 요금을 정해 회사마다 다릅니다.",
+      "source": "https://www.taxipelt.be/tarieven/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Flanders",
+          "Vlaanderen",
+          "Flemish Region",
+          "Vlaams Gewest",
+          "Limburg"
+        ],
+        "cities": [
+          "Pelt",
+          "Overpelt",
+          "Neerpelt"
+        ]
+      }
+    },
+    {
+      "id": "BE-GERAARDSBERGEN",
+      "country": "BE",
+      "region": "헤라르츠베르헌",
+      "regionEn": "GERAARDSBERGEN",
+      "population": 30807,
+      "lat": 50.77343,
+      "lng": 3.88223,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 55.56,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 14.4,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 13.89,
+      "surcharges": [
+        {
+          "name": "Nachttarief",
+          "startHour": 22,
+          "endHour": 7,
+          "percent": 22.22,
+          "baseFare": 7,
+          "timePercent": 0
+        }
+      ],
+      "note": "헤라르츠베르헌 택시 회사 Taxi Emdad의 공시 요금입니다(2026년 12월 확인): 낮 07~22시 기본 3.50유로, km당 1.80유로, 밤 22~07시 기본 7유로, km당 2.20유로, 대기 시간당 25유로. 다른 회사 Taxi Beernaert는 기본 5유로, km당 2유로, 대기 시간당 32유로, 밤 5유로 추가입니다. 플랑드르는 회사가 요금을 정해 회사마다 다릅니다.",
+      "source": "https://taxiemdad.be/",
+      "source2": "https://www.taxibeernaert.be/tarieven-en-info",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Flanders",
+          "Vlaanderen",
+          "Flemish Region",
+          "Vlaams Gewest",
+          "East Flanders",
+          "Oost-Vlaanderen"
+        ],
+        "cities": [
+          "Geraardsbergen",
+          "Grammont"
         ]
       }
     },
@@ -235308,6 +236056,595 @@
         ],
         "rural": true,
         "manual": true
+      }
+    },
+    {
+      "id": "ES-VALLES",
+      "country": "ES",
+      "region": "몰레트델바예스·카스테야르·가리가 등 바예스 공동구역",
+      "regionEn": "VALLESOS",
+      "lat": 41.54026,
+      "lng": 2.21306,
+      "radiusKm": 5,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.03,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 6.94,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.37,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 18.22,
+      "minFare": 7.45,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 (nit)",
+          "startHour": 20,
+          "endHour": 8,
+          "percent": 3.47,
+          "baseFare": 4.84,
+          "minFare": 7.5
+        },
+        {
+          "name": "Tarifa 2 (caps de setmana i festius)",
+          "startHour": 8,
+          "endHour": 20,
+          "percent": 3.47,
+          "baseFare": 4.84,
+          "days": [
+            0,
+            6
+          ],
+          "minFare": 7.5
+        }
+      ],
+      "note": "몰레트델바예스와 주변 18개 시·읍이 함께 쓰는 바예스 공동구역의 2026년 택시 요금입니다(라야고스타 시의회 승인 공지). 평일 08~20시는 기본 4.03유로, km당 1.44유로, 대기 시간당 26.24유로, 최저 7.45유로입니다. 밤 20~08시와 토·일요일·공휴일은 기본 4.84유로, km당 1.49유로, 대기 시간당 26.94유로, 최저 7.50유로입니다. 그라노예르스와 레스프란케세스 등은 다른 구역입니다. 추가금은 반영하지 않았습니다.",
+      "source": "https://www.somlallagosta.cat/noticia/110176/la-llagosta-aprova-les-tarifes-de-taxis-amb-un-preu-minim-de-7-45-euros-el-servei",
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Catalonia",
+          "Catalunya",
+          "Cataluña"
+        ],
+        "cities": [
+          "Mollet del Vallès",
+          "L'Ametlla del Vallès",
+          "La Garriga",
+          "La Llagosta",
+          "Lliçà de Vall",
+          "Martorelles",
+          "Palau-solità i Plegamans",
+          "Parets del Vallès",
+          "Polinyà",
+          "Sant Fost de Campsentelles",
+          "Santa Maria de Martorelles",
+          "Santa Perpètua de Mogoda",
+          "Sentmenat",
+          "Castellar del Vallès",
+          "Caldes de Montbui",
+          "Sant Feliu de Codines",
+          "Santa Eulàlia de Ronçana",
+          "Tagamanent"
+        ],
+        "exclude": [
+          "Martorell"
+        ]
+      }
+    },
+    {
+      "id": "ES-VIC",
+      "country": "ES",
+      "region": "비크",
+      "regionEn": "VIC",
+      "population": 39844,
+      "lat": 41.93012,
+      "lng": 2.25486,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 6.9,
+      "baseDistanceM": 1200,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 7.09,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.41,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 18.05,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 (nit)",
+          "startHour": 20,
+          "endHour": 8,
+          "percent": 14.89,
+          "baseFare": 7
+        },
+        {
+          "name": "Tarifa 2 (dissabtes i festius)",
+          "startHour": 8,
+          "endHour": 20,
+          "percent": 14.89,
+          "baseFare": 7,
+          "days": [
+            0,
+            6
+          ]
+        }
+      ],
+      "note": "비크 택시 요금입니다(택시 회사 공시, 2026년 12월 확인). 평일 08~20시는 기본 6.90유로(약 1.2km 포함), km당 1.41유로, 대기 시간당 25.45유로입니다. 밤 20~08시와 토요일·공휴일은 기본 7.00유로, km당 1.62유로, 대기 시간당 25.75유로입니다. 추가금은 반영하지 않았습니다.",
+      "source": "https://www.taxipous.com/tarifas",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Catalonia",
+          "Catalunya",
+          "Cataluña"
+        ],
+        "cities": [
+          "Vic",
+          "Gurb",
+          "Calldetenes",
+          "Sentfores"
+        ]
+      }
+    },
+    {
+      "id": "ES-VILANOVA",
+      "country": "ES",
+      "region": "빌라노바이라헬트루",
+      "regionEn": "VILANOVA I LA GELTRU",
+      "population": 65890,
+      "lat": 41.22392,
+      "lng": 1.72511,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.75,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 6.06,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.53,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 14.27,
+      "surcharges": [
+        {
+          "name": "Tarifa 3 (nit de divendres i dissabte)",
+          "startHour": 20,
+          "endHour": 8,
+          "percent": 45.45,
+          "baseFare": 5.9,
+          "days": [
+            5,
+            6
+          ]
+        },
+        {
+          "name": "Tarifa 2 (nit)",
+          "startHour": 20,
+          "endHour": 8,
+          "percent": 24.24,
+          "baseFare": 4.75,
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "name": "Tarifa 2 (dissabtes i festius)",
+          "startHour": 8,
+          "endHour": 20,
+          "percent": 24.24,
+          "baseFare": 4.75,
+          "days": [
+            0,
+            6
+          ]
+        }
+      ],
+      "note": "빌라노바이라헬트루 시가 공시한 택시 요금입니다(2026년 12월 확인). 평일 08~20시는 기본 3.75유로, km당 1.65유로, 대기 시간당 23.55유로입니다. 월~목요일 밤 20~08시, 토요일 낮, 일요일·공휴일은 기본 4.75유로, km당 2.05유로, 시간당 29.40유로이고, 금·토요일과 공휴일 전날 밤은 기본 5.90유로, km당 2.40유로, 시간당 36.00유로입니다. 전화로 부르면 최저 8.05유로입니다(반영하지 않음). 쿠베예스·카니예스·산트페레데리베스 등 가라프 공동구역 읍에도 이 요금을 씁니다.",
+      "source": "https://vilanova.cat/mobilitat/taxi",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Catalonia",
+          "Catalunya",
+          "Cataluña"
+        ],
+        "cities": [
+          "Vilanova i la Geltrú",
+          "Cubelles",
+          "Canyelles",
+          "Olivella",
+          "Sant Pere de Ribes"
+        ],
+        "exclude": [
+          "Vilanova del Camí"
+        ]
+      }
+    },
+    {
+      "id": "ES-PALAFRUGELL",
+      "country": "ES",
+      "region": "팔라프루젤",
+      "regionEn": "PALAFRUGELL",
+      "population": 22365,
+      "lat": 41.91738,
+      "lng": 3.1631,
+      "radiusKm": 5,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 7.03,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 5.92,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.3,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 16.33,
+      "minFare": 8.74,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 (nit)",
+          "startHour": 21,
+          "endHour": 7,
+          "percent": 8.88,
+          "baseFare": 8.51,
+          "minFare": 10.34
+        },
+        {
+          "name": "Tarifa 2 (dissabtes i festius)",
+          "startHour": 7,
+          "endHour": 21,
+          "percent": 8.88,
+          "baseFare": 8.51,
+          "days": [
+            0,
+            6
+          ],
+          "minFare": 10.34
+        }
+      ],
+      "note": "팔라프루젤 시가 공시한 2026년 택시 요금입니다. 평일 07~21시는 기본 7.03유로, km당 1.69유로, 대기 시간당 27.60유로, 최저 8.74유로입니다. 밤 21~07시와 토·일요일·공휴일은 기본 8.51유로, km당 1.84유로, 대기 시간당 29.15유로, 최저 10.34유로입니다. 추가금은 반영하지 않았습니다.",
+      "source": "https://palafrugell.cat/autobusos-i-taxis",
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Catalonia",
+          "Catalunya",
+          "Cataluña"
+        ],
+        "cities": [
+          "Palafrugell",
+          "Calella de Palafrugell",
+          "Llafranc",
+          "Tamariu"
+        ],
+        "exclude": [
+          "Calella"
+        ]
+      }
+    },
+    {
+      "id": "ES-ALJARAFE",
+      "country": "ES",
+      "region": "알하라페 공동구역(토마레스·카마스·코리아델리오 등)",
+      "regionEn": "ALJARAFE",
+      "population": 283000,
+      "lat": 37.35813,
+      "lng": -6.0541,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.41,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 7.94,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.74,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 16.46,
+      "minFare": 5.17,
+      "surcharges": [
+        {
+          "name": "TARIFA 2 (noche)",
+          "startHour": 21,
+          "endHour": 7,
+          "percent": 25.4,
+          "baseFare": 1.72,
+          "minFare": 5.75
+        },
+        {
+          "name": "TARIFA 2 (sábados, domingos y festivos)",
+          "startHour": 7,
+          "endHour": 21,
+          "percent": 25.4,
+          "baseFare": 1.72,
+          "days": [
+            0,
+            6
+          ],
+          "minFare": 5.75
+        }
+      ],
+      "note": "세비야 서쪽 알하라페 공동구역의 공식 택시 요금입니다(안달루시아 주정부 2025-07-03 승인). 평일 07~21시는 기본 1.41유로, km당 1.26유로, 대기 시간당 20.74유로, 최저 5.17유로입니다. 평일 밤 21~07시와 토·일요일·공휴일·성주간·12월 24일과 31일은 기본 1.72유로, km당 1.58유로, 시간당 25.84유로, 최저 5.75유로입니다. 짐 0.56유로와 전화 호출 때 오는 거리 요금(최대 3.35~4.47유로)은 반영하지 않았습니다. 마이레나와 보르무호스는 이 구역이 아닙니다.",
+      "source": "https://www.juntadeandalucia.es/boja/2025/146/20",
+      "effective": "2025-07-03",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Andalusia",
+          "Andalucía"
+        ],
+        "cities": [
+          "Tomares",
+          "Camas",
+          "San Juan de Aznalfarache",
+          "Coria del Río",
+          "La Puebla del Río",
+          "Puebla del Río",
+          "Gelves",
+          "Gines",
+          "Espartinas",
+          "Castilleja de la Cuesta",
+          "Castilleja de Guzmán",
+          "Castilleja del Campo",
+          "Palomares del Río",
+          "Almensilla",
+          "Bollullos de la Mitación",
+          "Umbrete",
+          "Olivares",
+          "Salteras",
+          "Santiponce",
+          "Valencina de la Concepción",
+          "Villanueva del Ariscal",
+          "Sanlúcar la Mayor",
+          "Albaida del Aljarafe",
+          "Benacazón",
+          "Aznalcázar",
+          "Pilas",
+          "Huévar del Aljarafe",
+          "Carrión de los Céspedes",
+          "Isla Mayor",
+          "Villamanrique de la Condesa"
+        ],
+        "exclude": [
+          "Mairena del Aljarafe",
+          "Bormujos",
+          "Palomares"
+        ]
+      }
+    },
+    {
+      "id": "ES-VICAR",
+      "country": "ES",
+      "region": "비카르",
+      "regionEn": "VICAR",
+      "population": 22853,
+      "lat": 36.83155,
+      "lng": -2.64273,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.11,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 9.9,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.76,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 20.29,
+      "minFare": 4.62,
+      "surcharges": [
+        {
+          "name": "TARIFA 2 (noche)",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 19.8,
+          "baseFare": 2.53,
+          "minFare": 5.6
+        },
+        {
+          "name": "TARIFA 2 (sábados, domingos y festivos)",
+          "startHour": 6,
+          "endHour": 22,
+          "percent": 19.8,
+          "baseFare": 2.53,
+          "days": [
+            0,
+            6
+          ],
+          "minFare": 5.6
+        }
+      ],
+      "note": "비카르의 공식 택시 요금입니다(안달루시아 주정부 2026-06-09 승인). 평일 06~22시는 기본 2.11유로, km당 1.01유로, 대기 시간당 20.49유로, 최저 4.62유로입니다. 평일 밤 22~06시와 토·일요일·공휴일은 기본 2.53유로, km당 1.21유로, 시간당 24.58유로, 최저 5.60유로입니다. 12월 24·31일과 1월 5일 밤 등은 km당 1.50유로, 최저 6.50유로입니다(반영하지 않음). 전화·앱 호출 0.50유로와 짐 1유로도 반영하지 않았습니다.",
+      "source": "https://www.juntadeandalucia.es/boja/2026/116/32",
+      "effective": "2026-06-09",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Andalusia",
+          "Andalucía"
+        ],
+        "cities": [
+          "Vícar"
+        ]
+      }
+    },
+    {
+      "id": "ES-NIJAR",
+      "country": "ES",
+      "region": "니하르",
+      "regionEn": "NIJAR",
+      "population": 26516,
+      "lat": 36.96655,
+      "lng": -2.20595,
+      "radiusKm": 8,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 7.14,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.44,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 17.86,
+      "minFare": 5,
+      "surcharges": [
+        {
+          "name": "TARIFA 2 (noche)",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 14.29,
+          "baseFare": 2,
+          "minFare": 8
+        },
+        {
+          "name": "TARIFA 2 (sábados, domingos y festivos)",
+          "startHour": 6,
+          "endHour": 22,
+          "percent": 14.29,
+          "baseFare": 2,
+          "days": [
+            0,
+            6
+          ],
+          "minFare": 8
+        }
+      ],
+      "note": "니하르의 공식 택시 요금입니다(안달루시아 주정부 2025-04-28 승인). 평일 06~22시는 기본 1.70유로, km당 1.40유로, 대기 시간당 25.00유로, 최저 5.00유로입니다. 밤 22~06시와 토·일요일·공휴일은 기본 2.00유로, km당 1.60유로, 시간당 30.00유로, 최저 8.00유로입니다. 비포장 해변 길은 최대 6유로가 더 붙습니다(반영하지 않음).",
+      "source": "https://www.juntadeandalucia.es/boja/2025/213/26",
+      "effective": "2025-04-28",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Andalusia",
+          "Andalucía"
+        ],
+        "cities": [
+          "Níjar",
+          "Campohermoso",
+          "San Isidro de Níjar"
+        ]
+      }
+    },
+    {
+      "id": "ES-CASARES",
+      "country": "ES",
+      "region": "카사레스(말라가)",
+      "regionEn": "CASARES",
+      "population": 4021,
+      "lat": 36.44689,
+      "lng": -5.2858,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.15,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 52.63,
+          "fare": 0.05
+        }
+      ],
+      "timeUnitSec": 9.4,
+      "timeFare": 0.05,
+      "slowSpeedKmh": 20.16,
+      "minFare": 5,
+      "surcharges": [
+        {
+          "name": "TARIFA 2 (noche)",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 20,
+          "baseFare": 3.78,
+          "minFare": 6
+        },
+        {
+          "name": "TARIFA 2 (sábados, domingos y festivos)",
+          "startHour": 6,
+          "endHour": 22,
+          "percent": 20,
+          "baseFare": 3.78,
+          "days": [
+            0,
+            6
+          ],
+          "minFare": 6
+        }
+      ],
+      "note": "카사레스의 공식 택시 요금입니다(안달루시아 주정부 2026-05-19 승인). 평일 06~22시는 기본 3.15유로, km당 0.95유로, 대기 시간당 19.15유로, 최저 5.00유로입니다. 밤 22~06시와 토·일요일·공휴일은 기본 3.78유로, km당 1.14유로, 시간당 22.98유로, 최저 6.00유로입니다. 집 앞 호출 1.30유로와 12월 24·31일·축제 25% 할증은 반영하지 않았습니다.",
+      "source": "https://www.juntadeandalucia.es/boja/2026/130/40",
+      "effective": "2026-05-19",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Andalusia",
+          "Andalucía"
+        ],
+        "cities": [
+          "Casares"
+        ]
       }
     },
     {
