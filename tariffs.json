@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 672,
+  "version": 673,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -236952,6 +236952,519 @@
         ],
         "cities": [
           "Casares"
+        ]
+      }
+    },
+    {
+      "id": "ES-ROTA",
+      "country": "ES",
+      "region": "로타",
+      "regionEn": "ROTA",
+      "population": 28848,
+      "lat": 36.62364,
+      "lng": -6.35997,
+      "radiusKm": 8,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.51,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 12.5,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.84,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 24.5,
+      "minFare": 3.94,
+      "surcharges": [
+        {
+          "name": "TARIFA 3 (madrugada)",
+          "startHour": 1,
+          "endHour": 5,
+          "percent": 53.75,
+          "baseFare": 2.26,
+          "minFare": 5.89
+        },
+        {
+          "name": "TARIFA 2 (noche)",
+          "startHour": 21,
+          "endHour": 7,
+          "percent": 27.5,
+          "baseFare": 1.88,
+          "minFare": 4.91
+        },
+        {
+          "name": "TARIFA 2 (sábados, domingos y festivos)",
+          "startHour": 7,
+          "endHour": 21,
+          "percent": 27.5,
+          "baseFare": 1.88,
+          "days": [
+            0,
+            6
+          ],
+          "minFare": 4.91
+        }
+      ],
+      "note": "로타의 공식 택시 요금입니다(안달루시아 주정부 2025-03-18 승인, 부가세 포함). 평일 07~21시는 기본 1.51유로, km당 0.80유로, 대기 시간당 19.60유로, 최저 3.94유로입니다. 밤 21~07시와 토·일요일·공휴일은 기본 1.88유로, km당 1.02유로, 시간당 24.49유로, 최저 4.91유로, 새벽 01~05시와 성목·성금요일·12월 25일·1월 1일과 6일은 기본 2.26유로, km당 1.23유로, 시간당 29.38유로, 최저 5.89유로입니다. 추가금은 반영하지 않았습니다: 코스타 바예나 9.52유로, 아과둘세·부카리토 4.75유로, 해군기지 1.09유로, 큰 짐 0.50유로.",
+      "source": "https://www.juntadeandalucia.es/boja/2025/76/27",
+      "effective": "2025-03-18",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Andalusia",
+          "Andalucía"
+        ],
+        "cities": [
+          "Rota"
+        ]
+      }
+    },
+    {
+      "id": "ES-TARIFA",
+      "country": "ES",
+      "region": "타리파",
+      "regionEn": "TARIFA",
+      "population": 18169,
+      "lat": 36.01393,
+      "lng": -5.60695,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.35,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 45.45,
+          "fare": 0.05
+        }
+      ],
+      "timeUnitSec": 8,
+      "timeFare": 0.05,
+      "slowSpeedKmh": 20.45,
+      "minFare": 4.92,
+      "surcharges": [
+        {
+          "name": "TARIFA 2 (noche)",
+          "startHour": 22,
+          "endHour": 7,
+          "percent": 24.55,
+          "baseFare": 4.19,
+          "minFare": 6.14
+        },
+        {
+          "name": "TARIFA 2 (sábados, domingos y festivos)",
+          "startHour": 7,
+          "endHour": 22,
+          "percent": 24.55,
+          "baseFare": 4.19,
+          "days": [
+            0,
+            6
+          ],
+          "minFare": 6.14
+        }
+      ],
+      "note": "타리파의 공식 택시 요금입니다(안달루시아 주정부 2025-05-08 승인, 부가세 포함). 평일 07~22시는 기본 3.35유로, km당 1.10유로, 대기 시간당 22.50유로, 최저 4.92유로입니다. 밤 22~07시와 토·일요일·공휴일은 기본 4.19유로, km당 1.37유로, 시간당 28.11유로, 최저 6.14유로입니다. 12월 24·25·31일과 1월 1·5·6일은 기본 5.23유로, km당 1.72유로, 최저 7.66유로입니다(반영하지 않음). 시내 밖에서 부르면 탈 때 미터에 최대 5.90유로가 찍혀 있을 수 있고, 항구 출발 3유로, 버스터미널 출발 1.04유로, 짐 0.58유로가 붙습니다.",
+      "source": "https://www.juntadeandalucia.es/boja/2025/119/36",
+      "effective": "2025-05-08",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Andalusia",
+          "Andalucía"
+        ],
+        "cities": [
+          "Tarifa"
+        ]
+      }
+    },
+    {
+      "id": "ES-SANTIAGOCALATRAVA",
+      "country": "ES",
+      "region": "산티아고데칼라트라바",
+      "regionEn": "SANTIAGO DE CALATRAVA",
+      "population": 876,
+      "lat": 37.75382,
+      "lng": -4.17093,
+      "radiusKm": 5,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.39,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 14.93,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 2.15,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 24.97,
+      "minFare": 4.5,
+      "surcharges": [
+        {
+          "name": "TARIFA 3 (noche)",
+          "startHour": 22,
+          "endHour": 7,
+          "percent": 23.88,
+          "baseFare": 1.69,
+          "minFare": 6
+        },
+        {
+          "name": "TARIFA 2 (sábados, domingos y festivos)",
+          "startHour": 7,
+          "endHour": 22,
+          "percent": 23.88,
+          "baseFare": 1.69,
+          "days": [
+            0,
+            6
+          ],
+          "minFare": 5
+        }
+      ],
+      "note": "산티아고데칼라트라바의 공식 택시 요금입니다(안달루시아 주정부 2025-02-06 승인). 평일 07~22시는 기본 1.39유로, km당 0.67유로, 대기 시간당 16.73유로, 최저 4.50유로입니다. 토·일요일·공휴일 낮은 기본 1.69유로, km당 0.83유로, 시간당 20.53유로, 최저 5유로이고, 밤 22~07시는 같은 값에 최저 6유로입니다.",
+      "source": "https://www.juntadeandalucia.es/boja/2025/81/46",
+      "effective": "2025-02-06",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Andalusia",
+          "Andalucía"
+        ],
+        "cities": [
+          "Santiago de Calatrava"
+        ]
+      }
+    },
+    {
+      "id": "ES-UTRERA",
+      "country": "ES",
+      "region": "우트레라",
+      "regionEn": "UTRERA",
+      "population": 52617,
+      "lat": 37.18516,
+      "lng": -5.78093,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.55,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 9.43,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.54,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 22.03,
+      "minFare": 4.21,
+      "surcharges": [
+        {
+          "name": "TARIFA 3 (noches de viernes y sábado)",
+          "startHour": 21,
+          "endHour": 7,
+          "percent": 55.66,
+          "baseFare": 2.34,
+          "days": [
+            5,
+            6
+          ],
+          "minFare": 6.56
+        },
+        {
+          "name": "TARIFA 2 (noche)",
+          "startHour": 21,
+          "endHour": 7,
+          "percent": 24.53,
+          "baseFare": 1.87,
+          "minFare": 5.24
+        },
+        {
+          "name": "TARIFA 2 (sábados, domingos y festivos)",
+          "startHour": 7,
+          "endHour": 21,
+          "percent": 24.53,
+          "baseFare": 1.87,
+          "days": [
+            0,
+            6
+          ],
+          "minFare": 5.24
+        }
+      ],
+      "note": "우트레라의 공식 택시 요금입니다(안달루시아 주정부 2024-11-15 승인, 부가세 포함). 평일 07~21시는 기본 1.55유로, km당 1.06유로, 대기 시간당 23.35유로, 최저 4.21유로입니다. 월~목요일 밤 21~07시와 토·일요일·공휴일 낮은 기본 1.87유로, km당 1.32유로, 시간당 29.21유로, 최저 5.24유로, 금·토요일과 공휴일 전날 밤은 기본 2.34유로, km당 1.65유로, 시간당 36.50유로, 최저 6.56유로입니다. 교외 주택단지는 미터 요금에 4.41유로(6km 안) 또는 5.71유로(6km 밖)가 더 붙습니다(반영하지 않음).",
+      "source": "https://www.juntadeandalucia.es/boja/2024/238/36",
+      "effective": "2024-11-15",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Andalusia",
+          "Andalucía"
+        ],
+        "cities": [
+          "Utrera"
+        ]
+      }
+    },
+    {
+      "id": "ES-LEPE",
+      "country": "ES",
+      "region": "레페",
+      "regionEn": "LEPE",
+      "population": 25886,
+      "lat": 37.25482,
+      "lng": -7.20433,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.47,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 11.63,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 2.4,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 17.44,
+      "minFare": 5,
+      "surcharges": [
+        {
+          "name": "TARIFA 2 (noche)",
+          "startHour": 21.5,
+          "endHour": 7.5,
+          "percent": 23.26,
+          "baseFare": 1.83,
+          "minFare": 7
+        }
+      ],
+      "note": "레페의 공식 택시 요금입니다(안달루시아 주정부 2024-04-05 승인, 부가세 포함). 매일 07:30~21:30은 기본 1.47유로, km당 0.86유로, 대기 시간당 15유로, 최저 5유로, 밤은 기본 1.83유로, km당 1.06유로, 시간당 19유로, 최저 7유로입니다. 6월 22일~9월 10일에는 최저 요금이 낮 6유로, 밤 8유로입니다(반영하지 않음). 승차장에서 타면 1유로가 더 붙습니다. 정해진 구간은 정액입니다: 시내~라 안티야 8유로(밤·휴일 10유로), 시내~이슬란티야 9유로(10유로), 시내~엘 테론 8유로(10유로).",
+      "source": "https://www.juntadeandalucia.es/boja/2024/74/32",
+      "effective": "2024-04-05",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Andalusia",
+          "Andalucía"
+        ],
+        "cities": [
+          "Lepe",
+          "La Antilla"
+        ]
+      }
+    },
+    {
+      "id": "ES-CARTAMA",
+      "country": "ES",
+      "region": "카르타마",
+      "regionEn": "CARTAMA",
+      "population": 21313,
+      "lat": 36.71068,
+      "lng": -4.63297,
+      "radiusKm": 5,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.38,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 9.8,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.77,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 19.9,
+      "minFare": 4.95,
+      "surcharges": [
+        {
+          "name": "TARIFA 2 (noche)",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 19.61,
+          "baseFare": 4.04,
+          "minFare": 6.42
+        },
+        {
+          "name": "TARIFA 2 (sábados, domingos y festivos)",
+          "startHour": 6,
+          "endHour": 22,
+          "percent": 19.61,
+          "baseFare": 4.04,
+          "days": [
+            0,
+            6
+          ],
+          "minFare": 6.42
+        }
+      ],
+      "note": "카르타마의 공식 택시 요금입니다(안달루시아 주정부 2022-10-31 승인, 그 뒤의 새 결정은 찾지 못함). 평일 06~22시는 기본 3.38유로, km당 1.02유로, 대기 시간당 20.30유로, 최저 4.95유로입니다. 밤 22~06시와 토·일요일·공휴일은 기본 4.04유로, km당 1.22유로, 시간당 22.26유로, 최저 6.42유로입니다.",
+      "source": "https://www.juntadeandalucia.es/boja/2022/224/46",
+      "effective": "2022-10-31",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Andalusia",
+          "Andalucía"
+        ],
+        "cities": [
+          "Cártama",
+          "Estación de Cártama"
+        ]
+      }
+    },
+    {
+      "id": "ES-VALDERRUBIO",
+      "country": "ES",
+      "region": "발데루비오",
+      "regionEn": "VALDERRUBIO",
+      "lat": 37.23378,
+      "lng": -3.82005,
+      "radiusKm": 4,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.52,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 12.2,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.68,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 26.2,
+      "minFare": 3,
+      "surcharges": [
+        {
+          "name": "TARIFA 2 (noche)",
+          "startHour": 22,
+          "endHour": 7,
+          "percent": 26.83,
+          "baseFare": 1.92,
+          "minFare": 4
+        },
+        {
+          "name": "TARIFA 2 (sábados, domingos y festivos)",
+          "startHour": 7,
+          "endHour": 22,
+          "percent": 26.83,
+          "baseFare": 1.92,
+          "days": [
+            0,
+            6
+          ],
+          "minFare": 4
+        }
+      ],
+      "note": "발데루비오의 공식 택시 요금입니다(안달루시아 주정부 2022-04-26 승인, 부가세 포함, 그 뒤의 새 결정은 찾지 못함). 평일 07~22시는 기본 1.52유로, km당 0.82유로, 대기 시간당 21.48유로, 최저 3유로입니다. 밤 22~07시와 토·일요일·공휴일은 기본 1.92유로, km당 1.04유로, 시간당 26.48유로, 최저 4유로입니다. 큰 짐 0.50유로와 축제일 1유로는 반영하지 않았습니다.",
+      "source": "https://www.juntadeandalucia.es/boja/2022/89/64",
+      "effective": "2022-04-26",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Andalusia",
+          "Andalucía"
+        ],
+        "cities": [
+          "Valderrubio"
+        ]
+      }
+    },
+    {
+      "id": "ES-MARTOS",
+      "country": "ES",
+      "region": "마르토스",
+      "regionEn": "MARTOS",
+      "population": 24655,
+      "lat": 37.72107,
+      "lng": -3.97264,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 12.5,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 2.12,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 21.25,
+      "minFare": 3.75,
+      "surcharges": [
+        {
+          "name": "TARIFA 2 (noche)",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 25,
+          "baseFare": 1.9,
+          "minFare": 4.7
+        },
+        {
+          "name": "TARIFA 2 (sábados, domingos y festivos)",
+          "startHour": 6,
+          "endHour": 22,
+          "percent": 25,
+          "baseFare": 1.9,
+          "days": [
+            0,
+            6
+          ],
+          "minFare": 4.7
+        }
+      ],
+      "note": "마르토스의 공식 택시 요금입니다(안달루시아 주정부 2019-05-31 승인, 부가세 포함, 그 뒤의 새 결정은 찾지 못함). 평일 06~22시는 기본 1.50유로, km당 0.80유로, 대기 시간당 17유로, 최저 3.75유로입니다. 밤 22~06시와 토·일요일·공휴일, 12월 24일~1월 6일, 성주간은 기본 1.90유로, km당 1유로, 시간당 20유로, 최저 4.70유로입니다. 시내를 벗어나면 km당 1.35유로입니다(반영하지 않음).",
+      "source": "https://www.juntadeandalucia.es/boja/2019/128/47",
+      "effective": "2019-05-31",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Andalusia",
+          "Andalucía"
+        ],
+        "cities": [
+          "Martos"
         ]
       }
     },
