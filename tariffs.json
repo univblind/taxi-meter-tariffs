@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 677,
+  "version": 678,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -46366,19 +46366,52 @@
       "baseDistanceM": 368.8,
       "distanceTiers": [
         {
+          "uptoM": 10142,
+          "unitM": 184.4,
+          "fare": 0.2
+        },
+        {
           "uptoM": null,
-          "unitM": 184.33,
+          "unitM": 129.2,
           "fare": 0.2
         }
       ],
       "timeUnitSec": 39.6,
       "timeFare": 0.2,
       "slowSpeedKmh": 16.76,
-      "surcharges": [],
-      "note": "스윈던 택시 요금입니다(2024-10-01 기준). 기본 5.50파운드(368.8m 포함), km당 1.09파운드, 대기 시간당 18.18파운드입니다. 밤과 일요일·공휴일에는 기본 6.50파운드인데 시간을 확인하지 못해 자동으로 더하지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "surcharges": [
+        {
+          "name": "Sunday (all day)",
+          "startHour": 6,
+          "endHour": 18,
+          "percent": 50,
+          "baseFare": 7.5,
+          "days": [
+            0
+          ]
+        },
+        {
+          "name": "Sunday evening",
+          "startHour": 18,
+          "endHour": 24,
+          "percent": 50,
+          "baseFare": 7.5,
+          "days": [
+            0
+          ]
+        },
+        {
+          "name": "Night 18:00-06:00",
+          "startHour": 18,
+          "endHour": 6,
+          "percent": 0,
+          "baseFare": 6.5
+        }
+      ],
+      "note": "스윈던 의회의 택시 최고 요금입니다(2024년 10월 1일 시행). 6~18시: 처음 368.8m까지 5.50파운드, 그 뒤 184.4m 또는 39.6초마다 0.20파운드, 요금이 16.10파운드를 넘으면 129.2m마다 0.20파운드. 18~6시는 6.50파운드부터 시작하고, 요금이 11.10파운드를 넘으면(약 4.6km) 129.2m마다 오르기 때문에 긴 밤길은 앱보다 조금 더 나올 수 있습니다. 일요일과 공휴일은 7.50파운드부터 0.30파운드씩 오릅니다(공휴일은 반영하지 않음). 예약하면 2파운드가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
       "source": "https://www.swindon.gov.uk/download/downloads/id/6753/hackney_carriage_tariff.pdf",
       "effective": "2024-10-01",
-      "verified": "2026-12-17",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -46935,11 +46968,29 @@
       "timeUnitSec": 60,
       "timeFare": 0.3,
       "slowSpeedKmh": 17.05,
-      "surcharges": [],
-      "note": "로더럼 택시 요금입니다(2024-01 기준). 기본 4.80파운드(1609m 포함), km당 1.06파운드, 대기 시간당 18파운드입니다. 밤과 공휴일에는 더 비싼데 값을 확인하지 못해 자동으로 더하지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 22:00-06:00",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 11.76,
+          "baseFare": 5.1
+        },
+        {
+          "name": "Tariff 2 Sunday (all day)",
+          "startHour": 6,
+          "endHour": 22,
+          "percent": 11.76,
+          "baseFare": 5.1,
+          "days": [
+            0
+          ]
+        }
+      ],
+      "note": "로더럼 의회가 2024년 1월 승인한 택시 요금입니다. 평일 낮: 처음 1마일(약 1.6km) 4.80파운드, 그 뒤 1마일에 1.70파운드(km당 약 1.06파운드), 대기 시간당 18파운드. 밤 22시부터와 일요일·공휴일에는 처음 1마일 5.10파운드, 그 뒤 1마일에 1.90파운드입니다(공휴일은 반영하지 않음). 밤 요금이 끝나는 시각은 확인하지 못해 아침 6시로 계산했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
       "source": "https://www.rotherhamadvertiser.co.uk/business/rotherhams-hackney-carriage-fares-are-rising-4490077",
       "effective": "2024-01",
-      "verified": "2026-12-17",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -46954,7 +47005,8 @@
         "exclude": [
           "Arne"
         ]
-      }
+      },
+      "source2": "https://www.taxi-point.co.uk/post/rotherham-council-propose-7-increase-to-fares-tariff-and-10-jump-in-soiling-charge"
     },
     {
       "id": "GB-HUDDERSFIELD",
@@ -46980,7 +47032,15 @@
       "timeUnitSec": 24,
       "timeFare": 0.1,
       "slowSpeedKmh": 16.47,
-      "surcharges": [],
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 20:00-06:00",
+          "startHour": 20,
+          "endHour": 6,
+          "percent": 22.45,
+          "baseFare": 4
+        }
+      ],
       "upcoming": [
         {
           "effective": "2027-01-06",
@@ -46993,13 +47053,22 @@
               }
             ],
             "slowSpeedKmh": 13.71,
-            "note": "허더즈필드(커클리스) 택시 요금입니다(2027-01-06 기준). 기본 3.50파운드(548.6m 포함), km당 1.09파운드, 대기 시간당 15파운드입니다. 20시부터 6시까지는 조금 더 비싼데(2마일 약 7파운드) 기준을 확인하지 못해 자동으로 더하지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다."
+            "note": "허더즈필드(커클리스) 택시 요금입니다(2027-01-06 기준). 6~20시에는 처음 600야드(약 549m)까지 3.50파운드, 그 뒤 100야드마다 0.10파운드, 대기 시간당 15파운드. 밤 20~6시에는 기본 4파운드에 90야드마다 0.10파운드입니다. 5명 이상이 타면 기본이 0.50파운드씩 비쌉니다(반영하지 않음). 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+            "surcharges": [
+              {
+                "name": "Tariff 2 night 20:00-06:00",
+                "startHour": 20,
+                "endHour": 6,
+                "percent": 11.11,
+                "baseFare": 4
+              }
+            ]
           }
         }
       ],
-      "note": "허더즈필드(커클리스) 택시 요금입니다. 기본 3.50파운드(548.6m 포함), km당 0.91파운드, 대기 시간당 15파운드입니다. 20시부터 6시까지는 조금 더 비싼데(2마일 약 7파운드) 기준을 확인하지 못해 자동으로 더하지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "note": "허더즈필드(커클리스) 택시 요금입니다(2022년 10월 요금). 6~20시에는 처음 600야드(약 549m)까지 3.50파운드, 그 뒤 120야드마다 0.10파운드, 대기 시간당 15파운드. 밤 20~6시에는 기본 4파운드에 98야드마다 0.10파운드입니다. 5명 이상이 타면 기본이 0.50파운드씩 비쌉니다(반영하지 않음). 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
       "source": "https://www.asianstandard.co.uk/kirklees-taxi-fares-to-rise-from-january-as-drivers-face-rising-costs-and-uber-competition/",
-      "verified": "2026-12-17",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -47020,7 +47089,8 @@
           "Eaton",
           "Bury"
         ]
-      }
+      },
+      "source2": "https://huddersfieldhub.co.uk/kirklees-councillors-back-call-to-review-taxi-door-signs-after-attacks-on-drivers-plus-fares-are-set-to-rise/"
     },
     {
       "id": "GB-WOLVERHAMPTON",
@@ -47104,11 +47174,19 @@
       "timeUnitSec": 30,
       "timeFare": 0.2,
       "slowSpeedKmh": 13.02,
-      "surcharges": [],
-      "note": "사우샘프턴 택시 요금입니다(2026-03-17 기준). 기본 3.20파운드(89.6m 포함), 1.609km까지 km당 1.84파운드, 그 뒤 km당 1.49파운드, 대기 시간당 24파운드입니다. 밤에는 기본 4.20파운드부터인데 시간을 확인하지 못해 자동으로 더하지 않았습니다. 크루즈 터미널 승차장은 2파운드가 붙습니다. 기본요금을 4.60파운드로 올리는 안이 2026년 12월 공고됐습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "surcharges": [
+        {
+          "name": "Night 22:00-06:00",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 0,
+          "baseFare": 4.2
+        }
+      ],
+      "note": "사우샘프턴 택시 요금입니다(2026-03-17 기준). 기본 3.20파운드(89.6m 포함), 1.609km까지 km당 1.84파운드, 그 뒤 km당 1.49파운드, 대기 시간당 24파운드입니다. 밤 22~6시에는 기본 4.20파운드부터입니다(시간대는 의회의 2023년 요금표 기준, 밤 거리 요금이 더 비싼지는 확인하지 못함). 크루즈 터미널 승차장은 2파운드가 붙습니다. 기본요금을 4.60파운드로 올리는 안이 2026년 12월 공고됐습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
       "source": "https://www.southampton.gov.uk/business-licensing/licensing/taxis-private-hire/taxi-fares/",
       "effective": "2026-03-17",
-      "verified": "2026-12-17",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -47125,7 +47203,8 @@
       "review": {
         "on": "2027-01-05",
         "why": "사우샘프턴 인상안(낮 4.60, 밤 5.60, 처음 98야드) 의견 마감 2026-12-18, 시행 여부 확인"
-      }
+      },
+      "source2": "https://www.southampton.gov.uk/media/03dd4axz/2023-table-of-fares.pdf"
     },
     {
       "id": "GB-COVENTRY",
@@ -49288,7 +49367,7 @@
       "currency": "GBP",
       "symbol": "£",
       "decimals": 2,
-      "baseFare": 4,
+      "baseFare": 5,
       "baseDistanceM": 1609,
       "distanceTiers": [
         {
@@ -49308,11 +49387,11 @@
           "percent": 33
         }
       ],
-      "note": "노스웨스트레스터셔 의회의 택시 요금표입니다(2022년 3월 28일 시행, 의회 사이트가 현행으로 안내). 처음 1마일(1.61km)까지 4파운드, 그 뒤 0.1마일(161m)마다 0.20파운드(마일당 2파운드). 0~6시와 공휴일에는 33%가 더 붙습니다(공휴일은 반영하지 않음). 대기 요금(1분 0.25파운드)은 승객이 기다려 달라고 한 경우에만 받고 신호·정체 시간에는 받지 않아, 앱에는 넣지 않았습니다. 5~8인승 차에 5명 이상이 타면 50%가 더 붙고, 개 1마리에 0.58파운드, 성탄절·새해 첫날은 2배입니다. 첫 1마일을 5파운드로 올리는 안이 원칙 승인됐다는 보도가 있어 요금이 바뀔 수 있습니다.",
-      "source": "https://www.nwleics.gov.uk/files/documents/hackney_carriage_fares/Fare%20Table%2028.03.2022.pdf",
-      "effective": "2022-03-28",
-      "verified": "2026-12-21",
-      "confidence": "high",
+      "note": "노스웨스트레스터셔(콜빌·애슈비) 택시 요금입니다. 처음 1마일(1.61km)까지 5파운드, 그 뒤 0.1마일(161m)마다 0.20파운드(마일당 2파운드). 의회 위원회가 2026년 11월 4일 첫 1마일을 4파운드에서 5파운드로 올리기로 원칙 승인했고, 12월 2일자 전국 비교표에 새 2마일 요금(7파운드)이 실렸습니다. 의회의 새 요금표는 아직 확인하지 못해, 차 안의 요금표가 4파운드부터라면 그쪽이 맞습니다. 0~6시와 공휴일에는 33%가 더 붙습니다(공휴일은 반영하지 않음). 대기 요금(1분 0.25파운드)은 승객이 기다려 달라고 한 경우에만 받아 앱에는 넣지 않았습니다. 5~8인승 차에 5명 이상이 타면 50%가 더 붙고, 개 1마리에 0.58파운드, 성탄절·새해 첫날은 2배입니다.",
+      "source": "https://dmnews.co.uk/north-west-leicestershire-committee-approves-first-mile-fare-rise-in-principle/",
+      "effective": "2026-11",
+      "verified": "2026-12-22",
+      "confidence": "medium",
       "match": {
         "regions": [
           "England",
@@ -49335,7 +49414,11 @@
           "Donington"
         ]
       },
-      "source2": "https://dmnews.co.uk/north-west-leicestershire-committee-approves-first-mile-fare-rise-in-principle/"
+      "source2": "https://www.nwleics.gov.uk/files/documents/hackney_carriage_fares/Fare%20Table%2028.03.2022.pdf",
+      "review": {
+        "on": "2027-01-10",
+        "why": "첫 1마일 5파운드 시행 여부를 의회 표로 확인"
+      }
     },
     {
       "id": "GB-NORTHLANARKSHIRE",
@@ -49754,11 +49837,40 @@
       "timeUnitSec": 18.46,
       "timeFare": 0.24,
       "slowSpeedKmh": 28.54,
-      "surcharges": [],
-      "note": "애버딘셔(피터헤드·인버루리·스톤헤이븐) 택시 요금입니다(2026-11-01 기준). 기본 3.31파운드(805m 포함), km당 1.64파운드, 대기 시간당 46.80파운드입니다. 애버딘셔 의회가 정한 택시 최고 요금입니다(2026년 11월 1일 시행): 처음 805m 3.31파운드, 그 뒤 146m마다 0.24파운드(km당 약 1.64파운드), 대기 10초마다 0.13파운드. 심야에는 기본이 4.73파운드, 축제 기간에는 5.09파운드인데, 심야가 몇 시부터인지 확인하지 못해 자동으로 더하지 않습니다. 예약 수수료 0.53파운드가 붙을 수 있고, 5명 이상 타는 큰 차는 50%가 더 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "surcharges": [
+        {
+          "name": "Late night 22:00-06:00",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 0,
+          "baseFare": 4.73
+        },
+        {
+          "name": "Weekend (from Friday 18:00)",
+          "startHour": 18,
+          "endHour": 22,
+          "percent": 0,
+          "baseFare": 4.73,
+          "days": [
+            5
+          ]
+        },
+        {
+          "name": "Weekend (Saturday, Sunday)",
+          "startHour": 6,
+          "endHour": 22,
+          "percent": 0,
+          "baseFare": 4.73,
+          "days": [
+            6,
+            0
+          ]
+        }
+      ],
+      "note": "애버딘셔 의회가 정한 택시 최고 요금입니다(2026년 11월 1일 시행): 처음 805m 3.31파운드, 그 뒤 146m마다 0.24파운드(km당 약 1.64파운드), 대기 10초마다 0.13파운드. 평일 밤 22~6시와 금요일 18시~월요일 6시에는 기본이 4.73파운드이고 거리 요금은 같습니다(시간대는 의회의 2024년 요금표 기준). 성탄절·새해 축제 기간에는 기본 5.09파운드에 거리 요금도 오릅니다(반영하지 않음). 예약 수수료 0.53파운드가 붙을 수 있고, 5명 이상 타는 큰 차는 50%가 더 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
       "source": "https://www.taxi-point.co.uk/post/new-taxi-fare-increases-arrive-in-aberdeenshire-with-higher-starting-prices-waiting-charges-and-boo",
       "effective": "2026-11-01",
-      "verified": "2026-12-21",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -49785,7 +49897,8 @@
         "exclude": [
           "Brae"
         ]
-      }
+      },
+      "source2": "https://publications.aberdeenshire.gov.uk/taxi-fare-scale-and-fare-calculator"
     },
     {
       "id": "GB-WORCESTER",
@@ -55539,7 +55652,7 @@
       "currency": "GBP",
       "symbol": "£",
       "decimals": 2,
-      "baseFare": 4.4,
+      "baseFare": 4.85,
       "baseDistanceM": 1127,
       "distanceTiers": [
         {
@@ -55557,14 +55670,14 @@
           "startHour": 22,
           "endHour": 6,
           "percent": 60.01,
-          "baseFare": 6.65
+          "baseFare": 7.3
         }
       ],
-      "note": "워릭(레밍턴스파·워릭·케닐워스) 택시 요금입니다(2024-04-01 기준). 기본 4.40파운드(1127m 포함), km당 1.55파운드, 대기 시간당 18파운드입니다. 22~6시 기본 6.65파운드, km당 2.49파운드. 워릭 의회가 정한 택시 최고 요금입니다(2024년 4월 요금표, 의회 사이트 확인): 낮(6~22시)에는 처음 0.7마일(약 1.1km)까지 4.40파운드, 그 뒤 0.1마일(약 161m)마다 0.25파운드(km당 약 1.55파운드), 대기 30초에 0.15파운드. 밤 22~6시와 공휴일에는 기본 6.65파운드, 0.1마일마다 0.40파운드, 대기 30초에 0.20파운드. 5명 이상이 타면 한 단계 높은 요금이 적용됩니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.warwickdc.gov.uk/download/downloads/id/2058/hackney_carriage_fare_card.pdf",
-      "effective": "2024-04-01",
-      "verified": "2026-12-21",
-      "confidence": "high",
+      "note": "워릭(레밍턴스파·워릭·케닐워스) 의회가 정한 택시 최고 요금입니다(2026년 11월 인상). 낮(6~22시)에는 처음 0.7마일(약 1.1km)까지 4.85파운드, 그 뒤 0.1마일(약 161m)마다 0.25파운드(km당 약 1.55파운드), 대기 시간당 18파운드. 밤 22~6시와 공휴일에는 기본 7.30파운드에 0.1마일마다 0.40파운드입니다. 인상은 기본요금만 바뀌었고, 새 금액은 보도와 전국 비교표의 2마일 요금(8.10파운드)으로 확인했습니다. 5명 이상이 타면 한 단계 높은 요금이 적용됩니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.prodrivermags.com/news/warwick-council-set-to-raise-fares-but-drivers-say-they-will-lose-customers-to-uber/",
+      "effective": "2026-11",
+      "verified": "2026-12-22",
+      "confidence": "medium",
       "match": {
         "regions": [
           "England"
@@ -55581,7 +55694,8 @@
           "Worth",
           "Wick"
         ]
-      }
+      },
+      "source2": "https://www.warwickdc.gov.uk/download/downloads/id/2058/hackney_carriage_fare_card.pdf"
     },
     {
       "id": "GB-TONBRIDGEMALLING",
@@ -58189,6 +58303,10 @@
           "North Tyneside",
           "Newbold on Stour"
         ]
+      },
+      "review": {
+        "on": "2027-01-10",
+        "why": "18% 인상 새 요금표가 의회 쪽에 올라왔는지 확인(전국 비교표 2마일 7.84)"
       }
     },
     {
@@ -159993,7 +160111,7 @@
       },
       "source2": "https://economis.com.ar/aumenta-la-tarifa-de-taxis-en-posadas-la-bajada-de-bandera-costara-1-600-y-la-ficha-160/",
       "review": {
-        "on": "2026-12-28",
+        "on": "2027-01-10",
         "why": "1,600/160 시행일 확인"
       }
     },
@@ -235078,15 +235196,23 @@
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 257.86,
+          "unitM": 266.1,
           "fare": 0.4
         }
       ],
-      "timeUnitSec": 3600,
-      "timeFare": 0,
-      "slowSpeedKmh": 0,
-      "surcharges": [],
-      "note": "인버클라이드 의회의 택시 요금입니다(2026년 8% 인상 보도): 정류장이나 길에서 타면 6~23시에 처음 880야드(약 805m)까지 3.56파운드, 그 뒤 282야드(약 258m)마다 0.40파운드(km당 약 1.55파운드). 한 칸 요금은 의회의 이전 표(0.37파운드)에 8%를 더한 값이고 전국 비교표의 2마일 요금(7.56파운드)과 맞습니다. 밤 23~6시와 예약 택시는 조금 더 비싼데 새 금액을 확인하지 못해 반영하지 않았습니다. 대기 요금도 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "timeUnitSec": 62,
+      "timeFare": 0.4,
+      "slowSpeedKmh": 15.45,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 23:00-06:00",
+          "startHour": 23,
+          "endHour": 6,
+          "percent": 3.19,
+          "baseFare": 3.68
+        }
+      ],
+      "note": "인버클라이드 의회의 택시 요금입니다(2026년 8% 인상 보도). 정류장이나 길에서 타면 6~23시에 처음 880야드(약 805m)까지 3.56파운드, 그 뒤 291야드(약 266m)마다 0.40파운드(km당 약 1.50파운드). 밤 23~6시에는 기본 약 3.68파운드에 282야드마다 0.40파운드입니다. 거리 단위와 대기 요금(31초에 0.20파운드)은 의회의 직전 요금표 값이고, 밤 기본과 한 칸 요금은 그 표에 8%를 더해 계산했습니다. 2마일 요금은 전국 비교표(7.56파운드)와 맞습니다. 4명을 넘으면 한 명에 1파운드가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
       "source": "https://www.phtm.co.uk/news/8679/phtm-news/inverclyde-taxi-fares-set-to-rise-by-8-per-cent-as-drivers-face-survival-battle",
       "effective": "2026",
       "verified": "2026-12-22",
@@ -235103,7 +235229,8 @@
           "Wemyss Bay",
           "Inverkip"
         ]
-      }
+      },
+      "source2": "https://www.inverclyde.gov.uk/meetings/documents/19713/02%20Taxi%20Fares%20Review%202025%20-%202026.pdf"
     },
     {
       "id": "GB-KINGSLYNN",
@@ -236025,6 +236152,186 @@
           "Clipstone",
           "Rainworth",
           "Blidworth"
+        ]
+      }
+    },
+    {
+      "id": "GB-NORTHNORFOLK",
+      "country": "GB",
+      "region": "노스노퍽(크로머·셰링엄·노스월셤)",
+      "regionEn": "NORTH NORFOLK  CROMER  SHERINGHAM  NORTH WALSHAM",
+      "lat": 52.8676,
+      "lng": 1.2,
+      "radiusKm": 24,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 4.2,
+      "baseDistanceM": 1448,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 139.94,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 16.79,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 23:00-07:00",
+          "startHour": 23,
+          "endHour": 7,
+          "percent": 52.17,
+          "baseFare": 6.3
+        },
+        {
+          "name": "Tariff 3 Sunday 07:00-23:00",
+          "startHour": 7,
+          "endHour": 23,
+          "percent": 26.09,
+          "baseFare": 5.3,
+          "days": [
+            0
+          ]
+        }
+      ],
+      "note": "노스노퍽 의회가 정한 택시 최고 요금입니다(2024년 3월 11일 시행, 그 뒤 새 표는 찾지 못함). 월~토 7~23시: 처음 0.9마일(약 1.45km)까지 4.20파운드, 그 뒤 1마일에 2.30파운드(km당 약 1.43파운드), 대기 2분마다 0.80파운드. 밤 23~7시는 기본 6.30파운드에 1마일당 3.50파운드, 일요일 7~23시는 기본 5.30파운드에 1마일당 2.90파운드입니다. 성탄절·새해·공휴일은 기본 8.40파운드에 1마일당 4.60파운드입니다(반영하지 않음). 짐 하나에 0.30파운드가 붙습니다. 미터가 오르는 한 칸(0.20파운드)은 전국 비교표의 2마일 요금(6.80파운드)에 맞춰 계산했습니다.",
+      "source": "https://www.north-norfolk.gov.uk/media/10070/tdlitv15-vehicle-hc-fare-table-2024.pdf",
+      "source2": "https://www.phtm.co.uk/newspaper/taxi-fares-league-tables",
+      "effective": "2024-03-11",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Cromer",
+          "Sheringham",
+          "North Walsham",
+          "Fakenham",
+          "Holt",
+          "Stalham",
+          "Wells-next-the-Sea",
+          "Mundesley",
+          "Hoveton"
+        ],
+        "exclude": [
+          "Wells",
+          "Northolt",
+          "Walsham",
+          "Holton"
+        ]
+      }
+    },
+    {
+      "id": "GB-WINCHESTER",
+      "country": "GB",
+      "region": "윈체스터",
+      "regionEn": "WINCHESTER",
+      "population": 46074,
+      "lat": 51.06513,
+      "lng": -1.3187,
+      "radiusKm": 16,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.2,
+      "baseDistanceM": 503,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 128,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 48,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 9.6,
+      "surcharges": [
+        {
+          "name": "Night 23:00-06:00 +50%",
+          "startHour": 23,
+          "endHour": 6,
+          "percent": 50
+        }
+      ],
+      "note": "윈체스터 시의회의 택시 요금(참고용)입니다. 2022년 11월 14일부터 시행한 요금으로, 의회가 공고한 안의 금액이며 전국 비교표의 2마일 요금(7.60파운드)과 맞습니다(확정 표 원문은 열어 보지 못함): 처음 550야드(약 503m)까지 3.20파운드, 그 뒤 140야드(약 128m)마다 0.20파운드(km당 약 1.56파운드), 대기 1분에 0.25파운드. 밤 23~6시와 공휴일에는 50%가 더 붙고 성탄절에는 2배입니다(공휴일·성탄절은 반영하지 않음). 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://democracy.winchester.gov.uk/documents/s23101/DD52%20Appendix%205.pdf",
+      "source2": "https://www.winchester.gov.uk/licensing/taxi-and-private-hire-licences/hc-vehicle",
+      "effective": "2022-11-14",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Winchester",
+          "New Alresford",
+          "Bishops Waltham",
+          "Wickham"
+        ],
+        "exclude": [
+          "Chester",
+          "Waltham",
+          "Alresford",
+          "Wick"
+        ]
+      }
+    },
+    {
+      "id": "GB-EASTSTAFFS",
+      "country": "GB",
+      "region": "이스트스태퍼드셔(버턴어폰트렌트·유톡서터)",
+      "regionEn": "EAST STAFFORDSHIRE  BURTON UPON TRENT  UTTOXETER",
+      "population": 122199,
+      "lat": 52.80728,
+      "lng": -1.64263,
+      "radiusKm": 18,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 2,
+      "baseDistanceM": 146.9,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 132.8,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "After midnight 00:00-05:00",
+          "startHour": 0,
+          "endHour": 5,
+          "percent": 0,
+          "baseFare": 4
+        }
+      ],
+      "note": "이스트스태퍼드셔 의회가 안내하는 택시 요금입니다: 처음 146.9m까지 2파운드, 그 뒤 132.8m마다 0.20파운드(km당 약 1.51파운드). 전국 비교표의 2마일 요금(6.80파운드)과 맞습니다. 자정~5시에 타거나 공휴일에 타면 2파운드가 더 붙어 4파운드부터 시작합니다(공휴일은 반영하지 않음). 4명을 넘는 큰 차는 낮 3파운드, 자정 뒤 6파운드부터이고, 개는 2파운드입니다. 대기 요금은 확인하지 못해 넣지 않았으니 길이 막히면 더 나올 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.eaststaffsbc.gov.uk/taxis-and-private-hire/taxi-fares-and-charges",
+      "source2": "https://www.phtm.co.uk/newspaper/taxi-fares-league-tables",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Burton upon Trent",
+          "Burton-on-Trent",
+          "Uttoxeter"
+        ],
+        "exclude": [
+          "Burton",
+          "Trent"
         ]
       }
     },
