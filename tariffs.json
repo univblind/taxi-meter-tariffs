@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 664,
+  "version": 665,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -124711,10 +124711,10 @@
           "baseFare": 3.6
         }
       ],
-      "note": "텔데 택시 요금입니다(2023 기준). 기본 2.95유로(1032m 포함), km당 0.80유로, 대기 시간당 16.34유로입니다. 22~6시 기본 3.60유로, km당 0.85유로 / 일요일 6~22시 기본 3.60유로, km당 0.85유로. 2026년 인상안(기본 3.20유로, km당 0.85유로)은 카나리아 정부 승인을 기다리고 있습니다. 공휴일에도 밤 요금을 받습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "note": "텔데 택시 요금입니다(2023 기준). 기본 2.95유로(1032m 포함), km당 0.80유로, 대기 시간당 16.34유로입니다. 22~6시 기본 3.60유로, km당 0.85유로 / 일요일 6~22시 기본 3.60유로, km당 0.85유로. 2026년 인상안(기본 3.20유로, km당 0.85유로)은 시의회를 통과했지만 카나리아 정부가 받아들이지 않아 시행되지 않았습니다(2026년 10월 보도). 공휴일에도 밤 요금을 받습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
       "source": "https://teldeactualidad.com/archive/154812/el-gobierno-canario-aprueba-la-nueva-tarifa-de-taxis-en-telde-con-una-subida-de-entre-el-15-y-el-26",
       "effective": "2023",
-      "verified": "2026-12-17",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -222024,6 +222024,351 @@
         "cities": [
           "Zárate",
           "Zarate"
+        ]
+      }
+    },
+    {
+      "id": "AR-VILLAGESELL",
+      "country": "AR",
+      "region": "비야헤셀",
+      "regionEn": "VILLA GESELL",
+      "population": 37000,
+      "lat": -37.2639,
+      "lng": -56.973,
+      "radiusKm": 14,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 2800,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 110,
+          "fare": 250
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "비야헤셀 택시의 공식 요금입니다(시 관광청 안내, 12월 1일부터): 기본 2,800페소, 110m마다 250페소. 짐은 따로 받지 않습니다. 비야헤셀, 마르데라스팜파스, 라스가비오타스, 마르아술에서 씁니다. 대기 요금과 밤 할증은 안내에 없습니다. 레미스(호출 택시)는 회사마다 요금이 다릅니다.",
+      "source": "https://www.gesell.tur.ar/mas-info/bienvenidos",
+      "effective": "2025-12-01",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Buenos Aires",
+          "Buenos Aires Province",
+          "Provincia de Buenos Aires",
+          "Provincia del Buenos Aires"
+        ],
+        "cities": [
+          "Villa Gesell",
+          "Mar de las Pampas",
+          "Mar Azul",
+          "Las Gaviotas"
+        ]
+      }
+    },
+    {
+      "id": "AR-PINAMAR",
+      "country": "AR",
+      "region": "피나마르",
+      "regionEn": "PINAMAR",
+      "population": 39218,
+      "lat": -37.1111,
+      "lng": -56.8652,
+      "radiusKm": 11,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 2500,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 160
+        }
+      ],
+      "timeUnitSec": 14.4,
+      "timeFare": 160,
+      "slowSpeedKmh": 25,
+      "surcharges": [],
+      "note": "피나마르 택시 요금입니다(택시 협회가 2026년 7월에 30% 내린 값): 기본 2,500페소, 한 칸 160페소, 대기 시간당 40,000페소, 도로 구간 km당 1,560페소. 한 칸의 거리는 보도에 없어 도로 구간 값에 맞춰 100m로 어림했습니다. 협회는 이 값을 10월 12일까지 쓰고 다시 정한다고 했으므로 여름 성수기에는 더 받을 수 있습니다. 시의회가 정한 최고 요금은 기본 3,510페소, 한 칸 222.75페소입니다. 이곳에 사는 연금 생활자와 장애인은 20% 할인됩니다.",
+      "source": "https://www.pinamar24.com.ar/index.php?notaid=14720262334355",
+      "effective": "2026-07-15",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Buenos Aires",
+          "Buenos Aires Province",
+          "Provincia de Buenos Aires",
+          "Provincia del Buenos Aires"
+        ],
+        "cities": [
+          "Pinamar",
+          "Cariló",
+          "Ostende",
+          "Valeria del Mar"
+        ]
+      }
+    },
+    {
+      "id": "AR-LAFALDA",
+      "country": "AR",
+      "region": "라팔다",
+      "regionEn": "LA FALDA",
+      "population": 15112,
+      "lat": -31.0932,
+      "lng": -64.4845,
+      "radiusKm": 8,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 2070,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 166
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Tarifa nocturna",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 8.43,
+          "baseFare": 2278
+        }
+      ],
+      "note": "라팔다 택시·레미스의 공식 요금입니다(시의회 의결, 2026년 12월 1일 시행): 기본 2,070페소, 100m마다 166페소. 밤(22~6시)에는 기본 2,278페소, 100m마다 180페소입니다. 대기 요금은 확인하지 못했습니다.",
+      "source": "https://laestafetaonline.com.ar/locales/aumentan-los-taxis-y-remises-en-la-falda-la-bajada-de-bandera-supera-los-2-mil/",
+      "effective": "2026-12-01",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Córdoba",
+          "Cordoba",
+          "Córdoba Province",
+          "Provincia de Córdoba"
+        ],
+        "cities": [
+          "La Falda"
+        ]
+      }
+    },
+    {
+      "id": "AR-LACUMBRE",
+      "country": "AR",
+      "region": "라쿰브레",
+      "regionEn": "LA CUMBRE",
+      "population": 7235,
+      "lat": -30.9823,
+      "lng": -64.4907,
+      "radiusKm": 7,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 1950,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 185
+        }
+      ],
+      "timeUnitSec": 37,
+      "timeFare": 185,
+      "slowSpeedKmh": 9.73,
+      "surcharges": [
+        {
+          "name": "Tarifa nocturna",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 5.41,
+          "baseFare": 2050
+        }
+      ],
+      "note": "라쿰브레 택시·레미스의 공식 요금입니다(시 조례 14/026호, 2026년 8월 20일): 기본 1,950페소, 한 블록(약 100m)마다 185페소, 대기 시간당 18,000페소. 밤에는 기본 2,050페소, 한 블록 195페소입니다. 상태가 나쁜 흙길은 기본 2,170페소, 한 블록 210페소입니다(반영하지 않음). 밤 시간대는 조례에 없어 이 지역에서 흔한 22~6시로 넣었습니다.",
+      "source": "https://hcd.lacumbre.gob.ar/docs/ord-no-14-026-sobre-incremento-de-tarifa-de-taxis-y-remises/",
+      "effective": "2026-08-20",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Córdoba",
+          "Cordoba",
+          "Córdoba Province",
+          "Provincia de Córdoba"
+        ],
+        "cities": [
+          "La Cumbre"
+        ]
+      }
+    },
+    {
+      "id": "AR-SANTOTOME",
+      "country": "AR",
+      "region": "산토토메",
+      "regionEn": "SANTO TOMÉ",
+      "population": 59072,
+      "lat": -31.6627,
+      "lng": -60.7653,
+      "radiusKm": 6,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 1390,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 120
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Tarifa nocturna",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 13.33,
+          "baseFare": 1500
+        }
+      ],
+      "note": "산타페주 산토토메의 레미스(호출 택시) 공식 요금입니다(시의회 의결, 2025년 12월 3일 시행): 기본 1,390페소, 100m마다 120페소. 밤(22~6시)에는 기본 1,500페소, 100m마다 136페소입니다. 그 뒤 올랐을 수 있습니다. 대기 요금은 확인하지 못했습니다.",
+      "source": "https://santotomealdia.com.ar/nota/130261-El-Concejo-Municipal-aprobo-un-nuevo-aumento-en-la-tarifa-de-remises",
+      "effective": "2025-12-03",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Santa Fe",
+          "Santa Fe Province",
+          "Provincia de Santa Fe",
+          "Provincia del Santa Fe"
+        ],
+        "cities": [
+          "Santo Tomé",
+          "Santo Tome"
+        ]
+      }
+    },
+    {
+      "id": "AR-RECONQUISTA",
+      "country": "AR",
+      "region": "레콘키스타",
+      "regionEn": "RECONQUISTA",
+      "population": 90184,
+      "lat": -29.15,
+      "lng": -59.65,
+      "radiusKm": 9,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 3000,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 200
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Tarifa nocturna",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 20,
+          "baseFare": 3000
+        }
+      ],
+      "note": "레콘키스타 레미스(호출 택시) 요금입니다(시의회가 2026년 11월 말 승인): 기본 3,000페소, 100m마다 200페소. 밤에는 기본은 같고 100m마다 240페소입니다. 시행일은 확인하지 못했습니다. 그 전 요금은 기본 2,400페소, 100m당 180페소였습니다. 밤 시간대는 보도에 없어 22~6시로 넣었습니다.",
+      "source": "https://radioamanecer.com.ar/remiseros-de-reconquista-advierten-sobre-la-competencia-desleal-y-explican-el-alcance-del-aumento-de-tarifas/",
+      "effective": "2026-11",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Santa Fe",
+          "Santa Fe Province",
+          "Provincia de Santa Fe",
+          "Provincia del Santa Fe"
+        ],
+        "cities": [
+          "Reconquista"
+        ]
+      }
+    },
+    {
+      "id": "AR-CUTRALCO",
+      "country": "AR",
+      "region": "쿠트랄코",
+      "regionEn": "CUTRAL CO",
+      "population": 47380,
+      "lat": -38.9342,
+      "lng": -69.2305,
+      "radiusKm": 8,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 2478,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 247
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Tarifa nocturna",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 15.38,
+          "baseFare": 2850
+        }
+      ],
+      "note": "쿠트랄코 택시·레미스의 공식 요금입니다(2026년 4월 1일 시행): 기본 2,478페소, 100m마다 247페소. 밤(22~6시)에는 기본 2,850페소, 100m마다 285페소입니다. 요금은 휘발유 값에 맞춰 1·4·7·10월에 바뀌므로 지금은 조금 더 비쌀 수 있습니다. 대기 요금은 확인하지 못했습니다.",
+      "source": "https://www.cutralcoalinstante.com/2026/04/01/rige-desde-hoy-la-nueva-tarifa-de-taxis-para-cutral-co/",
+      "effective": "2026-04-01",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Neuquén",
+          "Neuquen",
+          "Neuquén Province",
+          "Provincia del Neuquén",
+          "Provincia de Neuquén"
+        ],
+        "cities": [
+          "Cutral Có",
+          "Cutral Co",
+          "Cutral-Có",
+          "Plaza Huincul"
         ]
       }
     },
