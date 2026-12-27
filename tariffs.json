@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 679,
+  "version": 680,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -42988,7 +42988,7 @@
       "timeFare": 1,
       "slowSpeedKmh": 4.44,
       "surcharges": [],
-      "note": "남아공 미터 택시 요금은 정부가 정하지 않고 회사마다 정해 차 문에 붙여 둡니다. 법(국가육상교통법 2009, 66조)은 주정부가 요금 체계를 정할 수 '있다'고만 했고, 주정부가 정해 관보에 실은 요금표는 없습니다(케이프타운 시 문서, 경쟁위원회는 요금 규제를 아예 없애라고 권고).케이프타운 값은 공개된 추정치(기본 약 25랜드, km당 약 18랜드, 대기 시간당 80랜드)를 쓴 참고용이니, 타기 전에 차에 붙은 요금표를 확인하세요.",
+      "note": "남아공 미터 택시 요금은 정부가 정하지 않고 회사마다 정해 차 문에 붙여 둡니다. 법(국가육상교통법 2009, 66조)은 주정부가 요금 체계를 정할 수 '있다'고만 했고, 주정부가 정해 관보에 실은 요금표는 없습니다(케이프타운 시 문서, 경쟁위원회는 요금 규제를 아예 없애라고 권고).케이프타운 값은 공개된 추정치(기본 약 25랜드, km당 약 18랜드, 대기 시간당 80랜드)를 쓴 참고용이니, 타기 전에 차에 붙은 요금표를 확인하세요. 현지 회사 Excite Taxis는 km당 10랜드부터라고 알리므로 회사에 따라 앱보다 쌀 수 있습니다.",
       "source": "https://www.taxi-calculator.com/taxi-rate-cape-town/371",
       "confidence": "low",
       "region": "케이프타운",
@@ -43016,7 +43016,9 @@
       },
       "lat": -33.9249,
       "lng": 18.4241,
-      "radiusKm": 40
+      "radiusKm": 40,
+      "verified": "2026-12-22",
+      "source2": "http://excitetaxis.co.za/"
     },
     {
       "id": "ZA-DURBAN",
@@ -43071,22 +43073,22 @@
       "currency": "ZAR",
       "symbol": "R",
       "decimals": 2,
-      "baseFare": 25,
+      "baseFare": 20,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 40,
+          "unitM": 86.96,
           "fare": 1
         }
       ],
-      "timeUnitSec": 65.45,
+      "timeUnitSec": 60,
       "timeFare": 1,
-      "slowSpeedKmh": 2.2,
+      "slowSpeedKmh": 5.22,
       "surcharges": [],
-      "note": "남아공 미터 택시 요금은 정부가 정하지 않고 회사마다 정해 차 문에 붙여 둡니다. 법(국가육상교통법 2009, 66조)은 주정부가 요금 체계를 정할 수 '있다'고만 했고, 주정부가 정해 관보에 실은 요금표는 없습니다(케이프타운 시 문서, 경쟁위원회는 요금 규제를 아예 없애라고 권고).프리토리아(츠와니) 값은 공개된 추정치(기본 약 25랜드, km당 약 25랜드, 대기 시간당 55랜드 — 실제보다 높을 수 있음)를 쓴 참고용이니, 타기 전에 차에 붙은 요금표를 확인하세요.",
-      "source": "https://www.taxi-calculator.com/taxi-rate-pretoria/372",
-      "confidence": "low",
+      "note": "남아공 미터 택시 요금은 정부가 정하지 않고 회사마다 정해 차 문에 붙여 둡니다. 법(국가육상교통법 2009, 66조)은 주정부가 요금 체계를 정할 수 '있다'고만 했고, 주정부가 정해 관보에 실은 요금표는 없습니다(케이프타운 시 문서, 경쟁위원회는 요금 규제를 아예 없애라고 권고). 프리토리아(츠와니)는 현지 회사 Rixi Taxi가 누리집에 올린 요금을 씁니다: 1~4명 기본 20랜드, km당 11.50랜드, 최저 60랜드, 대기 시간당 60랜드(10km에 약 125~135랜드). 5~13명은 기본 50랜드, 최저 120랜드입니다. 회사마다 다르니 타기 전에 차에 붙은 요금표를 확인하세요.",
+      "source": "https://www.rixitaxi.co.za/pricing.html",
+      "confidence": "medium",
       "region": "프리토리아",
       "regionEn": "PRETORIA",
       "match": {
@@ -43110,7 +43112,9 @@
       },
       "lat": -25.7479,
       "lng": 28.2293,
-      "radiusKm": 30
+      "radiusKm": 30,
+      "verified": "2026-12-22",
+      "minFare": 60
     },
     {
       "id": "GB-LONDON",
@@ -68641,11 +68645,11 @@
           "baseFare": 5
         }
       ],
-      "note": "함 택시 요금입니다(2026년 1월부터, 택시 업계 자료 두 곳이 같은 값을 싣고 있음): 기본 4.50유로, km당 2.80유로, 대기 시간당 45유로. 밤 22~6시와 일요일·공휴일은 기본 5유로입니다. 시 규정 원문은 확인하지 못했습니다. 대형 택시 5유로 추가는 반영하지 않았습니다.",
-      "source": "https://www.taxirechner.de/ort/hamm-59063.html",
+      "note": "함 택시 요금입니다(2026년 1월부터, 시의회 결정과 지역 방송 보도): 기본 4.50유로, km당 2.80유로, 대기 시간당 45유로. 밤 22~6시와 일요일·공휴일은 기본 5유로입니다. 대형 택시 5유로 추가는 반영하지 않았습니다.",
+      "source": "https://www.lippewelle.de/artikel/taxipreise-in-hamm-steigen-das-aendert-sich-2533543",
       "effective": "2026-01-01",
-      "verified": "2026-12-21",
-      "confidence": "medium",
+      "verified": "2026-12-22",
+      "confidence": "high",
       "match": {
         "regions": [
           "North Rhine-Westphalia",
@@ -68659,7 +68663,7 @@
           "Khamminkel'n"
         ]
       },
-      "source2": "https://www.derinnenspiegel.de/taxitarife/uebersicht/nordrhein-westfalen.php"
+      "source2": "https://www.hamm.de/satzungen/satzungen/detail/140"
     },
     {
       "id": "DE-MUELHEIM",
@@ -69136,10 +69140,10 @@
         }
       ],
       "note": "에네페루르 군(비텐·하팅겐·슈벨름 등) 택시 요금(2024년 10월부터)입니다. 기본 10유로(2km 포함), 그 뒤 km당 2.50유로, 대기 시간당 40.50유로. 밤 22~6시와 일요일·공휴일은 1유로 추가. 5명 이상 추가금 6유로는 반영하지 않았습니다.",
-      "source": "https://www.taxirechner.de/ort/witten-58452.html",
+      "source": "https://www.enkreis.de/fileadmin/Dateien/Cross7/Startseite/Politik_Verwaltung/Verwaltung/Amtliche_Bekanntmachungen/2024/Juli_2024/Taxitarif2024-Entwurf-Bekanntmachungs-AO.pdf",
       "effective": "2024-10-01",
-      "verified": "2026-12-21",
-      "confidence": "medium",
+      "verified": "2026-12-22",
+      "confidence": "high",
       "match": {
         "regions": [
           "North Rhine-Westphalia",
@@ -69429,10 +69433,10 @@
           "baseFare": 5.3
         }
       ],
-      "note": "지겐비트겐슈타인 군 택시 요금(2026-06-01 시행)입니다. 기본 4유로, km당 2.70유로, 대기 시간당 40유로. 밤 22~6시와 일요일·공휴일은 기본 5.30유로, km당 2.80유로(대기 시간당 42유로). 요금 안내 자료 세 곳이 같은 값이며 군 누리집에도 변경 규정 공고가 있습니다. 5명 이상 추가금 5.20유로와 짐·동물 추가금은 반영하지 않았습니다.",
-      "source": "https://www.taxirechner.de/ort/siegen-57072.html",
+      "note": "지겐비트겐슈타인 군 택시 요금(2026-06-01 시행)입니다. 기본 4유로, km당 2.70유로, 대기 시간당 40유로. 밤 22~6시와 일요일·공휴일은 기본 5.30유로, km당 2.80유로(대기 시간당 42유로). 현지 택시 회사가 올린 요금표와 같으며 군 누리집에도 변경 규정 공고가 있습니다. 5명 이상 추가금 5.20유로와 짐·동물 추가금은 반영하지 않았습니다.",
+      "source": "https://taxi-eiserfeld.de/",
       "effective": "2026-06-01",
-      "verified": "2026-12-21",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -72122,7 +72126,7 @@
       "note": "마그데부르크 택시 요금(참고용)입니다(2023-12-01 기준). 기본 3.90유로, 3km까지 km당 3.10유로, 그 뒤 km당 2.30유로, 대기 시간당 30유로입니다. 월·화·수·목·금요일 22~6시 3km까지 km당 3.30유로, 그 뒤 km당 2.50유로 / 일·토요일 하루 종일 3km까지 km당 3.30유로, 그 뒤 km당 2.50유로. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
       "source": "https://www.taxirechner.de/ort/magdeburg-39104.html",
       "effective": "2023-12-01",
-      "confidence": "low",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Saxony-Anhalt",
@@ -72139,8 +72143,53 @@
       },
       "review": {
         "on": "2027-01-05",
-        "why": "2027-01-01 인상(기본 약 4.90) 금액 확인"
-      }
+        "why": "2027년 1월 새 요금 시행일과 3km/4km 경계를 시 관보로 확인"
+      },
+      "verified": "2026-12-22",
+      "source2": "https://www.schroeder-transporte-magdeburg.de/taxi/taxipreis.php",
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "baseFare": 4.9,
+            "distanceTiers": [
+              {
+                "uptoM": 3000,
+                "unitM": 28.57,
+                "fare": 0.1
+              },
+              {
+                "uptoM": null,
+                "unitM": 41.67,
+                "fare": 0.1
+              }
+            ],
+            "slowSpeedKmh": 8.57,
+            "surcharges": [
+              {
+                "name": "Nacht 22-6",
+                "startHour": 22,
+                "endHour": 6,
+                "percent": 6.5,
+                "baseFare": 4.9
+              },
+              {
+                "name": "Sonn- und Feiertage (holidays)",
+                "startHour": 0,
+                "endHour": 24,
+                "days": [
+                  0
+                ],
+                "percent": 6.5,
+                "baseFare": 4.9
+              }
+            ],
+            "source": "https://www.schroeder-transporte-magdeburg.de/taxi/taxipreis.php",
+            "source2": "https://www.volksstimme.de/lokal/magdeburg/fast-funf-euro-nur-furs-einsteigen-taxifahren-in-magdeburg-wird-deutlich-teurer-4359879",
+            "note": "마그데부르크 택시 요금입니다(2027년 1월부터, 현지 택시 회사가 올린 새 요금표와 지역 신문 보도): 기본 4.90유로, 3km까지 km당 3.50유로, 그 뒤 2.40유로, 대기 시간당 30유로. 밤(22~6시)과 일요일·공휴일은 3km까지 km당 3.70유로, 그 뒤 2.60유로입니다. 5명 이상 큰 택시는 10유로, 동물은 2유로를 더 받습니다(앱에는 넣지 않았습니다). 시 밖으로 가는 요금은 자유롭게 정합니다."
+          }
+        }
+      ]
     },
     {
       "id": "DE-HALLE",
@@ -72380,10 +72429,10 @@
           "baseFare": 5.9
         }
       ],
-      "note": "에르푸르트 시 택시 요금입니다(2026년 3월 1일부터, 2026년 1월 8일 시 요금 규정): 기본 5.50유로, 4km까지 km당 4.50유로, 그 뒤 3.30유로, 대기 시간당 48유로. 밤 22~6시와 일요일·공휴일은 기본 5.90유로, 4km까지 km당 5유로, 그 뒤 3.70유로입니다. 택시 업계 자료 세 곳이 같은 값을 싣고 있습니다. 대형 택시 추가금은 반영하지 않았습니다.",
-      "source": "https://taxi-waheed.de/taxitarif/erfurt",
+      "note": "에르푸르트 시 택시 요금입니다(2026년 3월 1일부터, 2026년 1월 8일 시 요금 규정): 기본 5.50유로, 4km까지 km당 4.50유로, 그 뒤 3.30유로, 대기 시간당 48유로. 밤 22~6시와 일요일·공휴일은 기본 5.90유로, 4km까지 km당 5유로, 그 뒤 3.70유로입니다. 대형 택시 추가금은 반영하지 않았습니다.",
+      "source": "https://www.erfurt.de/mam/ef/rathaus/stadtrecht/3/3276.pdf",
       "effective": "2026-03-01",
-      "confidence": "medium",
+      "confidence": "high",
       "match": {
         "regions": [
           "Thuringia",
@@ -72394,7 +72443,7 @@
         ]
       },
       "source2": "https://www.derinnenspiegel.de/taxitarife/uebersicht/thueringen.php",
-      "verified": "2026-12-21"
+      "verified": "2026-12-22"
     },
     {
       "id": "DE-LUEBECK",
@@ -81446,10 +81495,10 @@
       "timeFare": 0.1,
       "slowSpeedKmh": 14.4,
       "surcharges": [],
-      "note": "보름스 택시 요금(참고용)입니다(2022-08-01 기준). 기본 3.90유로, km당 2.50유로, 대기 시간당 36유로입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 보름스 택시 요금의 참고용 값입니다. 요금 안내 사이트 두 곳이 같은 낮 요금을 싣고 있습니다(2022년 8월부터): 기본 3.90유로, km당 2.50유로(밤낮 같음), 대기 시간당 36유로. 2022년 요금이라 그사이 바뀌었을 수 있습니다. 조례 원문은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.taxi-rechner.de/taxitarif-worms/141",
+      "note": "보름스 시 택시 요금입니다(2022년 8월 1일부터, 택시 업계지 Taxi Times의 전국 요금 목록에서 그 뒤 바뀐 기록 없음): 기본 3.90유로, km당 2.50유로(밤낮 같음), 대기 시간당 36유로. 시 규정 원문은 확인하지 못했습니다. 짐·호출 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://taxi-times.com/taxitarife-in-deutschland-der-aktuelle-stand/",
       "effective": "2022-08-01",
-      "confidence": "low",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Rheinland-Pfalz",
@@ -81458,7 +81507,8 @@
         "cities": [
           "Worms"
         ]
-      }
+      },
+      "verified": "2026-12-22"
     },
     {
       "id": "DE-MARBURG",
@@ -81630,7 +81680,7 @@
         }
       ],
       "note": "첼레 택시 요금입니다(2025년 2월부터): 기본 5유로, 3km까지 km당 3유로, 그 뒤 km당 2.60유로, 대기 시간당 40유로. 밤 22~6시와 일요일은 기본 5.50유로, km당 3.20유로·2.80유로입니다. 첼레 택시 회사가 올린 요금표와 같습니다. 2027년 1월 1일부터 기본 5.50유로, km당 3.30유로로 오릅니다.",
-      "source": "https://www.taxi-rechner.de/taxitarif-celle/99",
+      "source": "https://www.taxi-weiermann.de/newpage",
       "effective": "2025-02-01",
       "confidence": "medium",
       "match": {
@@ -81643,7 +81693,7 @@
         ]
       },
       "verified": "2026-12-22",
-      "source2": "https://www.taxi-weiermann.de/newpage",
+      "source2": "https://www.cz.de/lokales/celle-lk/celle/celle-taxis-ab-2025-teurer-neue-tarife-gelten-ab-februar-D2RMSIXZUJHIFNSR3ESRB6QQO4.html",
       "upcoming": [
         {
           "effective": "2027-01-01",
@@ -81930,7 +81980,7 @@
         }
       ],
       "note": "델멘호르스트 시 택시 요금입니다(2026년 7월 1일부터, 7차 개정 규정): 기본 5.20유로, 10km까지 km당 3.50유로, 그 뒤 3유로, 대기 시간당 48유로. 밤 22~6시와 일요일·공휴일은 기본 5.50유로, 10km까지 km당 3.60유로, 그 뒤 3.10유로입니다. 지역 신문과 택시 업계 자료의 값이 같습니다. 규정 원문은 확인하지 못했습니다.",
-      "source": "https://taxi-waheed.de/taxitarif/delmenhorst",
+      "source": "https://www.weser-kurier.de/stadt-delmenhorst/taxipreise-delmenhorst-ausschuss-entscheidet-ueber-15-prozent-erhoehung-doc863i67nha2p1aajjkfd2",
       "effective": "2026-07-01",
       "confidence": "medium",
       "match": {
@@ -81942,8 +81992,8 @@
           "Delmenhorst"
         ]
       },
-      "source2": "https://www.weser-kurier.de/stadt-delmenhorst/taxipreise-delmenhorst-ausschuss-entscheidet-ueber-15-prozent-erhoehung-doc863i67nha2p1aajjkfd2",
-      "verified": "2026-12-21"
+      "source2": "https://taxi-times.com/taxitarif-anpassungen-in-niedersachsen-der-sturm-vor-der-ruhe/",
+      "verified": "2026-12-22"
     },
     {
       "id": "DE-LK-CLOPPENBURG",
@@ -83757,9 +83807,9 @@
       "slowSpeedKmh": 14.29,
       "surcharges": [],
       "note": "쿡스하펜 택시 요금입니다(2025년 개정, 택시 업계 자료 두 곳이 같은 값을 싣고 있음): 기본 4.80유로, km당 2.80유로(밤낮 같음), 대기 시간당 40유로. 새 규정 원문은 확인하지 못했습니다. 자전거 1.50유로, 휠체어 택시 10유로 추가는 반영하지 않았습니다.",
-      "source": "https://www.taxirechner.de/ort/cuxhaven-27472.html",
+      "source": "https://www.derinnenspiegel.de/taxitarife/uebersicht/niedersachsen.php",
       "effective": "2025-11-01",
-      "verified": "2026-12-21",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "regions": [],
@@ -83767,7 +83817,7 @@
           "Cuxhaven"
         ]
       },
-      "source2": "https://www.derinnenspiegel.de/taxitarife/uebersicht/niedersachsen.php"
+      "source2": "https://taxi-times.com/taxitarife-in-deutschland-der-aktuelle-stand/"
     },
     {
       "id": "DE-LK-BARNIM",
@@ -104153,7 +104203,7 @@
         },
         {
           "uptoM": null,
-          "unitM": 124,
+          "unitM": 125,
           "fare": 0.2
         }
       ],
@@ -104179,11 +104229,11 @@
           "baseFare": 7.7
         }
       ],
-      "note": "벨스 시내 택시 요금(2025-03-10 시행)입니다. 승차장·길에서 탈 때 기본 6.90유로(처음 800m·3분 포함), 5km까지 105m마다·그 뒤 124m마다 0.20유로, 대기 시간당 35유로. 평일 밤 21~6시와 일요일·공휴일은 기본 7.70유로에 96m·112m마다 0.20유로. 벨스와 린츠는 같은 요금을 함께 정해 왔고, 요금 안내 자료의 벨스 새 값(기본·대기·밤 단가)이 린츠의 2025년 요금과 같아 린츠 요금표의 거리 단위를 썼습니다. 전화 호출 기본요금은 더 비싸고, 시 밖으로 가는 요금은 자유롭게 정합니다.",
-      "source": "https://www.taxi-calculator.com/taxi-rate-wels/185",
+      "note": "벨스 시내 택시 요금(2025년 3월 10일부터, 현지 회사가 올린 벨스 공식 요금표 발췌)입니다. 승차장·길에서 탈 때 기본 6.90유로(처음 800m와 대기 3분 포함), 5km까지 105m마다, 그 뒤 125m마다 0.20유로, 대기 시간당 35유로. 평일 밤 21~6시와 일요일·공휴일은 기본 7.70유로에 96m·113m마다 0.20유로, 대기 시간당 38.50유로. 불러서 타면 기본 7.60유로(밤 8.40유로)이며, 시 밖으로 가는 요금은 자유롭게 정합니다.",
+      "source": "https://www.citytaxi-wels.at/index.php?id=tarife",
       "effective": "2025-03-10",
-      "verified": "2026-12-21",
-      "confidence": "medium",
+      "verified": "2026-12-22",
+      "confidence": "high",
       "match": {
         "regions": [
           "Oberösterreich",
@@ -104192,8 +104242,7 @@
         "cities": [
           "Wels"
         ]
-      },
-      "source2": "https://newsletter.wko.at/Media/896bf1d9-abd3-458d-a304-c201a72724a2/auszug-aus-linzer-taxitarif---kleber-2025.pdf"
+      }
     },
     {
       "id": "IT-ROME",
@@ -148091,9 +148140,9 @@
       "timeFare": 0,
       "slowSpeedKmh": 0,
       "surcharges": [],
-      "note": "캔자스시티 택시 요금(참고용)입니다. 기본 2.50달러, km당 1.31달러입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 시 공식 요금표를 읽지 못해, 민간 요금 안내 사이트 두 곳에서 일치하는 값을 넣었습니다(기본 2.50달러, 마일당 약 2.10달러). 대기 요금은 자료마다 달라(시간당 21~40달러) 넣지 않았으니 막히는 길에서는 실제 요금이 더 나옵니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.taxifarefinder.com/info.php?city=KC",
-      "confidence": "low",
+      "note": "캔자스시티 택시 요금입니다. 캔자스시티 국제공항 공식 누리집이 안내하는 값으로 기본 2.50달러, 마일당 2.10달러(km당 1.31달러)입니다. 공항은 막히거나 기다리는 시간에 따라 요금이 달라진다고 안내하지만 대기 요금 금액을 적지 않아 넣지 않았으니, 막히는 길에서는 실제 요금이 더 나옵니다. 공항에서 탈 때 붙는 공항 요금과 짐·추가 승객 요금은 반영하지 않았습니다. 시 조례에 따라 기사는 가까운 거리라도 거절할 수 없습니다.",
+      "source": "https://flykc.com/getting-to-and-from",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Missouri",
@@ -148119,7 +148168,8 @@
           "Overland",
           "Montgomery County"
         ]
-      }
+      },
+      "verified": "2026-12-22"
     },
     {
       "id": "US-MILWAUKEE",
@@ -148185,22 +148235,21 @@
       "currency": "USD",
       "symbol": "$",
       "decimals": 2,
-      "baseFare": 2.5,
-      "baseDistanceM": 201.2,
+      "baseFare": 3,
+      "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 201.21,
-          "fare": 0.2
+          "unitM": 160.93,
+          "fare": 0.25
         }
       ],
-      "timeUnitSec": 45,
-      "timeFare": 0.2,
-      "slowSpeedKmh": 16.1,
+      "timeUnitSec": 56.25,
+      "timeFare": 0.25,
+      "slowSpeedKmh": 10.3,
       "surcharges": [],
-      "note": "디트로이트 택시 요금(참고용)입니다(2024-03 기준). 기본 2.50달러(201.2m 포함), km당 0.99달러, 대기 시간당 16달러입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 시 공식 요금표를 읽지 못해, 민간 요금 안내 사이트(2024년 3월 기준)와 지역 기사에서 일치하는 값을 넣었습니다(기본 2.50달러, 마일당 1.60달러). 오래 바뀌지 않은 요금이라 실제로는 미터 대신 정액을 부르는 일이 있습니다. 유류 할증 2달러가 붙을 수 있고, 공항 택시는 최소 18달러일 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.taxifarefinder.com/info.php?city=Detroit",
-      "effective": "2024-03",
+      "note": "디트로이트 택시 요금의 참고용 값입니다. 가장 큰 회사인 Checker Cab이 올린 값으로 기본 3달러, 1/10마일마다 0.25달러(마일당 2.50달러), 최저 10달러입니다. 도심·미드타운과 디트로이트 공항(DTW) 사이는 60달러 정액입니다. 대기 요금은 회사가 적지 않아 다른 안내 자료의 시간당 16달러를 썼습니다. 게시된 지 몇 해 된 표라 지금은 더 비쌀 수 있으니 타기 전에 확인하세요.",
+      "source": "https://www.checkerdetroit.com/fares",
       "confidence": "low",
       "match": {
         "regions": [
@@ -148215,7 +148264,10 @@
         "exclude": [
           "Detroit Beach"
         ]
-      }
+      },
+      "verified": "2026-12-22",
+      "minFare": 10,
+      "source2": "https://www.taxifarefinder.com/info.php?city=Detroit"
     },
     {
       "id": "US-CLEVELAND",
@@ -148287,7 +148339,7 @@
       "timeFare": 0.25,
       "slowSpeedKmh": 24.14,
       "surcharges": [],
-      "note": "신시내티 택시 요금(참고용)입니다(2024-03 기준). 기본 4달러, km당 1.24달러, 대기 시간당 30달러입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 시 조례를 직접 읽지 못해, 민간 요금 안내 사이트(2024년 3월 기준)의 값을 넣었습니다(기본 4달러, 마일당 2달러, 대기 분당 0.50달러). 2012년 시 인상안 기사와 숫자가 같습니다. 신시내티 공항은 켄터키주에 있어 요금이 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "note": "신시내티 택시 요금(참고용)입니다(2024-03 기준). 기본 4달러, km당 1.24달러, 대기 시간당 30달러입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 시 조례를 직접 읽지 못해, 민간 요금 안내 사이트(2024년 3월 기준)의 값을 넣었습니다(기본 4달러, 마일당 2달러, 대기 분당 0.50달러). 2012년 시 인상안 기사와 숫자가 같습니다. 신시내티 공항은 켄터키주에 있어 요금이 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다. 시 법령집에는 택시 요금을 정하던 407장이 폐지된 것으로 나와, 이제 회사마다 요금이 다를 수 있습니다.",
       "source": "https://www.taxifarefinder.com/info.php?city=Cincinnati-OH",
       "effective": "2024-03",
       "confidence": "low",
@@ -148301,7 +148353,9 @@
           "St. Bernard",
           "Cheviot"
         ]
-      }
+      },
+      "verified": "2026-12-22",
+      "source2": "https://library.municode.com/oh/cincinnati/codes/code_of_ordinances?nodeId=TITIVPUUT_CH406MOBU"
     },
     {
       "id": "US-TUCSON",
@@ -169969,10 +170023,10 @@
       "timeFare": 0.01,
       "slowSpeedKmh": 10,
       "surcharges": [],
-      "note": "콘스탄차 택시 요금입니다(2021 기준). 기본 3.50레우, km당 3.50레우, 대기 시간당 35레우입니다. 시의회가 정한 최고 요금입니다. 7.48레우로 올리는 안이 2026년 7월에 나왔지만 통과는 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "note": "콘스탄차 택시 요금입니다(2021 기준). 기본 3.50레우, km당 3.50레우, 대기 시간당 35레우입니다. 시의회가 정한 최고 요금입니다. 7.48레우로 올리는 안이 2026년 7월에 나왔지만 통과는 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다. 현지 회사 Romaris는 이보다 조금 싼 낮 3.19레우, 밤(22~6시) 3.49레우를 받는다고 알립니다.",
       "source": "https://primaria-constanta.ro/wp-content/uploads/2025/06/139.-binder14a3097718a6065e984ccff0000670d49.pdf",
       "effective": "2021",
-      "verified": "2026-12-16",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -169992,7 +170046,8 @@
       "review": {
         "on": "2027-01-20",
         "why": "콘스탄차 최고요금 7.48레우 안 통과 여부 확인"
-      }
+      },
+      "source2": "https://www.romaristaxi.ro/tarife/"
     },
     {
       "id": "RO-IASI",
@@ -170099,22 +170154,29 @@
       "symbol": "lei",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 3.84,
+      "baseFare": 3.57,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 2.56,
+          "unitM": 2.8,
           "fare": 0.01
         }
       ],
-      "timeUnitSec": 1.13,
+      "timeUnitSec": 1,
       "timeFare": 0.01,
-      "slowSpeedKmh": 8.16,
-      "surcharges": [],
-      "note": "티미쇼아라 택시 요금(참고용)입니다(2025-01-01 기준). 기본 3.84레우, km당 3.90레우, 대기 시간당 32레우입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 시의 최고 요금은 km당 5.07레우이고 실제로는 3.37~4.99레우를 받습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.taxi-calculator.com/taxi-fare-timi%C8%99oara/1051",
-      "effective": "2025-01-01",
+      "slowSpeedKmh": 10.08,
+      "surcharges": [
+        {
+          "name": "Tarif de noapte",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 10.64,
+          "baseFare": 3.95
+        }
+      ],
+      "note": "티미쇼아라 택시 요금의 참고용 값입니다. 현지 회사 Fan Taxi가 누리집에 올린 요금으로 기본과 km당 3.57레우, 대기 분당 0.60레우이고, 밤(22~6시)에는 기본과 km당 3.95레우, 대기 분당 0.66레우입니다. 시가 정한 최고 요금은 km당 5.07레우라 더 받는 회사도 있습니다. 게시 날짜가 없으니 타기 전에 차 문에 붙은 요금표를 확인하세요. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "http://www.fantaxi.ro/taxi.php",
       "confidence": "low",
       "match": {
         "regions": [
@@ -170126,7 +170188,9 @@
           "Timișoara",
           "Timisoara"
         ]
-      }
+      },
+      "verified": "2026-12-22",
+      "source2": "https://debanat.ro/2019/11/a-fost-aprobata-majorarea-tarifelor-la-taxi-in-timisoara-pana-la-valoarea-de-507-lei-pe-kilometru_270630.html"
     },
     {
       "id": "RO-ORADEA",
@@ -185713,24 +185777,41 @@
       "currency": "CHF",
       "symbol": "CHF",
       "decimals": 2,
-      "baseFare": 5.4,
+      "baseFare": 5.8,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 27.78,
+          "unitM": 25,
           "fare": 0.1
         }
       ],
       "timeUnitSec": 5.14,
       "timeFare": 0.1,
-      "slowSpeedKmh": 19.44,
-      "surcharges": [],
-      "note": "이 도시의 공식 최고 요금을 확인하지 못해 택시 요금 비교 자료(2024년 1월 1일 기준)를 참고 요금으로 씁니다: 기본 5.40프랑, km당 3.60프랑, 대기 시간당 70프랑. 회사마다 달라 실제와 다를 수 있습니다.",
-      "source": "https://www.taxi-rechner.de/taxitarif-st-gallen/394",
-      "effective": "2024-01-01",
-      "verified": "2026-12-21",
-      "confidence": "low",
+      "slowSpeedKmh": 17.5,
+      "surcharges": [
+        {
+          "name": "Taxe 3 (Nacht)",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 10,
+          "baseFare": 5.8
+        },
+        {
+          "name": "Taxe 4 (Sonn- und Feiertage)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 10,
+          "baseFare": 5.8
+        }
+      ],
+      "note": "장크트갈렌 택시 요금입니다. 현지 회사 Sprenger가 누리집에 올린 값으로 기본 5.80프랑, km당 4.00프랑, 대기 시간당 70프랑이고, 밤(22~6시)과 일요일·공휴일에는 km당 4.40프랑입니다. 회사마다 달라 Taxifrosch는 기본 6.20프랑, km당 4.50프랑(밤 20~6시와 주말 4.80프랑), 대기 시간당 85프랑입니다. 시 밖으로 가면 추가금이 붙을 수 있습니다.",
+      "source": "https://www.sprengerag.com/taxi/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Saint Gallen",
@@ -185751,7 +185832,8 @@
         "exclude": [
           "Sankt Gallenkappel"
         ]
-      }
+      },
+      "source2": "http://www.taxifrosch.ch/dienstleistungen/preise/"
     },
     {
       "id": "CH-SCHAFFHAUSEN",
@@ -185778,11 +185860,11 @@
       "timeFare": 0.1,
       "slowSpeedKmh": 16.67,
       "surcharges": [],
-      "note": "이 도시의 공식 최고 요금을 확인하지 못해 택시 요금 비교 자료(2024년 1월 1일 기준)를 참고 요금으로 씁니다: 기본 6프랑, km당 3.60프랑, 대기 시간당 60프랑. 회사마다 달라 실제와 다를 수 있습니다.",
-      "source": "https://www.taxi-rechner.de/taxitarif-schaffhausen/1082",
-      "effective": "2024-01-01",
-      "verified": "2026-12-21",
-      "confidence": "low",
+      "note": "샤프하우젠 시가 정한 공식 택시 요금입니다(1998년 1월 1일 요금 규정, 시 법령집과 현지 회사 두 곳이 지금도 같은 값을 안내): 기본 6프랑, km당 3.60프랑, 대기 시간당 60프랑. 6~8명 큰 택시는 km당 5.50프랑입니다. 시 안에서는 빈 차로 오가는 값을 따로 받을 수 없고, 시 밖은 따로 합의하지 않으면 같은 요금입니다.",
+      "source": "https://www.stadt-schaffhausen.ch/_doc/3720839",
+      "effective": "1998-01-01",
+      "verified": "2026-12-22",
+      "confidence": "high",
       "match": {
         "regions": [
           "Schaffhausen",
@@ -185794,7 +185876,8 @@
           "Neuhausen am Rheinfall",
           "Thayngen"
         ]
-      }
+      },
+      "source2": "https://www.taxischaffhausen.ch/"
     },
     {
       "id": "CH-NEUCHATEL",
@@ -189689,23 +189772,22 @@
       "symbol": "$",
       "decimals": 2,
       "baseFare": 2.5,
-      "baseDistanceM": 0,
+      "baseDistanceM": 268.22,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 67.06,
-          "fare": 0.1
+          "unitM": 268.22,
+          "fare": 0.4
         }
       ],
-      "timeUnitSec": 15,
+      "timeUnitSec": 12.41,
       "timeFare": 0.1,
-      "slowSpeedKmh": 16.09,
+      "slowSpeedKmh": 19.45,
       "surcharges": [],
-      "note": "오스틴 택시 요금입니다. 기본 2.50달러, 마일당 2.40달러(km당 1.49달러), 대기 시간당 24달러입니다. 오스틴은 2018년 시의회 결정으로 택시 요금 규제를 풀어, 회사가 요금을 정해 차에 붙여 둡니다. 이 값은 요금 비교 사이트의 값이라 참고용이니, 타기 전에 차에 붙은 요금표를 확인하세요. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://calculatetaxifare.com/taxi/austin/",
-      "effective": "2026-04-12",
+      "note": "오스틴 택시 요금입니다. 오스틴은 2018년 시의회 결정으로 회사가 요금을 스스로 정합니다. 현지 회사 Austin Cab이 올린 값으로 처음 1/6마일 2.50달러, 그 뒤 1/6마일마다 0.40달러(마일당 2.40달러), 대기 시간당 29달러입니다. 공항에서 타면 1달러가 붙고 최저 13.10달러이며, 밤 9시~새벽 4시에는 승객 한 명마다 1달러를 더 받습니다(앱에는 넣지 않았습니다). 게시 날짜가 없으니 타기 전에 차에 붙은 요금표를 확인하세요.",
+      "source": "http://austincab.com/id16.html",
       "verified": "2026-12-22",
-      "confidence": "low",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Texas",
@@ -191383,23 +191465,28 @@
       "currency": "CHF",
       "symbol": "CHF",
       "decimals": 2,
-      "baseFare": 6,
+      "baseFare": 2.3,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
+          "uptoM": 8000,
+          "unitM": 21.74,
+          "fare": 0.1
+        },
+        {
           "uptoM": null,
-          "unitM": 25,
+          "unitM": 33.33,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 5.14,
+      "timeUnitSec": 5,
       "timeFare": 0.1,
-      "slowSpeedKmh": 17.5,
+      "slowSpeedKmh": 15.65,
       "surcharges": [],
-      "note": "프라우엔펠트 택시 요금의 참고용 값입니다(요금 비교 사이트 값): 기본 6프랑, km당 4프랑, 대기 시간당 70프랑. 공식 요금표가 없어 회사마다 다를 수 있으니 타기 전에 확인하세요.",
-      "source": "https://www.gobytaxi.com/europe/switzerland/frauenfeld",
-      "verified": "2026-12-21",
-      "confidence": "low",
+      "note": "프라우엔펠트 택시 요금입니다. 현지 회사 ILG Taxi는 거리가 아니라 시간으로 받습니다: 역에서 타면 기본 2.30프랑, 부르면 4.10프랑, 미리 예약하면 6.05프랑에 달리는 동안 분당 4.05프랑, 대기나 시속 15km 아래는 분당 1.20프랑. 앱은 회사가 올린 역 출발 예상 요금표(마을 100여 곳)에 맞춰 8km까지 km당 4.60프랑, 그 뒤 3.00프랑으로 환산한 어림값입니다. 예: 빈터투어 약 70프랑, 바인펠덴 약 70프랑.",
+      "source": "https://ilg-taxi.ch/tarife-abos.html",
+      "verified": "2026-12-22",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Thurgau",
@@ -191437,9 +191524,9 @@
       "timeFare": 1,
       "slowSpeedKmh": 15.39,
       "surcharges": [],
-      "note": "칼스크로나 택시 요금의 참고용 값입니다(요금 비교 사이트 값): 기본 59크로나, km당 18.5크로나, 시간당 462.5크로나. 거리와 시간 요금이 함께 붙습니다. 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
+      "note": "칼스크로나 택시 요금의 참고용 값입니다(요금 비교 사이트 값): 기본 59크로나, km당 18.5크로나, 시간당 462.5크로나. 거리와 시간 요금이 함께 붙습니다. 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요. 현지 회사 Rosen Taxi의 평일 낮 정액은 트로쇠 섬 안 109크로나, 륏케뷔 269크로나, 론네뷔 공항 725크로나입니다.",
       "source": "https://www.gobytaxi.com/europe/sweden/blekinge/karlskrona",
-      "verified": "2026-12-21",
+      "verified": "2026-12-22",
       "confidence": "low",
       "match": {
         "regions": [
@@ -191447,7 +191534,8 @@
           "Blekinge län"
         ],
         "regionDefault": true
-      }
+      },
+      "source2": "https://rosentaxi.se/"
     },
     {
       "id": "SE-UDDEVALLA",
@@ -191462,23 +191550,42 @@
       "symbol": "kr",
       "symbolAfter": true,
       "decimals": 0,
-      "baseFare": 57.5,
+      "baseFare": 49,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 37.31,
+          "unitM": 27.53,
           "fare": 1
         }
       ],
-      "timeUnitSec": 12,
+      "timeUnitSec": 5.22,
       "timeFare": 1,
-      "slowSpeedKmh": 11.19,
-      "surcharges": [],
-      "note": "우데발라 택시 요금의 참고용 값입니다(요금 비교 사이트 값): 기본 57.5크로나, km당 19.3크로나, 시간당 300크로나. 거리와 시간 요금이 함께 붙습니다. 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
-      "source": "https://www.gobytaxi.com/europe/sweden/vastra-gotaland/uddevalla",
-      "verified": "2026-12-21",
-      "confidence": "low",
+      "slowSpeedKmh": 18.99,
+      "surcharges": [
+        {
+          "name": "Övrig tid",
+          "startHour": 17,
+          "endHour": 8,
+          "percent": 20.08,
+          "baseFare": 54
+        },
+        {
+          "name": "Övrig tid (helg)",
+          "startHour": 8,
+          "endHour": 17,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 20.08,
+          "baseFare": 54
+        }
+      ],
+      "note": "우데발라 택시 요금입니다. 현지 회사 Uddevalla Taxi가 올린 값으로 평일 8~17시 기본 49크로나, km당 19.08크로나에 시간당 690크로나가 함께 붙고, 그 밖의 시간은 기본 54크로나, km당 23.50크로나, 시간당 805크로나입니다. 앱은 시간 요금을 평균 시속 40km로 환산해 km 요금에 합칩니다. 10km·15분 비교요금은 412크로나(그 밖의 시간 490크로나)입니다. 란드베테르 공항은 1,995크로나 정액입니다. 스웨덴은 회사마다 요금이 다르니 차 문의 비교요금(jämförpris)을 확인하세요.",
+      "source": "https://uddevallataxi.se/taxi-uddevalla-pris/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Västra Götaland County",
@@ -191502,23 +191609,43 @@
       "symbol": "€",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 3.9,
+      "baseFare": 4.5,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 40.16,
+          "unitM": 38.91,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 6.06,
+      "timeUnitSec": 6.12,
       "timeFare": 0.1,
-      "slowSpeedKmh": 23.86,
-      "surcharges": [],
-      "note": "로흐야 택시 요금의 참고용 값입니다(요금 비교 사이트 값): 기본 3.90유로, km당 1유로에 분당 0.99유로가 함께 붙습니다. 앱은 분당 요금을 평균 시속 40km로 환산해 km 요금에 합친 근사값입니다. 핀란드는 회사가 요금을 정하므로 타기 전에 가격표를 확인하세요.",
-      "source": "https://www.gobytaxi.com/europe/finland/lohja",
-      "verified": "2026-12-21",
-      "confidence": "low",
+      "slowSpeedKmh": 22.88,
+      "surcharges": [
+        {
+          "name": "Muu aika",
+          "startHour": 18,
+          "endHour": 6,
+          "percent": 7.78,
+          "baseFare": 8.2,
+          "minFare": 11.5
+        },
+        {
+          "name": "Muu aika (sunnuntai)",
+          "startHour": 6,
+          "endHour": 18,
+          "days": [
+            0
+          ],
+          "percent": 7.78,
+          "baseFare": 8.2,
+          "minFare": 11.5
+        }
+      ],
+      "note": "로흐야 택시 요금입니다. 현지 회사 IbuGo Taksi가 올린 값으로 월~토 6~18시 기본 4.50유로, km당 1.10유로에 분당 0.98유로가 함께 붙고, 그 밖의 시간은 기본 8.20유로, km당 1.15유로, 분당 1.08유로입니다(최저 11.50유로). 앱은 분당 요금을 평균 시속 40km로 환산해 km 요금에 합칩니다. 10km·15분에 30.20유로(그 밖의 시간 35.90유로)입니다. Menevä도 비슷합니다(기본 4.70·7.80유로, km당·분당 1.05유로). 핀란드는 회사마다 요금이 다릅니다.",
+      "source": "https://ibugotaksi.fi/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Uusimaa",
@@ -191528,7 +191655,9 @@
           "Lohja",
           "Lojo"
         ]
-      }
+      },
+      "minFare": 11.5,
+      "source2": "https://meneva.fi/fi/palvelualueet/uusimaa/lohja"
     },
     {
       "id": "HU-DEBRECEN",
@@ -200185,9 +200314,9 @@
       "slowSpeedKmh": 0,
       "surcharges": [],
       "note": "미조람주 정부가 정한 네 바퀴 택시 요금입니다(2026년 12월 1일부터): 처음 1km 65루피(전 55루피), 그 뒤 km당 55루피(전 45루피). 오토릭샤는 처음 1km 40루피, 그 뒤 km당 30루피이고, 오토바이 택시는 35루피, km당 25루피입니다. 대기·야간 요금은 확인하지 못해 넣지 않았습니다. 정해진 요금보다 더 받으면 단속 대상입니다.",
-      "source": "https://nenews.in/mizoram/mizoram-hikes-passenger-vehicle-fares-by-rs-5-new-rates-effective-december-1/72827/",
+      "source": "https://theaizawlpost.org/sta-in-taxi-rate-thar-a-siam-taxi-app-inziahluh-man-tibo/",
       "effective": "2026-12-01",
-      "verified": "2026-12-21",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "regions": [
