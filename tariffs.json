@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 729,
+  "version": 730,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -41848,21 +41848,65 @@
           "fare": 5.5
         }
       ],
-      "timeUnitSec": 3600,
-      "timeFare": 0,
-      "slowSpeedKmh": 0,
+      "timeUnitSec": 47.14,
+      "timeFare": 5.5,
+      "slowSpeedKmh": 7.64,
       "minFare": 175,
       "surcharges": [],
-      "note": "크르클라렐리 전체 택시 요금(참고용)입니다(2026-12-11 기준). 기본 120리라, km당 55리라, 최저 175리라입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.hemenhesap.com/arastirma/iller-arasi-taksi-ucretleri-2026",
-      "effective": "2026-12-11",
-      "confidence": "low",
+      "note": "크르클라렐리 시의회가 2026년 6월 2일 정한 택시 요금입니다(결정 110호): 기본 120리라, 100m마다 5.50리라(km당 55리라), 대기 1분 7리라, 최저 175리라. 기사들이 가을에 다시 올려 달라고 했지만 시의회는 2026년 11월에 결정을 미뤘습니다. 짐·호출 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.kirklareli.bel.tr/meclis-belge/meclis/karar/2026-06-aylik-karar.pdf",
+      "effective": "2026-06",
+      "confidence": "high",
       "match": {
         "regions": [
           "Kırklareli",
           "Kirklareli"
         ],
         "wholeRegion": true
+      },
+      "source2": "https://www.kirklareli.bel.tr/meclis-belge/meclis/karar/KgTocSICevD3NGUHZFTX52IrQuRJLCPLdDpTm1kV.pdf",
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "TR-LULEBURGAZ",
+      "country": "TR",
+      "region": "륄레부르가즈",
+      "regionEn": "LÜLEBURGAZ",
+      "population": 90899,
+      "lat": 41.40173,
+      "lng": 27.35746,
+      "radiusKm": 10,
+      "currency": "TRY",
+      "symbol": "₺",
+      "decimals": 2,
+      "baseFare": 100,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 6
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 6,
+      "slowSpeedKmh": 6,
+      "minFare": 200,
+      "surcharges": [],
+      "note": "륄레부르가즈 시의회가 2026년 10월 8일 정한 택시 요금입니다: 기본 100리라, 100m마다 6리라(km당 60리라), 대기 1분 6리라, 최저 200리라. 회의에서 시행일은 밝히지 않아, 옛 요금(7월 의결: 기본 80리라, km당 50리라, 최저 175리라)을 받는 택시가 있을 수 있습니다. 짐·호출 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.gorunumgazetesi.com.tr/haber/mecliste-gundem-yogun/",
+      "effective": "2026-10",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Kırklareli",
+          "Kirklareli"
+        ],
+        "cities": [
+          "Lüleburgaz",
+          "Luleburgaz"
+        ]
       }
     },
     {
@@ -189079,14 +189123,15 @@
       "timeFare": 0,
       "slowSpeedKmh": 0,
       "surcharges": [],
-      "note": "파푸아뉴기니 독립소비자경쟁위원회(ICCC)가 정한 전국 택시 최고 요금(2026년 10~12월 임시 요금): 기본요금 5키나 + km당 6.70키나(종전 4.40키나·5.90키나). 2027년 1월에 다시 조정될 예정이고, 실제로는 미터를 쓰지 않고 흥정하는 택시가 많습니다.",
+      "note": "파푸아뉴기니 독립소비자경쟁위원회(ICCC)가 정한 전국 택시 최고 요금입니다: 기본요금 5키나 + km당 6.70키나. 2026년 10월에 임시로 올린 요금인데, 위원회가 2027년에도 그대로 이어 간다고 밝혔습니다. 실제로는 미터를 쓰지 않고 흥정하는 택시가 많습니다.",
       "source": "https://iccc.gov.pg/2026/10/16/public-notice-adjustment-to-pmv-and-taxi-fares-for-all-licensed-routes-in-png/",
       "effective": "2026-10",
-      "verified": "2026-11-23",
+      "verified": "2026-12-22",
       "confidence": "high",
       "match": {
         "country": true
-      }
+      },
+      "source2": "https://www.thenational.com.pg/bus-and-taxi-fares-increase-to-remain-iccc/"
     },
     {
       "id": "GU-GUAM",
@@ -197946,21 +197991,21 @@
       "surcharges": [
         {
           "name": "Recargo nocturno",
-          "startHour": 19,
+          "startHour": 20,
           "endHour": 6,
           "flat": 1350
         },
         {
           "name": "Recargo dominical/festivo",
           "startHour": 6,
-          "endHour": 19,
+          "endHour": 20,
           "days": [
             0
           ],
           "flat": 1350
         }
       ],
-      "note": "아르메니아 택시의 2026년 공식 미터 요금입니다(Decreto 693): 기본 2,000페소, 80m 또는 대기 50초마다 164페소, 최소 6,600페소. 밤·일요일·공휴일에는 1,350페소를 더 받습니다(밤 시간은 이웃 도시처럼 19~6시로 가정). 시 밖으로 나가면 5,200페소를 더해 계산합니다. 시 외곽(3,550페소)과 공항(5,200페소) 추가금은 반영하지 않았습니다.",
+      "note": "아르메니아 택시의 2026년 공식 미터 요금입니다(Decreto 693): 기본 2,000페소, 80m 또는 대기 50초마다 164페소, 최소 6,600페소. 밤(20~6시)·일요일·공휴일에는 1,350페소를 더 받습니다. 시 밖으로 나가면 5,200페소를 더해 계산합니다. 시 외곽(3,550페소)과 공항(5,200페소) 추가금은 반영하지 않았습니다. 2027년 새 요금은 미터기를 다시 맞추고 봉인한 택시만 받을 수 있어, 그전까지는 이 요금을 냅니다.",
       "source": "https://taxiscootrafun.com/servicios/",
       "effective": "2026-01-02",
       "verified": "2026-12-22",
@@ -197997,22 +198042,28 @@
             "surcharges": [
               {
                 "name": "Recargo nocturno",
-                "startHour": 19,
+                "startHour": 20,
                 "endHour": 6,
                 "flat": 1500
               },
               {
                 "name": "Recargo dominical/festivo",
                 "startHour": 6,
-                "endHour": 19,
+                "endHour": 20,
                 "days": [
                   0
                 ],
                 "flat": 1500
               }
             ],
-            "source": "https://www.alerta.com.co/bolsillo/armenia-aumento-tarifas-taxi-bus-enero-2027-257253",
-            "note": "아르메니아 택시의 2027년 공식 미터 요금입니다(Decreto 379, 2026년 12월 22일): 기본 2,200페소, 80m 또는 대기 50초마다 192페소, 최소 7,200페소. 밤·일요일·공휴일에는 1,500페소를 더 받습니다(밤 시간은 이웃 도시처럼 19~6시로 가정). 시 밖으로 나가면 5,200페소를 더해 계산하는데, 이 금액은 2026년 값이고 2027년 금액은 확인하지 못했습니다. 시 외곽과 공항 추가금은 반영하지 않았습니다."
+            "source": "https://quindionoticias.com/aguantara-el-bolsillo-mas-alzas-en-armenia-el-bus-costara-3-500-y-la-carrera-minima-de-taxi-sera-de-7-200/",
+            "note": "아르메니아 택시의 2027년 공식 미터 요금입니다(Decreto 379, 2026년 12월 22일): 기본 2,200페소, 80m 또는 대기 50초마다 192페소, 최소 7,200페소. 밤(20~6시)·일요일·공휴일에는 1,500페소를 더 받습니다. 시 밖으로 나가면 5,700페소를 더해 계산합니다. 시 외곽(3,900페소), 공항(5,700페소), 무리요를 거쳐 공항에서 돌아올 때(1,800페소)의 추가금은 반영하지 않았습니다. 새 요금은 미터기를 다시 맞추고 봉인한 뒤 새 스티커를 붙인 택시만 받을 수 있고, 그전까지는 2026년 요금(기본 2,000페소, 80m마다 164페소, 최소 6,600페소)을 냅니다.",
+            "beyond": [
+              {
+                "name": "Recargo después del perímetro urbano",
+                "flat": 5700
+              }
+            ]
           }
         }
       ]
@@ -282510,6 +282561,99 @@
         "cities": [
           "Gualeguaychú",
           "Gualeguaychu"
+        ]
+      }
+    },
+    {
+      "id": "AR-VILLADOLORES",
+      "country": "AR",
+      "region": "비야돌로레스",
+      "regionEn": "VILLA DOLORES",
+      "population": 28009,
+      "lat": -31.94504,
+      "lng": -65.19025,
+      "radiusKm": 8,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 1890,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 135
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Tarifa nocturna",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 9.63,
+          "baseFare": 2025
+        }
+      ],
+      "note": "코르도바주 비야돌로레스 택시 요금입니다(시의회 의결, 2025년 12월 11일부터): 낮 기본 1,890페소, 100m마다 135페소. 밤 기본 2,025페소, 100m마다 148페소입니다. 밤 시간대는 기사에 없어 이 나라에서 흔한 22~6시로 넣었고, 대기 요금은 나와 있지 않아 더하지 않습니다. 2026년에 새로 정한 요금은 찾지 못했으니 지금은 더 비쌀 수 있습니다.",
+      "source": "https://elciudadanovd.com.ar/el-concejo-deliberante-aprobo-en-primera-lectura-el-presupuesto-y-la-tarifaria-2026/",
+      "effective": "2025-12-11",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Córdoba",
+          "Cordoba",
+          "Córdoba Province",
+          "Provincia de Córdoba"
+        ],
+        "cities": [
+          "Villa Dolores"
+        ]
+      }
+    },
+    {
+      "id": "AR-MERCEDES",
+      "country": "AR",
+      "region": "메르세데스(부에노스아이레스)",
+      "regionEn": "MERCEDES (BUENOS AIRES)",
+      "population": 63284,
+      "lat": -34.65072,
+      "lng": -59.43143,
+      "radiusKm": 9,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 1800,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 150
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "부에노스아이레스주 메르세데스 택시 요금입니다(시의회, 2025년 5월): 기본 1,800페소, 100m마다 150페소. 2025년 12월 지역 신문도 같은 값을 전하며 2026년 3월까지는 올리지 않는다고 했습니다. 그 뒤 새로 정한 요금은 찾지 못했으니 지금은 더 비쌀 수 있습니다. 대기 요금은 나와 있지 않아 더하지 않습니다.",
+      "source": "https://rmeridiano.com.ar/2025/12/03/la-semana-proxima-habria-una-resolucion-sobre-el-funcionamiento-de-uber/",
+      "source2": "https://rmeridiano.com.ar/2025/05/07/aprobaron-la-correccion-de-las-tarifas-de-taxis/",
+      "effective": "2025-05-07",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Buenos Aires",
+          "Buenos Aires Province",
+          "Provincia de Buenos Aires",
+          "Provincia del Buenos Aires"
+        ],
+        "cities": [
+          "Mercedes"
         ]
       }
     },
