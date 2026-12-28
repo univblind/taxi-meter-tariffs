@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 721,
+  "version": 722,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -36886,22 +36886,23 @@
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 74.07,
+          "unitM": 57.14,
           "fare": 1
         }
       ],
       "timeUnitSec": 30,
       "timeFare": 1,
-      "slowSpeedKmh": 8.89,
+      "slowSpeedKmh": 6.86,
       "surcharges": [],
-      "note": "메트로 마닐라 일반(흰색) 택시 LTFRB 요금: 기본요금 65페소(2026년 9월 28일부터 잠정 인상, 종전 50페소) + km당 13.50페소 + 주행 시간 1분당 2페소. 실제로는 거리와 시간 요금이 동시에 붙기 때문에 이 앱의 계산은 실제 미터기보다 낮게 나올 수 있으며, 공항 택시·통행료는 반영하지 못했습니다.",
+      "note": "필리핀 일반(흰색) 택시의 LTFRB 요금입니다: 기본요금 65페소(2026년 9월 28일부터 잠정 인상, 종전 50페소), km당 13.50페소, 이동 시간 1분당 2페소. 거리와 시간 요금이 달리는 내내 함께 붙으므로, 앱은 시내 평균 시속 30km로 달린다고 보고 둘을 합쳐 km당 17.50페소로 계산합니다. 길이 많이 막히면 실제 미터기가 조금 더 나올 수 있습니다. 공항 택시(노란색)와 통행료는 반영하지 않았습니다.",
       "source": "https://www.sunstar.com.ph/manila/ltfrb-sets-new-puv-rates-effective-sept-28",
       "effective": "2026-09-28",
-      "verified": "2026-11-21",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "country": true
-      }
+      },
+      "source2": "https://www.panaynews.net/commuters-feel-pinch-as-taxi-flag-down-fare-rises-to-p65/"
     },
     {
       "id": "IN-MUMBAI",
@@ -147551,6 +147552,100 @@
           "Enköping",
           "Strängnäs",
           "Knivsta"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "SE-NORRTALJE",
+      "country": "SE",
+      "region": "노르텔리에",
+      "regionEn": "NORRTÄLJE",
+      "population": 19365,
+      "lat": 59.75799,
+      "lng": 18.70496,
+      "radiusKm": 22,
+      "currency": "SEK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 65,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 34.25,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 1,
+      "slowSpeedKmh": 20.55,
+      "surcharges": [
+        {
+          "name": "Övrig tid vardagar 15-09",
+          "startHour": 15,
+          "endHour": 9,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "percent": 7.88,
+          "baseFare": 65,
+          "timePercent": 6
+        },
+        {
+          "name": "Övrig tid fredag 15-24",
+          "startHour": 15,
+          "endHour": 24,
+          "days": [
+            5
+          ],
+          "percent": 7.88,
+          "baseFare": 65,
+          "timePercent": 6
+        },
+        {
+          "name": "Övrig tid måndag 00-09",
+          "startHour": 0,
+          "endHour": 9,
+          "days": [
+            1
+          ],
+          "percent": 7.88,
+          "baseFare": 65,
+          "timePercent": 6
+        },
+        {
+          "name": "Helg",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            6,
+            0
+          ],
+          "percent": 7.88,
+          "baseFare": 65,
+          "timePercent": 6
+        }
+      ],
+      "note": "노르텔리에 택시(Roslagstaxi)의 공시 요금입니다(2026년 12월 확인): 평일 9~15시 기본 65크로나, km당 14.20크로나, 시간당 600크로나(10km·15분 357크로나). 그 밖의 시간은 기본 65크로나, km당 15.60크로나, 시간당 636크로나(380크로나). 부르는 곳에 따라 출장비가 붙을 수 있습니다. 거리와 시간 요금이 함께 붙습니다. 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
+      "source": "https://www.roslagstaxi.se/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Stockholm County",
+          "Stockholms län"
+        ],
+        "cities": [
+          "Norrtälje",
+          "Rimbo",
+          "Hallstavik",
+          "Älmsta",
+          "Kapellskär"
         ]
       }
     },
@@ -147966,25 +148061,26 @@
       "distanceTiers": [
         {
           "uptoM": 10000,
-          "unitM": 76.34,
+          "unitM": 37.45,
           "fare": 1
         },
         {
           "uptoM": null,
-          "unitM": 43.86,
+          "unitM": 27.47,
           "fare": 1
         }
       ],
       "timeUnitSec": 6.62,
       "timeFare": 1,
-      "slowSpeedKmh": 20,
+      "slowSpeedKmh": 20.37,
       "minFare": 137,
       "surcharges": [
         {
           "name": "Natt 00-06 +35%",
           "startHour": 0,
           "endHour": 6,
-          "percent": 35
+          "percent": 35,
+          "minFare": 185
         },
         {
           "name": "Lørdag 15-24 +35%",
@@ -147993,7 +148089,8 @@
           "days": [
             6
           ],
-          "percent": 35
+          "percent": 35,
+          "minFare": 185
         },
         {
           "name": "Søndag +35%",
@@ -148002,7 +148099,8 @@
           "days": [
             0
           ],
-          "percent": 35
+          "percent": 35,
+          "minFare": 185
         },
         {
           "name": "Lørdag 06-15 +30%",
@@ -148011,7 +148109,8 @@
           "days": [
             6
           ],
-          "percent": 30
+          "percent": 30,
+          "minFare": 178
         },
         {
           "name": "Kveld man-fre 18-24 +21%",
@@ -148024,13 +148123,14 @@
             4,
             5
           ],
-          "percent": 21
+          "percent": 21,
+          "minFare": 166
         }
       ],
-      "note": "노르웨이 경쟁청이 정한 택시 최고 요금입니다(2026년 12월 1일 시행: 길·승강장에서 탈 때 기본 62크로네, 10km까지 km당 13.10크로네, 그 뒤 km당 22.80크로네, 여기에 탄 시간만큼 시간당 544크로네가 함께 붙고, 최저 137크로네). 평일 저녁 21%, 밤·주말 30~35%, 공휴일 45%가 더 붙습니다. 이 상한은 인구 2만 명 미만이거나 인구 밀도가 낮은 지역에 적용됩니다. 그 밖의 큰 도시는 회사가 값을 자유롭게 정하므로 이보다 비쌀 수 있어, 그런 곳에서는 참고용으로만 보세요. 예약하면 기본요금이 104크로네까지 올라갑니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://lovdata.no/dokument/SF/forskrift/2010-09-30-1307",
+      "note": "노르웨이 경쟁청이 정한 택시 최고 요금입니다(2026년 12월 1일 시행): 길·승강장에서 탈 때 기본 62크로네, 10km까지 km당 13.10크로네, 그 뒤 km당 22.80크로네이고, 여기에 시간당 544크로네가 달리는 내내 함께 붙습니다. 최저 137크로네. 앱은 평균 시속 40km로 달린다고 보고 거리와 시간 요금을 합쳐 계산합니다. 평일 저녁 21%, 밤·주말 30~35%, 공휴일 45%가 더 붙습니다. 인구 2만 명이 넘고 집이 빽빽한 도시는 회사가 값을 자유롭게 정하지만, 트롬쇠처럼 이 최고 요금을 그대로 쓰는 회사도 많습니다. 예약하면 기본요금이 104크로네까지 올라갑니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://konkurransetilsynet.no/tema/drosje/prisregulering-og-maksimalpriser/",
       "effective": "2026-12-01",
-      "verified": "2026-12-20",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "country": true,
@@ -148038,7 +148138,8 @@
           "Strömstad",
           "Karesuando"
         ]
-      }
+      },
+      "source2": "https://tromso-taxi.no/takster/"
     },
     {
       "id": "DK-COPENHAGEN",
@@ -168449,6 +168550,10 @@
           "Pea Ridge",
           "Centerton",
           "Cave Springs"
+        ],
+        "exclude": [
+          "Benton",
+          "Cave City"
         ]
       }
     },
@@ -187882,10 +187987,10 @@
       "slowSpeedKmh": 0,
       "minFare": 1000,
       "surcharges": [],
-      "note": "브라자빌 시내 택시(쿠르스, 차 한 대)는 시내 어디든 한 번에 1,000세파프랑입니다. 정부와 운수업자 연합이 2024-07-29 회의에서 이 요금을 그대로 두기로 정했습니다 (버스 150프랑). 거리와 상관없는 정액이라 미터는 1,000프랑에서 움직이지 않습니다.",
-      "source": "https://fr.allafrica.com/stories/202407300189.html",
-      "effective": "2024-07-29",
-      "verified": "2026-11-22",
+      "note": "브라자빌 시내 택시(쿠르스, 차 한 대)는 시내 어디든 한 번에 1,000세파프랑입니다. 정부와 운수업자들이 2026년 2월 25일에도 이 요금을 그대로 두기로 했습니다 (버스 150프랑). 거리와 상관없는 정액이라 미터는 1,000프랑에서 움직이지 않습니다.",
+      "source": "https://www.aci.cg/congo-societe-le-transport-en-commun-maintenu-a-150-fcfa-et-le-taxi-a-1000-fcfa/",
+      "effective": "2026-02-25",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "country": true
@@ -199665,10 +199770,10 @@
       "slowSpeedKmh": 23.08,
       "minFare": 1,
       "surcharges": [],
-      "note": "오만 교통통신부 장관 결정(2018년 12월 발표, 관보 게재 6개월 뒤 시행)에 따른 주황·흰색 택시 미터 요금: 기본 300바이사, km당 130바이사, 대기 분당 50바이사(처음 5분 무료), 최소 1리알. 공항 택시와 앱 호출 요금은 다릅니다.",
+      "note": "오만 교통통신부 장관 결정(2018년 12월 발표, 관보 게재 6개월 뒤 시행)에 따른 주황·흰색 택시 미터 요금: 기본 300바이사, km당 130바이사, 대기 분당 50바이사(처음 5분 무료), 최소 1리알. 공항에서 앱(OTaxi·Oman Taxi)으로 부르는 택시는 기본 1.5리알에 km당 250바이사로 더 비쌉니다(2023년 10월부터, 반영하지 않음).",
       "source": "https://www.omanobserver.om/article/40730/Front Stories/300-baisa-starting-fare-in-orange-taxis",
       "effective": "2019",
-      "verified": "2026-11-22",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "region": "무스카트",
       "regionEn": "MUSCAT",
@@ -200790,7 +200895,7 @@
       "timeFare": 1,
       "slowSpeedKmh": 25,
       "surcharges": [],
-      "note": "아이티 사회노동부가 정한 공식 요금은 정해진 길을 다니는 합승 택시(publique)의 1인 요금입니다(2026-04-02 시행, 포르토프랭스 시내 택시 1회 125구르드, 탭탭 노선 50~115구르드). 택시 한 대를 통째로 빌리는 운행(샤르테)은 법으로 정한 요금이 없어 타기 전에 흥정하므로, 이용자 제보 평균을 참고값으로 씁니다: 기본 약 50구르드 + 1km당 52.4구르드, 대기 1시간 2,620구르드. 치안 상황에 따라 실제 요금 차이가 매우 큽니다.",
+      "note": "아이티 사회노동부가 정한 공식 요금은 정해진 길을 다니는 합승 택시(publique)의 1인 요금입니다(2026년 4월 2일 시행, 8월 10일 다시 공고, 포르토프랭스 시내 택시 1회 125구르드, 탭탭 노선 50~115구르드). 택시 한 대를 통째로 빌리는 운행(샤르테)은 법으로 정한 요금이 없어 타기 전에 흥정하므로, 이용자 제보 평균을 참고값으로 씁니다: 기본 약 50구르드 + 1km당 52.4구르드, 대기 1시간 2,620구르드. 치안 상황에 따라 실제 요금 차이가 매우 큽니다.",
       "source": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Haiti&displayCurrency=HTG",
       "effective": "2026-04-02",
       "confidence": "low",
@@ -200801,7 +200906,8 @@
       },
       "lat": 18.5944,
       "lng": -72.3074,
-      "radiusKm": 40
+      "radiusKm": 40,
+      "verified": "2026-12-22"
     },
     {
       "id": "BS-NASSAU",
@@ -211884,11 +211990,11 @@
           "timePercent": 10
         }
       ],
-      "note": "셰브데·리드셰핑·스카라·팔셰핑 택시 요금의 참고용 값입니다(택시 회사 공시): 평일 6~18시 기본 62크로나, km당 32크로나, 시간당 600크로나. 밤과 주말은 기본 65크로나, km당 34크로나, 시간당 660크로나. 거리와 시간 요금이 함께 붙습니다(10km·15분 약 532크로나). 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
+      "note": "셰브데·리드셰핑·스카라·팔셰핑 택시 회사들의 공시 요금입니다(2026년 12월 확인): 평일 6~18시 기본 62크로나, km당 32크로나, 시간당 600크로나. 밤과 주말은 기본 65크로나, km당 34크로나, 시간당 660크로나. 거리와 시간 요금이 함께 붙습니다(10km·15분 약 532크로나). 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
       "source": "https://taxiskovde.se/priser/",
       "source2": "https://taxilidkoping.se/priser/",
       "verified": "2026-12-22",
-      "confidence": "low",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Västra Götaland County",
@@ -211899,7 +212005,8 @@
           "Lidköping",
           "Skara",
           "Falköping",
-          "Götene"
+          "Götene",
+          "Mariestad"
         ]
       }
     },
@@ -212018,42 +212125,44 @@
       "symbol": "kr",
       "symbolAfter": true,
       "decimals": 0,
-      "baseFare": 55,
+      "baseFare": 70,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 50,
+          "unitM": 30.77,
           "fare": 1
         }
       ],
-      "timeUnitSec": 3600,
-      "timeFare": 0,
-      "slowSpeedKmh": 0,
+      "timeUnitSec": 7.2,
+      "timeFare": 1,
+      "slowSpeedKmh": 15.38,
       "surcharges": [
         {
-          "name": "Övrig tid",
+          "name": "Kväll/natt 18-06",
           "startHour": 18,
           "endHour": 6,
-          "percent": 15,
-          "baseFare": 55
+          "percent": 9.23,
+          "baseFare": 80,
+          "timePercent": 8
         },
         {
-          "name": "Helg (holidays)",
+          "name": "Helg lör-sön",
           "startHour": 0,
           "endHour": 24,
           "days": [
-            0,
-            6
+            6,
+            0
           ],
-          "percent": 15,
-          "baseFare": 55
+          "percent": 9.23,
+          "baseFare": 80,
+          "timePercent": 8
         }
       ],
-      "note": "크리스티안스타드 택시 요금의 참고용 값입니다(택시 크리스티안스타드 공시): 6~18시 기본 55크로나, km당 20크로나. 그 밖의 시간은 km당 23크로나, 큰 명절은 기본 70크로나, km당 25크로나. 시 안에서는 시간 요금 없는 고정 방식입니다. 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
-      "source": "https://taxikristianstad.se/",
-      "verified": "2026-12-21",
-      "confidence": "low",
+      "note": "크리스티안스타드에서 다니는 TaxiDennis의 공시 요금입니다(2026년 12월 확인): 평일 6~18시 기본 70크로나, km당 20크로나, 시간당 500크로나. 밤과 주말은 80크로나·22크로나·540크로나, 큰 명절은 90크로나·24크로나·580크로나(반영하지 않음). 다른 회사 Taxi Kristianstad는 시간 요금 없이 기본 55크로나, km당 20~23크로나를 공시했습니다(오래된 표). 거리와 시간 요금이 함께 붙습니다. 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
+      "source": "https://www.taxidennis.se/priser",
+      "verified": "2026-12-22",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Skåne County",
@@ -212065,7 +212174,8 @@
           "Hammarslund",
           "Färlöv"
         ]
-      }
+      },
+      "source2": "https://taxikristianstad.se/"
     },
     {
       "id": "SE-HELSINGBORG",
@@ -212085,18 +212195,18 @@
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 28.57,
+          "unitM": 25.16,
           "fare": 1
         }
       ],
-      "timeUnitSec": 6,
+      "timeUnitSec": 9.23,
       "timeFare": 1,
-      "slowSpeedKmh": 17.14,
+      "slowSpeedKmh": 9.81,
       "surcharges": [],
-      "note": "헬싱보리 택시 요금의 참고용 값입니다(요금 비교 사이트 값): 기본 60크로나, km당 20크로나, 시간당 600크로나. 전화로 부르면 기본 30크로나, km당 14크로나, 시간당 240크로나를 받는다고 공시한 싼 회사(Taxi Cab)도 있습니다. 거리와 시간 요금이 함께 붙습니다. 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
-      "source": "https://www.taxipris.com/europe/sweden/skane/helsingborg",
-      "verified": "2026-12-21",
-      "confidence": "low",
+      "note": "스코네 지역을 다니는 택시 회사(Önnestad Taxi 등)의 공시 요금입니다(2026년 4월 갱신): 하루 종일 기본 60크로나, km당 30크로나, 시간당 390크로나(10km·15분 약 458크로나). 전화로 부르면 기본 30크로나, km당 14크로나, 시간당 240크로나를 받는다고 공시한 싼 회사(Taxi Cab)도 있습니다. 거리와 시간 요금이 함께 붙습니다. 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
+      "source": "https://onnestadtaxi.se/vanliga-fragor/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Skåne County",
@@ -213165,6 +213275,814 @@
           "Fredrikstad"
         ]
       }
+    },
+    {
+      "id": "NO-VESTFOLD",
+      "country": "NO",
+      "region": "산네피오르·퇸스베르그(토르프 공항)",
+      "regionEn": "SANDEFJORD  TØNSBERG  TORP",
+      "lat": 59.2,
+      "lng": 10.31,
+      "radiusKm": 25,
+      "currency": "NOK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 99,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 10000,
+          "unitM": 39.41,
+          "fare": 1
+        },
+        {
+          "uptoM": null,
+          "unitM": 28.92,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 6.98,
+      "timeFare": 1,
+      "slowSpeedKmh": 20.31,
+      "minFare": 136,
+      "surcharges": [
+        {
+          "name": "Kveld man-fre 18-24 +25%",
+          "startHour": 18,
+          "endHour": 24,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "percent": 25
+        },
+        {
+          "name": "Man-fre 04-06 +35%",
+          "startHour": 4,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "percent": 35
+        },
+        {
+          "name": "Lørdag 04-18 +35%",
+          "startHour": 4,
+          "endHour": 18,
+          "days": [
+            6
+          ],
+          "percent": 35
+        },
+        {
+          "name": "Natt 00-04 +40%",
+          "startHour": 0,
+          "endHour": 4,
+          "percent": 40
+        },
+        {
+          "name": "Lørdag 18-24 +40%",
+          "startHour": 18,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "percent": 40
+        },
+        {
+          "name": "Søndag +40%",
+          "startHour": 4,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 40
+        }
+      ],
+      "note": "산네피오르·퇸스베르그·토르프 공항 일대에서 다니는 Vestfold TAXI-LINE의 공시 요금입니다(2026년 10월 25일 개정): 기본 99크로네, 10km까지 km당 12.49크로네, 그 뒤 km당 21.69크로네, 분당 8.59크로네, 최저 136크로네. 평일 저녁 25%, 평일 새벽 4~6시와 토요일 낮 35%, 자정~4시와 토요일 저녁·일요일 40%, 공휴일 50%가 더 붙습니다(공휴일은 반영하지 않음). 거리와 시간 요금이 달리는 내내 함께 붙으므로, 앱은 평균 시속 40km로 달린다고 보고 둘을 합쳐 계산합니다. 노르웨이 도시는 회사가 요금을 스스로 정하니, 타기 전에 차에 붙은 8km·13분 비교요금(jamførpris)을 확인하세요.",
+      "source": "https://www.vestfold-taxiline.no/takster",
+      "effective": "2026-10-25",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Vestfold",
+          "Vestfold og Telemark"
+        ],
+        "cities": [
+          "Sandefjord",
+          "Tønsberg",
+          "Stokke",
+          "Sem",
+          "Torp",
+          "Andebu",
+          "Nøtterøy",
+          "Færder",
+          "Tjøme",
+          "Årøysund",
+          "Melsomvik",
+          "Horten",
+          "Åsgårdstrand",
+          "Skoppum",
+          "Larvik",
+          "Stavern",
+          "Holmestrand"
+        ],
+        "exclude": [
+          "Sande"
+        ]
+      },
+      "population": 119732
+    },
+    {
+      "id": "NO-HAUGESUND",
+      "country": "NO",
+      "region": "하우게순",
+      "regionEn": "HAUGESUND",
+      "lat": 59.41378,
+      "lng": 5.268,
+      "radiusKm": 14,
+      "currency": "NOK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 75,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 30.2,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 5.48,
+      "timeFare": 1,
+      "slowSpeedKmh": 19.82,
+      "minFare": 128,
+      "surcharges": [
+        {
+          "name": "KVELD man-fre 18-24",
+          "startHour": 18,
+          "endHour": 24,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "percent": 21.02,
+          "baseFare": 91,
+          "minFare": 155,
+          "timePercent": 21.02
+        },
+        {
+          "name": "NATT 00-06",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "percent": 35.02,
+          "baseFare": 102,
+          "minFare": 173,
+          "timePercent": 35.01
+        },
+        {
+          "name": "HELG",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            6,
+            0
+          ],
+          "percent": 35.02,
+          "baseFare": 102,
+          "minFare": 173,
+          "timePercent": 35.01
+        }
+      ],
+      "note": "하우게순 택시(Haugesund Taxi)의 공시 요금입니다(1~4인, 2024년 3월 1일부터, 2026년 12월에도 회사 누리집에 이 표가 실려 있음): 평일 6~18시 기본 75크로네, km당 16.70크로네, 분당 10.94크로네, 최저 128크로네. 평일 저녁은 91·20.21·13.24(최저 155), 밤·주말은 102·22.55·14.77(최저 173), 공휴일은 109·24.22·15.87(최저 186, 반영하지 않음)입니다. 통행료 몫 13크로네가 따로 붙습니다(반영하지 않음). 거리와 시간 요금이 달리는 내내 함께 붙으므로, 앱은 평균 시속 40km로 달린다고 보고 둘을 합쳐 계산합니다. 노르웨이 도시는 회사가 요금을 스스로 정하니, 타기 전에 차에 붙은 8km·13분 비교요금(jamførpris)을 확인하세요.",
+      "source": "https://www.haugesundtaxi.no/priser",
+      "effective": "2024-03-01",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Rogaland"
+        ],
+        "cities": [
+          "Haugesund",
+          "Karmøy",
+          "Kopervik",
+          "Åkrehamn",
+          "Vormedal"
+        ]
+      },
+      "population": 40321
+    },
+    {
+      "id": "NO-MOSS",
+      "country": "NO",
+      "region": "모스",
+      "regionEn": "MOSS",
+      "lat": 59.43403,
+      "lng": 10.65771,
+      "radiusKm": 14,
+      "currency": "NOK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 78,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 29.18,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 5.31,
+      "timeFare": 1,
+      "slowSpeedKmh": 19.8,
+      "minFare": 132,
+      "surcharges": [
+        {
+          "name": "Kveld man-fre 18-24",
+          "startHour": 18,
+          "endHour": 24,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "percent": 21.06,
+          "baseFare": 78,
+          "minFare": 160,
+          "timePercent": 21.13
+        },
+        {
+          "name": "Natt 00-06",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "percent": 30.07,
+          "baseFare": 78,
+          "minFare": 172,
+          "timePercent": 30.15
+        },
+        {
+          "name": "Lørdag 06-15",
+          "startHour": 6,
+          "endHour": 15,
+          "days": [
+            6
+          ],
+          "percent": 21.06,
+          "baseFare": 78,
+          "minFare": 160,
+          "timePercent": 21.13
+        },
+        {
+          "name": "Helg lørdag 15-24",
+          "startHour": 15,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "percent": 30.07,
+          "baseFare": 78,
+          "minFare": 172,
+          "timePercent": 30.15
+        },
+        {
+          "name": "Søndag",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 30.07,
+          "baseFare": 78,
+          "minFare": 172,
+          "timePercent": 30.15
+        }
+      ],
+      "note": "모스 택시(Moss Taxi)의 공시 요금입니다(1~4인, 2026년 5월 갱신된 회사 요금표): 평일 6~18시 기본 78크로네, km당 17.30크로네, 분당 11.31크로네, 최저 132크로네. 평일 저녁과 토요일 6~15시는 km당 20.93·분당 13.70(최저 160), 밤과 토요일 15시 이후는 22.49·14.72(최저 172), 공휴일은 기본 113에 25.09·16.41(최저 191, 반영하지 않음)입니다. 일요일은 표에 따로 적혀 있지 않아 주말 요금으로 계산합니다. 거리와 시간 요금이 달리는 내내 함께 붙으므로, 앱은 평균 시속 40km로 달린다고 보고 둘을 합쳐 계산합니다. 노르웨이 도시는 회사가 요금을 스스로 정하니, 타기 전에 차에 붙은 8km·13분 비교요금(jamførpris)을 확인하세요.",
+      "source": "https://mosstaxi.no/priser/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Østfold",
+          "Viken"
+        ],
+        "cities": [
+          "Moss",
+          "Rygge",
+          "Ryggebyen",
+          "Råde",
+          "Karlshus",
+          "Våler",
+          "Son"
+        ]
+      },
+      "population": 49668
+    },
+    {
+      "id": "NO-ARENDAL",
+      "country": "NO",
+      "region": "아렌달·그림스타",
+      "regionEn": "ARENDAL  GRIMSTAD",
+      "lat": 58.41,
+      "lng": 8.69,
+      "radiusKm": 20,
+      "currency": "NOK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 85,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 31.7,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 6.45,
+      "timeFare": 1,
+      "slowSpeedKmh": 17.69,
+      "minFare": 145,
+      "surcharges": [
+        {
+          "name": "Man-fre 20-24",
+          "startHour": 20,
+          "endHour": 24,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "percent": 31.06,
+          "baseFare": 110,
+          "minFare": 205,
+          "timePercent": 33.33
+        },
+        {
+          "name": "Natt 00-06",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "percent": 31.06,
+          "baseFare": 110,
+          "minFare": 205,
+          "timePercent": 33.33
+        },
+        {
+          "name": "Lør-søn",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            6,
+            0
+          ],
+          "percent": 31.06,
+          "baseFare": 110,
+          "minFare": 205,
+          "timePercent": 33.33
+        }
+      ],
+      "note": "아렌달·그림스타 택시(Arendal & Grimstad Taxi)의 공시 요금입니다(1~4인, 2026년 6월 갱신된 회사 요금표): 평일 6~20시 기본 85크로네, km당 17.60크로네, 분당 9.30크로네, 최저 145크로네. 밤과 주말은 기본 110크로네, km당 22.75크로네, 분당 12.40크로네, 최저 205크로네. 공휴일은 125·26.90·14.50(최저 260, 반영하지 않음). 통행료·배삯은 따로 붙습니다. 거리와 시간 요금이 달리는 내내 함께 붙으므로, 앱은 평균 시속 40km로 달린다고 보고 둘을 합쳐 계산합니다. 노르웨이 도시는 회사가 요금을 스스로 정하니, 타기 전에 차에 붙은 8km·13분 비교요금(jamførpris)을 확인하세요.",
+      "source": "https://www.itaxi.no/priser/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Agder",
+          "Aust-Agder"
+        ],
+        "cities": [
+          "Arendal",
+          "Grimstad",
+          "Fevik"
+        ]
+      },
+      "population": 54933
+    },
+    {
+      "id": "NO-LILLESTROM",
+      "country": "NO",
+      "region": "릴레스트룀·뢰렌스코그(네드레 로메리케)",
+      "regionEn": "LILLESTRØM  LØRENSKOG",
+      "lat": 59.95597,
+      "lng": 11.04918,
+      "radiusKm": 14,
+      "currency": "NOK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 95,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 29.99,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 7.58,
+      "timeFare": 1,
+      "slowSpeedKmh": 14.25,
+      "minFare": 139,
+      "surcharges": [
+        {
+          "name": "Kveld/natt man-tor 17-06",
+          "startHour": 17,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "percent": 25.04,
+          "baseFare": 103,
+          "minFare": 147,
+          "timePercent": 25.25
+        },
+        {
+          "name": "Kveld fre 17-22",
+          "startHour": 17,
+          "endHour": 22,
+          "days": [
+            5
+          ],
+          "percent": 25.04,
+          "baseFare": 103,
+          "minFare": 147,
+          "timePercent": 25.25
+        },
+        {
+          "name": "Dag lørdag 06-22",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            6
+          ],
+          "percent": 25.04,
+          "baseFare": 103,
+          "minFare": 147,
+          "timePercent": 25.25
+        },
+        {
+          "name": "Dag søndag 06-24",
+          "startHour": 6,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 25.04,
+          "baseFare": 103,
+          "minFare": 147,
+          "timePercent": 25.25
+        },
+        {
+          "name": "Natt til mandag 00-06",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1
+          ],
+          "percent": 25.04,
+          "baseFare": 103,
+          "minFare": 147,
+          "timePercent": 25.25
+        },
+        {
+          "name": "Natt helg fre-lør 22-06",
+          "startHour": 22,
+          "endHour": 6,
+          "days": [
+            5,
+            6
+          ],
+          "percent": 45.1,
+          "baseFare": 138,
+          "minFare": 170,
+          "timePercent": 45.33
+        }
+      ],
+      "note": "릴레스트룀·뢰렌스코그 일대 택시(Nedre Romerike Taxi, 02000)의 공시 요금입니다(1~4인, 바로 부르는 경우, 2026년 7월 5일부터): 평일 6~17시 기본 95크로네, km당 21.46크로네, 분당 7.92크로네, 최저 139크로네. 저녁·밤·주말은 103·26.81·9.92(최저 147), 금·토요일 22시 이후는 138·31.11·11.51(최저 170), 공휴일은 132·34.32·12.68(최저 186, 반영하지 않음). 미리 예약하면 기본요금이 더 높습니다. 거리와 시간 요금이 달리는 내내 함께 붙으므로, 앱은 평균 시속 40km로 달린다고 보고 둘을 합쳐 계산합니다. 노르웨이 도시는 회사가 요금을 스스로 정하니, 타기 전에 차에 붙은 8km·13분 비교요금(jamførpris)을 확인하세요.",
+      "source": "https://www.02000.no/takster-taxi-02000-asker-og-brum",
+      "effective": "2026-07-05",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Akershus",
+          "Viken"
+        ],
+        "cities": [
+          "Lillestrøm",
+          "Lørenskog",
+          "Strømmen",
+          "Nittedal",
+          "Rotnes",
+          "Rælingen",
+          "Skedsmokorset",
+          "Kjeller",
+          "Fjerdingby",
+          "Fetsund",
+          "Sørumsand"
+        ]
+      }
+    },
+    {
+      "id": "NO-ASKER",
+      "country": "NO",
+      "region": "아스케르·베룸(산비카)",
+      "regionEn": "ASKER  BÆRUM  SANDVIKA",
+      "lat": 59.87,
+      "lng": 10.49,
+      "radiusKm": 14,
+      "currency": "NOK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 97,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 31.59,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 6.2,
+      "timeFare": 1,
+      "slowSpeedKmh": 18.33,
+      "minFare": 145,
+      "surcharges": [
+        {
+          "name": "Kveld/natt man-tor 17-07",
+          "startHour": 17,
+          "endHour": 7,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "percent": 18.97,
+          "baseFare": 115,
+          "minFare": 173,
+          "timePercent": 18.92
+        },
+        {
+          "name": "Kveld fre 17-22",
+          "startHour": 17,
+          "endHour": 22,
+          "days": [
+            5
+          ],
+          "percent": 18.97,
+          "baseFare": 115,
+          "minFare": 173,
+          "timePercent": 18.92
+        },
+        {
+          "name": "Lørdag 07-22",
+          "startHour": 7,
+          "endHour": 22,
+          "days": [
+            6
+          ],
+          "percent": 18.97,
+          "baseFare": 115,
+          "minFare": 173,
+          "timePercent": 18.92
+        },
+        {
+          "name": "Søndag 07-24",
+          "startHour": 7,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 18.97,
+          "baseFare": 115,
+          "minFare": 173,
+          "timePercent": 18.92
+        },
+        {
+          "name": "Natt til mandag 00-07",
+          "startHour": 0,
+          "endHour": 7,
+          "days": [
+            1
+          ],
+          "percent": 18.97,
+          "baseFare": 115,
+          "minFare": 173,
+          "timePercent": 18.92
+        },
+        {
+          "name": "Natt helg fre-lør 22-07",
+          "startHour": 22,
+          "endHour": 7,
+          "days": [
+            5,
+            6
+          ],
+          "percent": 35.44,
+          "baseFare": 115,
+          "minFare": 206,
+          "timePercent": 27.92
+        }
+      ],
+      "note": "아스케르·베룸 택시(Asker og Bærum Taxi, 02000)의 공시 요금입니다(1~4인, 바로 부르는 경우, 2026년 9월 14일부터): 평일 7~17시 기본 97크로네, km당 17.15크로네, 분당 9.67크로네, 최저 145크로네. 저녁·밤·주말은 115·20.41·11.50(최저 173), 금·토요일 22시 이후는 115·24.32·12.37(최저 206), 공휴일은 155·27.44·15.47(최저 232, 반영하지 않음). 미리 예약하면 기본요금이 더 높습니다. 거리와 시간 요금이 달리는 내내 함께 붙으므로, 앱은 평균 시속 40km로 달린다고 보고 둘을 합쳐 계산합니다. 노르웨이 도시는 회사가 요금을 스스로 정하니, 타기 전에 차에 붙은 8km·13분 비교요금(jamførpris)을 확인하세요.",
+      "source": "https://www.02000.no/takster-taxi-02000-asker-og-brum",
+      "effective": "2026-09-14",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Akershus",
+          "Viken"
+        ],
+        "cities": [
+          "Asker",
+          "Bærum",
+          "Sandvika",
+          "Lysaker",
+          "Fornebu",
+          "Høvik",
+          "Jar",
+          "Skui",
+          "Billingstad",
+          "Slependen",
+          "Blakstad",
+          "Røyken",
+          "Heggedal",
+          "Sætre",
+          "Tofte"
+        ]
+      }
+    },
+    {
+      "id": "NO-SARPSBORG",
+      "country": "NO",
+      "region": "사릅스보르그·할덴",
+      "regionEn": "SARPSBORG  HALDEN",
+      "lat": 59.28391,
+      "lng": 11.10962,
+      "radiusKm": 12,
+      "currency": "NOK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 97,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 31.59,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 6.2,
+      "timeFare": 1,
+      "slowSpeedKmh": 18.33,
+      "minFare": 145,
+      "surcharges": [
+        {
+          "name": "Kveld/natt man-tor 17-07",
+          "startHour": 17,
+          "endHour": 7,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "percent": 18.97,
+          "baseFare": 115,
+          "minFare": 173,
+          "timePercent": 18.92
+        },
+        {
+          "name": "Kveld fre 17-22",
+          "startHour": 17,
+          "endHour": 22,
+          "days": [
+            5
+          ],
+          "percent": 18.97,
+          "baseFare": 115,
+          "minFare": 173,
+          "timePercent": 18.92
+        },
+        {
+          "name": "Lørdag 07-22",
+          "startHour": 7,
+          "endHour": 22,
+          "days": [
+            6
+          ],
+          "percent": 18.97,
+          "baseFare": 115,
+          "minFare": 173,
+          "timePercent": 18.92
+        },
+        {
+          "name": "Søndag 07-24",
+          "startHour": 7,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 18.97,
+          "baseFare": 115,
+          "minFare": 173,
+          "timePercent": 18.92
+        },
+        {
+          "name": "Natt til mandag 00-07",
+          "startHour": 0,
+          "endHour": 7,
+          "days": [
+            1
+          ],
+          "percent": 18.97,
+          "baseFare": 115,
+          "minFare": 173,
+          "timePercent": 18.92
+        },
+        {
+          "name": "Natt helg fre-lør 22-07",
+          "startHour": 22,
+          "endHour": 7,
+          "days": [
+            5,
+            6
+          ],
+          "percent": 35.44,
+          "baseFare": 115,
+          "minFare": 206,
+          "timePercent": 27.92
+        }
+      ],
+      "note": "외스트폴 지역 택시(TAXI 02000 Østfold)의 공시 요금입니다(1~4인, 바로 부르는 경우, 2026년 9월 14일부터): 평일 7~17시 기본 97크로네, km당 17.15크로네, 분당 9.67크로네, 최저 145크로네. 저녁·밤·주말은 115·20.41·11.50(최저 173), 금·토요일 22시 이후는 115·24.32·12.37(최저 206), 공휴일은 155·27.44·15.47(최저 232, 반영하지 않음). 미리 예약하면 기본요금이 더 높습니다. 거리와 시간 요금이 달리는 내내 함께 붙으므로, 앱은 평균 시속 40km로 달린다고 보고 둘을 합쳐 계산합니다. 노르웨이 도시는 회사가 요금을 스스로 정하니, 타기 전에 차에 붙은 8km·13분 비교요금(jamførpris)을 확인하세요.",
+      "source": "https://www.02000.no/takster-taxi-02000-asker-og-brum",
+      "effective": "2026-09-14",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Østfold",
+          "Viken"
+        ],
+        "cities": [
+          "Sarpsborg",
+          "Halden",
+          "Skjeberg",
+          "Rakkestad"
+        ],
+        "exclude": [
+          "Skjærhalden"
+        ]
+      },
+      "population": 81008
     },
     {
       "id": "US-ELPASO",
@@ -275248,7 +276166,7 @@
       "timeFare": 0,
       "slowSpeedKmh": 0,
       "surcharges": [],
-      "note": "수바우키 시의회가 2021년 말에 정한 요금입니다(2022년부터): 첫 1km까지 10즈워티, 이후 km당 3즈워티. 밤·휴일 요금과 대기 요금은 확인하지 못해 넣지 않았으니, 밤과 일요일에는 이보다 더 나옵니다(폴란드에서는 보통 1.5배). 그 뒤 올랐는지는 확인하지 못했습니다.",
+      "note": "수바우키 시의회가 2021년 말에 정한 요금입니다(2022년부터): 첫 1km까지 10즈워티, 이후 km당 3즈워티. 밤·휴일 요금과 대기 요금은 확인하지 못해 넣지 않았으니, 밤과 일요일에는 이보다 더 나옵니다(폴란드에서는 보통 1.5배). 시의회가 2026년 11월 25일 최고 요금 제도를 없애 앞으로는 회사가 요금을 정하므로 더 비쌀 수 있습니다. 차에 붙은 요금표를 확인하세요.",
       "source": "https://www.suwalki24.pl/mobile/article/1,w-suwalkach-od-2022-roku-drozej-za-parkowanie-przejazdy-autobusami-i-taksowkami-za-odbior-smieci",
       "effective": "2022",
       "verified": "2026-12-22",
@@ -282118,6 +283036,10 @@
         "exclude": [
           "Bridge"
         ]
+      },
+      "review": {
+        "on": "2027-06-01",
+        "why": "와이트섬 의회가 요금 전면 재검토 중 — 2027년 6월 무렵 새 요금 가능"
       }
     },
     {
@@ -299455,7 +300377,7 @@
       "timeFare": 1,
       "slowSpeedKmh": 15.38,
       "surcharges": [],
-      "note": "쿵엘브 택시 요금의 참고용 값입니다(Taxi Väst 공시를 검색 결과로 확인): 요금 1은 기본 39크로나, km당 16크로나, 시간당 400크로나(10km·15분 약 299크로나), 요금 2는 km당 18.20크로나, 시간당 440크로나(약 331크로나)입니다. 요금 2가 언제 적용되는지 확인하지 못해 앱은 요금 1로 계산합니다. 거리와 시간 요금이 함께 붙습니다. 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
+      "note": "쿵엘브 택시 요금의 참고용 값입니다(Taxi Väst가 공시했던 값, 2026년 12월 현재 회사 누리집이 닫혀 새 값은 확인하지 못함): 요금 1은 기본 39크로나, km당 16크로나, 시간당 400크로나(10km·15분 약 299크로나), 요금 2는 km당 18.20크로나, 시간당 440크로나(약 331크로나)입니다. 요금 2가 언제 적용되는지 확인하지 못해 앱은 요금 1로 계산합니다. 거리와 시간 요금이 함께 붙습니다. 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
       "source": "https://www.taxivast.se/kungalv/",
       "verified": "2026-12-22",
       "confidence": "low",
@@ -299467,6 +300389,53 @@
         ],
         "cities": [
           "Kungälv"
+        ]
+      }
+    },
+    {
+      "id": "SE-STENUNGSUND",
+      "country": "SE",
+      "region": "스테눙순드",
+      "regionEn": "STENUNGSUND",
+      "population": 13093,
+      "lat": 58.07046,
+      "lng": 11.8181,
+      "radiusKm": 12,
+      "currency": "SEK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 68,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25.08,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 5.03,
+      "timeFare": 1,
+      "slowSpeedKmh": 17.93,
+      "surcharges": [],
+      "note": "스테눙순드 택시(Taxi Stenungsund)의 공시 요금입니다(2026년 12월 확인): 하루 종일 기본 68크로나, km당 22크로나, 시간당 715크로나(10km·15분 467크로나). 거리와 시간 요금이 함께 붙습니다. 스웨덴은 회사가 요금을 스스로 정해 회사마다 다르니, 타기 전에 차 문에 붙은 10km·15분 비교요금(jämförpris)을 확인하세요.",
+      "source": "https://www.taxistenungsund.se/taxi/priser/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Västra Götaland County",
+          "Västra Götaland",
+          "Västra Götalands län"
+        ],
+        "cities": [
+          "Stenungsund",
+          "Stora Höga",
+          "Jörlanda",
+          "Myggenäs"
+        ],
+        "exclude": [
+          "Björlanda"
         ]
       }
     },
