@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 710,
+  "version": 711,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -49996,7 +49996,7 @@
           "timePercent": 30
         }
       ],
-      "note": "세븐오크스(켄트) 지구 의회의 택시 최고 요금표입니다(2022년 5월 1일 시행, 의회 페이지가 현행으로 게시 — 2026-12-21 확인). 처음 880야드(반 마일, 약 805m)까지 4.20파운드, 그 뒤 176야드(0.1마일)마다 0.30파운드, 대기 1분마다 0.50파운드. 23~07시에 타면 한 번에 2파운드가 더 붙고 대기는 1분마다 0.65파운드입니다. 공휴일에는 2.20파운드가 붙고(반영하지 않음), 5명째 승객부터 1명에 25%, 성탄절·새해 연휴는 2배입니다. 2026년 7월에 인상안(처음 880야드 4.62파운드, 그 뒤 176야드마다 0.33파운드)이 공고됐지만 아직 확정되지 않았습니다.",
+      "note": "세븐오크스(켄트) 지구 의회의 택시 최고 요금표입니다(2022년 5월 1일 시행, 의회 페이지가 현행으로 게시 — 2026-12-21 확인). 처음 880야드(반 마일, 약 805m)까지 4.20파운드, 그 뒤 176야드(0.1마일)마다 0.30파운드, 대기 1분마다 0.50파운드. 23~07시에 타면 한 번에 2파운드가 더 붙고 대기는 1분마다 0.65파운드입니다. 공휴일에는 2.20파운드가 붙고(반영하지 않음), 5명째 승객부터 1명에 25%, 성탄절·새해 연휴는 2배입니다. 2026년 11월 3일 위원회가 13.5% 인상을 결정했지만 시행일이 발표되지 않았고, 의회 요금 페이지는 12월 28일에도 이 표를 현행으로 싣고 있습니다(인상 뒤 약 4.77·0.34파운드 예상).",
       "source": "https://www.sevenoaks.gov.uk/info/20069143/taxis/414/taxi_fares",
       "effective": "2022-05-01",
       "verified": "2026-12-22",
@@ -50018,8 +50018,8 @@
       },
       "source2": "https://dmnews.co.uk/sevenoaks-licensing-committee-to-consider-hackney-carriage-fare-tariff-changes/",
       "review": {
-        "on": "2027-01-31",
-        "why": "2026-07 인상안(4.62·0.33파운드)이 확정됐는지 의회 요금 쪽을 다시 확인"
+        "on": "2027-01-10",
+        "why": "2026-11-03 결정된 13.5% 인상(약 4.77 / 0.34, 밤 2.27)의 시행일과 새 표가 의회 요금 쪽에 올라왔는지 확인. phtm 2마일은 이미 9.87"
       }
     },
     {
@@ -53416,32 +53416,33 @@
       "currency": "GBP",
       "symbol": "£",
       "decimals": 2,
-      "baseFare": 3.9,
+      "baseFare": 4.2,
       "baseDistanceM": 1609,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 161.01,
-          "fare": 0.28
+          "unitM": 161,
+          "fare": 0.3
         }
       ],
-      "timeUnitSec": 52.5,
-      "timeFare": 0.28,
-      "slowSpeedKmh": 11.04,
+      "timeUnitSec": 60,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 9.66,
       "surcharges": [
         {
           "name": "Tariff 2 night 23-07",
           "startHour": 23,
           "endHour": 7,
-          "percent": 50.03,
-          "baseFare": 5.85
+          "percent": 33.33,
+          "baseFare": 6.3,
+          "timePercent": 66.67
         }
       ],
-      "note": "사우스레이클랜드(켄들·윈더미어·얼버스턴) 택시 요금입니다(2023-04-01 기준). 기본 3.90파운드(1609m 포함), km당 1.74파운드, 대기 시간당 19.20파운드입니다. 23~7시 기본 5.85파운드, km당 2.61파운드. 켄들·윈더미어 등 옛 사우스레이클랜드 구역의 택시 요금입니다(의회가 미터 교정에 쓰는 2023년 4월 기준표 확인 — 공개 요금표 원문은 찾지 못해 참고용): 낮(7~23시)에는 처음 1마일까지 3.90파운드, 그 뒤 161m마다 0.28파운드(km당 약 1.74파운드), 대기 1분마다 0.32파운드. 밤 23~7시에는 기본 5.85파운드, 161m마다 0.42파운드. 세 번째 승객부터 한 사람에 0.74파운드가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.southlakeland.gov.uk/media/8234/meter-calibration-form-2023.pdf",
-      "effective": "2023-04-01",
-      "verified": "2026-12-21",
-      "confidence": "medium",
+      "note": "옛 사우스레이클랜드 구역(켄들·윈더미어·얼버스턴)의 택시 요금입니다(웨스트모얼랜드·퍼니스 의회의 2024년 4월 미터 교정 기준표와 안내 페이지 확인). 07~23시: 처음 1마일(1,609m)까지 4.20파운드, 그 뒤 161m마다 0.30파운드, 대기 1분마다 0.30파운드. 밤 23~07시: 6.30파운드, 161m마다 0.40파운드, 대기 1분마다 0.50파운드. 공휴일은 8.40파운드에 0.60파운드씩이고, 세 번째 승객부터 한 사람에 0.70파운드가 붙습니다(둘 다 반영하지 않음).",
+      "source": "https://www.southlakeland.gov.uk/media/3yjbu2uw/certificate-of-taxi-meter-check-and-calibration-2024.pdf",
+      "effective": "2024-04-01",
+      "verified": "2026-12-22",
+      "confidence": "high",
       "match": {
         "regions": [
           "England"
@@ -54980,23 +54981,23 @@
       "symbol": "£",
       "decimals": 2,
       "baseFare": 3.4,
-      "baseDistanceM": 124,
+      "baseDistanceM": 123.8,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 146.31,
+          "unitM": 123.8,
           "fare": 0.2
         }
       ],
       "timeUnitSec": 34.29,
       "timeFare": 0.2,
-      "slowSpeedKmh": 15.36,
+      "slowSpeedKmh": 13,
       "surcharges": [
         {
           "name": "Tariff 2 night 23-07",
           "startHour": 23,
           "endHour": 7,
-          "percent": 43.16,
+          "percent": 21.15,
           "baseFare": 3.5,
           "timePercent": 0
         },
@@ -55007,12 +55008,12 @@
           "days": [
             0
           ],
-          "percent": 43.16,
+          "percent": 21.15,
           "baseFare": 3.5,
           "timePercent": 0
         }
       ],
-      "note": "이스틀리(챈들러스퍼드·헤지엔드) 택시 요금입니다(2025-01-01 기준). 기본 3.40파운드(124m 포함), km당 1.37파운드, 대기 시간당 21파운드입니다. 23~7시 기본 3.50파운드, km당 1.96파운드 / 일요일 7~23시 기본 3.50파운드, km당 1.96파운드. 이스틀리 의회가 정한 택시 최고 요금입니다(2025년 1월 1일 요금표, 의회 사이트 확인): 낮(7~23시)에는 처음 13분의 1마일(약 124m)까지 3.40파운드, 그 뒤 11분의 1마일(약 146m)마다 0.20파운드(마일당 2.20파운드, km당 약 1.37파운드), 대기 1분마다 0.35파운드 — 의회 예시로 1마일 5.80파운드, 2마일 8.40파운드. 밤 23~7시와 일요일·공휴일에는 기본 3.50파운드, 9분의 1마일(약 179m)마다 0.35파운드(마일당 3.15파운드). 5명 이상이면 한 사람에 2파운드씩 붙고, 카드 수수료는 받을 수 없습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "note": "이스틀리 의회가 정한 택시 최고 요금입니다(2025년 1월 1일 요금표 원문 확인). 낮(07~23시): 처음 1/13마일(약 124m)까지 3.40파운드, 그 뒤 1/13마일마다 0.20파운드, 대기 1분마다 0.35파운드. 요금표의 글에는 그 뒤 거리가 1/11마일로 적혀 있지만, 같은 표의 예시 금액(1마일 5.80파운드, 2마일 8.40파운드, 10마일 29.20파운드)은 모두 1/13마일로 계산한 값이라 예시에 맞췄습니다. 밤 23~07시와 일요일·공휴일: 처음 1/9마일까지 3.50파운드, 그 뒤 1/9마일(약 179m)마다 0.35파운드(공휴일은 반영하지 않음). 5명 이상이면 한 사람에 2파운드씩 붙고(반영하지 않음), 카드 수수료는 받을 수 없습니다.",
       "source": "https://www.eastleigh.gov.uk/media/15093/20250101-eastleigh-hackney-carriage-table-of-fares-v2.pdf",
       "effective": "2025-01-01",
       "verified": "2026-12-22",
@@ -280165,6 +280166,219 @@
         "exclude": [
           "Crosby Ravensworth",
           "Hull"
+        ]
+      }
+    },
+    {
+      "id": "GB-SOUTHHAMS",
+      "country": "GB",
+      "region": "사우스햄스(토트네스·아이비브리지·다트머스)",
+      "regionEn": "SOUTH HAMS (TOTNES, IVYBRIDGE)  UK",
+      "lat": 50.36,
+      "lng": -3.75,
+      "radiusKm": 17,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3.9,
+      "baseDistanceM": 804.67,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 95.1,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Tariff 2 (20:00-07:00)",
+          "startHour": 20,
+          "endHour": 7,
+          "baseFare": 4.6
+        },
+        {
+          "name": "Tariff 2 Sunday",
+          "startHour": 7,
+          "endHour": 20,
+          "days": [
+            0
+          ],
+          "baseFare": 4.6
+        }
+      ],
+      "note": "사우스햄스 의회가 2026년 10월 23일부터 적용하기로 공고한 택시 최고 요금입니다(지역 신문 기사로 금액 확인, 업계 전국 비교표의 2마일 9.10파운드와 계산값이 같음). 월~토 07~20시: 처음 880야드(약 805m)까지 3.90파운드, 그 뒤 104야드(약 95m)마다 0.20파운드. 20~07시와 일요일·공휴일은 시작 4.60파운드입니다. 밤의 거리 요금과 정차 요금은 확인하지 못해 낮 거리 요금으로 계산하고 정차 요금은 넣지 않았습니다. 짐 1개 0.40파운드, 동물 1파운드, 성탄·연말 요율은 반영하지 않았습니다. 구역 밖으로 가는 요금은 타기 전에 정할 수 있습니다.",
+      "source": "https://www.themoorlander.co.uk/news/south-hams-residents-asked-for-views-on-proposed-taxi-fare-increases-9207281",
+      "effective": "2026-10-23",
+      "confidence": "medium",
+      "verified": "2026-12-22",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Totnes",
+          "Ivybridge",
+          "Kingsbridge",
+          "Salcombe",
+          "Dartmouth"
+        ],
+        "exclude": [
+          "Bridge"
+        ]
+      }
+    },
+    {
+      "id": "GB-TEIGNBRIDGE",
+      "country": "GB",
+      "region": "테인브리지(뉴턴애벗·테인머스·돌리시)",
+      "regionEn": "TEIGNBRIDGE (NEWTON ABBOT)  UK",
+      "lat": 50.55,
+      "lng": -3.6,
+      "radiusKm": 11,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 5.06,
+      "baseDistanceM": 1609.34,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 177.03,
+          "fare": 0.22
+        }
+      ],
+      "timeUnitSec": 44,
+      "timeFare": 0.22,
+      "slowSpeedKmh": 14.48,
+      "surcharges": [
+        {
+          "name": "Tariff 2 (23:00-07:00)",
+          "startHour": 23,
+          "endHour": 7,
+          "percent": 50,
+          "baseFare": 7.59,
+          "timePercent": 50
+        },
+        {
+          "name": "Tariff 2 Sunday",
+          "startHour": 7,
+          "endHour": 23,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 7.59,
+          "timePercent": 50
+        }
+      ],
+      "note": "테인브리지 의회 요금 페이지에 실린 택시 최고 요금입니다(2022년 8월 22일 시행, 검색 발췌로 확인). 월~토 07~23시: 처음 1마일까지 5.06파운드, 그 뒤 마일당 2파운드(약 177m마다 0.22파운드), 손님이 요청한 대기 44초마다 0.22파운드. 23~07시와 일요일·공휴일: 처음 1마일 7.59파운드, 그 뒤 마일당 3파운드, 대기 44초마다 0.33파운드(공휴일은 반영하지 않음). 1마일 안에서 끝나는 짧은 거리는 실제로 더 쌀 수 있습니다. 2026년 2월에 인상안이 통과돼 의견을 받았지만 새 금액과 시행일은 확인하지 못했습니다.",
+      "source": "https://www.teignbridge.gov.uk/licensing/taxis-and-private-hire/hackney-carriage-fares/",
+      "effective": "2022-08-22",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-01-15",
+        "why": "2026년 인상안의 새 금액과 시행일(phtm 2마일이 7.26에서 7.18로 바뀜)"
+      },
+      "verified": "2026-12-22",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Newton Abbot",
+          "Teignmouth",
+          "Dawlish",
+          "Bovey Tracey",
+          "Kingsteignton",
+          "Ashburton",
+          "Buckfastleigh",
+          "Chudleigh",
+          "Teignbridge"
+        ],
+        "exclude": [
+          "Bridge",
+          "Burton"
+        ]
+      }
+    },
+    {
+      "id": "GB-EASTLINDSEY",
+      "country": "GB",
+      "region": "이스트린지(스케그니스·라우스·메이블소프)",
+      "regionEn": "EAST LINDSEY (SKEGNESS, LOUTH)  UK",
+      "lat": 53.25,
+      "lng": 0.12,
+      "radiusKm": 22,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 804.67,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 45,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 12.87,
+      "surcharges": [
+        {
+          "name": "Tariff 2 (23:00-07:00)",
+          "startHour": 23,
+          "endHour": 7,
+          "percent": 50,
+          "timePercent": 50
+        }
+      ],
+      "note": "이스트린지 의회가 정한 택시 최고 요금입니다(스케그니스의 면허 택시가 의회 요금표를 옮겨 실은 가격 페이지로 확인). 낮(07~23시): 처음 880야드(약 805m)까지 5파운드, 그 뒤 176야드(약 161m)마다 0.20파운드, 대기 45초마다 0.20파운드. 밤 23~07시와 공휴일은 50%(시작 7.50파운드), 성탄·새해는 100% 비쌉니다(공휴일과 성탄·새해는 반영하지 않음). 업계 전국 비교표의 2마일 금액이 최근 8.00파운드에서 8.60파운드로 바뀌어, 요금이 조금 더 올랐을 수 있습니다.",
+      "source": "https://www.taxi-skegness.com/taxi-prices",
+      "effective": "2026-08",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-01-20",
+        "why": "phtm 2마일이 8.60으로 바뀜 — 새 요금표가 나왔는지 taxi-skegness.com 확인"
+      },
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Skegness",
+          "Louth",
+          "Mablethorpe",
+          "Horncastle",
+          "Alford",
+          "Spilsby",
+          "Coningsby",
+          "Sutton-on-Sea",
+          "Woodhall Spa",
+          "Ingoldmells",
+          "Chapel St Leonards",
+          "Wainfleet",
+          "Tattershall",
+          "East Lindsey"
+        ],
+        "exclude": [
+          "Salford",
+          "Walford",
+          "Halford",
+          "Sutton",
+          "Thorpe",
+          "Salfords",
+          "Salford Priors",
+          "St Leonards",
+          "Mells",
+          "Ford",
+          "Fleet",
+          "Christian Malford",
+          "Chalford"
         ]
       }
     },
