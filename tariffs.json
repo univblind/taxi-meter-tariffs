@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 725,
+  "version": 726,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -149309,23 +149309,43 @@
       "symbol": "zł",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 9,
+      "baseFare": 9.5,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 29.41,
+          "unitM": 27.78,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 3600,
-      "timeFare": 0,
-      "slowSpeedKmh": 0,
-      "surcharges": [],
-      "note": "우치 택시 요금(참고용)입니다. 큰 택시 회사(Tele-Taxi)의 요금인 기본 9즈워티, km당 3.40즈워티를 씁니다(2026년 10월 보도). 시의회가 정한 최고 요금은 km당 4.60즈워티로(시청 확인, 같은 보도), 앱 호출이 안 되는 작은 회사는 기본 11.50즈워티, km당 4.60즈워티까지 받기도 합니다. 타기 전에 차창의 요금표를 확인하세요. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.eska.pl/news/biznes/ponad-70-zl-za-8-km-kursu-taksowka-lodzianka-przezyla-szok-aa-J5SE-suaj-h6ZK.html",
-      "effective": "2026-10-07",
-      "confidence": "low",
+      "timeUnitSec": 6.43,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 15.56,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 9.5,
+          "timePercent": 0
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 9.5,
+          "timePercent": 0
+        }
+      ],
+      "note": "우치 택시 회사 Taxi Dwa Dwa가 공시한 요금입니다(2026년 12월 확인): 기본 9.50즈워티, km당 3.60즈워티, 밤 22~06시와 일요일·공휴일 km당 5.40즈워티, 대기 시간당 56즈워티. 시 밖으로 나가면 km당 7.20즈워티(밤·일요일 10.80즈워티)로 계산합니다. 더 싼 회사도 있습니다(Eko Taxi: 기본 7.50, km당 2.90, 밤 4.35즈워티). 시의회가 정한 최고 요금은 km당 4.60즈워티라서, 앱 호출이 안 되는 작은 회사는 기본 11.50, km당 4.60즈워티까지 받기도 합니다(2026년 10월 보도). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://800300200.pl/cennik/",
+      "effective": "2026",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Łódź Voivodeship",
@@ -149346,8 +149366,16 @@
           "Lodzės Aleksandruvas"
         ]
       },
-      "source2": "https://superbiz.se.pl/wiadomosci/paragon-grozy-za-taksowke-w-lodzi-ponad-70-zl-za-8-km-kursu-aa-Njaq-K8if-1Yuw.html",
-      "verified": "2026-12-22"
+      "source2": "https://lodz.ekotaxi.pl/",
+      "verified": "2026-12-22",
+      "beyond": [
+        {
+          "name": "Taryfa 3/4 (poza miastem)",
+          "percent": 100,
+          "percentWhenSurcharged": 200,
+          "distanceOnly": true
+        }
+      ]
     },
     {
       "id": "PL-KALISZ",
@@ -149374,11 +149402,31 @@
       "timeUnitSec": 6,
       "timeFare": 0.1,
       "slowSpeedKmh": 15,
-      "surcharges": [],
-      "note": "칼리시 택시 요금(참고용)입니다(2023-01-01 기준). 기본 14즈워티, km당 4즈워티, 대기 시간당 60즈워티입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 시 밖으로 나가면 km당 8즈워티로 계산합니다(그 차로 돌아오지 않을 때). 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 14,
+          "timePercent": 0
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 50,
+          "baseFare": 14,
+          "timePercent": 0
+        }
+      ],
+      "note": "칼리시 시의회가 정한 택시 최고 요금입니다(2023-09-28 결의 제LXVIII/951/2023호, 그 뒤 바뀌었는지는 확인하지 못함): 기본 14즈워티, km당 4즈워티, 밤 22~06시와 일요일·공휴일 km당 6즈워티, 대기 시간당 60즈워티. 시 밖으로 나가면 km당 8즈워티(밤·일요일 12즈워티)입니다. 이보다 더 받을 수 없고, 더 싼 회사가 있습니다(Taxi Echo: 할인 요금 기본 10, km당 2.40, 밤 3.60즈워티). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
       "source": "https://www.bip.kalisz.pl/uchwaly/2023_68_951.pdf",
-      "effective": "2023-01-01",
-      "confidence": "low",
+      "effective": "2023-09-28",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Greater Poland"
@@ -149391,10 +149439,12 @@
         {
           "name": "Taryfa 3/4 (poza miastem)",
           "percent": 100,
+          "percentWhenSurcharged": 200,
           "distanceOnly": true
         }
       ],
-      "verified": "2026-12-22"
+      "verified": "2026-12-22",
+      "source2": "https://taxikalisz.pl/"
     },
     {
       "id": "PL-POZNAN",
@@ -149648,43 +149698,43 @@
       "symbol": "zł",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 9,
+      "baseFare": 7.9,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 22.22,
+          "unitM": 27.78,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 7.2,
+      "timeUnitSec": 9.23,
       "timeFare": 0.1,
-      "slowSpeedKmh": 11.11,
+      "slowSpeedKmh": 10.83,
       "surcharges": [
         {
-          "name": "Taryfa 2 night 22-6",
-          "startHour": 22,
-          "endHour": 6,
+          "name": "Taryfa 2 noc 23-5",
+          "startHour": 23,
+          "endHour": 5,
           "percent": 38.89,
-          "baseFare": 9,
+          "baseFare": 7.9,
           "timePercent": 0
         },
         {
-          "name": "Taryfa 2 Sundays and holidays",
-          "startHour": 6,
-          "endHour": 22,
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 5,
+          "endHour": 23,
           "days": [
             0
           ],
           "percent": 38.89,
-          "baseFare": 9,
+          "baseFare": 7.9,
           "timePercent": 0
         }
       ],
-      "note": "비드고슈치 택시 요금(참고용)입니다(2026 기준). 기본 9즈워티, km당 4.50즈워티, 대기 시간당 50즈워티입니다. 22~6시 km당 6.25즈워티 / 일요일 6~22시 km당 6.25즈워티. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 시가 정한 최고 요금입니다(기본 9, km당 4.50 / 밤·일요일 6.25즈워티). 회사 요금은 보통 이보다 쌉니다. 밤(22~6시)·일요일 시간대는 폴란드의 일반 기준으로 가정했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://robotaxi.bydgoszcz.pl/blog/cennik-taxi-bydgoszcz-2026.html",
+      "note": "비드고슈치 택시 회사 Taxi Komfort가 공시한 요금입니다(2026년 12월 확인): 기본 7.90즈워티, km당 3.60즈워티, 2단계 5즈워티, 대기 시간당 39즈워티. 2단계는 시 규정대로 밤 23~05시와 일요일·공휴일에 적용합니다. 시 밖으로 나가면 3단계 6즈워티(밤·일요일은 4단계 8.40즈워티)로 계산합니다. 시가 정한 최고 요금은 기본 9즈워티, km당 4.50즈워티(밤·일요일 6.25즈워티), 대기 시간당 50즈워티라서 다른 회사는 이만큼 받을 수 있습니다. 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://taxi-komfort.pl/cennik/",
       "effective": "2026",
-      "confidence": "low",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Kujawsko-Pomorskie",
@@ -149692,9 +149742,22 @@
           "Województwo kujawsko-pomorskie"
         ],
         "cities": [
-          "Bydgoszcz"
+          "Bydgoszcz",
+          "Fordon",
+          "Nowy Fordon",
+          "Stary Fordon"
         ]
-      }
+      },
+      "beyond": [
+        {
+          "name": "Taryfa 3/4 (poza miastem)",
+          "percent": 66.67,
+          "percentWhenSurcharged": 133.33,
+          "distanceOnly": true
+        }
+      ],
+      "source2": "https://bydgoszczinformuje.pl/za-taksowke-wiecej-zaplacic-nie-mozesz-bydgoscy-radni-ustala-maksymalna-cene-za-pokonanie-kilometra-taksowka/",
+      "verified": "2026-12-22"
     },
     {
       "id": "PL-OPOLE",
@@ -209529,7 +209592,7 @@
       "timeFare": 1,
       "slowSpeedKmh": 12,
       "surcharges": [],
-      "note": "오스트라바는 시가 정한 최고 요금이 없어(체코에서 최고 요금을 정한 곳은 프라하와 브르노뿐) 현지 회사 여러 곳이 공시한 요금 가운데 가장 흔한 값을 참고 요금으로 씁니다: 기본 50Kč, km당 35Kč, 대기 분당 7Kč. 짧은 거리는 120~200Kč의 최저 요금을 받는 회사가 많습니다. 회사마다 다르니 타기 전에 차에 붙은 요금표를 확인하세요.",
+      "note": "오스트라바는 시가 정한 최고 요금이 없어(체코에서 최고 요금을 정한 곳은 프라하뿐) 현지 회사 여러 곳이 공시한 요금 가운데 가장 흔한 값을 참고 요금으로 씁니다: 기본 50Kč, km당 35Kč, 대기 분당 7Kč. 짧은 거리는 120~200Kč의 최저 요금을 받는 회사가 많습니다. 회사마다 다르니 타기 전에 차에 붙은 요금표를 확인하세요.",
       "source": "https://www.cbtaxi-ostrava.cz/cenik/",
       "source2": "https://www.chcitaxi.cz/ostrava",
       "verified": "2026-12-21",
@@ -209576,7 +209639,7 @@
       "timeFare": 1,
       "slowSpeedKmh": 12,
       "surcharges": [],
-      "note": "올로모우츠는 시가 정한 최고 요금이 없어(체코에서 최고 요금을 정한 곳은 프라하와 브르노뿐) 현지 회사들이 공시한 요금을 참고 요금으로 씁니다: 기본 35Kč, km당 30Kč, 대기 분당 6Kč. 회사마다 다르니 타기 전에 차에 붙은 요금표를 확인하세요.",
+      "note": "올로모우츠는 시가 정한 최고 요금이 없어(체코에서 최고 요금을 정한 곳은 프라하뿐) 현지 회사들이 공시한 요금을 참고 요금으로 씁니다: 기본 35Kč, km당 30Kč, 대기 분당 6Kč. 회사마다 다르니 타기 전에 차에 붙은 요금표를 확인하세요.",
       "source": "https://www.chcitaxi.cz/olomouc",
       "source2": "http://olomouc.taxicentrala.cz/cenik.html",
       "verified": "2026-12-21",
@@ -218427,10 +218490,10 @@
           "timePercent": 0
         }
       ],
-      "note": "소스노비에츠 일대(자그웽비에)에서 영업하는 Taxi Zagłębie가 공시한 요금입니다: 기본 9즈워티, 1구역 km당 2.89즈워티, 밤 22~06시와 일요일·공휴일 km당 3.39즈워티, 대기 시간당 50즈워티. 2구역은 km당 3.99즈워티(밤 4.89즈워티)인데, 구역 경계는 확인하지 못해 1구역 요금만 넣었습니다(참고용). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "note": "소스노비에츠 일대(자그웽비에)에서 영업하는 Taxi Zagłębie가 공시한 요금입니다: 기본 9즈워티, 1구역 km당 2.89즈워티, 밤 22~06시와 일요일·공휴일 km당 3.39즈워티, 대기 시간당 50즈워티. 2구역은 km당 3.99즈워티(밤 4.89즈워티)인데, 구역 경계는 확인하지 못해 1구역 요금만 넣었습니다. 다른 회사 Eko Taxi도 비슷합니다(기본 9, km당 2.78, 밤 3.60즈워티). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
       "source": "https://taxizaglebie.pl/cennik.html",
-      "verified": "2026-12-21",
-      "confidence": "low",
+      "verified": "2026-12-22",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Silesia",
@@ -218446,7 +218509,8 @@
           "Bedzin",
           "Czeladź"
         ]
-      }
+      },
+      "source2": "https://katowice.ekotaxi.pl/taxi-w-sosnowcu"
     },
     {
       "id": "PL-ELBLAG",
@@ -239451,7 +239515,7 @@
       "slowSpeedKmh": 8.82,
       "minFare": 70,
       "surcharges": [],
-      "note": "카르비나 택시 Taxi Karviná가 공시한 요금입니다(최소 70Kč): 기본 24Kč, km당 34Kč, 대기 분당 5Kč. 시 밖은 km당 37Kč입니다. 다른 회사 Taxi Komfort도 기본 24Kč, km당 34Kč로 같습니다. 체코에서 시가 최고 요금을 정한 곳은 프라하와 브르노뿐이라 회사마다 다릅니다. 차에 붙은 요금표를 확인하세요.",
+      "note": "카르비나 택시 Taxi Karviná가 공시한 요금입니다(최소 70Kč): 기본 24Kč, km당 34Kč, 대기 분당 5Kč. 시 밖은 km당 37Kč입니다. 다른 회사 Taxi Komfort도 기본 24Kč, km당 34Kč로 같습니다. 체코에서 시가 최고 요금을 정한 곳은 프라하뿐이라 회사마다 다릅니다. 차에 붙은 요금표를 확인하세요.",
       "source": "https://taxikarvina.cz/",
       "source2": "https://www.taxikomfort.cz/cenik/",
       "verified": "2026-12-22",
@@ -239501,7 +239565,7 @@
       "timeFare": 1,
       "slowSpeedKmh": 13.13,
       "surcharges": [],
-      "note": "프로스테요프 택시 회사 두 곳(PV Taxi, Jonage Taxi)이 똑같이 공시한 요금입니다: 기본 40Kč, km당 32Kč, 대기 분당 7Kč. 체코에서 시가 최고 요금을 정한 곳은 프라하와 브르노뿐이라 회사마다 다릅니다. 차에 붙은 요금표를 확인하세요.",
+      "note": "프로스테요프 택시 회사 두 곳(PV Taxi, Jonage Taxi)이 똑같이 공시한 요금입니다: 기본 40Kč, km당 32Kč, 대기 분당 7Kč. 체코에서 시가 최고 요금을 정한 곳은 프라하뿐이라 회사마다 다릅니다. 차에 붙은 요금표를 확인하세요.",
       "source": "https://www.pvtaxi.cz/",
       "source2": "https://www.jonagetaxi.cz/",
       "verified": "2026-12-21",
@@ -239544,7 +239608,7 @@
       "timeFare": 1,
       "slowSpeedKmh": 16,
       "surcharges": [],
-      "note": "콜린 택시 회사 GO4U가 공시한 시내 요금입니다: 기본 99Kč, km당 30Kč, 대기 분당 8Kč. 시 밖에서 타거나 내리면 기본 40Kč입니다. 체코에서 시가 최고 요금을 정한 곳은 프라하와 브르노뿐이라 회사마다 다릅니다. 차에 붙은 요금표를 확인하세요.",
+      "note": "콜린 택시 회사 GO4U가 공시한 시내 요금입니다: 기본 99Kč, km당 30Kč, 대기 분당 8Kč. 시 밖에서 타거나 내리면 기본 40Kč입니다. 체코에서 시가 최고 요금을 정한 곳은 프라하뿐이라 회사마다 다릅니다. 차에 붙은 요금표를 확인하세요.",
       "source": "https://www.go4u.cz/",
       "verified": "2026-12-21",
       "confidence": "medium",
@@ -239586,7 +239650,7 @@
       "timeFare": 1,
       "slowSpeedKmh": 12,
       "surcharges": [],
-      "note": "쿠트나호라와 차슬라프에서 영업하는 Stella Taxi가 공시한 시내 요금입니다: 기본 30Kč, km당 30Kč, 대기 분당 6Kč. 시 밖은 km당 35Kč, 대기 분당 7Kč입니다. 체코에서 시가 최고 요금을 정한 곳은 프라하와 브르노뿐이라 회사마다 다릅니다. 차에 붙은 요금표를 확인하세요.",
+      "note": "쿠트나호라와 차슬라프에서 영업하는 Stella Taxi가 공시한 시내 요금입니다: 기본 30Kč, km당 30Kč, 대기 분당 6Kč. 시 밖은 km당 35Kč, 대기 분당 7Kč입니다. 체코에서 시가 최고 요금을 정한 곳은 프라하뿐이라 회사마다 다릅니다. 차에 붙은 요금표를 확인하세요.",
       "source": "https://www.stellataxi.cz/cenik/",
       "verified": "2026-12-22",
       "confidence": "medium",
@@ -239636,7 +239700,7 @@
       "timeFare": 1,
       "slowSpeedKmh": 12,
       "surcharges": [],
-      "note": "모스트와 리트비노프에서 영업하는 Profi Taxi가 공시한 요금입니다: 기본 35Kč, km당 35Kč, 대기 분당 7Kč, 최저 100Kč. 12월 31일과 1월 1일은 기본 45Kč, km당 45Kč입니다. 체코에서 시가 최고 요금을 정한 곳은 프라하와 브르노뿐이라 회사마다 다릅니다. 차에 붙은 요금표를 확인하세요.",
+      "note": "모스트와 리트비노프에서 영업하는 Profi Taxi가 공시한 요금입니다: 기본 35Kč, km당 35Kč, 대기 분당 7Kč, 최저 100Kč. 12월 31일과 1월 1일은 기본 45Kč, km당 45Kč입니다. 체코에서 시가 최고 요금을 정한 곳은 프라하뿐이라 회사마다 다릅니다. 차에 붙은 요금표를 확인하세요.",
       "source": "https://www.taximost.cz/",
       "verified": "2026-12-22",
       "confidence": "medium",
@@ -239680,7 +239744,7 @@
       "timeFare": 1,
       "slowSpeedKmh": 10,
       "surcharges": [],
-      "note": "타보르 택시 회사 Taxi Tábor가 공시한 요금입니다: 기본 30Kč, km당 30Kč, 대기 분당 5Kč. 다른 회사는 km당 40Kč를 받기도 합니다. 체코에서 시가 최고 요금을 정한 곳은 프라하와 브르노뿐이라 회사마다 다릅니다. 차에 붙은 요금표를 확인하세요.",
+      "note": "타보르 택시 회사 Taxi Tábor가 공시한 요금입니다: 기본 30Kč, km당 30Kč, 대기 분당 5Kč. 다른 회사는 km당 40Kč를 받기도 합니다. 체코에서 시가 최고 요금을 정한 곳은 프라하뿐이라 회사마다 다릅니다. 차에 붙은 요금표를 확인하세요.",
       "source": "http://mobile.taxi-tabor.eu/",
       "verified": "2026-12-21",
       "confidence": "medium",
@@ -248454,14 +248518,14 @@
       "surcharges": [],
       "effective": "2026",
       "verified": "2026-12-22",
-      "confidence": "low",
+      "confidence": "medium",
       "id": "CZ-BENESOV",
       "region": "베네쇼프",
       "regionEn": "BENEŠOV",
       "population": 17025,
       "lat": 49.78162,
       "lng": 14.68697,
-      "baseFare": 20,
+      "baseFare": 25,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
@@ -248470,11 +248534,11 @@
           "fare": 1
         }
       ],
-      "timeUnitSec": 15,
+      "timeUnitSec": 12,
       "timeFare": 1,
-      "slowSpeedKmh": 9.6,
-      "note": "베네쇼프의 택시 회사 Vojtěch Plaček Taxi가 받는 요금입니다: 기본 20코루나, km당 25코루나, 대기 분당 4코루나. 다른 회사는 기본 30코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
-      "source": "https://www.chcitaxi.cz/benesov",
+      "slowSpeedKmh": 12,
+      "note": "베네쇼프의 택시 회사 Taxi Benešov(Radio Taxi Hájek)가 받는 요금입니다: 기본 25코루나, km당 25코루나, 대기 분당 5코루나. 다른 회사는 기본 20~30코루나에 km당 25코루나로 비슷합니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.taxi-benesov.cz/cenik/",
       "match": {
         "regions": [
           "Central Bohemia",
@@ -248485,7 +248549,8 @@
         "cities": [
           "Benešov"
         ]
-      }
+      },
+      "source2": "https://www.chcitaxi.cz/benesov"
     },
     {
       "country": "CZ",
@@ -248541,27 +248606,32 @@
       "surcharges": [],
       "effective": "2026",
       "verified": "2026-12-22",
-      "confidence": "low",
+      "confidence": "medium",
       "id": "CZ-BLANSKO",
       "region": "블란스코",
       "regionEn": "BLANSKO",
       "population": 19900,
       "lat": 49.36304,
       "lng": 16.64446,
-      "baseFare": 30,
-      "baseDistanceM": 0,
+      "baseFare": 79,
+      "baseDistanceM": 3000,
       "distanceTiers": [
         {
+          "uptoM": 5000,
+          "unitM": 24.69,
+          "fare": 1
+        },
+        {
           "uptoM": null,
-          "unitM": 35.71,
+          "unitM": 31.25,
           "fare": 1
         }
       ],
-      "timeUnitSec": 12,
+      "timeUnitSec": 10,
       "timeFare": 1,
-      "slowSpeedKmh": 10.71,
-      "note": "블란스코의 택시 회사 Diamond Taxi가 받는 요금입니다: 기본 30코루나, km당 28코루나, 대기 분당 5코루나. 다른 회사는 기본 없이 km당 25코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
-      "source": "https://www.chcitaxi.cz/blansko",
+      "slowSpeedKmh": 11.25,
+      "note": "블란스코의 택시 회사 Falco Taxi가 받는 요금입니다(2026년 12월 확인): 시내는 79코루나 정액, 시 밖은 km당 32코루나, 대기 분당 6코루나. 앱은 3km까지 시내 정액으로 계산하고 5km부터 시 밖 요금에 맞춥니다. 다른 회사(Diamond Taxi)는 기본 30코루나, km당 28코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://falcotaxi.cz/blansko/",
       "match": {
         "regions": [
           "South Moravian Region",
@@ -248572,7 +248642,8 @@
         "cities": [
           "Blansko"
         ]
-      }
+      },
+      "source2": "https://www.chcitaxi.cz/blansko"
     },
     {
       "country": "CZ",
@@ -248584,7 +248655,7 @@
       "surcharges": [],
       "effective": "2026",
       "verified": "2026-12-22",
-      "confidence": "low",
+      "confidence": "medium",
       "id": "CZ-BOHUMIN",
       "region": "보후민",
       "regionEn": "BOHUMÍN",
@@ -248603,8 +248674,8 @@
       "timeUnitSec": 15,
       "timeFare": 1,
       "slowSpeedKmh": 8,
-      "note": "보후민의 택시 회사 Komfort taxi가 받는 요금입니다: 기본 10코루나, km당 30코루나, 대기 분당 4코루나. 회사마다 요금이 다르니 부를 때 확인하세요.",
-      "source": "https://www.chcitaxi.cz/bohumin",
+      "note": "보후민의 택시 회사 Taxi Komfort가 받는 요금입니다: 기본 10코루나, km당 30코루나, 대기 분당 4코루나. 다른 회사(Taxi Bohumín)는 기본 20코루나, km당 30코루나, 대기 분당 5코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.taxikomfort.cz/cenik/",
       "match": {
         "regions": [
           "Moravian-Silesian Region",
@@ -248615,7 +248686,8 @@
         "cities": [
           "Bohumín"
         ]
-      }
+      },
+      "source2": "https://www.taxibohumin.eu/"
     },
     {
       "country": "CZ",
@@ -248978,29 +249050,29 @@
       "symbolAfter": true,
       "decimals": 0,
       "surcharges": [],
-      "effective": "2026",
+      "effective": "2025",
       "verified": "2026-12-22",
-      "confidence": "low",
+      "confidence": "medium",
       "id": "CZ-CHRUDIM",
       "region": "흐루딤",
       "regionEn": "CHRUDIM",
       "population": 23562,
       "lat": 49.95109,
       "lng": 15.79558,
-      "baseFare": 30,
-      "baseDistanceM": 0,
+      "baseFare": 99,
+      "baseDistanceM": 2000,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 28.57,
+          "unitM": 30.3,
           "fare": 1
         }
       ],
-      "timeUnitSec": 10,
+      "timeUnitSec": 6,
       "timeFare": 1,
-      "slowSpeedKmh": 10.29,
-      "note": "흐루딤의 택시 회사 Happy Taxi가 받는 요금입니다: 기본 30코루나, km당 35코루나, 대기 분당 6코루나, 최저 100코루나. 시내는 100코루나 정액입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
-      "source": "https://www.chcitaxi.cz/chrudim",
+      "slowSpeedKmh": 18.18,
+      "note": "흐루딤의 택시 회사 My Taxi가 받는 요금입니다: 시내는 2km까지 99코루나, 그 뒤 km당 33코루나, 대기 분당 10코루나. 시 밖은 기본 40코루나에 km당 33코루나, 성탄절과 12월 31일은 기본 100코루나에 km당 40코루나입니다(반영하지 않음). 다른 회사(Happy Taxi)는 시내 100코루나 정액입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://mytaxi.webchrudim.cz/chrudim",
       "match": {
         "regions": [
           "Pardubice Region",
@@ -249011,7 +249083,7 @@
           "Chrudim"
         ]
       },
-      "minFare": 100
+      "source2": "https://www.chcitaxi.cz/chrudim"
     },
     {
       "country": "CZ",
@@ -249197,9 +249269,9 @@
       "symbolAfter": true,
       "decimals": 0,
       "surcharges": [],
-      "effective": "2026",
+      "effective": "2025-08-01",
       "verified": "2026-12-22",
-      "confidence": "low",
+      "confidence": "medium",
       "id": "CZ-HAVLICKUVBROD",
       "region": "하블리치쿠프브로트",
       "regionEn": "HAVLÍČKŮV BROD",
@@ -249211,15 +249283,15 @@
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 40,
+          "unitM": 38.46,
           "fare": 1
         }
       ],
       "timeUnitSec": 10,
       "timeFare": 1,
-      "slowSpeedKmh": 14.4,
-      "note": "하블리치쿠프브로트의 택시 회사 Taxi HB가 받는 요금입니다: 기본 20코루나, km당 25코루나, 대기 분당 6코루나, 최저 70코루나. 시내는 70코루나 정액입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
-      "source": "https://www.chcitaxi.cz/havlickuv-brod",
+      "slowSpeedKmh": 13.85,
+      "note": "하블리치쿠프브로트의 택시 회사 Taxi HB가 받는 요금입니다(2025년 8월 1일부터): 기본 20코루나, 시내 km당 26코루나, 대기 분당 6코루나. 시 밖은 km당 25코루나입니다. 다른 회사(Taxi Pája)는 기본 20코루나, km당 25코루나, 대기 분당 4코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.taxihb.cz/cenik/",
       "match": {
         "regions": [
           "Vysocina",
@@ -249231,7 +249303,7 @@
           "Havlíčkův Brod"
         ]
       },
-      "minFare": 70
+      "source2": "https://taxihavlickuvbrod.webnode.cz/cenik/"
     },
     {
       "country": "CZ",
@@ -250320,9 +250392,9 @@
       "symbolAfter": true,
       "decimals": 0,
       "surcharges": [],
-      "effective": "2026",
+      "effective": "2025-05-01",
       "verified": "2026-12-22",
-      "confidence": "low",
+      "confidence": "medium",
       "id": "CZ-RAKOVNIK",
       "region": "라코브니크",
       "regionEn": "RAKOVNÍK",
@@ -250334,15 +250406,15 @@
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 50,
+          "unitM": 40,
           "fare": 1
         }
       ],
       "timeUnitSec": 10,
       "timeFare": 1,
-      "slowSpeedKmh": 18,
-      "note": "라코브니크의 택시 회사 Taxi Martin Cíl가 받는 요금입니다: 기본 30코루나, km당 20코루나, 대기 분당 6코루나. 시 밖은 km당 25코루나, 다른 회사는 기본 40에 km당 36코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
-      "source": "https://www.chcitaxi.cz/rakovnik",
+      "slowSpeedKmh": 14.4,
+      "note": "라코브니크의 택시 회사 두 곳(DSM Taxi, Martin Cíl)이 똑같이 받는 요금입니다(DSM Taxi는 2025년 5월 1일부터): 기본 30코루나, km당 25코루나, 대기 분당 6코루나. 다른 회사는 기본 40~50코루나에 km당 36~40코루나를 받기도 합니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.dsmtaxirakovnik.cz/",
       "match": {
         "regions": [
           "Central Bohemia",
@@ -250361,7 +250433,8 @@
           "percent": 25,
           "distanceOnly": true
         }
-      ]
+      ],
+      "source2": "https://www.martincil.cz/taxi/"
     },
     {
       "country": "CZ",
@@ -250602,7 +250675,7 @@
       "surcharges": [],
       "effective": "2026",
       "verified": "2026-12-22",
-      "confidence": "low",
+      "confidence": "medium",
       "id": "CZ-STRAKONICE",
       "region": "스트라코니체",
       "regionEn": "STRAKONICE",
@@ -250621,8 +250694,8 @@
       "timeUnitSec": 10,
       "timeFare": 1,
       "slowSpeedKmh": 16.36,
-      "note": "스트라코니체의 택시 회사 Taxi Strakonice 4U가 받는 요금입니다: 기본 20코루나, km당 22코루나, 대기 분당 6코루나, 최저 70코루나. 시내는 60~70코루나부터입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
-      "source": "https://www.chcitaxi.cz/strakonice",
+      "note": "스트라코니체의 택시 회사 Taxi Star가 받는 요금입니다: 기본 20코루나, km당 22코루나, 최저 80코루나. 대기 요금은 같은 도시 다른 회사의 분당 6코루나를 넣었습니다. 다른 회사는 기본 20코루나, km당 25코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://taxistar.webnode.cz/cenik/",
       "match": {
         "regions": [
           "South Bohemian Region",
@@ -250634,7 +250707,8 @@
           "Strakonice"
         ]
       },
-      "minFare": 70
+      "minFare": 80,
+      "source2": "https://www.nonstoptaxi.eu/"
     },
     {
       "country": "CZ",
@@ -250881,7 +250955,7 @@
       "surcharges": [],
       "effective": "2026",
       "verified": "2026-12-22",
-      "confidence": "low",
+      "confidence": "medium",
       "id": "CZ-TURNOV",
       "region": "투르노프",
       "regionEn": "TURNOV",
@@ -250900,8 +250974,8 @@
       "timeUnitSec": 15,
       "timeFare": 1,
       "slowSpeedKmh": 7.5,
-      "note": "투르노프의 택시 회사 Taxi Beryl가 받는 요금입니다: 기본 20코루나, km당 32코루나, 대기 분당 4코루나. 회사마다 요금이 다르니 부를 때 확인하세요.",
-      "source": "https://www.chcitaxi.cz/turnov",
+      "note": "투르노프의 택시 회사 Taxi Český ráj가 받는 요금입니다: 기본 20코루나, km당 32코루나, 대기 분당 4코루나. 다른 회사(Taxi Turnov)는 기본 20코루나, km당 27코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.taxi-ceskyraj.cz/cenik/",
       "match": {
         "regions": [
           "Liberec Region",
@@ -250911,7 +250985,8 @@
         "cities": [
           "Turnov"
         ]
-      }
+      },
+      "source2": "https://www.turnovtaxi.cz/cenik/"
     },
     {
       "country": "CZ",
@@ -251010,27 +251085,27 @@
       "surcharges": [],
       "effective": "2026",
       "verified": "2026-12-22",
-      "confidence": "low",
+      "confidence": "medium",
       "id": "CZ-VALASSKEMEZIRICI",
       "region": "발라슈스케메지르지치",
       "regionEn": "VALAŠSKÉ MEZIŘÍČÍ",
       "population": 22568,
       "lat": 49.47181,
       "lng": 17.97113,
-      "baseFare": 15,
+      "baseFare": 13,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 40,
+          "unitM": 33.33,
           "fare": 1
         }
       ],
-      "timeUnitSec": 10,
+      "timeUnitSec": 20,
       "timeFare": 1,
-      "slowSpeedKmh": 14.4,
-      "note": "발라슈스케메지르지치의 택시 회사 Taxi Team가 받는 요금입니다: 기본 15코루나, km당 25코루나, 대기 분당 6코루나. 다른 회사는 기본 없이 km당 25~30코루나(최저 50~70)입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
-      "source": "https://www.chcitaxi.cz/valasske-mezirici",
+      "slowSpeedKmh": 6,
+      "note": "발라슈스케메지르지치의 택시 회사가 공시한 요금입니다(taxi-valasskemezirici.cz): 기본 13코루나, km당 30코루나, 대기 분당 3코루나, 시내 중심은 60코루나부터. 시 밖 10km 이상은 km당 27코루나입니다. 다른 회사는 기본 15코루나에 km당 25코루나이거나 기본 없이 km당 25~30코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://taxi-valasskemezirici.cz/cenik-prepravy/",
       "match": {
         "regions": [
           "Zlín Region",
@@ -251042,7 +251117,9 @@
         "cities": [
           "Valašské Meziříčí"
         ]
-      }
+      },
+      "minFare": 60,
+      "source2": "https://www.chcitaxi.cz/valasske-mezirici"
     },
     {
       "country": "CZ",
@@ -251051,10 +251128,19 @@
       "symbol": "Kč",
       "symbolAfter": true,
       "decimals": 0,
-      "surcharges": [],
-      "effective": "2026",
+      "surcharges": [
+        {
+          "name": "Noční sazba (밤, 시간은 어림)",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 16.67,
+          "baseFare": 50,
+          "timePercent": 0
+        }
+      ],
+      "effective": "2025-07",
       "verified": "2026-12-22",
-      "confidence": "low",
+      "confidence": "medium",
       "id": "CZ-VARNSDORF",
       "region": "바른스도르프",
       "regionEn": "VARNSDORF",
@@ -251073,8 +251159,8 @@
       "timeUnitSec": 15,
       "timeFare": 1,
       "slowSpeedKmh": 8,
-      "note": "바른스도르프의 택시 회사 VIP taxi가 받는 요금입니다: 기본 30코루나, km당 30코루나, 대기 분당 4코루나. 다른 회사는 시내 70코루나 정액입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
-      "source": "https://www.chcitaxi.cz/varnsdorf",
+      "note": "바른스도르프의 택시 회사 BB Taxi가 받는 요금입니다: 낮은 기본 30코루나에 km당 30코루나, 밤은 기본 50코루나에 km당 35코루나(밤 시간은 적혀 있지 않아 22~6시로 넣음), 대기 분당 4코루나. 시내는 80코루나 정액이고 먼 동네는 100코루나라서 최저를 80코루나로 넣었습니다. 다른 회사는 시내 70코루나 정액입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.bbtaxivarnsdorf.cz/",
       "match": {
         "regions": [
           "Ústí nad Labem Region",
@@ -251085,7 +251171,9 @@
         "cities": [
           "Varnsdorf"
         ]
-      }
+      },
+      "minFare": 80,
+      "source2": "https://www.chcitaxi.cz/varnsdorf"
     },
     {
       "country": "CZ",
@@ -251234,29 +251322,29 @@
       "symbolAfter": true,
       "decimals": 0,
       "surcharges": [],
-      "effective": "2026",
+      "effective": "2025-03-01",
       "verified": "2026-12-22",
-      "confidence": "low",
+      "confidence": "medium",
       "id": "CZ-ZDARNADSAZAVOU",
       "region": "즈댜르나트사자보우",
       "regionEn": "ŽĎÁR NAD SÁZAVOU",
       "population": 20247,
       "lat": 49.56263,
       "lng": 15.93924,
-      "baseFare": 20,
+      "baseFare": 40,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 33.33,
+          "unitM": 25,
           "fare": 1
         }
       ],
-      "timeUnitSec": 20,
+      "timeUnitSec": 10,
       "timeFare": 1,
-      "slowSpeedKmh": 6,
-      "note": "즈댜르나트사자보우의 택시 회사 Taxi Vysočina가 받는 요금입니다: 기본 20코루나, km당 30코루나, 대기 분당 3코루나. 다른 회사는 km당 28코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
-      "source": "https://www.chcitaxi.cz/zdar-nad-sazavou",
+      "slowSpeedKmh": 9,
+      "note": "즈댜르나트사자보우의 택시 회사 Taxi Pepíno가 받는 요금입니다(2025년 3월 1일부터): 기본 40코루나, 시내 km당 40코루나, 대기 분당 6코루나, 최저 80코루나. 1km까지의 짧은 거리는 km당 45코루나, 시 밖은 33코루나, 공휴일은 50코루나, 12월 24·31일과 1월 1일은 55코루나입니다(반영하지 않음). 다른 회사는 기본 20코루나에 km당 28~30코루나로 더 쌉니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.pepinotaxi.cz/cenik/",
       "match": {
         "regions": [
           "Vysocina",
@@ -251267,7 +251355,9 @@
         "cities": [
           "Žďár nad Sázavou"
         ]
-      }
+      },
+      "minFare": 80,
+      "source2": "https://www.chcitaxi.cz/zdar-nad-sazavou"
     },
     {
       "country": "CZ",
@@ -251277,9 +251367,9 @@
       "symbolAfter": true,
       "decimals": 0,
       "surcharges": [],
-      "effective": "2026",
+      "effective": "2026-07-30",
       "verified": "2026-12-22",
-      "confidence": "low",
+      "confidence": "medium",
       "id": "CZ-HODONIN",
       "region": "호도닌",
       "regionEn": "HODONÍN",
@@ -251295,11 +251385,11 @@
           "fare": 1
         }
       ],
-      "timeUnitSec": 15,
+      "timeUnitSec": 12,
       "timeFare": 1,
-      "slowSpeedKmh": 8,
-      "note": "호도닌의 택시 회사 RB Taxi가 받는 요금입니다: 기본 20코루나, km당 30코루나, 대기 분당 4코루나, 최저 100코루나. 대기 요금은 같은 도시 다른 두 회사의 값(분당 4코루나)입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
-      "source": "https://taxihodonin.com/sluzby-a-cenik/",
+      "slowSpeedKmh": 10,
+      "note": "호도닌 택시 회사가 공시한 요금입니다(Roman Blaha, RB Taxi): 기본 20코루나, km당 30코루나, 대기 분당 5코루나, 최저 100코루나. 50km를 넘는 거리는 km당 28코루나입니다. 다른 회사(FERTAXI)는 기본 25코루나, km당 30코루나, 최저 80코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://taxi-hodonin.cz/",
       "match": {
         "regions": [
           "South Moravian Region",
@@ -251311,7 +251401,8 @@
           "Hodonín"
         ]
       },
-      "minFare": 100
+      "minFare": 100,
+      "source2": "https://taxihodonin.com/sluzby-a-cenik/"
     },
     {
       "country": "CZ",
