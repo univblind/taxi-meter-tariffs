@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 699,
+  "version": 700,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -261762,6 +261762,461 @@
           "negotiated": true
         }
       ]
+    },
+    {
+      "id": "US-EVERETT-MA",
+      "country": "US",
+      "region": "에버렛(매사추세츠)",
+      "regionEn": "EVERETT  MASSACHUSETTS",
+      "population": 46050,
+      "lat": 42.40843,
+      "lng": -71.05366,
+      "radiusKm": 3,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 1000000,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "에버렛 시내 택시는 정액입니다. 시 조례(제10조 택시 면허)에 따라 시내에서 타고 내리면 7달러이고, 한 명 늘 때마다 1달러까지 붙을 수 있습니다(반영하지 않음). 시 밖으로 가는 요금은 조례에서 확인하지 못했으니 타기 전에 물어보세요.",
+      "source": "https://ecode360.com/39551309",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Massachusetts",
+          "MA"
+        ],
+        "cities": [
+          "Everett"
+        ],
+        "exclude": [
+          "Leverett"
+        ]
+      },
+      "beyond": [
+        {
+          "name": "Outside the city (agreed fare)",
+          "negotiated": true
+        }
+      ]
+    },
+    {
+      "id": "US-HACKENSACK",
+      "country": "US",
+      "region": "해컨색(뉴저지)",
+      "regionEn": "HACKENSACK  NEW JERSEY",
+      "population": 44834,
+      "lat": 40.88593,
+      "lng": -74.04347,
+      "radiusKm": 4,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 2.25,
+      "baseDistanceM": 715.26,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 178.82,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 54,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 11.92,
+      "surcharges": [],
+      "note": "해컨색시 조례(제155장)가 정한 미터 요금입니다: 처음 9분의 4마일(약 715m)까지 2.25달러, 그 뒤 9분의 1마일(약 179m)마다 0.30달러(마일당 2.70달러), 대기 시간당 20달러. 다른 추가금은 받을 수 없다고 정해져 있습니다. 언제 정한 금액인지는 확인하지 못했습니다.",
+      "source": "https://ecode360.com/13166938",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "New Jersey",
+          "NJ"
+        ],
+        "cities": [
+          "Hackensack"
+        ]
+      }
+    },
+    {
+      "id": "US-HEMPSTEAD-NY",
+      "country": "US",
+      "region": "헴프스테드(뉴욕주)",
+      "regionEn": "HEMPSTEAD  NEW YORK",
+      "population": 55547,
+      "lat": 40.70621,
+      "lng": -73.61874,
+      "radiusKm": 2.5,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 1000000,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "헴프스테드 마을 안 택시는 정액입니다. 마을 조례(제121장)에 따라 마을 안 목적지까지 한 명 5달러이고, 택시를 통째로 빌리면 시간당 22달러입니다(반영하지 않음). 언제 정한 금액인지는 확인하지 못했습니다. 마을 밖 요금은 타기 전에 확인하세요.",
+      "source": "https://ecode360.com/7218233",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "New York",
+          "NY"
+        ],
+        "cities": [
+          "Hempstead"
+        ],
+        "exclude": [
+          "New Hempstead"
+        ]
+      },
+      "beyond": [
+        {
+          "name": "Outside the city (agreed fare)",
+          "negotiated": true
+        }
+      ]
+    },
+    {
+      "id": "US-SPRINGVALLEY-NY",
+      "country": "US",
+      "region": "스프링밸리(뉴욕주)",
+      "regionEn": "SPRING VALLEY  NEW YORK",
+      "population": 32598,
+      "lat": 41.11315,
+      "lng": -74.04375,
+      "radiusKm": 2.5,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 1000000,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "스프링밸리 마을 안 택시는 정액입니다. 마을 조례(제239-41조)에 따라 두 명까지 최대 4.50달러이고, 8세가 넘는 사람이 한 명 늘 때마다 0.25달러가 붙습니다(반영하지 않음). 2022년 11월에 택시 조례가 개정됐지만 요금이 바뀌었는지는 확인하지 못했습니다. 마을 밖 요금은 타기 전에 확인하세요.",
+      "source": "https://ecode360.com/9395462",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "New York",
+          "NY"
+        ],
+        "cities": [
+          "Spring Valley"
+        ]
+      },
+      "beyond": [
+        {
+          "name": "Outside the city (agreed fare)",
+          "negotiated": true
+        }
+      ]
+    },
+    {
+      "id": "US-MASSENA-NY",
+      "country": "US",
+      "region": "머시나(뉴욕주)",
+      "regionEn": "MASSENA  NEW YORK",
+      "population": 10629,
+      "lat": 44.9281,
+      "lng": -74.89186,
+      "radiusKm": 4,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 1000000,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "머시나 마을 안 택시는 정액입니다. 마을 조례(제270-17조, 2022년 개정)에 따라 다섯 명까지 함께 최대 7달러, 장애인과 노인은 최대 6달러입니다. 기다리게 하면 5분 뒤부터 1분에 0.25달러가 붙습니다(반영하지 않음). 마을 밖 요금은 타기 전에 확인하세요.",
+      "source": "https://ecode360.com/7086542",
+      "effective": "2022",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "New York",
+          "NY"
+        ],
+        "cities": [
+          "Massena"
+        ]
+      },
+      "beyond": [
+        {
+          "name": "Outside the city (agreed fare)",
+          "negotiated": true
+        }
+      ]
+    },
+    {
+      "id": "US-MALONE-NY",
+      "country": "US",
+      "region": "멀론(뉴욕주)",
+      "regionEn": "MALONE  NEW YORK",
+      "population": 5756,
+      "lat": 44.84866,
+      "lng": -74.2949,
+      "radiusKm": 3,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 1000000,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "멀론 마을 안 택시는 정액입니다. 마을 조례(제53장)에 따라 12세가 넘는 손님 한 명에 최대 5달러입니다. 마을 의회가 결의로 바꿀 수 있어 지금은 다를 수 있습니다. 마을 밖 요금은 타기 전에 확인하세요.",
+      "source": "https://ecode360.com/15035288",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "New York",
+          "NY"
+        ],
+        "cities": [
+          "Malone"
+        ]
+      },
+      "beyond": [
+        {
+          "name": "Outside the city (agreed fare)",
+          "negotiated": true
+        }
+      ]
+    },
+    {
+      "id": "US-VALLEYSTREAM-NY",
+      "country": "US",
+      "region": "밸리스트림(뉴욕주)",
+      "regionEn": "VALLEY STREAM  NEW YORK",
+      "population": 37962,
+      "lat": 40.66427,
+      "lng": -73.70846,
+      "radiusKm": 2.5,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 1500,
+      "distanceTiers": [
+        {
+          "uptoM": 2300,
+          "unitM": 800,
+          "fare": 0.25
+        },
+        {
+          "uptoM": null,
+          "unitM": 1000000,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "밸리스트림 마을 조례(제86장, 2004년 개정)가 정한 구역 요금입니다: 1구역 안 4달러(기차역을 오가면 3.50달러), 2구역 안이나 두 구역 사이 4.25달러(기차역을 오가면 3.75달러). 한 명 늘 때마다 2.50달러가 붙습니다(반영하지 않음). 오래된 금액이라 실제로는 더 비쌀 수 있습니다. 앱은 1.5km까지 4달러, 그보다 멀면 4.25달러로 어림합니다. 마을 밖 요금은 타기 전에 확인하세요.",
+      "source": "https://ecode360.com/11139218",
+      "effective": "2004",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "New York",
+          "NY"
+        ],
+        "cities": [
+          "Valley Stream"
+        ]
+      },
+      "beyond": [
+        {
+          "name": "Outside the city (agreed fare)",
+          "negotiated": true
+        }
+      ]
+    },
+    {
+      "id": "US-MOUNTKISCO",
+      "country": "US",
+      "region": "마운트키스코(뉴욕주)",
+      "regionEn": "MOUNT KISCO  NEW YORK",
+      "population": 11145,
+      "lat": 41.20426,
+      "lng": -73.72708,
+      "radiusKm": 2.5,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 1000000,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Night 00:00-05:00",
+          "startHour": 0,
+          "endHour": 5,
+          "flat": 2
+        }
+      ],
+      "note": "마운트키스코 마을 안 택시는 정액입니다. 마을 조례(제98-16조, 2007년 개정, 2026년 7월판 확인)에 따라 첫 손님은 최대 5달러이고, 같은 길로 가는 사람이 한 명 늘 때마다 1달러가 붙습니다. 자정~새벽 5시와 추수감사절·성탄절·새해 첫날에는 2달러까지 더 받을 수 있습니다(공휴일은 자동으로 반영되지 않음). 마을 밖 요금은 출발 전에 기사와 정해야 하고, 정하지 않고 떠나면 마을 안 요금을 넘을 수 없습니다.",
+      "source": "https://ecode360.com/10862387",
+      "effective": "2007-11-19",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "New York",
+          "NY"
+        ],
+        "cities": [
+          "Mount Kisco"
+        ]
+      },
+      "beyond": [
+        {
+          "name": "Outside the city (agreed fare)",
+          "negotiated": true
+        }
+      ]
+    },
+    {
+      "id": "US-PALISADESPARK",
+      "country": "US",
+      "region": "팰리세이즈파크(뉴저지)",
+      "regionEn": "PALISADES PARK  NEW JERSEY",
+      "population": 20743,
+      "lat": 40.84816,
+      "lng": -73.99764,
+      "radiusKm": 2,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 2.5,
+      "baseDistanceM": 1609.34,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 75,
+      "timeFare": 0.25,
+      "slowSpeedKmh": 7.72,
+      "surcharges": [],
+      "note": "팰리세이즈파크 자치구 조례(제268장)가 정한 최고 요금입니다: 처음 1마일까지 2.50달러, 그 뒤 10분의 1마일(약 161m)마다 0.25달러(마일당 2.50달러), 대기 시간당 12달러. 오래전에 정한 금액으로 보여 실제로는 더 비쌀 수 있으니 타기 전에 확인하세요.",
+      "source": "https://ecode360.com/9264080",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "New Jersey",
+          "NJ"
+        ],
+        "cities": [
+          "Palisades Park"
+        ]
+      }
+    },
+    {
+      "id": "US-SAINTROBERT-MO",
+      "country": "US",
+      "region": "세인트로버트(미주리)",
+      "regionEn": "SAINT ROBERT  MISSOURI",
+      "population": 4340,
+      "lat": 37.8281,
+      "lng": -92.17767,
+      "radiusKm": 5,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 10,
+      "baseDistanceM": 8046.72,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 804.67,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "세인트로버트시 조례(제605장)가 정한 택시 최고 요금입니다: 시내는 첫 손님 10달러(두 명 이상 함께 타면 한 명에 8달러씩). 포트레너드우드 기지에서 시내로 가면 곳에 따라 첫 손님 10~13달러입니다. 먼 곳은 1마일에 2달러(50마일부터 2.25달러)를 넘을 수 없습니다. 앱은 5마일(약 8km)까지 10달러, 그 뒤 1마일에 2달러로 셉니다.",
+      "source": "https://ecode360.com/28627069",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Missouri",
+          "MO"
+        ],
+        "cities": [
+          "Saint Robert",
+          "St. Robert",
+          "Fort Leonard Wood"
+        ]
+      }
     },
     {
       "id": "MX-CHETUMAL",
