@@ -31,9 +31,15 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A watch/state.json watch/report.md watch/pages
           git diff --cached --quiet || git commit -m "출처 감시 결과 $(date +%F)"
-          git push
+          # 확인하는 사이에 요금표가 새로 올라왔을 수 있으므로, 받아서 합친 뒤 올린다
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep $((i * 10))
+          done
+          exit 1
       - name: 점검이 필요하면 이슈로 알림
-        if: steps.watch.outputs.alert == 'true'
+        if: ${{ !cancelled() && steps.watch.outputs.alert == 'true' }}
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh issue create --title "요금표 점검 필요 ($(date +%F))" --body-file watch/report.md
+        run: gh issue create --title "요금표 점검 필요 ($(date +%F))" --body-file watch/report-issue.md
