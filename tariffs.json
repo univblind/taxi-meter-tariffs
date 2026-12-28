@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 694,
+  "version": 695,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -89527,10 +89527,10 @@
           "baseFare": 7.6
         }
       ],
-      "note": "페히타 택시 요금입니다(2024-09-01 기준). 기본 6.40유로(750m 포함), 10km까지 km당 2.80유로, 그 뒤 km당 2.40유로, 대기 시간당 40유로입니다. 22~6시 기본 7.60유로 / 일요일 하루 종일 기본 7.60유로. 페히타 군(페히타·로네·다메 등) 택시 요금입니다(2024년 9월부터, 택시 업계 자료 두 곳이 같은 값을 싣고 있음): 기본 6.40유로(처음 750m 포함), 10km까지 km당 2.80유로, 그 뒤 2.40유로, 대기 시간당 40유로. 밤 22~6시와 일요일·공휴일은 기본 7.60유로입니다. 대형 택시와 짐 추가금은 반영하지 않았습니다. 규정 원문은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "note": "페히타 택시 요금입니다(2024-06-01 기준). 기본 6.40유로(750m 포함), 10km까지 km당 2.80유로, 그 뒤 km당 2.40유로, 대기 시간당 40유로입니다. 22~6시 기본 7.60유로 / 일요일 하루 종일 기본 7.60유로. 페히타 군(페히타·로네·다메 등) 택시 요금입니다(2024년 6월부터, 페히타 택시 회사와 업계 자료가 같은 값을 싣고 있음): 기본 6.40유로(처음 750m 포함), 10km까지 km당 2.80유로, 그 뒤 2.40유로, 대기 시간당 40유로. 밤 22~6시와 일요일·공휴일은 기본 7.60유로입니다. 대형 택시와 짐 추가금은 반영하지 않았습니다. 규정 원문은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
       "source": "https://www.derinnenspiegel.de/taxitarife/uebersicht/niedersachsen.php",
-      "effective": "2024-09-01",
-      "verified": "2026-12-21",
+      "effective": "2024-06-01",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -89550,7 +89550,8 @@
           "Bakum",
           "Landkreis Vechta"
         ]
-      }
+      },
+      "source2": "https://www.city-taxi-vechta.de/"
     },
     {
       "id": "DE-LK-VERDEN",
@@ -131238,10 +131239,10 @@
           "minFare": 5.6
         }
       ],
-      "note": "톨레도 시내 택시의 2026년 요금입니다(시 정부위원회 2026-02-25 승인, 톨레도 BOP 45호 2026-03-09). 일반 요금은 평일 06~22시(기본 2.20유로, km당 1.25유로, 대기 시간당 18.00유로, 최저 요금 4.60유로), 특별 요금은 매일 22~06시, 금요일 22시부터 월요일 06시까지, 공휴일(기본 2.60유로, km당 1.50유로, 시간당 22.00유로, 최저 요금 5.60유로)입니다. 짐 0.80유로, AVE역·버스터미널·소코도베르 정류장 출발 0.80유로, 성탄 추가금 2.00유로는 반영하지 않았습니다.",
+      "note": "톨레도 시내 택시의 2026년 요금입니다(시 정부위원회 2026-02-25 승인, 톨레도 BOP 45호 2026-03-09). 일반 요금은 평일 06~22시(기본 2.20유로, km당 1.25유로, 대기 시간당 18.00유로, 최저 요금 4.60유로), 특별 요금은 매일 22~06시, 금요일 22시부터 월요일 06시까지, 공휴일(기본 2.60유로, km당 1.50유로, 시간당 22.00유로, 최저 요금 5.60유로)입니다. 짐 0.80유로, AVE역·버스터미널·소코도베르 정류장 출발 0.80유로, 성탄 추가금 2.00유로는 반영하지 않았습니다. 다른 시·읍으로 나가면 경계부터 시외 요금(편도 km당 약 1.41유로)으로 계산합니다. 시외 요금은 출발할 때부터 매기기도 해서 실제로는 더 나올 수 있습니다.",
       "source": "https://www.toledo.es/wp-content/uploads/2026/03/publicacion-bop_09-03-2026.pdf",
       "effective": "2026-03",
-      "verified": "2026-12-11",
+      "verified": "2026-12-22",
       "confidence": "high",
       "match": {
         "regions": [
@@ -131266,7 +131267,379 @@
           "Illescas",
           "Talavera de la Reina"
         ]
-      }
+      },
+      "beyond": [
+        {
+          "name": "Tarifa interurbana",
+          "where": {
+            "regions": [
+              "Andalusia",
+              "Andalucía",
+              "Aragon",
+              "Aragón",
+              "Asturias",
+              "Principality of Asturias",
+              "Principado de Asturias",
+              "Cantabria",
+              "Castile and León",
+              "Castile and Leon",
+              "Castilla y León",
+              "Catalonia",
+              "Catalunya",
+              "Cataluña",
+              "Extremadura",
+              "Galicia",
+              "Galiza",
+              "Community of Madrid",
+              "Comunidad de Madrid",
+              "Region of Murcia",
+              "Región de Murcia",
+              "Navarre",
+              "Navarra",
+              "Nafarroa",
+              "Basque Country",
+              "País Vasco",
+              "Euskadi",
+              "La Rioja",
+              "Valencian Community",
+              "Comunidad Valenciana",
+              "Comunitat Valenciana"
+            ],
+            "subregions": [
+              "Ciudad Real",
+              "Albacete",
+              "Guadalajara",
+              "Cuenca"
+            ],
+            "cities": [
+              "Cobisa",
+              "Argés",
+              "Bargas",
+              "Olías del Rey",
+              "Nambroca",
+              "Guadamur",
+              "Mocejón",
+              "Magán",
+              "Polán",
+              "Villaseca de la Sagra",
+              "Ajofrín",
+              "Cabañas de la Sagra",
+              "Mazarambroz",
+              "Noez",
+              "Sonseca",
+              "Recas",
+              "Yuncler",
+              "Cobeja",
+              "Burujón",
+              "Villasequilla de Yepes",
+              "Villamuelas",
+              "Torrijos",
+              "Lominchar",
+              "La Alameda de la Sagra",
+              "Pantoja",
+              "Fuensalida",
+              "Gerindote",
+              "Añover de Tajo",
+              "Chozas de Canales",
+              "Camarena",
+              "Cuerva",
+              "Orgaz",
+              "Gálvez",
+              "Numancia de la Sagra",
+              "Yuncos",
+              "La Puebla de Montalbán",
+              "Escalonilla",
+              "Palomeque",
+              "Cedillo del Condado",
+              "Mora",
+              "El Viso de San Juan",
+              "Illescas",
+              "Menasalbas",
+              "Carmena",
+              "Borox",
+              "Santa Cruz del Retamar",
+              "Los Yébenes",
+              "Yeles",
+              "Yepes",
+              "Esquivias",
+              "Ugena",
+              "Villanueva de Bogas",
+              "Huerta de Valdecarábanos",
+              "San Martín de Montalbán",
+              "Carranque",
+              "Casarrubios del Monte",
+              "El Carpio de Tajo",
+              "Quismondo",
+              "La Torre de Esteban Hambrán",
+              "Valmojado",
+              "Santa Olalla",
+              "Seseña",
+              "Ontígola",
+              "Méntrida",
+              "Malpica",
+              "Navahermosa",
+              "Turleque",
+              "Ocaña",
+              "Dosbarrios",
+              "Escalona",
+              "Cebolla",
+              "La Guardia",
+              "Tembleque",
+              "Almorox",
+              "Noblejas",
+              "Nombela",
+              "San Martín de Pusa",
+              "Los Navalmorales",
+              "La Pueblanueva",
+              "Urda",
+              "Los Navalucillos",
+              "Consuegra",
+              "Madridejos",
+              "Villacañas",
+              "Talavera de la Reina",
+              "Santa Cruz de la Zarza",
+              "Villa de Don Fadrique",
+              "Corral de Almaguer",
+              "Villafranca de los Caballeros",
+              "Calera y Chozas",
+              "La Puebla de Almoradiel",
+              "Quintanar de la Orden",
+              "Miguel Esteban"
+            ]
+          },
+          "percent": 12.99,
+          "percentWhenSurcharged": 31.82,
+          "distanceOnly": true
+        }
+      ]
+    },
+    {
+      "id": "ES-SAGRABAJA",
+      "country": "ES",
+      "region": "라사그라바하(바르가스·올리아스델레이 등)",
+      "regionEn": "LA SAGRA BAJA",
+      "lat": 39.985,
+      "lng": -3.96,
+      "radiusKm": 9,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 50,
+          "fare": 0.05
+        }
+      ],
+      "timeUnitSec": 13.33,
+      "timeFare": 0.05,
+      "slowSpeedKmh": 13.5,
+      "minFare": 3.6,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 (nocturna)",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 40,
+          "baseFare": 2.1,
+          "minFare": 4.9,
+          "timePercent": 40
+        },
+        {
+          "name": "Tarifa 3 (domingos y festivos)",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 25,
+          "baseFare": 2,
+          "minFare": 4.4,
+          "timePercent": 39.63
+        },
+        {
+          "name": "Tarifa 3 (sábados desde las 16 h)",
+          "startHour": 16,
+          "endHour": 22,
+          "days": [
+            6
+          ],
+          "percent": 25,
+          "baseFare": 2,
+          "minFare": 4.4,
+          "timePercent": 39.63
+        }
+      ],
+      "note": "톨레도 북쪽 라사그라바하 연합(바르가스·올리아스델레이·마간·비야세카·비얄루엥가·윤클레르·레카스)이 누리집에 올린 시내 택시 요금입니다. 낮 06~22시 기본 1.60유로, km당 1.00유로, 대기 시간당 13.50유로, 최저 3.60유로(2km까지)이고, 밤 22~06시는 기본 2.10유로, km당 1.40유로, 대기 18.90유로, 최저 4.90유로, 일요일·공휴일과 토요일 16시 이후는 기본 2.00유로, km당 1.25유로, 대기 18.85유로, 최저 4.40유로입니다. 12월 24일과 31일 밤 추가금 2.00유로는 반영하지 않았습니다. 다른 시·읍으로 나가면 경계부터 시외 요금(편도 km당 약 1.41유로)으로 계산합니다. 시외 요금은 출발할 때부터 매기기도 해서 실제로는 더 나올 수 있습니다.",
+      "source": "https://www.mancomunidadsagrabaja.es/taxi-atcp/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Castilla-La Mancha",
+          "Castile-La Mancha",
+          "Castille-La Mancha",
+          "Castilla–La Mancha",
+          "Castile–La Mancha"
+        ],
+        "cities": [
+          "Bargas",
+          "Olías del Rey",
+          "Magán",
+          "Villaseca de la Sagra",
+          "Villaluenga de la Sagra",
+          "Yuncler",
+          "Recas"
+        ]
+      },
+      "beyond": [
+        {
+          "name": "Tarifa interurbana",
+          "where": {
+            "regions": [
+              "Andalusia",
+              "Andalucía",
+              "Aragon",
+              "Aragón",
+              "Asturias",
+              "Principality of Asturias",
+              "Principado de Asturias",
+              "Cantabria",
+              "Castile and León",
+              "Castile and Leon",
+              "Castilla y León",
+              "Catalonia",
+              "Catalunya",
+              "Cataluña",
+              "Extremadura",
+              "Galicia",
+              "Galiza",
+              "Community of Madrid",
+              "Comunidad de Madrid",
+              "Region of Murcia",
+              "Región de Murcia",
+              "Navarre",
+              "Navarra",
+              "Nafarroa",
+              "Basque Country",
+              "País Vasco",
+              "Euskadi",
+              "La Rioja",
+              "Valencian Community",
+              "Comunidad Valenciana",
+              "Comunitat Valenciana"
+            ],
+            "subregions": [
+              "Ciudad Real",
+              "Albacete",
+              "Guadalajara",
+              "Cuenca"
+            ],
+            "cities": [
+              "Cabañas de la Sagra",
+              "Mocejón",
+              "Cobeja",
+              "Lominchar",
+              "Pantoja",
+              "Yuncos",
+              "Numancia de la Sagra",
+              "Villamiel de Toledo",
+              "Cedillo del Condado",
+              "La Alameda de la Sagra",
+              "Chozas de Canales",
+              "Palomeque",
+              "Toledo",
+              "Añover de Tajo",
+              "El Viso de San Juan",
+              "Illescas",
+              "Camarena",
+              "Yeles",
+              "Ugena",
+              "Cobisa",
+              "Nambroca",
+              "Borox",
+              "Esquivias",
+              "Carranque",
+              "Burguillos de Toledo",
+              "Argés",
+              "Fuensalida",
+              "Villasequilla de Yepes",
+              "Casarrubios del Monte",
+              "Portillo de Toledo",
+              "Guadamur",
+              "Seseña",
+              "Villamuelas",
+              "Valmojado",
+              "Torrijos",
+              "Polán",
+              "Santa Cruz del Retamar",
+              "Gerindote",
+              "La Torre de Esteban Hambrán",
+              "Yepes",
+              "Burujón",
+              "Ajofrín",
+              "Huerta de Valdecarábanos",
+              "Mazarambroz",
+              "Ontígola",
+              "Noez",
+              "Quismondo",
+              "Escalonilla",
+              "Sonseca",
+              "Méntrida",
+              "La Puebla de Montalbán",
+              "Mora",
+              "Carmena",
+              "Orgaz",
+              "Villanueva de Bogas",
+              "Ocaña",
+              "Santa Olalla",
+              "Gálvez",
+              "Cuerva",
+              "Dosbarrios",
+              "Escalona",
+              "El Carpio de Tajo",
+              "Noblejas",
+              "Los Yébenes",
+              "Almorox",
+              "La Guardia",
+              "Menasalbas",
+              "San Martín de Montalbán",
+              "Nombela",
+              "Villarrubia de Santiago",
+              "Tembleque",
+              "Malpica",
+              "Turleque",
+              "Cebolla",
+              "Villatobas",
+              "Navahermosa",
+              "Cazalegas",
+              "San Martín de Pusa",
+              "La Pueblanueva",
+              "Lillo",
+              "Castillo de Bayuela",
+              "Los Navalmorales",
+              "Consuegra",
+              "Santa Cruz de la Zarza",
+              "Villacañas",
+              "Madridejos",
+              "Corral de Almaguer",
+              "Talavera de la Reina",
+              "Villa de Don Fadrique",
+              "Villafranca de los Caballeros",
+              "La Puebla de Almoradiel",
+              "Calera y Chozas",
+              "Quintanar de la Orden",
+              "Miguel Esteban"
+            ]
+          },
+          "percent": 41.24,
+          "percentWhenSurcharged": 64.77,
+          "distanceOnly": true
+        }
+      ]
     },
     {
       "id": "ES-TALAVERA",
@@ -131316,10 +131689,10 @@
           "minFare": 5.52
         }
       ],
-      "note": "탈라베라 데 라 레이나 시내 택시의 2026년 요금입니다(시의회 본회의 2026-01-30 의결, 4.16% 인상). 요금 1은 평일 07~21시(기본 2.20유로, km당 1.20유로, 대기 시간당 16.00유로, 최저 요금 4.60유로), 요금 2는 매일 21~07시, 금요일 21시부터 월요일 07시까지, 공휴일(기본 2.64유로, km당 1.44유로, 시간당 19.20유로, 최저 요금 5.52유로)입니다. 추가금 0.60유로(요금 2에서는 0.72유로)와 성탄 추가금 2.00유로는 반영하지 않았습니다.",
+      "note": "탈라베라 데 라 레이나 시내 택시의 2026년 요금입니다(시의회 본회의 2026-01-30 의결, 4.16% 인상). 요금 1은 평일 07~21시(기본 2.20유로, km당 1.20유로, 대기 시간당 16.00유로, 최저 요금 4.60유로), 요금 2는 매일 21~07시, 금요일 21시부터 월요일 07시까지, 공휴일(기본 2.64유로, km당 1.44유로, 시간당 19.20유로, 최저 요금 5.52유로)입니다. 추가금 0.60유로(요금 2에서는 0.72유로)와 성탄 추가금 2.00유로는 반영하지 않았습니다. 다른 시·읍으로 나가면 경계부터 시외 요금(편도 km당 약 1.41유로)으로 계산합니다. 시외 요금은 출발할 때부터 매기기도 해서 실제로는 더 나올 수 있습니다.",
       "source": "https://talavera.es/wp-content/uploads/1.-Acta-Pleno-30_01_2026.pdf",
       "effective": "2026-02",
-      "verified": "2026-12-11",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "review": {
         "on": "2027-01-15",
@@ -131345,7 +131718,156 @@
           "Segurilla",
           "Toledo"
         ]
-      }
+      },
+      "beyond": [
+        {
+          "name": "Tarifa interurbana",
+          "where": {
+            "regions": [
+              "Andalusia",
+              "Andalucía",
+              "Aragon",
+              "Aragón",
+              "Asturias",
+              "Principality of Asturias",
+              "Principado de Asturias",
+              "Cantabria",
+              "Castile and León",
+              "Castile and Leon",
+              "Castilla y León",
+              "Catalonia",
+              "Catalunya",
+              "Cataluña",
+              "Extremadura",
+              "Galicia",
+              "Galiza",
+              "Community of Madrid",
+              "Comunidad de Madrid",
+              "Region of Murcia",
+              "Región de Murcia",
+              "Navarre",
+              "Navarra",
+              "Nafarroa",
+              "Basque Country",
+              "País Vasco",
+              "Euskadi",
+              "La Rioja",
+              "Valencian Community",
+              "Comunidad Valenciana",
+              "Comunitat Valenciana"
+            ],
+            "subregions": [
+              "Ciudad Real",
+              "Albacete",
+              "Guadalajara",
+              "Cuenca"
+            ],
+            "cities": [
+              "Mejorada",
+              "Segurilla",
+              "Alberche del Caudillo",
+              "Velada",
+              "La Pueblanueva",
+              "Cazalegas",
+              "Calera y Chozas",
+              "Castillo de Bayuela",
+              "Navamorcuende",
+              "Cebolla",
+              "Navalcán",
+              "Belvis de la Jara",
+              "Malpica",
+              "San Martín de Pusa",
+              "Aldeanueva de Barbarroya",
+              "Oropesa",
+              "Los Navalmorales",
+              "Alcolea de Tajo",
+              "Lagartera",
+              "El Carpio de Tajo",
+              "Santa Olalla",
+              "Nombela",
+              "Carmena",
+              "Los Navalucillos",
+              "Torrico",
+              "Valdeverdeja",
+              "Escalonilla",
+              "La Puebla de Montalbán",
+              "Escalona",
+              "Sevilleja de la Jara",
+              "Gerindote",
+              "Quismondo",
+              "Burujón",
+              "Torrijos",
+              "San Martín de Montalbán",
+              "Navahermosa",
+              "Almorox",
+              "Portillo de Toledo",
+              "Santa Cruz del Retamar",
+              "Fuensalida",
+              "Gálvez",
+              "La Torre de Esteban Hambrán",
+              "Menasalbas",
+              "Polán",
+              "Villamiel de Toledo",
+              "Noez",
+              "Guadamur",
+              "Camarena",
+              "Méntrida",
+              "Cuerva",
+              "Argés",
+              "Valmojado",
+              "Chozas de Canales",
+              "Bargas",
+              "Toledo",
+              "Cobisa",
+              "Olías del Rey",
+              "Casarrubios del Monte",
+              "Recas",
+              "Burguillos de Toledo",
+              "Lominchar",
+              "Mazarambroz",
+              "Cabañas de la Sagra",
+              "Palomeque",
+              "Magán",
+              "Ajofrín",
+              "Nambroca",
+              "Mocejón",
+              "Cedillo del Condado",
+              "Sonseca",
+              "Yuncler",
+              "El Viso de San Juan",
+              "Villaseca de la Sagra",
+              "Carranque",
+              "Yuncos",
+              "Cobeja",
+              "Ugena",
+              "Numancia de la Sagra",
+              "Pantoja",
+              "Illescas",
+              "Orgaz",
+              "Añover de Tajo",
+              "Esquivias",
+              "Los Yébenes",
+              "Mora",
+              "Seseña",
+              "Yepes",
+              "Ocaña",
+              "Consuegra",
+              "Madridejos",
+              "Villacañas",
+              "Villafranca de los Caballeros",
+              "Santa Cruz de la Zarza",
+              "Villa de Don Fadrique",
+              "Corral de Almaguer",
+              "La Puebla de Almoradiel",
+              "Miguel Esteban",
+              "Quintanar de la Orden"
+            ]
+          },
+          "percent": 17.66,
+          "percentWhenSurcharged": 37.26,
+          "distanceOnly": true
+        }
+      ]
     },
     {
       "id": "ES-CIUDADREAL",
@@ -131392,10 +131914,10 @@
           "minFare": 5
         }
       ],
-      "note": "시우다드레알 시내 택시 요금입니다(시의회 본회의 2025-07-25 최종 승인, 시우다드레알 BOP 147호 2025-08-01). 기본 2.40유로, km당 1.15유로, 대기 시간당 14.20유로, 평일 최저 요금 4.06유로입니다. 야간·공휴일에는 추가금 1.00유로가 붙고 최저 요금이 5.00유로(12월 24·25·31일, 1월 1·6일은 6.00유로)로 오르지만, 공고문에 야간·공휴일 시간대가 적혀 있지 않아 스페인에서 흔한 22~06시와 일요일로 넣었습니다(시각은 가정입니다). 집으로 부르면 0.90유로, 역·AVE·병원 정류장 0.60유로, 짐 0.40유로, 외곽 2.00유로 추가금과 라스 카사스(11유로)·발베르데(14유로) 정액 요금도 반영하지 않았습니다.",
+      "note": "시우다드레알 시내 택시 요금입니다(시의회 본회의 2025-07-25 최종 승인, 시우다드레알 BOP 147호 2025-08-01). 기본 2.40유로, km당 1.15유로, 대기 시간당 14.20유로, 평일 최저 요금 4.06유로입니다. 야간·공휴일에는 추가금 1.00유로가 붙고 최저 요금이 5.00유로(12월 24·25·31일, 1월 1·6일은 6.00유로)로 오르지만, 공고문에 야간·공휴일 시간대가 적혀 있지 않아 스페인에서 흔한 22~06시와 일요일로 넣었습니다(시각은 가정입니다). 집으로 부르면 0.90유로, 역·AVE·병원 정류장 0.60유로, 짐 0.40유로, 외곽 2.00유로 추가금과 라스 카사스(11유로)·발베르데(14유로) 정액 요금도 반영하지 않았습니다. 다른 시·읍으로 나가면 경계부터 시외 요금(편도 km당 약 1.41유로)으로 계산합니다. 시외 요금은 출발할 때부터 매기기도 해서 실제로는 더 나올 수 있습니다.",
       "source": "https://www.ciudadreal.es/documentos/movilidad/tarifas_taxi.pdf",
       "effective": "2025-08",
-      "verified": "2026-12-11",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "review": {
         "on": "2027-01-15",
@@ -131419,7 +131941,117 @@
           "Torralba de Calatrava",
           "Puertollano"
         ]
-      }
+      },
+      "beyond": [
+        {
+          "name": "Tarifa interurbana",
+          "where": {
+            "regions": [
+              "Andalusia",
+              "Andalucía",
+              "Aragon",
+              "Aragón",
+              "Asturias",
+              "Principality of Asturias",
+              "Principado de Asturias",
+              "Cantabria",
+              "Castile and León",
+              "Castile and Leon",
+              "Castilla y León",
+              "Catalonia",
+              "Catalunya",
+              "Cataluña",
+              "Extremadura",
+              "Galicia",
+              "Galiza",
+              "Community of Madrid",
+              "Comunidad de Madrid",
+              "Region of Murcia",
+              "Región de Murcia",
+              "Navarre",
+              "Navarra",
+              "Nafarroa",
+              "Basque Country",
+              "País Vasco",
+              "Euskadi",
+              "La Rioja",
+              "Valencian Community",
+              "Comunidad Valenciana",
+              "Comunitat Valenciana"
+            ],
+            "subregions": [
+              "Toledo",
+              "Albacete",
+              "Guadalajara",
+              "Cuenca"
+            ],
+            "cities": [
+              "Miguelturra",
+              "Poblete",
+              "Carrión de Calatrava",
+              "Torralba de Calatrava",
+              "Alcolea de Calatrava",
+              "Corral de Calatrava",
+              "Valenzuela de Calatrava",
+              "Malagón",
+              "Almagro",
+              "Piedrabuena",
+              "Bolaños de Calatrava",
+              "Porzuna",
+              "Aldea del Rey",
+              "Daimiel",
+              "Fuente el Fresno",
+              "Argamasilla de Calatrava",
+              "La Calzada de Calatrava",
+              "Moral de Calatrava",
+              "Puertollano",
+              "Almodóvar del Campo",
+              "Villarrubia de los Ojos",
+              "Abenójar",
+              "Arenas de San Juan",
+              "Hinojosas de Calatrava",
+              "Pozuelo de Calatrava",
+              "Mestanza",
+              "Brazatortas",
+              "Manzanares",
+              "Membrilla",
+              "Villarta de San Juan",
+              "Valdepeñas",
+              "Santa Cruz de Mudela",
+              "Alcoba",
+              "La Solana",
+              "Viso del Marqués",
+              "Puebla de Don Rodrigo",
+              "San Carlos del Valle",
+              "Torrenueva",
+              "Herencia",
+              "Argamasilla de Alba",
+              "Castellar de Santiago",
+              "Alhambra",
+              "Alcázar de San Juan",
+              "Tomelloso",
+              "Almadén",
+              "Cózar",
+              "Carrizosa",
+              "Campo de Criptana",
+              "Infantes",
+              "Torre de Juan Abad",
+              "Villamanrique",
+              "Villahermosa",
+              "Pedro Muñoz",
+              "Montiel",
+              "Puebla del Príncipe",
+              "Terrinches",
+              "Socuéllamos",
+              "Albaladejo",
+              "Villanueva de la Fuente"
+            ]
+          },
+          "percent": 22.88,
+          "percentWhenSurcharged": 43.35,
+          "distanceOnly": true
+        }
+      ]
     },
     {
       "id": "ES-IBIZA",
@@ -132667,6 +133299,84 @@
       }
     },
     {
+      "id": "ES-R-CASTILLALAMANCHA",
+      "country": "ES",
+      "region": "카스티야라만차",
+      "regionEn": "CASTILLA-LA MANCHA",
+      "lat": 39.4,
+      "lng": -3,
+      "radiusKm": 0.1,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 0,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 7.08,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 2.12,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 12.01,
+      "minFare": 3.61,
+      "surcharges": [
+        {
+          "name": "Nocturno",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 16.66,
+          "timePercent": 0
+        },
+        {
+          "name": "Domingos y festivos",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 16.66,
+          "timePercent": 0
+        }
+      ],
+      "note": "자체 시내 요금표를 찾지 못한 카스티야라만차 시·읍(토메요소·발데페냐스·알카사르데산후안·에인·알만사·비야로블레도·아수케카 등)에 쓰는 주 정부의 시외(interurbano) 택시 최고 요금입니다(2023년 11월 15일 시행, 명령 184/2023호). 주행 km당 0.7063유로를 출발지까지 돌아오는 거리로 계산하므로 편도 승객은 km당 약 1.41유로, 대기 시간당 16.96유로, 최저 3.61유로입니다. 밤 22~06시와 일요일·공휴일은 km당 0.8240유로(편도 약 1.65유로)입니다. 대기는 원래 15분 단위로 셉니다. 시내에서만 타면 그 도시의 시내 요금이 따로 있을 수 있습니다.",
+      "source": "https://noticias.juridicas.com/base_datos/CCAA/776708-orden-fomento-184-2023-de-6-nov-ca-castilla-la-mancha-regimen-tarifario.html",
+      "effective": "2023-11-15",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Castilla-La Mancha",
+          "Castile-La Mancha",
+          "Castille-La Mancha",
+          "Castilla–La Mancha",
+          "Castile–La Mancha"
+        ],
+        "exclude": [
+          "Toledo",
+          "Talavera de la Reina",
+          "Ciudad Real",
+          "Albacete",
+          "Guadalajara",
+          "Cuenca",
+          "Puertollano",
+          "Bargas",
+          "Olías del Rey",
+          "Magán",
+          "Villaseca de la Sagra",
+          "Villaluenga de la Sagra",
+          "Yuncler",
+          "Recas"
+        ],
+        "rural": true,
+        "manual": true
+      },
+      "source2": "https://www.mancomunidadsagrabaja.es/taxi-atcp/"
+    },
+    {
       "id": "ES-R-ARAGON",
       "country": "ES",
       "region": "아라곤",
@@ -133724,10 +134434,10 @@
           "flat": 1.2
         }
       ],
-      "note": "알바세테 택시 요금입니다(2022-10-19 기준). 기본 1.60유로, km당 1.05유로, 대기 시간당 18유로, 최저 3.70유로입니다. 22~6시 1.20유로 추가 / 일요일 6~22시 1.20유로 추가. 공휴일에도 1.20유로가 더 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "note": "알바세테 택시 요금입니다(2022-10-19 기준). 기본 1.60유로, km당 1.05유로, 대기 시간당 18유로, 최저 3.70유로입니다. 22~6시 1.20유로 추가 / 일요일 6~22시 1.20유로 추가. 공휴일에도 1.20유로가 더 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다. 다른 시·읍으로 나가면 경계부터 시외 요금(편도 km당 약 1.41유로)으로 계산합니다. 시외 요금은 출발할 때부터 매기기도 해서 실제로는 더 나올 수 있습니다.",
       "source": "https://www.albacete.es/es/ciudad/movilidad-transporte/servicio-taxi",
       "effective": "2022-10-19",
-      "verified": "2026-12-17",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -133740,7 +134450,112 @@
         "cities": [
           "Albacete"
         ]
-      }
+      },
+      "beyond": [
+        {
+          "name": "Tarifa interurbana",
+          "where": {
+            "regions": [
+              "Andalusia",
+              "Andalucía",
+              "Aragon",
+              "Aragón",
+              "Asturias",
+              "Principality of Asturias",
+              "Principado de Asturias",
+              "Cantabria",
+              "Castile and León",
+              "Castile and Leon",
+              "Castilla y León",
+              "Catalonia",
+              "Catalunya",
+              "Cataluña",
+              "Extremadura",
+              "Galicia",
+              "Galiza",
+              "Community of Madrid",
+              "Comunidad de Madrid",
+              "Region of Murcia",
+              "Región de Murcia",
+              "Navarre",
+              "Navarra",
+              "Nafarroa",
+              "Basque Country",
+              "País Vasco",
+              "Euskadi",
+              "La Rioja",
+              "Valencian Community",
+              "Comunidad Valenciana",
+              "Comunitat Valenciana"
+            ],
+            "subregions": [
+              "Toledo",
+              "Ciudad Real",
+              "Guadalajara",
+              "Cuenca"
+            ],
+            "cities": [
+              "Chinchilla de Monte Aragón",
+              "La Gineta",
+              "Valdeganga",
+              "Pozo-Cañada",
+              "Hoya-Gonzalo",
+              "Mahora",
+              "Madrigueras",
+              "Balazote",
+              "Casas de Juan Núñez",
+              "Tarazona de la Mancha",
+              "Barrax",
+              "Pozohondo",
+              "Pétrola",
+              "Peñas de San Pedro",
+              "La Roda",
+              "Higueruela",
+              "Abengibre",
+              "Cenizate",
+              "Alcadozo",
+              "Fuentealbilla",
+              "Alcalá del Júcar",
+              "Lezuza",
+              "Bonete",
+              "Casas Ibáñez",
+              "Tobarra",
+              "Villamalea",
+              "Fuente-Álamo",
+              "Minaya",
+              "Liétor",
+              "Montealegre del Castillo",
+              "Alborea",
+              "Ontur",
+              "Ayna",
+              "Casas de Ves",
+              "Munera",
+              "Alpera",
+              "Albatana",
+              "Hellín",
+              "El Bonillo",
+              "Elche de la Sierra",
+              "Alcaraz",
+              "Almansa",
+              "Molinicos",
+              "Villarrobledo",
+              "Férez",
+              "Letur",
+              "Socovos",
+              "Riópar",
+              "Ossa de Montiel",
+              "Yeste",
+              "Caudete",
+              "Villapalacios",
+              "Bienservida",
+              "Nerpio"
+            ]
+          },
+          "percent": 34.52,
+          "percentWhenSurcharged": 56.93,
+          "distanceOnly": true
+        }
+      ]
     },
     {
       "id": "ES-LLEIDA",
@@ -166398,6 +167213,44 @@
       }
     },
     {
+      "id": "CA-AIRDRIE",
+      "country": "CA",
+      "region": "에어드리",
+      "regionEn": "AIRDRIE",
+      "population": 90044,
+      "lat": 51.30011,
+      "lng": -114.03528,
+      "radiusKm": 8,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 110,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 22.5,
+      "timeFare": 0.25,
+      "slowSpeedKmh": 17.6,
+      "surcharges": [],
+      "note": "에어드리 택시 회사가 누리집에 올린 요금입니다(모든 회사가 같은 표준 요금을 쓴다고 안내): 기본 4.00캐나다 달러, 110m마다 0.25달러(km당 약 2.27달러), 대기 시간당 40달러. 에어드리에서 캘거리 공항까지는 정액 40달러이고, 공항에서 탈 때 붙는 공항 요금 5.00달러는 반영하지 않았습니다.",
+      "source": "https://airdrietaxiservices.ca/rates/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Alberta"
+        ],
+        "cities": [
+          "Airdrie"
+        ]
+      }
+    },
+    {
       "id": "CA-EDMONTON",
       "country": "CA",
       "region": "에드먼턴",
@@ -166540,6 +167393,44 @@
           "Headingley",
           "Stonewall",
           "Winnipegosis"
+        ]
+      }
+    },
+    {
+      "id": "CA-BRANDON",
+      "country": "CA",
+      "region": "브랜던",
+      "regionEn": "BRANDON",
+      "population": 48859,
+      "lat": 49.84692,
+      "lng": -99.95306,
+      "radiusKm": 8,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.8,
+      "baseDistanceM": 95,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 95,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 10,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 17.1,
+      "surcharges": [],
+      "note": "브랜던시 조례(6924호, 7354호까지 개정 반영)가 정한 택시 최고 요금입니다: 처음 95m까지 3.80캐나다 달러, 그 뒤 95m마다 0.20달러(km당 약 2.11달러), 대기 10초마다 0.10달러(시간당 36달러), 세금 포함. 카드 결제 수수료(최대 1.50달러)는 반영하지 않았습니다.",
+      "source": "https://www.brandon.ca/media/miaihgm3/6924c.pdf",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Manitoba"
+        ],
+        "cities": [
+          "Brandon"
         ]
       }
     },
@@ -167028,6 +167919,85 @@
         ],
         "cities": [
           "Oshawa"
+        ]
+      }
+    },
+    {
+      "id": "CA-WHITBY",
+      "country": "CA",
+      "region": "휘트비",
+      "regionEn": "WHITBY",
+      "population": 138501,
+      "lat": 43.88342,
+      "lng": -78.93287,
+      "radiusKm": 7,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 12,
+      "surcharges": [],
+      "note": "휘트비시 조례(7398-18호, 2021년 11월 개정, 2025년 6월 통합본)가 정한 택시 최고 요금입니다: 기본 4.00캐나다 달러, 100m마다 0.25달러(km당 2.50달러), 대기 12초마다 0.10달러(시간당 30달러), 세금 포함. 회사가 이보다 싸게 받을 수도 있습니다.",
+      "source": "https://www.whitby.ca/media/jv3laqrp/7398-18_private-transportation-services-by-law_consolidation.pdf",
+      "effective": "2021-11-01",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Ontario"
+        ],
+        "cities": [
+          "Whitby",
+          "Brooklin"
+        ]
+      }
+    },
+    {
+      "id": "CA-AJAX",
+      "country": "CA",
+      "region": "에이잭스",
+      "regionEn": "AJAX",
+      "population": 119677,
+      "lat": 43.85012,
+      "lng": -79.03288,
+      "radiusKm": 6,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.2,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 0.5,
+      "slowSpeedKmh": 12,
+      "surcharges": [],
+      "note": "에이잭스시 요금 조례(67-2025호)가 정한 2026년 택시 최고 요금입니다: 출발 3.20캐나다 달러, 100m마다 0.25달러(km당 2.50달러), 대기 60초마다 0.50달러(시간당 30달러), 세금 포함. 휠체어 같은 보조 기구와 안내견에는 추가금을 받을 수 없습니다.",
+      "source": "https://ajax.ca/wp-content/uploads/2026/06/By-law-67-2025-Fees-and-Charges-Consolidated.pdf",
+      "effective": "2026-01-01",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Ontario"
+        ],
+        "cities": [
+          "Ajax"
         ]
       }
     },
@@ -168188,6 +169158,54 @@
         ]
       },
       "source2": "https://www.brantford.ca/news/posts/taxicab-licensing-tariff-card-cpi-adjustment/"
+    },
+    {
+      "id": "CA-NORFOLKCOUNTY",
+      "country": "CA",
+      "region": "노퍽 카운티(심코·포트도버 등)",
+      "regionEn": "NORFOLK COUNTY",
+      "population": 60847,
+      "lat": 42.8334,
+      "lng": -80.38297,
+      "radiusKm": 25,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.75,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 25.71,
+      "timeFare": 0.25,
+      "slowSpeedKmh": 14,
+      "surcharges": [],
+      "note": "노퍽 카운티 조례(2020-17호)가 정한 택시 최고 요금입니다: 기본 3.75캐나다 달러, km당 2.50달러, 대기 시간당 35달러, 세금 포함. 추가 승객 한 명당 0.50달러(0~6시는 2.00달러)와 짐 0.50달러는 반영하지 않았습니다. 시가지 안에서는 노인 정액 7.00달러가 있습니다.",
+      "source": "https://www.norfolkcounty.ca/council-administration-and-government/by-laws-and-policies/by-law-directory/business-licensing-by-law/",
+      "effective": "2020",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Ontario"
+        ],
+        "cities": [
+          "Norfolk County",
+          "Norfolk",
+          "Simcoe",
+          "Port Dover",
+          "Delhi",
+          "Waterford",
+          "Port Rowan",
+          "Langton",
+          "Courtland",
+          "Vittoria"
+        ]
+      }
     },
     {
       "id": "CA-SAULTSTEMARIE",
@@ -210262,7 +211280,7 @@
           "timePercent": 45.58
         }
       ],
-      "note": "스페인 과달라하라 시의회가 2016년 정한 요금입니다. 그 뒤 바뀐 자료를 찾지 못해 참고용으로 씁니다: 평일 07~23시 기본 1.34유로, km당 0.95유로, 대기 시간당 14.70유로, 최저 3.24유로. 밤 23~07시와 주말·공휴일은 기본 1.82유로, km당 1.22유로, 대기 시간당 21.40유로, 최저 4.26유로입니다. 짐 0.50유로는 반영하지 않았습니다.",
+      "note": "스페인 과달라하라 시의회가 2016년 정한 요금입니다. 그 뒤 바뀐 자료를 찾지 못해 참고용으로 씁니다: 평일 07~23시 기본 1.34유로, km당 0.95유로, 대기 시간당 14.70유로, 최저 3.24유로. 밤 23~07시와 주말·공휴일은 기본 1.82유로, km당 1.22유로, 대기 시간당 21.40유로, 최저 4.26유로입니다. 짐 0.50유로는 반영하지 않았습니다. 다른 시·읍으로 나가면 경계부터 시외 요금(편도 km당 약 1.41유로)으로 계산합니다. 시외 요금은 출발할 때부터 매기기도 해서 실제로는 더 나올 수 있습니다.",
       "source": "https://www.guadalajaradiario.es/local/17506-estas-son-las-nuevas-tarifas-de-taxis-en-la-capital.html",
       "source2": "https://www.free-now.com/es/conduce/tarifas-taxi-guadalajara/",
       "effective": "2016-07",
@@ -210277,7 +211295,87 @@
         "cities": [
           "Guadalajara"
         ]
-      }
+      },
+      "beyond": [
+        {
+          "name": "Tarifa interurbana",
+          "where": {
+            "regions": [
+              "Andalusia",
+              "Andalucía",
+              "Aragon",
+              "Aragón",
+              "Asturias",
+              "Principality of Asturias",
+              "Principado de Asturias",
+              "Cantabria",
+              "Castile and León",
+              "Castile and Leon",
+              "Castilla y León",
+              "Catalonia",
+              "Catalunya",
+              "Cataluña",
+              "Extremadura",
+              "Galicia",
+              "Galiza",
+              "Community of Madrid",
+              "Comunidad de Madrid",
+              "Region of Murcia",
+              "Región de Murcia",
+              "Navarre",
+              "Navarra",
+              "Nafarroa",
+              "Basque Country",
+              "País Vasco",
+              "Euskadi",
+              "La Rioja",
+              "Valencian Community",
+              "Comunidad Valenciana",
+              "Comunitat Valenciana"
+            ],
+            "subregions": [
+              "Toledo",
+              "Ciudad Real",
+              "Albacete",
+              "Cuenca"
+            ],
+            "cities": [
+              "Marchamalo",
+              "Cabanillas del Campo",
+              "Chiloeches",
+              "Alovera",
+              "Quer",
+              "Fontanar",
+              "Azuqueca de Henares",
+              "Horche",
+              "Villanueva de la Torre",
+              "Yunquera de Henares",
+              "Torrejón del Rey",
+              "Galápagos",
+              "Pioz",
+              "Humanes",
+              "Trijueque",
+              "Loranca de Tajuña",
+              "Brihuega",
+              "Pastrana",
+              "Uceda",
+              "Mondéjar",
+              "Jadraque",
+              "Sacedón",
+              "Almonacid de Zorita",
+              "Albalate de Zorita",
+              "Cifuentes",
+              "Trillo",
+              "Illana",
+              "Sigüenza",
+              "Molina de Aragón"
+            ]
+          },
+          "percent": 48.73,
+          "percentWhenSurcharged": 73.51,
+          "distanceOnly": true
+        }
+      ]
     },
     {
       "id": "ES-PONTEVEDRA",
@@ -265831,7 +266929,7 @@
           "timePercent": 25
         }
       ],
-      "note": "스페인 쿠엥카시 택시 요금입니다(시의회 2022년 5월 승인, 2026년에도 그대로). 평일 낮 06~22시는 기본 1.75유로, km당 0.85유로, 대기 시간당 15.40유로, 최저 3.45유로이고, 일요일·공휴일 낮은 기본 2.20유로, km당 1.05유로, 최저 4.30유로, 밤 22~06시는 기본 2.45유로, km당 1.15유로, 최저 4.80유로입니다. AVE 기차역은 시내에서 10유로, 구시가지(Casco Antiguo)에서 12유로 정액입니다.",
+      "note": "스페인 쿠엥카시 택시 요금입니다(시의회 2022년 5월 승인, 2026년에도 그대로). 평일 낮 06~22시는 기본 1.75유로, km당 0.85유로, 대기 시간당 15.40유로, 최저 3.45유로이고, 일요일·공휴일 낮은 기본 2.20유로, km당 1.05유로, 최저 4.30유로, 밤 22~06시는 기본 2.45유로, km당 1.15유로, 최저 4.80유로입니다. AVE 기차역은 시내에서 10유로, 구시가지(Casco Antiguo)에서 12유로 정액입니다. 다른 시·읍으로 나가면 경계부터 시외 요금(편도 km당 약 1.41유로)으로 계산합니다. 시외 요금은 출발할 때부터 매기기도 해서 실제로는 더 나올 수 있습니다.",
       "source": "https://www.lasnoticiasdecuenca.es/cuenca/ayuntamiento-aprueba-nuevas-tarifas-taxis-tras-ocho-anos-sin-actualizar-61848",
       "source2": "https://todotaxi.org/los-taxistas-de-cuenca-denuncian-anos-sin-actualizar-las-tarifas/",
       "effective": "2022",
@@ -265848,7 +266946,100 @@
           "Cuenca"
         ]
       },
-      "verified": "2026-12-22"
+      "verified": "2026-12-22",
+      "beyond": [
+        {
+          "name": "Tarifa interurbana",
+          "where": {
+            "regions": [
+              "Andalusia",
+              "Andalucía",
+              "Aragon",
+              "Aragón",
+              "Asturias",
+              "Principality of Asturias",
+              "Principado de Asturias",
+              "Cantabria",
+              "Castile and León",
+              "Castile and Leon",
+              "Castilla y León",
+              "Catalonia",
+              "Catalunya",
+              "Cataluña",
+              "Extremadura",
+              "Galicia",
+              "Galiza",
+              "Community of Madrid",
+              "Comunidad de Madrid",
+              "Region of Murcia",
+              "Región de Murcia",
+              "Navarre",
+              "Navarra",
+              "Nafarroa",
+              "Basque Country",
+              "País Vasco",
+              "Euskadi",
+              "La Rioja",
+              "Valencian Community",
+              "Comunidad Valenciana",
+              "Comunitat Valenciana"
+            ],
+            "subregions": [
+              "Toledo",
+              "Ciudad Real",
+              "Albacete",
+              "Guadalajara"
+            ],
+            "cities": [
+              "Villar de Olalla",
+              "San Lorenzo de la Parrilla",
+              "Carboneras de Guadazaón",
+              "Valverde de Júcar",
+              "Palomares del Campo",
+              "Cañete",
+              "Priego",
+              "Huete",
+              "Cardenete",
+              "Honrubia",
+              "Villarejo de Fuentes",
+              "Campillo de Altobuey",
+              "Motilla del Palancar",
+              "Santa María del Campo Rus",
+              "Barajas de Melo",
+              "Landete",
+              "La Alberca de Záncara",
+              "Mira",
+              "Villanueva de la Jara",
+              "Sisante",
+              "Tarancón",
+              "Belmonte",
+              "Minglanilla",
+              "Fuente de Pedro Naharro",
+              "Villamayor de Santiago",
+              "Horcajo de Santiago",
+              "San Clemente",
+              "Iniesta",
+              "Aliaguilla",
+              "Casas de Benítez",
+              "Casasimarro",
+              "Villalpardo",
+              "Villarta",
+              "Casas de Fernando Alonso",
+              "Las Pedroñeras",
+              "Casas de Haro",
+              "Quintanar del Rey",
+              "El Provencio",
+              "Ledaña",
+              "Villagarcía del Llano",
+              "Mota del Cuervo",
+              "Las Mesas"
+            ]
+          },
+          "percent": 66.1,
+          "percentWhenSurcharged": 93.77,
+          "distanceOnly": true
+        }
+      ]
     },
     {
       "id": "ES-PUERTOLLANO",
@@ -265877,7 +267068,7 @@
       "slowSpeedKmh": 15.09,
       "minFare": 4.75,
       "surcharges": [],
-      "note": "푸에르토야노에서 2012년부터 쓰는 택시 요금입니다: 기본 2.71유로, km당 1.08유로, 대기 시간당 16.30유로, 최저 4.75유로. 시의회가 2026년 3월에 새 요금(기본 2.85유로, km당 1.13유로, 대기 시간당 17.05유로, 최저 5.94유로)을 의결했지만, 10월 중순까지 주 정부 승인과 관보 게재가 끝나지 않아 아직 시행 전이었습니다. 시행되면 값이 조금 오릅니다. 밤·공휴일 요금은 확인하지 못했습니다.",
+      "note": "푸에르토야노에서 2012년부터 쓰는 택시 요금입니다: 기본 2.71유로, km당 1.08유로, 대기 시간당 16.30유로, 최저 4.75유로. 시의회가 2026년 3월에 새 요금(기본 2.85유로, km당 1.13유로, 대기 시간당 17.05유로, 최저 5.94유로)을 의결했지만, 10월 중순까지 주 정부 승인과 관보 게재가 끝나지 않아 아직 시행 전이었습니다. 시행되면 값이 조금 오릅니다. 밤·공휴일 요금은 확인하지 못했습니다. 다른 시·읍으로 나가면 경계부터 시외 요금(편도 km당 약 1.41유로)으로 계산합니다. 시외 요금은 출발할 때부터 매기기도 해서 실제로는 더 나올 수 있습니다.",
       "source": "https://www.lacomarcadepuertollano.com/puertollano/ayuntamiento-puertollano-actualiza-tarifas-taxi-que-llevaban-revisarse-2012/20260326104413631385.html",
       "effective": "2012",
       "confidence": "low",
@@ -265898,7 +267089,117 @@
       "review": {
         "on": "2027-01-20",
         "why": "푸에르토야노 새 요금(2.85 / km 1.13 / 17.05 / 최저 5.94)이 시우다드레알 도 관보(BOP)에 실려 시행됐는지 확인"
-      }
+      },
+      "beyond": [
+        {
+          "name": "Tarifa interurbana",
+          "where": {
+            "regions": [
+              "Andalusia",
+              "Andalucía",
+              "Aragon",
+              "Aragón",
+              "Asturias",
+              "Principality of Asturias",
+              "Principado de Asturias",
+              "Cantabria",
+              "Castile and León",
+              "Castile and Leon",
+              "Castilla y León",
+              "Catalonia",
+              "Catalunya",
+              "Cataluña",
+              "Extremadura",
+              "Galicia",
+              "Galiza",
+              "Community of Madrid",
+              "Comunidad de Madrid",
+              "Region of Murcia",
+              "Región de Murcia",
+              "Navarre",
+              "Navarra",
+              "Nafarroa",
+              "Basque Country",
+              "País Vasco",
+              "Euskadi",
+              "La Rioja",
+              "Valencian Community",
+              "Comunidad Valenciana",
+              "Comunitat Valenciana"
+            ],
+            "subregions": [
+              "Toledo",
+              "Albacete",
+              "Guadalajara",
+              "Cuenca"
+            ],
+            "cities": [
+              "Argamasilla de Calatrava",
+              "Almodóvar del Campo",
+              "Hinojosas de Calatrava",
+              "Mestanza",
+              "Brazatortas",
+              "Corral de Calatrava",
+              "Aldea del Rey",
+              "Pozuelo de Calatrava",
+              "La Calzada de Calatrava",
+              "Poblete",
+              "Abenójar",
+              "Alcolea de Calatrava",
+              "Valenzuela de Calatrava",
+              "Miguelturra",
+              "Ciudad Real",
+              "Piedrabuena",
+              "Almagro",
+              "Carrión de Calatrava",
+              "Bolaños de Calatrava",
+              "Torralba de Calatrava",
+              "Moral de Calatrava",
+              "Viso del Marqués",
+              "Porzuna",
+              "Santa Cruz de Mudela",
+              "Malagón",
+              "Daimiel",
+              "Puebla de Don Rodrigo",
+              "Valdepeñas",
+              "Almadén",
+              "Torrenueva",
+              "Fuente el Fresno",
+              "Alcoba",
+              "Manzanares",
+              "Villarrubia de los Ojos",
+              "Membrilla",
+              "Castellar de Santiago",
+              "San Carlos del Valle",
+              "Arenas de San Juan",
+              "La Solana",
+              "Villarta de San Juan",
+              "Cózar",
+              "Torre de Juan Abad",
+              "Alhambra",
+              "Infantes",
+              "Villamanrique",
+              "Carrizosa",
+              "Herencia",
+              "Argamasilla de Alba",
+              "Puebla del Príncipe",
+              "Villahermosa",
+              "Tomelloso",
+              "Montiel",
+              "Terrinches",
+              "Alcázar de San Juan",
+              "Albaladejo",
+              "Campo de Criptana",
+              "Villanueva de la Fuente",
+              "Pedro Muñoz",
+              "Socuéllamos"
+            ]
+          },
+          "percent": 30.79,
+          "percentWhenSurcharged": 52.58,
+          "distanceOnly": true
+        }
+      ]
     },
     {
       "id": "ES-R-LARIOJA",
