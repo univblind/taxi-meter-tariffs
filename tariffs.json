@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 707,
+  "version": 708,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -172152,7 +172152,7 @@
       "surcharges": [],
       "note": "워털루 광역자치구(키치너·워털루·케임브리지 등)가 정한 택시 최고 요금입니다(기본 4.50달러, km당 2.50달러, 대기 시간당 40달러). 2026년 3월 통합 조례 기준입니다.",
       "source": "https://media-003-ca.cdn.govstack.com/regionofwaterloo-018-ca/media/5t3bxhy4/consolidated-taxi-cab-by-law-16-044-march-2026.pdf",
-      "verified": "2026-11-22",
+      "verified": "2026-12-22",
       "confidence": "high",
       "match": {
         "regions": [
@@ -172169,14 +172169,14 @@
           "Wellesley",
           "North Dumfries",
           "Ayr",
-          "Stratford",
           "Tavistock"
         ],
         "exclude": [
           "Guelph",
           "Brantford",
           "Milton",
-          "Waterloo Village"
+          "Waterloo Village",
+          "Stratford"
         ]
       }
     },
@@ -198339,6 +198339,48 @@
         ]
       },
       "source2": "https://www.elcomercio.com/actualidad/ecuador/buses-taxis-tarifas-ibarra/",
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "EC-TULCAN",
+      "country": "EC",
+      "region": "툴칸",
+      "regionEn": "TULCAN",
+      "population": 86498,
+      "lat": 0.8124,
+      "lng": -77.71709,
+      "radiusKm": 8,
+      "currency": "USD",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 2,
+      "baseFare": 0.35,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 38.46,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 10,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 13.85,
+      "minFare": 1.25,
+      "surcharges": [],
+      "note": "툴칸 시가 정한 택시 요금입니다(2016년 8월 1일부터): 기본 0.35달러, km당 0.26달러, 대기 1분에 0.06달러, 최소 1.25달러이며 낮과 밤이 같습니다. 그 뒤에 바뀐 결정은 찾지 못했으니 타기 전에 값을 확인하세요.",
+      "source": "https://www.elcomercio.com/actualidad/ecuador/pasajes-transporte-urbano-taxis-tarifa/",
+      "effective": "2016-08-01",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Carchi"
+        ],
+        "cities": [
+          "Tulcán",
+          "Tulcan"
+        ]
+      },
       "verified": "2026-12-22"
     },
     {
@@ -259637,6 +259679,1067 @@
           "Charlottetown",
           "Stratford",
           "Cornwall"
+        ]
+      }
+    },
+    {
+      "id": "CA-KAWARTHALAKES",
+      "country": "CA",
+      "region": "카워사레이크스·린지(온타리오)",
+      "regionEn": "KAWARTHA LAKES",
+      "population": 20354,
+      "lat": 44.35012,
+      "lng": -78.73286,
+      "radiusKm": 15,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4.25,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 28.57,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 10.29,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 10,
+      "surcharges": [],
+      "note": "카워사레이크스 시 조례가 정한 택시 요금입니다(2022년 7월 19일부터): 기본 4.25캐나다달러, km당 3.50달러(시내·시외 같음), 대기 1분에 0.58달러(시간당 35달러)입니다.",
+      "source": "https://www.kawarthalakes.ca/media/r1ejakuq/2018-010-licence-regulate-govern-taxi-limo-and-transportation-network-businesses.pdf",
+      "effective": "2022-07-19",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Ontario"
+        ],
+        "cities": [
+          "Kawartha Lakes",
+          "Lindsay",
+          "Bobcaygeon",
+          "Fenelon Falls",
+          "Omemee"
+        ]
+      }
+    },
+    {
+      "id": "CA-GOOSEBAY",
+      "country": "CA",
+      "region": "해피밸리구스베이(래브라도)",
+      "regionEn": "HAPPY VALLEY-GOOSE BAY",
+      "population": 7572,
+      "lat": 53.3038,
+      "lng": -60.32576,
+      "radiusKm": 12,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 6.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 1000,
+          "fare": 2.5
+        }
+      ],
+      "timeUnitSec": 281.25,
+      "timeFare": 2.5,
+      "slowSpeedKmh": 12.8,
+      "surcharges": [],
+      "note": "해피밸리구스베이 시 조례가 정한 택시 요금입니다(2025년 조례, 세금 포함): 기본 4캐나다달러에 1km마다 2.50달러를 더하며, 1km가 안 되는 거리도 1km로 칩니다. 그래서 출발할 때 6.50달러로 표시됩니다. 대기는 시간당 32달러입니다. 노스웨스트리버와 셰샤치우까지는 정액 100달러, 중간에 더 들르면 한 곳에 4달러이며 이 값들은 반영하지 않았습니다.",
+      "source": "https://townhvgb.com/wp-content/uploads/2025/03/Vehicle-for-Hire-By-Law-1.pdf",
+      "effective": "2025",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Newfoundland and Labrador",
+          "Newfoundland",
+          "Terre-Neuve-et-Labrador"
+        ],
+        "cities": [
+          "Happy Valley-Goose Bay",
+          "Happy Valley - Goose Bay",
+          "Goose Bay"
+        ]
+      }
+    },
+    {
+      "id": "CA-COUNTYOFBRANT",
+      "country": "CA",
+      "region": "브랜트 카운티·패리스(온타리오)",
+      "regionEn": "COUNTY OF BRANT",
+      "population": 12310,
+      "lat": 43.2,
+      "lng": -80.38333,
+      "radiusKm": 9,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 28.57,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 7.2,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 14.29,
+      "surcharges": [],
+      "note": "브랜트 카운티 조례의 최고 요금입니다(세금 포함): 기본 9캐나다달러, km당 3.50달러, 대기 시간당 50달러. 패리스 시내를 벗어난 구역은 거리에 따라 최소 13·26·39달러와 미터 요금 중 큰 쪽을 냅니다. 밤 11시~아침 6시에는 기사가 20달러까지 더 받을 수 있는데, 받지 않는 곳도 있어 반영하지 않았습니다. 카운티 밖으로 가는 값은 회사가 정하니 타기 전에 확인하세요.",
+      "source": "https://www.brant.ca/media/4g2mbid2/consolidated-vehicle-for-hire-58-22.pdf",
+      "effective": "2022",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "beyond": [
+        {
+          "name": "Outside the area (agreed fare)",
+          "negotiated": true
+        }
+      ],
+      "match": {
+        "regions": [
+          "Ontario"
+        ],
+        "cities": [
+          "Paris",
+          "County of Brant",
+          "St. George",
+          "Burford",
+          "Glen Morris"
+        ],
+        "exclude": [
+          "Brantford"
+        ]
+      }
+    },
+    {
+      "id": "CA-GODERICH",
+      "country": "CA",
+      "region": "고드리치(온타리오)",
+      "regionEn": "GODERICH",
+      "population": 7628,
+      "lat": 43.74171,
+      "lng": -81.71339,
+      "radiusKm": 8,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.85,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 23.08,
+      "timeFare": 0.25,
+      "slowSpeedKmh": 15.6,
+      "surcharges": [],
+      "note": "고드리치 시 조례가 정한 택시 요금입니다(2026년 4월 정리본): 기본 3.85캐나다달러, 0.1km마다 0.25달러(km당 2.50달러), 대기 시간당 39달러. 시내와 시 경계에서 5km까지 이 요금이고, 더 멀리 가는 값은 회사가 정하니 타기 전에 확인하세요.",
+      "source": "https://www.goderich.ca/media/xvnb3snf/33-2017-taxi-licence-by-law-consolidated-04-2026.pdf",
+      "effective": "2026-04",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Ontario"
+        ],
+        "cities": [
+          "Goderich"
+        ]
+      }
+    },
+    {
+      "id": "CA-STRATFORD-ON",
+      "country": "CA",
+      "region": "스트랫퍼드(온타리오)",
+      "regionEn": "STRATFORD",
+      "population": 31465,
+      "lat": 43.36679,
+      "lng": -80.94972,
+      "radiusKm": 7,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 16,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 1000000,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 0,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "스트랫퍼드 시 조례의 최고 요금입니다(2024년 10월 16일 기준, 세금 포함): 시내 어디든 한 번에 16캐나다달러, 3명 이상이면 17달러, 65세 이상은 15달러(3명 이상 16달러)입니다. 기다리게 하면 시간당 60달러, 짐을 실어 주면 1달러, 중간에 들르면 5달러가 더해지며 반영하지 않았습니다. 시 밖으로 나갈 때는 km마다 더 받으니 타기 전에 값을 확인하세요.",
+      "source": "https://stratford-ca.govstack.com/media/v5boh24z/consolidated-taxi-by-law-by-law-1-2018-october-16-2024.pdf",
+      "effective": "2024-10-16",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "review": {
+        "on": "2027-03-31",
+        "why": "스트랫퍼드 시는 1분기 안에 해마다 요금을 검토"
+      },
+      "match": {
+        "regions": [
+          "Ontario"
+        ],
+        "cities": [
+          "Stratford"
+        ]
+      }
+    },
+    {
+      "id": "CA-TEMISKAMINGSHORES",
+      "country": "CA",
+      "region": "테미스카밍쇼어스(온타리오)",
+      "regionEn": "TEMISKAMING SHORES",
+      "population": 10442,
+      "lat": 47.49376,
+      "lng": -79.71529,
+      "radiusKm": 12,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 44.44,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 4.8,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 33.33,
+      "surcharges": [],
+      "minFare": 5.5,
+      "note": "테미스카밍쇼어스 시 조례의 최고 요금입니다(2024년): 기본 4캐나다달러, km당 2.25달러, 한 번 탈 때 최소 5.50달러. 손님이 부탁한 대기는 1분에 1.25달러(시간당 75달러)입니다. 시 경계에서 5km 넘게 나가는 운행은 타기 전에 정액으로 정할 수 있습니다.",
+      "source": "https://www.temiskamingshores.ca/media/zkhpmjqb/24-097-vehicle-for-hire-oc.pdf",
+      "effective": "2024-09",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Ontario"
+        ],
+        "cities": [
+          "Temiskaming Shores",
+          "New Liskeard",
+          "Haileybury",
+          "Dymond"
+        ]
+      }
+    },
+    {
+      "id": "CA-HALDIMAND",
+      "country": "CA",
+      "region": "홀디먼드 카운티(온타리오)",
+      "regionEn": "HALDIMAND COUNTY",
+      "lat": 42.95,
+      "lng": -79.86,
+      "radiusKm": 22,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 12,
+      "baseDistanceM": 4000,
+      "distanceTiers": [
+        {
+          "uptoM": 5000,
+          "unitM": 12.12,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 36.36,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 10.91,
+      "surcharges": [],
+      "note": "홀디먼드 카운티가 정한 택시 요금입니다(2026년 8월 31일 의회 통과): 칼레도니아·커유가·던빌·해거스빌·자비스·타운센드 시내는 정액 12캐나다달러입니다. 시내를 벗어나면 6.50달러에 km당 2.75달러이고, 대기는 1분에 0.50달러입니다. 앱은 4km까지 12달러로 보여 주고, 5km부터는 시외 요금과 같아지게 계산합니다.",
+      "source": "https://www.haldimandcounty.ca/government-administration/by-laws-and-policies/by-law-directory/business-licensing-by-law/",
+      "effective": "2026-08-31",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Ontario"
+        ],
+        "cities": [
+          "Haldimand County",
+          "Haldimand",
+          "Caledonia",
+          "Cayuga",
+          "Dunnville",
+          "Hagersville",
+          "Jarvis",
+          "Townsend"
+        ],
+        "exclude": [
+          "Alnwick/Haldimand",
+          "Caledon",
+          "Caledonia-Fairbank"
+        ]
+      }
+    },
+    {
+      "id": "CA-CARLETONPLACE",
+      "country": "CA",
+      "region": "칼턴플레이스(온타리오)",
+      "regionEn": "CARLETON PLACE",
+      "population": 11901,
+      "lat": 45.13341,
+      "lng": -76.14938,
+      "radiusKm": 5,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 12,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 1000000,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 0,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "칼턴플레이스 시 조례의 최고 요금입니다(2021년 11월 23일부터): 한 번 타는 데 12캐나다달러, 노인은 11.50달러입니다. 그 뒤에 바뀐 결정은 찾지 못했습니다. 시 밖으로 나갈 때는 타기 전에 값을 확인하세요.",
+      "source": "https://carletonplace.ca/wp-content/uploads/2024/06/By-Law-134-2021-Amend-Taxi-By-law-82-2020.pdf",
+      "effective": "2021-11-23",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Ontario"
+        ],
+        "cities": [
+          "Carleton Place"
+        ]
+      }
+    },
+    {
+      "id": "CA-HAWKESBURY",
+      "country": "CA",
+      "region": "호크스베리(온타리오)",
+      "regionEn": "HAWKESBURY",
+      "population": 10263,
+      "lat": 45.60009,
+      "lng": -74.61595,
+      "radiusKm": 6,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 100,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 47.62,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 9.52,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 18,
+      "surcharges": [],
+      "note": "호크스베리 시가 정한 택시 요금입니다(2022년 6월 13일부터): 기본 4캐나다달러, km당 2.10달러, 대기 시간당 37.80달러. 그 뒤에 바뀐 결정은 찾지 못했습니다.",
+      "source": "https://thereview.ca/2022/06/23/taxi-fees-increase-in-hawkesbury-for-first-time-in-nine-years/",
+      "effective": "2022-06-13",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Ontario"
+        ],
+        "cities": [
+          "Hawkesbury"
+        ]
+      }
+    },
+    {
+      "id": "CA-HEARST",
+      "country": "CA",
+      "region": "허스트(온타리오)",
+      "regionEn": "HEARST",
+      "population": 4746,
+      "lat": 49.68351,
+      "lng": -83.66654,
+      "radiusKm": 8,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 40,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "허스트 시 의회가 2024년 4월에 다룬 새 택시 요금입니다: 기본 5캐나다달러, km당 2.50달러. 통과된 최종 조례는 확인하지 못했고 기다리는 시간 값도 찾지 못해 반영하지 않았으니, 타기 전에 값을 확인하세요.",
+      "source": "https://www.mykaphearstnow.com/49825/news/new-taxi-service-expected-in-hearst-next-month/",
+      "effective": "2024-05",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Ontario"
+        ],
+        "cities": [
+          "Hearst"
+        ]
+      }
+    },
+    {
+      "id": "CA-INUVIK",
+      "country": "CA",
+      "region": "이누빅(노스웨스트)",
+      "regionEn": "INUVIK",
+      "population": 3243,
+      "lat": 68.36166,
+      "lng": -133.72817,
+      "radiusKm": 3.5,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 8,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 1000000,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 0,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "이누빅 시 조례가 정한 정액 요금입니다(2023년 2월부터): 시내는 8캐나다달러이고, 어른이 둘 이상이면 한 사람에 8달러씩입니다. 공항은 혼자 40달러, 둘 이상이면 한 사람에 25달러입니다. 시내 밖은 가는 곳에 따라 10~25달러, 기다리게 하면 3분 뒤부터 1분에 1.60달러, 중간에 들르면 한 곳에 4달러입니다. 앱은 시내 한 사람 요금만 보여 줍니다.",
+      "source": "https://www.inuvik.ca/media/nesek2i5/2704-lp-23-amendment-to-passenger-transportation-by-law-2577-schedule-c.pdf",
+      "effective": "2023-02",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Northwest Territories",
+          "Territoires du Nord-Ouest"
+        ],
+        "cities": [
+          "Inuvik"
+        ]
+      }
+    },
+    {
+      "id": "CA-COBOURG",
+      "country": "CA",
+      "region": "코버그·포트호프(온타리오)",
+      "regionEn": "COBOURG",
+      "population": 18099,
+      "lat": 43.95977,
+      "lng": -78.16515,
+      "radiusKm": 8,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4.25,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 44.44,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 8,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 20,
+      "surcharges": [],
+      "note": "코버그 시가 마지막으로 정했던 택시 요금입니다(2022년 4월): 기본 4.25캐나다달러, km당 2.25달러, 멈춰 있거나 천천히 갈 때 1분에 0.75달러. 2024년부터 코버그와 포트호프는 시가 요금을 정하지 않고 회사가 정하므로, 실제 값이 다를 수 있으니 타기 전에 확인하세요.",
+      "source": "https://www.cobourginternet.com/living-in-cobourg/taxis",
+      "effective": "2022-04-04",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Ontario"
+        ],
+        "cities": [
+          "Cobourg",
+          "Port Hope"
+        ]
+      }
+    },
+    {
+      "id": "CA-PRINCEEDWARDCOUNTY",
+      "country": "CA",
+      "region": "프린스에드워드 카운티·픽턴(온타리오)",
+      "regionEn": "PRINCE EDWARD COUNTY",
+      "population": 25496,
+      "lat": 44.00176,
+      "lng": -77.14637,
+      "radiusKm": 22,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 10,
+      "baseDistanceM": 4000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 62.5,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 8,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 28.13,
+      "surcharges": [],
+      "note": "프린스에드워드 카운티가 정한 요금입니다(2026년): 픽턴 시내는 최고 10캐나다달러입니다. 정해진 목적지 밖으로 나가면 km당 1.60달러를 더합니다. 목적지마다 정액이 따로 있습니다(2023년 표 기준 픽턴에서 블룸필드 17.60, 샌드뱅크스 30.80, 웰링턴 35.20, 벨빌 58.30달러). 앱은 4km까지 10달러, 그 뒤 km당 1.60달러로 셈해 표와 비슷하게 보여 줍니다. 픽턴 밖에서 부르면 픽턴에서 오는 값도 더해집니다.",
+      "source": "https://www.thecounty.ca/wp-content/uploads/2023/05/Schedule-I.pdf",
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Ontario"
+        ],
+        "cities": [
+          "Prince Edward County",
+          "Prince Edward",
+          "Picton",
+          "Bloomfield"
+        ]
+      }
+    },
+    {
+      "id": "CA-PETERBOROUGH-ON",
+      "country": "CA",
+      "region": "피터버러(온타리오)",
+      "regionEn": "PETERBOROUGH",
+      "population": 85807,
+      "lat": 44.30012,
+      "lng": -78.31623,
+      "radiusKm": 10,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4.75,
+      "baseDistanceM": 55,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 35.71,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "피터버러 경찰위원회가 정한 택시 요금입니다(2019년 1월 1일부터): 처음 55m까지 4.75캐나다달러, 그 뒤 km당 2.80달러(10km에 약 32.75달러). 그 뒤에 바뀐 결정은 찾지 못했고, 기다리는 시간 값은 확인하지 못해 반영하지 않았습니다.",
+      "source": "https://globalnews.ca/news/4430142/cab-fare-hike-23-planned-peterborough/",
+      "effective": "2019-01-01",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Ontario"
+        ],
+        "cities": [
+          "Peterborough"
+        ]
+      }
+    },
+    {
+      "id": "CA-BELLEVILLE-ON",
+      "country": "CA",
+      "region": "벨빌(온타리오)",
+      "regionEn": "BELLEVILLE",
+      "population": 50716,
+      "lat": 44.16682,
+      "lng": -77.38277,
+      "radiusKm": 9,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4.4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 45.45,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "벨빌 시의회가 승인한 택시 요금입니다: 기본 4.40캐나다달러, km당 2.20달러. 지역 뉴스로 확인한 값이며 기다리는 시간 값은 찾지 못해 반영하지 않았습니다.",
+      "source": "https://www.quintenews.com/2022/06/13/taxi-fares-going-up/",
+      "effective": "2022-06",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Ontario"
+        ],
+        "cities": [
+          "Belleville"
+        ]
+      }
+    },
+    {
+      "id": "CA-NORTHBAY",
+      "country": "CA",
+      "region": "노스베이(온타리오)",
+      "regionEn": "NORTH BAY",
+      "population": 50396,
+      "lat": 46.3168,
+      "lng": -79.46633,
+      "radiusKm": 12,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4.7,
+      "baseDistanceM": 100,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 40.82,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "노스베이 경찰위원회가 2018년 2월에 승인한 택시 요금입니다: 기본 4.70캐나다달러, km당 2.45달러. 그 뒤에 나온 요금표는 찾지 못했고, 기다리는 시간 값도 확인하지 못해 반영하지 않았으니 타기 전에 값을 확인하세요.",
+      "source": "https://www.mynorthbaynow.com/27240/news/cab-tabs-rise/",
+      "effective": "2018-02",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Ontario"
+        ],
+        "cities": [
+          "North Bay",
+          "Callander"
+        ]
+      }
+    },
+    {
+      "id": "CA-LUNENBURG",
+      "country": "CA",
+      "region": "루넌버그(노바스코샤)",
+      "regionEn": "LUNENBURG",
+      "population": 2396,
+      "lat": 44.37847,
+      "lng": -64.31658,
+      "radiusKm": 4,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 1000000,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 0,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "루넌버그 시 택시는 시내 어디든 정액 7캐나다달러입니다(2022년 8월 17일부터). 한 사람 늘 때마다 2.80달러가 더해지고 한 번에 최고 14달러, 기다리게 하면 1분에 0.35달러입니다. 앱은 한 사람 요금만 보여 줍니다. 그 뒤에 바뀐 결정은 찾지 못했습니다.",
+      "source": "https://www.cbc.ca/news/canada/nova-scotia/lunenburg-taxi-rate-20-years-1.6559303",
+      "effective": "2022-08-17",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Nova Scotia",
+          "Nouvelle-Écosse"
+        ],
+        "cities": [
+          "Town of Lunenburg",
+          "Lunenburg"
+        ],
+        "exclude": [
+          "Bridgewater",
+          "Mahone Bay"
+        ]
+      }
+    },
+    {
+      "id": "CA-BRIDGEWATER",
+      "country": "CA",
+      "region": "브리지워터(노바스코샤)",
+      "regionEn": "BRIDGEWATER",
+      "population": 8790,
+      "lat": 44.37856,
+      "lng": -64.51882,
+      "radiusKm": 5,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 10,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 1000000,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 0,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "브리지워터 시 택시는 시내 어디든 정액 10캐나다달러입니다(2022년 기준). 세 사람부터 한 사람에 1달러씩 더해지고, 시 경계 밖 12번 나들목 상가까지는 두 사람까지 12달러입니다. 앱은 시내 요금만 보여 주며, 그 뒤에 바뀌었을 수 있으니 타기 전에 확인하세요.",
+      "source": "https://www.cbc.ca/news/canada/nova-scotia/lunenburg-taxi-rate-20-years-1.6559303",
+      "effective": "2022",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Nova Scotia",
+          "Nouvelle-Écosse"
+        ],
+        "cities": [
+          "Bridgewater"
+        ]
+      }
+    },
+    {
+      "id": "CA-COLLINGWOOD",
+      "country": "CA",
+      "region": "콜링우드(온타리오)",
+      "regionEn": "COLLINGWOOD",
+      "population": 21793,
+      "lat": 44.4834,
+      "lng": -80.21638,
+      "radiusKm": 8,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.8,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 39.22,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 15.69,
+      "surcharges": [],
+      "note": "콜링우드 시가 2022년에 정했던 택시 최고 요금입니다: 기본 3.80캐나다달러, km당 2.55달러, 대기 시간당 40달러. 지금은 시가 택시를 허가하거나 요금을 정하지 않아 회사마다 다를 수 있으니, 타기 전에 값을 확인하세요.",
+      "source": "https://www.collingwood.ca/sites/default/files/uploads/documents/2022_fees_service_charges.pdf",
+      "effective": "2022",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Ontario"
+        ],
+        "cities": [
+          "Collingwood"
+        ]
+      }
+    },
+    {
+      "id": "CA-CLARINGTON",
+      "country": "CA",
+      "region": "클래링턴·보먼빌(온타리오)",
+      "regionEn": "CLARINGTON",
+      "population": 39371,
+      "lat": 43.91682,
+      "lng": -78.68286,
+      "radiusKm": 8,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 100,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 33.33,
+      "timeFare": 0.25,
+      "slowSpeedKmh": 10.8,
+      "surcharges": [],
+      "note": "클래링턴 시의 2019년 택시 최고 요금표입니다: 처음 100m까지 3캐나다달러, 그 뒤 100m마다 0.25달러(km당 2.50달러), 대기 1분에 0.45달러. 그 뒤에 바뀐 요금표는 찾지 못했으니 타기 전에 값을 확인하세요.",
+      "source": "https://www.clarington.net/homes-and-property/permits-and-licences/vehicles-for-hire/",
+      "effective": "2019",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Ontario"
+        ],
+        "cities": [
+          "Clarington",
+          "Bowmanville",
+          "Courtice",
+          "Newcastle",
+          "Orono"
+        ]
+      }
+    },
+    {
+      "id": "CA-COCHRANE-ON",
+      "country": "CA",
+      "region": "코크런(온타리오)",
+      "regionEn": "COCHRANE",
+      "population": 5390,
+      "lat": 49.06689,
+      "lng": -81.03307,
+      "radiusKm": 8,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 36.1,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 9.3,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 13.97,
+      "surcharges": [],
+      "note": "코크런 시가 안내하는 택시 요금입니다: 기본 4.50캐나다달러, km당 2.77달러, 대기 시간당 38.71달러입니다.",
+      "source": "https://cochraneontario.com/living/transportation-services/",
+      "effective": "2022-06-28",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Ontario"
+        ],
+        "cities": [
+          "Cochrane"
+        ]
+      }
+    },
+    {
+      "id": "CA-KINCARDINE",
+      "country": "CA",
+      "region": "킨카딘(온타리오)",
+      "regionEn": "KINCARDINE",
+      "population": 6725,
+      "lat": 44.18339,
+      "lng": -81.63307,
+      "radiusKm": 9,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4.52,
+      "baseDistanceM": 100,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.452
+        }
+      ],
+      "timeUnitSec": 41.14,
+      "timeFare": 0.452,
+      "slowSpeedKmh": 8.75,
+      "surcharges": [],
+      "note": "킨카딘 시가 정한 택시 요금입니다(2026년): 처음 100m까지 4캐나다달러, 그 뒤 100m마다 0.40달러(km당 4달러), 대기 시간당 35달러. 이 값에 판매세 13%가 따로 붙으므로, 앱은 세금을 더한 값(기본 4.52달러, km당 4.52달러)으로 보여 줍니다.",
+      "source": "https://www.kincardine.ca/media/qdubbjk4/124-2026-rates-and-fees-by-law-002.pdf",
+      "effective": "2026-01-01",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "review": {
+        "on": "2027-01-20",
+        "why": "킨카딘 시 2027년 요금표 확인"
+      },
+      "match": {
+        "regions": [
+          "Ontario"
+        ],
+        "cities": [
+          "Kincardine",
+          "Tiverton"
+        ]
+      }
+    },
+    {
+      "id": "CA-WAWA",
+      "country": "CA",
+      "region": "와와(온타리오)",
+      "regionEn": "WAWA",
+      "population": 2905,
+      "lat": 47.98877,
+      "lng": -84.77411,
+      "radiusKm": 8,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4.99,
+      "baseDistanceM": 143,
+      "distanceTiers": [
+        {
+          "uptoM": 1000,
+          "unitM": 42.84,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 50,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 20,
+      "surcharges": [],
+      "note": "와와 시 요금표에 실린 택시 요금입니다(2024년, 세금 포함): 출발 4.99캐나다달러, 첫 1km까지 6.99달러, 그 뒤 km당 2달러, 대기 시간당 40달러. 2026년 요금표에서 택시 값은 아직 확인하지 못했습니다.",
+      "source": "https://www.wawa.cc/media/uhohf1cs/2024-schedule-of-fees.pdf",
+      "effective": "2024",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Ontario"
+        ],
+        "cities": [
+          "Wawa"
+        ]
+      }
+    },
+    {
+      "id": "CA-REDLAKE",
+      "country": "CA",
+      "region": "레드레이크(온타리오)",
+      "regionEn": "RED LAKE",
+      "population": 4366,
+      "lat": 51.01678,
+      "lng": -93.82736,
+      "radiusKm": 5,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 7,
+      "baseDistanceM": 50,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 40,
+          "fare": 0.15
+        }
+      ],
+      "timeUnitSec": 7.71,
+      "timeFare": 0.15,
+      "slowSpeedKmh": 18.67,
+      "surcharges": [],
+      "note": "레드레이크 시 조례가 정한 택시 요금입니다(2022년 6월 27일부터, 세금 포함): 처음 50m까지 7캐나다달러, 그 뒤 40m마다 0.15달러(km당 3.75달러), 대기 시간당 70달러. 미터 요금은 레드레이크 시내에서만 쓰고, 다른 마을은 정액입니다(레드레이크에서 밸머타운·매드슨 35달러, 코체너 40달러). 65세 이상은 10% 깎아 줍니다.",
+      "source": "https://doc.redlake.ca/pdf/bylaw/55-2022.pdf",
+      "effective": "2022-06-27",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Ontario"
+        ],
+        "cities": [
+          "Red Lake"
+        ]
+      }
+    },
+    {
+      "id": "CA-TISDALE",
+      "country": "CA",
+      "region": "티스데일(서스캐처원)",
+      "regionEn": "TISDALE",
+      "population": 2862,
+      "lat": 52.85002,
+      "lng": -104.05096,
+      "radiusKm": 5,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 10,
+      "baseDistanceM": 4000,
+      "distanceTiers": [
+        {
+          "uptoM": 5000,
+          "unitM": 13.33,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 66.67,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "NIGHT",
+          "startHour": 0,
+          "endHour": 6,
+          "percent": 0,
+          "baseFare": 15,
+          "timePercent": 0
+        }
+      ],
+      "note": "티스데일 시 조례의 최고 요금입니다(조례 09/15): 시내 어디든 정액 10캐나다달러, 밤 12시~아침 6시는 15달러, 노인은 9달러입니다. 시 밖으로 나가면 10달러에 km당 1.50달러를 더합니다. 중간에 들르면 2달러, 기다리면 5분에 2달러이며 반영하지 않았습니다. 앱은 4km까지 정액으로 보여 주고, 5km부터는 시외 요금과 같아지게 계산합니다.",
+      "source": "https://tisdale.ca/uploads/dm/35877/BYLAW_17_99.pdf",
+      "effective": "2015",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Saskatchewan"
+        ],
+        "cities": [
+          "Tisdale"
         ]
       }
     },
