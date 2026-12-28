@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 724,
+  "version": 725,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -150326,9 +150326,9 @@
       "timeFare": 1,
       "slowSpeedKmh": 11.67,
       "surcharges": [],
-      "note": "브르노 시 규칙(나르제제니 24/2022, 26/2024로 개정, 2025년 1월 1일 시행)이 정한 미터 택시 최고요금입니다: 승차 기본 60Kč + 36Kč/km + 정차 7Kč/분. 최고요금이므로 실제로는 더 낮을 수 있고, 앱 호출 차량(Uber·Bolt 등)은 대상이 아닙니다.",
-      "source": "https://sbirkapp.gov.cz/detail/SPP6SQ5T5ULIZ3X6/text",
-      "effective": "2025-01-01",
+      "note": "브르노의 큰 택시 회사들(City Taxi, TOP1TAXI, AVE Taxi)이 똑같이 받는 요금입니다: 기본 60코루나, km당 36코루나, 대기 분당 7코루나. 시가 정하던 최고 요금은 2026년 1월 1일에 없어져 회사가 값을 마음대로 정할 수 있고, Ella Taxi처럼 km당 40코루나(시 밖 50코루나)를 받는 곳도 있습니다. 3km까지 200코루나 정액을 받는 회사도 있으니 타기 전에 차에 붙은 요금표를 확인하세요. 우버·볼트는 요금이 다릅니다.",
+      "source": "https://www.citytaxibrno.cz/faq",
+      "effective": "2026",
       "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
@@ -150362,7 +150362,8 @@
           "Vanovice",
           "Ivaň"
         ]
-      }
+      },
+      "source2": "https://www.brno.cz/w/referat-taxi"
     },
     {
       "id": "HU-BUDAPEST",
@@ -212714,12 +212715,21 @@
       "timeFare": 1,
       "slowSpeedKmh": 6.86,
       "minFare": 150,
-      "surcharges": [],
-      "note": "즐린 택시 요금의 참고용 값입니다(택시 회사 두 곳의 공시가 일치): 기본 20코루나, km당 35코루나, 대기 분당 4코루나, 4km까지 150코루나. 밤에는 km당 40코루나, 휴일에는 45코루나를 받는 회사도 있습니다(반영하지 않음).",
-      "source": "https://www.lmtaxizlin.cz/",
-      "source2": "https://www.taxizlin.com/",
-      "verified": "2026-12-21",
-      "confidence": "low",
+      "surcharges": [
+        {
+          "name": "Noční (밤, 시간은 어림)",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 14.29,
+          "baseFare": 20,
+          "timePercent": 0
+        }
+      ],
+      "note": "즐린의 택시 회사 LM Taxi가 받는 요금입니다: 기본 20코루나, km당 35코루나, 대기 분당 4코루나, 최저 150코루나(4km까지). 밤은 km당 40코루나(밤 시간은 적혀 있지 않아 22~6시로 넣음), 공휴일은 45코루나, 12월 31일은 50코루나입니다. 다른 회사는 km당 40코루나에 최저 200코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://lmtaxizlin.cz/",
+      "source2": "https://zlin-taxi.cz/cenik/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Zlín Region",
@@ -212732,7 +212742,8 @@
           "Zlín",
           "Otrokovice"
         ]
-      }
+      },
+      "effective": "2026"
     },
     {
       "id": "BE-KORTRIJK",
@@ -220735,23 +220746,23 @@
       "symbol": "Kč",
       "symbolAfter": true,
       "decimals": 0,
-      "baseFare": 45,
+      "baseFare": 40,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 28.57,
+          "unitM": 25,
           "fare": 1
         }
       ],
       "timeUnitSec": 7.5,
       "timeFare": 1,
-      "slowSpeedKmh": 13.71,
+      "slowSpeedKmh": 12,
       "surcharges": [],
-      "note": "파르두비체에는 확인된 시 고정 요금이 없어, 현지 택시 회사들의 요금을 모은 자료에서 대표값을 참고용으로 씁니다: 기본 45코루나, km당 35코루나, 대기 분당 8코루나. 회사별로 기본 40~50코루나, km당 30~40코루나입니다. 회사마다 다르니 타기 전에 차에 붙은 요금표를 확인하세요.",
-      "source": "https://www.chcitaxi.cz/pardubice",
-      "verified": "2026-12-21",
-      "confidence": "low",
+      "note": "파르두비체의 택시 회사 Taxi Simona City가 받는 요금입니다: 기본 40코루나, km당 40코루나, 대기 분당 8코루나, 최저 100코루나. 다른 회사는 기본 45~60코루나, km당 35~40코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.taxisimonacity.cz/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Pardubice Region",
@@ -220761,7 +220772,9 @@
         "cities": [
           "Pardubice"
         ]
-      }
+      },
+      "minFare": 100,
+      "source2": "https://www.chcitaxi.cz/pardubice"
     },
     {
       "id": "CZ-CESKEBUDEJOVICE",
@@ -220839,14 +220852,14 @@
           "fare": 1
         }
       ],
-      "timeUnitSec": 12,
+      "timeUnitSec": 10,
       "timeFare": 1,
-      "slowSpeedKmh": 9.38,
+      "slowSpeedKmh": 11.25,
       "surcharges": [],
-      "note": "이흘라바에는 확인된 시 고정 요금이 없어, 현지 택시 회사들의 요금을 모은 자료에서 대표값을 참고용으로 씁니다: 기본 30코루나, km당 32코루나, 대기 분당 5코루나. 회사별로 기본 20~30코루나, km당 30~35코루나입니다. 회사마다 다르니 타기 전에 차에 붙은 요금표를 확인하세요.",
-      "source": "https://www.chcitaxi.cz/jihlava",
-      "verified": "2026-12-21",
-      "confidence": "low",
+      "note": "이흘라바의 택시 회사 Taxi Jihlava(Vlastimil Kašna)가 전화로 부를 때 받는 요금입니다(2026년 3월 1일부터): 기본 30코루나, km당 32코루나, 대기 분당 6코루나. 길에서 바로 타면 기본 40코루나에 km당 35코루나, 공휴일은 기본 50코루나에 km당 45코루나입니다(반영하지 않음). 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.taxi-autopujcovna.cz/taxisluzba/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Vysocina",
@@ -220857,7 +220870,9 @@
         "cities": [
           "Jihlava"
         ]
-      }
+      },
+      "source2": "https://www.chcitaxi.cz/jihlava",
+      "effective": "2026-03-01"
     },
     {
       "id": "CZ-OPAVA",
@@ -220927,10 +220942,10 @@
       "timeFare": 1,
       "slowSpeedKmh": 9,
       "surcharges": [],
-      "note": "믈라다볼레슬라프에는 확인된 시 고정 요금이 없어, 현지 택시 회사들의 요금을 모은 자료에서 대표값을 참고용으로 씁니다: 기본 40코루나, km당 40코루나, 대기 분당 6코루나. 회사별로 km당 35~42코루나입니다. 회사마다 다르니 타기 전에 차에 붙은 요금표를 확인하세요.",
-      "source": "https://www.chcitaxi.cz/mlada-boleslav",
-      "verified": "2026-12-21",
-      "confidence": "low",
+      "note": "믈라다볼레슬라프의 택시 회사 두 곳(Central Taxi, Expres Taxi)이 똑같이 받는 요금입니다: 기본 40코루나, km당 40코루나, 대기 분당 6코루나. 다른 회사(Alfa Taxi)는 km당 42코루나, 대기 분당 8코루나이고 공휴일은 km당 48코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://www.centraltaxi.cz/cenik/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Central Bohemia",
@@ -220942,7 +220957,8 @@
           "Mladá Boleslav",
           "Mlada Boleslav"
         ]
-      }
+      },
+      "source2": "https://www.exprestaximb.cz/"
     },
     {
       "id": "CZ-CHOMUTOV",
@@ -221012,11 +221028,21 @@
       "timeUnitSec": 12,
       "timeFare": 1,
       "slowSpeedKmh": 8.57,
-      "surcharges": [],
-      "note": "즈노이모에는 확인된 시 고정 요금이 없어, 현지 택시 회사들의 요금을 모은 자료에서 대표값을 참고용으로 씁니다: 기본 60코루나, km당 35코루나, 대기 분당 5코루나. 회사별로 기본 40~60코루나, km당 30~35코루나입니다. 포도 축제와 공휴일에는 km당 50코루나를 받는 회사도 있습니다. 회사마다 다르니 타기 전에 차에 붙은 요금표를 확인하세요.",
-      "source": "https://www.chcitaxi.cz/znojmo",
-      "verified": "2026-12-21",
-      "confidence": "low",
+      "surcharges": [
+        {
+          "name": "Po 23 hod (끝나는 시각은 어림)",
+          "startHour": 23,
+          "endHour": 6,
+          "percent": 14.29,
+          "baseFare": 60,
+          "timePercent": 0,
+          "minFare": 200
+        }
+      ],
+      "note": "즈노이모의 택시 회사 Taxi František가 받는 요금입니다: 기본 60코루나, km당 35코루나, 대기 분당 5코루나, 최저 150코루나. 밤 23시부터는 km당 40코루나에 최저 200코루나입니다(끝나는 시각은 적혀 있지 않아 6시로 넣음). 다른 회사(Rychlý Taxi)는 기본 40코루나, km당 40코루나, 최저 100코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://taxi-frantisek-znojmo.webnode.cz/sluzby/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
       "match": {
         "regions": [
           "South Moravian Region",
@@ -221027,7 +221053,9 @@
         "cities": [
           "Znojmo"
         ]
-      }
+      },
+      "minFare": 150,
+      "source2": "https://www.chcitaxi.cz/znojmo"
     },
     {
       "id": "CZ-USTINADLABEM",
@@ -221051,14 +221079,14 @@
           "fare": 1
         }
       ],
-      "timeUnitSec": 10,
+      "timeUnitSec": 8,
       "timeFare": 1,
-      "slowSpeedKmh": 9,
+      "slowSpeedKmh": 11.25,
       "surcharges": [],
-      "note": "우스티나트라벰에는 확인된 시 고정 요금이 없어, 현지 택시 회사들의 요금을 모은 자료에서 대표값을 참고용으로 씁니다: 기본 40코루나, km당 40코루나, 대기 분당 6코루나. 회사별로 km당 30~45코루나이고, 최저 요금(90~200코루나)을 받는 회사가 많습니다. 회사마다 다르니 타기 전에 차에 붙은 요금표를 확인하세요.",
-      "source": "https://www.chcitaxi.cz/usti-nad-labem",
-      "verified": "2026-12-21",
-      "confidence": "low",
+      "note": "우스티나트라벰의 택시 회사 Taxi Ústí nad Labem이 길에서 탈 때 받는 요금입니다: 기본 40코루나, km당 40코루나, 대기 분당 7.5코루나, 최저 120코루나. 전화로 부르면 km당 35코루나에 대기 분당 5코루나, 공휴일은 km당 50코루나에 분당 10코루나입니다(반영하지 않음). 다른 회사(Taxi 22)는 기본 49코루나, km당 낮 40·밤 45코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://taxiul.cz/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Ústí nad Labem Region",
@@ -221070,7 +221098,9 @@
           "Ústí nad Labem",
           "Usti nad Labem"
         ]
-      }
+      },
+      "minFare": 120,
+      "source2": "https://www.taxi-22-usti-nad-labem.cz/"
     },
     {
       "id": "HU-NYIREGYHAZA",
@@ -248993,27 +249023,27 @@
       "surcharges": [],
       "effective": "2026",
       "verified": "2026-12-22",
-      "confidence": "low",
+      "confidence": "medium",
       "id": "CZ-DECIN",
       "region": "데친",
       "regionEn": "DĚČÍN",
       "population": 46376,
       "lat": 50.78215,
       "lng": 14.21478,
-      "baseFare": 20,
+      "baseFare": 60,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 40,
+          "unitM": 27.78,
           "fare": 1
         }
       ],
-      "timeUnitSec": 3600,
-      "timeFare": 0,
-      "slowSpeedKmh": 0,
-      "note": "데친의 택시 회사 Prémium Taxi가 받는 요금입니다: 기본 20코루나, km당 25코루나, 최저 100코루나. 시내 100, 변두리 150코루나 정액이고 그 밖은 기본 20에 km당 25코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
-      "source": "https://www.chcitaxi.cz/decin",
+      "timeUnitSec": 8.57,
+      "timeFare": 1,
+      "slowSpeedKmh": 11.67,
+      "note": "데친의 택시 회사 Premium Taxi Děčín이 받는 요금입니다: 기본 60코루나, km당 36코루나, 대기 분당 7코루나. 시내에서는 정액을 받아 중심가 안 150, 바깥 동네 안 200, 두 구역 사이 250코루나이고, 앱은 최저 150코루나로 계산합니다. 공휴일과 12월 31일은 두 배입니다(반영하지 않음). 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "source": "https://taxidecin.cz/taxi-decin-cenik.php",
       "match": {
         "regions": [
           "Ústí nad Labem Region",
@@ -249025,7 +249055,8 @@
           "Děčín"
         ]
       },
-      "minFare": 100
+      "minFare": 150,
+      "source2": "https://www.chcitaxi.cz/decin"
     },
     {
       "country": "CZ",
@@ -250342,7 +250373,7 @@
       "surcharges": [],
       "effective": "2026",
       "verified": "2026-12-22",
-      "confidence": "low",
+      "confidence": "medium",
       "id": "CZ-ROKYCANY",
       "region": "로키차니",
       "regionEn": "ROKYCANY",
@@ -250362,7 +250393,7 @@
       "timeFare": 0,
       "slowSpeedKmh": 0,
       "note": "로키차니의 택시 회사 Top Taxi가 받는 요금입니다: 기본 20코루나, km당 30코루나, 최저 80코루나. 시내는 80코루나 정액입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
-      "source": "https://www.chcitaxi.cz/rokycany",
+      "source": "https://www.taxirokycany.cz/orientacni-cenik-jizdneho/",
       "match": {
         "regions": [
           "Plzeň Region",
@@ -250797,7 +250828,7 @@
       ],
       "effective": "2026",
       "verified": "2026-12-22",
-      "confidence": "low",
+      "confidence": "medium",
       "id": "CZ-TREBIC",
       "region": "트르제비치",
       "regionEn": "TŘEBÍČ",
@@ -250817,7 +250848,7 @@
       "timeFare": 1,
       "slowSpeedKmh": 11.35,
       "note": "트르제비치의 택시 회사 Taxi Třebíč MK가 받는 요금입니다: 기본 30코루나, km당 37코루나, 대기 분당 7코루나, 최저 100코루나. 밤과 시 밖은 km당 40코루나(밤 시간은 적혀 있지 않아 22~6시로 넣음), 새해 전날은 50~60코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
-      "source": "https://www.chcitaxi.cz/trebic",
+      "source": "https://taxitrebic-mk.cz/cenik/",
       "match": {
         "regions": [
           "Vysocina",
@@ -250837,7 +250868,8 @@
           "percentWhenSurcharged": 8.11,
           "distanceOnly": true
         }
-      ]
+      ],
+      "source2": "https://www.taxi-kago-trebic.cz/"
     },
     {
       "country": "CZ",
@@ -251291,14 +251323,14 @@
       "surcharges": [],
       "effective": "2026",
       "verified": "2026-12-22",
-      "confidence": "low",
+      "confidence": "medium",
       "id": "CZ-KARLOVYVARY",
       "region": "카를로비바리",
       "regionEn": "KARLOVY VARY",
       "population": 45500,
       "lat": 50.2327,
       "lng": 12.8712,
-      "baseFare": 140,
+      "baseFare": 150,
       "baseDistanceM": 3000,
       "distanceTiers": [
         {
@@ -251310,8 +251342,8 @@
       "timeUnitSec": 12,
       "timeFare": 1,
       "slowSpeedKmh": 0,
-      "note": "카를로비바리의 택시는 거리별 정액 요금을 받습니다. KV 택시: 시내 3km까지 140코루나, 4km 155코루나, 5km 170코루나. 다른 회사는 2km까지 100, 3km까지 125, 5km까지 150코루나이고 근교 10km까지 250코루나, 또 다른 회사는 구역별 185·225·255코루나입니다. 대기는 분당 5코루나입니다. 관광지라 타기 전에 값을 확인하세요.",
-      "source": "https://www.chcitaxi.cz/karlovy-vary",
+      "note": "카를로비바리의 택시는 거리별·구역별 정액 요금을 받습니다. KV 택시(2026년 12월 확인): 시내 3km까지 150코루나, 그 뒤 km당 15코루나를 더해 시내는 최고 180코루나입니다. 시 밖은 구역에 따라 180~730코루나 정액이라 앱 계산과 다를 수 있습니다. 대기는 처음 30분은 10분마다 50코루나, 그 뒤 10분마다 100코루나(반영하지 않음), 큰 짐과 반려동물은 각각 50코루나를 더 받습니다. 다른 회사(Anotaxi)는 기본 50코루나, km당 35코루나, 최저 130코루나입니다. 관광지라 타기 전에 값을 확인하세요.",
+      "source": "https://www.kv-taxi.cz/cz/cenik/",
       "match": {
         "regions": [
           "Karlovy Vary Region",
@@ -251322,7 +251354,8 @@
           "Karlovy Vary",
           "Karlsbad"
         ]
-      }
+      },
+      "source2": "https://www.chcitaxi.cz/karlovy-vary"
     },
     {
       "id": "CZ-NACHOD",
