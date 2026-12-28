@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 723,
+  "version": 724,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -217925,7 +217925,7 @@
       "source2": "https://premiertaxi.rs/kraljevo/",
       "effective": "2022-07",
       "verified": "2026-12-22",
-      "confidence": "low",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Raška",
@@ -262130,9 +262130,20 @@
       "baseDistanceM": 0,
       "surcharges": [
         {
-          "name": "Noć 22-06",
+          "name": "Tarifa 2 noć 22-06",
           "startHour": 22,
           "endHour": 6,
+          "percent": 9.09,
+          "baseFare": 170,
+          "timePercent": 0
+        },
+        {
+          "name": "Tarifa 2 nedelja i praznici",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
           "percent": 9.09,
           "baseFare": 170,
           "timePercent": 0
@@ -262147,13 +262158,13 @@
           "fare": 5
         }
       ],
-      "timeUnitSec": 3600,
-      "timeFare": 0,
-      "slowSpeedKmh": 0,
-      "effective": "2026-10",
-      "confidence": "low",
-      "source": "https://www.kamatica.com/analiza/koliko-kosta-taksi-u-srbiji-pet-kilometara-negde-410-a-negde-cak-1200-dinara/80919",
-      "note": "브라네 택시 요금입니다: 기본 170디나르, km당 110디나르, 밤 22~6시 120디나르(2026년 10월 세르비아 매체들이 실은 26개 도시 비교표). 2024년 12월 보도에는 km당 80디나르였습니다. 대기 요금은 확인하지 못했습니다. 타기 전에 미터기와 요금표를 확인하세요.",
+      "timeUnitSec": 22.5,
+      "timeFare": 5,
+      "slowSpeedKmh": 7.27,
+      "effective": "2026-04",
+      "confidence": "medium",
+      "source": "https://slobodnarec.com/skuplji-taksi-u-vranju-za-kilometar-u-prvoj-tarifi-vise-nego-u-beogradu/",
+      "note": "브라녜 시가 올린 택시 요금입니다(2026년 4월 시 집행위원회 의결 보도, 2026년 10월 전국 비교표에도 같은 값): 기본 170디나르, 월~토 6~22시 km당 110디나르, 밤 22~6시와 일요일·공휴일 km당 120디나르, 브라녜 구역 밖 km당 140디나르, 대기 시간당 800디나르. 시의회 최종 의결문은 직접 확인하지 못했습니다. 타기 전에 미터기와 요금표를 확인하세요.",
       "match": {
         "regions": [
           "Pčinja",
@@ -262165,7 +262176,16 @@
           "Vranje",
           "Врање"
         ]
-      }
+      },
+      "source2": "https://www.kamatica.com/analiza/koliko-kosta-taksi-u-srbiji-pet-kilometara-negde-410-a-negde-cak-1200-dinara/80919",
+      "beyond": [
+        {
+          "name": "Tarifa 3 (van teritorije Vranja)",
+          "percent": 27.27,
+          "percentWhenSurcharged": 27.27,
+          "distanceOnly": true
+        }
+      ]
     },
     {
       "id": "RS-ZLATIBOR",
@@ -262534,7 +262554,7 @@
       "symbol": "din",
       "symbolAfter": true,
       "decimals": 0,
-      "baseFare": 100,
+      "baseFare": 120,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
@@ -262543,15 +262563,15 @@
           "fare": 5
         }
       ],
-      "timeUnitSec": 3600,
-      "timeFare": 0,
-      "slowSpeedKmh": 0,
+      "timeUnitSec": 30,
+      "timeFare": 5,
+      "slowSpeedKmh": 7.5,
       "surcharges": [],
-      "note": "고르니밀라노바츠 택시 세 회사가 함께 정한 요금입니다(2023년 지역 보도): 기본 100디나르, km당 80디나르. 그 뒤 올랐을 수 있으니 타기 전에 확인하세요.",
-      "source": "https://gminfo.rs/poskupeo-taksi-prevoz-u-g-milanovcu/",
-      "effective": "2023",
+      "note": "고르니밀라노바츠의 모든 택시에 똑같이 적용되는 요금입니다(택시 회사 Premier Taxi 공시, 2024년 1월 갱신, 2026년 12월에도 그대로 실려 있음): 기본 120디나르, km당 80디나르, 대기 분당 10디나르. 그 뒤 올랐을 수 있으니 타기 전에 확인하세요.",
+      "source": "https://premiertaxi.rs/gornji-milanovac/",
+      "effective": "2024-01",
       "verified": "2026-12-22",
-      "confidence": "low",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Central Serbia",
@@ -262560,6 +262580,71 @@
         "cities": [
           "Gornji Milanovac",
           "Горњи Милановац"
+        ]
+      },
+      "source2": "https://gminfo.rs/poskupeo-taksi-prevoz-u-g-milanovcu/"
+    },
+    {
+      "id": "RS-IVANJICA",
+      "country": "RS",
+      "region": "이바니차",
+      "regionEn": "IVANJICA",
+      "lat": 43.58028,
+      "lng": 20.23111,
+      "radiusKm": 8,
+      "currency": "RSD",
+      "symbol": "din",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 170,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 71.43,
+          "fare": 5
+        }
+      ],
+      "timeUnitSec": 36,
+      "timeFare": 5,
+      "slowSpeedKmh": 7.14,
+      "surcharges": [
+        {
+          "name": "II tarifa (22-6)",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 42.86,
+          "baseFare": 200,
+          "timePercent": 0
+        },
+        {
+          "name": "II tarifa (vikend i praznici)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            6,
+            0
+          ],
+          "percent": 42.86,
+          "baseFare": 200,
+          "timePercent": 0
+        }
+      ],
+      "note": "이바니차의 모든 택시에 똑같이 적용되는 요금입니다(택시 회사 Premier Taxi 공시, 2024년 1월 갱신, 2026년 12월에도 그대로 실려 있음): 첫 1km까지 170디나르, 그 뒤 km당 70디나르, 대기 시간당 500디나르. 밤 22~6시와 주말·공휴일은 기본 100디나르에 처음부터 km당 100디나르(1km까지 200디나르)입니다. 그 뒤 올랐을 수 있으니 타기 전에 확인하세요.",
+      "source": "https://premiertaxi.rs/ivanjica/",
+      "effective": "2024-01",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Central Serbia",
+          "Serbia",
+          "Moravica",
+          "Moravički okrug"
+        ],
+        "cities": [
+          "Ivanjica",
+          "Ивањица"
         ]
       }
     },
@@ -262725,11 +262810,11 @@
           "timePercent": 0
         }
       ],
-      "note": "네고틴 택시 요금입니다: 기본 120디나르, km당 100디나르, 밤 22~6시는 기본 140디나르에 km당 120디나르, 대기 시간당 800디나르. 2026년 10월 세르비아 매체들이 실은 26개 도시 택시 요금 비교표의 값입니다. 시의 결정문을 직접 확인한 값은 아니니, 타기 전에 미터기와 요금표를 확인하세요.",
-      "source": "https://www.kamatica.com/analiza/koliko-kosta-taksi-u-srbiji-pet-kilometara-negde-410-a-negde-cak-1200-dinara/80919",
-      "effective": "2026",
+      "note": "네고틴 시의회가 정한 택시 요금입니다(2025년 6월 의결, 2026년 10월 전국 비교표에도 같은 값): 6~22시 기본 120디나르, km당 100디나르, 밤 22~6시와 국경일·종교 공휴일은 기본 140디나르, km당 120디나르, 대기 시간당 800디나르. 자치단체 안의 다른 마을로 갈 때도 km 요금은 같습니다. 부르는 거리와 트렁크 짐은 요금에 들어 있습니다. 공휴일 요금은 반영하지 않았습니다.",
+      "source": "https://www.ngportal.rs/odrzana-31-sednica-skupstine-opstine-negotin/",
+      "effective": "2025-06",
       "verified": "2026-12-22",
-      "confidence": "low",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Central Serbia",
@@ -262739,7 +262824,8 @@
           "Negotin",
           "Неготин"
         ]
-      }
+      },
+      "source2": "https://www.kamatica.com/analiza/koliko-kosta-taksi-u-srbiji-pet-kilometara-negde-410-a-negde-cak-1200-dinara/80919"
     },
     {
       "id": "RS-KIKINDA",
