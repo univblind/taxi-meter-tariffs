@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 719,
+  "version": 720,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -167240,11 +167240,11 @@
       "timeFare": 0.2,
       "slowSpeedKmh": 18.38,
       "surcharges": [],
-      "note": "오마하의 시티택시(City Taxi) 요금으로, 네브래스카주 공공서비스위원회가 정한 요금표 원문(2021-11-16 시행)과 숫자가 모두 같습니다: 처음 1/6마일(268m)까지 2.95달러, 그 뒤 1/11마일마다 0.20달러(마일당 2.20달러), 대기·정체 86초마다 0.60달러(시간당 약 25.12달러). 요금표는 회사마다 따로 정해져 있어 다른 회사는 조금 다를 수 있습니다. 시 밖 운행은 마일당 2.25달러입니다. 에플리 공항 이용료 2.75달러, 기름값이 갤런당 4달러를 넘으면 0.60달러부터 연료 할증이 붙는데 반영하지 않았습니다.",
+      "note": "오마하의 시티택시(City Taxi) 요금으로, 네브래스카주 공공서비스위원회가 정한 요금표 원문(2021-11-16 시행)과 숫자가 모두 같습니다: 처음 1/6마일(268m)까지 2.95달러, 그 뒤 1/11마일마다 0.20달러(마일당 2.20달러), 대기·정체 86초마다 0.60달러(시간당 약 25.12달러). 해피캡·콘허스커캡(지트립) 요금표도 숫자가 같습니다. 시 밖 운행은 마일당 2.25달러입니다. 에플리 공항 이용료 2.75달러, 기름값이 갤런당 4달러를 넘으면 0.60달러부터 연료 할증이 붙는데 반영하지 않았습니다.",
       "source": "https://psc.nebraska.gov/sites/default/files/doc/B-1801%20City%20Taxi%20Inc.-%20Rate%20Sheet.pdf",
       "effective": "2021-11-16",
       "verified": "2026-12-22",
-      "confidence": "medium",
+      "confidence": "high",
       "match": {
         "regions": [
           "Nebraska"
@@ -167259,7 +167259,8 @@
           "percent": 2.27,
           "distanceOnly": true
         }
-      ]
+      ],
+      "source2": "https://psc.nebraska.gov/sites/default/files/doc/B-1971%20Happy%20Cab%20Company%20and%20Ztrip%20-%20Rate%20Sheet.pdf"
     },
     {
       "id": "US-NEWORLEANS",
@@ -167603,22 +167604,37 @@
       "currency": "USD",
       "symbol": "$",
       "decimals": 2,
-      "baseFare": 2.25,
-      "baseDistanceM": 230,
+      "baseFare": 4,
+      "baseDistanceM": 160.93,
       "distanceTiers": [
         {
+          "uptoM": 32186.9,
+          "unitM": 160.93,
+          "fare": 0.19
+        },
+        {
           "uptoM": null,
-          "unitM": 643.74,
-          "fare": 0.7
+          "unitM": 160.93,
+          "fare": 0.33
         }
       ],
-      "timeUnitSec": 168,
-      "timeFare": 0.7,
-      "slowSpeedKmh": 13.79,
-      "surcharges": [],
-      "note": "피츠버그 택시 요금(참고용)입니다. 기본 2.25달러(230m 포함), 마일당 1.75달러, 대기 시간당 15달러입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://wheelchairtravel.org/pittsburgh-taxis/",
-      "confidence": "low",
+      "timeUnitSec": 60,
+      "timeFare": 0.55,
+      "slowSpeedKmh": 28.16,
+      "surcharges": [
+        {
+          "name": "Sunday",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "flat": 1.25
+        }
+      ],
+      "note": "피츠버그 택시 회사 지트립(zTrip, WHC PA)이 펜실베이니아주 공공사업위원회에 등록한 요금입니다(2026년 5월 주 관보에서 확인): 처음 10분의 1마일까지 4달러, 그 뒤 20마일까지 10분의 1마일마다 0.19달러(마일당 1.90달러), 20마일을 넘으면 10분의 1마일마다 0.33달러, 기다리는 시간 1분에 0.554달러. 일요일과 공휴일에는 1.25달러가 더 붙고, 피츠버그 국제공항에서도 추가금이 붙습니다(공휴일·공항 추가금은 반영하지 않음). 미터가 4달러에서 시작하는지 보세요. 회사마다 요금이 다를 수 있습니다.",
+      "source": "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-19/683.html",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Pennsylvania"
@@ -167628,6 +167644,65 @@
         ],
         "exclude": [
           "East Pittsburgh"
+        ]
+      },
+      "effective": "2026-05",
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "US-HARRISBURG-PA",
+      "country": "US",
+      "region": "해리스버그(펜실베이니아)",
+      "regionEn": "HARRISBURG  PENNSYLVANIA",
+      "population": 50183,
+      "lat": 40.2737,
+      "lng": -76.88442,
+      "radiusKm": 12,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 1609.34,
+      "distanceTiers": [
+        {
+          "uptoM": 16093.4,
+          "unitM": 160.93,
+          "fare": 0.3
+        },
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.4
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Night 21:00-06:00",
+          "startHour": 21,
+          "endHour": 6,
+          "flat": 1
+        }
+      ],
+      "note": "해리스버그의 브라이언 택시(Brian's Taxi)가 홈페이지에 공시한 요금입니다(2026년 12월 확인, 시행일은 적혀 있지 않음): 10마일까지 1마일에 3달러, 그 뒤 1마일에 4달러, 밤 9시~새벽 6시에는 1달러가 더 붙습니다. 대기 요금은 적혀 있지 않습니다. 회사마다 요금이 다르니 타기 전에 확인하세요.",
+      "source": "https://brianstaxiservice.com/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Pennsylvania",
+          "PA"
+        ],
+        "cities": [
+          "Harrisburg",
+          "Camp Hill",
+          "Steelton",
+          "Mechanicsburg",
+          "Lemoyne",
+          "New Cumberland",
+          "Hershey"
         ]
       }
     },
@@ -168199,6 +168274,184 @@
       }
     },
     {
+      "id": "US-CONWAY-AR",
+      "country": "US",
+      "region": "콘웨이(아칸소)",
+      "regionEn": "CONWAY  ARKANSAS",
+      "population": 64980,
+      "lat": 35.0887,
+      "lng": -92.4421,
+      "radiusKm": 8,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 18,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 32.19,
+      "surcharges": [],
+      "note": "콘웨이 옐로캡 요금입니다. 지역 병원(Conway Regional)이 환자 안내용으로 올린 회사 요금표에 따름(날짜는 적혀 있지 않음): 시내는 기본 6달러에 1마일마다 1달러, 기다리는 시간 3분에 1달러, 한 번 들를 때마다 1달러. 시 바로 바깥에서 타면 기본 10달러, 다른 도시로 가면 1마일에 2달러이거나 정액입니다(반영하지 않음). 지금은 기본요금이 더 올랐을 수 있으니 타기 전에 확인하세요.",
+      "source": "https://www.conwayregional.org/docs/default-source/crhs/conway-yellow-caba7976475645b405e8cb17b056999411d.pdf?sfvrsn=b8cc2436_0",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Arkansas",
+          "AR"
+        ],
+        "cities": [
+          "Conway"
+        ]
+      }
+    },
+    {
+      "id": "US-MORRILTON-AR",
+      "country": "US",
+      "region": "모릴턴(아칸소)",
+      "regionEn": "MORRILTON  ARKANSAS",
+      "population": 6738,
+      "lat": 35.15092,
+      "lng": -92.74405,
+      "radiusKm": 10,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 20,
+      "baseDistanceM": 19312,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.175
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Night 22:00-06:00",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50
+        }
+      ],
+      "note": "모릴턴의 캐도캡(Caddo Cab)이 홈페이지에 공시한 요금입니다(2026년 12월 확인): 12마일(약 19km)까지 정액 20달러, 그 뒤 1마일에 1.75달러. 밤 10시~새벽 6시와 날씨가 나쁠 때는 1.5배입니다. 들르는 곳마다 5달러, 60마일이 넘는 길은 1마일에 0.25달러가 더 붙습니다(반영하지 않음).",
+      "source": "https://caddocab.com/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Arkansas",
+          "AR"
+        ],
+        "cities": [
+          "Morrilton",
+          "Plumerville",
+          "Perryville",
+          "Atkins",
+          "Oppelo",
+          "Menifee"
+        ]
+      }
+    },
+    {
+      "id": "US-FAYETTEVILLE-AR",
+      "country": "US",
+      "region": "페이엣빌(아칸소)",
+      "regionEn": "FAYETTEVILLE  ARKANSAS",
+      "population": 82830,
+      "lat": 36.1,
+      "lng": -94.15,
+      "radiusKm": 13,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 2.5,
+      "baseDistanceM": 1609.34,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "아칸소 북서부의 기디언 택시(Gideon Taxi)가 홈페이지에 공시한 요금입니다(2021년 만든 홈페이지, 지금 값은 다를 수 있음): 페이엣빌·스프링데일은 1마일에 2.50달러(앱은 처음 1마일을 2.50달러로 시작). 기본요금과 대기 요금은 적혀 있지 않습니다. 공휴일에는 한 번에 2달러가 더 붙고, 북서아칸소 공항(XNA)은 정액으로 페이엣빌 35달러, 스프링데일 30달러, 로저스 30달러, 벤턴빌 25달러입니다(밤 11시~새벽 6시와 공휴일은 15달러 추가). 회사마다 다르니 타기 전에 확인하세요.",
+      "source": "https://gideontaxiandparcelservicellc.godaddysites.com/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Arkansas",
+          "AR"
+        ],
+        "cities": [
+          "Fayetteville",
+          "Springdale",
+          "Farmington",
+          "Johnson",
+          "Tontitown"
+        ]
+      }
+    },
+    {
+      "id": "US-ROGERS-AR",
+      "country": "US",
+      "region": "로저스·벤턴빌(아칸소)",
+      "regionEn": "ROGERS  BENTONVILLE",
+      "population": 107658,
+      "lat": 36.352,
+      "lng": -94.164,
+      "radiusKm": 10,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 2.75,
+      "baseDistanceM": 1609.34,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.275
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "아칸소 북서부의 기디언 택시(Gideon Taxi)가 홈페이지에 공시한 요금입니다(2021년 만든 홈페이지, 지금 값은 다를 수 있음): 벤턴빌·로저스는 1마일에 2.75달러(앱은 처음 1마일을 2.75달러로 시작). 기본요금과 대기 요금은 적혀 있지 않습니다. 공휴일에는 한 번에 2달러가 더 붙고, 북서아칸소 공항(XNA)은 정액으로 페이엣빌 35달러, 스프링데일 30달러, 로저스 30달러, 벤턴빌 25달러입니다(밤 11시~새벽 6시와 공휴일은 15달러 추가). 회사마다 다르니 타기 전에 확인하세요.",
+      "source": "https://gideontaxiandparcelservicellc.godaddysites.com/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Arkansas",
+          "AR"
+        ],
+        "cities": [
+          "Rogers",
+          "Bentonville",
+          "Lowell",
+          "Bella Vista",
+          "Pea Ridge",
+          "Centerton",
+          "Cave Springs"
+        ]
+      }
+    },
+    {
       "id": "US-LINCOLN",
       "country": "US",
       "region": "링컨",
@@ -168243,6 +168496,100 @@
           "distanceOnly": true
         }
       ]
+    },
+    {
+      "id": "US-BEATRICE-NE",
+      "country": "US",
+      "region": "비어트리스(네브래스카)",
+      "regionEn": "BEATRICE  NEBRASKA",
+      "population": 12388,
+      "lat": 40.26806,
+      "lng": -96.74697,
+      "radiusKm": 5,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 7,
+      "baseDistanceM": 1609.34,
+      "distanceTiers": [
+        {
+          "uptoM": 1610.84,
+          "unitM": 1,
+          "fare": 3
+        },
+        {
+          "uptoM": 8047,
+          "unitM": 1000000,
+          "fare": 1
+        },
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "비어트리스 시내 택시의 정액 요금입니다. 네브래스카주 공공서비스위원회에 등록된 레저택시(Leisure Taxi) 요금표: 시내는 처음 1마일까지 7달러, 1마일을 넘으면 어디든 10달러. 시 밖은 1마일에 2달러라서, 앱은 5마일(약 8km)을 넘으면 1마일에 2달러로 계산합니다. 기다리는 시간은 25달러입니다(반영하지 않음).",
+      "source": "https://psc.nebraska.gov/sites/default/files/doc/B-1874%20Yellow%20Cab%20Beatrice%20Leisure%20Taxi%20-%20Rate%20Sheet.pdf",
+      "effective": "2020-04-26",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Nebraska",
+          "NE"
+        ],
+        "cities": [
+          "Beatrice"
+        ]
+      }
+    },
+    {
+      "id": "US-YORK-NE",
+      "country": "US",
+      "region": "요크(네브래스카)",
+      "regionEn": "YORK  NEBRASKA",
+      "population": 7864,
+      "lat": 40.86807,
+      "lng": -97.592,
+      "radiusKm": 5,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 10,
+      "baseDistanceM": 8253,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 165.06,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "네브래스카주 요크 일대의 엠지택시(M & G Taxi) 요금입니다. 주 공공서비스위원회가 2022년 9월 승인한 값: 시내 편도 10달러, 시 밖은 1마일에 1.95달러라서 앱은 약 8.3km를 넘으면 1마일에 1.95달러로 계산합니다. 기다리는 시간은 1분에 1달러, 기름값이 갤런당 3.50달러를 넘으면 1마일에 0.25~0.40달러가 더 붙습니다(반영하지 않음). 요크·수어드·포크·설린·필모어·해밀턴·버틀러 카운티를 다닙니다.",
+      "source": "https://psc.nebraska.gov/sites/default/files/doc/Rates%20for%20Website.pdf",
+      "effective": "2022-09-18",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Nebraska",
+          "NE"
+        ],
+        "cities": [
+          "York",
+          "Seward",
+          "Aurora",
+          "David City",
+          "Crete"
+        ]
+      }
     },
     {
       "id": "US-BALTIMORECOUNTY",
@@ -194726,22 +195073,22 @@
       "symbol": "ден",
       "symbolAfter": true,
       "decimals": 0,
-      "baseFare": 50,
+      "baseFare": 60,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 33.33,
+          "unitM": 28.57,
           "fare": 1
         }
       ],
       "timeUnitSec": 8.57,
       "timeFare": 1,
-      "slowSpeedKmh": 14,
+      "slowSpeedKmh": 12,
       "surcharges": [],
-      "note": "스코페 시의회 「시내 택시 운송 결정」의 요금표(2022년 개정안, 16조: 연료값에 따라 세 단계)입니다. 지금 시장 요금과 맞는 2단계를 씁니다: 기본 50데나르 + 30데나르/km, 대기 시간당 420데나르. 1단계는 40+25데나르/km, 3단계는 60+35데나르/km입니다. 택시 미터에 표시된 단계가 우선입니다.",
-      "source": "https://docs.google.com/document/d/1moBITG4f6cHvcPMkisP-2Fm8lvHuCIQU/export?format=pdf",
-      "verified": "2026-11-22",
+      "note": "스코페 택시가 지금 쓰는 3단계 요금입니다: 기본 60데나르, km당 35데나르, 대기 1시간 420데나르(택시 회사 테닉스 공시, 2026년 5월 스코페 택시 조합도 이 단계로 받는다고 밝힘). 시의회가 2022년에 연료값에 따라 세 단계로 정했습니다: 1단계 40+25데나르/km, 2단계 50+30데나르/km, 3단계 60+35데나르/km. 연료값이 내려 2단계(50+30)로 받는 택시도 있을 수 있으니 미터에 표시된 단계를 보세요.",
+      "source": "https://www.tenikstaxiskopje.com/gradski-prevoz.html",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "region": "스코페",
       "regionEn": "SKOPJE",
@@ -194765,7 +195112,9 @@
       },
       "lat": 41.9981,
       "lng": 21.4254,
-      "radiusKm": 15
+      "radiusKm": 15,
+      "effective": "2026",
+      "source2": "https://docs.google.com/document/d/1moBITG4f6cHvcPMkisP-2Fm8lvHuCIQU/export?format=pdf"
     },
     {
       "id": "MK-VELES",
@@ -194826,23 +195175,22 @@
       "symbol": "lei",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 30,
-      "baseDistanceM": 2000,
+      "baseFare": 32,
+      "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 18.18,
+          "unitM": 17.86,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 6,
+      "timeUnitSec": 2.77,
       "timeFare": 0.1,
-      "slowSpeedKmh": 10.91,
-      "minFare": 30,
+      "slowSpeedKmh": 23.21,
       "surcharges": [],
-      "note": "몰도바는 법으로 정한 택시 요금 수준이 없습니다. 도로운송법(2014년 150호)은 택시에 검정받은 미터기를 달고 회사가 정한 요금(거리·대기)을 합해 받도록만 하고, 국가 도로운송청(ANTA)도 요금표를 정하지 않습니다. 그래서 시장 대부분을 차지하는 Yandex Go 공시 요금을 참고 요금으로 씁니다(키시너우 '이코노미'): 최소 30레이(2km 포함), 이후 최대 3.5레이/km + 1레이/분. 실제 요금은 수요에 따른 배율이 붙어 달라질 수 있습니다.",
-      "source": "https://taxi.yandex.com/kishinev/tariff/econom",
-      "confidence": "low",
+      "note": "키시너우의 미터 택시 회사가 공시한 일반 택시 요금입니다(2026년 11월부터, 택시 14006): 기본 32레이, 시내 km당 5.6레이, 대기 1시간 130레이. 시 밖은 km당 7.7레이(밤 8레이), 콤포트는 기본 42레이에 km당 6.9레이입니다. 몰도바는 법으로 정한 요금 수준이 없어 회사마다 조금씩 다릅니다. 앱으로 부르는 Yandex Go 이코노미는 최소 30레이(2km 포함) 뒤 km당 3.5레이 + 분당 1레이가 공시 요금이고, 수요에 따라 오릅니다.",
+      "source": "https://www.taxi14006.md/ro/taxi-2",
+      "confidence": "medium",
       "region": "키시너우",
       "regionEn": "CHISINAU",
       "match": {
@@ -194850,7 +195198,25 @@
       },
       "lat": 47.0105,
       "lng": 28.8638,
-      "radiusKm": 20
+      "radiusKm": 20,
+      "effective": "2026-11",
+      "source2": "https://taxi.yandex.com/kishinev/tariff/econom",
+      "beyond": [
+        {
+          "name": "În afara orașului",
+          "outside": {
+            "cities": [
+              "Chișinău",
+              "Chisinau",
+              "Кишинёв",
+              "Кишинев"
+            ]
+          },
+          "percent": 37.5,
+          "distanceOnly": true
+        }
+      ],
+      "verified": "2026-12-22"
     },
     {
       "id": "BY-MINSK",
@@ -231796,10 +232162,10 @@
       "timeFare": 0.4,
       "slowSpeedKmh": 21.46,
       "surcharges": [],
-      "note": "코네티컷주 교통부가 시·읍마다 정한 공식 택시 요금입니다(2025년 2월 1일 표): 처음 9분의 1마일 3.75달러, 그 뒤 9분의 1마일마다 0.40달러(마일당 3.60달러), 대기 30초에 0.40달러. 코네티컷 시·읍 대부분이 이 요금입니다. 15마일(약 24km)을 넘는 길은 미터 대신 마일당 정액을 받습니다.",
+      "note": "코네티컷주 교통부가 시·읍마다 정한 공식 택시 요금입니다(2025년 2월 1일 표): 처음 9분의 1마일 3.75달러, 그 뒤 9분의 1마일마다 0.40달러(마일당 3.60달러), 대기 30초에 0.40달러. 코네티컷 시·읍 대부분이 이 요금입니다. 15마일(약 24km)을 넘는 길은 미터 대신 마일당 정액을 받습니다. 브래들리 국제공항에서 타면 미터 대신 도시마다 정해진 정액입니다(2026년 1월 1일부터): 하트퍼드 59달러, 웨스트하트퍼드 55달러, 뉴브리튼 77달러, 미들타운 92달러, 뉴헤이븐 156달러, 스탬퍼드 299달러.",
       "source": "https://portal.ct.gov/dot/-/media/dot/public-transportation/taxi-rates-by-town-15-miles-or-less.pdf",
       "effective": "2025-02-01",
-      "verified": "2026-12-21",
+      "verified": "2026-12-22",
       "confidence": "high",
       "match": {
         "regions": [
@@ -231871,7 +232237,8 @@
           "Ashford",
           "Eastford"
         ]
-      }
+      },
+      "source2": "https://portal.ct.gov/dot/-/media/dot/public-transportation/taxicabfaresfrombradleyeff010126.pdf"
     },
     {
       "id": "US-STAMFORD-CT",
@@ -232397,6 +232764,46 @@
           "Proctor"
         ]
       }
+    },
+    {
+      "id": "US-SUPERIOR-WI",
+      "country": "US",
+      "region": "슈피리어(위스콘신)",
+      "regionEn": "SUPERIOR  WISCONSIN",
+      "population": 26579,
+      "lat": 46.72077,
+      "lng": -92.10408,
+      "radiusKm": 5,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.4
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 24.14,
+      "surcharges": [],
+      "note": "슈피리어의 닉스캡(NIXCAB)이 홈페이지에 공시한 요금입니다(2026년 12월 확인, 시행일은 적혀 있지 않음): 기본 3달러, 1마일에 4달러, 기다리는 시간 1분에 1달러, 최저 10달러. 공항을 오가면 최저 30달러입니다(반영하지 않음). 덜루스 쪽 다른 회사는 요금이 다릅니다.",
+      "source": "https://nixcab.com/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Wisconsin",
+          "WI"
+        ],
+        "cities": [
+          "Superior"
+        ]
+      },
+      "minFare": 10
     },
     {
       "id": "US-SANTABARBARA",
@@ -259967,9 +260374,9 @@
       "timeUnitSec": 3600,
       "timeFare": 0,
       "slowSpeedKmh": 0,
-      "effective": "2026",
+      "effective": "2026-04-28",
       "source": "https://www.slobodenpecat.mk/poskapea-taksi-uslugite-vo-ohrid-i-kumanovo-skopje-vekje-vozi-po-povisoka-tarifa/",
-      "note": "쿠마노보 택시 요금입니다(2026년 현지 보도): 처음 2km까지 100데나르, 그 뒤 km당 40데나르. 대기 요금은 확인하지 못해 넣지 않았습니다.",
+      "note": "쿠마노보 시의회가 2026년 4월 28일에 정한 택시 요금입니다: 처음 2km까지 100데나르(전에는 80데나르), 그 뒤 km당 40데나르. 대기 요금은 확인하지 못해 넣지 않았습니다.",
       "match": {
         "regions": [
           "Kumanovo",
@@ -266440,23 +266847,23 @@
       "symbol": "$",
       "decimals": 2,
       "surcharges": [],
-      "baseFare": 1.95,
-      "baseDistanceM": 0,
+      "baseFare": 2.2,
+      "baseDistanceM": 160.93,
       "distanceTiers": [
         {
           "uptoM": null,
           "unitM": 160.93,
-          "fare": 0.2
+          "fare": 0.25
         }
       ],
       "timeUnitSec": 24,
       "timeFare": 0.2,
-      "slowSpeedKmh": 24.14,
-      "minFare": 6,
-      "note": "수시티 일대 택시 요금(참고용)입니다. 수시티의 이지캡(E Z Cabs)이 네브래스카주에서 승인받은 요금표를 씁니다(2018-08-14 시행): 기본 1.95달러, 마일당 2달러, 대기 1시간 30달러. 사우스수시티 안은 구역에 따라 최저 6~7달러, 다코타시티는 최저 16달러입니다. 아이오와 쪽 수시티 안의 요금은 따로 확인하지 못했습니다.",
-      "source": "https://psc.nebraska.gov/sites/default/files/doc/B-1894%20E%20Z%20Cabs,%20Inc.%20-%20Rate%20Sheet.pdf",
-      "effective": "2018-08-14",
-      "confidence": "low",
+      "slowSpeedKmh": 19.31,
+      "minFare": 6.5,
+      "note": "수시티 일대의 액션택시(Action Taxi)와 수랜드택시(Siouxland Taxi)가 네브래스카주 공공서비스위원회에서 승인받은 요금입니다(2021년 6월 8일부터, 지금도 이 두 회사가 등록돼 있음): 처음 10분의 1마일 2.20달러, 그 뒤 10분의 1마일마다 0.25달러(마일당 2.50달러), 기다리는 시간 1시간 30달러(처음 7분은 무료). 사우스수시티 안은 구역에 따라 최저 6.50~7.50달러, 다코타시티는 최저 14달러입니다. 기름값에 따라 0.30달러부터 연료 추가금이 붙습니다(반영하지 않음). 아이오와 쪽 수시티 안의 요금은 따로 확인하지 못했습니다.",
+      "source": "https://www.nebraska.gov/psc/orders/tran/2021-06-08%20TR-221%20B-1582%20B-1902%20Order%20Granting%20Rates%20on%20an%20Emergency%20Basis.pdf",
+      "effective": "2021-06-08",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Iowa",
@@ -266474,7 +266881,8 @@
           "Sioux Rapids"
         ]
       },
-      "verified": "2026-12-22"
+      "verified": "2026-12-22",
+      "source2": "https://psc.nebraska.gov/taxicabs-certificates-authority"
     },
     {
       "id": "US-CHARLESTON-WV",
