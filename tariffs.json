@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 728,
+  "version": 729,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -123462,25 +123462,25 @@
       "symbol": "€",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 2.4,
+      "baseFare": 2.45,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 10.31,
+          "unitM": 9.52,
           "fare": 0.01
         }
       ],
       "timeUnitSec": 1.81,
       "timeFare": 0.01,
-      "slowSpeedKmh": 20.51,
+      "slowSpeedKmh": 18.94,
       "surcharges": [
         {
           "name": "Tarifa nocturna",
           "startHour": 22,
           "endHour": 7,
-          "percent": 25.77,
-          "baseFare": 2.99,
+          "percent": 24.76,
+          "baseFare": 3.05,
           "timePercent": 26.14
         },
         {
@@ -123491,16 +123491,16 @@
             0,
             6
           ],
-          "percent": 25.77,
-          "baseFare": 2.99,
+          "percent": 24.76,
+          "baseFare": 3.05,
           "timePercent": 26.14
         }
       ],
-      "note": "알칸타리야 시내 택시 요금으로, 무르시아 주정부의 2015년 4월 명령(관보 2015-05-11)에 실린 금액입니다. 낮 07~22시는 기본 2.40유로, km당 0.97유로, 정차 시간당 19.89유로이고, 밤 22~07시와 주말·공휴일은 기본 2.99유로, km당 1.22유로, 시간당 25.09유로입니다. 2024년에 시가 택시 조례를 새로 만들었지만 새 요금 고시는 찾지 못해, 실제 요금이 조금 더 높을 수 있습니다. 역·공항 승차, 짐 같은 추가금은 반영하지 않았습니다. 다른 시·읍으로 나가면 경계부터 시외 요금(편도 km당 약 1.20유로)으로 계산합니다. 시외 요금은 출발할 때부터 매기기도 해서 실제로는 더 나올 수 있습니다.",
-      "source": "https://www.carm.es/web/descarga?ARCHIVO=Alcantarilla_auto-taxi.pdf&ALIAS=ARCH&IDCONTENIDO=113029&IDTIPO=60&INLINE=N&RASTRO=c227%24m4951",
-      "effective": "2015-05-11",
+      "note": "알칸타리야 시의회가 2024년 2월에 만장일치로 통과시킨 시내 택시 요금입니다: 낮 기본 2.45유로, km당 1.05유로, 밤·주말·공휴일 기본 3.05유로, km당 1.31유로. 주 정부의 최종 승인 문서는 직접 확인하지 못했습니다. 대기 요금(시간당 19.89유로, 밤·주말·공휴일 25.09유로)과 시간대(낮 07~22시)는 2015년 주정부 명령의 값이라 조금 더 비쌀 수 있습니다. 역·공항 승차, 짐 같은 추가금은 반영하지 않았습니다. 다른 시·읍으로 나가면 경계부터 시외 요금(편도 km당 약 1.20유로)으로 계산합니다. 시외 요금은 출발할 때부터 매기기도 해서 실제로는 더 나올 수 있습니다.",
+      "source": "https://www.alcantarilla.es/alcantarilla-celebra-el-dia-internacional-de-la-mujer-con-la-gala-de-entrega-de-los-premios-a-mujeres-destacadas/",
+      "effective": "2024-02",
       "verified": "2026-12-22",
-      "confidence": "low",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Region of Murcia",
@@ -123629,11 +123629,12 @@
               "Almendricos"
             ]
           },
-          "percent": 23.77,
-          "percentWhenSurcharged": 46.46,
+          "percent": 14.34,
+          "percentWhenSurcharged": 35.3,
           "distanceOnly": true
         }
-      ]
+      ],
+      "source2": "https://www.carm.es/web/descarga?ARCHIVO=Alcantarilla_auto-taxi.pdf&ALIAS=ARCH&IDCONTENIDO=113029&IDTIPO=60&INLINE=N&RASTRO=c227%24m4951"
     },
     {
       "id": "ES-ABARAN",
@@ -180754,29 +180755,18 @@
       "slowSpeedKmh": 6.67,
       "surcharges": [
         {
-          "name": "Bandeira 2",
-          "startHour": 22,
-          "endHour": 6,
-          "percent": 24.98,
-          "baseFare": 5.5,
-          "timePercent": 0
-        },
-        {
-          "name": "Bandeira 2 (domingo/feriado)",
-          "startHour": 6,
-          "endHour": 22,
-          "days": [
-            0
-          ],
+          "name": "Bandeira 2 (dezembro)",
+          "startHour": 0,
+          "endHour": 24,
           "percent": 24.98,
           "baseFare": 5.5,
           "timePercent": 0
         }
       ],
-      "note": "타우바테 택시 요금입니다(2023-12-21 기준). 기본 5.50헤알, km당 4.80헤알, 대기 시간당 32헤알입니다. 밤과 일요일·공휴일에는 km당 6.00헤알(반데이라 2)입니다. 정확한 시작 시간은 확인하지 못해, 브라질 도시들이 가장 많이 쓰는 밤 22~6시와 일요일로 넣었습니다. 더 이른 저녁이나 토요일부터 받을 수도 있습니다. 12월에는 하루 종일 할증 요금(Bandeira 2)을 받을 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "note": "타우바테 택시 요금입니다(2023-12-21 기준). 기본 5.50헤알, km당 4.80헤알, 대기 시간당 32헤알입니다. 밤과 일요일·공휴일에는 km당 6.00헤알(반데이라 2)입니다. 정확한 시작 시간은 확인하지 못해, 브라질 도시들이 가장 많이 쓰는 밤 22~6시와 일요일로 넣었습니다. 더 이른 저녁이나 토요일부터 받을 수도 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다. 2026년 12월 한 달은 시행령 16.537호에 따라 시간에 관계없이 하루 종일 할증 요금(반데이라 2)을 받을 수 있어 그대로 반영했습니다.",
       "source": "https://taubate.sp.gov.br/anexos/decretos/2023/15733%20REAJUSTE%20DA%20TARIFA%20DE%20TAXI.pdf",
       "effective": "2023-12-21",
-      "verified": "2026-12-17",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -180790,6 +180780,40 @@
         "cities": [
           "Taubaté"
         ]
+      },
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "surcharges": [
+              {
+                "name": "Bandeira 2",
+                "startHour": 22,
+                "endHour": 6,
+                "percent": 24.98,
+                "baseFare": 5.5,
+                "timePercent": 0
+              },
+              {
+                "name": "Bandeira 2 (domingo/feriado)",
+                "startHour": 6,
+                "endHour": 22,
+                "days": [
+                  0
+                ],
+                "percent": 24.98,
+                "baseFare": 5.5,
+                "timePercent": 0
+              }
+            ],
+            "note": "타우바테 택시 요금입니다(2023-12-21 기준). 기본 5.50헤알, km당 4.80헤알, 대기 시간당 32헤알입니다. 밤과 일요일·공휴일에는 km당 6.00헤알(반데이라 2)입니다. 정확한 시작 시간은 확인하지 못해, 브라질 도시들이 가장 많이 쓰는 밤 22~6시와 일요일로 넣었습니다. 더 이른 저녁이나 토요일부터 받을 수도 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다. 12월에는 시가 허락하면 하루 종일 할증 요금을 받기도 합니다."
+          }
+        }
+      ],
+      "source2": "https://taxinforme.com.br/taubate-autoriza-bandeira-2-em-qualquer-horario-durante-dezembro-para-os-taxistas/",
+      "review": {
+        "on": "2027-11-25",
+        "why": "타우바테 12월 반데이라 2 시행령 확인"
       }
     },
     {
@@ -243971,6 +243995,103 @@
       }
     },
     {
+      "id": "RO-TARNAVENI",
+      "country": "RO",
+      "region": "터르너베니",
+      "regionEn": "TARNAVENI",
+      "population": 28634,
+      "lat": 46.33191,
+      "lng": 24.29662,
+      "radiusKm": 6,
+      "currency": "RON",
+      "symbol": "lei",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 2.86,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.03,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 10,
+      "surcharges": [
+        {
+          "name": "Noapte",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 14.29,
+          "baseFare": 4,
+          "timePercent": 14.29
+        }
+      ],
+      "note": "터르너베니 시의회가 정한 택시 최고 요금입니다(결정 80/2023호, 2025-10-30 결정 99호에서 다시 확인): 기본 3.50레우(밤 4레우), 낮 km당 3.50레우, 밤 km당 4.00레우, 대기 시간당 낮 35레우·밤 40레우. 2025년 결정에서 이 금액은 부가가치세(TVA)를 뺀 값이라고 덧붙여, 세금을 내는 회사는 이보다 조금 더 받을 수 있습니다. 회사에 따라 더 쌀 수도 있습니다. 밤은 22~6시로 계산합니다. 차 문에 적힌 값을 확인하세요.",
+      "source": "https://primariatarnaveni.ro/blog/2025/10/30/nr-99-din-30-10-2025-privind-modificarea-art-2-din-hcl-nr-80-31-08-2023completat-cu-art-1din-hcl-nr-87-28-09-2025/",
+      "effective": "2025-10-30",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Mureș County",
+          "Mures County",
+          "Mureș"
+        ],
+        "cities": [
+          "Târnăveni",
+          "Tarnaveni",
+          "Dicsőszentmárton"
+        ]
+      }
+    },
+    {
+      "id": "RO-TOPLITA",
+      "country": "RO",
+      "region": "토플리차",
+      "regionEn": "TOPLITA",
+      "population": 12609,
+      "lat": 46.9243,
+      "lng": 25.3519,
+      "radiusKm": 7,
+      "currency": "RON",
+      "symbol": "lei",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 1.67,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 0.6,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 10,
+      "surcharges": [],
+      "note": "토플리차 시의회가 2023년 4월 27일에 정한 택시 최고 요금(결정 75/2023호)은 km당 6.00레우이며 부가가치세가 들어 있습니다. 그 뒤 새로 정한 값은 찾지 못했습니다. 회사에 따라 이보다 쌀 수 있습니다. 결정문에는 밤 요금이 따로 없어 넣지 않았습니다. 기본요금은 km 요금과 같게, 대기 요금은 루마니아에서 흔한 방식대로 시간당 km 요금의 10배로 보았습니다. 차 문에 적힌 값을 확인하세요.",
+      "source": "https://primariatoplita.ro/hotararea-nr-75-2023-privind-aprobarea-modificarii-regulamentului-de-organizare-si-desfasurare-a-activitatii-de-transport-in-regim-taxi-in-municipiul-toplita-aprobat-de-hcl-nr-101-2011-cu-modif/",
+      "effective": "2023-04-27",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Harghita County",
+          "Harghita"
+        ],
+        "cities": [
+          "Toplița",
+          "Topliţa",
+          "Toplita",
+          "Maroshévíz"
+        ]
+      }
+    },
+    {
       "id": "BG-SMOLYAN",
       "country": "BG",
       "region": "스몰랸",
@@ -245611,6 +245732,114 @@
         ]
       },
       "source2": "https://www.obspazardzhik.com/p/1900/reshenie-78-aktualizirane-na-minimalnite-i-maksimalni-tseni-za-taksimetrov"
+    },
+    {
+      "id": "BG-RADOMIR",
+      "country": "BG",
+      "region": "라도미르",
+      "regionEn": "RADOMIR",
+      "population": 14494,
+      "lat": 42.54565,
+      "lng": 22.96553,
+      "radiusKm": 5,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 0.82,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 17.86,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Нощна тарифа 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 8.93,
+          "baseFare": 0.92
+        }
+      ],
+      "note": "라도미르시가 정한 택시 최고 요금입니다(2018년부터 그대로, 2026년 9월 시 공고에서 확인): km당 낮(6~22시) 0.56유로, 밤(22~6시) 0.61유로. 최저는 낮 0.41유로, 밤 0.46유로입니다. 택시 기사들이 최고 요금을 낮 1.40유로, 밤 1.60유로로 올려 달라고 2026년 9월에 신청했으니 곧 많이 오를 수 있습니다. 기본요금은 불가리아 규정에서 그 도시 최저 km 요금의 2~3배로 정해져 있어 가장 적은 0.82유로(밤 0.92유로)를 넣었습니다. 회사에 따라 기본요금이 조금 더 비쌀 수 있습니다. 대기 요금은 회사마다 달라 넣지 않았습니다.",
+      "source": "https://radomir.bg/delovodstvoto-na-obshtina-radomir-e-postapilo-iskane-ot-taksimetrovi-vodachi-i-registrirani-targovtsi-izvarshvashti-taksimetrov-prevoz-na-patnitsi-na-teritoriata-na-obshtina-radomir-za-aktualizirane/",
+      "effective": "2018",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Pernik",
+          "Перник",
+          "Pernik Province"
+        ],
+        "cities": [
+          "Radomir",
+          "Радомир"
+        ]
+      },
+      "review": {
+        "on": "2027-01-25",
+        "why": "라도미르 시의회가 새 최고 요금(제안 0.80~1.40, 밤 0.90~1.60유로)을 통과시켰는지 확인"
+      }
+    },
+    {
+      "id": "BG-PERNIK",
+      "country": "BG",
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.59,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 12.66,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 2.07,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 22.03,
+      "surcharges": [
+        {
+          "name": "НОЩНА",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 13.92,
+          "baseFare": 1.79,
+          "timePercent": 0
+        }
+      ],
+      "note": "페르니크만의 택시 요금은 공개된 자료를 찾지 못해, 약 25km 떨어진 소피아의 큰 택시 회사 요금을 참고로 넣었습니다: 낮(06~22시) 기본 1.59유로, km당 0.79유로, 밤(22~06시) 기본 1.79유로, km당 0.90유로, 대기 1분당 0.29유로. 실제 페르니크 요금은 다를 수 있으니 차 창문에 붙은 요금표를 확인하세요.",
+      "source": "https://www.oktaxi.net/ceni",
+      "effective": "2026-12-01",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "region": "페르니크",
+      "regionEn": "PERNIK",
+      "match": {
+        "regions": [
+          "Pernik",
+          "Перник",
+          "Pernik Province"
+        ],
+        "cities": [
+          "Pernik",
+          "Перник"
+        ]
+      },
+      "lat": 42.59671,
+      "lng": 23.03318,
+      "radiusKm": 8,
+      "source2": "https://stolica.bg/obshtestvo/novite-tarifi-na-taksitata-v-sofiya-tragvat-ot-1-dekemvri-0-79-evro-na-kilometar-prez-denya-i-1-59-evro-nachalna-taksa",
+      "population": 82467
     },
     {
       "id": "ME-BUDVA",
@@ -248336,6 +248565,70 @@
           "negotiated": true
         }
       ]
+    },
+    {
+      "id": "BR-GURUPI",
+      "country": "BR",
+      "region": "구루피",
+      "regionEn": "GURUPI",
+      "population": 87545,
+      "lat": -11.72917,
+      "lng": -49.06861,
+      "radiusKm": 10,
+      "currency": "BRL",
+      "symbol": "R$",
+      "decimals": 2,
+      "baseFare": 3.99,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 29.15,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 18.07,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 5.81,
+      "surcharges": [
+        {
+          "name": "Bandeira 2",
+          "startHour": 20,
+          "endHour": 6,
+          "percent": 19.83,
+          "baseFare": 3.99,
+          "timePercent": 0
+        },
+        {
+          "name": "Bandeira 2 (domingo/feriado)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 19.83,
+          "baseFare": 3.99,
+          "timePercent": 0
+        }
+      ],
+      "note": "구루피시가 미터기를 들이면서 정한 택시 요금입니다(시행령 1.295호, 2019년): 기본 3.99헤알, 월~토 6~20시 km당 3.43헤알, 밤 20~6시와 일요일·공휴일 km당 4.11헤알, 정차 시간당 19.92헤알. 그 뒤 새로 정한 요금은 찾지 못해 실제로는 더 비쌀 수 있습니다.",
+      "source": "https://gurupi.to.gov.br/2019/09/dmts-divulga-valores-das-tarifas-do-servico-de-taxi-com-implantacao-do-taximetro-em-gurupi/",
+      "effective": "2019",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Tocantins",
+          "State of Tocantins",
+          "Estado de Tocantins",
+          "Estado do Tocantins",
+          "Estado da Tocantins",
+          "TO"
+        ],
+        "cities": [
+          "Gurupi"
+        ]
+      }
     },
     {
       "id": "AR-VILLAMERLO",
