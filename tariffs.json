@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 708,
+  "version": 709,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -215390,7 +215390,7 @@
       "symbolAfter": true,
       "decimals": 0,
       "baseFare": 200,
-      "baseDistanceM": 0,
+      "baseDistanceM": 1000,
       "distanceTiers": [
         {
           "uptoM": null,
@@ -215401,32 +215401,12 @@
       "timeUnitSec": 36,
       "timeFare": 5,
       "slowSpeedKmh": 6.85,
-      "surcharges": [
-        {
-          "name": "Tarifa 2 noć 22-06",
-          "startHour": 22,
-          "endHour": 6,
-          "percent": 36.99,
-          "baseFare": 200,
-          "timePercent": 0
-        },
-        {
-          "name": "Tarifa 2 nedelja i praznici",
-          "startHour": 6,
-          "endHour": 22,
-          "days": [
-            0
-          ],
-          "percent": 36.99,
-          "baseFare": 200,
-          "timePercent": 0
-        }
-      ],
-      "note": "크랄레보시가 2022년 7월 정한 요금입니다(그 뒤 올랐을 수 있어 참고용): 기본 200디나르, km당 73디나르, 대기 시간당 500디나르. 두 번째 요금은 택시 회사 공시로 km당 100디나르이며, 적용 시간은 세르비아의 일반 기준(밤 22~06시, 일요일·공휴일)으로 보았습니다. 회사 공시에는 기본요금에 첫 1km가 포함된다고 적혀 있어 실제로는 조금 덜 나올 수 있습니다. 기본 250디나르, km당 78디나르로 적은 자료도 있습니다.",
+      "surcharges": [],
+      "note": "크랄레보 시가 정한 택시 요금입니다(2022년 7월부터, 2026년 10월 전국 비교표에도 같은 값): 첫 1km까지 200디나르, 그 뒤 km당 73디나르, 대기 시간당 500디나르. 밤과 주말에도 같은 요금이고, 새해 이틀과 부활절·성탄절에만 더 비쌉니다(반영하지 않음). 추가 인상이 예고된 적이 있으니 확인하세요.",
       "source": "https://www.krug.rs/poskupljuje-taksi-prevoz-u-kraljevu-ovo-su-nove-cene/",
       "source2": "https://premiertaxi.rs/kraljevo/",
       "effective": "2022-07",
-      "verified": "2026-12-21",
+      "verified": "2026-12-22",
       "confidence": "low",
       "match": {
         "regions": [
@@ -253795,6 +253775,1059 @@
       "source2": "http://www.mbtaxi.eu"
     },
     {
+      "id": "SK-SPISSKEVLACHY",
+      "country": "SK",
+      "region": "스피슈스케블라히",
+      "regionEn": "SPIŠSKÉ VLACHY",
+      "population": 3313,
+      "lat": 48.94746,
+      "lng": 20.79574,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 0,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 24,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 15,
+      "minFare": 2,
+      "surcharges": [
+        {
+          "name": "Nočný príplatok",
+          "startHour": 23,
+          "endHour": 5,
+          "flat": 2
+        }
+      ],
+      "note": "스피슈스케블라히 택시 회사 공시 요금입니다. Taxík Janík: km당 1유로, 대기 시간당 15유로, 밤 23~5시 2유로 추가. Center Taxi는 최저 2유로입니다(2026년 12월 전국 택시 안내소 TaxiKatalog에 실린 회사 요금). 슬로바키아는 택시 요금을 법으로 정하지 않아 회사마다 다릅니다. 부를 때 요금을 확인하세요.",
+      "source": "https://taxikatalog.sk/taxi-spisske-vlachy/taxik-janik",
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Košice Region",
+          "Košice",
+          "Košický kraj"
+        ],
+        "cities": [
+          "Spišské Vlachy"
+        ]
+      }
+    },
+    {
+      "id": "SK-SASTIN",
+      "country": "SK",
+      "region": "샤슈틴스트라제",
+      "regionEn": "ŠAŠTÍN-STRÁŽE",
+      "population": 4851,
+      "lat": 48.63721,
+      "lng": 17.1453,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 24,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 15,
+      "surcharges": [],
+      "note": "샤슈틴스트라제 택시 회사 공시 요금입니다. Taxi Šaštín: 시내 3유로, 그 밖은 km당 1유로, 대기 시간당 15유로(2026년 12월 전국 택시 안내소 TaxiKatalog에 실린 회사 요금). 앱은 3km까지를 시내로 봅니다. 슬로바키아는 택시 요금을 법으로 정하지 않아 회사마다 다릅니다. 부를 때 요금을 확인하세요.",
+      "source": "https://taxikatalog.sk/taxi-sastin-straze/taxi-sastin",
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Trnava Region",
+          "Trnava",
+          "Trnavský kraj"
+        ],
+        "cities": [
+          "Šaštín-Stráže"
+        ]
+      }
+    },
+    {
+      "id": "SK-LIPANY",
+      "country": "SK",
+      "region": "리파니",
+      "regionEn": "LIPANY",
+      "population": 6450,
+      "lat": 49.15376,
+      "lng": 20.96382,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 0,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "minFare": 2.5,
+      "surcharges": [],
+      "note": "리파니 택시 회사 공시 요금입니다. Taxi Lipany: 시내 2.50유로부터, km당 1유로(2026년 12월 전국 택시 안내소 TaxiKatalog에 실린 회사 요금). 슬로바키아는 택시 요금을 법으로 정하지 않아 회사마다 다릅니다. 부를 때 요금을 확인하세요.",
+      "source": "https://taxikatalog.sk/taxi-lipany/taxi-lipany",
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Prešov Region",
+          "Prešov",
+          "Prešovský kraj"
+        ],
+        "cities": [
+          "Lipany"
+        ]
+      }
+    },
+    {
+      "id": "SK-GELNICA",
+      "country": "SK",
+      "region": "겔니차",
+      "regionEn": "GELNICA",
+      "population": 5829,
+      "lat": 48.85584,
+      "lng": 20.93713,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 83.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 7.23,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 41.5,
+      "surcharges": [],
+      "note": "겔니차 택시 회사 공시 요금입니다. Green Taxi: 기본 1.50유로, km당 1.20유로(먼 구간일수록 2유로까지), 대기 분당 0.83유로(2026년 12월 전국 택시 안내소 TaxiKatalog에 실린 회사 요금). 슬로바키아는 택시 요금을 법으로 정하지 않아 회사마다 다릅니다. 부를 때 요금을 확인하세요.",
+      "source": "https://taxikatalog.sk/taxi-gelnica/green-taxi",
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Košice Region",
+          "Košice",
+          "Košický kraj"
+        ],
+        "cities": [
+          "Gelnica"
+        ]
+      }
+    },
+    {
+      "id": "SK-MOLDAVA",
+      "country": "SK",
+      "region": "몰다바나트보드보우",
+      "regionEn": "MOLDAVA NAD BODVOU",
+      "population": 10266,
+      "lat": 48.61428,
+      "lng": 20.99957,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 0.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 111.11,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 24,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 16.67,
+      "minFare": 2.2,
+      "surcharges": [],
+      "note": "몰다바나트보드보우 택시 회사 공시 요금입니다. Odveziem ťa: 기본 0.50유로, km당 0.90유로, 대기 시간당 15유로, 최저 2.20유로(2026년 12월 전국 택시 안내소 TaxiKatalog에 실린 회사 요금). 슬로바키아는 택시 요금을 법으로 정하지 않아 회사마다 다릅니다. 부를 때 요금을 확인하세요.",
+      "source": "https://taxikatalog.sk/taxi-moldava-nad-bodvou",
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Košice Region",
+          "Košice",
+          "Košický kraj"
+        ],
+        "cities": [
+          "Moldava nad Bodvou"
+        ]
+      }
+    },
+    {
+      "id": "SK-SAMORIN",
+      "country": "SK",
+      "region": "샤모린",
+      "regionEn": "ŠAMORÍN",
+      "population": 13566,
+      "lat": 48.03015,
+      "lng": 17.30972,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 0,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 86.96,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "minFare": 5,
+      "surcharges": [],
+      "note": "샤모린 택시 회사 공시 요금입니다. Taxi Šamorín L1: 시내 5유로, 브라티슬라바까지 25유로(2026년 12월 전국 택시 안내소 TaxiKatalog에 실린 회사 요금). 앱은 시내 5유로를 최저 요금으로 쓰고, 멀리 갈 때는 브라티슬라바 요금에 맞춰 km당 약 1.15유로로 어림합니다. 시 밖은 미리 값을 정하세요. 슬로바키아는 택시 요금을 법으로 정하지 않아 회사마다 다릅니다. 부를 때 요금을 확인하세요.",
+      "source": "https://taxikatalog.sk/taxi-samorin/taxi-samorin-l1",
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Trnava Region",
+          "Trnava",
+          "Trnavský kraj"
+        ],
+        "cities": [
+          "Šamorín"
+        ]
+      }
+    },
+    {
+      "id": "SK-STUPAVA",
+      "country": "SK",
+      "region": "스투파바",
+      "regionEn": "STUPAVA",
+      "population": 12744,
+      "lat": 48.27474,
+      "lng": 17.03173,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 18.18,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 19.8,
+      "minFare": 3.5,
+      "surcharges": [],
+      "note": "스투파바 택시 회사 공시 요금입니다. Rýchle Taxi: 기본 3.50유로, km당 1유로(공휴일 1.10유로), 대기 분당 0.33유로(2026년 12월 전국 택시 안내소 TaxiKatalog에 실린 회사 요금). 슬로바키아는 택시 요금을 법으로 정하지 않아 회사마다 다릅니다. 부를 때 요금을 확인하세요.",
+      "source": "https://taxikatalog.sk/taxi-stupava/rychle-taxi",
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Bratislava Region",
+          "Bratislava",
+          "Bratislavský kraj"
+        ],
+        "cities": [
+          "Stupava"
+        ]
+      }
+    },
+    {
+      "id": "SK-MODRA",
+      "country": "SK",
+      "region": "모드라",
+      "regionEn": "MODRA",
+      "population": 9237,
+      "lat": 48.33397,
+      "lng": 17.30711,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 83.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "모드라 택시 회사 공시 요금입니다. Taxi Jojo: 기본 2유로, km당 1.20유로(2026년 12월 전국 택시 안내소 TaxiKatalog에 실린 회사 요금). 대기 요금은 확인하지 못했습니다. 슬로바키아는 택시 요금을 법으로 정하지 않아 회사마다 다릅니다. 부를 때 요금을 확인하세요.",
+      "source": "https://taxikatalog.sk/taxi-modra/taxi-jojo",
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Bratislava Region",
+          "Bratislava",
+          "Bratislavský kraj"
+        ],
+        "cities": [
+          "Modra"
+        ]
+      }
+    },
+    {
+      "id": "SK-NAMESTOVO",
+      "country": "SK",
+      "region": "나메스토보",
+      "regionEn": "NÁMESTOVO",
+      "population": 7502,
+      "lat": 49.4079,
+      "lng": 19.48032,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 83.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 10,
+      "minFare": 2.5,
+      "surcharges": [],
+      "note": "나메스토보 지역 택시의 참고 요금입니다. 이웃 마을 자카멘네의 Taxi Zákamenné: 기본 1유로, km당 1.20유로(공휴일 2유로), 대기 시간당 12유로, 최저 2.50유로(2026년 12월 전국 택시 안내소 TaxiKatalog에 실린 회사 요금). 나메스토보 시내 회사는 전화로 값을 알려 줍니다. 슬로바키아는 택시 요금을 법으로 정하지 않아 회사마다 다릅니다. 부를 때 요금을 확인하세요.",
+      "source": "https://taxikatalog.sk/taxi-namestovo/taxi-zakamenne",
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Žilina Region",
+          "Žilina",
+          "Žilinský kraj"
+        ],
+        "cities": [
+          "Námestovo",
+          "Zákamenné"
+        ]
+      }
+    },
+    {
+      "id": "SK-TURZOVKA",
+      "country": "SK",
+      "region": "투르조프카",
+      "regionEn": "TURZOVKA",
+      "population": 7043,
+      "lat": 49.40429,
+      "lng": 18.62258,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 0.7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 120.48,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 14.46,
+      "minFare": 2,
+      "surcharges": [],
+      "note": "투르조프카 택시 회사 공시 요금입니다. MT Taxi: 기본 0.70유로, km당 0.83유로, 대기 시간당 12유로, 최저 2유로(2026년 12월 전국 택시 안내소 TaxiKatalog에 실린 회사 요금). 슬로바키아는 택시 요금을 법으로 정하지 않아 회사마다 다릅니다. 부를 때 요금을 확인하세요.",
+      "source": "https://taxikatalog.sk/taxi-turzovka/mt-taxi-turzovka",
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Žilina Region",
+          "Žilina",
+          "Žilinský kraj"
+        ],
+        "cities": [
+          "Turzovka"
+        ]
+      }
+    },
+    {
+      "id": "SK-KRUPINA",
+      "country": "SK",
+      "region": "크루피나",
+      "regionEn": "KRUPINA",
+      "population": 7520,
+      "lat": 48.3554,
+      "lng": 19.06474,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 83.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 10,
+      "surcharges": [
+        {
+          "name": "Nočná sadzba",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 25,
+          "timePercent": 0
+        },
+        {
+          "name": "Víkend",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 25,
+          "timePercent": 0
+        }
+      ],
+      "note": "크루피나 택시 회사 공시 요금입니다. Splašený slimák: 기본 2유로, km당 1.20유로, 대기 시간당 12유로, 밤 22~6시와 주말은 25~35% 더(앱은 25%로 계산)(2026년 12월 전국 택시 안내소 TaxiKatalog에 실린 회사 요금). 슬로바키아는 택시 요금을 법으로 정하지 않아 회사마다 다릅니다. 부를 때 요금을 확인하세요.",
+      "source": "https://taxikatalog.sk/taxi-krupina/splaseny-slimak",
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Banská Bystrica Region",
+          "Banská Bystrica",
+          "Banskobystrický kraj"
+        ],
+        "cities": [
+          "Krupina"
+        ]
+      }
+    },
+    {
+      "id": "SK-VELKYKRTIS",
+      "country": "SK",
+      "region": "벨키크르티시",
+      "regionEn": "VEĽKÝ KRTÍŠ",
+      "population": 10552,
+      "lat": 48.21059,
+      "lng": 19.35043,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.7,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 18,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 20,
+      "surcharges": [],
+      "note": "벨키크르티시 택시 회사 공시 요금입니다. Taxi Maši: 시내 2.70유로 균일, 시 밖 km당 1유로, 대기 시간당 20유로. 다른 회사는 시내 2.50~3유로입니다(2026년 12월 전국 택시 안내소 TaxiKatalog에 실린 회사 요금). 앱은 3km까지를 시내로 봅니다. 슬로바키아는 택시 요금을 법으로 정하지 않아 회사마다 다릅니다. 부를 때 요금을 확인하세요.",
+      "source": "https://taxikatalog.sk/taxi-velky-krtis/taxi-masi-velky-krtis",
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Banská Bystrica Region",
+          "Banská Bystrica",
+          "Banskobystrický kraj"
+        ],
+        "cities": [
+          "Veľký Krtíš"
+        ]
+      }
+    },
+    {
+      "id": "SK-VRANOV",
+      "country": "SK",
+      "region": "브라노프나트토플료우",
+      "regionEn": "VRANOV NAD TOPĽOU",
+      "population": 20595,
+      "lat": 48.88836,
+      "lng": 21.68479,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 0,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 90.91,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 10.91,
+      "minFare": 3,
+      "surcharges": [
+        {
+          "name": "Nočná sadzba",
+          "startHour": 23,
+          "endHour": 5,
+          "percent": 9.09,
+          "baseFare": 0,
+          "timePercent": 0,
+          "minFare": 4
+        }
+      ],
+      "note": "브라노프나트토플료우 택시 회사 공시 요금입니다. Gold Express: km당 1.10유로, 밤 23~5시 km당 1.20유로, 대기 시간당 12유로. 시내는 3유로(밤 4유로)부터입니다. 슬로바키아는 택시 요금을 법으로 정하지 않아 회사마다 다릅니다. 부를 때 요금을 확인하세요.",
+      "source": "https://www.goldexpress.sk/taxi-vranov",
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Prešov Region",
+          "Prešov",
+          "Prešovský kraj"
+        ],
+        "cities": [
+          "Vranov nad Topľou"
+        ]
+      }
+    },
+    {
+      "id": "SK-STARALUBOVNA",
+      "country": "SK",
+      "region": "스타라류보브냐",
+      "regionEn": "STARÁ ĽUBOVŇA",
+      "population": 15667,
+      "lat": 49.29859,
+      "lng": 20.6862,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "minFare": 2.5,
+      "surcharges": [],
+      "note": "스타라류보브냐 택시 회사 공시 요금입니다. AAA Taxi: 기본 1유로, km당 1유로, 최저 2.50유로(비싼 등급은 기본 2~3유로, km당 1.25~1.50유로). City Taxi는 최저 3유로입니다(2026년 12월 전국 택시 안내소 TaxiKatalog에 실린 회사 요금). 슬로바키아는 택시 요금을 법으로 정하지 않아 회사마다 다릅니다. 부를 때 요금을 확인하세요.",
+      "source": "https://taxikatalog.sk/taxi-stara-lubovna/aaataxi",
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Prešov Region",
+          "Prešov",
+          "Prešovský kraj"
+        ],
+        "cities": [
+          "Stará Ľubovňa"
+        ]
+      }
+    },
+    {
+      "id": "SK-SKALICA",
+      "country": "SK",
+      "region": "스칼리차",
+      "regionEn": "SKALICA",
+      "population": 15466,
+      "lat": 48.8449,
+      "lng": 17.22635,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 0,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 90.91,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 10.91,
+      "minFare": 3,
+      "surcharges": [],
+      "note": "스칼리차 택시 회사 공시 요금입니다. Dinamo Taxi: km당 1.10유로, 대기 시간당 12유로, 시내 3유로부터. Happy Taxi도 시내 3유로, 교외 4유로입니다(2026년 12월 전국 택시 안내소 TaxiKatalog에 실린 회사 요금). 슬로바키아는 택시 요금을 법으로 정하지 않아 회사마다 다릅니다. 부를 때 요금을 확인하세요.",
+      "source": "https://taxikatalog.sk/taxi-skalica/dinamo-taxi",
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Trnava Region",
+          "Trnava",
+          "Trnavský kraj"
+        ],
+        "cities": [
+          "Skalica"
+        ]
+      }
+    },
+    {
+      "id": "SK-KYSUCKENOVEMESTO",
+      "country": "SK",
+      "region": "키수츠케노베메스토",
+      "regionEn": "KYSUCKÉ NOVÉ MESTO",
+      "population": 14350,
+      "lat": 49.3,
+      "lng": 18.78333,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 83.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 10,
+      "minFare": 3,
+      "surcharges": [],
+      "note": "키수츠케노베메스토 택시 회사 공시 요금입니다. Taxi Nexuss: 기본 2유로, km당 1.20유로, 대기 시간당 12유로, 최저 3유로. Royal Taxi는 기본 0.50유로에 km당 0.70유로로 더 쌉니다(2026년 12월 전국 택시 안내소 TaxiKatalog에 실린 회사 요금). 슬로바키아는 택시 요금을 법으로 정하지 않아 회사마다 다릅니다. 부를 때 요금을 확인하세요.",
+      "source": "https://taxikatalog.sk/taxi-kysucke-nove-mesto/taxi-nexuss-knm",
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Žilina Region",
+          "Žilina",
+          "Žilinský kraj"
+        ],
+        "cities": [
+          "Kysucké Nové Mesto"
+        ]
+      }
+    },
+    {
+      "id": "SK-PUCHOV",
+      "country": "SK",
+      "region": "푸호프",
+      "regionEn": "PÚCHOV",
+      "population": 16995,
+      "lat": 49.12494,
+      "lng": 18.32597,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 0.9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "minFare": 3,
+      "surcharges": [
+        {
+          "name": "Nočná sadzba",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 20,
+          "baseFare": 0.9,
+          "timePercent": 0
+        }
+      ],
+      "note": "푸호프 택시 회사 공시 요금입니다. LR Taxi: 기본 0.90유로, km당 1유로, 밤과 공휴일 km당 1.20유로, 최저 3유로(2026년 12월 전국 택시 안내소 TaxiKatalog에 실린 회사 요금). 밤 시간대는 적혀 있지 않아 22~6시로 어림했습니다. 슬로바키아는 택시 요금을 법으로 정하지 않아 회사마다 다릅니다. 부를 때 요금을 확인하세요.",
+      "source": "https://taxikatalog.sk/taxi-puchov/lr-taxi",
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Trenčín Region",
+          "Trenčín",
+          "Trenčiansky kraj"
+        ],
+        "cities": [
+          "Púchov"
+        ]
+      }
+    },
+    {
+      "id": "SK-PARTIZANSKE",
+      "country": "SK",
+      "region": "파르티잔스케",
+      "regionEn": "PARTIZÁNSKE",
+      "population": 20739,
+      "lat": 48.62861,
+      "lng": 18.38455,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 0.7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 35.29,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 10.2,
+      "minFare": 3,
+      "surcharges": [],
+      "note": "파르티잔스케 택시 회사 공시 요금입니다. Superb Taxi: 기본 0.70유로, km당 1유로, 대기 분당 0.17유로, 최저 3유로. PE Taxi와 S Taxi는 km당 0.85유로에 최저 2유로입니다(2026년 12월 전국 택시 안내소 TaxiKatalog에 실린 회사 요금). 슬로바키아는 택시 요금을 법으로 정하지 않아 회사마다 다릅니다. 부를 때 요금을 확인하세요.",
+      "source": "https://taxikatalog.sk/taxi-partizanske/superb-taxi",
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Trenčín Region",
+          "Trenčín",
+          "Trenčiansky kraj"
+        ],
+        "cities": [
+          "Partizánske"
+        ]
+      }
+    },
+    {
+      "id": "SK-DUBNICA",
+      "country": "SK",
+      "region": "두브니차나트바홈",
+      "regionEn": "DUBNICA NAD VÁHOM",
+      "population": 21914,
+      "lat": 48.95981,
+      "lng": 18.16634,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 0,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 83.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "minFare": 3.5,
+      "surcharges": [],
+      "note": "두브니차나트바홈 택시 회사 공시 요금입니다. City Taxi: km당 1.20유로(31km부터는 전체 1.10유로), 최저 3.50유로. Omnia Taxi는 시내와 일라바가 4유로, RM Taxi는 km당 1.50유로에 최저 5유로입니다(2026년 12월 전국 택시 안내소 TaxiKatalog에 실린 회사 요금). 슬로바키아는 택시 요금을 법으로 정하지 않아 회사마다 다릅니다. 부를 때 요금을 확인하세요.",
+      "source": "https://taxikatalog.sk/taxi-dubnica-nad-vahom/city-taxi",
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Trenčín Region",
+          "Trenčín",
+          "Trenčiansky kraj"
+        ],
+        "cities": [
+          "Dubnica nad Váhom",
+          "Ilava",
+          "Nová Dubnica"
+        ]
+      }
+    },
+    {
+      "id": "SK-TOPOLCANY",
+      "country": "SK",
+      "region": "토폴차니",
+      "regionEn": "TOPOĽČANY",
+      "population": 24086,
+      "lat": 48.56361,
+      "lng": 18.16712,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 24,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 15,
+      "minFare": 3,
+      "surcharges": [],
+      "note": "토폴차니 택시 회사 공시 요금입니다. Taxi Topoľčany Majo: 기본 1유로, km당 1유로, 대기 분당 0.25유로, 최저 3유로. ONE Taxi도 시내는 3유로입니다(2026년 12월 전국 택시 안내소 TaxiKatalog에 실린 회사 요금). 슬로바키아는 택시 요금을 법으로 정하지 않아 회사마다 다릅니다. 부를 때 요금을 확인하세요.",
+      "source": "https://taxikatalog.sk/taxi-topolcany",
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Nitra Region",
+          "Nitra",
+          "Nitriansky kraj"
+        ],
+        "cities": [
+          "Topoľčany"
+        ]
+      }
+    },
+    {
+      "id": "SK-BARDEJOV",
+      "country": "SK",
+      "region": "바르데요프",
+      "regionEn": "BARDEJOV",
+      "population": 30267,
+      "lat": 49.29175,
+      "lng": 21.27271,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 0,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "minFare": 2.5,
+      "surcharges": [],
+      "note": "바르데요프 택시 회사 공시 요금입니다. Andrea Taxi와 Taxi Betka: 최저 2.50유로, 그 뒤 km당 1유로부터. 시내는 보통 2.50~3.50유로입니다. 슬로바키아는 택시 요금을 법으로 정하지 않아 회사마다 다릅니다. 부를 때 요금을 확인하세요.",
+      "source": "https://taxikatalog.sk/taxi-bardejov/taxi-andrea-bardejov",
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Prešov Region",
+          "Prešov",
+          "Prešovský kraj"
+        ],
+        "cities": [
+          "Bardejov"
+        ]
+      }
+    },
+    {
+      "id": "SK-NOVEZAMKY",
+      "country": "SK",
+      "region": "노베잠키",
+      "regionEn": "NOVÉ ZÁMKY",
+      "population": 36781,
+      "lat": 47.98544,
+      "lng": 18.16195,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 0,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 117.65,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 18,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 23.53,
+      "minFare": 3,
+      "surcharges": [
+        {
+          "name": "Nočná sadzba",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 17.65,
+          "baseFare": 0,
+          "timePercent": 0
+        },
+        {
+          "name": "Víkend",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 17.65,
+          "baseFare": 0,
+          "timePercent": 0
+        }
+      ],
+      "note": "노베잠키 택시 회사 공시 요금입니다. ED Taxi: 시내 3유로부터, km당 0.85유로, 밤 22~6시와 주말·공휴일은 km당 1유로. 대기는 다른 회사 AB Taxi의 분당 0.33유로를 썼습니다. 슬로바키아는 택시 요금을 법으로 정하지 않아 회사마다 다릅니다. 부를 때 요금을 확인하세요.",
+      "source": "https://edtaxinz.webnode.sk/taxi-nove-zamky/",
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Nitra Region",
+          "Nitra",
+          "Nitriansky kraj"
+        ],
+        "cities": [
+          "Nové Zámky"
+        ]
+      }
+    },
+    {
+      "id": "SK-POVAZSKABYSTRICA",
+      "country": "SK",
+      "region": "포바슈스카비스트리차",
+      "regionEn": "POVAŽSKÁ BYSTRICA",
+      "population": 37483,
+      "lat": 49.12153,
+      "lng": 18.42169,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 0,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 12,
+      "minFare": 3.5,
+      "surcharges": [],
+      "note": "포바슈스카비스트리차 택시 회사 공시 요금입니다. Môj Taxi: km당 1유로, 대기 시간당 12유로, 최저 3.50유로. 다른 회사들도 km당 0.80~1유로입니다. 슬로바키아는 택시 요금을 법으로 정하지 않아 회사마다 다릅니다. 부를 때 요금을 확인하세요.",
+      "source": "https://taxikatalog.sk/taxi-povazska-bystrica",
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Trenčín Region",
+          "Trenčín",
+          "Trenčiansky kraj"
+        ],
+        "cities": [
+          "Považská Bystrica"
+        ]
+      }
+    },
+    {
       "id": "SK-TRENCIN",
       "country": "SK",
       "region": "트렌친",
@@ -255376,7 +256409,7 @@
     {
       "id": "SK-PRIEVIDZA",
       "country": "SK",
-      "region": "프리에비자",
+      "region": "프리에비자·보이니체",
       "regionEn": "PRIEVIDZA",
       "population": 43645,
       "lat": 48.77446,
@@ -255386,23 +256419,23 @@
       "symbol": "€",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 0.6,
+      "baseFare": 0,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 111.11,
+          "unitM": 100,
           "fare": 0.1
         }
       ],
       "timeUnitSec": 30,
       "timeFare": 0.1,
-      "slowSpeedKmh": 13.33,
+      "slowSpeedKmh": 12,
       "surcharges": [],
-      "note": "프리에비자 택시 회사 공시 요금입니다. Rádio Taxi: 기본 0.60유로, km당 0.90유로(둘째 요금 1.10), 대기 시간당 12유로. 날짜가 없는 요금표라 지금은 더 비쌀 수 있습니다. 슬로바키아는 택시 요금을 법으로 정하지 않아 회사마다 다릅니다. 부를 때 요금을 확인하세요.",
-      "source": "https://www.taxitaxi.sk/taxi-prievidza/radio-taxi/",
+      "note": "프리에비자와 보이니체의 택시 회사 공시 요금입니다. Taxi Bojnice: km당 1유로, 대기 분당 0.20유로, 최저 3유로(2026년 12월 전국 택시 안내소 TaxiKatalog에 실린 회사 요금). 다른 회사 Rádio Taxi의 날짜 없는 요금표는 기본 0.60유로에 km당 0.90유로입니다. 슬로바키아는 택시 요금을 법으로 정하지 않아 회사마다 다릅니다. 부를 때 요금을 확인하세요.",
+      "source": "https://taxikatalog.sk/taxi-bojnice/taxi-bojnice",
       "verified": "2026-12-22",
-      "confidence": "low",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Trenčín Region",
@@ -255411,9 +256444,12 @@
           "Trenčín"
         ],
         "cities": [
-          "Prievidza"
+          "Prievidza",
+          "Bojnice"
         ]
-      }
+      },
+      "minFare": 3,
+      "effective": "2026"
     },
     {
       "id": "SK-MALACKY",
@@ -257041,23 +258077,32 @@
       "symbolAfter": true,
       "decimals": 0,
       "baseDistanceM": 0,
-      "surcharges": [],
+      "surcharges": [
+        {
+          "name": "Noć 22-06",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 9.09,
+          "baseFare": 170,
+          "timePercent": 0
+        }
+      ],
       "verified": "2026-12-22",
       "baseFare": 170,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 12.5,
-          "fare": 1
+          "unitM": 45.45,
+          "fare": 5
         }
       ],
       "timeUnitSec": 3600,
       "timeFare": 0,
       "slowSpeedKmh": 0,
-      "effective": "2024-12-24",
+      "effective": "2026-10",
       "confidence": "low",
-      "source": "https://biznis.kurir.rs/moj-biznis/9535945/koliko-kosta-taksi-prevoz-u-vranju",
-      "note": "브라녜 택시 요금(참고용)입니다(2024년 12월 현지 보도): 기본 170디나르, km당 80디나르. 그 뒤 올랐을 수 있으니 미터를 확인하세요. 대기 요금은 확인하지 못해 넣지 않았습니다.",
+      "source": "https://www.kamatica.com/analiza/koliko-kosta-taksi-u-srbiji-pet-kilometara-negde-410-a-negde-cak-1200-dinara/80919",
+      "note": "브라네 택시 요금입니다: 기본 170디나르, km당 110디나르, 밤 22~6시 120디나르(2026년 10월 세르비아 매체들이 실은 26개 도시 비교표). 2024년 12월 보도에는 km당 80디나르였습니다. 대기 요금은 확인하지 못했습니다. 타기 전에 미터기와 요금표를 확인하세요.",
       "match": {
         "regions": [
           "Pčinja",
@@ -257287,6 +258332,677 @@
           "distanceOnly": true
         }
       ]
+    },
+    {
+      "id": "RS-BACKAPALANKA",
+      "country": "RS",
+      "region": "바치카팔란카",
+      "regionEn": "BACKA PALANKA",
+      "population": 29449,
+      "lat": 45.24966,
+      "lng": 19.39664,
+      "radiusKm": 7,
+      "currency": "RSD",
+      "symbol": "din",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 350,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 62.5,
+          "fare": 5
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "바치카팔란카 택시 기사들이 함께 정한 요금입니다(2025년 1월 2일부터, 지역 보도): 시내 최저 350디나르, 가이도브라 1,400디나르, 노비사드 4,000디나르. 앱은 3km까지를 시내로 보고, 그 뒤는 마을 요금에 맞춰 km당 약 80디나르로 어림합니다. 그 뒤 올랐을 수 있으니 타기 전에 확인하세요.",
+      "source": "https://backapalankavesti.com/info/opstinske-vesti/taxi-backa-palanka-cena-voznje-2025/",
+      "effective": "2025-01-02",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Vojvodina",
+          "Serbia"
+        ],
+        "cities": [
+          "Bačka Palanka",
+          "Backa Palanka",
+          "Бачка Паланка"
+        ]
+      }
+    },
+    {
+      "id": "RS-BOR",
+      "country": "RS",
+      "region": "보르",
+      "regionEn": "BOR",
+      "population": 39387,
+      "lat": 44.07488,
+      "lng": 22.09591,
+      "radiusKm": 7,
+      "currency": "RSD",
+      "symbol": "din",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 300,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 62.5,
+          "fare": 5
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Noć 00-06",
+          "startHour": 0,
+          "endHour": 6,
+          "percent": 0,
+          "baseFare": 400,
+          "timePercent": 0
+        }
+      ],
+      "note": "보르 택시의 참고 요금입니다(2025년 3월 지역 보도): 시내 낮 300디나르, 밤 12시~아침 6시 400디나르. 앱은 3km까지 이 값으로 보고, 그 뒤는 이웃 도시 자예차르의 km당 80디나르로 어림합니다.",
+      "source": "https://istmedia.rs/poskupeo-linijski-taksi-u-boru-cena-skocila-sa-100-na-150-dinara/",
+      "effective": "2025-03",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Central Serbia",
+          "Serbia"
+        ],
+        "cities": [
+          "Bor",
+          "Бор"
+        ]
+      }
+    },
+    {
+      "id": "RS-BECEJ",
+      "country": "RS",
+      "region": "베체이",
+      "regionEn": "BECEJ",
+      "population": 25774,
+      "lat": 45.61632,
+      "lng": 20.03331,
+      "radiusKm": 7,
+      "currency": "RSD",
+      "symbol": "din",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 200,
+      "baseDistanceM": 2400,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 83.33,
+          "fare": 5
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "베체이의 크르베니 택시가 알린 요금입니다(2023년 2월): 시내 2.4km까지 200디나르, 그 뒤 km당 60디나르. 그 뒤 올랐을 수 있으니 타기 전에 확인하세요.",
+      "source": "https://mojbecej.rs/crveni-taxi-na-raspolaganju-u-svako-doba-dana/",
+      "effective": "2023-02",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Vojvodina",
+          "Serbia"
+        ],
+        "cities": [
+          "Bečej",
+          "Becej",
+          "Бечеј"
+        ]
+      }
+    },
+    {
+      "id": "RS-GORNJIMILANOVAC",
+      "country": "RS",
+      "region": "고르니밀라노바츠",
+      "regionEn": "GORNJI MILANOVAC",
+      "population": 23982,
+      "lat": 44.02603,
+      "lng": 20.46152,
+      "radiusKm": 7,
+      "currency": "RSD",
+      "symbol": "din",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 100,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 62.5,
+          "fare": 5
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "고르니밀라노바츠 택시 세 회사가 함께 정한 요금입니다(2023년 지역 보도): 기본 100디나르, km당 80디나르. 그 뒤 올랐을 수 있으니 타기 전에 확인하세요.",
+      "source": "https://gminfo.rs/poskupeo-taksi-prevoz-u-g-milanovcu/",
+      "effective": "2023",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Central Serbia",
+          "Serbia"
+        ],
+        "cities": [
+          "Gornji Milanovac",
+          "Горњи Милановац"
+        ]
+      }
+    },
+    {
+      "id": "RS-SREMSKAMITROVICA",
+      "country": "RS",
+      "region": "스렘스카미트로비차",
+      "regionEn": "SREMSKA MITROVICA",
+      "population": 39084,
+      "lat": 44.97639,
+      "lng": 19.61222,
+      "radiusKm": 8,
+      "currency": "RSD",
+      "symbol": "din",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 250,
+      "baseDistanceM": 1900,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 83.33,
+          "fare": 5
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "스렘스카미트로비차 택시의 참고 요금입니다: 기본 250디나르(2025년 12월 지역 보도)에 약 1.9km까지 들어 있습니다(2023년 보도). 그 뒤 km당 요금은 확인하지 못해 이웃 도시 루마의 60디나르로 어림했습니다. 새해 전야 18시부터 다음 날 6시까지는 두 배, 1월 1일은 50% 더 받습니다(반영하지 않음).",
+      "source": "https://www.ozon.rs/vesti/2025/praznicna-taksi-tarifa-u-sremskoj-mitrovici-voznja-duplo-skuplja-31-decembra/",
+      "effective": "2025-12",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Vojvodina",
+          "Serbia"
+        ],
+        "cities": [
+          "Sremska Mitrovica",
+          "Сремска Митровица"
+        ]
+      }
+    },
+    {
+      "id": "RS-VRNJACKABANJA",
+      "country": "RS",
+      "region": "브르냐치카바냐",
+      "regionEn": "VRNJACKA BANJA",
+      "population": 10207,
+      "lat": 43.62725,
+      "lng": 20.89634,
+      "radiusKm": 7,
+      "currency": "RSD",
+      "symbol": "din",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 200,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 58.82,
+          "fare": 5
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 5,
+      "slowSpeedKmh": 17.65,
+      "surcharges": [],
+      "note": "온천 휴양지 브르냐치카바냐의 택시 요금입니다: 기본 200디나르, km당 85디나르, 대기 시간당 1,500디나르(베니 택시 공시). 공휴일이나 축제 때는 기본 250디나르에 km당 150디나르를 받으며, 반영하지 않았습니다. 회사마다 다를 수 있습니다.",
+      "source": "https://benitaxi.rs/",
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Central Serbia",
+          "Serbia"
+        ],
+        "cities": [
+          "Vrnjačka Banja",
+          "Vrnjacka Banja",
+          "Врњачка Бања"
+        ]
+      }
+    },
+    {
+      "id": "RS-VALJEVO",
+      "country": "RS",
+      "region": "발레보",
+      "regionEn": "VALJEVO",
+      "population": 61035,
+      "lat": 44.27513,
+      "lng": 19.89821,
+      "radiusKm": 9,
+      "currency": "RSD",
+      "symbol": "din",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 80,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 62.5,
+          "fare": 5
+        }
+      ],
+      "timeUnitSec": 18,
+      "timeFare": 5,
+      "slowSpeedKmh": 12.5,
+      "surcharges": [],
+      "note": "발레보 택시 요금입니다: 기본 80디나르, km당 80디나르, 대기 시간당 1,000디나르. 2026년 10월 세르비아 매체들이 실은 26개 도시 택시 요금 비교표의 값입니다. 밤 요금은 확인하지 못했습니다. 시의 결정문을 직접 확인한 값은 아니니, 타기 전에 미터기와 요금표를 확인하세요.",
+      "source": "https://www.kamatica.com/analiza/koliko-kosta-taksi-u-srbiji-pet-kilometara-negde-410-a-negde-cak-1200-dinara/80919",
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Central Serbia",
+          "Serbia"
+        ],
+        "cities": [
+          "Valjevo",
+          "Ваљево"
+        ]
+      }
+    },
+    {
+      "id": "RS-NEGOTIN",
+      "country": "RS",
+      "region": "네고틴",
+      "regionEn": "NEGOTIN",
+      "population": 17612,
+      "lat": 44.22639,
+      "lng": 22.53083,
+      "radiusKm": 7,
+      "currency": "RSD",
+      "symbol": "din",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 120,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 50,
+          "fare": 5
+        }
+      ],
+      "timeUnitSec": 22.5,
+      "timeFare": 5,
+      "slowSpeedKmh": 8,
+      "surcharges": [
+        {
+          "name": "Noć 22-06",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 20,
+          "baseFare": 140,
+          "timePercent": 0
+        }
+      ],
+      "note": "네고틴 택시 요금입니다: 기본 120디나르, km당 100디나르, 밤 22~6시는 기본 140디나르에 km당 120디나르, 대기 시간당 800디나르. 2026년 10월 세르비아 매체들이 실은 26개 도시 택시 요금 비교표의 값입니다. 시의 결정문을 직접 확인한 값은 아니니, 타기 전에 미터기와 요금표를 확인하세요.",
+      "source": "https://www.kamatica.com/analiza/koliko-kosta-taksi-u-srbiji-pet-kilometara-negde-410-a-negde-cak-1200-dinara/80919",
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Central Serbia",
+          "Serbia"
+        ],
+        "cities": [
+          "Negotin",
+          "Неготин"
+        ]
+      }
+    },
+    {
+      "id": "RS-KIKINDA",
+      "country": "RS",
+      "region": "키킨다",
+      "regionEn": "KIKINDA",
+      "population": 41935,
+      "lat": 45.82972,
+      "lng": 20.46528,
+      "radiusKm": 8,
+      "currency": "RSD",
+      "symbol": "din",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 190,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 58.82,
+          "fare": 5
+        }
+      ],
+      "timeUnitSec": 21.18,
+      "timeFare": 5,
+      "slowSpeedKmh": 10,
+      "surcharges": [
+        {
+          "name": "Noć 22-06",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 17.65,
+          "baseFare": 190,
+          "timePercent": 0
+        },
+        {
+          "name": "Nedelja i praznici",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 17.65,
+          "baseFare": 190,
+          "timePercent": 0
+        }
+      ],
+      "note": "키킨다 택시 요금입니다: 기본 190디나르, km당 85디나르, 밤 22~6시와 일요일은 km당 100디나르, 대기 시간당 850디나르. 새해 전야에는 더 비쌉니다. 2026년 10월 세르비아 매체들이 실은 26개 도시 택시 요금 비교표의 값입니다. 시의 결정문을 직접 확인한 값은 아니니, 타기 전에 미터기와 요금표를 확인하세요.",
+      "source": "https://www.kamatica.com/analiza/koliko-kosta-taksi-u-srbiji-pet-kilometara-negde-410-a-negde-cak-1200-dinara/80919",
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Vojvodina",
+          "Serbia"
+        ],
+        "cities": [
+          "Kikinda",
+          "Кикинда"
+        ]
+      }
+    },
+    {
+      "id": "RS-SOMBOR",
+      "country": "RS",
+      "region": "솜보르",
+      "regionEn": "SOMBOR",
+      "population": 48454,
+      "lat": 45.77417,
+      "lng": 19.11222,
+      "radiusKm": 9,
+      "currency": "RSD",
+      "symbol": "din",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 105,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 71.43,
+          "fare": 5
+        }
+      ],
+      "timeUnitSec": 18,
+      "timeFare": 5,
+      "slowSpeedKmh": 14.29,
+      "surcharges": [],
+      "note": "솜보르 택시 요금입니다: 기본 105디나르, km당 70디나르, 대기 시간당 1,000디나르. 밤과 공휴일 요금은 회사마다 다릅니다. 2026년 10월 세르비아 매체들이 실은 26개 도시 택시 요금 비교표의 값입니다. 시의 결정문을 직접 확인한 값은 아니니, 타기 전에 미터기와 요금표를 확인하세요.",
+      "source": "https://www.kamatica.com/analiza/koliko-kosta-taksi-u-srbiji-pet-kilometara-negde-410-a-negde-cak-1200-dinara/80919",
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Vojvodina",
+          "Serbia"
+        ],
+        "cities": [
+          "Sombor",
+          "Сомбор"
+        ]
+      }
+    },
+    {
+      "id": "RS-JAGODINA",
+      "country": "RS",
+      "region": "야고디나",
+      "regionEn": "JAGODINA",
+      "population": 35589,
+      "lat": 43.97713,
+      "lng": 21.26121,
+      "radiusKm": 8,
+      "currency": "RSD",
+      "symbol": "din",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 98,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 51.02,
+          "fare": 5
+        }
+      ],
+      "timeUnitSec": 25.71,
+      "timeFare": 5,
+      "slowSpeedKmh": 7.14,
+      "surcharges": [
+        {
+          "name": "Noć 22-06",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 5.1,
+          "baseFare": 98,
+          "timePercent": 0
+        },
+        {
+          "name": "Nedelja i praznici",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 15.31,
+          "baseFare": 98,
+          "timePercent": 0
+        }
+      ],
+      "note": "야고디나 택시 요금입니다: 기본 98디나르, km당 98디나르, 밤 22~6시 103디나르, 일요일·공휴일 113디나르, 대기 시간당 700디나르. 2026년 10월 세르비아 매체들이 실은 26개 도시 택시 요금 비교표의 값입니다. 시의 결정문을 직접 확인한 값은 아니니, 타기 전에 미터기와 요금표를 확인하세요.",
+      "source": "https://www.kamatica.com/analiza/koliko-kosta-taksi-u-srbiji-pet-kilometara-negde-410-a-negde-cak-1200-dinara/80919",
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Central Serbia",
+          "Serbia"
+        ],
+        "cities": [
+          "Jagodina",
+          "Јагодина"
+        ]
+      }
+    },
+    {
+      "id": "RS-SABAC",
+      "country": "RS",
+      "region": "샤바츠",
+      "regionEn": "SABAC",
+      "population": 55114,
+      "lat": 44.74667,
+      "lng": 19.69,
+      "radiusKm": 9,
+      "currency": "RSD",
+      "symbol": "din",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 150,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 76.92,
+          "fare": 5
+        }
+      ],
+      "timeUnitSec": 25.71,
+      "timeFare": 5,
+      "slowSpeedKmh": 10.77,
+      "surcharges": [
+        {
+          "name": "Noć 22-06",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 15.38,
+          "baseFare": 150,
+          "timePercent": 0
+        },
+        {
+          "name": "Nedelja i praznici",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 15.38,
+          "baseFare": 150,
+          "timePercent": 0
+        }
+      ],
+      "note": "샤바츠 택시 요금입니다: 기본 150디나르, km당 65디나르, 밤 22~6시와 일요일·공휴일은 km당 75디나르, 대기 시간당 700디나르. 2026년 10월 세르비아 매체들이 실은 26개 도시 택시 요금 비교표의 값입니다. 시의 결정문을 직접 확인한 값은 아니니, 타기 전에 미터기와 요금표를 확인하세요.",
+      "source": "https://www.kamatica.com/analiza/koliko-kosta-taksi-u-srbiji-pet-kilometara-negde-410-a-negde-cak-1200-dinara/80919",
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Central Serbia",
+          "Serbia"
+        ],
+        "cities": [
+          "Šabac",
+          "Sabac",
+          "Шабац"
+        ]
+      }
+    },
+    {
+      "id": "RS-NOVIPAZAR",
+      "country": "RS",
+      "region": "노비파자르",
+      "regionEn": "NOVI PAZAR",
+      "population": 85996,
+      "lat": 43.13667,
+      "lng": 20.51222,
+      "radiusKm": 9,
+      "currency": "RSD",
+      "symbol": "din",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 150,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 62.5,
+          "fare": 5
+        }
+      ],
+      "timeUnitSec": 36,
+      "timeFare": 5,
+      "slowSpeedKmh": 6.25,
+      "surcharges": [],
+      "note": "노비파자르 택시 요금입니다: 기본 150디나르(2026년 6월 6일부터, 그전에는 100디나르), km당 80디나르, 대기 시간당 500디나르(2021년 값). 6월에 km당 요금도 올랐다는 보도가 있으나 금액은 확인하지 못했고, 10월 비교표에는 80디나르로 나옵니다. 밤 요금은 확인하지 못했습니다.",
+      "source": "https://sandzaklive.rs/novi-pazar/novipazar-drustvo/od-sutra-skuplji-taksi-u-novom-pazaru-gradane-docekalo-neprijatno-iznenadenje/",
+      "effective": "2026-06-06",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Central Serbia",
+          "Serbia"
+        ],
+        "cities": [
+          "Novi Pazar",
+          "Нови Пазар"
+        ]
+      }
+    },
+    {
+      "id": "RS-ZAJECAR",
+      "country": "RS",
+      "region": "자예차르",
+      "regionEn": "ZAJECAR",
+      "population": 49800,
+      "lat": 43.90358,
+      "lng": 22.26405,
+      "radiusKm": 8,
+      "currency": "RSD",
+      "symbol": "din",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 120,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 62.5,
+          "fare": 5
+        }
+      ],
+      "timeUnitSec": 25.71,
+      "timeFare": 5,
+      "slowSpeedKmh": 8.75,
+      "surcharges": [],
+      "note": "자예차르 택시 요금입니다: 기본 120디나르, km당 80디나르, 대기 시간당 700디나르. 낮과 밤 요금이 같습니다. 이 지역 택시 회사(Žuti Taxi)가 공시한 값이고, 2026년 10월 전국 비교표와도 같습니다.",
+      "source": "https://zutitaxi.rs/",
+      "effective": "2024",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Central Serbia",
+          "Serbia"
+        ],
+        "cities": [
+          "Zaječar",
+          "Zajecar",
+          "Зајечар"
+        ]
+      }
     },
     {
       "id": "PL-OSTROLEKA",
@@ -270591,6 +272307,144 @@
         "cities": [
           "Celldömölk",
           "Celldomolk"
+        ]
+      }
+    },
+    {
+      "id": "HU-HAJDUSZOBOSZLO",
+      "country": "HU",
+      "region": "허이두소보슬로",
+      "regionEn": "HAJDÚSZOBOSZLÓ",
+      "population": 23781,
+      "lat": 47.45,
+      "lng": 21.4,
+      "radiusKm": 7,
+      "currency": "HUF",
+      "symbol": "Ft",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 3000,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 20,
+          "fare": 10
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "온천 도시 허이두소보슬로의 택시 회사 두 곳(Király Taxi, Thermal Taxi)이 공시한 요금입니다: 시내 어디든 3,000포린트. 데브레첸까지는 12,000포린트부터입니다. 앱은 3km까지를 시내로 보고, 그 뒤는 데브레첸 요금에 맞춰 km당 약 500포린트로 어림합니다. 시 밖은 미리 값을 정하세요.",
+      "source": "https://kiralytaxi.hu/arak/",
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Hajdú-Bihar",
+          "Hajdú-Bihar County",
+          "Hajdú-Bihar vármegye",
+          "Hajdú-Bihar megye"
+        ],
+        "cities": [
+          "Hajdúszoboszló"
+        ]
+      }
+    },
+    {
+      "id": "HU-CEGLED",
+      "country": "HU",
+      "region": "체글레드",
+      "regionEn": "CEGLÉD",
+      "population": 35959,
+      "lat": 47.17266,
+      "lng": 19.79952,
+      "radiusKm": 8,
+      "currency": "HUF",
+      "symbol": "Ft",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 1200,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 22.22,
+          "fare": 10
+        }
+      ],
+      "timeUnitSec": 5,
+      "timeFare": 10,
+      "slowSpeedKmh": 16,
+      "surcharges": [
+        {
+          "name": "Éjszakai tarifa",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 22.22,
+          "baseFare": 1200,
+          "timePercent": 0
+        }
+      ],
+      "note": "체글레드의 Maxi Taxi가 공시한 요금입니다: 기본 1,200포린트, km당 450포린트, 대기 분당 120포린트, 밤 km당 550포린트(밤 시간대는 적혀 있지 않아 22~6시로 어림). 다른 회사도 기본 1,200포린트에 km당 450포린트입니다. 헝가리에서는 부다페스트를 뺀 도시 대부분이 회사마다 요금을 정합니다. 차에 붙은 요금표를 확인하세요.",
+      "source": "https://cegled-taxi.webnode.hu/arlista/",
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Pest",
+          "Pest County",
+          "Pest vármegye",
+          "Pest megye"
+        ],
+        "cities": [
+          "Cegléd"
+        ]
+      }
+    },
+    {
+      "id": "HU-DUNAUJVAROS",
+      "country": "HU",
+      "region": "두너우이바로시",
+      "regionEn": "DUNAÚJVÁROS",
+      "population": 50084,
+      "lat": 46.96479,
+      "lng": 18.93974,
+      "radiusKm": 8,
+      "currency": "HUF",
+      "symbol": "Ft",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 1500,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25.64,
+          "fare": 10
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 10,
+      "slowSpeedKmh": 15.38,
+      "surcharges": [],
+      "note": "두너우이바로시 택시 요금입니다: 기본 1,500포린트, km당 390포린트, 분당 100포린트. 2023년 4월 시가 정한 상한입니다. 시의회가 2026년 11월 12일 이 규정을 없애고 앞으로는 회사가 요금을 정하게 했으므로 지금은 더 비쌀 수 있습니다. 차에 붙은 요금표를 확인하세요.",
+      "source": "https://dunaujvaros.com/hirek/202611/tobb_fontos_kerdesben_dontott_a_kozgyules",
+      "effective": "2023-04",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Fejér",
+          "Fejér County",
+          "Fejér vármegye",
+          "Fejér megye"
+        ],
+        "cities": [
+          "Dunaújváros"
         ]
       }
     },
