@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 722,
+  "version": 723,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -98923,10 +98923,10 @@
       "timeFare": 0.1,
       "slowSpeedKmh": 17.37,
       "surcharges": [],
-      "note": "뮐하임암마인 택시 요금입니다(2021-01-01 기준). 기본 4유로, km당 1.90유로, 대기 시간당 33유로입니다. 뮐하임암마인 시 택시 요금입니다(2021년 1월부터, 택시 업계 자료 두 곳이 같은 값을 싣고 있음): 기본 4.00유로, km당 1.90유로, 대기 시간당 33유로. 밤낮 요금이 같습니다. 대형 택시와 짐·부르는 거리 추가금은 반영하지 않았습니다. 규정 원문은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "note": "뮐하임암마인 시 택시 요금입니다(2021년 1월부터, 현지 회사 Taxi-Ruf Mühlheim이 2026년 12월에도 같은 값을 싣고 있음): 기본 4.00유로, km당 1.90유로, 대기 시간당 33유로. 밤낮 요금이 같습니다. 대형 택시와 짐·부르는 거리 추가금은 반영하지 않았습니다. 규정 원문은 확인하지 못했습니다.",
       "source": "https://www.derinnenspiegel.de/taxitarife/uebersicht/hessen.php",
       "effective": "2021-01-01",
-      "verified": "2026-12-21",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -98936,7 +98936,8 @@
         "cities": [
           "Mühlheim am Main"
         ]
-      }
+      },
+      "source2": "https://www.taxi-ruf-muehlheim.de/?page_id=109"
     },
     {
       "id": "DE-OBERURSEL",
@@ -213073,32 +213074,32 @@
     {
       "id": "NO-DRAMMEN",
       "country": "NO",
-      "region": "드람멘",
+      "region": "드람멘·리에르",
       "regionEn": "DRAMMEN",
       "population": 104000,
       "lat": 59.744,
       "lng": 10.2045,
-      "radiusKm": 12,
+      "radiusKm": 15,
       "currency": "NOK",
       "symbol": "kr",
       "symbolAfter": true,
       "decimals": 0,
-      "baseFare": 59,
+      "baseFare": 62,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 29.54,
+          "unitM": 28.31,
           "fare": 1
         }
       ],
-      "timeUnitSec": 7.14,
+      "timeUnitSec": 6.58,
       "timeFare": 1,
-      "slowSpeedKmh": 14.89,
-      "minFare": 139,
+      "slowSpeedKmh": 15.48,
+      "minFare": 152,
       "surcharges": [
         {
-          "name": "KVELD",
+          "name": "Kveldstakst man-tor 17-23 +30%",
           "startHour": 17,
           "endHour": 23,
           "days": [
@@ -213110,9 +213111,9 @@
           "percent": 30
         },
         {
-          "name": "NATT",
+          "name": "Nattakst 23-07 +40%",
           "startHour": 23,
-          "endHour": 6,
+          "endHour": 7,
           "days": [
             1,
             2,
@@ -213122,7 +213123,16 @@
           "percent": 40
         },
         {
-          "name": "HELG",
+          "name": "Nattakst mandag 00-07 +40%",
+          "startHour": 0,
+          "endHour": 7,
+          "days": [
+            1
+          ],
+          "percent": 40
+        },
+        {
+          "name": "Helgetakst fredag 17-24 +50%",
           "startHour": 17,
           "endHour": 24,
           "days": [
@@ -213131,7 +213141,7 @@
           "percent": 50
         },
         {
-          "name": "HELG",
+          "name": "Helgetakst lør-søn +50%",
           "startHour": 0,
           "endHour": 24,
           "days": [
@@ -213139,30 +213149,33 @@
             0
           ],
           "percent": 50
-        },
-        {
-          "name": "HELG",
-          "startHour": 0,
-          "endHour": 6,
-          "days": [
-            1
-          ],
-          "percent": 50
         }
       ],
-      "note": "노르웨이 큰 도시는 요금 자율제라 엘베뷔엔 택시(Elvebyen Taxi)가 공시한 요금(1~4인, 길·승강장 탑승)을 썼습니다: 기본 59크로네, km당 20.2크로네와 분당 8.4크로네가 동시에 붙습니다. 최저 139크로네. 월~목 17~23시 30%, 23~6시 40%, 금요일 17시~월요일 6시 50%가 더 붙습니다. 통행료, 공휴일 요금, 5인 이상 차 요금은 반영하지 않았습니다. 다른 회사는 값이 다를 수 있습니다.",
-      "source": "https://elvebyentaxi.no/priser-2/",
-      "effective": "2025-12-01",
-      "verified": "2026-12-21",
+      "note": "드람멘에서 가장 오래되고 큰 회사 Drammen Taxi(05060)의 2026년 12월 요금표입니다(1~4인): 기본 62크로네, km당 21.65크로네, 시간당 547크로네, 최저 152크로네. 월~목 17~23시 30%, 평일 밤 23~7시 40%, 금요일 17시부터 일요일 자정까지 50%가 더 붙습니다. 공휴일 80%, 어린이 좌석 150크로네, 개 50크로네, 5인 이상 차 요금은 반영하지 않았습니다. 다른 회사 엘베뷔엔 택시는 기본 59, km당 20.20, 분당 8.40, 최저 139크로네로 조금 쌉니다. 거리와 시간 요금이 달리는 내내 함께 붙으므로, 앱은 평균 시속 40km로 달린다고 보고 둘을 합쳐 계산합니다. 노르웨이 도시는 회사가 요금을 스스로 정하니, 타기 전에 차에 붙은 8km·13분 비교요금(jamførpris)을 확인하세요.",
+      "source": "https://05060.no/wp-content/uploads/2026/12/Takster-desember-2026.pdf",
+      "effective": "2026-12-04",
+      "verified": "2026-12-22",
       "confidence": "high",
       "match": {
         "regions": [
           "Buskerud"
         ],
         "cities": [
-          "Drammen"
+          "Drammen",
+          "Konnerud",
+          "Mjøndalen",
+          "Solbergelva",
+          "Krokstadelva",
+          "Skoger",
+          "Svelvik",
+          "Lier",
+          "Lierbyen",
+          "Tranby",
+          "Lierskogen",
+          "Sylling"
         ]
-      }
+      },
+      "source2": "https://elvebyentaxi.no/priser-2/"
     },
     {
       "id": "NO-FREDRIKSTAD",
@@ -213824,6 +213837,158 @@
           "Fjerdingby",
           "Fetsund",
           "Sørumsand"
+        ]
+      }
+    },
+    {
+      "id": "NO-SKI",
+      "country": "NO",
+      "region": "셰이·콜보튼·오스(폴로)",
+      "regionEn": "SKI  KOLBOTN  ÅS",
+      "lat": 59.74,
+      "lng": 10.83,
+      "radiusKm": 11,
+      "currency": "NOK",
+      "symbol": "kr",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 50,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 31.25,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 6.92,
+      "timeFare": 1,
+      "slowSpeedKmh": 16.25,
+      "minFare": 120,
+      "surcharges": [
+        {
+          "name": "Kveld man-tor 17-23",
+          "startHour": 17,
+          "endHour": 23,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "percent": 20,
+          "baseFare": 60,
+          "minFare": 144,
+          "timePercent": 20
+        },
+        {
+          "name": "Kveld fre 17-22",
+          "startHour": 17,
+          "endHour": 22,
+          "days": [
+            5
+          ],
+          "percent": 20,
+          "baseFare": 60,
+          "minFare": 144,
+          "timePercent": 20
+        },
+        {
+          "name": "Lørdag 07-18",
+          "startHour": 7,
+          "endHour": 18,
+          "days": [
+            6
+          ],
+          "percent": 20,
+          "baseFare": 60,
+          "minFare": 144,
+          "timePercent": 20
+        },
+        {
+          "name": "Natt man-tor 23-07",
+          "startHour": 23,
+          "endHour": 7,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "percent": 40,
+          "baseFare": 70,
+          "minFare": 168,
+          "timePercent": 40
+        },
+        {
+          "name": "Søndag 07-24",
+          "startHour": 7,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 40,
+          "baseFare": 70,
+          "minFare": 168,
+          "timePercent": 40
+        },
+        {
+          "name": "Natt til mandag 00-07",
+          "startHour": 0,
+          "endHour": 7,
+          "days": [
+            1
+          ],
+          "percent": 40,
+          "baseFare": 70,
+          "minFare": 168,
+          "timePercent": 40
+        },
+        {
+          "name": "Helg fre 22-07",
+          "startHour": 22,
+          "endHour": 7,
+          "days": [
+            5
+          ],
+          "percent": 50,
+          "baseFare": 75,
+          "minFare": 180,
+          "timePercent": 50
+        },
+        {
+          "name": "Helg lør 18-07",
+          "startHour": 18,
+          "endHour": 7,
+          "days": [
+            6
+          ],
+          "percent": 50,
+          "baseFare": 75,
+          "minFare": 180,
+          "timePercent": 50
+        }
+      ],
+      "note": "셰이·콜보튼·오스 일대를 다니는 폴로 택시(Follo Taxi, 07000)의 공시 요금입니다(1~4인, 길·승강장에서 탈 때, 2025년 6월에 갱신된 회사 요금표): 평일 7~17시 기본 50크로네, km당 19크로네, 시간당 520크로네, 최저 120크로네. 평일 저녁과 토요일 낮은 60·22.80·624(최저 144), 평일 밤과 일요일은 70·26.60·728(최저 168), 금요일 22시 이후와 토요일 18시 이후 밤은 75·28.50·780(최저 180), 공휴일은 90·34.20·936(최저 216, 반영하지 않음). 미리 부르면 기본요금이 90크로네부터로 더 높습니다. 거리와 시간 요금이 달리는 내내 함께 붙으므로, 앱은 평균 시속 40km로 달린다고 보고 둘을 합쳐 계산합니다. 노르웨이 도시는 회사가 요금을 스스로 정하니, 타기 전에 차에 붙은 8km·13분 비교요금(jamførpris)을 확인하세요.",
+      "source": "https://www.07000.no/follo/priser/priser-1-4-personer/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Akershus",
+          "Viken"
+        ],
+        "cities": [
+          "Ski",
+          "Kolbotn",
+          "Oppegård",
+          "Greverud",
+          "Langhus",
+          "Vinterbro",
+          "Siggerud",
+          "Kråkstad",
+          "Nordre Follo",
+          "Ås"
         ]
       }
     },
@@ -214903,32 +215068,23 @@
       "symbol": "lei",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 3,
+      "baseFare": 3.5,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 3.33,
+          "unitM": 2.86,
           "fare": 0.01
         }
       ],
-      "timeUnitSec": 1.2,
+      "timeUnitSec": 1.03,
       "timeFare": 0.01,
       "slowSpeedKmh": 10,
-      "surcharges": [
-        {
-          "name": "Noapte",
-          "startHour": 22,
-          "endHour": 6,
-          "percent": 16.67,
-          "baseFare": 3,
-          "timePercent": 0
-        }
-      ],
-      "note": "수체아바 택시 요금(참고용)입니다: 낮 km당 약 3레우, 밤 3.5레우(스마티 택시 앱 공시, 날짜 없음). 기본요금과 대기 요금은 루마니아에서 흔한 방식(km 요금과 같음, 시간당 10배)으로 어림했습니다. 회사마다 값이 달라 차 문에 적힌 값을 확인하세요.",
-      "source": "https://www.smarty-app.com/ro/taxi-suceava",
-      "verified": "2026-12-21",
-      "confidence": "low",
+      "surcharges": [],
+      "note": "수체아바 택시 회사 Tin Taxi의 공시 요금입니다(2026년 12월 확인): 기본 3.50레우, km당 3.50레우, 대기 시간당 35레우로 밤낮이 같습니다. 시내 최고 요금도 km당 3.50레우입니다. 2024년 5월에 공항을 오가는 길의 최고 요금을 km당 5레우로 올리는 안이 나왔는데 통과됐는지 확인하지 못해 넣지 않았으니, 공항에 갈 때는 먼저 물어보세요. 회사마다 값이 달라 차 문에 적힌 값을 확인하세요.",
+      "source": "https://tintaxi.ro/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Suceava"
@@ -214936,7 +215092,8 @@
         "cities": [
           "Suceava"
         ]
-      }
+      },
+      "source2": "https://www.newsbucovina.ro/actualitate/387061/primaria-suceava-vrea-majorarea-la-5-lei-km-a-tarifului-de-distanta-maximal-pentru-transportul-in-regim-de-taxi"
     },
     {
       "id": "RO-BRAILA",
@@ -214964,9 +215121,9 @@
       "timeFare": 0.01,
       "slowSpeedKmh": 10,
       "surcharges": [],
-      "note": "브러일라 택시 요금(참고용)입니다: 회사에 따라 낮 km당 2.89~3.5레우인데 앱은 3.5레우로 계산합니다(스마티 택시 앱 공시, 날짜 없음). 기본요금과 대기 요금은 루마니아에서 흔한 방식(km 요금과 같음, 시간당 10배)으로 어림했습니다. 회사마다 값이 달라 차 문에 적힌 값을 확인하세요.",
+      "note": "브러일라 택시 요금입니다: 시의회가 정한 최고 요금이 km당 3.50레우라 앱은 이 값으로 계산합니다(2024년 결의 675호, 검색 결과로 확인). 회사에 따라 낮 km당 2.89레우부터 더 쌀 수 있습니다(스마티 택시 앱 공시, 날짜 없음). 기본요금과 대기 요금은 루마니아에서 흔한 방식(km 요금과 같음, 시간당 10배)으로 어림했습니다. 차 문에 적힌 값을 확인하세요.",
       "source": "https://www.smarty-app.com/ro/taxi-braila",
-      "verified": "2026-12-21",
+      "verified": "2026-12-22",
       "confidence": "low",
       "match": {
         "regions": [
@@ -218298,39 +218455,39 @@
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 33.33,
+          "unitM": 28.57,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 6,
+      "timeUnitSec": 7.2,
       "timeFare": 0.1,
-      "slowSpeedKmh": 20,
+      "slowSpeedKmh": 14.29,
       "surcharges": [
         {
-          "name": "Taryfa 2 noc 22-6",
+          "name": "Taryfa 2 noc 22-5",
           "startHour": 22,
-          "endHour": 6,
-          "percent": 33.33,
+          "endHour": 5,
+          "percent": 28.57,
           "baseFare": 7,
-          "timePercent": 0
+          "timePercent": 20
         },
         {
           "name": "Taryfa 2 niedziele i święta",
-          "startHour": 6,
+          "startHour": 5,
           "endHour": 22,
           "days": [
             0
           ],
-          "percent": 33.33,
+          "percent": 28.57,
           "baseFare": 7,
-          "timePercent": 0
+          "timePercent": 20
         }
       ],
-      "note": "엘블롱크 택시 회사 Rabat Taxi의 요금으로 비교 사이트에 실린 값입니다(참고용): 기본 7즈워티, km당 3즈워티, 두 번째 요금(밤 22~06시·일요일·공휴일로 봄) km당 4즈워티, 대기 시간당 60즈워티. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
-      "source": "https://taxiways.pl/elblag/rabat-taxi/",
+      "note": "엘블롱크 택시 회사 Żuławy Hallo Taxi가 자기 누리집에 올린 요금입니다(날짜 표시 없음, 2026년 12월 확인): 기본 7즈워티, 평일 5~22시 km당 3.50즈워티, 밤 22~5시 km당 4.50즈워티, 대기 시간당 50즈워티(밤 60즈워티). 시 구역을 벗어나 그 차로 돌아오지 않으면 km당 7즈워티(밤·일요일·공휴일 9즈워티)입니다. 시내 일요일·공휴일도 밤 요금으로 보았습니다(회사는 시 밖 요금에만 적음). 다른 회사 Rabat Taxi도 기본 7즈워티(첫 1km 포함)입니다. 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "http://hallo-taxi.elblag.pl/oferta",
       "source2": "https://rabattaxi.5v.pl/cennik.html",
-      "verified": "2026-12-21",
-      "confidence": "low",
+      "verified": "2026-12-22",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Warmia-Masuria",
@@ -218342,7 +218499,15 @@
           "Elbląg",
           "Elblag"
         ]
-      }
+      },
+      "beyond": [
+        {
+          "name": "Taryfa 3/4 (poza strefą 1)",
+          "percent": 100,
+          "percentWhenSurcharged": 157.14,
+          "distanceOnly": true
+        }
+      ]
     },
     {
       "id": "PL-WLOCLAWEK",
@@ -220194,16 +220359,16 @@
       "symbol": "zł",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 7,
+      "baseFare": 9,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 41.67,
+          "unitM": 33.33,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 9,
+      "timeUnitSec": 7.2,
       "timeFare": 0.1,
       "slowSpeedKmh": 16.67,
       "surcharges": [
@@ -220211,26 +220376,15 @@
           "name": "Taryfa 2 noc 22-6",
           "startHour": 22,
           "endHour": 6,
-          "percent": 50,
-          "baseFare": 7,
-          "timePercent": 0
-        },
-        {
-          "name": "Taryfa 2 niedziele i święta",
-          "startHour": 6,
-          "endHour": 22,
-          "days": [
-            0
-          ],
-          "percent": 50,
-          "baseFare": 7,
+          "percent": 33.33,
+          "baseFare": 9,
           "timePercent": 0
         }
       ],
-      "note": "자모시치 택시 회사 White Taxi가 공시한 요금입니다(날짜가 없어 참고용): 기본 7즈워티, km당 2.4즈워티, 밤 22~06시와 일요일·공휴일 km당 3.6즈워티, 대기 시간당 40즈워티. 시 밖으로 나가면 km당 4.80즈워티(밤·일요일 7.20즈워티)로 계산합니다(그 차로 돌아오지 않을 때). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
-      "source": "https://zamosc.whitetaxi.pl/cennik",
+      "note": "자모시치 라디오 택시 191-91(택시기사 협회)이 공시한 요금입니다(누리집 2025년 표시, 2026년 12월 확인): 기본 9즈워티, 6~22시 km당 3즈워티, 밤 22~6시 km당 4즈워티, 대기 시간당 50즈워티. 시 밖으로 나가는 요금은 기사와 따로 정합니다. 다른 회사 White Taxi는 기본 7즈워티, km당 2.40즈워티(밤·일요일·공휴일 3.60)로 더 쌉니다. 차에 붙은 요금표를 확인하세요.",
+      "source": "http://www.taxizamosc.com/cennik/",
       "verified": "2026-12-22",
-      "confidence": "low",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Lublin",
@@ -220245,12 +220399,11 @@
       },
       "beyond": [
         {
-          "name": "Taryfa 3/4 (poza miastem)",
-          "percent": 100,
-          "percentWhenSurcharged": 200,
-          "distanceOnly": true
+          "name": "Outside the city (agreed fare)",
+          "negotiated": true
         }
-      ]
+      ],
+      "source2": "https://zamosc.whitetaxi.pl/cennik"
     },
     {
       "id": "PL-NOWYSACZ",
@@ -220632,9 +220785,9 @@
           "fare": 1
         }
       ],
-      "timeUnitSec": 3600,
-      "timeFare": 0,
-      "slowSpeedKmh": 0,
+      "timeUnitSec": 10,
+      "timeFare": 1,
+      "slowSpeedKmh": 10.29,
       "minFare": 129,
       "surcharges": [
         {
@@ -220642,12 +220795,13 @@
           "startHour": 22,
           "endHour": 6,
           "percent": 14.29,
-          "baseFare": 30
+          "baseFare": 30,
+          "timePercent": 0
         }
       ],
-      "note": "체스케부데요비체에는 확인된 시 고정 요금이 없어, 현지 택시 회사들의 요금을 모은 자료에서 대표값을 참고용으로 씁니다: 기본 30코루나, km당 35코루나, 최저 129코루나. 밤 22~06시는 km당 40코루나입니다. 시내를 150코루나 안팎의 정액으로 가는 회사도 많습니다. 대기 요금은 확인하지 못했습니다. 회사마다 다르니 타기 전에 차에 붙은 요금표를 확인하세요.",
+      "note": "체스케부데요비체에는 확인된 시 고정 요금이 없어, 현지 택시 회사들의 요금을 모은 자료에서 대표값을 참고용으로 씁니다: 기본 30코루나, km당 35코루나, 최저 129코루나. 밤 22~06시는 km당 40코루나입니다. 시내를 150코루나 안팎의 정액으로 가는 회사도 많습니다. 대기는 분당 6코루나입니다(택시 회사 Taxi 77의 요금표와 같음). 회사마다 다르니 타기 전에 차에 붙은 요금표를 확인하세요.",
       "source": "https://www.chcitaxi.cz/ceske-budejovice",
-      "verified": "2026-12-21",
+      "verified": "2026-12-22",
       "confidence": "low",
       "match": {
         "regions": [
@@ -220660,7 +220814,8 @@
           "České Budějovice",
           "Ceske Budejovice"
         ]
-      }
+      },
+      "source2": "https://www.chcitaxi.cz/ceske-budejovice/taxi-77"
     },
     {
       "id": "CZ-JIHLAVA",
@@ -236197,25 +236352,26 @@
       "symbol": "zł",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 8,
+      "baseFare": 10,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 28.57,
+          "unitM": 25,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 3600,
-      "timeFare": 0,
-      "slowSpeedKmh": 0,
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 15,
       "surcharges": [
         {
           "name": "Taryfa 2 noc 22-6",
           "startHour": 22,
           "endHour": 6,
           "percent": 50,
-          "baseFare": 8
+          "baseFare": 10,
+          "timePercent": 0
         },
         {
           "name": "Taryfa 2 niedziele i święta",
@@ -236225,13 +236381,14 @@
             0
           ],
           "percent": 50,
-          "baseFare": 8
+          "baseFare": 10,
+          "timePercent": 0
         }
       ],
-      "note": "옐레니아구라 택시 회사 Śnieżka Radio Taxi가 소개 글에서 밝힌 요금입니다: 기본 8즈워티, km당 3.5즈워티, 밤 22~06시와 일요일·공휴일 km당 5.25즈워티. 날짜가 적혀 있지 않아 지금은 더 비쌀 수 있습니다. 밤 시간대는 회사가 따로 적지 않아 폴란드의 일반 기준으로 보았습니다. 시 밖으로 나가면 km당 7즈워티(밤·일요일 10.50즈워티)로 계산합니다. 동브로비차·지비슈프·예주프수데츠키·코마르노·시에들렝친·스타니슈프는 시내 요금입니다. 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
-      "source": "https://www.radiogalicja.pl/sniezka-radio-taxi-jelenia-gora/",
+      "note": "옐레니아구라 택시 회사 Radio Taxi Śnieżka가 자기 누리집에 올린 요금입니다(2026년 12월 확인): 기본 10즈워티, 평일 km당 4즈워티, 밤 km당 6즈워티, 대기 시간당 60즈워티. 시 밖으로 나가면 km당 8즈워티(밤 12즈워티)로 계산합니다. 밤 시간대와 일요일·공휴일은 회사가 따로 적지 않아 폴란드의 일반 기준(22~6시, 일요일·공휴일은 밤 요금)으로 보았습니다. 동브로비차·지비슈프·예주프수데츠키·코마르노·시에들렝친·스타니슈프는 회사의 이전 안내에 따라 시내 요금으로 계산하고, 더 먼 길은 따로 정합니다. 치에플리체·소비에슈프 안에서만 탈 때 시내에서 차가 와야 하면 10즈워티, 동물·큰 짐 10즈워티가 붙습니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://taxijeleniagora.pl/cennik.html",
       "verified": "2026-12-22",
-      "confidence": "low",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Lower Silesia",
@@ -249116,10 +249273,10 @@
           "fare": 1
         }
       ],
-      "timeUnitSec": 3600,
-      "timeFare": 0,
-      "slowSpeedKmh": 0,
-      "note": "훔폴레츠의 택시 회사 Taxi Pája가 받는 요금입니다: 기본 20코루나, km당 28코루나. 다른 회사는 시내 100코루나 정액입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "timeUnitSec": 10,
+      "timeFare": 1,
+      "slowSpeedKmh": 12.86,
+      "note": "훔폴레츠의 택시 회사 Taxi Pája가 받는 요금입니다: 기본 20코루나, km당 28코루나. 다른 회사는 시내 100코루나 정액입니다. 대기 요금은 같은 도시의 다른 회사 Taxi RaMI의 분당 6코루나를 넣었습니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
       "source": "https://www.chcitaxi.cz/humpolec",
       "match": {
         "regions": [
@@ -249758,10 +249915,10 @@
           "fare": 1
         }
       ],
-      "timeUnitSec": 3600,
-      "timeFare": 0,
-      "slowSpeedKmh": 0,
-      "note": "미쿨로프의 택시 회사 Fun Taxi가 받는 요금입니다: 기본 40코루나, km당 33코루나. 다른 회사는 같은 요금이거나 기본 60, km당 40코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "timeUnitSec": 8.57,
+      "timeFare": 1,
+      "slowSpeedKmh": 12.73,
+      "note": "미쿨로프의 택시 회사 Fun Taxi가 받는 요금입니다: 기본 40코루나, km당 33코루나. 다른 회사는 같은 요금이거나 기본 60, km당 40코루나입니다. 대기 요금은 같은 도시의 다른 회사 Taxi Marek Trávníček의 분당 7코루나를 넣었습니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
       "source": "https://www.chcitaxi.cz/mikulov",
       "match": {
         "regions": [
@@ -250603,10 +250760,10 @@
           "fare": 1
         }
       ],
-      "timeUnitSec": 3600,
-      "timeFare": 0,
-      "slowSpeedKmh": 0,
-      "note": "테플리체의 택시 회사 Taxi Pitrs & Partners가 받는 요금입니다: 기본 30코루나, km당 35코루나, 최저 120코루나. 시 밖은 km당 28코루나, 다른 회사도 최저 100~120코루나입니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
+      "timeUnitSec": 10,
+      "timeFare": 1,
+      "slowSpeedKmh": 10.29,
+      "note": "테플리체의 택시 회사 Taxi Pitrs & Partners가 받는 요금입니다: 기본 30코루나, km당 35코루나, 최저 120코루나. 시 밖은 km당 28코루나, 다른 회사도 최저 100~120코루나입니다. 대기 요금은 같은 도시의 다른 회사 Taxi Krupka의 분당 6코루나를 넣었습니다. 회사마다 요금이 다르니 부를 때 확인하세요.",
       "source": "https://www.chcitaxi.cz/teplice",
       "match": {
         "regions": [
