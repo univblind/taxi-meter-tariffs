@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 730,
+  "version": 731,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -39245,7 +39245,7 @@
         ],
         "wholeRegion": true
       },
-      "source2": "https://www.hemenhesap.com/hesap/taksi/samsun",
+      "source2": "https://samsun.bel.tr/kurumsal/meclis-kararlari/agustos-2026-meclis-2-toplanti-karar-ozeti-2026-08-18",
       "verified": "2026-12-22"
     },
     {
@@ -39571,21 +39571,23 @@
           "fare": 4.5
         }
       ],
-      "timeUnitSec": 60,
-      "timeFare": 4.5,
-      "slowSpeedKmh": 6,
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
       "minFare": 165,
       "surcharges": [],
-      "note": "마니사 전체 택시 요금(참고용)입니다(2026-02-10 기준). 기본 40리라, km당 45리라, 대기 시간당 270리라, 최저 165리라입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.hemenhesap.com/hesap/taksi/manisa",
+      "note": "마니사 광역시 의회가 2026년 2월 10일 정한 택시 요금입니다(결정 175호, 마니사 전역): 기본 40리라, km당 45리라, 짧은 거리(2km까지) 최저 165리라. 의회 요금표에 대기 요금이 없어 멈춰 있는 시간은 계산하지 않으므로, 길이 막히면 실제 요금이 더 나올 수 있습니다. 짐·호출 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.manisa.bel.tr/upload/teskilat/dosya/335c9610dbc94d278ae7bb90a489e0e0.pdf",
       "effective": "2026-02-10",
-      "confidence": "low",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Manisa"
         ],
         "wholeRegion": true
-      }
+      },
+      "source2": "https://www.manisa.bel.tr/upload/teskilat/dosya/04d75bbf17734c8e9742c1f989802c16.pdf",
+      "verified": "2026-12-22"
     },
     {
       "id": "TR-BALIKESIR",
@@ -39608,21 +39610,131 @@
           "fare": 5.5
         }
       ],
-      "timeUnitSec": 3600,
-      "timeFare": 0,
-      "slowSpeedKmh": 0,
+      "timeUnitSec": 60,
+      "timeFare": 5.5,
+      "slowSpeedKmh": 6,
       "minFare": 220,
       "surcharges": [],
-      "note": "발르케시르 전체 택시 요금입니다. 광역시 교통위원회(UKOME) 2026년 6월 15일 결정으로 최저(짧은 거리) 요금이 220리라로 정해졌습니다(지역 신문 보도). 기본 108리라, km당 55리라는 요금 계산 사이트 값이라 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.hemenhesap.com/hesap/taksi/balikesir",
-      "effective": "2026-06-15",
-      "confidence": "low",
+      "note": "발르케시르 광역시 의회가 2026년 6월 11일 정한 택시 요금입니다(결정 437호): 기본 108리라, 100m마다 5.50리라(km당 55리라), 대기 1분 5.50리라, 짧은 거리 최저 220리라. 아이발르크·에드레미트·부르하니예·괴메치·하브란·마르마라섬은 조금 더 비싼 요금이 따로 있습니다. 짐·호출 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://balikesir.bel.tr/Dosyalar/MeclisKararlari/AF_btr_MeclisKararlari_file_Dosya_1828dcfe-789a-437d-acfd-84261e24e2b0/2026_yili_haziran_ayi_1._birlesimde_alinan_meclis_kararlar.pdf.pdf?v=1",
+      "effective": "2026-06-11",
+      "confidence": "high",
       "match": {
         "regions": [
           "Balıkesir",
           "Balikesir"
         ],
         "wholeRegion": true
+      },
+      "source2": "https://www.politikam.com/balikesirde-ulasima-buyuk-zam-taksilerde-indi-bindi-ucreti-220-tl-oldu",
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "TR-AYVALIK",
+      "country": "TR",
+      "region": "아이발르크·에드레미트",
+      "regionEn": "Ayvalik / Edremit",
+      "population": 70002,
+      "lat": 39.3193,
+      "lng": 26.6934,
+      "radiusKm": 12,
+      "currency": "TRY",
+      "symbol": "₺",
+      "decimals": 2,
+      "baseFare": 108,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 6
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 6,
+      "slowSpeedKmh": 6,
+      "minFare": 230,
+      "surcharges": [],
+      "note": "발르케시르 광역시 의회가 2026년 6월 11일 정한 해안 쪽 택시 요금입니다(결정 437호). 아이발르크·부르하니예·에드레미트·괴메치·하브란에 적용됩니다: 기본 108리라, 100m마다 6리라(km당 60리라), 대기 1분 6리라, 짧은 거리 최저 230리라. 짐·호출 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://balikesir.bel.tr/Dosyalar/MeclisKararlari/AF_btr_MeclisKararlari_file_Dosya_1828dcfe-789a-437d-acfd-84261e24e2b0/2026_yili_haziran_ayi_1._birlesimde_alinan_meclis_kararlar.pdf.pdf?v=1",
+      "effective": "2026-06-11",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Balıkesir",
+          "Balikesir"
+        ],
+        "cities": [
+          "Ayvalık",
+          "Ayvalik",
+          "Edremit",
+          "Burhaniye",
+          "Gömeç",
+          "Gomec",
+          "Goemec",
+          "Havran",
+          "Altınova",
+          "Altinova",
+          "Altınoluk",
+          "Altinoluk",
+          "Küçükköy",
+          "Kucukkoy",
+          "Akçay",
+          "Akcay",
+          "Zeytinli",
+          "Cunda",
+          "Börezli",
+          "Boerezli",
+          "Kızıklı",
+          "Kizikli"
+        ]
+      },
+      "source2": "https://www.politikam.com/balikesirde-ulasima-buyuk-zam-taksilerde-indi-bindi-ucreti-220-tl-oldu",
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "TR-MARMARAADASI",
+      "country": "TR",
+      "region": "마르마라섬",
+      "regionEn": "Marmara Island",
+      "population": 2137,
+      "lat": 40.5863,
+      "lng": 27.5554,
+      "radiusKm": 12,
+      "currency": "TRY",
+      "symbol": "₺",
+      "decimals": 2,
+      "baseFare": 108,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 6
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 6,
+      "slowSpeedKmh": 6,
+      "minFare": 230,
+      "surcharges": [],
+      "note": "발르케시르 광역시 의회가 2026년 6월 11일 정한 마르마라군(마르마라섬 등) 택시 요금입니다(결정 437호): 기본 108리라, 100m마다 6리라(km당 60리라), 대기 1분 6리라, 짧은 거리 최저 230리라. 짐·호출 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://balikesir.bel.tr/Dosyalar/MeclisKararlari/AF_btr_MeclisKararlari_file_Dosya_1828dcfe-789a-437d-acfd-84261e24e2b0/2026_yili_haziran_ayi_1._birlesimde_alinan_meclis_kararlar.pdf.pdf?v=1",
+      "effective": "2026-06-11",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Balıkesir",
+          "Balikesir"
+        ],
+        "cities": [
+          "Marmara",
+          "Marmara Adası",
+          "Marmara Adasi",
+          "Avşa",
+          "Avsa",
+          "Saraylar"
+        ]
       },
       "source2": "https://www.politikam.com/balikesirde-ulasima-buyuk-zam-taksilerde-indi-bindi-ucreti-220-tl-oldu",
       "verified": "2026-12-22"
@@ -39803,31 +39915,32 @@
       "currency": "TRY",
       "symbol": "₺",
       "decimals": 2,
-      "baseFare": 58,
-      "baseDistanceM": 0,
+      "baseFare": 185,
+      "baseDistanceM": 1000,
       "distanceTiers": [
         {
           "uptoM": null,
           "unitM": 100,
-          "fare": 4.6
+          "fare": 4.61
         }
       ],
-      "timeUnitSec": 3600,
-      "timeFare": 0,
-      "slowSpeedKmh": 0,
+      "timeUnitSec": 80.56,
+      "timeFare": 4.61,
+      "slowSpeedKmh": 4.47,
       "minFare": 185,
       "surcharges": [],
-      "note": "테키르다으 전체 택시 요금(참고용)입니다(2026-08-01 기준). 기본 58리라, km당 46리라, 최저 185리라입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.hemenhesap.com/hesap/taksi/tekirdag",
+      "note": "테키르다으 광역시 의회가 정해 2026년 8월 1일부터 쓰는 택시 요금입니다(2026년 7월 8일 결정 904호): 기본 58리라에 첫 1km 127리라를 더해 185리라로 시작하고, 그 뒤 100m마다 4.61리라(km당 약 46리라)입니다. 대기는 시간당 206리라입니다. 전화로 부른 택시는 기본요금 58리라를 더 받을 수 있으며, 이 돈은 반영하지 않았습니다.",
+      "source": "https://www.tekirdag.bel.tr/content/WebSource/file/toplu_tasima_rayic_bedel_listeleri/il_ici_ucret_tarife.pdf",
       "effective": "2026-08-01",
-      "confidence": "low",
+      "confidence": "high",
       "match": {
         "regions": [
           "Tekirdağ",
           "Tekirdag"
         ],
         "wholeRegion": true
-      }
+      },
+      "verified": "2026-12-22"
     },
     {
       "id": "TR-AFYONKARAHISAR",
@@ -41347,24 +41460,29 @@
       "currency": "TRY",
       "symbol": "₺",
       "decimals": 2,
-      "baseFare": 50,
+      "baseFare": 80,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
-          "uptoM": null,
+          "uptoM": 2000,
           "unitM": 100,
           "fare": 5
+        },
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 3.5
         }
       ],
-      "timeUnitSec": 3600,
-      "timeFare": 0,
-      "slowSpeedKmh": 0,
-      "minFare": 180,
+      "timeUnitSec": 60,
+      "timeFare": 5,
+      "slowSpeedKmh": 6,
+      "minFare": 130,
       "surcharges": [],
-      "note": "귀뮈샤네 전체 택시 요금(참고용)입니다(2026-12-11 기준). 기본 50리라, km당 50리라, 최저 180리라입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.hemenhesap.com/arastirma/iller-arasi-taksi-ucretleri-2026",
-      "effective": "2026-12-11",
-      "confidence": "low",
+      "note": "귀뮈샤네 시의회가 2025년 12월에 정한 2026년 택시 요금입니다: 기본 80리라, 2km까지 100m마다 5리라(km당 50리라), 그 뒤 km당 35리라, 대기 시간당 300리라, 최저 130리라. 요금표에 \"2km까지 50리라\"라고만 적혀 있어 km당 50리라로 풀이했습니다. 짐·호출 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://gumushane.bel.tr/mecliskararlari",
+      "effective": "2026-01-01",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Gümüşhane",
@@ -41372,7 +41490,8 @@
           "Gümüşhane Province"
         ],
         "wholeRegion": true
-      }
+      },
+      "verified": "2026-12-22"
     },
     {
       "id": "TR-ARTVIN",
@@ -41771,22 +41890,23 @@
           "fare": 5
         }
       ],
-      "timeUnitSec": 3600,
-      "timeFare": 0,
-      "slowSpeedKmh": 0,
+      "timeUnitSec": 60,
+      "timeFare": 5,
+      "slowSpeedKmh": 6,
       "minFare": 200,
       "surcharges": [],
-      "note": "슈르낙 전체 택시 요금(참고용)입니다(2026-12-11 기준). 기본 50리라, km당 50리라, 최저 200리라입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.hemenhesap.com/arastirma/iller-arasi-taksi-ucretleri-2026",
-      "effective": "2026-12-11",
-      "confidence": "low",
+      "note": "슈르낙 시의회가 2026년 2월 2일 회의에서 정한 택시 요금입니다: 기본 50리라, 100m마다 5리라(km당 50리라), 대기 1분 5리라, 짧은 거리(3km까지) 최저 200리라. 밤낮 같습니다. 전화로 부른 택시는 미터 금액에 기본요금 50리라를 한 번 더 받을 수 있으며, 이 돈은 반영하지 않았습니다.",
+      "source": "https://www.sirnak.bel.tr/2026-yili-ocak-ayi-meclis-kararlari/",
+      "effective": "2026-02-02",
+      "confidence": "high",
       "match": {
         "regions": [
           "Şırnak",
           "Sirnak"
         ],
         "wholeRegion": true
-      }
+      },
+      "verified": "2026-12-22"
     },
     {
       "id": "TR-HAKKARI",
