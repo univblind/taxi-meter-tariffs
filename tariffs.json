@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 715,
+  "version": 716,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -46393,8 +46393,8 @@
           "flat": 1
         },
         {
-          "name": "Surcharge Sunday and bank holidays from 06:00 (+1.00)",
-          "startHour": 6,
+          "name": "Surcharge Sunday and bank holidays from 06:30 (+1.00)",
+          "startHour": 6.5,
           "endHour": 22,
           "days": [
             0
@@ -46402,8 +46402,8 @@
           "flat": 1
         }
       ],
-      "note": "베드퍼드 택시 요금(참고용)입니다(2022-07-01 기준). 기본 3.60파운드(402.34m 포함), 8.0467km까지 km당 1.12파운드, 그 뒤 km당 1.37파운드, 대기 시간당 18파운드입니다. 22~24시 1파운드 추가 / 0~6.5시 1파운드 추가 / 일요일 6~22시 1파운드 추가. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.bedford.gov.uk/files/bedford-taxi-fares-stickera5-v8.pdf/download",
+      "note": "베드퍼드 의회의 택시 요금표입니다(2022년 7월 발행, 의회 사이트에 지금도 게시). 시작 3.60파운드(첫 4분의 1마일, 약 402m 포함), 5마일(약 8km)까지는 97.7야드(약 89m)마다 0.10파운드(km당 약 1.12파운드), 그 뒤로는 80야드(약 73m)마다 0.10파운드(km당 약 1.37파운드), 대기 40초마다 0.20파운드(시간당 18파운드)입니다. 밤 22시~6시 30분과 일요일·공휴일에는 한 번에 1파운드가 더 붙습니다(공휴일은 반영하지 않음). 성탄절·새해 연휴는 두 배, 5명 이상이 타면 50%가 더 붙고, 밖에 싣는 짐 한 개 0.20파운드(최대 0.40파운드), 어른 자전거 2파운드가 붙습니다(반영하지 않음). 게시된 요금표 그림에는 첫 구간의 거리 숫자가 빠져 있어 4분의 1마일은 확실하지 않습니다. 업계 전국 비교표의 2마일 요금(7.50파운드)이 이 표로 계산한 값(6.80파운드)보다 높아, 그 뒤 올랐을 수 있습니다(참고용).",
+      "source": "https://www.bedford.gov.uk/files/bedford-taxi-fares-stickera5-v8.pdf",
       "effective": "2022-07-01",
       "confidence": "low",
       "match": {
@@ -46416,7 +46416,8 @@
         "exclude": [
           "Ford"
         ]
-      }
+      },
+      "verified": "2026-12-22"
     },
     {
       "id": "GB-SANDWELL",
@@ -46935,17 +46936,17 @@
       "symbol": "£",
       "decimals": 2,
       "baseFare": 4,
-      "baseDistanceM": 0,
+      "baseDistanceM": 141.73,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 155.4,
+          "unitM": 141.73,
           "fare": 0.2
         }
       ],
-      "timeUnitSec": 40,
+      "timeUnitSec": 34,
       "timeFare": 0.2,
-      "slowSpeedKmh": 13.99,
+      "slowSpeedKmh": 15.01,
       "surcharges": [
         {
           "name": "Midnight-06:00 +50%",
@@ -46954,10 +46955,9 @@
           "percent": 50
         }
       ],
-      "note": "메드웨이(길링엄·채텀·로체스터) 택시 요금입니다(2024-04 기준). 기본 4파운드, km당 1.29파운드, 대기 시간당 18파운드입니다. 0~6시 50% 추가. 공휴일에도 50% 비쌉니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://democracy.medway.gov.uk/mgconvert2pdf.aspx?id=81976",
-      "effective": "2024-04",
-      "verified": "2026-12-17",
+      "note": "메드웨이(길링엄·채텀·로체스터) 의회의 택시 최고 요금표입니다(이웃 그레이브셤 의회 사이트에 함께 실린 표를 확인, 2026-12-29). 시작 4파운드(거리나 시간 한 칸 포함), 그 뒤 155야드(약 142m)마다 또는 34초마다 0.20파운드(km당 약 1.41파운드, 대기 시간당 약 21파운드)입니다. 업계 전국 비교표의 2마일 요금(8.40파운드)과 맞습니다. 0~6시와 공휴일은 50% 비싸고(공휴일은 반영하지 않음), 성탄절과 새해 첫 새벽은 두 배입니다. 다섯 번째 승객부터 한 사람에 1.50파운드가 붙습니다(반영하지 않음). 의회가 직접 올린 표는 열리지 않아 등급은 중간으로 둡니다.",
+      "source": "https://www.gravesham.gov.uk/taxi-private-hire/general-information/2",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "regions": [
