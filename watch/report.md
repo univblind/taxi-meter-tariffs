@@ -1,344 +1,1132 @@
-# 요금표 점검 보고 (2026-12-14)
+# 요금표 점검 보고 (2026-12-28)
 
-요금표 v16 (2026-12-11), 지역 550개, 출처 516곳을 확인했습니다.
+요금표 v703 (2026-12-22), 지역 4227개, 출처 3594곳을 확인했습니다.
 
-## 출처에 접속할 수 없음 (78건)
+## 예정된 요금 변경이 곧 시행됨 (60건)
 
-- 충칭 (CN-CHONGQING): 4주 연속 실패 (ETIMEDOUT). 주소가 바뀌었는지 확인하세요.
-  http://fzggw.cq.gov.cn/zwgk/zfxxgkml/jgxx/jgzc/202003/t20200304_5579226.html
-- 톈진 (CN-TIANJIN): 4주 연속 실패 (HTTP 403). 주소가 바뀌었는지 확인하세요.
-  https://fzgg.tj.gov.cn/zwgk_47325/zcfg_47338/zcwjx/fgwj/202012/t20201219_5067912.html
-- 시안 (CN-XIAN): 4주 연속 실패 (ETIMEDOUT). 주소가 바뀌었는지 확인하세요.
-  https://www.shaanxi.gov.cn/hd/wxszsjh/lyxd/202404/t20240426_2327434.html
-- 정저우 (CN-ZHENGZHOU): 4주 연속 실패 (HTTP 403). 주소가 바뀌었는지 확인하세요.
-  https://www.henan.gov.cn/2024/08-12/3053640.html
-- 발리 (ID-BALI): 4주 연속 실패 (HTTP 429). 주소가 바뀌었는지 확인하세요.
-  https://www.balivillahub.com/blog/how-much-is-a-ride-per-kilometer-in-bali
-- 코니아 (TR-KONYA): 4주 연속 실패 (HTTP 403). 주소가 바뀌었는지 확인하세요.
-  https://www.konyaninsesi.com.tr/konya-da-taksi-ucretlerine-zam-geldi-iste-yeni-fiyatlar/184204
-- 릴 (FR-LILLE): 4주 연속 실패 (HTTP 404). 주소가 바뀌었는지 확인하세요.
-  https://www.nord.gouv.fr/contenu/telechargement/105103/739093/file/2026-02-02%20AP%20tarifs%20taxis%20Nord%202026.pdf
-- 보르도 (FR-BORDEAUX): 4주 연속 실패 (HTTP 404). 주소가 바뀌었는지 확인하세요.
-  https://www.gironde.gouv.fr/contenu/telechargement/78249/585652/file/AP%20TAXIS%202026-1.pdf
-- 니스 (FR-NICE): 4주 연속 실패 (UND_ERR_SOCKET). 주소가 바뀌었는지 확인하세요.
-  https://www.alpes-maritimes.gouv.fr/contenu/telechargement/58820/449527/file/Arr%C3%AAt%C3%A9%20taxi%202026.pdf
-- 낭트 (FR-NANTES): 4주 연속 실패 (UND_ERR_SOCKET). 주소가 바뀌었는지 확인하세요.
-  https://www.loire-atlantique.gouv.fr/contenu/telechargement/71077/512360/file/RAA%20n%C2%B0018%20du%2029%20janvier%202026.pdf
-- 스트라스부르 (FR-STRASBOURG): 4주 연속 실패 (UND_ERR_SOCKET). 주소가 바뀌었는지 확인하세요.
-  https://www.bas-rhin.gouv.fr/contenu/telechargement/62216/443347/file/Arr%C3%AAt%C3%A9%20tarifs%20courses%20taxi%2026.01.26.pdf
-- 몽펠리에 (FR-MONTPELLIER): 4주 연속 실패 (HTTP 404). 주소가 바뀌었는지 확인하세요.
-  https://www.herault.gouv.fr/contenu/telechargement/56292/412458/file/Tarifs%20Courses%20de%20TAXIS%202026.pdf
-- 렌 (FR-RENNES): 4주 연속 실패 (UND_ERR_SOCKET). 주소가 바뀌었는지 확인하세요.
-  https://www.ille-et-vilaine.gouv.fr/contenu/telechargement/79964/628721/file/2026-01-20-arr%C3%AAt%C3%A9%20tarifs%20taxis%202026.pdf
-- 그르노블 (FR-GRENOBLE): 4주 연속 실패 (UND_ERR_SOCKET). 주소가 바뀌었는지 확인하세요.
-  https://www.isere.gouv.fr/contenu/telechargement/81726/630990/file/AP%20tarifs%20des%20courses%20en%20taxis%20Isere%202026.pdf
-- 브레멘 (DE-BREMEN): 4주 연속 실패 (HTTP 403). 주소가 바뀌었는지 확인하세요.
-  https://gesetzblatt.bremen.de/fastmedia/218/2024_11_14_GBl_Nr_0116_signed.pdf
-- 상트페테르부르크 (RU-STPETERSBURG): 4주 연속 실패 (HTTP 403). 주소가 바뀌었는지 확인하세요.
-  https://taxi.yandex.ru/spb/tariff
-- 예카테린부르크 (RU-YEKATERINBURG): 4주 연속 실패 (HTTP 403). 주소가 바뀌었는지 확인하세요.
-  https://taxi.yandex.ru/ekb/tariff
-- 노보시비르스크 (RU-NOVOSIBIRSK): 4주 연속 실패 (HTTP 403). 주소가 바뀌었는지 확인하세요.
-  https://taxi.yandex.ru/novosibirsk/tariff
-- 카잔 (RU-KAZAN): 4주 연속 실패 (HTTP 403). 주소가 바뀌었는지 확인하세요.
-  https://taxi.yandex.ru/kazan/tariff
-- 샌안토니오 (US-SANANTONIO): 4주 연속 실패 (HTTP 403). 주소가 바뀌었는지 확인하세요.
-  https://www.sa.gov/Directory/Departments/SAPD/About/Divisions/Ground-Transportation
-- 다윈 (AU-DARWIN): 4주 연속 실패 (HTTP 403). 주소가 바뀌었는지 확인하세요.
-  https://nt.gov.au/__data/assets/pdf_file/0010/1620658/S53.pdf
-- 킨샤사 (CD-KINSHASA): 4주 연속 실패 (HTTP 403). 주소가 바뀌었는지 확인하세요.
-  https://yango.com/kinshasa/tariff
-- 브라자빌 (CG-BRAZZAVILLE): 4주 연속 실패 (HTTP 403). 주소가 바뀌었는지 확인하세요.
-  https://fr.allafrica.com/stories/202407300189.html
-- 루안다 (AO-LUANDA): 4주 연속 실패 (HTTP 403). 주소가 바뀌었는지 확인하세요.
-  https://yango.com/luanda/tariff
-- 마푸투 (MZ-MAPUTO): 4주 연속 실패 (HTTP 403). 주소가 바뀌었는지 확인하세요.
-  https://clubofmozambique.com/news/taxi-drivers-want-to-charge-50-meticais-more-per-kilometre-in-maputo-city-219237
-- 안타나나리보 (MG-ANTANANARIVO): 4주 연속 실패 (HTTP 403). 주소가 바뀌었는지 확인하세요.
-  https://yango.com/antananarivo/tariff
-- 리브르빌 (GA-LIBREVILLE): 4주 연속 실패 (HTTP 403). 주소가 바뀌었는지 확인하세요.
-  https://yango.com/libreville/tariff
-- 카사블랑카 (MA-CASABLANCA): 4주 연속 실패 (HTTP 403). 주소가 바뀌었는지 확인하세요.
-  https://www.lavieeco.com/influences/societe/la-wilaya-de-casablanca-veut-mettre-de-lordre-dans-le-transport-par-petits-taxis/
-- 아부자 (NG-ABUJA): 4주 연속 실패 (HTTP 403). 주소가 바뀌었는지 확인하세요.
-  https://techeconomy.ng/bolt-users-in-abuja-to-pay-more/
-- 다카르 (SN-DAKAR): 4주 연속 실패 (HTTP 403). 주소가 바뀌었는지 확인하세요.
-  https://yango.com/dakar/tariff/
-- 두알라 (CM-DOUALA): 4주 연속 실패 (HTTP 403). 주소가 바뀌었는지 확인하세요.
-  https://yango.com/douala/tariff/
-- 누악쇼트 (MR-NOUAKCHOTT): 4주 연속 실패 (HTTP 403). 주소가 바뀌었는지 확인하세요.
-  https://yango.com/nouakchott/tariff/
-- 비엔티안 (LA-VIENTIANE): 4주 연속 실패 (HTTP 403). 주소가 바뀌었는지 확인하세요.
-  https://asianews.network/new-mini-taxi-service-in-laos-to-provide-eco-friendly-transport-options-boost-employment/
-- 비슈케크 (KG-BISHKEK): 4주 연속 실패 (HTTP 403). 주소가 바뀌었는지 확인하세요.
-  https://taxi.yandex.ru/bishkek/tariff
-- 산후안 (PR-SAN-JUAN): 4주 연속 실패 (HTTP 403). 주소가 바뀌었는지 확인하세요.
-  https://ntsp.pr.gov/ServiciosProgramas/Secretaria/Reglamentos/Reglamentos/9358%20C%C3%B3digo%20de%20Reglamentos%20de%20la%20NTSP.pdf
-- 류블랴나 (SI-LJUBLJANA): 4주 연속 실패 (HTTP 403). 주소가 바뀌었는지 확인하세요.
-  https://www.visitljubljana.com/en/visitors/travel-information/getting-around/taxis
-- 키시너우 (MD-CHISINAU): 4주 연속 실패 (HTTP 403). 주소가 바뀌었는지 확인하세요.
-  https://taxi.yandex.com/kishinev/tariff/econom
-- 트빌리시 (GE-TBILISI): 4주 연속 실패 (HTTP 403). 주소가 바뀌었는지 확인하세요.
-  https://taxi.yandex.com/tbilisi/tariff/econom
-- 쿠웨이트시티 (KW-KUWAIT): 4주 연속 실패 (HTTP 403). 주소가 바뀌었는지 확인하세요.
-  https://gulfbusiness.com/?p=88454
-- 리마 (PE-LIMA): 4주 연속 실패 (HTTP 403). 주소가 바뀌었는지 확인하세요.
-  https://yango.com/en_int/lima/tariff/
-- 카라카스 (VE-CARACAS): 4주 연속 실패 (HTTP 403). 주소가 바뀌었는지 확인하세요.
-  https://yango.com/en_int/caracas/tariff/
-- 파라마리보 (SR-PARAMARIBO): 4주 연속 실패 (HTTP 503). 주소가 바뀌었는지 확인하세요.
-  https://www.numbeo.com/cost-of-living/in/Paramaribo?displayCurrency=SRD
-- 테구시갈파 (HN-TEGUCIGALPA): 4주 연속 실패 (HTTP 503). 주소가 바뀌었는지 확인하세요.
-  https://www.numbeo.com/cost-of-living/in/Tegucigalpa?displayCurrency=HNL
-- 산살바도르 (SV-SANSALVADOR): 4주 연속 실패 (HTTP 503). 주소가 바뀌었는지 확인하세요.
-  https://www.numbeo.com/cost-of-living/in/San-Salvador?displayCurrency=USD
-- 마나과 (NI-MANAGUA): 4주 연속 실패 (HTTP 503). 주소가 바뀌었는지 확인하세요.
-  https://www.numbeo.com/cost-of-living/in/Managua?displayCurrency=NIO
-- 벨리즈시티 (BZ-BELIZECITY): 4주 연속 실패 (HTTP 503). 주소가 바뀌었는지 확인하세요.
-  https://www.numbeo.com/cost-of-living/in/Belize-City?displayCurrency=BZD
-- 산토도밍고 (DO-SANTO-DOMINGO): 4주 연속 실패 (HTTP 503). 주소가 바뀌었는지 확인하세요.
-  https://www.numbeo.com/cost-of-living/in/Santo-Domingo?displayCurrency=DOP
-- 포트오브스페인 (TT-PORT-OF-SPAIN): 4주 연속 실패 (HTTP 503). 주소가 바뀌었는지 확인하세요.
-  https://www.numbeo.com/cost-of-living/in/Port-Of-Spain?displayCurrency=TTD
-- 아바나 (CU-HAVANA): 4주 연속 실패 (HTTP 503). 주소가 바뀌었는지 확인하세요.
-  https://www.numbeo.com/taxi-fare/in/Havana?displayCurrency=CUP
-- 포르토프랭스 (HT-PORT-AU-PRINCE): 4주 연속 실패 (HTTP 503). 주소가 바뀌었는지 확인하세요.
-  https://www.numbeo.com/cost-of-living/country_result.jsp?country=Haiti&displayCurrency=HTG
-- 빌렘스타트 (CW-WILLEMSTAD): 4주 연속 실패 (HTTP 403). 주소가 바뀌었는지 확인하세요.
-  https://www.gobytaxi.com/north-america/curacao/willemstad
-- 샬럿아말리에 (VI-CHARLOTTE-AMALIE): 4주 연속 실패 (HTTP 403). 주소가 바뀌었는지 확인하세요.
-  https://www.vinow.com/stthomas/getting_around_stt/taxi_stt/
-- 카라치 (PK-KARACHI): 4주 연속 실패 (HTTP 503). 주소가 바뀌었는지 확인하세요.
-  https://www.numbeo.com/cost-of-living/in/Karachi?displayCurrency=PKR
-- 카불 (AF-KABUL): 4주 연속 실패 (HTTP 503). 주소가 바뀌었는지 확인하세요.
-  https://www.numbeo.com/cost-of-living/in/Kabul?displayCurrency=AFN
-- 테헤란 (IR-TEHRAN): 4주 연속 실패 (HTTP 503). 주소가 바뀌었는지 확인하세요.
-  https://www.numbeo.com/cost-of-living/in/Tehran?displayCurrency=IRR
-- 바그다드 (IQ-BAGHDAD): 4주 연속 실패 (HTTP 503). 주소가 바뀌었는지 확인하세요.
-  https://www.numbeo.com/cost-of-living/in/Baghdad?displayCurrency=IQD
-- 다마스쿠스 (SY-DAMASCUS): 4주 연속 실패 (HTTP 503). 주소가 바뀌었는지 확인하세요.
-  https://www.numbeo.com/cost-of-living/in/Damascus?displayCurrency=SYP
-- 사나 (YE-SANAA): 4주 연속 실패 (HTTP 403). 주소가 바뀌었는지 확인하세요.
-  https://www.combien-coute.net/cout-de-la-vie/yemen/sanaa/
-- 라말라 (PS-RAMALLAH): 4주 연속 실패 (HTTP 503). 주소가 바뀌었는지 확인하세요.
-  https://www.numbeo.com/cost-of-living/in/Ramallah?displayCurrency=ILS
-- 파두츠 (LI-VADUZ): 4주 연속 실패 (HTTP 503). 주소가 바뀌었는지 확인하세요.
-  https://www.numbeo.com/cost-of-living/country_result.jsp?country=Liechtenstein&displayCurrency=CHF
-- 산마리노 (SM-SAN-MARINO): 4주 연속 실패 (HTTP 503). 주소가 바뀌었는지 확인하세요.
-  https://www.numbeo.com/cost-of-living/country_result.jsp?country=San+Marino&displayCurrency=EUR
-- 릴롱궤 (MW-LILONGWE): 4주 연속 실패 (HTTP 403). 주소가 바뀌었는지 확인하세요.
-  https://www.combien-coute.net/taxi/malawi/
-- 말라보 (GQ-MALABO): 4주 연속 실패 (HTTP 403). 주소가 바뀌었는지 확인하세요.
-  https://www.gobytaxi.com/africa/equatorial-guinea/bioko-norte/malabo
-- 상투메 (ST-SAO-TOME): 4주 연속 실패 (HTTP 503). 주소가 바뀌었는지 확인하세요.
-  https://www.numbeo.com/cost-of-living/country_result.jsp?country=Sao+Tome+And+Principe&displayCurrency=STN
-- 프놈펜 (KH-PHNOM-PENH): 4주 연속 실패 (HTTP 503). 주소가 바뀌었는지 확인하세요.
-  https://www.numbeo.com/taxi-fare/in/Phnom-Penh?displayCurrency=KHR
-- 딜리 (TL-DILI): 4주 연속 실패 (HTTP 503). 주소가 바뀌었는지 확인하세요.
-  https://www.numbeo.com/cost-of-living/in/Dili?displayCurrency=USD
-- 포트빌라 (VU-PORT-VILA): 4주 연속 실패 (HTTP 503). 주소가 바뀌었는지 확인하세요.
-  https://www.numbeo.com/cost-of-living/country_result.jsp?country=Vanuatu&displayCurrency=VUV
-- 누메아 (NC-NOUMEA): 4주 연속 실패 (UND_ERR_CONNECT_TIMEOUT). 주소가 바뀌었는지 확인하세요.
-  https://juridoc.gouv.nc/JuriDoc/JdJonc.nsf/0/1FB8C2DCC4E9744C4B257B46007EA695/$File/8891.pdf
-- 콜로니아(폰페이) (FM-KOLONIA): 4주 연속 실패 (HTTP 503). 주소가 바뀌었는지 확인하세요.
-  https://www.numbeo.com/cost-of-living/country_result.jsp?country=Micronesia&displayCurrency=USD
-- 탈린 (EE-TALLINN): 4주 연속 실패 (HTTP 403). 주소가 바뀌었는지 확인하세요.
-  https://www.err.ee/1609536736/tavataksoga-tallinna-lennujaama-soitmine-kallineb
-- 빌뉴스 (LT-VILNIUS): 4주 연속 실패 (응답 없음(시간 초과)). 주소가 바뀌었는지 확인하세요.
-  https://e-seimas.lrs.lt/rs/legalact/TAD/dcc41e80d12e11e6a476d5908abd2210/
-- 트리폴리 (LY-TRIPOLI): 4주 연속 실패 (HTTP 403). 주소가 바뀌었는지 확인하세요.
-  https://www.combien-coute.net/taxi/libye/tripoli/
-- 니아메 (NE-NIAMEY): 4주 연속 실패 (HTTP 403). 주소가 바뀌었는지 확인하세요.
-  https://www.combien-coute.net/taxi/niger/niamey/
-- 코나크리 (GN-CONAKRY): 4주 연속 실패 (HTTP 403). 주소가 바뀌었는지 확인하세요.
-  https://www.combien-coute.net/taxi/guinee/conakry/
-- 누크 (GL-NUUK): 4주 연속 실패 (HTTP 403). 주소가 바뀌었는지 확인하세요.
-  https://www.combien-coute.net/taxi/groenland/nuuk/
-- 제임스타운 (SH-JAMESTOWN): 4주 연속 실패 (HTTP 403). 주소가 바뀌었는지 확인하세요.
-  https://gobytaxi.com/africa/saint-helena/jamestown
-- 롱위에아르뷔엔 (SJ-LONGYEARBYEN): 4주 연속 실패 (HTTP 403). 주소가 바뀌었는지 확인하세요.
-  https://www.gobytaxi.com/europe/norway/central-norway/longyearbyen
-- 푸나푸티 (TV-FUNAFUTI): 4주 연속 실패 (HTTP 403). 주소가 바뀌었는지 확인하세요.
-  https://www.milehacker.com/travel/tuvalu/getting-around-tuvalu-public-transport-taxis-car-r/
+- 경남 남해 (KR-GN-NAMHAE): 2027-01-01 부터 새 요금이 자동 적용됩니다(4일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 경남 하동 (KR-GN-HADONG): 2027-01-01 부터 새 요금이 자동 적용됩니다(4일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 화롄 (TW-HUALIEN): 2027-01-01 부터 새 요금이 자동 적용됩니다(4일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 푸네 (IN-PUNE): 2027-01-01 부터 새 요금이 자동 적용됩니다(4일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 디야르바크르 (TR-DIYARBAKIR): 2027-01-11 부터 새 요금이 자동 적용됩니다(14일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 코자엘리 (TR-KOCAELI): 2027-01-01 부터 새 요금이 자동 적용됩니다(4일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 허더즈필드(커클리스) (GB-HUDDERSFIELD): 2027-01-06 부터 새 요금이 자동 적용됩니다(9일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 노스래너크셔(머더웰·코트브리지·컴버놀드) (GB-NORTHLANARKSHIRE): 2027-01-01 부터 새 요금이 자동 적용됩니다(4일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 귀터슬로 (DE-KREIS-GUETERSLOH): 2027-01-01 부터 새 요금이 자동 적용됩니다(4일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 획스터 (DE-KREIS-HOEXTER): 2027-01-01 부터 새 요금이 자동 적용됩니다(4일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 클레베 (DE-KREIS-KLEVE): 2027-01-01 부터 새 요금이 자동 적용됩니다(4일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 묘어스 (DE-KREIS-WESEL): 2027-01-01 부터 새 요금이 자동 적용됩니다(4일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 트로이스도르프 (DE-RHEIN-SIEG-KREIS): 2027-01-01 부터 새 요금이 자동 적용됩니다(4일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 켐니츠 (DE-CHEMNITZ): 2027-01-01 부터 새 요금이 자동 적용됩니다(4일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 마그데부르크 (DE-MAGDEBURG): 2027-01-01 부터 새 요금이 자동 적용됩니다(4일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 포츠담 (DE-POTSDAM): 2027-01-01 부터 새 요금이 자동 적용됩니다(4일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 자를란트(자르브뤼켄) (DE-SAARBRUECKEN): 2027-01-01 부터 새 요금이 자동 적용됩니다(4일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 로젠하임 (DE-ROSENHEIM): 2027-01-01 부터 새 요금이 자동 적용됩니다(4일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 로젠하임 군 (DE-LK-ROSENHEIM): 2027-01-01 부터 새 요금이 자동 적용됩니다(4일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 뤼네부르크 (DE-LUENEBURG): 2027-01-01 부터 새 요금이 자동 적용됩니다(4일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 첼레 (DE-CELLE): 2027-01-01 부터 새 요금이 자동 적용됩니다(4일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 오스트홀슈타인 군(팀멘도르퍼슈트란트·페마른·오이틴) (DE-KREIS-OSTHOLSTEIN): 2027-01-01 부터 새 요금이 자동 적용됩니다(4일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 베른카스텔비틀리히 군(비틀리히·베른카스텔쿠에스·트라벤트라르바흐) (DE-LK-BERNKASTEL-WITTLICH): 2027-01-01 부터 새 요금이 자동 적용됩니다(4일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 렘스무르(바이블링겐) (DE-REMS-MURR-KREIS): 2027-01-01 부터 새 요금이 자동 적용됩니다(4일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 마이엔 (DE-MAYEN): 2027-01-01 부터 새 요금이 자동 적용됩니다(4일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 헤펜하임 (DE-HEPPENHEIM): 2027-01-01 부터 새 요금이 자동 적용됩니다(4일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 림부르크안데어란 (DE-LIMBURG): 2027-01-01 부터 새 요금이 자동 적용됩니다(4일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 하다마르 (DE-HADAMAR): 2027-01-01 부터 새 요금이 자동 적용됩니다(4일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 엘츠 (DE-ELZ): 2027-01-01 부터 새 요금이 자동 적용됩니다(4일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 헤르보른 (DE-HERBORN): 2027-01-01 부터 새 요금이 자동 적용됩니다(4일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 쿡스하펜 군 (DE-LK-CUXHAVEN): 2027-01-01 부터 새 요금이 자동 적용됩니다(4일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 암스테르담 (NL-AMSTERDAM): 2027-01-01 부터 새 요금이 자동 적용됩니다(4일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 마드리드 (ES-MADRID): 2027-01-01 부터 새 요금이 자동 적용됩니다(4일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 팔마데마요르카 (ES-PALMA): 2027-01-01 부터 새 요금이 자동 적용됩니다(4일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 산탄데르 (ES-SANTANDER): 2027-01-01 부터 새 요금이 자동 적용됩니다(4일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 팜플로나 (ES-PAMPLONA): 2027-01-01 부터 새 요금이 자동 적용됩니다(4일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 알칼라 데 에나레스 (ES-ALCALADEHENARES): 2027-01-01 부터 새 요금이 자동 적용됩니다(4일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 마드리드 자치주 (ES-R-MADRID): 2027-01-01 부터 새 요금이 자동 적용됩니다(4일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 카스티야이레온 (ES-R-CASTILLAYLEON): 2027-01-01 부터 새 요금이 자동 적용됩니다(4일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 발레아레스 제도 (ES-R-BALEARES): 2027-01-01 부터 새 요금이 자동 적용됩니다(4일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 옐로나이프 (CA-YELLOWKNIFE): 2027-01-01 부터 새 요금이 자동 적용됩니다(4일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 사니아(온타리오) (CA-SARNIA): 2027-01-01 부터 새 요금이 자동 적용됩니다(4일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 리우데자네이루 (BR-RIO): 2027-01-01 부터 새 요금이 자동 적용됩니다(4일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 벨루오리존치 (BR-BELOHORIZONTE): 2027-01-01 부터 새 요금이 자동 적용됩니다(4일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 헤시피 (BR-RECIFE): 2027-01-01 부터 새 요금이 자동 적용됩니다(4일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 사우바도르 (BR-SALVADOR): 2027-01-02 부터 새 요금이 자동 적용됩니다(5일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 쿠리치바 (BR-CURITIBA): 2027-01-01 부터 새 요금이 자동 적용됩니다(4일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 나타우 (BR-NATAL): 2027-01-01 부터 새 요금이 자동 적용됩니다(4일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 이타부나 (BR-ITABUNA): 2027-01-09 부터 새 요금이 자동 적용됩니다(12일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 마세이오 (BR-MACEIO): 2027-01-07 부터 새 요금이 자동 적용됩니다(10일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 이바게 (CO-IBAGUE): 2027-01-01 부터 새 요금이 자동 적용됩니다(4일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 라즈그라드 (BG-RAZGRAD): 2027-01-01 부터 새 요금이 자동 적용됩니다(4일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 경남 창녕 (KR-GN-CHANGNYEONG): 2027-01-01 부터 새 요금이 자동 적용됩니다(4일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 슬리벤 (BG-SLIVEN): 2027-01-01 부터 새 요금이 자동 적용됩니다(4일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 빌라가르시아데아로우사 (ES-VILAGARCIA): 2027-01-01 부터 새 요금이 자동 적용됩니다(4일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 바르지냐 (BR-VARGINHA): 2027-01-01 부터 새 요금이 자동 적용됩니다(4일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 소코로 (CO-SOCORRO): 2027-01-01 부터 새 요금이 자동 적용됩니다(4일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 상곤살루 (BR-SAOGONCALO): 2027-01-01 부터 새 요금이 자동 적용됩니다(4일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 실리스트라 (BG-SILISTRA): 2027-01-01 부터 새 요금이 자동 적용됩니다(4일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
+- 자보아탕두스과라라페스 (BR-JABOATAO): 2027-01-01 부터 새 요금이 자동 적용됩니다(4일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.
 
-## 확인되지 않은 요금표 (3건)
+## 확인되지 않은 요금표 (155건)
 
-- 로르카 (ES-LORCA): 아직 공식 자료로 확인하지 못한 참고값입니다.
-- 토레비에하 (ES-TORREVIEJA): 아직 공식 자료로 확인하지 못한 참고값입니다.
-- 이비사 (ES-IBIZA): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 푸저우 (CN-FUZHOU): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 창춘 (CN-CHANGCHUN): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 닝보 (CN-NINGBO): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 하이커우 (CN-HAIKOU): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 자이 (TW-CHIAYI): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 랑선 (VN-LANGSON): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 호아빈 (VN-HOABINH): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 비엣찌 (VN-VIETTRI): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 까마우 (VN-CAMAU): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 달랏(럼동성) (VN-DALAT): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 빈(응에안성) (VN-VINH): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 롱쑤옌(안장성) (VN-LONGXUYEN): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 스마랑 (ID-SEMARANG): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 욕야카르타 (ID-YOGYAKARTA): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 롬복(마타람) (ID-LOMBOK): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 러크나우 (IN-LUCKNOW): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 잠무카슈미르(스리나가르·잠무) (IN-JAMMUKASHMIR): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 마니사 (TR-MANISA): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 하타이 (TR-HATAY): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 테키르다으 (TR-TEKIRDAG): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 시바스 (TR-SIVAS): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 엘라으 (TR-ELAZIG): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 리제 (TR-RIZE): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 으스파르타 (TR-ISPARTA): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 네브셰히르 (TR-NEVSEHIR): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 볼루 (TR-BOLU): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 바트만 (TR-BATMAN): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 마르딘 (TR-MARDIN): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 아드야만 (TR-ADIYAMAN): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 오스마니예 (TR-OSMANIYE): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 카라뷔크 (TR-KARABUK): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 크르크칼레 (TR-KIRIKKALE): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 요즈가트 (TR-YOZGAT): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 토카트 (TR-TOKAT): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 아마스야 (TR-AMASYA): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 시노프 (TR-SINOP): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 카스타모누 (TR-KASTAMONU): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 찬크르 (TR-CANKIRI): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 카라만 (TR-KARAMAN): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 빌레직 (TR-BILECIK): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 얄로바 (TR-YALOVA): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 부르두르 (TR-BURDUR): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 에르진잔 (TR-ERZINCAN): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 귀뮈샤네 (TR-GUMUSHANE): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 아르트빈 (TR-ARTVIN): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 아르다한 (TR-ARDAHAN): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 카르스 (TR-KARS): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 으드르 (TR-IGDIR): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 아으르 (TR-AGRI): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 무슈 (TR-MUS): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 비틀리스 (TR-BITLIS): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 빈괼 (TR-BINGOL): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 툰젤리 (TR-TUNCELI): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 시이르트 (TR-SIIRT): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 슈르낙 (TR-SIRNAK): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 학카리 (TR-HAKKARI): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 크르클라렐리 (TR-KIRKLARELI): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 킬리스 (TR-KILIS): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 포트사이드 (EG-PORTSAID): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 파이윰 (EG-FAIYUM): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 카프르엘셰이크 (EG-KAFRELSHEIKH): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 케나 (EG-QENA): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 베드퍼드 (GB-BEDFORD): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 볼턴 (GB-BOLTON): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 뉴캐슬어폰타인 (GB-NEWCASTLE): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 펨브로크셔(하버퍼드웨스트·텐비) (GB-PEMBROKESHIRE): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 타란토 (IT-TARANTO): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 아르차케나 (IT-ARZACHENA): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 포르테데이마르미 (IT-FORTEDEIMARMI): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 브레사노네 (IT-BRESSANONE): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 아그리젠토 (IT-AGRIGENTO): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 스트레사 (IT-STRESA): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 메라노 (IT-MERANO): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 체세나 (IT-CESENA): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 벨라리아이제아마리나 (IT-BELLARIAIGEAMARINA): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 알레산드리아 (IT-ALESSANDRIA): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 마사 (IT-MASSA): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 크로토네 (IT-CROTONE): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 노바라 (IT-NOVARA): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 브린디시 (IT-BRINDISI): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 체세나티코 (IT-CESENATICO): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 시르미오네 (IT-SIRMIONE): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 카오를레 (IT-CAORLE): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 카라라 (IT-CARRARA): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 피옴비노 (IT-PIOMBINO): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 체르비아 (IT-CERVIA): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 코르티나담페초 (IT-CORTINADAMPEZZO): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 포르토페라이오 (IT-PORTOFERRAIO): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 산조반니로톤도 (IT-SANGIOVANNIROTONDO): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 그로세토 (IT-GROSSETO): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 아시시 (IT-ASSISI): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 포자 (IT-FOGGIA): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 캄포바소 (IT-CAMPOBASSO): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 마체라타 (IT-MACERATA): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 코르토나 (IT-CORTONA): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 우르비노 (IT-URBINO): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 메시나 (IT-MESSINA): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 알벤가 (IT-ALBENGA): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 파비아 (IT-PAVIA): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 베네벤토 (IT-BENEVENTO): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 사사리 (IT-SASSARI): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 카탄차로 (IT-CATANZARO): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 카르보니아 (IT-CARBONIA): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 누오로 (IT-NUORO): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 코미소 (IT-COMISO): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 토르톨리 (IT-TORTOLI): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 베르첼리 (IT-VERCELLI): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 아스콜리피체노 (IT-ASCOLIPICENO): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 카세르타 (IT-CASERTA): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 아벨리노 (IT-AVELLINO): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 고리치아 (IT-GORIZIA): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 비보발렌티아 (IT-VIBOVALENTIA): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 타자·아르마디타자(리구리아) (IT-TAGGIA): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 구비오 (IT-GUBBIO): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 카스텔람마레디스타비아 (IT-CASTELLAMMARE): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 비드고슈치 (PL-BYDGOSZCZ): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 키웨스트 (US-KEYWEST): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 솔트레이크시티 (US-SALTLAKE): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 피츠버그 (US-PITTSBURGH): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 리틀록 (US-LITTLEROCK): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 오클라호마시티 (US-OKLAHOMACITY): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 시러큐스 (US-SYRACUSE): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 케레타로 (MX-QUERETARO): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 캄페체 (MX-CAMPECHE): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 콜리마·비야데알바레스 (MX-COLIMA): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 만사니요 (MX-MANZANILLO): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 테코만 (MX-TECOMAN): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 치와와 (MX-CHIHUAHUA): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 노부암부르구 (BR-NOVOHAMBURGO): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 구아룰류스 (BR-GUARULHOS): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 바우루 (BR-BAURU): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 고베르나도르발라다리스 (BR-GOVERNADORVALADARES): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 상루이스 (BR-SAOLUIS): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 포르투벨류 (BR-PORTOVELHO): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 산타로사 (AR-SANTAROSA): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 카타마르카 (AR-CATAMARCA): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 산니콜라스 (AR-SANNICOLAS): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 네이피어·헤이스팅스 (NZ-HAWKESBAY): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 마라케시 (MA-MARRAKECH): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 아스타나 (KZ-ASTANA): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 외스케멘(우스티카메노고르스크) (KZ-OSKEMEN): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 부저우 (RO-BUZAU): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 오라데아 (RO-ORADEA): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 갈라치 (RO-GALATI): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 피아트라네암츠 (RO-PIATRANEAMT): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 모스타르 (BA-MOSTAR): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 카르타헤나 (CO-CARTAGENA): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 마니살레스 (CO-MANIZALES): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 파스토 (CO-PASTO): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 몬테리아 (CO-MONTERIA): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 부가 (CO-BUGA): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 시파키라 (CO-ZIPAQUIRA): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 과야킬 (EC-GUAYAQUIL): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 로하 (EC-LOJA): 아직 공식 자료로 확인하지 못한 참고값입니다.
+- 산토도밍고 (EC-SANTODOMINGO): 아직 공식 자료로 확인하지 못한 참고값입니다.
 
-## 뉴스: 요금 변경 보도 (10건)
+## 예정 변경이 시행됨 (정리 필요) (2건)
 
-- 싱가포르 (SG-SINGAPORE): ComfortDelGro to raise its taxi fares come March 2022, Singapore News (2026-12-10)
-  https://news.google.com/rss/articles/CBMikwFBVV95cUxNRy10YmxScXAwTXJrU3FhMEd5UENvdWdjZklrZS0teTh0WldxVjcwTnY0V2xlRFZfMzFmSU04Umttdzl6TmVWeVVuaEVyTkVpUHVmZ1JXYmVMREoxLTB3ZDEzQVFpQ01YeFM5aEFYT0xmSkFJaVJYcEJqMThjUW03emNuTVhVU2pkZ0RVdUVhc2s1Ync?oc=5
-- 두바이 (AE-DUBAI): Dubai marine transport guide 2026: Ferry, abra, water taxi and water bus routes, fares and timings (2026-12-07)
-  https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdERaeWlURHE4UlM2aUFhUDVXZDVFdGk2TXlDT2hxdlBtajI5NEZzTGhuRkFLV0NQdGttbHppY2tXYW9EaGEtRDUxUl96eEtDNnNEVE1FSVl5bE51Mm5XeUdoZG9vM1U3S2Z4emZRVmxxTV9XN3pNSXY5UWtqUlhwWFhjVU5MeTU4ejZfYjU5RFBOQWgyS3kzcEtqZWRCQkJyWWRmdUx4SFV2UTc0TDlUOWd1dG1BS3d3b3NHSlZUMzA3NFc2TEQ1ZExDamYydkxSZDZR0gHuAUFVX3lxTE1UMm1oVjRxdWtFYVRWUTdOM2RKQWo4MUhYaFB5aXNFN0cycHFua1dVOV9IOURZdXNZNENIYk5BaDlXX0NXbml4X3A5a3gtbmRCUExoUWJ3ZG9faE5QWlprclFpVUFUTzFocWN6RklvTGJtUXRPcGhUQVRWaVhhclNrSm53Ym9kNGQzS0FIcDV2Rng3QTlaaDJ1MGIyTjkwenVROW9WU1pweGNDVVp5SWpSYk16eUtTT0JSLVRyRW9jTEFjSTI0V3hNZGVkcl9kNy1jcUVwOGlKTklVclhWUFZlQUZRVndWY3I3VVFyWXc?oc=5
-- 비고 (ES-VIGO): Aprobada una subida del 5,8 % en los taxis de Vigo (2026-12-06)
-  https://news.google.com/rss/articles/CBMirAFBVV95cUxQX1k5anpMZHF5czR6RFlUV2JIQjd2YWFLcDRjanVJU1ducURwQnJTMTdCdW10YUFYWlNxOU50Nk9IdTFHQUdpSElsUTI0MlUtY2pReXdzVHAtcEpHeG81Yk1jdEJGM05TS1U1U2tmVklwUXZVTUJBWTVxZE5LRkdQbk9lbXRGX2l2bnRUY0xKY1RSY004cVVZeXItVE80TEFaYVIwUlVhT2txei1J0gHIAUFVX3lxTE9xTGEwSW94WU1scXhmZ0pTcWMxX3pmZVlrdG1STGNPMko4bFQ0OFlNSi1OcVJjUDJVMFlqRVNxcDZJWEY0YnVfMGxoWmJ1VXpZMHFWS0JmNjdZX05tZ0ZLM3NkRXhBanRtemhIZS1MdUROcWxDT3FTaGVwVVRkWWZWelBLT3NMZlpaMnFacFNfZU5OOE0xM281aUVaVFVucjNtNVQ4a0d6bFV0di1oYmtnSnJoc1FTd0lEMjBHWm5sTTV1NEZ1b3Q5?oc=5
-- 마이애미 (US-MIAMI): Tesla (TSLA) launches Cybercab robotaxi in Miami with a $5 flat fare and a 300-car fleet (2026-12-13)
-  https://news.google.com/rss/articles/CBMiwwFBVV95cUxObUxleERHZW9OQUgyRFhGREFNeGhGZS1tR1pwT1k0VFJZUEV5dTRWQ1hrU04zTTlHbUpaZm8yOWI5RTYycUhSRTc3TkZaUXlqbjVRWFQ4azlCWHN4QTA0LTB5NlJIUENOdHpfM1d6ZENrUWctZm53Y09sM2tDUS1uaFpsQ3YyallqUUlGOHRRTjNLQ3RuZkUtWlhCVDJTa3ZIb2VGMHd3c3JrZkNtSWZwZThCckJ3QUdZM2pRNXg3U2dxTFk?oc=5
-- 마이애미 (US-MIAMI): How much does it cost to travel in the new Cybercabs in Miami? Tesla reveals the fare (2026-12-10)
-  https://news.google.com/rss/articles/CBMivgFBVV95cUxOZXM2MFZMY1BfYzRyQ1JXRWZuVnNqZWdnWkxDU2RLRTkxNjNidVJBd0o4WnpVdjhLaFkxU244R09vQzdJdjlaQ3lmZXhiUmpvX25tZVdBVUFQdjBZSXduZEJvcURMVnlXbU5RSFkycHFST2dJWHpOckZSWm9sU3czV0tycURzSGZ0NWY5bFNtelpwaFBYUDh4Rk96RHhkQk13Slg4UXFiaWIyUU5OSmVVWERycV9TVGFZY01rQldn?oc=5
-- 마이애미 (US-MIAMI): Tesla Robotaxi Launches Driverless Rides in Miami With $5 Fare (2026-12-13)
-  https://news.google.com/rss/articles/CBMifkFVX3lxTE9EQ29uY2N0bDJyY0VSeXBxNU84SDZwOEtQc04wVEFNUWJqeGZEd2RIcGtzSU40UzVvRU9zZHV1NmxMVVdOX19yWXY5MHgxSTBzdjduU1BnS3A5aWRxVTBHajExX0Y0MjhvTXl4SFAyUklxdGdpNWF2aXh0bzFYdw?oc=5
-- 밴쿠버 (CA-VANCOUVER): Anger surges against Uber during Metro Vancouver transit shutdown as taxis pledge fair fares (2026-12-08)
-  https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRmVmUHRPSlI0QUUwTUEyRTUycEZzcnFWWlFwYlNjdlZMUXpyd3RIUy1JRXBaZHlwdnM0UHZvQ1VFaHR6d2VxaWp1TWxhZXBwd3VLSmVnMnVCWmdEeGdoR2RQT2lUR1FMTDZxUHpmRFFGME10QU9LN1F2N0RydDRwTEpIVTAxV0RzWGNn?oc=5
-- 코르도바 (AR-CORDOBA): El taxi subirá un 4% en Córdoba en 2027: estas son las nuevas tarifas (2026-12-09)
-  https://news.google.com/rss/articles/CBMingFBVV95cUxNdHB2ckxZeUcwOWNXcEJZbHJNcndsVEh2QUNkZWdiSElic25qY2VseGdZanl4cHBRZWtSV0VvSlZGMnM1ZmtwN1lNeWNHQzgtTlp3QzRWODJxNE9PTkEwa3NJQ2I3bXNOMVhra2NId25haDV1ZXBJM194N1hRUkt6MHBkd2ZkSTRkNXUzVWhpRVVHd2IwM2FFa0s4VEJFZ9IBowFBVV95cUxNeTVzLWdnSTBtYmRPaGR3OWxUeUMtcmVzNTMzTUVudTFpV2lQQ1p2M2lKOC1uYzZtZlloT21ReWZEY0FlcmV5eUZic3lFM3MwZjZXWWRvX2JzS2JxekF4eDVPRkdRSHd2d1ZpdVZvVkIwaU1KQjR5VWNyX0VVLUhUQ1Jwb2sxRVdSRFNXUHFLdDJsUXNocmRBQWFsRFNiSkVyMm80?oc=5
-- 코르도바 (AR-CORDOBA): Taxi en Córdoba 2027: nuevas tarifas, precios y suplementos (2026-12-10)
-  https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVV3JmU05adVlKSXFuY2wweGlFQlZvYVhoTkxiN293Q000bG83TGR1bzdZSnZ3bm80Vy1wVUpzTzdudEUzUzFCTTJMakNjcFBkSUk2bURYZTgtWms?oc=5
-- 민스크 (BY-MINSK): “There’s Barely Enough Left for Food.” Belarusian Taxi Drivers Complain About Yandex Go Fares (2026-12-10)
-  https://news.google.com/rss/articles/CBMitAFBVV95cUxQcWZXSi03cjR5akVuY2VLNWRQNUZFWHd3OExPelFWYjFsMWhzR054OVpNaWd5enlfaU5qT2x0Q1VXQXZGanZnQ3FiSzZhOEdKRmd4cGo3cW5QOUYxM1NpeVo1SzQ4RVN3R2h4TVN3YzNKbXJpRUlYMWhBV1hDVUxtdUpURU91UUhoQXJxemFDTUZjajljZmJBRlB6cWZhaGE0X2p6Z1hLUlRfeTJIYWdqT2lvUHTSAboBQVVfeXFMTkJzcWU2QUZicm9IWHZKWXZvakU0eGZNSVQyQ0E0Q1A3UnNWQ3pheUpFUHpKMUh4UmtpSUNFUDRpMFU0dU1WRkpINUR2M1pqTXUxTUlEeFIxZkpzRl9sT0lodjVkc2RlZHYzTWxvem8tVFkxYUJ5MUVSY2s0RVo4NEtrSFNTUWlhajdtN3BWa21YRmc4TC04TFI5ZkE4WWs0V2lBMDJTX2I4Q0t3alVKTEVGdlpCbzk1RXB3?oc=5
+- 라돔 (PL-RADOM): 2026-12-25 예정 변경이 시행됐습니다. 요금표 본문에 합치고 upcoming 에서 지우세요.
+- 워싱턴 D.C. (US-DC): 2026-12-26 예정 변경이 시행됐습니다. 요금표 본문에 합치고 upcoming 에서 지우세요.
+
+## 출처 문서가 바뀜 (1건)
+
+- 스코페 (MK-SKOPJE): 출처 문서의 내용이 지난번과 다릅니다.
+  https://docs.google.com/document/d/1moBITG4f6cHvcPMkisP-2Fm8lvHuCIQU/export?format=pdf
+
+## 출처에 접속할 수 없음 (2건)
+
+- 니코시아 (CY-NICOSIA): 4주 연속 실패 (HTTP 403). 주소가 바뀌었는지 확인하세요.
+  https://www.cylaw.org/KDP/data/2022_1_293.pdf
+- 킹스타운 (VC-KINGSTOWN): 4주 연속 실패 (UNABLE_TO_VERIFY_LEAF_SIGNATURE). 주소가 바뀌었는지 확인하세요.
+  https://www.gov.vc/images/pdf_documents/Approval_for_Bus_and_Taxi_Fares_SVG.pdf
 
 ## 돌아가며 다시 확인 (매주) (10건)
 
-- 런던 (GB-LONDON): 마지막 확인 2026-11-21. 지금도 같은 요금인지 공식 자료로 확인하세요.
-  https://tfl.gov.uk/modes/taxis-and-minicabs/taxi-fares/tariffs
-- 하노이 (VN-HANOI): 마지막 확인 2026-11-21. 지금도 같은 요금인지 공식 자료로 확인하세요.
-  https://g7taxi.vn/bang-gia-cuoc-taxi-g7/
-- 마드리드 (ES-MADRID): 마지막 확인 2026-11-21. 지금도 같은 요금인지 공식 자료로 확인하세요.
-  https://www.bocm.es/boletin/CM_Orden_BOCM/2025/12/03/BOCM-20251203-38.PDF
-- 토론토 (CA-TORONTO): 마지막 확인 2026-11-21. 지금도 같은 요금인지 공식 자료로 확인하세요.
-  https://www.toronto.ca/legdocs/municode/toronto-code-546.pdf
-- 시드니 (AU-SYDNEY): 마지막 확인 2026-11-21. 지금도 같은 요금인지 공식 자료로 확인하세요.
-  https://transportnsw.info/travel-info/ways-to-get-around/taxi-hire-vehicle/rank-hail-taxi-fares-charges
-- 멜버른 (AU-MELBOURNE): 마지막 확인 2026-11-21. 지금도 같은 요금인지 공식 자료로 확인하세요.
-  https://safetransport.vic.gov.au/on-the-road/cpv-driver-accreditation/fares-and-levies/
-- 후쿠오카 (JP-FUKUOKA): 마지막 확인 2026-11-21. 지금도 같은 요금인지 공식 자료로 확인하세요.
-  https://wwwtb.mlit.go.jp/kyushu/content/000374925.pdf
-- 샌프란시스코 (US-SF): 마지막 확인 2026-11-21. 지금도 같은 요금인지 공식 자료로 확인하세요.
-  https://www.sfmta.com/getting-around/taxi/taxi-fares
-- 로마 (IT-ROME): 마지막 확인 2026-11-21. 지금도 같은 요금인지 공식 자료로 확인하세요.
-  https://www.comune.roma.it/web-resources/cms/documents/TariffarioTaxi_giugno2026.pdf
-- 베를린 (DE-BERLIN): 마지막 확인 2026-11-21. 지금도 같은 요금인지 공식 자료로 확인하세요.
-  https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/gvbl/g22520606.pdf
+- 두바이 (AE-DUBAI): 마지막 확인 2026-11-21. 지금도 같은 요금인지 공식 자료로 확인하세요.
+  https://www.rta.ae/wps/portal/rta/ae/home/promotion/taxi-fare
+- 경남 창원·김해 외 5곳 (KR-GN-CHANGWON): 마지막 확인 2026-11-21. 지금도 같은 요금인지 공식 자료로 확인하세요.
+  https://miryang.go.kr/web/index.do?mnNo=50305000000
+- 경남 양산 (KR-GN-YANGSAN): 마지막 확인 2026-11-21. 지금도 같은 요금인지 공식 자료로 확인하세요.
+  https://v.daum.net/v/20260625202457752
+- 경남 함안·합천 외 2곳 (KR-GN-HAMAN): 마지막 확인 2026-11-21. 지금도 같은 요금인지 공식 자료로 확인하세요.
+  https://www.idomin.com/news/articleView.html?idxno=2015711
+- 맨체스터 (GB-MANCHESTER): 마지막 확인 2026-11-21. 지금도 같은 요금인지 공식 자료로 확인하세요.
+  https://www.manchester.gov.uk/taxis-and-private-hire/taxi-and-private-hire-passenger-information/taxi-fares-and-charges/public-taxi-fares-and-charges
+- 밴쿠버 (CA-VANCOUVER): 마지막 확인 2026-11-21. 지금도 같은 요금인지 공식 자료로 확인하세요.
+  https://www.ptboard.bc.ca/rule-9-common-rate-metro-vancouver
+- 가오슝 (TW-KAOHSIUNG): 마지막 확인 2026-11-21. 지금도 같은 요금인지 공식 자료로 확인하세요.
+  https://www.nownews.com/news/6554804
+- 경북 포항·경주 외 3곳 (KR-GB-POHANG): 마지막 확인 2026-11-21. 지금도 같은 요금인지 공식 자료로 확인하세요.
+  https://www.pohang.go.kr/portal/board/post/view.do?idx=1015665&bcIdx=100&mid=0201010000
+- 경북 칠곡·의성 외 4곳 (KR-GB-CHILGOK): 마지막 확인 2026-11-21. 지금도 같은 요금인지 공식 자료로 확인하세요.
+  https://www.kbmaeil.com/article/20260113500274
+- 경북 김천 (KR-GB-GIMCHEON): 마지막 확인 2026-11-21. 지금도 같은 요금인지 공식 자료로 확인하세요.
+  https://v.daum.net/v/20260102112520864
 
-## 이번에 읽지 못한 출처 (115곳)
+## 이번에 읽지 못한 출처 (847곳)
 
 자동 접속을 막는 사이트가 많습니다. 4주 연속 실패하면 위 목록에 올라옵니다.
 
-- KR-BUSAN: UND_ERR_CONNECT_TIMEOUT (6회째)
-- KR-DAEGU: UND_ERR_CONNECT_TIMEOUT (1회째)
-- KR-GN-CHANGWON: UND_ERR_CONNECT_TIMEOUT (3회째)
-- KR-GN-HAMAN: UNABLE_TO_VERIFY_LEAF_SIGNATURE (6회째)
-- KR-JN-GANGJIN: UND_ERR_CONNECT_TIMEOUT (5회째)
-- KR-JN-SINAN: HTTP 403 (5회째)
-- CN-SHENZHEN: ERR_SSL_BAD_ECPOINT (6회째)
-- CN-CHONGQING: ETIMEDOUT (4회째)
-- CN-HANGZHOU: HTTP 404 (2회째)
-- CN-TIANJIN: HTTP 403 (4회째)
-- CN-XIAN: ETIMEDOUT (4회째)
-- CN-ZHENGZHOU: HTTP 403 (4회째)
-- CN-QINGDAO: ETIMEDOUT (1회째)
-- ID-BALI: HTTP 429 (4회째)
-- TR-KONYA: HTTP 403 (4회째)
-- GB-LONDON: HTTP 403 (5회째)
-- GB-MANCHESTER: HTTP 403 (6회째)
-- GB-BELFAST: HTTP 500 (1회째)
-- FR-LYON: UND_ERR_SOCKET (5회째)
-- FR-LILLE: HTTP 404 (4회째)
-- FR-BORDEAUX: HTTP 404 (4회째)
-- FR-NICE: UND_ERR_SOCKET (4회째)
-- FR-NANTES: UND_ERR_SOCKET (4회째)
-- FR-STRASBOURG: UND_ERR_SOCKET (4회째)
-- FR-MONTPELLIER: HTTP 404 (4회째)
-- FR-RENNES: UND_ERR_SOCKET (4회째)
-- FR-GRENOBLE: UND_ERR_SOCKET (4회째)
-- DE-BREMEN: HTTP 403 (4회째)
-- CH-ZURICH: UND_ERR_CONNECT_TIMEOUT (1회째)
-- ES-GRANADA: UND_ERR_CONNECT_TIMEOUT (1회째)
-- RU-MOSCOW: HTTP 403 (6회째)
-- RU-STPETERSBURG: HTTP 403 (4회째)
-- RU-YEKATERINBURG: HTTP 403 (4회째)
-- RU-NOVOSIBIRSK: HTTP 403 (4회째)
-- RU-KAZAN: HTTP 403 (4회째)
-- US-CHICAGO: HTTP 403 (6회째)
-- US-CHARLOTTE: HTTP 403 (3회째)
-- US-SANANTONIO: HTTP 403 (4회째)
-- MX-CDMX: HTTP 429 (1회째)
-- AR-BUENOSAIRES: ECONNRESET (2회째)
-- CL-SANTIAGO: HTTP 429 (1회째)
-- AU-CANBERRA: HTTP 999 (1회째)
-- AU-DARWIN: HTTP 403 (4회째)
-- ET-ADDIS-ABABA: HTTP 429 (3회째)
-- CD-KINSHASA: HTTP 403 (4회째)
-- CG-BRAZZAVILLE: HTTP 403 (4회째)
-- AO-LUANDA: HTTP 403 (4회째)
-- MZ-MAPUTO: HTTP 403 (4회째)
-- MG-ANTANANARIVO: HTTP 403 (4회째)
-- GA-LIBREVILLE: HTTP 403 (4회째)
-- BW-GABORONE: ECONNREFUSED (2회째)
-- MA-CASABLANCA: HTTP 403 (4회째)
-- NG-ABUJA: HTTP 403 (4회째)
-- SN-DAKAR: HTTP 403 (4회째)
-- CM-DOUALA: HTTP 403 (4회째)
-- BJ-COTONOU: HTTP 403 (2회째)
-- MR-NOUAKCHOTT: HTTP 403 (4회째)
-- SL-FREETOWN: HTTP 403 (3회째)
-- LA-VIENTIANE: HTTP 403 (4회째)
-- BD-DHAKA: HTTP 403 (2회째)
-- KZ-ALMATY: HTTP 403 (1회째)
-- KG-BISHKEK: HTTP 403 (4회째)
-- PR-SAN-JUAN: HTTP 403 (4회째)
-- SI-LJUBLJANA: HTTP 403 (4회째)
-- MD-CHISINAU: HTTP 403 (4회째)
-- GE-TBILISI: HTTP 403 (4회째)
-- EC-QUITO: HTTP 403 (1회째)
-- KW-KUWAIT: HTTP 403 (4회째)
-- CY-NICOSIA: HTTP 403 (3회째)
-- PE-LIMA: HTTP 403 (4회째)
-- VE-CARACAS: HTTP 403 (4회째)
-- SR-PARAMARIBO: HTTP 503 (4회째)
-- GT-GUATEMALA: HTTP 503 (2회째)
-- HN-TEGUCIGALPA: HTTP 503 (4회째)
-- SV-SANSALVADOR: HTTP 503 (4회째)
-- NI-MANAGUA: HTTP 503 (4회째)
-- BZ-BELIZECITY: HTTP 503 (4회째)
-- DO-SANTO-DOMINGO: HTTP 503 (4회째)
-- TT-PORT-OF-SPAIN: HTTP 503 (4회째)
-- CU-HAVANA: HTTP 503 (4회째)
-- HT-PORT-AU-PRINCE: HTTP 503 (4회째)
-- VC-KINGSTOWN: UNABLE_TO_VERIFY_LEAF_SIGNATURE (3회째)
-- AG-ST-JOHNS: HTTP 429 (1회째)
-- CW-WILLEMSTAD: HTTP 403 (4회째)
-- VI-CHARLOTTE-AMALIE: HTTP 403 (4회째)
-- PK-KARACHI: HTTP 503 (4회째)
-- AF-KABUL: HTTP 503 (4회째)
-- IR-TEHRAN: HTTP 503 (4회째)
-- IQ-BAGHDAD: HTTP 503 (4회째)
-- SY-DAMASCUS: HTTP 503 (4회째)
-- YE-SANAA: HTTP 403 (4회째)
-- PS-RAMALLAH: HTTP 503 (4회째)
-- LI-VADUZ: HTTP 503 (4회째)
-- SM-SAN-MARINO: HTTP 503 (4회째)
-- MW-LILONGWE: HTTP 403 (4회째)
-- GQ-MALABO: HTTP 403 (4회째)
-- ST-SAO-TOME: HTTP 503 (4회째)
-- KH-PHNOM-PENH: HTTP 503 (4회째)
-- TL-DILI: HTTP 503 (4회째)
-- VU-PORT-VILA: HTTP 503 (4회째)
-- NC-NOUMEA: UND_ERR_CONNECT_TIMEOUT (4회째)
-- FM-KOLONIA: HTTP 503 (4회째)
-- EE-TALLINN: HTTP 403 (4회째)
-- LT-VILNIUS: 응답 없음(시간 초과) (4회째)
-- CI-ABIDJAN: HTTP 429 (1회째)
-- GH-ACCRA: HTTP 429 (1회째)
-- LY-TRIPOLI: HTTP 403 (4회째)
-- NE-NIAMEY: HTTP 403 (4회째)
-- GN-CONAKRY: HTTP 403 (4회째)
-- AX-MARIEHAMN: HTTP 403 (1회째)
-- GL-NUUK: HTTP 403 (4회째)
-- AS-PAGO-PAGO: HTTP 404 (1회째)
-- SH-JAMESTOWN: HTTP 403 (4회째)
-- SJ-LONGYEARBYEN: HTTP 403 (4회째)
-- TV-FUNAFUTI: HTTP 403 (4회째)
+- KR-BUSAN: UND_ERR_CONNECT_TIMEOUT (1회째)
+- KR-DAEGU: UND_ERR_CONNECT_TIMEOUT (2회째)
+- KR-JN-GANGJIN: UND_ERR_CONNECT_TIMEOUT (6회째)
+- KR-JN-HAENAM: UND_ERR_CONNECT_TIMEOUT (1회째)
+- KR-JN-BOSEONG: UND_ERR_CONNECT_TIMEOUT (1회째)
+- CN-SHENZHEN: ECONNRESET (7회째)
+- CN-CHONGQING: ETIMEDOUT (5회째)
+- CN-HANGZHOU: HTTP 404 (3회째)
+- CN-TIANJIN: HTTP 403 (5회째)
+- CN-XIAN: ETIMEDOUT (5회째)
+- CN-ZHENGZHOU: HTTP 403 (5회째)
+- CN-FOSHAN: ETIMEDOUT (1회째)
+- CN-XIAMEN: ETIMEDOUT (1회째)
+- CN-FUZHOU: HTTP 420 (1회째)
+- CN-CHANGCHUN: ETIMEDOUT (1회째)
+- CN-WENZHOU: UND_ERR_CONNECT_TIMEOUT (1회째)
+- CN-GUIYANG: ETIMEDOUT (1회째)
+- CN-NINGBO: UND_ERR_CONNECT_TIMEOUT (1회째)
+- CN-HAIKOU: ETIMEDOUT (1회째)
+- ID-BALI: HTTP 429 (5회째)
+- IN-CHANDIGARH: HTTP 403 (1회째)
+- TR-KONYA: HTTP 403 (5회째)
+- TR-KAYSERI: HTTP 403 (1회째)
+- GB-LONDON: HTTP 403 (6회째)
+- GB-MANCHESTER: HTTP 403 (7회째)
+- GB-PORTSMOUTH: UND_ERR_SOCKET (1회째)
+- GB-CARDIFF: HTTP 403 (1회째)
+- GB-ABERDEEN: UNABLE_TO_VERIFY_LEAF_SIGNATURE (1회째)
+- GB-PRESTON: HTTP 403 (1회째)
+- GB-BLACKPOOL: UND_ERR_CONNECT_TIMEOUT (1회째)
+- GB-SUNDERLAND: HTTP 403 (1회째)
+- GB-EXETER: HTTP 403 (1회째)
+- GB-MAIDSTONE: HTTP 403 (1회째)
+- GB-BLACKBURN: UND_ERR_CONNECT_TIMEOUT (1회째)
+- GB-MEDWAY: ECONNRESET (1회째)
+- GB-STOKE: HTTP 404 (1회째)
+- GB-SWANSEA: HTTP 403 (1회째)
+- GB-BOLTON: HTTP 404 (1회째)
+- GB-WOLVERHAMPTON: HTTP 403 (1회째)
+- GB-NEWFOREST: HTTP 403 (1회째)
+- GB-HORSHAM: HTTP 403 (1회째)
+- GB-WORTHING: HTTP 404 (1회째)
+- GB-FAREHAM: HTTP 404 (1회째)
+- GB-DORSET: HTTP 403 (1회째)
+- GB-LOWESTOFT: HTTP 405 (1회째)
+- GB-FELIXSTOWE: HTTP 405 (1회째)
+- GB-CHARNWOOD: HTTP 429 (1회째)
+- GB-HART: HTTP 403 (1회째)
+- GB-WEALDEN: HTTP 403 (1회째)
+- GB-TONBRIDGEMALLING: ECONNRESET (1회째)
+- GB-AMBERVALLEY: UND_ERR_CONNECT_TIMEOUT (1회째)
+- GB-BURNLEY: HTTP 502 (1회째)
+- GB-OADBYWIGSTON: HTTP 429 (1회째)
+- GB-STOCKTON: HTTP 403 (1회째)
+- GB-EASTRENFREWSHIRE: HTTP 403 (1회째)
+- GB-WOKING: HTTP 403 (1회째)
+- GB-GREATYARMOUTH: HTTP 403 (1회째)
+- GB-UTTLESFORD: HTTP 403 (1회째)
+- GB-TUNBRIDGEWELLS: HTTP 403 (1회째)
+- GB-BRECKLAND: HTTP 403 (1회째)
+- GB-SOUTHAYRSHIRE: HTTP 403 (1회째)
+- GB-REDCARCLEVELAND: HTTP 403 (1회째)
+- GB-SOUTHTYNESIDE: HTTP 403 (1회째)
+- GB-PERTHKINROSS: HTTP 403 (1회째)
+- GB-BASILDON: HTTP 403 (1회째)
+- GB-CHELTENHAM: HTTP 403 (1회째)
+- GB-WEYMOUTH: HTTP 403 (1회째)
+- GB-WILTSHIRE: HTTP 403 (1회째)
+- GB-FIFE: HTTP 403 (1회째)
+- GB-TORRIDGE: HTTP 403 (1회째)
+- GB-BOSTON: HTTP 403 (1회째)
+- GB-DUMFRIESGALLOWAY: HTTP 403 (1회째)
+- FR-PARIS: HTTP 404 (1회째)
+- FR-LYON: UND_ERR_SOCKET (6회째)
+- FR-NICE: UND_ERR_SOCKET (5회째)
+- FR-NANTES: UND_ERR_SOCKET (5회째)
+- FR-STRASBOURG: UND_ERR_SOCKET (5회째)
+- FR-RENNES: UND_ERR_SOCKET (5회째)
+- FR-GRENOBLE: UND_ERR_SOCKET (5회째)
+- FR-JURA: UND_ERR_SOCKET (1회째)
+- FR-PUY-DE-DOME: UND_ERR_SOCKET (1회째)
+- FR-VAR: UND_ERR_SOCKET (1회째)
+- FR-ALLIER: UND_ERR_SOCKET (1회째)
+- DE-HAMBURG: UND_ERR_CONNECT_TIMEOUT (1회째)
+- DE-BREMEN: HTTP 403 (5회째)
+- DE-WUPPERTAL: HTTP 403 (1회째)
+- DE-BONN: HTTP 503 (1회째)
+- DE-AACHEN: UND_ERR_CONNECT_TIMEOUT (1회째)
+- DE-KREIS-GUETERSLOH: UND_ERR_CONNECT_TIMEOUT (1회째)
+- DE-ERFURT: UND_ERR_CONNECT_TIMEOUT (1회째)
+- DE-ULM: HTTP 403 (1회째)
+- DE-BREMERHAVEN: HTTP 403 (1회째)
+- DE-HANAU: ERR_TLS_CERT_ALTNAME_INVALID (1회째)
+- DE-WILHELMSHAVEN: HTTP 404 (1회째)
+- DE-LK-NORDWESTMECKLENBURG: UND_ERR_CONNECT_TIMEOUT (1회째)
+- DE-LK-STENDAL: UND_ERR_CONNECT_TIMEOUT (1회째)
+- DE-PETERSBERG: UND_ERR_CONNECT_TIMEOUT (1회째)
+- DE-LK-ROSTOCK: UND_ERR_CONNECT_TIMEOUT (1회째)
+- BE-LIEGE: UND_ERR_CONNECT_TIMEOUT (1회째)
+- BE-WALLONIA: UND_ERR_CONNECT_TIMEOUT (1회째)
+- CH-ZURICH: UND_ERR_CONNECT_TIMEOUT (2회째)
+- IT-VERONA: UND_ERR_SOCKET (1회째)
+- IT-UDINE: HTTP 403 (1회째)
+- IT-FORLI: UND_ERR_SOCKET (1회째)
+- IT-LODI: HTTP 403 (1회째)
+- IT-PRATO: UND_ERR_CONNECT_TIMEOUT (1회째)
+- IT-CATTOLICA: 응답 없음(시간 초과) (1회째)
+- IT-JESOLO: HTTP 403 (1회째)
+- IT-PARMA: HTTP 403 (1회째)
+- IT-LIGNANOSABBIADORO: UND_ERR_CONNECT_TIMEOUT (1회째)
+- IT-PORDENONE: UND_ERR_CONNECT_TIMEOUT (1회째)
+- IT-POTENZA: HTTP 403 (1회째)
+- IT-DESENZANODELGARDA: UND_ERR_SOCKET (1회째)
+- IT-SALERNO: HTTP 503 (1회째)
+- IT-TRAPANI: ETIMEDOUT (1회째)
+- IT-CHIANCIANOTERME: UND_ERR_CONNECT_TIMEOUT (1회째)
+- ES-MOLINADESEGURA: UND_ERR_CONNECT_TIMEOUT (1회째)
+- ES-PAMPLONA: UND_ERR_CONNECT_TIMEOUT (1회째)
+- ES-YECLA: HPE_INVALID_HEADER_TOKEN (1회째)
+- ES-ALBACETE: UND_ERR_CONNECT_TIMEOUT (1회째)
+- ES-TERRASSA: UND_ERR_CONNECT_TIMEOUT (1회째)
+- PL-WROCLAW: UND_ERR_CONNECT_TIMEOUT (1회째)
+- RU-MOSCOW: HTTP 403 (7회째)
+- RU-STPETERSBURG: HTTP 403 (5회째)
+- RU-YEKATERINBURG: HTTP 403 (5회째)
+- RU-ROSTOV: HTTP 403 (1회째)
+- RU-CHELYABINSK: HTTP 403 (1회째)
+- RU-OMSK: HTTP 403 (1회째)
+- RU-VLADIVOSTOK: HTTP 403 (1회째)
+- RU-VOLGOGRAD: HTTP 403 (1회째)
+- RU-TYUMEN: HTTP 403 (1회째)
+- RU-NIZHNYNOVGOROD: HTTP 403 (1회째)
+- RU-IRKUTSK: HTTP 403 (1회째)
+- RU-KHABAROVSK: HTTP 403 (1회째)
+- RU-BARNAUL: HTTP 403 (1회째)
+- RU-TOMSK: HTTP 403 (1회째)
+- RU-ORENBURG: HTTP 403 (1회째)
+- RU-TOLYATTI: HTTP 403 (1회째)
+- RU-MAKHACHKALA: HTTP 403 (1회째)
+- RU-VORONEZH: HTTP 403 (1회째)
+- RU-ARKHANGELSK: HTTP 403 (1회째)
+- RU-ASTRAKHAN: HTTP 403 (1회째)
+- RU-BELGOROD: HTTP 403 (1회째)
+- RU-BRYANSK: HTTP 403 (1회째)
+- RU-CHEBOKSARY: HTTP 403 (1회째)
+- RU-CHITA: HTTP 403 (1회째)
+- RU-IVANOVO: HTTP 403 (1회째)
+- RU-KALININGRAD: HTTP 403 (1회째)
+- RU-KEMEROVO: HTTP 403 (1회째)
+- RU-KURSK: HTTP 403 (1회째)
+- RU-LIPETSK: HTTP 403 (1회째)
+- RU-MURMANSK: HTTP 403 (1회째)
+- RU-NOVOKUZNETSK: HTTP 403 (1회째)
+- RU-PENZA: HTTP 403 (1회째)
+- RU-RYAZAN: HTTP 403 (1회째)
+- RU-SMOLENSK: HTTP 403 (1회째)
+- RU-STAVROPOL: HTTP 403 (1회째)
+- RU-SURGUT: HTTP 403 (1회째)
+- RU-TULA: HTTP 403 (1회째)
+- RU-TVER: HTTP 403 (1회째)
+- RU-VLADIMIR: HTTP 403 (1회째)
+- RU-YAKUTSK: HTTP 403 (1회째)
+- RU-YAROSLAVL: HTTP 403 (1회째)
+- RU-BALTIYSK: HTTP 403 (1회째)
+- RU-DINSKAYA: HTTP 403 (1회째)
+- RU-GORODETS: HTTP 403 (1회째)
+- RU-GUBKINSKY: HTTP 403 (1회째)
+- RU-KINEL: HTTP 403 (1회째)
+- RU-KIRZHACH: HTTP 403 (1회째)
+- RU-MALOYAROSLAVETS: HTTP 403 (1회째)
+- RU-NEFTEKUMSK: HTTP 403 (1회째)
+- RU-OSA: HTTP 403 (1회째)
+- RU-PETERGOF: HTTP 403 (1회째)
+- RU-POKHVISTNEVO: HTTP 403 (1회째)
+- RU-STAROMINSKAYA: HTTP 403 (1회째)
+- RU-TEYKOVO: HTTP 403 (1회째)
+- RU-VERESHCHAGINO: HTTP 403 (1회째)
+- RU-ZELENOKUMSK: HTTP 403 (1회째)
+- RU-ULYANOVSK: HTTP 403 (1회째)
+- RU-VELIKYNOVGOROD: HTTP 403 (1회째)
+- RU-STARYOSKOL: HTTP 403 (1회째)
+- RU-GROZNY: HTTP 403 (1회째)
+- RU-PYATIGORSK: HTTP 403 (1회째)
+- RU-KYZYL: HTTP 403 (1회째)
+- RU-NEVINNOMYSSK: HTTP 403 (1회째)
+- RU-VELIKIYELUKI: HTTP 403 (1회째)
+- RU-UKHTA: HTTP 403 (1회째)
+- RU-KHANTYMANSIYSK: HTTP 403 (1회째)
+- RU-LYUBERTSY: HTTP 403 (1회째)
+- RU-ODINTSOVO: HTTP 403 (1회째)
+- RU-OREKHOVOZUYEVO: HTTP 403 (1회째)
+- RU-ELEKTROSTAL: HTTP 403 (1회째)
+- RU-ZHELEZNODOROZHNY: HTTP 403 (1회째)
+- RU-NOVOKUYBYSHEVSK: HTTP 403 (1회째)
+- RU-NOVOTROITSK: HTTP 403 (1회째)
+- RU-TROITSKCHEL: HTTP 403 (1회째)
+- RU-YEGORYEVSK: HTTP 403 (1회째)
+- RU-CHEKHOV: HTTP 403 (1회째)
+- RU-YESSENTUKI: HTTP 403 (1회째)
+- RU-OZYORSK: HTTP 403 (1회째)
+- RU-MINERALNYEVODY: HTTP 403 (1회째)
+- RU-NAROFOMINSK: HTTP 403 (1회째)
+- RU-SOSNOVYBOR: HTTP 403 (1회째)
+- RU-MELEUZ: HTTP 403 (1회째)
+- RU-LENINOGORSK: HTTP 403 (1회째)
+- RU-TIKHORETSK: HTTP 403 (1회째)
+- RU-GORNOALTAYSK: HTTP 403 (1회째)
+- RU-GUSEV: HTTP 403 (1회째)
+- RU-VYKSA: HTTP 403 (1회째)
+- RU-SIBAY: HTTP 403 (1회째)
+- RU-ZAVOLZHYE: HTTP 403 (1회째)
+- RU-ZHIGULYOVSK: HTTP 403 (1회째)
+- RU-BOROVICHI: HTTP 403 (1회째)
+- RU-GORYACHYKLYUCH: HTTP 403 (1회째)
+- RU-BELAYAKALITVA: HTTP 403 (1회째)
+- RU-ALEKSEYEVKA: HTTP 403 (1회째)
+- RU-YEYSK: HTTP 403 (1회째)
+- RU-YUGORSK: HTTP 403 (1회째)
+- RU-LOBNYA: HTTP 403 (1회째)
+- RU-DOLGOPRUDNY: HTTP 403 (1회째)
+- RU-BUGURUSLAN: HTTP 403 (1회째)
+- RU-STREZHEVOY: HTTP 403 (1회째)
+- RU-VERKHNYAYASALDA: HTTP 403 (1회째)
+- RU-SAYANOGORSK: HTTP 403 (1회째)
+- RU-USTLABINSK: HTTP 403 (1회째)
+- RU-NOVOZYBKOV: HTTP 403 (1회째)
+- RU-IZBERBASH: HTTP 403 (1회째)
+- RU-PERESLAVLZALESSKY: HTTP 403 (1회째)
+- RU-BIRSK: HTTP 403 (1회째)
+- RU-TOSNO: HTTP 403 (1회째)
+- RU-SEVERSKAYA: HTTP 403 (1회째)
+- RU-KHOLMSK: HTTP 403 (1회째)
+- RU-KORSAKOV: HTTP 403 (1회째)
+- RU-APRELEVKA: HTTP 403 (1회째)
+- RU-CHERNOGOLOVKA: HTTP 403 (1회째)
+- RU-MOZHAYSK: HTTP 403 (1회째)
+- RU-PAVLOVSKYPOSAD: HTTP 403 (1회째)
+- RU-RUZA: HTTP 403 (1회째)
+- RU-SHATURA: HTTP 403 (1회째)
+- RU-VOLOKOLAMSK: HTTP 403 (1회째)
+- RU-ZVENIGOROD: HTTP 403 (1회째)
+- RU-DMITROV: HTTP 403 (1회째)
+- RU-DOMODEDOVO: HTTP 403 (1회째)
+- RU-DUBNA: HTTP 403 (1회째)
+- RU-DZERZHINSKY: HTTP 403 (1회째)
+- RU-ISTRA: HTTP 403 (1회째)
+- RU-KLIN: HTTP 403 (1회째)
+- RU-KOTELNIKI: HTTP 403 (1회째)
+- RU-LYTKARINO: HTTP 403 (1회째)
+- RU-REUTOV: HTTP 403 (1회째)
+- RU-SOLNECHNOGORSK: HTTP 403 (1회째)
+- RU-STUPINO: HTTP 403 (1회째)
+- RU-VIDNOYE: HTTP 403 (1회째)
+- RU-VOSKRESENSK: HTTP 403 (1회째)
+- RU-ZELENOGRAD: HTTP 403 (1회째)
+- RU-KOLPINO: HTTP 403 (1회째)
+- RU-PUSHKIN: HTTP 403 (1회째)
+- RU-SESTRORETSK: HTTP 403 (1회째)
+- RU-KINGISEPP: HTTP 403 (1회째)
+- RU-LUGA: HTTP 403 (1회째)
+- RU-POLYARNY: HTTP 403 (1회째)
+- RU-PRIOZERSK: HTTP 403 (1회째)
+- RU-SERTOLOVO: HTTP 403 (1회째)
+- RU-SLANTSY: HTTP 403 (1회째)
+- RU-VSEVOLOZHSK: HTTP 403 (1회째)
+- RU-AGRYZ: HTTP 403 (1회째)
+- RU-ALATYR: HTTP 403 (1회째)
+- RU-APSHERONSK: HTTP 403 (1회째)
+- RU-FROLOVO: HTTP 403 (1회째)
+- RU-KANASH: HTTP 403 (1회째)
+- RU-KORENOVSK: HTTP 403 (1회째)
+- RU-KOZMODEMYANSK: HTTP 403 (1회째)
+- RU-KURGANINSK: HTTP 403 (1회째)
+- RU-KUZNETSK: HTTP 403 (1회째)
+- RU-MARKS: HTTP 403 (1회째)
+- RU-RUZAYEVKA: HTTP 403 (1회째)
+- RU-TEMRYUK: HTTP 403 (1회째)
+- RU-URYUPINSK: HTTP 403 (1회째)
+- RU-ZERNOGRAD: HTTP 403 (1회째)
+- RU-ALEKSANDROV: HTTP 403 (1회째)
+- RU-BOGUCHAR: HTTP 403 (1회째)
+- RU-GRYAZI: HTTP 403 (1회째)
+- RU-KIMRY: HTTP 403 (1회째)
+- RU-KOLCHUGINO: HTTP 403 (1회째)
+- RU-KONAKOVO: HTTP 403 (1회째)
+- RU-MORSHANSK: HTTP 403 (1회째)
+- RU-OSTROGOZHSK: HTTP 403 (1회째)
+- RU-RASSKAZOVO: HTTP 403 (1회째)
+- RU-SASOVO: HTTP 403 (1회째)
+- RU-SHUYA: HTTP 403 (1회째)
+- RU-SKOPIN: HTTP 403 (1회째)
+- RU-VYAZNIKI: HTTP 403 (1회째)
+- RU-ALAPAYEVSK: HTTP 403 (1회째)
+- RU-ASHA: HTTP 403 (1회째)
+- RU-IRBIT: HTTP 403 (1회째)
+- RU-KRASNOTURINSK: HTTP 403 (1회째)
+- RU-KYSHTYM: HTTP 403 (1회째)
+- RU-MEGION: HTTP 403 (1회째)
+- RU-NOVOURALSK: HTTP 403 (1회째)
+- RU-NYAGAN: HTTP 403 (1회째)
+- RU-SALEKHARD: HTTP 403 (1회째)
+- RU-SATKA: HTTP 403 (1회째)
+- RU-SHADRINSK: HTTP 403 (1회째)
+- RU-SNEZHINSK: HTTP 403 (1회째)
+- RU-USINSK: HTTP 403 (1회째)
+- RU-ANZHEROSUDZHENSK: HTTP 403 (1회째)
+- RU-CHUSOVOY: HTTP 403 (1회째)
+- RU-DIVNOGORSK: HTTP 403 (1회째)
+- RU-ISKITIM: HTTP 403 (1회째)
+- RU-KAMENSKSHAKHTINSKY: HTTP 403 (1회째)
+- RU-KUYBYSHEV: HTTP 403 (1회째)
+- RU-MILLEROVO: HTTP 403 (1회째)
+- RU-MIRNY: HTTP 403 (1회째)
+- RU-MOZHGA: HTTP 403 (1회째)
+- RU-NOVOALTAYSK: HTTP 403 (1회째)
+- RU-TASHTAGOL: HTTP 403 (1회째)
+- RU-TATARSK: HTTP 403 (1회째)
+- RU-ZARINSK: HTTP 403 (1회째)
+- RU-ALEKSIN: HTTP 403 (1회째)
+- RU-AZOV: HTTP 403 (1회째)
+- RU-BALASHOV: HTTP 403 (1회째)
+- RU-BELEBEY: HTTP 403 (1회째)
+- RU-BELORECHENSK: HTTP 403 (1회째)
+- RU-BELORETSK: HTTP 403 (1회째)
+- RU-BORISOGLEBSK: HTTP 403 (1회째)
+- RU-BUGULMA: HTTP 403 (1회째)
+- RU-CHAPAYEVSK: HTTP 403 (1회째)
+- RU-CHISTOPOL: HTTP 403 (1회째)
+- RU-YEFREMOV: HTTP 403 (1회째)
+- RU-YELABUGA: HTTP 403 (1회째)
+- RU-GUKOVO: HTTP 403 (1회째)
+- RU-ISHIMBAY: HTTP 403 (1회째)
+- RU-KROPOTKIN: HTTP 403 (1회째)
+- RU-KRYMSK: HTTP 403 (1회째)
+- RU-KUMERTAU: HTTP 403 (1회째)
+- RU-KURCHATOV: HTTP 403 (1회째)
+- RU-LABINSK: HTTP 403 (1회째)
+- RU-MOZDOK: HTTP 403 (1회째)
+- RU-MTSENSK: HTTP 403 (1회째)
+- RU-ROSLAVL: HTTP 403 (1회째)
+- RU-ROSSOSH: HTTP 403 (1회째)
+- RU-SALSK: HTTP 403 (1회째)
+- RU-SHEBEKINO: HTTP 403 (1회째)
+- RU-TIMASHEVSK: HTTP 403 (1회째)
+- RU-TUYMAZY: HTTP 403 (1회째)
+- RU-UGLICH: HTTP 403 (1회째)
+- RU-VOLSK: HTTP 403 (1회째)
+- RU-VYAZMA: HTTP 403 (1회째)
+- RU-ZELENODOLSK: HTTP 403 (1회째)
+- RU-APATITY: HTTP 403 (1회째)
+- RU-ARTYOM: HTTP 403 (1회째)
+- RU-ASBEST: HTTP 403 (1회째)
+- RU-BERDSK: HTTP 403 (1회째)
+- RU-CHERNOGORSK: HTTP 403 (1회째)
+- RU-GATCHINA: HTTP 403 (1회째)
+- RU-ISHIM: HTTP 403 (1회째)
+- RU-KIRISHI: HTTP 403 (1회째)
+- RU-KIROVOCHEPETSK: HTTP 403 (1회째)
+- RU-KUNGUR: HTTP 403 (1회째)
+- RU-LYSVA: HTTP 403 (1회째)
+- RU-MAGADAN: HTTP 403 (1회째)
+- RU-MINUSINSK: HTTP 403 (1회째)
+- RU-MONCHEGORSK: HTTP 403 (1회째)
+- RU-PERVOURALSK: HTTP 403 (1회째)
+- RU-POLEVSKOY: HTTP 403 (1회째)
+- RU-REVDA: HTTP 403 (1회째)
+- RU-RZHEV: HTTP 403 (1회째)
+- RU-SEROV: HTTP 403 (1회째)
+- RU-SEVEROMORSK: HTTP 403 (1회째)
+- RU-TIKHVIN: HTTP 403 (1회째)
+- RU-VYBORG: HTTP 403 (1회째)
+- RU-YURGA: HTTP 403 (1회째)
+- RU-ACHINSK: HTTP 403 (1회째)
+- RU-ARZAMAS: HTTP 403 (1회째)
+- RU-BELOVO: HTTP 403 (1회째)
+- RU-BUDYONNOVSK: HTTP 403 (1회째)
+- RU-BUYNAKSK: HTTP 403 (1회째)
+- RU-BUZULUK: HTTP 403 (1회째)
+- RU-CHAYKOVSKY: HTTP 403 (1회째)
+- RU-GEORGIYEVSK: HTTP 403 (1회째)
+- RU-GLAZOV: HTTP 403 (1회째)
+- RU-GUBKIN: HTTP 403 (1회째)
+- RU-KAMYSHIN: HTTP 403 (1회째)
+- RU-KINESHMA: HTTP 403 (1회째)
+- RU-KOGALYM: HTTP 403 (1회째)
+- RU-KSTOVO: HTTP 403 (1회째)
+- RU-MICHURINSK: HTTP 403 (1회째)
+- RU-MUROM: HTTP 403 (1회째)
+- RU-NEFTEYUGANSK: HTTP 403 (1회째)
+- RU-NOVOSHAKHTINSK: HTTP 403 (1회째)
+- RU-OKTYABRSKY: HTTP 403 (1회째)
+- RU-RUBTSOVSK: HTTP 403 (1회째)
+- RU-SAROV: HTTP 403 (1회째)
+- RU-SEVERSK: HTTP 403 (1회째)
+- RU-SOLIKAMSK: HTTP 403 (1회째)
+- RU-TOBOLSK: HTTP 403 (1회째)
+- RU-TUAPSE: HTTP 403 (1회째)
+- RU-VOTKINSK: HTTP 403 (1회째)
+- RU-YELETS: HTTP 403 (1회째)
+- RU-ALMETYEVSK: HTTP 403 (1회째)
+- RU-BALASHIKHA: HTTP 403 (1회째)
+- RU-KHIMKI: HTTP 403 (1회째)
+- RU-KAMENSKURALSKY: HTTP 403 (1회째)
+- RU-MAYKOP: HTTP 403 (1회째)
+- RU-ABAKAN: HTTP 403 (1회째)
+- RU-ARMAVIR: HTTP 403 (1회째)
+- RU-BALAKOVO: HTTP 403 (1회째)
+- RU-VOLGODONSK: HTTP 403 (1회째)
+- RU-NOVOCHERKASSK: HTTP 403 (1회째)
+- RU-ZLATOUST: HTTP 403 (1회째)
+- RU-MIASS: HTTP 403 (1회째)
+- RU-KOVROV: HTTP 403 (1회째)
+- RU-KISLOVODSK: HTTP 403 (1회째)
+- RU-RYBINSK: HTTP 403 (1회째)
+- RU-PROKOPYEVSK: HTTP 403 (1회째)
+- RU-ORSK: HTTP 403 (1회째)
+- RU-SYZRAN: HTTP 403 (1회째)
+- RU-NOVOMOSKOVSK: HTTP 403 (1회째)
+- RU-ELISTA: HTTP 403 (1회째)
+- RU-CHERKESSK: HTTP 403 (1회째)
+- RU-DERBENT: HTTP 403 (1회째)
+- RU-KASPIYSK: HTTP 403 (1회째)
+- RU-NAKHODKA: HTTP 403 (1회째)
+- RU-USSURIYSK: HTTP 403 (1회째)
+- RU-OBNINSK: HTTP 403 (1회째)
+- RU-NOYABRSK: HTTP 403 (1회째)
+- RU-NOVYURENGOY: HTTP 403 (1회째)
+- RU-SALAVAT: HTTP 403 (1회째)
+- RU-NEFTEKAMSK: HTTP 403 (1회째)
+- RU-NIZHNEKAMSK: HTTP 403 (1회째)
+- RU-DIMITROVGRAD: HTTP 403 (1회째)
+- RU-PETROPAVLOVSKKAMCHATSKY: HTTP 403 (1회째)
+- RU-PODOLSK: HTTP 403 (1회째)
+- RU-MYTISHCHI: HTTP 403 (1회째)
+- RU-KOROLYOV: HTTP 403 (1회째)
+- RU-KRASNOGORSK: HTTP 403 (1회째)
+- RU-KOLOMNA: HTTP 403 (1회째)
+- RU-SERPUKHOV: HTTP 403 (1회째)
+- RU-SERGIYEVPOSAD: HTTP 403 (1회째)
+- RU-PUSHKINO: HTTP 403 (1회째)
+- RU-RAMENSKOYE: HTTP 403 (1회째)
+- RU-NIZHNYTAGIL: HTTP 403 (1회째)
+- RU-VOLZHSKY: HTTP 403 (1회째)
+- RU-YOSHKAROLA: HTTP 403 (1회째)
+- RU-KOMSOMOLSKONAMUR: HTTP 403 (1회째)
+- RU-YUZHNOSAKHALINSK: HTTP 403 (1회째)
+- RU-NABEREZHNYECHELNY: HTTP 403 (1회째)
+- RU-ULANUDE: HTTP 403 (1회째)
+- RU-ANGARSK: HTTP 403 (1회째)
+- RU-BIYSK: HTTP 403 (1회째)
+- RU-BELOKURIKHA: HTTP 403 (1회째)
+- RU-BLAGOVESHCHENSK: HTTP 403 (1회째)
+- RU-BRATSK: HTTP 403 (1회째)
+- RU-CHEREPOVETS: HTTP 403 (1회째)
+- RU-DZERZHINSK: HTTP 403 (1회째)
+- RU-KOSTROMA: HTTP 403 (1회째)
+- RU-KURGAN: HTTP 403 (1회째)
+- RU-MAGNITOGORSK: HTTP 403 (1회째)
+- RU-NALCHIK: HTTP 403 (1회째)
+- RU-NIZHNEVARTOVSK: HTTP 403 (1회째)
+- RU-NORILSK: HTTP 403 (1회째)
+- RU-OREL: HTTP 403 (1회째)
+- RU-PETROZAVODSK: HTTP 403 (1회째)
+- RU-PSKOV: HTTP 403 (1회째)
+- RU-SARANSK: HTTP 403 (1회째)
+- RU-SEVERODVINSK: HTTP 403 (1회째)
+- RU-SHAKHTY: HTTP 403 (1회째)
+- RU-STERLITAMAK: HTTP 403 (1회째)
+- RU-SYKTYVKAR: HTTP 403 (1회째)
+- RU-TAGANROG: HTTP 403 (1회째)
+- RU-TAMBOV: HTTP 403 (1회째)
+- RU-VLADIKAVKAZ: HTTP 403 (1회째)
+- RU-VOLOGDA: HTTP 403 (1회째)
+- RU-NOVOSIBIRSK: HTTP 403 (5회째)
+- RU-KAZAN: HTTP 403 (5회째)
+- US-RALEIGH: HTTP 403 (1회째)
+- US-NASHVILLE: HTTP 404 (1회째)
+- US-LOUISVILLE: HTTP 403 (1회째)
+- US-INDIANAPOLIS: HTTP 403 (1회째)
+- US-COLUMBUS-OH: HTTP 403 (1회째)
+- US-PORTLAND-OR: UND_ERR_SOCKET (1회째)
+- US-DETROIT: DEPTH_ZERO_SELF_SIGNED_CERT (1회째)
+- US-CLEVELAND: HTTP 403 (1회째)
+- US-ASHEVILLE: HTTP 403 (1회째)
+- US-BOISE: HTTP 403 (1회째)
+- US-TOLEDO: HTTP 403 (1회째)
+- US-OGDEN: HTTP 403 (1회째)
+- US-SARATOGASPRINGS: HTTP 429 (1회째)
+- US-BANGOR: HTTP 429 (1회째)
+- US-LAKEWOOD-NJ: HTTP 429 (1회째)
+- US-HAVERHILL: HTTP 429 (1회째)
+- US-MELROSE-MA: HTTP 429 (1회째)
+- US-FALMOUTH-MA: HTTP 429 (1회째)
+- US-BEVERLY-MA: HTTP 429 (1회째)
+- US-TAUNTON-MA: HTTP 429 (1회째)
+- US-PITTSFIELD-MA: HTTP 429 (1회째)
+- US-FALLRIVER: HTTP 429 (1회째)
+- US-WICHITAFALLS: HTTP 429 (1회째)
+- US-TRENTON: HTTP 429 (1회째)
+- US-IRVINGTON-NJ: HTTP 429 (1회째)
+- US-CLIFTON-NJ: HTTP 429 (1회째)
+- US-VINELAND: HTTP 429 (1회째)
+- US-BRIDGETON-NJ: HTTP 429 (1회째)
+- US-BLOOMFIELD-NJ: HTTP 429 (1회째)
+- US-KETCHIKAN: HTTP 429 (1회째)
+- US-POUGHKEEPSIE: HTTP 429 (1회째)
+- US-KAUAI: HTTP 429 (1회째)
+- US-OLDTOWN-ME: HTTP 429 (1회째)
+- US-MANCHESTER-NH: HTTP 403 (1회째)
+- US-VIRGINIABEACH: HTTP 403 (1회째)
+- US-NORFOLK: HTTP 403 (1회째)
+- US-CHESAPEAKE: HTTP 403 (1회째)
+- US-PORTSMOUTH-VA: HTTP 403 (1회째)
+- US-CORPUSCHRISTI: HTTP 403 (1회째)
+- US-GREENSBORO: HTTP 403 (1회째)
+- US-STPAUL: HTTP 403 (1회째)
+- US-HAMPTON-VA: HTTP 403 (1회째)
+- US-HUNTSVILLE: HTTP 403 (1회째)
+- US-WINSTONSALEM: HTTP 403 (1회째)
+- US-MOBILE: HTTP 403 (1회째)
+- US-SHREVEPORT: HTTP 403 (1회째)
+- US-COLUMBIA-SC: HTTP 403 (1회째)
+- US-CHARLESTON-SC: HTTP 403 (1회째)
+- US-JACKSON-MS: HTTP 403 (1회째)
+- US-PEORIA-IL: HTTP 403 (1회째)
+- US-ROCKFORD: HTTP 403 (1회째)
+- US-COLUMBUS-GA: HTTP 403 (1회째)
+- US-BROWNSVILLE: HTTP 403 (1회째)
+- US-ROANOKE: HTTP 403 (1회째)
+- US-KILLEEN: HTTP 403 (1회째)
+- US-PENSACOLA: HTTP 403 (1회째)
+- US-DAYTON: HTTP 403 (1회째)
+- US-SYRACUSE: HTTP 403 (1회째)
+- US-MODESTO: HTTP 403 (1회째)
+- US-MIDLAND-TX: HTTP 403 (1회째)
+- BR-NATAL: ENOTFOUND (1회째)
+- BR-PETROLINA: HTTP 404 (1회째)
+- BR-JUIZDEFORA: HTTP 403 (1회째)
+- BR-UBERLANDIA: UND_ERR_CONNECT_TIMEOUT (1회째)
+- BR-SAOBERNARDODOCAMPO: UND_ERR_CONNECT_TIMEOUT (1회째)
+- BR-GUARULHOS: UND_ERR_CONNECT_TIMEOUT (1회째)
+- BR-BAURU: UND_ERR_CONNECT_TIMEOUT (1회째)
+- BR-FOZDOIGUACU: HTTP 403 (1회째)
+- BR-IPATINGA: UNABLE_TO_VERIFY_LEAF_SIGNATURE (1회째)
+- BR-TAUBATE: HTTP 403 (1회째)
+- BR-CHAPECO: HTTP 403 (1회째)
+- AR-CATAMARCA: HTTP 403 (1회째)
+- AR-SANNICOLAS: HTTP 403 (1회째)
+- AU-CANBERRA: HTTP 999 (2회째)
+- AU-DARWIN: HTTP 403 (5회째)
+- AU-ALICESPRINGS: HTTP 403 (1회째)
+- AU-KATHERINE: HTTP 403 (1회째)
+- AU-GOVE: HTTP 403 (1회째)
+- AU-TENNANTCREEK: HTTP 403 (1회째)
+- NZ-TAUPO: UND_ERR_SOCKET (1회째)
+- CD-KINSHASA: HTTP 403 (5회째)
+- CG-BRAZZAVILLE: HTTP 403 (5회째)
+- AO-LUANDA: HTTP 403 (5회째)
+- GA-LIBREVILLE: HTTP 403 (5회째)
+- BW-GABORONE: HTTP 404 (3회째)
+- KZ-RUDNY: HTTP 403 (1회째)
+- KZ-AKTAU: HTTP 403 (1회째)
+- KZ-KARAGANDA: HTTP 403 (1회째)
+- KZ-ORAL: HTTP 403 (1회째)
+- KZ-ATYRAU: HTTP 403 (1회째)
+- KZ-EKIBASTUZ: HTTP 403 (1회째)
+- KZ-AKSAI: HTTP 403 (1회째)
+- KZ-ZHARKENT: HTTP 403 (1회째)
+- UZ-KUNGRAD: HTTP 403 (1회째)
+- KG-BISHKEK: HTTP 403 (5회째)
+- KG-TOKMOK: HTTP 403 (1회째)
+- KG-BALYKCHY: HTTP 403 (1회째)
+- KG-UZGEN: HTTP 403 (1회째)
+- PR-SAN-JUAN: HTTP 403 (5회째)
+- RO-BRASOV: ETIMEDOUT (1회째)
+- RO-TIMISOARA: UND_ERR_CONNECT_TIMEOUT (1회째)
+- RO-ORADEA: ETIMEDOUT (1회째)
+- RO-MANGALIA: UND_ERR_SOCKET (1회째)
+- RO-ARAD: HTTP 503 (1회째)
+- MD-CHISINAU: HTTP 403 (5회째)
+- BY-BEREZA: HTTP 403 (1회째)
+- BY-SLONIM: HTTP 403 (1회째)
+- GE-TBILISI: HTTP 403 (5회째)
+- AM-YEREVAN: HTTP 403 (1회째)
+- AM-GYUMRI: HTTP 403 (1회째)
+- AM-VANADZOR: HTTP 403 (1회째)
+- AM-KAPAN: HTTP 403 (1회째)
+- CO-CALI: HTTP 403 (1회째)
+- CO-SINCELEJO: ETIMEDOUT (1회째)
+- KW-KUWAIT: HTTP 403 (5회째)
+- CY-NICOSIA: HTTP 403 (4회째)
+- MT-MALTA: HTTP 403 (1회째)
+- PE-LIMA: HTTP 403 (5회째)
+- VE-CARACAS: HTTP 403 (5회째)
+- BO-COCHABAMBA: HTTP 403 (1회째)
+- BO-TARIJA: HTTP 403 (1회째)
+- BO-ORURO: HTTP 403 (1회째)
+- BO-SUCRE: HTTP 403 (1회째)
+- BO-SANTACRUZ: HTTP 403 (1회째)
+- SR-PARAMARIBO: HTTP 503 (5회째)
+- PA-PANAMA: HTTP 503 (1회째)
+- SV-SANSALVADOR: HTTP 503 (5회째)
+- NI-MANAGUA: HTTP 503 (5회째)
+- BZ-BELIZECITY: HTTP 503 (5회째)
+- GF-CAYENNE: HTTP 403 (1회째)
+- DO-SANTO-DOMINGO: HTTP 503 (5회째)
+- TT-PORT-OF-SPAIN: HTTP 503 (5회째)
+- CU-HAVANA: HTTP 503 (5회째)
+- HT-PORT-AU-PRINCE: HTTP 503 (5회째)
+- VC-KINGSTOWN: UNABLE_TO_VERIFY_LEAF_SIGNATURE (4회째)
+- VI-CHARLOTTE-AMALIE: HTTP 403 (5회째)
+- GP-POINTE-A-PITRE: HTTP 403 (1회째)
+- AF-KABUL: HTTP 503 (5회째)
+- IR-TEHRAN: HTTP 503 (5회째)
+- IQ-BAGHDAD: HTTP 503 (5회째)
+- SY-DAMASCUS: HTTP 503 (5회째)
+- PS-RAMALLAH: HTTP 503 (5회째)
+- SM-SAN-MARINO: HTTP 503 (5회째)
+- ST-SAO-TOME: HTTP 503 (5회째)
+- KH-PHNOM-PENH: HTTP 503 (5회째)
+- TL-DILI: HTTP 503 (5회째)
+- VU-PORT-VILA: HTTP 503 (5회째)
+- NC-NOUMEA: HTTP 404 (5회째)
+- FM-KOLONIA: HTTP 503 (5회째)
+- XK-PRISTINA: HTTP 404 (1회째)
+- CI-ABIDJAN: HTTP 503 (1회째)
+- GH-ACCRA: HTTP 503 (1회째)
+- AX-MARIEHAMN: HTTP 403 (2회째)
+- AS-PAGO-PAGO: HTTP 404 (2회째)
+- TV-FUNAFUTI: HTTP 403 (5회째)
+- MA-BERRECHID: HTTP 429 (1회째)
+- MA-TIZNIT: 응답 없음(시간 초과) (1회째)
+- MA-TANTAN: UND_ERR_CONNECT_TIMEOUT (1회째)
+- BE-HASSELT: UND_ERR_SOCKET (1회째)
+- NO-DRAMMEN: HTTP 404 (1회째)
+- CO-PALMIRA: HTTP 403 (1회째)
+- KR-GN-UIRYEONG: UND_ERR_CONNECT_TIMEOUT (1회째)
+- KR-GN-CHANGNYEONG: UND_ERR_CONNECT_TIMEOUT (1회째)
+- KR-GN-GEOCHANG: HTTP 403 (1회째)
+- GB-SOLIHULL: HTTP 503 (1회째)
+- MX-CIUDADJUAREZ: HTTP 503 (1회째)
+- IN-BHOPAL: HTTP 503 (1회째)
+- IN-KANPUR: HTTP 503 (1회째)
+- IN-RAIPUR: HTTP 503 (1회째)
+- US-WICHITA: HTTP 503 (1회째)
+- US-FRESNO: HTTP 503 (1회째)
+- RU-KRASNOYARSK: HTTP 403 (1회째)
+- AR-RIOTERCERO: HTTP 403 (1회째)
+- BR-VARGINHA: HTTP 429 (1회째)
+- RU-BAKSAN: HTTP 403 (1회째)
+- RU-BELOGORSK: HTTP 403 (1회째)
+- RU-BESLAN: HTTP 403 (1회째)
+- RU-BOGORODSK: HTTP 403 (1회째)
+- RU-BOR: HTTP 403 (1회째)
+- RU-CHERNUSHKA: HTTP 403 (1회째)
+- RU-IZOBILNY: HTTP 403 (1회째)
+- RU-KAMENNAOBI: HTTP 403 (1회째)
+- RU-KIZLYAR: HTTP 403 (1회째)
+- RU-KRASNOUFIMSK: HTTP 403 (1회째)
+- RU-LENINGRADSKAYA: HTTP 403 (1회째)
+- RU-LESNOY: HTTP 403 (1회째)
+- RU-LYUDINOVO: HTTP 403 (1회째)
+- RU-PAVLOVO: HTTP 403 (1회째)
+- RU-SAFONOVO: HTTP 403 (1회째)
+- RU-SLAVGOROD: HTTP 403 (1회째)
+- RU-SLAVYANSKNAKUBANI: HTTP 403 (1회째)
+- RU-SOVETSK-KGD: HTTP 403 (1회째)
+- RU-SVETLOGRAD: HTTP 403 (1회째)
+- RU-TUTAEV: HTTP 403 (1회째)
+- RU-USTILIMSK: HTTP 403 (1회째)
+- RU-USTKUT: HTTP 403 (1회째)
+- RU-VALUYKI: HTTP 403 (1회째)
+- RU-YARTSEVO: HTTP 403 (1회째)
+- RU-ZHELEZNOGORSK-KURSK: HTTP 403 (1회째)
+- RU-ALAGIR: HTTP 403 (1회째)
+- RU-ALEKSANDROVSKOE: HTTP 403 (1회째)
+- RU-ALEYSK: HTTP 403 (1회째)
+- RU-ANNA: HTTP 403 (1회째)
+- RU-BOBROV: HTTP 403 (1회째)
+- RU-BOLOGOE: HTTP 403 (1회째)
+- RU-BUINSK: HTTP 403 (1회째)
+- RU-BUTURLINOVKA: HTTP 403 (1회째)
+- RU-CHEGEM: HTTP 403 (1회째)
+- RU-CHEREPANOVO: HTTP 403 (1회째)
+- RU-DESNOGORSK: HTTP 403 (1회째)
+- RU-DYURTYULI: HTTP 403 (1회째)
+- RU-GAGARIN: HTTP 403 (1회째)
+- RU-GUBAKHA: HTTP 403 (1회째)
+- RU-ISILKUL: HTTP 403 (1회째)
+- RU-KALACH-VOR: HTTP 403 (1회째)
+- RU-KARACHAEVSK: HTTP 403 (1회째)
+- RU-KARASUK: HTTP 403 (1회째)
+- RU-KARTALY: HTTP 403 (1회째)
+- RU-KIROVSK-LEN: HTTP 403 (1회째)
+- RU-KOCHUBEEVSKOE: HTTP 403 (1회째)
+- RU-KOLPASHEVO: HTTP 403 (1회째)
+- RU-KOZELSK: HTTP 403 (1회째)
+- RU-KRASNOARMEYSK-MOS: HTTP 403 (1회째)
+- RU-LINYOVO: HTTP 403 (1회째)
+- RU-MOROZOVSK: HTTP 403 (1회째)
+- RU-NIKOLSKOE: HTTP 403 (1회째)
+- RU-NOVOPAVLOVSK: HTTP 403 (1회째)
+- RU-OTRADNAYA: HTTP 403 (1회째)
+- RU-PAVLOVSK-VOR: HTTP 403 (1회째)
+- RU-PAVLOVSKAYA: HTTP 403 (1회째)
+- RU-POVORINO: HTTP 403 (1회째)
+- RU-PROLETARSK: HTTP 403 (1회째)
+- RU-SEMIKARAKORSK: HTTP 403 (1회째)
+- RU-SLOBODSKOY: HTTP 403 (1회째)
+- RU-SOLILETSK: HTTP 403 (1회째)
+- RU-SOROCHINSK: HTTP 403 (1회째)
+- RU-SOSNOVOBORSK: HTTP 403 (1회째)
+- RU-STROITEL: HTTP 403 (1회째)
+- RU-SUROVIKINO: HTTP 403 (1회째)
+- RU-SYSERT: HTTP 403 (1회째)
+- RU-TEREK: HTTP 403 (1회째)
+- RU-TOGUCHIN: HTTP 403 (1회째)
+- RU-ZARECHNY-SVE: HTTP 403 (1회째)
+- RU-SVETLOGORSK-KGD: HTTP 403 (1회째)
+- US-SOUTHBEND: HTTP 520 (1회째)
+- US-BROWARD-FL: HTTP 403 (1회째)
+- US-SPRINGFIELD-IL: HTTP 403 (1회째)
+- US-ATHENS-GA: HTTP 403 (1회째)
+- US-DURHAM-NC: HTTP 403 (1회째)
+- IN-MEGHALAYA: HTTP 403 (1회째)
+- ID-R-PAPUA: HTTP 403 (1회째)
+- ID-R-KALBAR: HTTP 403 (1회째)
+- PT-ACORES: HTTP 403 (1회째)
+- US-JERSEYCITY: HTTP 403 (1회째)
+- US-ELIZABETH-NJ: HTTP 403 (1회째)
+- US-LAKECHARLES: HTTP 403 (1회째)
+- US-MACON: HTTP 403 (1회째)
+- US-GREENVILLE-SC: UND_ERR_SOCKET (1회째)
+- US-MYRTLEBEACH: HTTP 403 (1회째)
+- US-GALVESTON: HTTP 403 (1회째)
+- US-ROCKHILL: HTTP 403 (1회째)
+- US-CONCORD-NC: HTTP 403 (1회째)
+- US-VALDOSTA: HTTP 403 (1회째)
+- US-ROCKYMOUNT: HTTP 403 (1회째)
+- US-DANVILLE-VA: HTTP 403 (1회째)
+- US-MONROE-LA: HTTP 403 (1회째)
+- US-BOSSIERCITY: HTTP 403 (1회째)
+- US-MERIDIAN-MS: HTTP 403 (1회째)
+- US-HIGHPOINT: HTTP 403 (1회째)
+- US-NEWBEDFORD: HTTP 403 (1회째)
+- US-CARY-NC: HTTP 403 (1회째)
+- US-CAMDEN-SC: HTTP 403 (1회째)
+- US-BUENA-NJ: HTTP 429 (1회째)
+- US-PONTIAC: HTTP 429 (1회째)
+- US-ANNEARUNDEL: HTTP 403 (1회째)
+- US-ARLINGTONHEIGHTS: HTTP 403 (1회째)
+- US-LONGBRANCH: HTTP 429 (1회째)
+- PL-JELENIAGORA: HTTP 403 (1회째)
+- PL-NYSA: ENOTFOUND (1회째)
+- PL-WEJHEROWO: HTTP 404 (1회째)
+- CM-YAOUNDE: HTTP 403 (1회째)
+- CM-NGAOUNDERE: HTTP 403 (1회째)
+- CM-BAFOUSSAM: HTTP 403 (1회째)
+- AO-BENGUELA: HTTP 403 (1회째)
+- MZ-BEIRA: HTTP 403 (1회째)
+- PE-TRUJILLO: HTTP 403 (1회째)
+- PE-AREQUIPA: HTTP 403 (1회째)
+- SN-ZIGUINCHOR: HTTP 403 (1회째)
+- SN-MBOUR: HTTP 403 (1회째)
+- CD-LUBUMBASHI: HTTP 403 (1회째)
+- BO-ELALTO: HTTP 403 (1회째)
+- US-AMARILLO: UND_ERR_SOCKET (1회째)
+- RO-DROBETA: HTTP 403 (1회째)
+- AR-ELCALAFATE: HTTP 403 (1회째)
+- BR-TRESLAGOAS: HTTP 403 (1회째)
+- BR-CAMPOS: HTTP 403 (1회째)
+- BR-IBIRAMA: HTTP 403 (1회째)
+- BR-COTIA: HTTP 429 (1회째)
+- BR-SUZANO: HTTP 404 (1회째)
+- BR-ITAQUAQUECETUBA: HTTP 404 (1회째)
+- BR-CARAPICUIBA: HTTP 404 (1회째)
+- BR-ANGRADOSREIS: UND_ERR_CONNECT_TIMEOUT (1회째)
+- US-FRAMINGHAM-MA: HTTP 520 (1회째)
+- CZ-HODONIN: ETIMEDOUT (1회째)
+- CZ-ZATEC: ENOTFOUND (1회째)
+- DE-RIEDSTADT: HTTP 404 (1회째)
+- BA-GRADACAC: HTTP 403 (1회째)
+- CA-TIMMINS: HTTP 403 (1회째)
+- CA-WEYBURN: HTTP 404 (1회째)
+- CH-BADEN: UND_ERR_CONNECT_TIMEOUT (1회째)
+- US-GREENVILLE-NC: HTTP 403 (1회째)
+- US-KNOXVILLE: HTTP 526 (1회째)
+- US-BARHARBOR: HTTP 429 (1회째)
+- US-MINOT: HTTP 404 (1회째)
+- US-KALISPELL: UND_ERR_SOCKET (1회째)
+- US-CEDARFALLS: UND_ERR_CONNECT_TIMEOUT (1회째)
+- US-POTSDAM-NY: HTTP 403 (1회째)
+- US-SHERMAN-TX: UND_ERR_CONNECT_TIMEOUT (1회째)
+- US-ELCENTRO-CA: HTTP 403 (1회째)
+- US-BEVERLYHILLS: HTTP 403 (1회째)
+- US-GRANDFORKS: HTTP 403 (1회째)
+- US-ANNISTON: HTTP 403 (1회째)
+- US-WESTMONROE: HTTP 403 (1회째)
+- US-SANMARCOS-TX: HTTP 403 (1회째)
+- US-MARSHALL-TX: HTTP 403 (1회째)
+- US-PORTCHESTER: HTTP 429 (1회째)
+- US-RYE-NY: HTTP 429 (1회째)
+- US-GREATNECKPLAZA: HTTP 429 (1회째)
+- US-SUFFERN: HTTP 429 (1회째)
+- US-FULTON-NY: HTTP 429 (1회째)
+- US-GARFIELD-NJ: HTTP 429 (1회째)
+- US-DOVER-NJ: HTTP 429 (1회째)
+- US-HIGHLANDPARK-NJ: HTTP 429 (1회째)
+- US-PERTHAMBOY: HTTP 429 (1회째)
+- US-EVERETT-MA: HTTP 429 (1회째)
+- US-HACKENSACK: HTTP 429 (1회째)
+- US-HEMPSTEAD-NY: HTTP 429 (1회째)
+- US-SPRINGVALLEY-NY: HTTP 429 (1회째)
+- US-MASSENA-NY: HTTP 429 (1회째)
+- US-MALONE-NY: HTTP 429 (1회째)
+- US-VALLEYSTREAM-NY: HTTP 429 (1회째)
+- US-MOUNTKISCO: HTTP 429 (1회째)
+- US-PALISADESPARK: HTTP 429 (1회째)
+- US-SAINTROBERT-MO: HTTP 429 (1회째)
+- IT-MARSALA: HTTP 502 (1회째)
+- GB-THANET: HTTP 403 (1회째)
+- PL-SWIDNICA: ENOTFOUND (1회째)
+- PL-CIECHANOW: ERR_TLS_CERT_ALTNAME_INVALID (1회째)
+- PL-LUKOW: ENOTFOUND (1회째)
+- MK-GEVGELIJA: HTTP 404 (1회째)
+- BE-SINTTRUIDEN: UND_ERR_SOCKET (1회째)
+- AR-COLONIACAROYA: HTTP 403 (1회째)
+- AR-SANLORENZO: HTTP 403 (1회째)
+- GB-EASTDEVON: HTTP 403 (1회째)
+- GB-INVERCLYDE: HTTP 404 (1회째)
+- GB-EASTLOTHIAN: HTTP 404 (1회째)
+- GB-MELTON: HTTP 403 (1회째)
+- GB-NORTHUMBERLAND: HTTP 403 (1회째)
+- GB-NEWARK: UND_ERR_CONNECT_TIMEOUT (1회째)
+- GB-WINCHESTER: HTTP 403 (1회째)
+- GB-EASTSTAFFS: UND_ERR_CONNECT_TIMEOUT (1회째)
+- PS-NABLUS: HTTP 503 (1회째)
+- PS-HEBRON: HTTP 503 (1회째)
+- PS-GAZA: HTTP 503 (1회째)
+- XK-PRIZREN: HTTP 404 (1회째)
+- BE-HEISTOPDENBERG: UND_ERR_SOCKET (1회째)
+- BE-LIER: ERR_TLS_CERT_ALTNAME_INVALID (1회째)
+- BE-KAPELLEN: UND_ERR_SOCKET (1회째)
+- SE-KUNGALV: ENOTFOUND (1회째)
+- CH-BUELACH: HTTP 404 (1회째)
+- CH-STMORITZ: ENOTFOUND (1회째)
+- PL-STAROGARD: CERT_HAS_EXPIRED (1회째)
 
-## 자동 감시가 안 되는 지역 (74곳)
+## 자동 감시가 안 되는 지역 (779곳)
 
 이 지역들은 확인일이 오래되면 알리는 방식으로만 관리됩니다.
 
+- 제주 (KR-JEJU): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 세종 (KR-SEJONG): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 경남 양산 (KR-GN-YANGSAN): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
 - 경북 포항·경주 외 3곳 (KR-GB-POHANG): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 경북 김천 (KR-GB-GIMCHEON): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
 - 경북 영주 (KR-GB-YEONGJU): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 전북 완주·고창 외 2곳 (KR-JB-WANJU): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 전남 장흥 (KR-JN-JANGHEUNG): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
 - 전남 화순 (KR-JN-HWASUN): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
 - 베이징 (CN-BEIJING): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
 - 상하이 (CN-SHANGHAI): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
@@ -348,44 +1136,387 @@
 - 쑤저우 (CN-SUZHOU): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
 - 창사 (CN-CHANGSHA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
 - 난징 (CN-NANJING): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 하얼빈 (CN-HARBIN): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 허페이 (CN-HEFEI): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 지난 (CN-JINAN): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 난창 (CN-NANCHANG): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
 - 방콕 (TH-BANGKOK): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 나콘랏차시마 (TH-NAKHONRATCHASIMA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 우돈타니 (TH-UDONTHANI): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 우본랏차타니 (TH-UBONRATCHATHANI): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 핏사눌록 (TH-PHITSANULOK): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 촌부리 (TH-CHONBURI): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 라용 (TH-RAYONG): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 핫야이 (TH-HATYAI): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 수랏타니 (TH-SURATTHANI): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 나콘시탐마랏 (TH-NAKHONSITHAMMARAT): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 치앙라이 (TH-CHIANGRAI): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 람빵 (TH-LAMPANG): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 나콘사완 (TH-NAKHONSAWAN): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 아유타야 (TH-AYUTTHAYA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 사라부리 (TH-SARABURI): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 로이엣 (TH-ROIET): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 사콘나콘 (TH-SAKONNAKHON): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 부리람 (TH-BURIRAM): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 수린 (TH-SURIN): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 끄라비 (TH-KRABI): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 뜨랑 (TH-TRANG): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 하이퐁 (VN-HAIPHONG): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 다낭 (VN-DANANG): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 껀터 (VN-CANTHO): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 하롱 (VN-HALONG): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 타이응우옌 (VN-THAINGUYEN): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 흥옌 (VN-HUNGYEN): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 타이빈 (VN-THAIBINH): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 닌빈 (VN-NINHBINH): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 남딘 (VN-NAMDINH): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 푸리 (VN-PHULY): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 라오까이 (VN-LAOCAI): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 옌바이 (VN-YENBAI): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 박닌 (VN-BACNINH): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 박장 (VN-BACGIANG): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 뚜옌꽝 (VN-TUYENQUANG): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 하장 (VN-HAGIANG): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 하이즈엉 (VN-HAIDUONG): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 후에 (VN-HUE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 타인호아 (VN-THANHHOA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 동허이 (VN-DONGHOI): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 동하 (VN-DONGHA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 꽝응아이 (VN-QUANGNGAI): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 꼰뚬 (VN-KONTUM): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 쁠레이꾸 (VN-PLEIKU): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 꾸이년 (VN-QUYNHON): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 나짱 (VN-NHATRANG): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 부온마투옷 (VN-BUONMATHUOT): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 뚜이호아 (VN-TUYHOA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 호이안 (VN-HOIAN): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 땀끼 (VN-TAMKY): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 붕따우 (VN-VUNGTAU): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 투저우못 (VN-THUDAUMOT): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 비엔호아 (VN-BIENHOA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 동쏘아이 (VN-DONGXOAI): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 떠이닌 (VN-TAYNINH): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 떤안 (VN-TANAN): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 속짱 (VN-SOCTRANG): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 빈롱 (VN-VINHLONG): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 번째 (VN-BENTRE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 짜빈 (VN-TRAVINH): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 미토 (VN-MYTHO): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 까오라인 (VN-CAOLANH): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 푸꾸옥 (VN-PHUQUOC): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 랑선 (VN-LANGSON): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 호아빈 (VN-HOABINH): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 비엣찌 (VN-VIETTRI): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 까마우 (VN-CAMAU): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 락자 (VN-RACHGIA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 하띤성 (VN-HATINH): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 수라바야 (ID-SURABAYA): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 반둥 (ID-BANDUNG): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 메단 (ID-MEDAN): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 마카사르 (ID-MAKASSAR): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 팔렘방 (ID-PALEMBANG): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 바탐 (ID-BATAM): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 페칸바루 (ID-PEKANBARU): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 파당 (ID-PADANG): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 반다르람풍 (ID-BANDARLAMPUNG): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 마나도 (ID-MANADO): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 발릭파판 (ID-BALIKPAPAN): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 반자르마신 (ID-BANJARMASIN): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 반자르바루 (ID-BANJARBARU): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
 - 마닐라 (PH-MANILA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
 - 델리 (IN-DELHI): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
-- 첸나이 (IN-CHENNAI): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
-- 하이데라바드 (IN-HYDERABAD): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 타밀나두주(첸나이·코임바토르·마두라이) (IN-CHENNAI): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 텔랑가나주(하이데라바드·와랑갈) (IN-HYDERABAD): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
 - 아마다바드 (IN-AHMEDABAD): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
 - 푸네 (IN-PUNE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 구자라트주(수라트·바도다라·라지코트) (IN-GUJARAT): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 차트라파티 삼바지나가르(아우랑가바드) (IN-AURANGABAD): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 나그푸르 (IN-NAGPUR): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 나시크(오토릭샤) (IN-NASHIK): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 인도르 (IN-INDORE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 잠무카슈미르(스리나가르·잠무) (IN-JAMMUKASHMIR): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 우타라칸드주(데라둔·하리드와르) (IN-UTTARAKHAND): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 마이수루(오토릭샤) (IN-MYSURU): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 망갈루루·다크시나칸나다(오토릭샤) (IN-MANGALURU): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
 - 두바이 (AE-DUBAI): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
 - 도하 (QA-DOHA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
 - 리야드 (SA-RIYADH): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
 - 카이로 (EG-CAIRO): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
-- 리즈 (GB-LEEDS): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
-- 셰필드 (GB-SHEFFIELD): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
-- 에든버러 (GB-EDINBURGH): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 가르비야 (EG-GHARBIA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 무누피야 (EG-MONUFIA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 이스마일리아 (EG-ISMAILIA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 수에즈 (EG-SUEZ): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 다미에타 (EG-DAMIETTA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 샤르키야(자가지그) (EG-SHARQIA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 알렉산드리아 (EG-ALEXANDRIA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 포트사이드 (EG-PORTSAID): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 소하그 (EG-SOHAG): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 카프르엘셰이크 (EG-KAFRELSHEIKH): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 케나 (EG-QENA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 리버풀 (GB-LIVERPOOL): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 월솔 (GB-WALSALL): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 브라이턴 (GB-BRIGHTON): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 사우샘프턴 (GB-SOUTHAMPTON): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 윈저·메이든헤드 (GB-WINDSOR): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 폴커크 (GB-FALKIRK): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 토베이(토키·페인턴·브릭섬) (GB-TORBAY): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 콘위(란디드노·콜윈베이) (GB-CONWY): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 탬워스 (GB-TAMWORTH): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 애슈필드(서턴인애슈필드·커크비·허크널) (GB-ASHFIELD): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 사우스노퍽(와이먼덤·디스) (GB-SOUTHNORFOLK): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 힌드번(애크링턴) (GB-HYNDBURN): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 콘월 노스콘월 구역(보드민·뷰드·론서스턴) (GB-NORTHCORNWALL): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 콘월 캐러던 구역(리스커드·솔태시·루) (GB-CARADON): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 콘월 캐릭 구역(트루로·팰머스) (GB-CARRICK): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 콘월 레스토멀 구역(세인트오스텔·뉴키) (GB-RESTORMEL): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 콘월 펜위스 구역(펜잰스·세인트아이브스·헤일) (GB-PENWITH): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 피터버러 (GB-PETERBOROUGH): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 밀턴킨스 (GB-MILTONKEYNES): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 앵글시(홀리헤드·랑게프니) (GB-ANGLESEY): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 머서티드빌 (GB-MERTHYR): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 체셔이스트 크루앤낸트위치 구역(크루·낸트위치) (GB-CREWE): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 체셔이스트 매클스필드 구역(매클스필드·윔슬로·너츠퍼드) (GB-MACCLESFIELD): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 체셔이스트 콩글턴 구역(콩글턴·샌드바크·올세이저) (GB-CONGLETON): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 노스링컨셔(스컨소프) (GB-NORTHLINCS): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 하틀풀 (GB-HARTLEPOOL): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 동커스터 (GB-DONCASTER): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 앵(부르캉브레스) (FR-AIN): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 엔(랑) (FR-AISNE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 알프드오트프로방스(디뉴레뱅) (FR-ALPES-DE-HAUTE-PROVENCE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 오트잘프(가프) (FR-HAUTES-ALPES): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 아르데슈(프리바) (FR-ARDECHE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 아르덴(샤를빌메지에르) (FR-ARDENNES): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 아리에주(푸아) (FR-ARIEGE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 오브(트루아) (FR-AUBE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 오드(카르카손) (FR-AUDE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 아베롱(로데즈) (FR-AVEYRON): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 캉탈(오리야크) (FR-CANTAL): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 샤랑트(앙굴렘) (FR-CHARENTE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 샤랑트마리팀(라로셸) (FR-CHARENTE-MARITIME): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 셰르(부르주) (FR-CHER): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 코레즈(튈) (FR-CORREZE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 코트도르(디종) (FR-COTE-D-OR): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 크뢰즈(게레) (FR-CREUSE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 도르도뉴(페리괴) (FR-DORDOGNE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 두(브장송) (FR-DOUBS): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 드롬(발랑스) (FR-DROME): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 외르(에브뢰) (FR-EURE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 외르에루아르(샤르트르) (FR-EURE-ET-LOIR): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 코르스뒤쉬드(아작시오) (FR-CORSE-DU-SUD): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 오트코르스(바스티아) (FR-HAUTE-CORSE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 앵드르(샤토루) (FR-INDRE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 랑드(몽드마르상) (FR-LANDES): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 루아르에셰르(블루아) (FR-LOIR-ET-CHER): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 루아르(생테티엔) (FR-LOIRE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 오트루아르(르퓌앙블레) (FR-HAUTE-LOIRE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 로트(카오르) (FR-LOT): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 로트에가론(아쟁) (FR-LOT-ET-GARONNE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 로제르(망드) (FR-LOZERE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 멘에루아르(앙제) (FR-MAINE-ET-LOIRE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 망슈(생로) (FR-MANCHE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 마른(랭스) (FR-MARNE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 오트마른(쇼몽) (FR-HAUTE-MARNE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 마옌(라발) (FR-MAYENNE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 뫼즈(바르르뒤크) (FR-MEUSE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 모르비앙(반) (FR-MORBIHAN): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 모젤(메스) (FR-MOSELLE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 니에브르(느베르) (FR-NIEVRE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 우아즈(보베) (FR-OISE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 오른(알랑송) (FR-ORNE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 피레네자틀랑티크(포) (FR-PYRENEES-ATLANTIQUES): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 오트피레네(타르브) (FR-HAUTES-PYRENEES): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 피레네조리앙탈(페르피냥) (FR-PYRENEES-ORIENTALES): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 오랭(콜마르) (FR-HAUT-RHIN): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 오트손(브줄) (FR-HAUTE-SAONE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 손에루아르(마콩) (FR-SAONE-ET-LOIRE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 사르트(르망) (FR-SARTHE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 사부아(샹베리) (FR-SAVOIE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 오트사부아(안시) (FR-HAUTE-SAVOIE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 센마리팀(루앙) (FR-SEINE-MARITIME): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 센에마른(믈룅) (FR-SEINE-ET-MARNE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 이블린(베르사유) (FR-YVELINES): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 되세브르(니오르) (FR-DEUX-SEVRES): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 솜(아미앵) (FR-SOMME): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 타른(알비) (FR-TARN): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 타른에가론(몽토방) (FR-TARN-ET-GARONNE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 보클뤼즈(아비뇽) (FR-VAUCLUSE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 방데(라로슈쉬르용) (FR-VENDEE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 비엔(푸아티에) (FR-VIENNE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 오트비엔(리모주) (FR-HAUTE-VIENNE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 보주(에피날) (FR-VOSGES): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 욘(오세르) (FR-YONNE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 테리투아르드벨포르(벨포르) (FR-TERRITOIRE-DE-BELFORT): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 오드센(생클루) (FR-HAUTS-DE-SEINE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 발드마른 남동부(빌뇌브생조르주) (FR-VAL-DE-MARNE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 발두아즈(세르지) (FR-VAL-D-OISE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 카를스루에 (DE-KARLSRUHE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 플렌스부르크 (DE-FLENSBURG): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 베른카스텔비틀리히 군(비틀리히·베른카스텔쿠에스·트라벤트라르바흐) (DE-LK-BERNKASTEL-WITTLICH): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 바르님 군(에버스발데·베르나우·반들리츠) (DE-LK-BARNIM): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 하펠란트 군(팔켄제·라테노·나우엔) (DE-LK-HAVELLAND): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 뢰라흐 (DE-LK-LOERRACH): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 에멘딩겐 (DE-LK-EMMENDINGEN): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 오르테나우(오펜부르크) (DE-ORTENAUKREIS): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 엔츠크라이스 (DE-LK-ENZKREIS): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 괴핑겐 (DE-LK-GOEPPINGEN): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 비버라흐 (DE-LK-BIBERACH): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 슈베비슈할 (DE-LK-SCHWAEBISCH-HALL): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 네카어오덴발트(모스바흐) (DE-NECKAR-ODENWALD-KREIS): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 지그마링겐 (DE-LK-SIGMARINGEN): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 괴를리츠 (DE-LK-GOERLITZ): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 잘레홀츨란트 (DE-SAALE-HOLZLAND-KREIS): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 프로이덴슈타트 (DE-LK-FREUDENSTADT): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
 - 겐트 (BE-GHENT): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 빈터투어 (CH-WINTERTHUR): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 린츠 (AT-LINZ): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
 - 밀라노 (IT-MILAN): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
-- 산탄데르 (ES-SANTANDER): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 몬차 (IT-MONZA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 피사 (IT-PISA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 소렌토 (IT-SORRENTO): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 사보나 (IT-SAVONA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 발렌시아 (ES-VALENCIA): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 팔마데마요르카 (ES-PALMA): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 알리칸테 (ES-ALICANTE): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 바야돌리드 (ES-VALLADOLID): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 부르고스 (ES-BURGOS): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 살라망카 (ES-SALAMANCA): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 레온 (ES-LEON): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 사모라 (ES-ZAMORA): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 폰페라다 (ES-PONFERRADA): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 팔렌시아 (ES-PALENCIA): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 아빌라 (ES-AVILA): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 세고비아 (ES-SEGOVIA): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 소리아 (ES-SORIA): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 로르카 (ES-LORCA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 부야스 (ES-BULLAS): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 후미야 (ES-JUMILLA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
 - 라스팔마스 데 그란카나리아 (ES-LASPALMAS): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 카스테욘 데 라 플라나 (ES-CASTELLON): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 라 사포르(간디아 주변) (ES-LASAFOR): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 마리나 바이샤(비야호요사·알테아) (ES-MARINABAIXA): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 탈라베라 데 라 레이나 (ES-TALAVERA): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 발렌시아 자치주 (ES-R-VALENCIANA): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 아라곤 (ES-R-ARAGON): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 카나리아 제도 (ES-R-CANARIAS): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 카스티야이레온 (ES-R-CASTILLAYLEON): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 발레아레스 제도 (ES-R-BALEARES): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 레케나 (ES-REQUENA): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 아레시페(란사로테) (ES-ARRECIFE): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 산타루시아데티라하나(베신다리오) (ES-SANTALUCIA): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 푸에르토델로사리오(푸에르테벤투라) (ES-PUERTOROSARIO): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 마스팔로마스·플라야델잉글레스(산바르톨로메데티라하나) (ES-MASPALOMAS): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 테기세·코스타테기세(란사로테) (ES-TEGUISE): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 인헤니오(그란카나리아) (ES-INGENIO): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
 - 아테네 (GR-ATHENS): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
-- 예테보리 (SE-GOTHENBURG): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
-- 말뫼 (SE-MALMO): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 노르웨이(큰 도시 밖) (NO-MAKSPRIS): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
 - 코펜하겐 (DK-COPENHAGEN): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 바르샤바 (PL-WARSAW): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
 - 크라쿠프 (PL-KRAKOW): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
-- 브로츠와프 (PL-WROCLAW): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 키엘체 (PL-KIELCE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 라돔 (PL-RADOM): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 프워츠크 (PL-PLOCK): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
 - 브르노 (CZ-BRNO): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
 - 피닉스 (US-PHOENIX): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 버밍햄 (US-BIRMINGHAM-AL): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 새크라멘토 (US-SACRAMENTO): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 채터누가 (US-CHATTANOOGA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 앵커리지 (US-ANCHORAGE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 배리 (CA-BARRIE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 레스브리지 (CA-LETHBRIDGE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 레드디어 (CA-REDDEER): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 브랜트퍼드 (CA-BRANTFORD): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 파추카 (MX-PACHUCA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 케레타로 (MX-QUERETARO): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 비야에르모사 (MX-VILLAHERMOSA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 할라파 (MX-XALAPA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 코아트사코알코스 (MX-COATZACOALCOS): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 코르도바 (MX-CORDOBA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 오리사바 (MX-ORIZABA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 미나티틀란 (MX-MINATITLAN): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 파판틀라 (MX-PAPANTLA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 캄페체 (MX-CAMPECHE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 콜리마·비야데알바레스 (MX-COLIMA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 만사니요 (MX-MANZANILLO): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 테코만 (MX-TECOMAN): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 페르난두지노로냐 (BR-NORONHA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 비토리아다콩키스타 (BR-VITORIADACONQUISTA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 산투안드레 (BR-SANTOANDRE): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 고베르나도르발라다리스 (BR-GOVERNADORVALADARES): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 부에노스아이레스 (AR-BUENOSAIRES): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 하와사 (ET-HAWASSA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 다르에스살람 (TZ-DAR-ES-SALAAM): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
 - 빈트후크 (NA-WINDHOEK): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
 - 마에섬 (SC-MAHE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 탕헤르 (MA-TANGIER): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
 - 튀니스 (TN-TUNIS): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 누악쇼트 (MR-NOUAKCHOTT): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 프리타운 (SL-FREETOWN): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 수바 (FJ-SUVA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 바누아레부(람바사) (FJ-LABASA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 오발라우·칸다부(레부카) (FJ-LEVUKA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 다카 (BD-DHAKA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 차토그람(치타공) (BD-CHATTOGRAM): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 포카라(간다키주) (NP-POKHARA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
 - 말레 (MV-MALE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
 - 팀푸 (BT-THIMPHU): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 바이코누르 (KZ-BAIKONUR): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 오시 (KG-OSH): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 카라콜 (KG-KARAKOL): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 탈라스 (KG-TALAS): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 나린 (KG-NARYN): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 두샨베 (TJ-DUSHANBE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 조지타운 (KY-GEORGE-TOWN): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 사투마레 (RO-SATUMARE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 플로이에슈티 (RO-PLOIESTI): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 바커우 (RO-BACAU): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 피아트라네암츠 (RO-PIATRANEAMT): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 바냐루카 (BA-BANJALUKA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
 - 민스크 (BY-MINSK): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 호멜 (BY-GOMEL): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 흐로드나 (BY-GRODNO): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 비쳅스크 (BY-VITEBSK): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 마힐료우 (BY-MOGILEV): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 브레스트 (BY-BREST): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 바브루이스크 (BY-BOBRUISK): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 바리사우 (BY-BORISOV): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 핀스크 (BY-PINSK): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 코브린 (BY-KOBRIN): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 레치차 (BY-RECHITSA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 슬루츠크 (BY-SLUTSK): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 볼코비스크 (BY-VOLKOVYSK): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 스톨프치 (BY-STOLBTSY): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 몰로데치노 (BY-MOLODECHNO): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 솔리고르스크 (BY-SOLIGORSK): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 바라노비치 (BY-BARANOVICHI): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 오르샤 (BY-ORSHA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 마지르 (BY-MOZYR): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 리다 (BY-LIDA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 폴라츠크 (BY-POLOTSK): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 즐로빈 (BY-ZHLOBIN): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 바투미 (GE-BATUMI): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 루스타비 (GE-RUSTAVI): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 쿠타이시 (GE-KUTAISI): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 고리 (GE-GORI): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 텔라비 (GE-TELAVI): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 주그디디 (GE-ZUGDIDI): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 보고타 (CO-BOGOTA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
 - 암만 (JO-AMMAN): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
 - 무스카트 (OM-MUSCAT): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 라파스 (BO-LAPAZ): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
 - 세인트조지스 (GD-ST-GEORGES): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 세인트존스 (AG-ST-JOHNS): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
 - 로조 (DM-ROSEAU): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 빌렘스타트 (CW-WILLEMSTAD): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
 - 아시가바트 (TM-ASHGABAT): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 이스파한 (IR-ISFAHAN): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 시라즈 (IR-SHIRAZ): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 야즈드 (IR-YAZD): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 미야네 (IR-MIYANEH): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 마하바드 (IR-MAHABAD): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 게라시 (IR-GERASH): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 사케즈 (IR-SAQQEZ): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
 - 베이루트 (LB-BEIRUT): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 릴롱궤 (MW-LILONGWE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
 - 방기 (CF-BANGUI): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
 - 부줌부라 (BI-BUJUMBURA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
 - 마무주 (YT-MAMOUDZOU): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
@@ -394,15 +1525,20 @@
 - 사우스타라와 (KI-SOUTH-TARAWA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
 - 리가 (LV-RIGA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
 - 티라나 (AL-TIRANA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
-- 키이우 (UA-KYIV): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
-- 브라티슬라바 (SK-BRATISLAVA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
-- 포드고리차 (ME-PODGORICA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 탈린 (EE-TALLINN): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 졸로토노샤 (UA-ZOLOTONOSHA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 바쿠 (AZ-BAKU): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
 - 알제 (DZ-ALGIERS): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 트리폴리 (LY-TRIPOLI): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
 - 바마코 (ML-BAMAKO): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 니아메 (NE-NIAMEY): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 코나크리 (GN-CONAKRY): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
 - 토르스하운 (FO-TORSHAVN): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
 - 세인트피터포트 (GG-ST-PETER-PORT): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 누크 (GL-NUUK): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
 - 프로비덴시알레스 (TC-PROVIDENCIALES): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
 - 귀스타비아 (BL-GUSTAVIA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 마리고 (MF-MARIGOT): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
 - 스탠리 (FK-STANLEY): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
 - 야렌 (NR-YAREN): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
 - 알로피 (NU-ALOFI): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
@@ -410,7 +1546,358 @@
 - 번트파인 (NF-BURNT-PINE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
 - 웨스트섬 (CC-WEST-ISLAND): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
 - 플라잉피시코브 (CX-FLYING-FISH-COVE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
-- 뉴스 검색 8건을 읽지 못했습니다 (일시적인 접속 제한일 수 있음).
+- 요엔수 (FI-JOENSUU): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 브루게 (BE-BRUGGE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 올로모우츠 (CZ-OLOMOUC): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 쿠어 (CH-CHUR): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 에사우이라 (MA-ESSAOUIRA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 케니트라 (MA-KENITRA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 우아르자자트 (MA-OUARZAZATE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 웁살라 (SE-UPPSALA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 외레브로 (SE-OREBRO): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 우메오 (SE-UMEA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 셸레프테오 (SE-SKELLEFTEA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 트롤헤탄 (SE-TROLLHATTAN): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 크리스티안스타드 (SE-KRISTIANSTAD): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 칼마르 (SE-KALMAR): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 외스테르순드 (SE-OSTERSUND): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 오스틴 (US-AUSTIN): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 바예두파르 (CO-VALLEDUPAR): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 수체아바 (RO-SUCEAVA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 브러일라 (RO-BRAILA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 보토샤니 (RO-BOTOSANI): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 비스트리차 (RO-BISTRITA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 전남 영암 (KR-JN-YEONGAM): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 칼스크로나 (SE-KARLSKRONA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 쳉스토호바 (PL-CZESTOCHOWA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 비아위스토크 (PL-BIALYSTOK): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 플젠 (CZ-PLZEN): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 리베레츠 (CZ-LIBEREC): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 파트나 (IN-PATNA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 신트니클라스 (BE-SINTNIKLAAS): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 엘블롱크 (PL-ELBLAG): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 브워츠와베크 (PL-WLOCLAWEK): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 피와 (PL-PILA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 노비송치 (PL-NOWYSACZ): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 파르두비체 (CZ-PARDUBICE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 이흘라바 (CZ-JIHLAVA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 오파바 (CZ-OPAVA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 믈라다볼레슬라프 (CZ-MLADABOLESLAV): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 호무토프 (CZ-CHOMUTOV): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 즈노이모 (CZ-ZNOJMO): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 우스티나트라벰 (CZ-USTINADLABEM): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 시에들체 (PL-SIEDLCE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 솔라푸르(오토릭샤) (IN-SOLAPUR): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 콜하푸르(오토릭샤) (IN-KOLHAPUR): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 상글리·미라지(오토릭샤) (IN-SANGLI): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 벨라가비(오토릭샤) (IN-BELAGAVI): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 미조람주(아이졸) (IN-MIZORAM): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 아삼주(구와하티) (IN-ASSAM): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 인도 북동부(트리푸라·마니푸르·나갈랜드·아루나찰) (IN-R-NORTHEAST): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 서누사텡가라주(비마·숨바와) (ID-R-NTB): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 남술라웨시주(파레파레·팔로포) (ID-R-SULSEL): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 인도네시아 동부(쿠팡·암본·팔루·켄다리) (ID-R-TIMUR): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 기자(10월 6일 시·셰이크자이드) (EG-GIZA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 칼리우비아(슈브라엘케이마·반하) (EG-QALYUBIA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 피탈리토 (CO-PITALITO): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 오카냐 (CO-OCANA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 파카타티바 (CO-FACATATIVA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 황가레이 (NZ-WHANGAREI): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 코수멜 (MX-COZUMEL): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 갈라파고스 제도 (EC-GALAPAGOS): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 푼타카나·바바로 (DO-PUNTACANA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 몬테고베이 (JM-MONTEGOBAY): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 쿠스코 (PE-CUSCO): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 사모보르 (HR-SAMOBOR): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 마카르스카 (HR-MAKARSKA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 포드고라 (HR-PODGORA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 츠리크베니차 (HR-CRIKVENICA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 노발랴 (HR-NOVALJA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 우마그 (HR-UMAG): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 브르사르 (HR-VRSAR): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 유니언시티(뉴저지) (US-UNIONCITY-NJ): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 디모인 (US-DESMOINES): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 우스터 (US-WORCESTER): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 덜루스 (US-DULUTH): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 샴페인·어배너 (US-CHAMPAIGN): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 오션시티(메릴랜드) (US-OCEANCITY-MD): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 주노 (US-JUNEAU): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 야스트솅비에즈드루이·조리·라치부시 (PL-JASTRZEBIE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 시에미아노비체·시비엥토흐워비체 (PL-SIEMIANOWICE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 크리니차즈드루이 (PL-KRYNICA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 볼레스와비에츠 (PL-BOLESLAWIEC): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 크워츠코 (PL-KLODZKO): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 켕지에진코질레 (PL-KEDZIERZYN): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 켕트신 (PL-KETRZYN): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 스키에르니에비체 (PL-SKIERNIEWICE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 말보르크 (PL-MALBORK): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 이노브로츠와프 (PL-INOWROCLAW): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 세게드 (HU-SZEGED): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 카르비나 (CZ-KARVINA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 프로스테요프 (CZ-PROSTEJOV): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 콜린 (CZ-KOLIN): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 쿠트나호라 (CZ-KUTNAHORA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 프레쇼프 (SK-PRESOV): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 남풀라 (MZ-NAMPULA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 포토시 (BO-POTOSI): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 잭슨홀(와이오밍) (US-JACKSON-WY): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 알코이·코센타이나 (ES-ALCOY): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 사군토·카네트(캄프 데 모르베드레) (ES-SAGUNTO): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 브를라드 (RO-BARLAD): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 지우르지우 (RO-GIURGIU): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 름니쿠블체아 (RO-RAMNICUVALCEA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 바슬루이 (RO-VASLUI): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 트르고비슈테 (RO-TARGOVISTE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 슬로보지아 (RO-SLOBOZIA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 페트리치 (BG-PETRICH): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 고르나오랴호비차 (BG-GORNAORYAHOVITSA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 브라차 (BG-VRATSA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 아이토스 (BG-AYTOS): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 리메이라 (BR-LIMEIRA): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 아라과이나 (BR-ARAGUAINA): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 베설 (US-BETHEL-AK): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 베네쇼프 (CZ-BENESOV): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 블란스코 (CZ-BLANSKO): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 보후민 (CZ-BOHUMIN): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 보스코비체 (CZ-BOSKOVICE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 브르제츨라프 (CZ-BRECLAV): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 부초비체 (CZ-BUCOVICE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 체스카리파 (CZ-CESKALIPA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 체스키크룸로프 (CZ-CESKYKRUMLOV): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 체스키테신 (CZ-CESKYTESIN): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 호도프 (CZ-CHODOV): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 도브르지시 (CZ-DOBRIS): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 도마즐리체 (CZ-DOMAZLICE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 프리데크미스테크 (CZ-FRYDEKMISTEK): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 하블리치쿠프브로트 (CZ-HAVLICKUVBROD): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 홀레쇼프 (CZ-HOLESOV): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 훔폴레츠 (CZ-HUMPOLEC): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 야블로네츠나트니소우 (CZ-JABLONECNADNISOU): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 이친 (CZ-JICIN): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 인드르지후프흐라데츠 (CZ-JINDRICHUVHRADEC): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 이르코프 (CZ-JIRKOV): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 클라드노 (CZ-KLADNO): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 클라토비 (CZ-KLATOVY): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 코프르지브니체 (CZ-KOPRIVNICE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 크루프카 (CZ-KRUPKA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 란슈크로운 (CZ-LANSKROUN): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 리토메르지체 (CZ-LITOMERICE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 리토미슐 (CZ-LITOMYSL): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 리사나트라벰 (CZ-LYSANADLABEM): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 멜니크 (CZ-MELNIK): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 미쿨로프 (CZ-MIKULOV): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 밀로비체 (CZ-MILOVICE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 님부르크 (CZ-NYMBURK): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 노비이친 (CZ-NOVYJICIN): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 펠흐르지모프 (CZ-PELHRIMOV): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 피세크 (CZ-PISEK): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 프라하티체 (CZ-PRACHATICE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 프르지브람 (CZ-PRIBRAM): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 라코브니크 (CZ-RAKOVNIK): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 로키차니 (CZ-ROKYCANY): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 로우드니체나트라벰 (CZ-ROUDNICENADLABEM): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 룸부르크 (CZ-RUMBURK): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 슬라니 (CZ-SLANY): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 소베슬라프 (CZ-SOBESLAV): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 스트라코니체 (CZ-STRAKONICE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 슘페르크 (CZ-SUMPERK): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 타호프 (CZ-TACHOV): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 투르노프 (CZ-TURNOV): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 우헤르스케흐라디슈테 (CZ-UHERSKEHRADISTE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 발라슈스케메지르지치 (CZ-VALASSKEMEZIRICI): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 바른스도르프 (CZ-VARNSDORF): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 브세틴 (CZ-VSETIN): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 즈댜르나트사자보우 (CZ-ZDARNADSAZAVOU): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 나호트 (CZ-NACHOD): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 노베메스토나트메투이 (CZ-NOVEMESTONADMETUJI): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 체스카스칼리체 (CZ-CESKASKALICE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 드부르크랄로베 (CZ-DVURKRALOVE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 도브루슈카 (CZ-DOBRUSKA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 오포치노 (CZ-OPOCNO): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 호르지체 (CZ-HORICE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 노바파카 (CZ-NOVAPAKA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 우헤르스키브로트 (CZ-UHERSKYBROD): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 오스트로슈스카노바베스 (CZ-OSTROZSKANOVAVES): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 벨케카를로비체 (CZ-VELKEKARLOVICE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 네라토비체 (CZ-NERATOVICE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 크랄루피나트블타보우 (CZ-KRALUPY): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 브란디스나트라벰·스타라볼레슬라프 (CZ-BRANDYS): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 예세니체(프라하 근교) (CZ-JESENICE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 돌니브르제자니 (CZ-DOLNIBREZANY): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 브라네나트블타보우 (CZ-VRANE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 므니호보흐라디슈테 (CZ-MNICHOVOHRADISTE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 보티체 (CZ-VOTICE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 세들레츠프르치체 (CZ-SEDLECPRCICE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 블라심 (CZ-VLASIM): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 프리들란트나트오스트라비치 (CZ-FRYDLANTNADOSTRAVICI): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 야블룬코프 (CZ-JABLUNKOV): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 스투덴카 (CZ-STUDENKA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 슈트람베르크 (CZ-STRAMBERK): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 모슈노프(오스트라바 공항) (CZ-MOSNOV): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 후스토페체 (CZ-HUSTOPECE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 키요프 (CZ-KYJOV): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 레드니체 (CZ-LEDNICE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 포디빈 (CZ-PODIVIN): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 발티체 (CZ-VALTICE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 모라프스키크룸로프 (CZ-MORAVSKYKRUMLOV): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 무테니체 (CZ-MUTENICE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 로시체 (CZ-ROSICE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 로우시노프 (CZ-ROUSINOV): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 슬라프코프우브르나 (CZ-SLAVKOVUBRNA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 블루치나 (CZ-BLUCINA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 쿠르짐 (CZ-KURIM): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 폴리치카 (CZ-POLICKA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 잠베르크 (CZ-ZAMBERK): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 레토흐라트 (CZ-LETOHRAD): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 야블로네나트오를리치 (CZ-JABLONNENADORLICI): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 프르젤로우치 (CZ-PRELOUC): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 노베메스토나모라비예 (CZ-NOVEMESTONAMORAVE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 텔치 (CZ-TELC): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 체르노비체 (CZ-CERNOVICE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 카메니체나트리포우 (CZ-KAMENICENADLIPOU): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 데슈트나 (CZ-DESTNA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 빔페르크 (CZ-VIMPERK): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 틴나트블타보우 (CZ-TYNNADVLTAVOU): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 세지모보우스티 (CZ-SEZIMOVOUSTI): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 로보시체 (CZ-LOVOSICE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 부디네나트오흐르지 (CZ-BUDYNE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 미몬 (CZ-MIMON): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 노비보르 (CZ-NOVYBOR): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 프르제로프 (CZ-PREROV): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 슈테른베르크 (CZ-STERNBERK): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 예세니크 (CZ-JESENIK): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 브룬탈 (CZ-BRUNTAL): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 리마르조프 (CZ-RYMAROV): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 브르브노포드프라데뎀 (CZ-VRBNO): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 크르노프 (CZ-KRNOV): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 크로메르지시 (CZ-KROMERIZ): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 로주노프포드라드호슈템 (CZ-ROZNOV): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 비슈코프 (CZ-VYSKOV): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 티슈노프 (CZ-TISNOV): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 소콜로프 (CZ-SOKOLOV): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 마리안스케라즈네 (CZ-MARIANSKELAZNE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 벨케메지르지치 (CZ-VELKEMEZIRICI): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 글라덴바흐 (DE-GLADENBACH): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 슈발름에더 군(작은 시·읍) (DE-LK-SCHWALM-EDER): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 트렌친 (SK-TRENCIN): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 니트라 (SK-NITRA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 리프토우스키미쿨라시 (SK-LIPTOVSKYMIKULAS): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 미할로우체 (SK-MICHALOVCE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 크롬파히 (SK-KROMPACHY): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 샬랴 (SK-SALA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 트브르도신 (SK-TVRDOSIN): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 트레비쇼프 (SK-TREBISOV): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 비소케타트리 (SK-VYSOKETATRY): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 빌랸디 (EE-VILJANDI): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 나르바 (EE-NARVA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 라크베레 (EE-RAKVERE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 오르헤이 (MD-ORHEI): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 오흐리드 (MK-OHRID): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 투즐라 (BA-TUZLA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 비하치 (BA-BIHAC): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 코목스 밸리(코트니·코목스) (CA-COURTENAY): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 파크스빌·퀄리컴비치 (CA-PARKSVILLE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 스파우드 (CA-SPARWOOD): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 매켄지 (CA-MACKENZIE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 프린스루퍼트 (CA-PRINCERUPERT): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 욕턴(서스캐처원) (CA-YORKTON): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 브레킨리지(콜로라도) (US-BRECKENRIDGE-CO): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 프리스코·딜런·키스톤(콜로라도) (US-SUMMIT-CO): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 메드퍼드·애슐랜드(오리건) (US-MEDFORD-OR): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 패너마시티(플로리다) (US-PANAMACITY-FL): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 앤아버 (US-ANNARBOR): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 워소(위스콘신) (US-WAUSAU): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 사우스레이크타호 (US-SOUTHLAKETAHOE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 마서스비니어드 (US-MARTHASVINEYARD): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 래러미(와이오밍) (US-LARAMIE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 오거스타(조지아) (US-AUGUSTA-GA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 엘리자베스턴·존슨시티(테네시) (US-ELIZABETHTON): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 머스코기(오클라호마) (US-MUSKOGEE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 퍼두커(켄터키) (US-PADUCAH): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 샌드포인트(아이다호) (US-SANDPOINT): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 갤럽(뉴멕시코) (US-GALLUP): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 커빌(텍사스 힐컨트리) (US-KERRVILLE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 오거스타(메인) (US-AUGUSTA-ME): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 프라이데이하버(샌환섬) (US-FRIDAYHARBOR): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 유리카·아카타(캘리포니아) (US-EUREKA-CA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 사우스위드비섬(워싱턴) (US-SOUTHWHIDBEY): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 빅토리아(텍사스) (US-VICTORIA-TX): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 바틀즈빌(오클라호마) (US-BARTLESVILLE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 포트도지(아이오와) (US-FORTDODGE): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 러벅 (US-LUBBOCK): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 샌타로자(캘리포니아) (US-SANTAROSA-CA): 출처 사이트가 자동 읽기를 금지해(robots.txt) 감시하지 않습니다.
+- 윈스럽(매사추세츠) (US-WINTHROP-MA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 뉴버그(뉴욕주) (US-NEWBURGH-NY): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 마운트버넌(뉴욕주) (US-MOUNTVERNON-NY): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 퍼세이익(뉴저지) (US-PASSAIC): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 린든(뉴저지) (US-LINDEN-NJ): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 이스트오렌지(뉴저지) (US-EASTORANGE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 레드뱅크(뉴저지) (US-REDBANK-NJ): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 오번(뉴욕주) (US-AUBURN-NY): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 태국 지방(따로 정한 요금이 없는 곳) (TH-R-PROVINCES): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 유카탄주 (MX-R-YUCATAN): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 아카풀코 (MX-ACAPULCO): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 오악사카 (MX-OAXACA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 칠판싱고 (MX-CHILPANCINGO): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 이괄라 (MX-IGUALA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 몽클로바 (MX-MONCLOVA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 피에드라스네그라스 (MX-PIEDRASNEGRAS): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 로스모치스 (MX-LOSMOCHIS): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 마사틀란 (MX-MAZATLAN): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 푸에블라 (MX-PUEBLA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 틀락스칼라 (MX-TLAXCALA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 오디샤주 (IN-ODISHA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 노스노샘프턴셔(코비·케터링·웰링버러) (GB-CORBY): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 콜더데일(핼리팩스) (GB-CALDERDALE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 호이니체 (PL-CHOJNICE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 민스크마조비에츠키 (PL-MINSKMAZOWIECKI): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 라돔스코 (PL-RADOMSKO): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 브로드니차 (PL-BRODNICA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 솜버트헤이 (HU-SZOMBATHELY): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 콜딩 (DK-KOLDING): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 프레데리시아 (DK-FREDERICIA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 바일레 (DK-VEJLE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 빌룬 (DK-BILLUND): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 쇤데르보르 (DK-SONDERBORG): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 오벤로 (DK-AABENRAA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 스벤보르 (DK-SVENDBORG): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 라네르스 (DK-RANDERS): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 호르센스 (DK-HORSENS): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 헤르닝 (DK-HERNING): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 실케보르 (DK-SILKEBORG): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 비보르 (DK-VIBORG): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 홀스테브로 (DK-HOLSTEBRO): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 스키베 (DK-SKIVE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 그레노 (DK-GRENAA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 예링 (DK-HJORRING): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 티스테드 (DK-THISTED): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 로스킬레·쾨게 (DK-ROSKILDE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 슬라겔세 (DK-SLAGELSE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 홀베크 (DK-HOLBAEK): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 뉘쾨빙팔스테르·보르딩보르 (DK-NYKOBINGFALSTER): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 보른홀름(뢴네) (DK-RONNE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 리에파야 (LV-LIEPAJA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 크노케헤이스트 (BE-KNOKKE): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 다우가프필스 (LV-DAUGAVPILS): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 벤츠필스 (LV-VENTSPILS): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 노스데번(반스터플·일프러콤) (GB-NORTHDEVON): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 스리나가르·카슈미르·라다크 (IN-SRINAGAR): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 잠무 (IN-JAMMU): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 아루나찰프라데시(이타나가르) (IN-ITANAGAR): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 산로렌소데엘에스코리알 (ES-SANLORENZOESCORIAL): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 로스알카사레스 (ES-LOSALCAZARES): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 토레파체코 (ES-TORREPACHECO): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 수마트라(잠비·벵쿨루·아체·방카블리퉁) (ID-R-SUMATRA): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 서자바·반튼(타식말라야·치르본·세랑) (ID-R-JABAR): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 마르티니·풀리 (CH-MARTIGNY): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 베르비에 (CH-VERBIER): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 몽테·생모리스·벡스 (CH-MONTHEY): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 레기오노보 (PL-LEGIONOWO): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 노비드부르 마조비에츠키 (PL-NOWYDWORMAZ): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 그로지스크 마조비에츠키 (PL-GRODZISKMAZ): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 부스코즈드루이 (PL-BUSKO): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 다르워보 (PL-DARLOWO): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
+- 뉘셰핑·옥셀뢰순드 (SE-NYKOPING): 출처 페이지에서 요금 숫자를 하나도 찾지 못해 자동 감시가 되지 않습니다(화면을 스크립트로 그리는 페이지이거나 숫자 표기가 다름).
 
 ---
 고치는 방법: 해당 지역을 다시 조사해 `src/data/tariffs.json` 을 고치고 `version` 을 올린 뒤 `npm run tariffs:publish`.
