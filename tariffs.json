@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 731,
+  "version": 732,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -38930,10 +38930,10 @@
       "slowSpeedKmh": 4.68,
       "minFare": 200,
       "surcharges": [],
-      "note": "코니아 상공인연합(KESOB)이 발표한 공식 택시 요금 (2026-05-04 시행): 기본 55리라, km당 50리라, 짧은 거리 최소 200리라. 대기 분당 3.9리라는 계산 사이트 자료입니다.",
+      "note": "코니아 택시 요금입니다(2026년 5월 4일부터): 기본 55리라, km당 50리라, 짧은 거리 최저 200리라. 기본요금과 km 요금은 코니아 광역시 누리집의 택시 요금 계산 화면과 같습니다. 대기 1분 3.9리라는 계산 사이트 자료라 실제와 다를 수 있습니다.",
       "source": "https://www.konyaninsesi.com.tr/konya-da-taksi-ucretlerine-zam-geldi-iste-yeni-fiyatlar/184204",
       "effective": "2026-05-04",
-      "verified": "2026-11-22",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "region": "코니아",
       "regionEn": "KONYA",
@@ -38949,7 +38949,8 @@
       },
       "lat": 37.8746,
       "lng": 32.4932,
-      "radiusKm": 25
+      "radiusKm": 25,
+      "source2": "https://www.konya.bel.tr/taksi"
     },
     {
       "id": "TR-GAZIANTEP",
@@ -39156,17 +39157,17 @@
       "slowSpeedKmh": 6,
       "minFare": 225,
       "surcharges": [],
-      "note": "카이세리 전체 택시 요금입니다(2026-05-11 기준). 기본 75리라, km당 65리라, 대기 시간당 390리라, 최저 225리라입니다. 현지 보도로 확인했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.kayserihaber.com/kayseride-taksi-ucretlerine-zam-geldi",
+      "note": "카이세리 광역시 의회가 2026년 5월 11일 정한 택시 요금입니다(215호): 기본 75리라, 100m마다 6.50리라(km당 65리라), 대기 1분 6.50리라, 짧은 거리(2km까지) 최저 225리라. 40kg을 넘는 짐은 초과 1kg마다 9리라를 더 받을 수 있으며, 이 돈은 반영하지 않았습니다.",
+      "source": "https://www.kayseri.bel.tr/uploads//karar-ozet/report-22-05-2026-14-52-10-07-2026-16-46.pdf",
       "effective": "2026-05-11",
-      "confidence": "medium",
+      "confidence": "high",
       "match": {
         "regions": [
           "Kayseri"
         ],
         "wholeRegion": true
       },
-      "source2": "https://www.hemenhesap.com/hesap/taksi/kayseri",
+      "source2": "https://www.kayserihaber.com/kayseride-taksi-ucretlerine-zam-geldi",
       "verified": "2026-12-22"
     },
     {
@@ -40435,8 +40436,8 @@
       "slowSpeedKmh": 11.88,
       "minFare": 200,
       "surcharges": [],
-      "note": "볼루 전체 택시 요금(참고용)입니다(2026-04-08 기준). 기본 70리라, km당 50리라, 대기 시간당 594리라, 최저 200리라입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.hemenhesap.com/hesap/taksi/bolu",
+      "note": "볼루 시의회가 2026년 4월 8일 정한 택시 요금입니다: 기본 70리라, 짧은 거리 최저 200리라. km당 50리라와 대기 시간당 594리라는 기사에 없어 계산 사이트 값을 썼으니 실제와 다를 수 있습니다. 짐·호출 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.koroglugazetesi.com/boluda-toplu-tasima-ve-taksiye-zam-geldi",
       "effective": "2026-04-08",
       "confidence": "low",
       "match": {
@@ -40444,7 +40445,9 @@
           "Bolu"
         ],
         "wholeRegion": true
-      }
+      },
+      "source2": "https://www.hemenhesap.com/hesap/taksi/bolu",
+      "verified": "2026-12-22"
     },
     {
       "id": "TR-DUZCE",
@@ -40589,7 +40592,7 @@
       ],
       "timeUnitSec": 60,
       "timeFare": 3.5,
-      "slowSpeedKmh": 6,
+      "slowSpeedKmh": 4.67,
       "minFare": 180,
       "surcharges": [],
       "note": "악사라이 택시의 참고 요금입니다. 2025년 5월 지역 신문이 전한 인상 값으로 km당 45리라, 최저 180리라입니다. 기본요금 30리라와 대기 시간당 210리라는 그 기사에 없어 2024년 5월 값을 그대로 썼습니다. 그 뒤 더 올랐을 수 있으니 타기 전에 요금표를 확인하세요.",
@@ -40602,7 +40605,7 @@
         ],
         "wholeRegion": true
       },
-      "verified": "2026-12-21"
+      "verified": "2026-12-22"
     },
     {
       "id": "TR-BATMAN",
@@ -40747,9 +40750,9 @@
       "slowSpeedKmh": 0,
       "minFare": 210,
       "surcharges": [],
-      "note": "데니즐리 전체 택시 요금입니다(2026-10-16 기준). 기본 70리라, km당 56리라, 최저 210리라입니다. 현지 보도로 확인했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "note": "데니즐리 광역시 의회가 2026년 10월 16일 정해 11월 1일부터 쓰는 택시 요금입니다: 기본 70리라, km당 56리라, 짧은 거리 최저 210리라. 물가에 맞춰 2027년 2월 1일에 다시 오를 예정입니다. 짐·호출 같은 추가금은 반영하지 않았습니다.",
       "source": "https://www.denizliaktuel.com/denizlide-ulasima-zam-1",
-      "effective": "2026-10-16",
+      "effective": "2026-11-01",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -40757,8 +40760,12 @@
         ],
         "wholeRegion": true
       },
-      "source2": "https://www.hemenhesap.com/arastirma/iller-arasi-taksi-ucretleri-2026",
-      "verified": "2026-12-22"
+      "source2": "https://www.denizli.bel.tr/kurumsal/belgeler/meclis-kararlari",
+      "verified": "2026-12-22",
+      "review": {
+        "on": "2027-02-02",
+        "why": "의회 결정(2026-01-15 73호, 10-16 687호)에 따라 2027-02-01 물가 연동 인상 예정"
+      }
     },
     {
       "id": "TR-OSMANIYE",
@@ -41509,26 +41516,33 @@
       "baseDistanceM": 0,
       "distanceTiers": [
         {
+          "uptoM": 2000,
+          "unitM": 100,
+          "fare": 8.25
+        },
+        {
           "uptoM": null,
           "unitM": 100,
           "fare": 6
         }
       ],
-      "timeUnitSec": 3600,
-      "timeFare": 0,
-      "slowSpeedKmh": 0,
+      "timeUnitSec": 60,
+      "timeFare": 6.5,
+      "slowSpeedKmh": 6.5,
       "minFare": 240,
       "surcharges": [],
-      "note": "아르트빈 전체 택시 요금(참고용)입니다(2026-12-11 기준). 기본 75리라, km당 60리라, 최저 240리라입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.hemenhesap.com/arastirma/iller-arasi-taksi-ucretleri-2026",
-      "effective": "2026-12-11",
+      "note": "호파·케말파샤 택시 조합이 2026년 6월 15일부터 쓴다고 알린 요금입니다: 기본 75리라, 처음 2km는 100m마다 8.25리라, 그 뒤는 100m마다 6리라, 대기 시간당 390리라, 2km까지 최저 240리라. 아르트빈 시내 요금표는 따로 확인하지 못했고, 기본요금과 최저요금이 같아 이 요금을 함께 씁니다. 짐·호출 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.gundemartvin.com/taksi-ucret-tarifesine-zam-geldi",
+      "effective": "2026-06-15",
       "confidence": "low",
       "match": {
         "regions": [
           "Artvin"
         ],
         "wholeRegion": true
-      }
+      },
+      "source2": "https://www.hemenhesap.com/arastirma/iller-arasi-taksi-ucretleri-2026",
+      "verified": "2026-12-22"
     },
     {
       "id": "TR-ARDAHAN",
@@ -179335,10 +179349,10 @@
           "timePercent": 0
         }
       ],
-      "note": "산투안드레 택시 요금입니다(2025-04-30 기준). 기본 6헤알, km당 4.55헤알, 대기 시간당 49헤알입니다. 18~6시 km당 5.45헤알 / 일요일 하루 종일 km당 5.45헤알. 공휴일에도 일요일처럼 할증 요금을 받습니다. 12월에는 하루 종일 할증 요금(Bandeira 2)을 받을 수 있습니다. 대기 요금은 같은 ABC 지역 요금표를 쓰는 상베르나르두두캄푸 값입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다. ABC 지역 시장 협의체가 2025년 4월 1일 요금을 통일하기로 해, 상카에타누두술·마우아·히베이랑피리스·히우그란지다세하에도 같은 값을 씁니다(히베이랑피리스는 시행령 7.456/2025로 확인).",
+      "note": "산투안드레 택시 요금입니다(2025-04-30 기준). 기본 6헤알, km당 4.55헤알, 대기 시간당 49헤알입니다. 18~6시 km당 5.45헤알 / 일요일 하루 종일 km당 5.45헤알. 공휴일에도 일요일처럼 할증 요금을 받습니다. 12월에는 하루 종일 할증 요금(Bandeira 2)을 받을 수 있습니다. 대기 요금은 같은 ABC 지역 요금표를 쓰는 히우그란지다세하 시행령(3.200/2025) 값입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다. ABC 지역 시장 협의체가 2025년 4월 1일 요금을 통일하기로 해, 상카에타누두술·마우아·히베이랑피리스·히우그란지다세하에도 같은 값을 씁니다(히베이랑피리스는 시행령 7.456/2025, 히우그란지다세하는 3.200/2025로 확인).",
       "source": "https://www.jusbrasil.com.br/legislacao/4241852620/decreto-18415-25-sp-santo-andre",
       "effective": "2025-04-30",
-      "verified": "2026-12-17",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -179359,7 +179373,8 @@
         "exclude": [
           "Ribeira"
         ]
-      }
+      },
+      "source2": "https://www.riograndedaserra.sp.gov.br/wp-content/uploads/2025/05/Decreto-no-3.200-Fixa-Valores-da-Tarifa-de-Taxi.pdf"
     },
     {
       "id": "BR-SAOBERNARDODOCAMPO",
@@ -182709,6 +182724,51 @@
         "cities": [
           "Santiago del Estero",
           "Santiago del Estero Capital"
+        ]
+      }
+    },
+    {
+      "id": "AR-TERMASDERIOHONDO",
+      "country": "AR",
+      "region": "테르마스데리오온도",
+      "regionEn": "TERMAS DE RÍO HONDO",
+      "population": 27838,
+      "lat": -27.49362,
+      "lng": -64.85972,
+      "radiusKm": 8,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 1500,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 150
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "테르마스데리오온도 택시·레미스 참고 요금입니다(2025년 8월 공청회에서 합의한 값): 기본 1,500페소, 100m마다 150페소. 그 뒤 오른 소식은 찾지 못했지만 물가가 빠르게 올라 실제로는 더 비쌀 수 있습니다. 대기와 밤 요금은 확인하지 못해 넣지 않았습니다.",
+      "source": "https://nuevodiarioweb.com.ar/provinciales/las-termas-se-oficializo-la-nueva-tarifa-de-taxis-y-remises.htm",
+      "effective": "2025-08-07",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Santiago del Estero",
+          "Santiago del Estero Province",
+          "Provincia de Santiago del Estero",
+          "Provincia del Santiago del Estero"
+        ],
+        "cities": [
+          "Termas de Río Hondo",
+          "Termas de Rio Hondo",
+          "Las Termas",
+          "Las Termas de Río Hondo"
         ]
       }
     },
@@ -244166,6 +244226,106 @@
       }
     },
     {
+      "id": "RO-RAMNICUSARAT",
+      "country": "RO",
+      "region": "름니쿠서라트",
+      "regionEn": "RÂMNICU SĂRAT",
+      "population": 38526,
+      "lat": 45.38333,
+      "lng": 27.05,
+      "radiusKm": 5,
+      "currency": "RON",
+      "symbol": "lei",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 2.22,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 0.8,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 10,
+      "surcharges": [],
+      "note": "름니쿠서라트 시의회가 정한 택시 최고 요금입니다(2025년 7월 24일 회의에 올라온 안건 165호): 기본 4.50레우, km당 4.50레우(부가세 포함), 대기 시간당 45레우. 밤에는 회사에 따라 최대 50%까지 더 받을 수 있는데, 정해진 비율이 없어 반영하지 않았습니다. 차 문에 적힌 값을 확인하세요.",
+      "source": "https://www.primariermsarat.ro/monitorul-oficial-local/hotarari/hotarare-privind-modificarea-tarifului-de-distanta-maximal-unic-pe-timp-ele-zi-pentru-serviciile-de-transport-public-local-de-persoane-in-regim-de-taxi-in-municipiului-ramnicu-sarat/",
+      "source2": "https://primariermsarat.ro/wp-content/uploads/files/inline-files/P8_32.pdf",
+      "effective": "2025-07-24",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Buzău County",
+          "Buzau County"
+        ],
+        "cities": [
+          "Râmnicu Sărat",
+          "Ramnicu Sarat",
+          "Râmnicu-Sărat",
+          "Rm. Sărat"
+        ]
+      }
+    },
+    {
+      "id": "RO-IERNUT",
+      "country": "RO",
+      "region": "이에르누트",
+      "regionEn": "IERNUT",
+      "population": 9343,
+      "lat": 46.45,
+      "lng": 24.25,
+      "radiusKm": 4,
+      "currency": "RON",
+      "symbol": "lei",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 2.7,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 9.73,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 1,
+      "surcharges": [
+        {
+          "name": "Noapte",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 20.27,
+          "baseFare": 4.45,
+          "timePercent": 0
+        }
+      ],
+      "note": "이에르누트시 택시 최고 요금입니다(2026년 4월 27일 시의회 결의 제39호): 낮 km당 3.70레우, 밤 km당 4.45레우(부가세 포함), 대기 시간당 3.70레우. 결의에 기본요금은 없어 km 요금과 같게 보았고, 밤은 루마니아에서 흔한 22~6시로 계산합니다. 차 문에 적힌 값을 확인하세요.",
+      "source": "https://primariaiernut.ro/wp-content/uploads/2026/04/Hot.039-27.04.2026-privind-modificarea-tarifelor-maximale-aferente-transportului-de-persoane-in-regim-taxi-aprobate-prin-HCL-nr.16928.10.2019.pdf",
+      "effective": "2026-04-27",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Mureș County",
+          "Mures County",
+          "Mureș"
+        ],
+        "cities": [
+          "Iernut"
+        ],
+        "exclude": [
+          "Iernuțeni",
+          "Iernuteni"
+        ]
+      }
+    },
+    {
       "id": "RO-TARNAVENI",
       "country": "RO",
       "region": "터르너베니",
@@ -246265,7 +246425,7 @@
           "timePercent": 0
         }
       ],
-      "note": "노바이과수 시 법령 14.276호(2026년 10월 15일)가 정한 택시 요금입니다: 기본 6.81헤알, km당 5.21헤알, 대기 시간당 39.94헤알. 월~토 밤 21~6시와 일요일·공휴일은 km당 6.26헤알(반데이라 2)입니다. 큰 짐(60cm 이상)은 하나에 2.65헤알입니다(반영하지 않음). 미터기는 2026년 11월 23~27일에 새 요금으로 바꾸도록 정해졌습니다.",
+      "note": "노바이과수 시 법령 14.276호(2026년 10월 15일)가 정한 택시 요금입니다: 기본 6.81헤알, km당 5.21헤알, 대기 시간당 39.94헤알. 월~토 밤 21~6시와 일요일·공휴일은 km당 6.26헤알(반데이라 2)입니다. 큰 짐(60cm 이상)은 하나에 2.65헤알입니다(반영하지 않음). 미터기는 2026년 11월 23~27일에 새 요금으로 바꾸도록 정해졌습니다. 이웃 두키지카시아스·상주앙지메리치·벨포르드호슈·메스키타는 시 요금을 확인하지 못해 이 요금으로 어림합니다.",
       "source": "https://novaiguacu.rj.gov.br/wp-content/uploads/2026/10/pmni_de_16-10-2026_-_sexta-feira_15060955.pdf",
       "effective": "2026-10-16",
       "verified": "2026-12-22",
@@ -246279,10 +246439,77 @@
         ],
         "cities": [
           "Nova Iguaçu",
-          "Nova Iguacu"
+          "Nova Iguacu",
+          "Belford Roxo",
+          "São João de Meriti",
+          "Duque de Caxias",
+          "Mesquita"
         ]
       },
       "source2": "https://atlaspublico.com.br/estados/rj/noticias/ipem-rj-fixa-de-23-a-27-de-novembro-o-prazo-para-atualizar-102373"
+    },
+    {
+      "id": "BR-NILOPOLIS",
+      "country": "BR",
+      "region": "닐로폴리스",
+      "regionEn": "NILÓPOLIS",
+      "population": 155500,
+      "lat": -22.8075,
+      "lng": -43.41389,
+      "radiusKm": 4,
+      "currency": "BRL",
+      "symbol": "R$",
+      "decimals": 2,
+      "baseFare": 6.4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 30.3,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12.86,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 8.48,
+      "surcharges": [
+        {
+          "name": "Bandeira II",
+          "startHour": 21,
+          "endHour": 6,
+          "percent": 18.18,
+          "baseFare": 6.4,
+          "timePercent": 0
+        },
+        {
+          "name": "Bandeira II (domingo/feriado)",
+          "startHour": 6,
+          "endHour": 21,
+          "days": [
+            0
+          ],
+          "percent": 18.18,
+          "baseFare": 6.4,
+          "timePercent": 0
+        }
+      ],
+      "note": "닐로폴리스 시 법령 4.967호(2022년 11월 25일)가 정한 택시 요금입니다: 기본 6.40헤알, km당 3.30헤알, 할증(반데이라 2) km당 3.90헤알, 대기 시간당 28헤알. 할증 시간은 법령에 없어 이웃 도시들처럼 밤 21~6시와 일요일로 계산합니다. 더 새로운 법령은 찾지 못했습니다. 장바구니 짐 7헤알은 반영하지 않았습니다.",
+      "source": "https://nilopolis.rj.gov.br/wp-content/uploads/2022/11/DECRETO-No-4.967-DE-2022-REAJUSTE-DE-TARIFAS-DE-TAXI.pdf",
+      "effective": "2022-11-25",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Rio de Janeiro",
+          "State of Rio de Janeiro",
+          "Estado do Rio de Janeiro",
+          "RJ"
+        ],
+        "cities": [
+          "Nilópolis",
+          "Nilopolis"
+        ]
+      }
     },
     {
       "id": "BR-LIMEIRA",
