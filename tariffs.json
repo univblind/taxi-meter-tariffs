@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 712,
+  "version": 713,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -113466,25 +113466,20 @@
       "baseDistanceM": 0,
       "distanceTiers": [
         {
-          "uptoM": 5000,
-          "unitM": 41.67,
-          "fare": 0.1
-        },
-        {
           "uptoM": null,
-          "unitM": 83.33,
+          "unitM": 58.82,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 12,
+      "timeUnitSec": 20,
       "timeFare": 0.1,
-      "slowSpeedKmh": 25,
+      "slowSpeedKmh": 10.59,
       "minFare": 6,
       "surcharges": [],
-      "note": "아그리젠토시 택시의 참고 요금입니다. 이탈리아 교통규제청에 등록된 기본요금·최저요금과 표준 주행 가격 두 가지로 거꾸로 계산한 값입니다(2017년 요금). 기본 3.50유로, 5km까지 km당 약 2.40유로, 그 뒤 약 1.20유로, 정차 시간당 약 30유로, 최저 6.00유로입니다. 밤·휴일 추가금은 금액을 확인하지 못해 넣지 않았으니 그 시간에는 실제 요금이 더 나올 수 있습니다. 호출 2.40유로는 반영하지 않았습니다.",
+      "note": "아그리젠토시 택시 요금입니다(2017년 7월 5일 시 결의 제122호 요금표). 기본 3.50유로, 시내 km당 1.70유로, 대기 10분당 3유로, 최저 6유로입니다. 시 밖과 외곽 마을은 km당 1.30유로입니다. 호출 2.40유로, 상자 같은 짐 개당 0.60유로와 코미소 공항 140유로 같은 정액 요금은 반영하지 않았습니다. 밤·휴일 추가금은 공식 요금표에서 확인하지 못해 넣지 않았으니 그 시간에는 실제 요금이 더 나올 수 있습니다.",
       "source": "https://bdt.autorita-trasporti.it/wp-content/uploads/dcat/D34-Prezzo-TAXI-corsa-standard-lunga-breve-2024-v2.csv",
-      "effective": "2017",
-      "confidence": "low",
+      "effective": "2017-07-05",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Sicily",
@@ -113493,7 +113488,9 @@
         "cities": [
           "Agrigento"
         ]
-      }
+      },
+      "source2": "https://www.intradata.it/comune.agrigento.it/wp-content/uploads/2023/12/tariffe-taxi.pdf",
+      "verified": "2026-12-22"
     },
     {
       "id": "IT-VIAREGGIO",
@@ -134816,6 +134813,216 @@
           },
           "percent": 8.91,
           "percentWhenSurcharged": 25.32,
+          "distanceOnly": true
+        }
+      ]
+    },
+    {
+      "id": "ES-DENIA",
+      "country": "ES",
+      "region": "데니아",
+      "regionEn": "DÉNIA",
+      "population": 41733,
+      "lat": 38.84078,
+      "lng": 0.10574,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.75,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 9.09,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.6,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 20.5,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 (nocturna)",
+          "startHour": 21,
+          "endHour": 7,
+          "percent": 27.27,
+          "baseFare": 4.8,
+          "minFare": 6,
+          "timePercent": 28.82
+        },
+        {
+          "name": "Tarifa 2 (sábados, domingos y festivos)",
+          "startHour": 7,
+          "endHour": 21,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 27.27,
+          "baseFare": 4.8,
+          "minFare": 6,
+          "timePercent": 28.82
+        }
+      ],
+      "note": "데니아시 택시 미터 요금입니다(2023년 8월 말 시의회 의결, 시 누리집 게시). 평일 낮 7~21시는 기본 3.75유로, km당 1.10유로, 대기 시간당 22.55유로입니다. 밤 21~7시와 토·일·공휴일은 기본 4.80유로, km당 1.40유로, 대기 시간당 29.05유로, 최저 6유로입니다. 크리스마스이브와 12월 31일 밤 추가금 5유로는 반영하지 않았습니다. 그 뒤에 바뀐 시내 요금은 찾지 못했습니다. 다른 시·읍으로 나가면 경계부터 시외 요금(편도 km당 약 1.46유로)으로 계산합니다. 시외 요금은 출발할 때부터 매기기도 해서 실제로는 더 나올 수 있습니다.",
+      "source": "https://www.denia.es/es/denia/actualitat/noticia.aspx?id=6692",
+      "effective": "2023-09-01",
+      "confidence": "medium",
+      "verified": "2026-12-22",
+      "match": {
+        "regions": [
+          "Valencian Community",
+          "Comunidad Valenciana",
+          "Comunitat Valenciana"
+        ],
+        "cities": [
+          "Dénia",
+          "Denia",
+          "Jesús Pobre",
+          "La Xara"
+        ]
+      },
+      "beyond": [
+        {
+          "name": "Tarifa interurbana",
+          "where": {
+            "regions": [
+              "Andalusia",
+              "Andalucía",
+              "Aragon",
+              "Aragón",
+              "Asturias",
+              "Principality of Asturias",
+              "Principado de Asturias",
+              "Cantabria",
+              "Castilla-La Mancha",
+              "Castile-La Mancha",
+              "Castile–La Mancha",
+              "Castille-La Mancha",
+              "Castile and León",
+              "Castile and Leon",
+              "Castilla y León",
+              "Catalonia",
+              "Catalunya",
+              "Cataluña",
+              "Extremadura",
+              "Galicia",
+              "Galiza",
+              "Community of Madrid",
+              "Comunidad de Madrid",
+              "Region of Murcia",
+              "Región de Murcia",
+              "Navarre",
+              "Navarra",
+              "Nafarroa",
+              "Basque Country",
+              "País Vasco",
+              "Euskadi",
+              "La Rioja"
+            ],
+            "subregions": [
+              "Castellón",
+              "Castelló",
+              "Castellon",
+              "Valencia",
+              "València"
+            ],
+            "cities": [
+              "els Poblets",
+              "Gata de Gorgos",
+              "Ondara",
+              "Pedreguer",
+              "Javea",
+              "Beniarbeig",
+              "Teulada",
+              "Benitachell",
+              "Benidoleig",
+              "Benissa",
+              "Jalón",
+              "Orba",
+              "Alcalalí",
+              "Moraira",
+              "Parcent",
+              "Pego",
+              "Calp",
+              "Altea",
+              "Polop",
+              "la Nucia",
+              "l'Alfàs del Pi",
+              "Planes",
+              "Benidorm",
+              "Finestrat",
+              "Beniarrés",
+              "Benilloba",
+              "Relleu",
+              "Villajoyosa",
+              "Muro del Alcoy",
+              "Cocentaina",
+              "Alcoy",
+              "Agres",
+              "Aigües",
+              "Busot",
+              "Xixona",
+              "El Campello",
+              "Ibi",
+              "Mutxamel",
+              "Sant Joan d'Alacant",
+              "Tibi",
+              "Onil",
+              "Castalla",
+              "San Vicent del Raspeig",
+              "Alicante",
+              "Beneixama",
+              "Agost",
+              "Biar",
+              "El Altet",
+              "Sax",
+              "Villena",
+              "Elda",
+              "Monforte del Cid",
+              "Novelda",
+              "Santa Pola",
+              "Monóvar",
+              "Aspe",
+              "Elche",
+              "Salinas",
+              "La Romana",
+              "Hondón de las Nieves",
+              "Crevillente",
+              "Guardamar del Segura",
+              "Dolores",
+              "Catral",
+              "Hondón de los Frailes",
+              "Daya Nueva",
+              "Rojales",
+              "Pinoso",
+              "Algueña",
+              "Formentera de Segura",
+              "Ciudad Quesada",
+              "Benijofar",
+              "Albatera",
+              "Almoradí",
+              "Algorfa",
+              "Granja de Rocamora",
+              "Cox",
+              "Rafal",
+              "Los Montesinos",
+              "Callosa de Segura",
+              "Torrevieja",
+              "Benejúzar",
+              "Redován",
+              "Benferri",
+              "Jacarilla",
+              "Bigastro",
+              "San Miguel de Salinas",
+              "Orihuela",
+              "Pilar de la Horadada"
+            ]
+          },
+          "percent": 32.7,
+          "percentWhenSurcharged": 52.7,
           "distanceOnly": true
         }
       ]
@@ -271947,6 +272154,674 @@
           "distanceOnly": true
         }
       ]
+    },
+    {
+      "id": "IT-RAPALLO",
+      "country": "IT",
+      "region": "라팔로",
+      "regionEn": "RAPALLO",
+      "population": 26993,
+      "lat": 44.3496,
+      "lng": 9.22796,
+      "radiusKm": 4,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseDistanceM": 0,
+      "baseFare": 5,
+      "distanceTiers": [
+        {
+          "uptoM": 10000,
+          "unitM": 100,
+          "fare": 0.35
+        },
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 31.5,
+      "timeFare": 0.35,
+      "slowSpeedKmh": 11.43,
+      "minFare": 12,
+      "surcharges": [
+        {
+          "name": "Notturno 21-7",
+          "startHour": 21,
+          "endHour": 7,
+          "percent": 25
+        },
+        {
+          "name": "Festivo 7-21",
+          "startHour": 7,
+          "endHour": 21,
+          "days": [
+            0
+          ],
+          "flat": 2
+        }
+      ],
+      "note": "라팔로시 택시 요금입니다(2025년 4월 2일 시 집행부 결의 제118호, 시 투명행정 누리집 게시). 기본 5유로, 10km까지 100m마다 0.35유로, 그 뒤 100m마다 0.25유로, 대기 시간당 40유로, 최저 12유로입니다. 밤 21~7시에는 25%, 공휴일 낮 7~21시에는 2유로가 더해집니다. 전화로 부르면 승강장에서 손님을 태우러 오는 동안에도 100m마다 0.25유로가 올라갑니다. 짐 개당 1유로, 작은 반려동물 2유로, 5번째 손님부터 1명당 5유로와 정액 요금(산타마르게리타 30/35유로, 키아바리 시내 50/65유로, 제노바 공항 120/150유로, 낮/밤)은 반영하지 않았습니다.",
+      "source": "https://trasparenza.comune.rapallo.ge.it/page/25/details/1676/tariffe-taxi.html",
+      "effective": "2025-04-02",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Liguria"
+        ],
+        "cities": [
+          "Rapallo"
+        ]
+      },
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "IT-CHIAVARI",
+      "country": "IT",
+      "region": "키아바리",
+      "regionEn": "CHIAVARI",
+      "population": 26572,
+      "lat": 44.31771,
+      "lng": 9.32241,
+      "radiusKm": 3,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseDistanceM": 0,
+      "baseFare": 5,
+      "distanceTiers": [
+        {
+          "uptoM": 50000,
+          "unitM": 41.67,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 50,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 12.5,
+      "minFare": 10,
+      "surcharges": [
+        {
+          "name": "Notturno 21-6",
+          "startHour": 21,
+          "endHour": 6,
+          "percent": 20.83,
+          "timePercent": 0,
+          "minFare": 13
+        },
+        {
+          "name": "Festivo",
+          "startHour": 6,
+          "endHour": 21,
+          "days": [
+            0
+          ],
+          "percent": 20.83,
+          "timePercent": 0,
+          "minFare": 13
+        }
+      ],
+      "beyond": [
+        {
+          "name": "Rapallo, Santa Margherita Ligure, Portofino",
+          "where": {
+            "cities": [
+              "Rapallo",
+              "Santa Margherita Ligure",
+              "Portofino"
+            ]
+          },
+          "percent": 20.83,
+          "percentWhenSurcharged": 20.83,
+          "distanceOnly": true
+        }
+      ],
+      "note": "키아바리시 공식 택시 요금입니다(2025년 6월 26일 시 집행부 결의 제166호). 기본 5유로, km당 2.40유로(50km부터 2유로), 대기 시간당 30유로, 최저 10유로입니다. 밤 21~6시와 공휴일은 km당 2.90유로(50km부터 2.40유로), 최저 13유로입니다. 라팔로·산타마르게리타리구레·포르토피노로 가면 낮에도 km당 2.90유로입니다. 시 밖까지 갔다가 같은 택시로 역으로 돌아올 때는 돌아오는 길이 km당 1.50유로입니다. 짐 개당 1유로, 반려동물 2유로, 4번째 손님 2유로, 5번째부터 1명당 5유로와 고속도로 통행료는 반영하지 않았습니다.",
+      "source": "https://www.comune.chiavari.ge.it/s3/2049/allegati/tariffe-taxi-approvate-gc-166-07-07-2025.pdf",
+      "effective": "2025-07-07",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Liguria"
+        ],
+        "cities": [
+          "Chiavari"
+        ]
+      },
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "IT-VENTIMIGLIA",
+      "country": "IT",
+      "region": "벤티밀리아",
+      "regionEn": "VENTIMIGLIA",
+      "population": 24120,
+      "lat": 43.78956,
+      "lng": 7.60872,
+      "radiusKm": 5,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseDistanceM": 0,
+      "baseFare": 3,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 47.62,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12.86,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 13.33,
+      "minFare": 10,
+      "surcharges": [
+        {
+          "name": "Reperibilità notturna 1-7",
+          "startHour": 1,
+          "endHour": 7,
+          "baseFare": 12,
+          "minFare": 18
+        },
+        {
+          "name": "Festivo 1-7",
+          "startHour": 1,
+          "endHour": 7,
+          "days": [
+            0
+          ],
+          "flat": 4
+        },
+        {
+          "name": "Festivo",
+          "startHour": 7,
+          "endHour": 1,
+          "days": [
+            0
+          ],
+          "flat": 12
+        }
+      ],
+      "note": "벤티밀리아시 택시 최고 요금입니다(2021~2022년분, 시 게시판 공고를 지역 신문이 옮긴 것). 기본 3유로, km당 2.10유로(왕복은 1.05유로), 대기 시간당 28유로, 최저 10유로입니다. 새벽 1~7시 대기 근무 택시는 기본 12유로, 최저 18유로이고, 공휴일에는 12유로(새벽에는 4유로)가 더해집니다. 새벽 1시 전 밤에도 12유로가 더 붙지만 시작 시각이 공고에 없어 넣지 않았습니다. 짐 1유로, 반려동물 2유로와 정액 요금(산레모 50유로, 몬테카를로 70유로, 니스 공항 121유로)은 반영하지 않았습니다. 2023년 이후 요금은 확인하지 못했습니다.",
+      "source": "https://www.riviera24.it/2021/02/ventimiglia-quanto-costa-una-corsa-in-taxi-tutte-le-tariffe-per-il-biennio-2021-2022-671915/",
+      "effective": "2021-02",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Liguria"
+        ],
+        "cities": [
+          "Ventimiglia"
+        ]
+      },
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "IT-SEREGNO",
+      "country": "IT",
+      "region": "세레뇨",
+      "regionEn": "SEREGNO",
+      "population": 42760,
+      "lat": 45.65002,
+      "lng": 9.20548,
+      "radiusKm": 3,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseDistanceM": 0,
+      "baseFare": 3.5,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 90.91,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 11.61,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 28.18,
+      "minFare": 7,
+      "surcharges": [
+        {
+          "name": "Notturno 21-6",
+          "startHour": 21,
+          "endHour": 6,
+          "baseFare": 6
+        },
+        {
+          "name": "Diurno festivo",
+          "startHour": 6,
+          "endHour": 21,
+          "days": [
+            0
+          ],
+          "baseFare": 5.5
+        }
+      ],
+      "note": "세레뇨시 공식 택시 요금입니다(시 누리집에 게시된 요금표, 날짜는 적혀 있지 않음). 기본 3.50유로(공휴일 낮 5.50유로, 밤 21~6시 6유로), 시내 km당 1.10유로, 대기 시간당 31유로, 최저 7유로입니다. 시 밖에서 내리면 빈 차로 돌아오는 값까지 포함해 km당 2유로입니다. 공항까지는 최고 금액이 정해져 있습니다: 리나테 65유로, 말펜사와 오리오 알 세리오 100유로(고속도로 통행료 별도, 앱 계산에는 반영하지 않음).",
+      "source": "https://seregno-api.cloud.municipiumapp.it/s3/6802/allegati/tariffe-servizio-taxi-comune-di-seregno-d.pdf",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Lombardy",
+          "Lombardia"
+        ],
+        "cities": [
+          "Seregno"
+        ]
+      },
+      "verified": "2026-12-22",
+      "beyond": [
+        {
+          "name": "Tariffa extraurbana",
+          "where": {
+            "regions": [
+              "Piedmont",
+              "Piemonte",
+              "Aosta Valley",
+              "Valle d'Aosta",
+              "Trentino",
+              "South Tyrol",
+              "Alto Adige",
+              "Veneto",
+              "Friuli-Venezia Giulia",
+              "Liguria",
+              "Emilia-Romagna",
+              "Tuscany",
+              "Toscana",
+              "Umbria",
+              "Marche",
+              "Lazio",
+              "Latium",
+              "Abruzzo",
+              "Molise",
+              "Campania",
+              "Apulia",
+              "Puglia",
+              "Basilicata",
+              "Calabria",
+              "Sicily",
+              "Sicilia",
+              "Sardinia",
+              "Sardegna"
+            ],
+            "subregions": [
+              "Milan",
+              "Milano",
+              "Bergamo",
+              "Varese",
+              "Lecco",
+              "Pavia",
+              "Cremona",
+              "Mantua",
+              "Mantova",
+              "Lodi",
+              "Como",
+              "Brescia",
+              "Sondrio"
+            ],
+            "cities": [
+              "Vimercate",
+              "Villasanta",
+              "Varedo",
+              "Usmate-Velate",
+              "Triuggio",
+              "Seveso",
+              "Ornago",
+              "Nova Milanese",
+              "Muggiò",
+              "Monza",
+              "Misinto",
+              "Meda",
+              "Lissone",
+              "Limbiate",
+              "Lentate sul Seveso",
+              "Giussano",
+              "Desio",
+              "Cornate d'Adda",
+              "Concorezzo",
+              "Cesano Maderno",
+              "Ceriano Laghetto",
+              "Cavenago di Brianza",
+              "Carnate",
+              "Carate Brianza",
+              "Camparada",
+              "Calò",
+              "Brugherio",
+              "Bovisio-Masciago",
+              "Biassono",
+              "Besana in Brianza",
+              "Barlassina",
+              "Arcore",
+              "Albiate",
+              "Agrate Brianza",
+              "Verano Brianza",
+              "Bernareggio",
+              "Bellusco",
+              "Renate",
+              "Roncello",
+              "Briosco",
+              "Cogliate",
+              "Correzzana",
+              "Lazzate",
+              "Lesmo",
+              "Macherio",
+              "Mezzago",
+              "Sulbiate",
+              "Veduggio Con Colzano",
+              "Aicurzio",
+              "Burago di Molgora",
+              "Busnago",
+              "Ronco Briantino",
+              "Sovico",
+              "Vedano al Lambro",
+              "Caponago",
+              "Agliate",
+              "Cimnago",
+              "Santa Margherita",
+              "Capriano",
+              "Villa Raverio",
+              "Zoccorino-Vergo",
+              "Tregasio",
+              "Canonica",
+              "Velasca",
+              "Villaggio del Sole",
+              "Villanova",
+              "Costa Lambro",
+              "Porto d'Adda",
+              "Cascina Nuova",
+              "Dal Pozzo",
+              "Fornaci"
+            ]
+          },
+          "percent": 81.82,
+          "percentWhenSurcharged": 81.82,
+          "distanceOnly": true
+        }
+      ]
+    },
+    {
+      "id": "IT-CASTELFRANCOVENETO",
+      "country": "IT",
+      "region": "카스텔프랑코베네토",
+      "regionEn": "CASTELFRANCO VENETO",
+      "population": 25545,
+      "lat": 45.67146,
+      "lng": 11.92755,
+      "radiusKm": 5,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseDistanceM": 0,
+      "baseFare": 4,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 83.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 14.4,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 20.83,
+      "minFare": 10,
+      "surcharges": [
+        {
+          "name": "Festivo",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "baseFare": 5,
+          "minFare": 12
+        },
+        {
+          "name": "Notturno",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 16.67,
+          "timePercent": 0,
+          "minFare": 12
+        }
+      ],
+      "note": "카스텔프랑코베네토시 공식 택시 요금입니다(2023년 5월 25일 시 집행부 결의 제162호, 2023년 6월부터). 기본 4유로(공휴일 5유로), 시내 km당 1.20유로(밤 1.40유로), 시 밖 km당 1.30유로(밤·공휴일 1.50유로), 대기 시간당 25유로, 최저 10유로(밤·공휴일 12유로)입니다. 밤 시간대는 결의문에 적혀 있지 않아 가까운 트레비소와 같은 22~6시로 계산합니다. 65세 이상 20%, 병원에 가는 손님 20%, 밤 21~2시 혼자 타는 여성 20% 할인과 짐 개당 1유로, 5명 이상 추가금(10~25%)은 반영하지 않았습니다.",
+      "source": "https://www.comune.castelfrancoveneto.tv.it/wp-content/uploads/2024/07/DG-162-del-25.05.23-Adeguamento-tariffe-taxi.pdf",
+      "effective": "2023-06-01",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Veneto"
+        ],
+        "cities": [
+          "Castelfranco Veneto"
+        ]
+      },
+      "verified": "2026-12-22",
+      "beyond": [
+        {
+          "name": "Tariffa extraurbana",
+          "where": {
+            "regions": [
+              "Piedmont",
+              "Piemonte",
+              "Aosta Valley",
+              "Valle d'Aosta",
+              "Lombardy",
+              "Lombardia",
+              "Trentino",
+              "South Tyrol",
+              "Alto Adige",
+              "Friuli-Venezia Giulia",
+              "Liguria",
+              "Emilia-Romagna",
+              "Tuscany",
+              "Toscana",
+              "Umbria",
+              "Marche",
+              "Lazio",
+              "Latium",
+              "Abruzzo",
+              "Molise",
+              "Campania",
+              "Apulia",
+              "Puglia",
+              "Basilicata",
+              "Calabria",
+              "Sicily",
+              "Sicilia",
+              "Sardinia",
+              "Sardegna"
+            ],
+            "subregions": [
+              "Verona",
+              "Vicenza",
+              "Belluno",
+              "Venice",
+              "Venezia",
+              "Padua",
+              "Padova",
+              "Rovigo"
+            ],
+            "cities": [
+              "Altivole",
+              "Arcade",
+              "Asolo",
+              "Borso del Grappa",
+              "Breda di Piave",
+              "Caerano di San Marco",
+              "Cappella Maggiore",
+              "Carbonera",
+              "Casale sul Sile",
+              "Casier",
+              "Castelcucco",
+              "Castello di Godego",
+              "Cavaso del Tomba",
+              "Cessalto",
+              "Chiarano",
+              "Cimadolmo",
+              "Cison di Valmarino",
+              "Codognè",
+              "Colle Umberto",
+              "Conegliano",
+              "Cordignano",
+              "Cornuda",
+              "Crocetta del Montello",
+              "Farra di Soligo",
+              "Follina",
+              "Fontanelle",
+              "Fonte",
+              "Fregona",
+              "Gaiarine",
+              "Giavera del Montello",
+              "Godega di Sant'Urbano",
+              "Gorgo al Monticano",
+              "Istrana",
+              "Loria",
+              "Mansuè",
+              "Mareno di Piave",
+              "Maser",
+              "Maserada sul Piave",
+              "Meduna di Livenza",
+              "Miane",
+              "Mogliano Veneto",
+              "Monfumo",
+              "Montebelluna",
+              "Morgano",
+              "Moriago della Battaglia",
+              "Motta di Livenza",
+              "Nervesa della Battaglia",
+              "Oderzo",
+              "Ormelle",
+              "Orsago",
+              "Paese",
+              "Pederobba",
+              "Pieve di Soligo",
+              "Ponte di Piave",
+              "Ponzano Veneto",
+              "Portobuffolè",
+              "Possagno",
+              "Povegliano",
+              "Preganziol",
+              "Refrontolo",
+              "Resana",
+              "Revine Lago",
+              "Riese Pio X",
+              "Roncade",
+              "Salgareda",
+              "San Biagio di Callalta",
+              "San Fior",
+              "San Pietro di Feletto",
+              "San Polo di Piave",
+              "Santa Lucia di Piave",
+              "San Vendemiano",
+              "San Zenone degli Ezzelini",
+              "Sarmede",
+              "Segusino",
+              "Sernaglia della Battaglia",
+              "Silea",
+              "Spresiano",
+              "Susegana",
+              "Tarzo",
+              "Trevignano",
+              "Valdobbiadene",
+              "Vazzola",
+              "Vedelago",
+              "Vidor",
+              "Villorba",
+              "Vittorio Veneto",
+              "Volpago del Montello",
+              "Zenson di Piave",
+              "Zero Branco",
+              "Pieve del Grappa",
+              "Treviso"
+            ]
+          },
+          "percent": 8.33,
+          "percentWhenSurcharged": 25,
+          "bands": [
+            {
+              "startHour": 0,
+              "endHour": 24,
+              "days": [
+                0
+              ],
+              "percent": 25
+            }
+          ],
+          "distanceOnly": true
+        }
+      ]
+    },
+    {
+      "id": "IT-SANBENEDETTO",
+      "country": "IT",
+      "region": "산베네데토델트론토",
+      "regionEn": "SAN BENEDETTO DEL TRONTO",
+      "population": 45873,
+      "lat": 42.9568,
+      "lng": 13.87676,
+      "radiusKm": 5,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseDistanceM": 0,
+      "baseFare": 5,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "minFare": 10,
+      "surcharges": [
+        {
+          "name": "Notturno 21-7",
+          "startHour": 21,
+          "endHour": 7,
+          "flat": 1.5
+        },
+        {
+          "name": "Festivo e prefestivo",
+          "startHour": 7,
+          "endHour": 21,
+          "days": [
+            0,
+            6
+          ],
+          "flat": 1.5
+        }
+      ],
+      "note": "산베네데토델트론토시 택시 요금입니다(2007년 4월 19일 시 집행부 결의 제123호, 지금도 시 누리집에 게시). 출동 요금 5유로(밤 21~7시, 공휴일과 그 전날은 6.50유로), 가는 길과 돌아오는 길 각각 km당 1.50유로, 최저 10유로입니다. 앱은 편도로 탈 때 돌아가는 길까지 더해 km당 3유로로 계산합니다. 대기 요금은 게시된 숫자가 분당 80.40유로로 잘못 적혀 있어 넣지 않았습니다. 역에서 숙소까지는 거리별 정액(11~20유로)이고, 짐 개당 1유로와 비포장도로 50%, 눈길 100% 추가는 반영하지 않았습니다.",
+      "source": "https://www.comune.sanbenedettodeltronto.ap.it/it/servizi/taxi-licenze",
+      "effective": "2007-04-19",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Marche"
+        ],
+        "cities": [
+          "San Benedetto del Tronto",
+          "Porto d'Ascoli"
+        ]
+      },
+      "verified": "2026-12-22"
     },
     {
       "id": "GB-CORBY",
