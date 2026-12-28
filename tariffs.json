@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 705,
+  "version": 706,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -118965,14 +118965,16 @@
         ],
         "cities": [
           "Mantova",
-          "Mantua"
+          "Mantua",
+          "San Giacomo delle Segnate"
         ],
         "exclude": [
           "Mariana Mantovana",
           "Porto Mantovano",
           "Rivarolo Mantovano",
           "Volta Mantovana",
-          "Borgo Mantovano"
+          "Borgo Mantovano",
+          "San Giacomo"
         ]
       },
       "verified": "2026-12-22"
@@ -239428,6 +239430,151 @@
       }
     },
     {
+      "id": "RO-MEDGIDIA",
+      "country": "RO",
+      "region": "메지디아",
+      "regionEn": "MEDGIDIA",
+      "population": 43315,
+      "lat": 44.25,
+      "lng": 28.28333,
+      "radiusKm": 7,
+      "currency": "RON",
+      "symbol": "lei",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 2.22,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 0.8,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 10,
+      "surcharges": [],
+      "note": "메지디아 시의회가 정한 최고 요금입니다(2024-08-29 결정 제184호, 더 새 결정은 찾지 못했습니다): 낮 km당 4.50레우. 밤 요금은 낮보다 최대 50%까지 비쌀 수 있지만(km당 6.75레우까지) 회사별 값을 확인하지 못해 반영하지 않았습니다. 기본요금과 대기 요금은 루마니아에서 흔한 방식(km 요금과 같음, 시간당 10배)으로 어림했습니다. 차 문에 적힌 값을 확인하세요.",
+      "source": "https://primaria-medgidia.ro/wp-content/uploads/2024/09/HCL-NR.-184-din-29.08.2024.pdf",
+      "effective": "2024-08-29",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Constanța County",
+          "Constanta County"
+        ],
+        "cities": [
+          "Medgidia"
+        ]
+      }
+    },
+    {
+      "id": "RO-TARGUNEAMT",
+      "country": "RO",
+      "region": "트르구네암츠",
+      "regionEn": "TARGU NEAMT",
+      "population": 20473,
+      "lat": 47.2,
+      "lng": 26.36667,
+      "radiusKm": 6,
+      "currency": "RON",
+      "symbol": "lei",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 2.22,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 0.8,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 10,
+      "surcharges": [
+        {
+          "name": "Noapte",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 11.11,
+          "baseFare": 5
+        }
+      ],
+      "note": "트르구네암츠의 택시 회사 택시 룩스(Taxi Lux)의 공시 요금입니다: 낮 기본 4.50레우·km당 4.50레우·대기 시간당 45레우, 밤 기본 5레우·km당 5레우·대기 시간당 50레우. 회사가 밤 시간을 적지 않아 루마니아에서 쓰는 22~06시로 계산합니다. 회사마다 다를 수 있으니 차 문에 적힌 값을 확인하세요.",
+      "source": "https://www.taxilux.ro/tarife/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Neamț County",
+          "Neamt County",
+          "Neamț"
+        ],
+        "cities": [
+          "Târgu Neamț",
+          "Târgu Neamţ",
+          "Târgu-Neamț",
+          "Targu Neamt",
+          "Humulești"
+        ]
+      }
+    },
+    {
+      "id": "RO-PASCANI",
+      "country": "RO",
+      "region": "파슈카니",
+      "regionEn": "PASCANI",
+      "population": 45000,
+      "lat": 47.2469,
+      "lng": 26.72291,
+      "radiusKm": 7,
+      "currency": "RON",
+      "symbol": "lei",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 2.86,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.03,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 10,
+      "surcharges": [
+        {
+          "name": "Noapte",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 28.57,
+          "baseFare": 4.5
+        }
+      ],
+      "note": "파슈카니 택시 회사들이 알리는 요금을 참고 요금으로 씁니다: 낮 km당 3.50레우, 밤 km당 4.50레우. 기본요금과 대기 요금, 밤 시간(22~06시)은 루마니아에서 흔한 방식(km 요금과 같음, 시간당 10배)으로 어림했습니다. 차 문에 적힌 값을 확인하세요.",
+      "source": "https://www.taxigo.ro/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Iași County",
+          "Iasi County",
+          "Iași"
+        ],
+        "cities": [
+          "Pașcani",
+          "Paşcani",
+          "Pascani"
+        ]
+      }
+    },
+    {
       "id": "BG-SMOLYAN",
       "country": "BG",
       "region": "스몰랸",
@@ -265469,6 +265616,176 @@
       }
     },
     {
+      "id": "US-PASADENA-CA",
+      "country": "US",
+      "region": "패서디나(캘리포니아)",
+      "regionEn": "PASADENA  CALIFORNIA",
+      "population": 142250,
+      "lat": 34.14778,
+      "lng": -118.14452,
+      "radiusKm": 6,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.1,
+      "baseDistanceM": 178.82,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 178.82,
+          "fare": 0.33
+        }
+      ],
+      "timeUnitSec": 37,
+      "timeFare": 0.33,
+      "slowSpeedKmh": 17.4,
+      "surcharges": [],
+      "note": "LA 시티캡(LA City Cab)이 이 도시용으로 알린 요금입니다: 처음 9분의 1마일(약 179m)까지 3.10달러, 그 뒤 9분의 1마일마다 0.33달러, 대기·정체 37초마다 0.33달러. 로스앤젤레스시 공식 요금과 같습니다. 로스앤젤레스 공항(LAX)에서 타면 붙는 4달러와 최저 20.50달러, 공항 정액은 반영하지 않았습니다.",
+      "source": "https://lacitycab.com/location/pasadena/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "California",
+          "CA"
+        ],
+        "cities": [
+          "Pasadena",
+          "South Pasadena",
+          "East Pasadena",
+          "Altadena",
+          "San Marino"
+        ],
+        "exclude": [
+          "Alta"
+        ]
+      }
+    },
+    {
+      "id": "US-GLENDALE-CA",
+      "country": "US",
+      "region": "글렌데일(캘리포니아)",
+      "regionEn": "GLENDALE  CALIFORNIA",
+      "population": 201020,
+      "lat": 34.14251,
+      "lng": -118.25508,
+      "radiusKm": 5,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.1,
+      "baseDistanceM": 178.82,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 178.82,
+          "fare": 0.33
+        }
+      ],
+      "timeUnitSec": 37,
+      "timeFare": 0.33,
+      "slowSpeedKmh": 17.4,
+      "surcharges": [],
+      "note": "LA 시티캡(LA City Cab)이 이 도시용으로 알린 요금입니다: 처음 9분의 1마일(약 179m)까지 3.10달러, 그 뒤 9분의 1마일마다 0.33달러, 대기·정체 37초마다 0.33달러. 로스앤젤레스시 공식 요금과 같습니다. 로스앤젤레스 공항(LAX)에서 타면 붙는 4달러와 최저 20.50달러, 공항 정액은 반영하지 않았습니다.",
+      "source": "https://lacitycab.com/location/glendale/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "California",
+          "CA"
+        ],
+        "cities": [
+          "Glendale",
+          "La Crescenta-Montrose",
+          "La Cañada Flintridge",
+          "La Canada Flintridge"
+        ],
+        "exclude": [
+          "Crescent City"
+        ]
+      }
+    },
+    {
+      "id": "US-BURBANK-CA",
+      "country": "US",
+      "region": "버뱅크(캘리포니아)",
+      "regionEn": "BURBANK  CALIFORNIA",
+      "population": 105319,
+      "lat": 34.18084,
+      "lng": -118.30897,
+      "radiusKm": 4,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.1,
+      "baseDistanceM": 178.82,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 178.82,
+          "fare": 0.33
+        }
+      ],
+      "timeUnitSec": 37,
+      "timeFare": 0.33,
+      "slowSpeedKmh": 17.4,
+      "surcharges": [],
+      "note": "LA 시티캡(LA City Cab)이 이 도시용으로 알린 요금입니다: 처음 9분의 1마일(약 179m)까지 3.10달러, 그 뒤 9분의 1마일마다 0.33달러, 대기·정체 37초마다 0.33달러. 로스앤젤레스시 공식 요금과 같습니다. 로스앤젤레스 공항(LAX)에서 타면 붙는 4달러와 최저 20.50달러, 공항 정액은 반영하지 않았습니다.",
+      "source": "https://lacitycab.com/location/burbank/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "California",
+          "CA"
+        ],
+        "cities": [
+          "Burbank"
+        ]
+      }
+    },
+    {
+      "id": "US-BILLINGS-MT",
+      "country": "US",
+      "region": "빌링스(몬태나)",
+      "regionEn": "BILLINGS  MONTANA",
+      "population": 117116,
+      "lat": 45.78329,
+      "lng": -108.50069,
+      "radiusKm": 12,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.75,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 58.19,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 20,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 10.47,
+      "surcharges": [],
+      "note": "빌링스에서 영업하는 달튼스 프레리패스 택시(Dalton's PrairiePaths)의 공시 요금을 참고 요금으로 씁니다: 기본 3.75달러, 1마일에 1.80달러, 1분에 0.30달러. 거리와 시간을 함께 받는 방식이라 보통 시내 속도(시속 30km)로 어림해 계산합니다. 세워 두고 기다리면 1분에 0.50달러를 받는다는 안내도 있습니다. 회사마다 다르니 타기 전에 확인하세요.",
+      "source": "https://nextdoor.com/pages/daltons-prairiepaths-taxi-shuttle-billings-mt/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Montana",
+          "MT"
+        ],
+        "cities": [
+          "Billings",
+          "Lockwood"
+        ]
+      }
+    },
+    {
       "id": "MX-CHETUMAL",
       "country": "MX",
       "region": "체투말",
@@ -266848,6 +267165,105 @@
           "Castelnuovo di Val di Cecina"
         ]
       }
+    },
+    {
+      "id": "IT-CARPI",
+      "country": "IT",
+      "region": "카르피",
+      "regionEn": "CARPI",
+      "population": 71148,
+      "lat": 44.78237,
+      "lng": 10.8777,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.2,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 5000,
+          "unitM": 83.33,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 90.91,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 15,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 20,
+      "minFare": 6,
+      "surcharges": [
+        {
+          "name": "NOTTURNO",
+          "startHour": 21.5,
+          "endHour": 6,
+          "baseFare": 5.6
+        },
+        {
+          "name": "FESTIVO",
+          "startHour": 6,
+          "endHour": 21.5,
+          "days": [
+            0
+          ],
+          "baseFare": 4.9
+        }
+      ],
+      "note": "카르피시 택시의 미터 요금입니다(시 집행부 의결 2019년 제219호, 2020-01-01 시행. 택시 조합 COTAMO가 지금도 게시 중이며 더 새 의결은 찾지 못했습니다). 기본 3.20유로(일요일·공휴일 4.90유로, 밤 5.60유로), 5km까지 km당 1.20유로, 그 뒤 1.10유로, 정차 시간당 24유로, 최저 6유로입니다. 솔리에라·노비디모데나·캄포갈리아노까지는 같은 요금이고, 그 밖으로 나가면 km당 1.60유로(멀리 가면 1.70유로)입니다. 요금표에 밤 시간이 적혀 있지 않아 같은 조합의 모데나 기준(21시 30분~06시)을 썼습니다. 짐 0.50유로, 5명 이상 20%와 역·공항 정액 요금은 반영하지 않았습니다.",
+      "source": "https://www.cotamo.it/wp-content/uploads/2025/05/tariffe_carpi.pdf",
+      "effective": "2020-01-01",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Emilia-Romagna"
+        ],
+        "cities": [
+          "Carpi",
+          "Fossoli",
+          "Budrione",
+          "Migliarina",
+          "Gargallo",
+          "Santa Croce Scuole"
+        ],
+        "exclude": [
+          "Carpineti",
+          "Carpinello",
+          "Carpineta",
+          "Gallo",
+          "Croce",
+          "Santa Croce"
+        ]
+      },
+      "beyond": [
+        {
+          "name": "EXTRAURBANA",
+          "outside": {
+            "cities": [
+              "Carpi",
+              "Fossoli",
+              "Budrione",
+              "Migliarina",
+              "Gargallo",
+              "Santa Croce Scuole",
+              "Soliera",
+              "Limidi",
+              "Sozzigalli",
+              "Novi di Modena",
+              "Rovereto",
+              "Campogalliano"
+            ]
+          },
+          "percent": 33.33,
+          "percentWhenSurcharged": 33.33,
+          "distanceOnly": true
+        }
+      ]
     },
     {
       "id": "GB-CORBY",
