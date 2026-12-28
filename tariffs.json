@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 697,
+  "version": 698,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -68302,10 +68302,10 @@
           "timePercent": 0
         }
       ],
-      "note": "뒤스부르크 시 택시 요금(택시요금령, 요금액은 2022-11-21 시행 후 그대로이며 2025-09-01 개정은 예약 정액요금 등만 변경): 기본 4.90유로(첫 40m 포함), 평일 6~22시 km당 2.50유로, 22~6시·일요일·공휴일 km당 2.70유로, 대기 시간당 33유로. 콤비·대형택시 기본요금 6.90/10.90유로와 동물 가산 2유로는 반영하지 않음.",
+      "note": "뒤스부르크 시 택시 요금입니다(2025년 9월 1일부터, 요금령 원문 확인): 기본 4.90유로(처음 40m 포함), km당 2.50유로, 대기 시간당 33.00유로. 밤 22~6시와 일요일·공휴일은 km당 2.70유로입니다. 미리 예약하면 정해진 범위 안에서 고정 요금을 합의할 수 있습니다. 대형 택시·짐 추가금은 반영하지 않았습니다.",
       "source": "https://www.duisburg.de/rathaus/rathausundpolitik/ortsrecht/S32.08-Taxen-Tarifverordnung-ab-01.09.2025.pdf",
-      "effective": "2022-11-21",
-      "verified": "2026-11-22",
+      "effective": "2025-09-01",
+      "verified": "2026-12-22",
       "confidence": "high",
       "match": {
         "regions": [
@@ -68930,7 +68930,7 @@
       "symbolAfter": true,
       "decimals": 2,
       "baseFare": 5.5,
-      "baseDistanceM": 0,
+      "baseDistanceM": 230.76,
       "distanceTiers": [
         {
           "uptoM": null,
@@ -68943,7 +68943,7 @@
       "slowSpeedKmh": 12.69,
       "surcharges": [
         {
-          "name": "Nacht",
+          "name": "Nacht 22-6",
           "startHour": 22,
           "endHour": 6,
           "percent": 3.85,
@@ -68962,11 +68962,11 @@
           "timePercent": 0
         }
       ],
-      "note": "오버하우젠 택시 요금입니다(2022-08-01 기준). 기본 5.50유로, km당 2.60유로, 대기 시간당 33유로입니다. 22~6시 km당 2.70유로 / 일요일 하루 종일 km당 2.70유로. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://mittlerer-niederrhein.ihk.de/fileadmin/IHK_Mittlerer_Niederrhein/Dokumente/Verkehr_Mobilitaet_Logistik/taxitarife_nrw.pdf",
+      "note": "오버하우젠 시 택시 요금입니다(2022년 8월 1일부터, 요금령 원문 확인): 기본 5.50유로(처음 231m 포함), km당 2.60유로, 대기 시간당 33.00유로. 밤 22~6시와 일요일·공휴일은 km당 2.70유로입니다. 시·군 밖으로 가는 요금은 미리 합의할 수 있습니다. 5명 이상 추가금 7.70유로는 반영하지 않았습니다.",
+      "source": "https://www.oberhausen.de/de/index/rathaus/verwaltung/soziales-gesundheit-wohnen-und-recht/recht/ortsrecht_der_stadt_oberhausen/ortsrecht-material/220622_taxen_und_tarifordnung.pdf",
       "effective": "2022-08-01",
-      "verified": "2026-12-16",
-      "confidence": "medium",
+      "verified": "2026-12-22",
+      "confidence": "high",
       "match": {
         "regions": [
           "North Rhine-Westphalia",
@@ -69226,7 +69226,7 @@
       "note": "헤르네 택시 요금입니다(2022-11-01 기준). 기본 4.20유로, km당 2.30유로, 대기 시간당 36유로입니다. 22~6시 km당 2.40유로 / 일요일 하루 종일 km당 2.40유로. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
       "source": "https://mittlerer-niederrhein.ihk.de/fileadmin/IHK_Mittlerer_Niederrhein/Dokumente/Verkehr_Mobilitaet_Logistik/taxitarife_nrw.pdf",
       "effective": "2022-11-01",
-      "verified": "2026-12-16",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -69236,7 +69236,49 @@
         "cities": [
           "Herne"
         ]
-      }
+      },
+      "upcoming": [
+        {
+          "effective": "2027-03-01",
+          "set": {
+            "baseFare": 5,
+            "baseDistanceM": 36.98,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 37.04,
+                "fare": 0.1
+              }
+            ],
+            "timeFare": 0.1,
+            "timeUnitSec": 10,
+            "slowSpeedKmh": 13.33,
+            "surcharges": [
+              {
+                "name": "Nacht 22-6",
+                "startHour": 22,
+                "endHour": 6,
+                "percent": 3.7,
+                "baseFare": 5,
+                "timePercent": 0
+              },
+              {
+                "name": "Sonn- und Feiertage (holidays)",
+                "startHour": 0,
+                "endHour": 24,
+                "days": [
+                  0
+                ],
+                "percent": 3.7,
+                "baseFare": 5,
+                "timePercent": 0
+              }
+            ],
+            "note": "헤르네 시 택시 요금입니다(2027년 3월 1일부터, 시 관보 내용 기준): 기본 5.00유로(처음 37m 포함), km당 2.70유로, 대기 시간당 36.00유로. 밤 22~6시와 일요일·공휴일은 km당 2.80유로입니다. 대기 요금은 새 값을 확인하지 못해 이전 값입니다."
+          }
+        }
+      ],
+      "source2": "https://www.herne.de/PDF/Amtsblatt/amtsblatt_59_2026_online.pdf"
     },
     {
       "id": "DE-SOLINGEN",
@@ -70605,8 +70647,8 @@
         ]
       },
       "review": {
-        "on": "2026-12-30",
-        "why": "2026-12-21 군의회 표결: 2027-02-15부터 5.30/3.60, 밤 5.70/3.70 가결 여부"
+        "on": "2027-01-05",
+        "why": "2027년 2월 15일 인상안(기본 5.30, km 3.60) 군의회 결정 확인"
       }
     },
     {
@@ -70824,7 +70866,7 @@
       "note": "노이스 택시 요금입니다(2024-12-01 기준). 기본 3.90유로, km당 2.70유로, 대기 시간당 25유로입니다. 22~6시 km당 2.70유로 / 일요일 하루 종일 km당 2.70유로. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
       "source": "https://mittlerer-niederrhein.ihk.de/fileadmin/IHK_Mittlerer_Niederrhein/Dokumente/Verkehr_Mobilitaet_Logistik/taxitarife_nrw.pdf",
       "effective": "2024-12-01",
-      "verified": "2026-12-16",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -70845,6 +70887,10 @@
           "Greven",
           "Mers"
         ]
+      },
+      "review": {
+        "on": "2027-01-10",
+        "why": "2026년 9월 군의회 인상 신청 결과 확인"
       }
     },
     {
@@ -81905,7 +81951,6 @@
           "Neuberg",
           "Rodenbach",
           "Maintal",
-          "Nidderau",
           "Gelnhausen",
           "Freigericht",
           "Schöneck",
@@ -81918,6 +81963,47 @@
         ]
       },
       "verified": "2026-12-20"
+    },
+    {
+      "id": "DE-NIDDERAU",
+      "country": "DE",
+      "region": "니더라우",
+      "regionEn": "NIDDERAU",
+      "population": 20119,
+      "lat": 50.23805,
+      "lng": 8.86704,
+      "radiusKm": 5,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4,
+      "match": {
+        "regions": [
+          "Hessen",
+          "Hesse"
+        ],
+        "cities": [
+          "Nidderau"
+        ]
+      },
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 43.48,
+          "fare": 0.1
+        }
+      ],
+      "timeFare": 0.1,
+      "timeUnitSec": 9,
+      "slowSpeedKmh": 17.39,
+      "surcharges": [],
+      "note": "니더라우 시 택시 요금입니다(2022년 10월 1일부터, 요금령 원문 확인): 기본 4.00유로, km당 2.30유로, 대기 시간당 40.00유로. 밤낮 요금이 같습니다. 5명 이상 추가금 7.00유로는 반영하지 않았습니다.",
+      "effective": "2022-10-01",
+      "source": "https://www.nidderau.de/rathaus-service/aktuelles/amtliche-bekanntmachungen/2022/2022-10-12-taxitarifverordnung/",
+      "confidence": "high",
+      "verified": "2026-12-22"
     },
     {
       "id": "DE-ESSLINGEN",
@@ -83139,7 +83225,8 @@
           "startHour": 22,
           "endHour": 6,
           "percent": 4,
-          "baseFare": 4.2
+          "baseFare": 4.2,
+          "timePercent": 8.82
         },
         {
           "name": "Sonn- und Feiertag",
@@ -83149,13 +83236,14 @@
             0
           ],
           "percent": 4,
-          "baseFare": 4.2
+          "baseFare": 4.2,
+          "timePercent": 8.82
         }
       ],
-      "note": "피르마젠스 택시 요금입니다(2026-05-01 기준). 기본 3.90유로, 3km까지 km당 2.50유로, 그 뒤 km당 2.30유로, 대기 시간당 34유로, 최저 3.90유로입니다. 22~6시 기본 4.20유로, 3km까지 km당 2.70유로, 그 뒤 km당 2.30유로 / 일요일 6~22시 기본 4.20유로, 3km까지 km당 2.70유로, 그 뒤 km당 2.30유로. 피르마젠스 시가 정한 택시 요금입니다(2026년 5월 1일 시행): 월~토 6~22시는 기본 3.90유로, 3km까지 km당 2.50유로. 밤 22~6시와 일요일·공휴일은 기본 4.20유로, 3km까지 km당 2.70유로. 4km째부터는 언제나 km당 2.30유로이고, 낮 대기는 시간당 34유로입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "note": "피르마젠스 택시 요금입니다(2026-05-01 기준). 기본 3.90유로, 3km까지 km당 2.50유로, 그 뒤 km당 2.30유로, 대기 시간당 34유로, 최저 3.90유로입니다. 22~6시 기본 4.20유로, 3km까지 km당 2.70유로, 그 뒤 km당 2.30유로 / 일요일 6~22시 기본 4.20유로, 3km까지 km당 2.70유로, 그 뒤 km당 2.30유로. 피르마젠스 시가 정한 택시 요금입니다(2026년 5월 1일 시행): 월~토 6~22시는 기본 3.90유로, 3km까지 km당 2.50유로. 밤 22~6시와 일요일·공휴일은 기본 4.20유로, 3km까지 km당 2.70유로. 4km째부터는 언제나 km당 2.30유로이고, 낮 대기는 시간당 34유로입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다. 밤과 일요일·공휴일에는 대기 요금도 시간당 37.00유로로 오릅니다.",
       "source": "https://www.pirmasens.de/downloads/ortsrecht/taxen-befoerderungsentgelte-rvo-2026.pdf?cid=2gaa",
       "effective": "2026-05-01",
-      "verified": "2026-12-21",
+      "verified": "2026-12-22",
       "confidence": "high",
       "match": {
         "regions": [
@@ -84145,19 +84233,19 @@
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 76.92,
-          "fare": 0.2
+          "unitM": 35.71,
+          "fare": 0.1
         }
       ],
-      "timeUnitSec": 16,
-      "timeFare": 0.2,
-      "slowSpeedKmh": 17.31,
+      "timeUnitSec": 7.2,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 17.86,
       "surcharges": [],
-      "note": "베른카스텔비틀리히 군(비틀리히·베른카스텔쿠에스·트라벤트라르바흐) 택시 요금입니다(2022-10-01 기준). 기본 4유로, km당 2.60유로, 대기 시간당 45유로입니다. 베른카스텔비틀리히 군이 정한 택시 요금입니다(2022년 10월 1일 시행, 군 조례 원문 확인): 기본 4유로, km당 2.60유로(밤낮 같음), 대기 시간당 45유로. 미터기는 0.20유로씩 올라갑니다. 짐과 동물은 무료입니다. 대형 택시에 5명 이상 타면 기본 5.50유로, km당 3.60유로이고, 왕복으로 타면 km당 1.50유로입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.bernkastel-wittlich.de/politik/kreisrecht/taxenordnung-ab-01.10.2022.pdf?cid=yv",
-      "effective": "2022-10-01",
-      "verified": "2026-12-21",
-      "confidence": "high",
+      "note": "베른카스텔비틀리히 군(비틀리히·베른카스텔쿠에스 등) 택시 요금입니다(2026년 1월 1일부터, 택시 회사 공시 기준): 기본 4.00유로, km당 2.80유로, 대기 시간당 50.00유로. 밤낮 요금이 같습니다. 시·군 밖으로 가는 요금은 미리 합의할 수 있습니다.",
+      "source": "https://www.taxi-wittlich.de/",
+      "effective": "2026-01-01",
+      "verified": "2026-12-22",
+      "confidence": "medium",
       "match": {
         "regions": [],
         "cities": [
@@ -84180,7 +84268,29 @@
           "Acht",
           "Kastel"
         ]
-      }
+      },
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "baseFare": 4,
+            "baseDistanceM": 0,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 33.33,
+                "fare": 0.1
+              }
+            ],
+            "timeFare": 0.1,
+            "timeUnitSec": 7.2,
+            "slowSpeedKmh": 16.67,
+            "surcharges": [],
+            "note": "베른카스텔비틀리히 군(비틀리히·베른카스텔쿠에스 등) 택시 요금입니다(2027년 1월 1일부터, 군 소식지에 실린 요금령 원문 확인): 기본 4.00유로, km당 3.00유로, 대기 시간당 50.00유로. 밤낮 요금이 같습니다. 시·군 밖으로 가는 요금은 미리 합의할 수 있습니다. 부르러 가는 요금과 왕복 할인, 대형 택시(기본 5.50유로, km당 4.00유로)는 반영하지 않았습니다."
+          }
+        }
+      ],
+      "source2": "https://www.bernkastel-wittlich.de/kreisnachrichten/kreisnachrichten-2026/kreisnachrichten-47-2026.pdf?cid=6fg"
     },
     {
       "id": "DE-LK-DIEPHOLZ",
@@ -84554,11 +84664,11 @@
           "timePercent": 0
         }
       ],
-      "note": "하펠란트 군(팔켄제·라테노·나우엔) 택시 요금입니다(2023-03-01 기준). 기본 3.90유로, 10km까지 km당 2.50유로, 그 뒤 km당 2유로, 대기 시간당 33유로입니다. 22~6시 10km까지 km당 2.60유로, 그 뒤 km당 2.30유로 / 일요일 하루 종일 10km까지 km당 2.60유로, 그 뒤 km당 2.30유로. 하펠란트 군이 정한 택시 요금입니다(2023년 3월 1일 시행, 군 관보 원문 확인): 기본 3.90유로, 낮에는 10km까지 km당 2.50유로, 그 뒤 km당 2유로. 밤 22~6시와 일요일·공휴일에는 10km까지 km당 2.60유로, 그 뒤 2.30유로. 대기는 시간당 33유로입니다. 5번째 손님부터 한 사람에 1.90유로, 반려동물은 한 번 1.90유로가 붙습니다. 다른 마을에서 불러 오면 오는 거리에 km당 1.60유로가 따로 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "note": "하펠란트 군(팔켄제·라테노·나우엔) 택시 요금입니다(2023-03-01 기준). 기본 3.90유로, 10km까지 km당 2.50유로, 그 뒤 km당 2유로, 대기 시간당 33유로입니다. 22~6시 10km까지 km당 2.60유로, 그 뒤 km당 2.30유로 / 일요일 하루 종일 10km까지 km당 2.60유로, 그 뒤 km당 2.30유로. 하펠란트 군이 정한 택시 요금입니다(2023년 3월 1일 시행, 군 관보 원문 확인): 기본 3.90유로, 낮에는 10km까지 km당 2.50유로, 그 뒤 km당 2유로. 밤 22~6시와 일요일·공휴일에는 10km까지 km당 2.60유로, 그 뒤 2.30유로. 대기는 시간당 33유로입니다. 5번째 손님부터 한 사람에 1.90유로, 반려동물은 한 번 1.90유로가 붙습니다. 다른 마을에서 불러 오면 오는 거리에 km당 1.60유로가 따로 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다. 2026년 9월 1일부터 새 요금령이 시행됐는데 금액을 확인하지 못해 그 전 요금을 보여 드립니다. 실제로는 조금 더 비쌀 수 있습니다.",
       "source": "https://opus4.kobv.de/opus4-slbp/files/17713/Amtsblatt_41_2022.pdf",
       "effective": "2023-03-01",
-      "verified": "2026-12-21",
-      "confidence": "high",
+      "verified": "2026-12-22",
+      "confidence": "low",
       "match": {
         "regions": [],
         "cities": [
@@ -84588,6 +84698,10 @@
           "Alken",
           "Nauener Vorstadt"
         ]
+      },
+      "review": {
+        "on": "2026-12-30",
+        "why": "하펠란트 군 관보 24/2026의 새 금액 확인"
       }
     },
     {
@@ -86411,13 +86525,14 @@
       ],
       "timeUnitSec": 10.29,
       "timeFare": 0.1,
-      "slowSpeedKmh": 12.49,
+      "slowSpeedKmh": 12.5,
       "surcharges": [
         {
           "name": "Nacht 22-6",
           "startHour": 22,
           "endHour": 6,
-          "baseFare": 5.5
+          "baseFare": 5.5,
+          "timePercent": 0
         },
         {
           "name": "Sonn- und Feiertage (holidays)",
@@ -86426,14 +86541,15 @@
           "days": [
             0
           ],
-          "baseFare": 5.5
+          "baseFare": 5.5,
+          "timePercent": 0
         }
       ],
-      "note": "마인타우버(바트메르겐트하임) 택시 요금입니다(2023-07-01 기준). 기본 4.50유로, 2km까지 km당 2.80유로, 그 뒤 km당 2.60유로, 대기 시간당 35유로입니다. 22~6시 기본 5.50유로 / 일요일 하루 종일 기본 5.50유로. 마인타우버 군(바트메르겐트하임·타우버비쇼프스하임·베르트하임 등) 택시 요금입니다(2023년 7월부터, 규정의 존재는 군 누리집에서 확인): 기본 4.50유로, 2km까지 km당 2.80유로, 그 뒤 2.60유로, 대기 시간당 35유로. 밤 22~6시와 일요일·공휴일은 기본 5.50유로입니다. 금액은 택시 업계 자료의 값이고, 군 규정 원문은 직접 읽지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.main-tauber-kreis.de/Landratsamt/Verwaltung/Aemter-und-Dezernate/Dezernat-3-Kreisentwicklung-und-Bildung/Verkehrsamt/verkehrsamt-dokumente/?La=1&kuo=2&ofs_10=25&sub=0",
+      "note": "마인타우버 군(베르트하임·타우버비쇼프스하임 등) 택시 요금입니다(2023년 7월 1일부터, 요금령 원문 확인): 기본 4.50유로, 2km까지 km당 2.80유로, 그 뒤 km당 2.60유로, 대기 시간당 35.00유로. 밤 22~6시와 일요일·공휴일은 기본 5.50유로입니다. 대형 택시(기본 7.00유로, km당 3.50유로)와 짐·동물 추가금(최대 3.00유로)은 반영하지 않았습니다.",
+      "source": "https://www.main-tauber-kreis.de/PDF/Verordnung_des_Landratsamtes_Main_Tauber_Kreis_%C3%BCber_Bef%C3%B6rderungsentgelte_und_Bef%C3%B6rderungsbedingungen_im_Gelegenheitsverkehr_mit_Taxen_im_Main_Tauber_Kreis_Taxitarifordnung_.PDF?ObjSvrID=2894&ObjID=10884&ObjLa=1&Ext=PDF&WTR=1&_ts=1708955274",
       "effective": "2023-07-01",
-      "verified": "2026-12-21",
-      "confidence": "medium",
+      "verified": "2026-12-22",
+      "confidence": "high",
       "match": {
         "regions": [
           "Baden-Wurttemberg",
@@ -86490,13 +86606,13 @@
       ],
       "timeUnitSec": 9,
       "timeFare": 0.1,
-      "slowSpeedKmh": 14.28,
+      "slowSpeedKmh": 14.29,
       "surcharges": [],
-      "note": "네카어오덴발트(모스바흐) 택시 요금입니다(2024-02-01 기준). 기본 4.50유로, 3km까지 km당 2.80유로, 그 뒤 km당 2.40유로, 대기 시간당 40유로입니다. 네카어오덴발트 군(모스바흐·부헨·발뒤른 등) 택시 요금입니다(2024년 2월 1일부터, 택시 업계 자료 두 곳이 같은 값을 싣고 있음): 기본 4.50유로, 3km까지 km당 2.80유로, 그 뒤 2.40유로, 대기 시간당 40유로. 밤낮 요금이 같습니다. 군 규정 원문은 찾지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.derinnenspiegel.de/taxitarife/uebersicht/baden-wuerttemberg.php",
+      "note": "네카어오덴발트 군(모스바흐·부헨·발뒤른 등) 택시 요금입니다(2024년 2월 1일부터, 요금령 원문 확인): 기본 4.50유로, 3km까지 km당 2.80유로, 그 뒤 km당 2.40유로, 대기 시간당 40.00유로, 최저 4.60유로. 밤낮 요금이 같습니다. 대형 택시는 더 비쌉니다.",
+      "source": "https://www.neckar-odenwald-kreis.de/nok_media/landratsamt/Kreisrecht_Bekanntmachungen/Taxiverordnung/20231114+Taxiverordnung+NOK+ab+02-2024.pdf?original_suffix=1",
       "effective": "2024-02-01",
-      "verified": "2026-12-21",
-      "confidence": "medium",
+      "verified": "2026-12-22",
+      "confidence": "high",
       "match": {
         "regions": [
           "Baden-Wurttemberg",
@@ -86536,7 +86652,8 @@
           "Hardt",
           "Wald"
         ]
-      }
+      },
+      "minFare": 4.6
     },
     {
       "id": "DE-LK-SIGMARINGEN",
@@ -90174,11 +90291,11 @@
           "timePercent": 0
         }
       ],
-      "note": "엠덴 택시 요금입니다(2022-07-01 기준). 기본 6유로, km당 2.40유로, 대기 시간당 45유로입니다. 22~6시 기본 7유로, km당 2.50유로 / 일요일 하루 종일 기본 7유로, km당 2.50유로. 엠덴 시 택시 요금입니다(2022년 7월부터, 택시 업계 자료 두 곳이 같은 값을 싣고 있음): 기본 6.00유로, km당 2.40유로, 대기 시간당 45유로. 밤 22~6시와 일요일·공휴일은 기본 7.00유로, km당 2.50유로입니다. 대형 택시와 짐 추가금은 반영하지 않았습니다. 규정 원문은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.derinnenspiegel.de/taxitarife/uebersicht/niedersachsen.php",
+      "note": "엠덴 시 택시 요금입니다(2022년 7월 1일부터, 요금령 원문 확인): 기본 6.00유로, km당 2.40유로, 대기 시간당 45.00유로. 밤 22~6시와 일요일·공휴일은 기본 7.00유로, km당 2.50유로입니다.",
+      "source": "https://www.emden.de/fileadmin/media/stadtemden/PDF/Verwaltung/Ortsrecht/32_2_gelegenheitsverkehr_mit_taxen.pdf",
       "effective": "2022-07-01",
       "verified": "2026-12-22",
-      "confidence": "medium",
+      "confidence": "high",
       "match": {
         "regions": [
           "Niedersachsen",
@@ -90736,30 +90853,30 @@
       "symbol": "€",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 5,
+      "baseFare": 5.5,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": 3000,
-          "unitM": 40,
+          "unitM": 34.48,
           "fare": 0.1
         },
         {
           "uptoM": null,
-          "unitM": 41.67,
+          "unitM": 37.04,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 8,
+      "timeUnitSec": 7.2,
       "timeFare": 0.1,
-      "slowSpeedKmh": 18,
+      "slowSpeedKmh": 17.24,
       "surcharges": [
         {
           "name": "Nacht 22-6",
           "startHour": 22,
           "endHour": 6,
-          "percent": 8.17,
-          "baseFare": 5,
+          "percent": 8.72,
+          "baseFare": 5.5,
           "timePercent": 0
         },
         {
@@ -90769,14 +90886,14 @@
           "days": [
             0
           ],
-          "percent": 8.17,
-          "baseFare": 5,
+          "percent": 8.72,
+          "baseFare": 5.5,
           "timePercent": 0
         }
       ],
-      "note": "헤르초크툼 라우엔부르크 군의 공식 규정(2024년 7월 시행)입니다: 기본 5유로, 3km까지 km당 2.50유로, 그 뒤 2.40유로, 대기 1시간 45유로. 밤 22~6시와 일요일·공휴일은 3km까지 2.70유로, 그 뒤 2.60유로. 다섯 명 이상 타면 10유로가 붙습니다. 짐·대형 택시 추가금은 반영하지 않았습니다.",
-      "source": "https://www.lvsh-taxi-mietwagen.de/files/pepesale/content/pdf/Tarifverordnungen/Herzogtum_Lauenburg_20240701.pdf",
-      "effective": "2024-07-01",
+      "note": "헤르초크툼 라우엔부르크 군(게스트하흐트·묄른·라체부르크 등) 택시 요금입니다(2026년 10월 1일부터, 요금령 원문 확인): 기본 5.50유로, 3km까지 km당 2.90유로, 그 뒤 km당 2.70유로, 대기 시간당 50.00유로. 밤 22~6시와 일요일·공휴일은 3km까지 km당 3.20유로, 그 뒤 km당 2.90유로입니다. 시·군 밖으로 가는 요금은 미리 합의할 수 있습니다. 5명 이상 추가금 12.00유로는 반영하지 않았습니다.",
+      "source": "https://www.kreis-rz.de/media/custom/3150_3602_1.PDF?1790787863",
+      "effective": "2026-10-01",
       "verified": "2026-12-22",
       "confidence": "high",
       "match": {
@@ -91544,7 +91661,8 @@
           "name": "Nacht 22-6",
           "startHour": 22,
           "endHour": 6,
-          "baseFare": 5.5
+          "baseFare": 5.5,
+          "timePercent": 0
         },
         {
           "name": "Sonn- und Feiertage (holidays)",
@@ -91553,14 +91671,15 @@
           "days": [
             0
           ],
-          "baseFare": 5.5
+          "baseFare": 5.5,
+          "timePercent": 0
         }
       ],
-      "note": "미텔작센 택시 요금입니다(2023-02-01 기준). 기본 4유로, 3km까지 km당 3유로, 그 뒤 km당 2.50유로, 대기 시간당 38유로입니다. 22~6시 기본 5.50유로 / 일요일 하루 종일 기본 5.50유로. 미텔작센 군(프라이베르크·되벨른·미트바이다 등) 택시 요금입니다(2023년 2월부터, 택시 업계 자료 두 곳이 같은 값을 싣고 있음): 기본 4.00유로, 3km까지 km당 3.00유로, 그 뒤 2.50유로, 대기 시간당 38유로. 밤 22~6시와 일요일·공휴일은 기본 5.50유로입니다. 대형 택시와 짐 추가금은 반영하지 않았습니다. 규정 원문은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.derinnenspiegel.de/taxitarife/uebersicht/sachsen.php",
+      "note": "미텔작센 군(프라이베르크·되벨른·미트바이다 등) 택시 요금입니다(2023년 2월 1일부터, 요금령 원문 확인): 기본 4.00유로, 3km까지 km당 3.00유로, 그 뒤 km당 2.50유로, 대기 시간당 38.00유로. 밤 22~6시와 일요일·공휴일은 기본 5.50유로입니다.",
+      "source": "https://www.landkreis-mittelsachsen.de/fileadmin/Redakteure/Landkreis/Kreistag/Kreisrecht/Verordnungen/taxitarifordnung-ua.pdf",
       "effective": "2023-02-01",
-      "verified": "2026-12-21",
-      "confidence": "medium",
+      "verified": "2026-12-22",
+      "confidence": "high",
       "match": {
         "regions": [
           "Sachsen",
@@ -94812,33 +94931,33 @@
       "symbol": "€",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 3.8,
+      "baseFare": 4.3,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 41.67,
-          "fare": 0.1
+          "unitM": 74.07,
+          "fare": 0.2
         }
       ],
-      "timeUnitSec": 10,
-      "timeFare": 0.1,
-      "slowSpeedKmh": 15,
+      "timeUnitSec": 18.18,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 14.67,
       "surcharges": [
         {
           "name": "Nacht 22-6",
           "startHour": 22,
           "endHour": 6,
-          "percent": 4.17,
-          "baseFare": 3.8,
+          "percent": 5.56,
+          "baseFare": 4.3,
           "timePercent": 0
         }
       ],
-      "note": "라인란 군(바트엠스·디츠 등, 란슈타인 시는 따로) 택시 요금입니다(2022년 10월부터, 군 발표 확인): 기본 3.80유로, km당 2.40유로, 대기 시간당 36.00유로. 밤 22~6시는 km당 2.50유로입니다. 일요일 할증은 군 발표에 없습니다. 그 뒤에 바뀐 요금은 찾지 못했습니다.",
-      "source": "https://www.rhein-lahn-kreis.de/aktuelles/2022/anpassung-der-taxitarifordnung/",
-      "effective": "2022-10-01",
+      "note": "라인란 군(바트엠스·디츠 등, 란슈타인 시는 따로) 택시 요금입니다(2026년 7월 1일부터, 요금령 원문 확인): 기본 4.30유로, km당 2.70유로, 대기 시간당 39.60유로. 밤 22~6시는 km당 2.85유로입니다. 일요일·공휴일 할증은 없습니다. 다른 시·읍으로 부르러 가는 거리(km당 1.70유로)와 5명 이상 추가금 6.80유로는 반영하지 않았습니다.",
+      "source": "https://www.rhein-lahn-kreis.de/rhein-lahn-kreis/kreisrecht/oepnv-personennahverkehr-taxen/aenderung-taxitarifordnung.pdf?cid=t4g",
+      "effective": "2026-07-01",
       "verified": "2026-12-22",
-      "confidence": "medium",
+      "confidence": "high",
       "match": {
         "regions": [
           "Rheinland-Pfalz",
@@ -95073,7 +95192,7 @@
       "note": "마이엔 택시 요금입니다(2022-04-22 기준). 기본 3.80유로, 3km까지 km당 2.80유로, 10km까지 km당 2.20유로, 그 뒤 km당 2유로, 대기 시간당 36유로입니다. 마이엔 시 택시 요금입니다(2022년 4월부터, 공식 규정 또는 관청 발표에서 확인): 기본 3.80유로, 3km까지 km당 2.80유로, 10km까지 km당 2.20유로, 그 뒤 2.00유로, 대기 시간당 36유로. 밤낮 요금이 같습니다. 대형 택시와 짐·부르는 거리 추가금은 반영하지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
       "source": "https://www.mayen.de/rathaus-buergerservice/verwaltung/oeffentliche-bekanntmachungen/2022/oeffentliche-bekanntmachung-der-rechtsverordnung/rvo-2022-veroeffentlichung.pdf",
       "effective": "2022-04-22",
-      "verified": "2026-12-21",
+      "verified": "2026-12-22",
       "confidence": "high",
       "match": {
         "regions": [
@@ -95083,7 +95202,34 @@
         "cities": [
           "Mayen"
         ]
-      }
+      },
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "baseFare": 4.6,
+            "baseDistanceM": 50,
+            "distanceTiers": [
+              {
+                "uptoM": 1000,
+                "unitM": 21.74,
+                "fare": 0.1
+              },
+              {
+                "uptoM": null,
+                "unitM": 37.04,
+                "fare": 0.1
+              }
+            ],
+            "timeFare": 0.1,
+            "timeUnitSec": 9.47,
+            "slowSpeedKmh": 8.26,
+            "surcharges": [],
+            "note": "마이엔 시 택시 요금입니다(2027년 1월 1일부터, 시 공고 원문 확인): 기본 4.60유로(처음 50m 포함), 1km까지 km당 4.60유로, 그 뒤 km당 2.70유로, 대기 시간당 38.00유로. 밤낮 요금이 같습니다. 공고에는 1km 뒤 요금이 km당 2.70유로와 35.71m마다 0.10유로(km당 2.80유로)로 서로 다르게 적혀 있어 2.70유로로 계산합니다. 대형 택시 추가금 11.50유로는 반영하지 않았습니다."
+          }
+        }
+      ],
+      "source2": "https://www.mayen.de/rathaus-buergerservice/verwaltung/oeffentliche-bekanntmachungen/oeffentliche-bekanntmachung-2026/oeffentliche-bekanntmachung-taxitarifordnung/"
     },
     {
       "id": "DE-LK-MAYEN-KOBLENZ",
@@ -97389,10 +97535,10 @@
       "timeFare": 0.1,
       "slowSpeedKmh": 12.69,
       "surcharges": [],
-      "note": "베르크슈트라세 택시 요금입니다(2023-05-15 기준). 기본 3유로, km당 2.60유로, 대기 시간당 33유로입니다. 베르크슈트라세 군(벤스하임·헤펜하임·로르슈 등) 택시 요금입니다(2023년 5월부터, 택시 업계 자료 두 곳이 같은 값을 싣고 있음): 기본 3.00유로, km당 2.60유로, 대기 시간당 33유로. 밤낮 요금이 같습니다. 대형 택시와 짐·부르는 거리 추가금은 반영하지 않았습니다. 규정 원문은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "note": "베르크슈트라세 군(군이 요금을 정하는 아인하우젠·고르크스하이머탈·그로스로르하임·히르슈호른·라우터탈·린덴펠스·네카어슈타이나흐·츠빙겐베르크) 택시 요금입니다(2023년 5월 15일부터, 요금령 원문 확인): 기본 3.00유로, km당 2.60유로, 대기 시간당 33.00유로. 밤낮 요금이 같습니다. 로르슈는 자체 요금령이 있고 값이 같습니다. 벤스하임 등 나머지 도시는 자체 요금을 찾지 못해 이 값을 보여 줍니다.",
       "source": "https://www.derinnenspiegel.de/taxitarife/uebersicht/hessen.php",
       "effective": "2023-05-15",
-      "verified": "2026-12-21",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -97407,20 +97553,84 @@
           "Lorsch",
           "Lindenfels",
           "Hirschhorn",
-          "Heppenheim an der Bergstrasse",
           "Groß-Rohrheim",
           "Einhausen",
           "Bensheim",
           "Kreis Bergstraße",
-          "Heppenheim",
           "Grasellenbach",
-          "Gorxheimertal"
+          "Gorxheimertal",
+          "Lautertal (Odenwald)"
         ],
         "exclude": [
           "Michelbach",
           "Laudenbach"
         ]
       }
+    },
+    {
+      "id": "DE-HEPPENHEIM",
+      "country": "DE",
+      "region": "헤펜하임",
+      "regionEn": "HEPPENHEIM",
+      "population": 25442,
+      "lat": 49.64145,
+      "lng": 8.63206,
+      "radiusKm": 5,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3,
+      "match": {
+        "regions": [
+          "Hessen",
+          "Hesse"
+        ],
+        "cities": [
+          "Heppenheim an der Bergstrasse",
+          "Heppenheim an der Bergstraße",
+          "Heppenheim (Bergstraße)",
+          "Heppenheim"
+        ]
+      },
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 38.46,
+          "fare": 0.1
+        }
+      ],
+      "timeFare": 0.1,
+      "timeUnitSec": 10.91,
+      "slowSpeedKmh": 12.69,
+      "surcharges": [],
+      "note": "헤펜하임 시 택시 요금입니다(2023년 5월 15일부터, 올해 값은 시 자료를 찾지 못해 베르크슈트라세 군 요금을 보여 줌): 기본 3.00유로, km당 2.60유로, 대기 시간당 33.00유로. 밤낮 요금이 같습니다.",
+      "effective": "2023-05-15",
+      "source": "https://www.heppenheim.de/buergerservice-rathaus/aktuelles/bekanntmachungen-ausschreibungen/2026/aenderung-der-verordnung-ueber-die-befoerderungsentgelte-und-befoerderungsbedingungen-fuer-den-verkehr-mit-taxen-in-der-kreisstadt-heppenheim/2027-01-01-taxen-befoerderungsentgelte.pdf?cid=7hc",
+      "confidence": "medium",
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "baseFare": 3.4,
+            "baseDistanceM": 0,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 33.33,
+                "fare": 0.1
+              }
+            ],
+            "timeFare": 0.1,
+            "timeUnitSec": 10,
+            "slowSpeedKmh": 12,
+            "surcharges": [],
+            "note": "헤펜하임 시 택시 요금입니다(2027년 1월 1일부터, 요금령 원문 확인): 기본 3.40유로, km당 3.00유로, 대기 시간당 36.00유로. 밤낮 요금이 같습니다."
+          }
+        }
+      ],
+      "verified": "2026-12-22"
     },
     {
       "id": "DE-LAMPERTHEIM",
@@ -97459,10 +97669,50 @@
           "Hesse"
         ],
         "cities": [
-          "Lampertheim",
-          "Bürstadt"
+          "Lampertheim"
         ]
       }
+    },
+    {
+      "id": "DE-BUERSTADT",
+      "country": "DE",
+      "region": "뷔르슈타트",
+      "regionEn": "BÜRSTADT",
+      "population": 15348,
+      "lat": 49.64266,
+      "lng": 8.45936,
+      "radiusKm": 5,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.8,
+      "match": {
+        "regions": [
+          "Hessen",
+          "Hesse"
+        ],
+        "cities": [
+          "Bürstadt"
+        ]
+      },
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 47.62,
+          "fare": 0.1
+        }
+      ],
+      "timeFare": 0.1,
+      "timeUnitSec": 10.91,
+      "slowSpeedKmh": 15.71,
+      "surcharges": [],
+      "note": "뷔르슈타트 시 택시 요금입니다(2022년 11월 1일부터, 요금령 원문 확인): 기본 2.80유로, km당 2.10유로, 대기 시간당 33.00유로. 밤낮 요금이 같습니다.",
+      "effective": "2022-11-01",
+      "source": "https://www.buerstadt.de/fileadmin/Dateien/Dateien/Rathaus_und_Politik/Satzungen/Taxiverordnung.pdf",
+      "confidence": "high",
+      "verified": "2026-12-22"
     },
     {
       "id": "DE-VIERNHEIM",
@@ -97541,10 +97791,10 @@
       "timeFare": 0.1,
       "slowSpeedKmh": 11.14,
       "surcharges": [],
-      "note": "풀다 택시 요금입니다(2022-09-01 기준). 기본 3.75유로, 1km까지 km당 3.50유로, 그 뒤 km당 2.40유로, 대기 시간당 39유로입니다. 풀다 시(휜펠트·노이호프 포함) 택시 요금입니다(2022년 9월부터, 택시 업계 자료 두 곳이 같은 값을 싣고 있음): 기본 3.75유로, 1km까지 km당 3.50유로, 그 뒤 2.40유로, 대기 시간당 39유로. 밤낮 요금이 같습니다. 대형 택시와 짐·부르는 거리 추가금은 반영하지 않았습니다. 규정 원문은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "note": "풀다 택시 요금입니다(2022-09-01 기준). 기본 3.75유로, 1km까지 km당 3.50유로, 그 뒤 km당 2.40유로, 대기 시간당 39유로입니다. 풀다 시(노이호프 포함) 택시 요금입니다(2022년 9월부터, 택시 업계 자료 두 곳이 같은 값을 싣고 있음): 기본 3.75유로, 1km까지 km당 3.50유로, 그 뒤 2.40유로, 대기 시간당 39유로. 밤낮 요금이 같습니다. 대형 택시와 짐·부르는 거리 추가금은 반영하지 않았습니다. 규정 원문은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
       "source": "https://www.derinnenspiegel.de/taxitarife/uebersicht/hessen.php",
       "effective": "2022-09-01",
-      "verified": "2026-12-21",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -97553,10 +97803,96 @@
         ],
         "cities": [
           "Fulda",
-          "Hünfeld",
           "Neuhof"
         ]
       }
+    },
+    {
+      "id": "DE-PETERSBERG",
+      "country": "DE",
+      "region": "페터스베르크",
+      "regionEn": "PETERSBERG",
+      "population": 16410,
+      "lat": 50.56002,
+      "lng": 9.71295,
+      "radiusKm": 3,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.9,
+      "match": {
+        "regions": [
+          "Hessen",
+          "Hesse"
+        ],
+        "cities": [
+          "Petersberg"
+        ]
+      },
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 55.56,
+          "fare": 0.1
+        }
+      ],
+      "timeFare": 0.1,
+      "timeUnitSec": 14.4,
+      "slowSpeedKmh": 13.89,
+      "surcharges": [],
+      "note": "페터스베르크(풀다 옆) 택시 요금입니다(2019년 8월 28일부터, 요금령 원문 확인, 그 뒤의 새 요금령은 찾지 못함): 기본 2.90유로, km당 1.80유로, 대기 시간당 25.00유로. 밤낮 요금이 같습니다. 풀다 시 택시를 타면 풀다 요금(기본 3.75유로)이 적용됩니다.",
+      "effective": "2019-08-28",
+      "source": "https://petersberg.de/showstatattachment.php?websiteid=petersberg&unid=2430&statsid=",
+      "confidence": "medium",
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "DE-HUENFELD",
+      "country": "DE",
+      "region": "휜펠트",
+      "regionEn": "HÜNFELD",
+      "population": 16323,
+      "lat": 50.67966,
+      "lng": 9.76727,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.75,
+      "match": {
+        "regions": [
+          "Hessen",
+          "Hesse"
+        ],
+        "cities": [
+          "Hünfeld"
+        ]
+      },
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 1000,
+          "unitM": 28.57,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 41.67,
+          "fare": 0.1
+        }
+      ],
+      "timeFare": 0.1,
+      "timeUnitSec": 9.23,
+      "slowSpeedKmh": 11.14,
+      "surcharges": [],
+      "note": "휜펠트 시 택시 요금입니다(2023년 7월 1일부터, 요금령 원문 확인): 기본 3.75유로, 1km까지 km당 3.50유로, 그 뒤 km당 2.40유로, 대기 시간당 39.00유로. 밤낮 요금이 같습니다.",
+      "effective": "2023-07-01",
+      "source": "https://www.huenfeld.de/de/buergerservice-politik/politik/ortsrecht-und-satzungen/10-10-buergerservice-und-ordnungsamt/verordnung-taxen.pdf?cid=1g68",
+      "confidence": "high",
+      "verified": "2026-12-22"
     },
     {
       "id": "DE-LIMBURG",
@@ -97582,7 +97918,7 @@
       ],
       "timeUnitSec": 7.83,
       "timeFare": 0.1,
-      "slowSpeedKmh": 17.68,
+      "slowSpeedKmh": 17.69,
       "surcharges": [
         {
           "name": "Nacht 22-6",
@@ -97590,10 +97926,10 @@
           "endHour": 6,
           "percent": 3.85,
           "baseFare": 4,
-          "timePercent": 0
+          "timePercent": 4.35
         },
         {
-          "name": "Sonn- und Feiertage (holidays)",
+          "name": "Wochenende und Feiertage (holidays)",
           "startHour": 0,
           "endHour": 24,
           "days": [
@@ -97602,13 +97938,13 @@
           ],
           "percent": 3.85,
           "baseFare": 4,
-          "timePercent": 0
+          "timePercent": 4.35
         }
       ],
-      "note": "림부르크안데어란 택시 요금입니다(2026-01-01 기준). 기본 4유로, km당 2.60유로, 대기 시간당 46유로입니다. 22~6시 km당 2.70유로 / 일요일 하루 종일 km당 2.70유로. 림부르크안데어란 시(엘츠·하다마어 포함) 택시 요금입니다(2026년 1월부터, 택시 업계 자료 두 곳이 같은 값을 싣고 있음): 기본 4.00유로, km당 2.60유로, 대기 시간당 46유로. 밤 22~6시와 토·일요일·공휴일은 km당 2.70유로입니다. 대형 택시와 짐·부르는 거리 추가금은 반영하지 않았습니다. 규정 원문은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.derinnenspiegel.de/taxitarife/uebersicht/hessen.php",
+      "note": "림부르크안데어란 시 택시 요금입니다(2026년 1월 1일부터, 이웃 하다마르·엘츠의 같은 요금령으로 확인): 기본 4.00유로, km당 2.60유로, 대기 시간당 46.00유로. 밤 22~6시와 주말·공휴일은 km당 2.70유로, 대기 시간당 48.00유로입니다. 시·군 밖으로 가는 요금은 미리 합의할 수 있습니다.",
+      "source": "https://www.limburg.de/media/custom/436_1026_1.PDF?1797605839",
       "effective": "2026-01-01",
-      "verified": "2026-12-21",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -97617,11 +97953,308 @@
         ],
         "cities": [
           "Limburg an der Lahn",
-          "Limburg",
-          "Elz",
+          "Limburg"
+        ]
+      },
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "baseFare": 4.5,
+            "baseDistanceM": 0,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 37.04,
+                "fare": 0.1
+              }
+            ],
+            "timeFare": 0.1,
+            "timeUnitSec": 7.5,
+            "slowSpeedKmh": 17.78,
+            "surcharges": [
+              {
+                "name": "Nacht 22-6",
+                "startHour": 22,
+                "endHour": 6,
+                "percent": 3.7,
+                "baseFare": 4.5,
+                "timePercent": 4.17
+              },
+              {
+                "name": "Wochenende und Feiertage (holidays)",
+                "startHour": 0,
+                "endHour": 24,
+                "days": [
+                  0,
+                  6
+                ],
+                "percent": 3.7,
+                "baseFare": 4.5,
+                "timePercent": 4.17
+              }
+            ],
+            "note": "림부르크안데어란 시 택시 요금입니다(2027년 1월 1일부터, 요금령 원문 확인, 시행일은 이웃 엘츠와 같음): 기본 4.50유로, km당 2.70유로, 대기 시간당 48.00유로. 밤 22~6시와 주말·공휴일은 km당 2.80유로, 대기 시간당 50.00유로입니다. 시·군 밖으로 가는 요금은 미리 합의할 수 있습니다."
+          }
+        }
+      ]
+    },
+    {
+      "id": "DE-RUNKEL",
+      "country": "DE",
+      "region": "룬켈",
+      "regionEn": "RUNKEL",
+      "population": 9872,
+      "lat": 50.40574,
+      "lng": 8.15457,
+      "radiusKm": 5,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2,
+      "match": {
+        "regions": [
+          "Hessen",
+          "Hesse"
+        ],
+        "cities": [
+          "Runkel",
+          "Arfurt",
+          "Dehrn",
+          "Ennerich",
+          "Steeden",
+          "Schadeck",
+          "Wirbelau"
+        ]
+      },
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 58.82,
+          "fare": 0.1
+        }
+      ],
+      "timeFare": 0.1,
+      "timeUnitSec": 17.14,
+      "slowSpeedKmh": 12.35,
+      "surcharges": [],
+      "note": "룬켈 시(데른·슈테덴·아르푸르트 등 포함) 택시 요금입니다(2016년 1월 1일부터, 요금령 원문 확인, 그 뒤의 새 요금령은 찾지 못함): 기본 2.00유로, km당 1.70유로, 대기 시간당 21.00유로. 밤낮 요금이 같습니다. 10년 전에 정한 값이라 실제로는 더 비쌀 수 있습니다.",
+      "effective": "2016-01-01",
+      "source": "https://www.runkel-lahn.de/fileadmin/user_upload/satzungen/36-taxi-tarif-satzung_2016.pdf",
+      "confidence": "medium",
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "DE-HADAMAR",
+      "country": "DE",
+      "region": "하다마르",
+      "regionEn": "HADAMAR",
+      "population": 12131,
+      "lat": 50.44593,
+      "lng": 8.04253,
+      "radiusKm": 4,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4,
+      "match": {
+        "regions": [
+          "Hessen",
+          "Hesse"
+        ],
+        "cities": [
           "Hadamar"
         ]
-      }
+      },
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 38.46,
+          "fare": 0.1
+        }
+      ],
+      "timeFare": 0.1,
+      "timeUnitSec": 7.83,
+      "slowSpeedKmh": 17.69,
+      "surcharges": [
+        {
+          "name": "Nacht 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 3.85,
+          "baseFare": 4,
+          "timePercent": 4.35
+        },
+        {
+          "name": "Wochenende und Feiertage (holidays)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 3.85,
+          "baseFare": 4,
+          "timePercent": 4.35
+        }
+      ],
+      "note": "하다마르 시 택시 요금입니다(2026년 1월 1일부터, 요금령 원문 확인): 기본 4.00유로, km당 2.60유로, 대기 시간당 46.00유로. 밤 22~6시와 주말·공휴일은 km당 2.70유로, 대기 시간당 48.00유로입니다.",
+      "effective": "2026-01-01",
+      "source": "https://www.hadamar.de/fileadmin/hadamar/Amtliche_Bekanntmachung_Befoerderungsentgelte_Taxenverkehr_Stadt_Hadamar_01.01.2027.pdf",
+      "confidence": "high",
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "baseFare": 4,
+            "baseDistanceM": 0,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 37.04,
+                "fare": 0.1
+              }
+            ],
+            "timeFare": 0.1,
+            "timeUnitSec": 7.5,
+            "slowSpeedKmh": 17.78,
+            "surcharges": [
+              {
+                "name": "Nacht 22-6",
+                "startHour": 22,
+                "endHour": 6,
+                "percent": 3.7,
+                "baseFare": 4,
+                "timePercent": 4.17
+              },
+              {
+                "name": "Wochenende und Feiertage (holidays)",
+                "startHour": 0,
+                "endHour": 24,
+                "days": [
+                  0,
+                  6
+                ],
+                "percent": 3.7,
+                "baseFare": 4,
+                "timePercent": 4.17
+              }
+            ],
+            "note": "하다마르 시 택시 요금입니다(2027년 1월 1일부터, 요금령 원문 확인): 기본 4.00유로, km당 2.70유로, 대기 시간당 48.00유로. 밤 22~6시와 주말·공휴일은 km당 2.80유로, 대기 시간당 50.00유로입니다."
+          }
+        }
+      ],
+      "verified": "2026-12-22",
+      "source2": "https://www.hadamar.de/fileadmin/hadamar/downloads/Amtliche_Bekanntmachung_Befoerderungsentgelte_Taxenverkehr_Stadt_Hadamar.pdf"
+    },
+    {
+      "id": "DE-ELZ",
+      "country": "DE",
+      "region": "엘츠",
+      "regionEn": "ELZ",
+      "population": 7972,
+      "lat": 50.41667,
+      "lng": 8.03333,
+      "radiusKm": 3,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4,
+      "match": {
+        "regions": [
+          "Hessen",
+          "Hesse"
+        ],
+        "cities": [
+          "Elz"
+        ]
+      },
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 38.46,
+          "fare": 0.1
+        }
+      ],
+      "timeFare": 0.1,
+      "timeUnitSec": 7.83,
+      "slowSpeedKmh": 17.69,
+      "surcharges": [
+        {
+          "name": "Nacht 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 3.85,
+          "baseFare": 4,
+          "timePercent": 4.35
+        },
+        {
+          "name": "Wochenende und Feiertage (holidays)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 3.85,
+          "baseFare": 4,
+          "timePercent": 4.35
+        }
+      ],
+      "note": "엘츠 택시 요금입니다(2026년 1월 1일부터, 요금령 원문 확인): 기본 4.00유로, km당 2.60유로, 대기 시간당 46.00유로. 밤 22~6시와 주말·공휴일은 km당 2.70유로, 대기 시간당 48.00유로입니다.",
+      "effective": "2026-01-01",
+      "source": "https://www.elz.de/pdf/ortsrecht/satzungen-q-z/rechtsverordnung-fuer-den-verkehr-mit-taxen-in-elz-16.-aenderung.pdf?cid=43i",
+      "confidence": "high",
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "baseFare": 4.5,
+            "baseDistanceM": 0,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 37.04,
+                "fare": 0.1
+              }
+            ],
+            "timeFare": 0.1,
+            "timeUnitSec": 7.5,
+            "slowSpeedKmh": 17.78,
+            "surcharges": [
+              {
+                "name": "Nacht 22-6",
+                "startHour": 22,
+                "endHour": 6,
+                "percent": 3.7,
+                "baseFare": 4.5,
+                "timePercent": 4.17
+              },
+              {
+                "name": "Wochenende und Feiertage (holidays)",
+                "startHour": 0,
+                "endHour": 24,
+                "days": [
+                  0,
+                  6
+                ],
+                "percent": 3.7,
+                "baseFare": 4.5,
+                "timePercent": 4.17
+              }
+            ],
+            "note": "엘츠 택시 요금입니다(2027년 1월 1일부터, 요금령 원문 확인): 기본 4.50유로, km당 2.70유로, 대기 시간당 48.00유로. 밤 22~6시와 주말·공휴일은 km당 2.80유로, 대기 시간당 50.00유로입니다."
+          }
+        }
+      ],
+      "verified": "2026-12-22",
+      "source2": "https://www.elz.de/pdf/ortsrecht/satzungen-q-z/rechtsverordnung-fuer-den-verkehr-mit-taxen-in-elz-15.-aenderung.pdf?cid=43h"
     },
     {
       "id": "DE-GROSS-GERAU",
@@ -97853,8 +98486,7 @@
         ],
         "cities": [
           "Langen",
-          "Langen (Hessen)",
-          "Egelsbach"
+          "Langen (Hessen)"
         ],
         "exclude": [
           "Schlangenbad",
@@ -97863,6 +98495,47 @@
         ]
       },
       "source2": "https://www.derinnenspiegel.de/taxitarife/uebersicht/hessen.php"
+    },
+    {
+      "id": "DE-EGELSBACH",
+      "country": "DE",
+      "region": "에겔스바흐",
+      "regionEn": "EGELSBACH",
+      "population": 9645,
+      "lat": 49.96792,
+      "lng": 8.66341,
+      "radiusKm": 3,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.7,
+      "match": {
+        "regions": [
+          "Hessen",
+          "Hesse"
+        ],
+        "cities": [
+          "Egelsbach"
+        ]
+      },
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 38.46,
+          "fare": 0.1
+        }
+      ],
+      "timeFare": 0.1,
+      "timeUnitSec": 10.29,
+      "slowSpeedKmh": 13.46,
+      "surcharges": [],
+      "note": "에겔스바흐 택시 요금입니다(2026년 1월 1일부터, 요금령 원문 확인): 기본 3.70유로, km당 2.60유로, 대기 시간당 35.00유로. 밤낮 요금이 같습니다.",
+      "effective": "2026-01-01",
+      "source": "https://www.egelsbach.de/rathaus-politik/aktuelles/oeffentl-bekanntmachungen/2025/251217-verordnung-ueber-die-befoerderungsentgelte-und-befoerderungsbedingungen-fuer-den-verkehr-mit-taxen-in-der-gemeinde-egelsbach/251211-verordnung-taxen-ab-01.01.2026.pdf?cid=3fm",
+      "confidence": "high",
+      "verified": "2026-12-22"
     },
     {
       "id": "DE-DREIEICH",
@@ -97890,11 +98563,11 @@
       "timeFare": 0.1,
       "slowSpeedKmh": 14.58,
       "surcharges": [],
-      "note": "드라이아이히 택시 요금입니다(2026-03-01 기준). 기본 3.70유로, km당 2.40유로, 대기 시간당 35유로입니다. 드라이아이히 시 택시 요금입니다(2026년 3월부터, 택시 업계 자료 두 곳이 같은 값을 싣고 있음): 기본 3.70유로, km당 2.40유로, 대기 시간당 35유로. 밤낮 요금이 같습니다. 대형 택시와 짐·부르는 거리 추가금은 반영하지 않았습니다. 규정 원문은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.derinnenspiegel.de/taxitarife/uebersicht/hessen.php",
-      "effective": "2026-03-01",
-      "verified": "2026-12-21",
-      "confidence": "medium",
+      "note": "드라이아이히 시 택시 요금입니다(2026년 3월 23일부터, 요금령 원문 확인): 기본 3.70유로, km당 2.40유로, 대기 시간당 35.00유로. 밤낮 요금이 같습니다.",
+      "source": "https://www.dreieich.de/rathaus-service/stadtpolitik-stadtrecht/stadtrecht/stadtrecht-satzung/1-oeffentliche-sicherheit-und-ordnung/1.004-verordnung-ueber-die-befoerderungsentgelte-und-befoerderungsbedingungen-fuer-den-verkehr-mit-taxen-in-der-stadt-dreieich-ab-23.03.2026-internet.pdf?cid=1rrt",
+      "effective": "2026-03-23",
+      "verified": "2026-12-22",
+      "confidence": "high",
       "match": {
         "regions": [
           "Hessen",
@@ -98099,11 +98772,11 @@
       "timeFare": 0.1,
       "slowSpeedKmh": 17.78,
       "surcharges": [],
-      "note": "호이젠슈탐 택시 요금입니다(2023-02-01 기준). 기본 4유로, km당 1.80유로, 대기 시간당 32유로입니다. 호이젠슈탐 시 택시 요금입니다(2023년 2월부터, 택시 업계 자료 두 곳이 같은 값을 싣고 있음): 기본 4.00유로, km당 1.80유로, 대기 시간당 32유로. 밤낮 요금이 같습니다. 대형 택시와 짐·부르는 거리 추가금은 반영하지 않았습니다. 규정 원문은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.derinnenspiegel.de/taxitarife/uebersicht/hessen.php",
+      "note": "호이젠슈탐 시 택시 요금입니다(2023년 2월 1일부터, 요금령 원문 확인): 기본 4.00유로, km당 1.80유로, 대기 시간당 32.00유로. 밤낮 요금이 같습니다.",
+      "source": "https://www.heusenstamm.de/Portals/0/Resources/1377/Downloads/taxiverordnung-2023-NEU.Arbeitsversion.pdf",
       "effective": "2023-02-01",
-      "verified": "2026-12-21",
-      "confidence": "medium",
+      "verified": "2026-12-22",
+      "confidence": "high",
       "match": {
         "regions": [
           "Hessen",
@@ -98127,24 +98800,24 @@
       "symbol": "€",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 3,
+      "baseFare": 3.7,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 52.63,
+          "unitM": 38.46,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 12,
+      "timeUnitSec": 10.29,
       "timeFare": 0.1,
-      "slowSpeedKmh": 15.79,
+      "slowSpeedKmh": 13.46,
       "surcharges": [],
-      "note": "젤리겐슈타트 택시 요금입니다(2021-11-12 기준). 기본 3유로, km당 1.90유로, 대기 시간당 30유로입니다. 젤리겐슈타트 시 택시 요금입니다(2021년 11월부터, 택시 업계 자료 두 곳이 같은 값을 싣고 있음): 기본 3.00유로, km당 1.90유로, 대기 시간당 30유로. 밤낮 요금이 같습니다. 대형 택시와 짐·부르는 거리 추가금은 반영하지 않았습니다. 규정 원문은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.derinnenspiegel.de/taxitarife/uebersicht/hessen.php",
-      "effective": "2021-11-12",
-      "verified": "2026-12-21",
-      "confidence": "medium",
+      "note": "젤리겐슈타트 시 택시 요금입니다(2025년 12월 19일부터, 요금령 원문 확인): 기본 3.70유로, km당 2.60유로, 대기 시간당 35.00유로. 밤낮 요금이 같습니다.",
+      "source": "https://www.seligenstadt.de/rathaus-und-politik/politik/stadtrecht/1-oeffentliche-sicherheit-und-ordnung/1-1-verordnung-ueber-die-befoerderungsentgelte-und-befoerderungsbedingungen-fuer-den-verkehr-mit-taxen-in-der-stadt-seligenstadt.pdf?cid=m9y",
+      "effective": "2025-12-19",
+      "verified": "2026-12-22",
+      "confidence": "high",
       "match": {
         "regions": [
           "Hessen",
@@ -98234,13 +98907,54 @@
         ],
         "cities": [
           "Oberursel",
-          "Oberursel (Taunus)",
-          "Steinbach (Taunus)"
+          "Oberursel (Taunus)"
         ],
         "exclude": [
           "Steinbach"
         ]
       }
+    },
+    {
+      "id": "DE-STEINBACH-TAUNUS",
+      "country": "DE",
+      "region": "슈타인바흐(타우누스)",
+      "regionEn": "STEINBACH (TAUNUS)",
+      "population": 10170,
+      "lat": 50.16774,
+      "lng": 8.57278,
+      "radiusKm": 3,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4,
+      "match": {
+        "regions": [
+          "Hessen",
+          "Hesse"
+        ],
+        "cities": [
+          "Steinbach (Taunus)",
+          "Steinbach am Taunus"
+        ]
+      },
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 41.67,
+          "fare": 0.1
+        }
+      ],
+      "timeFare": 0.1,
+      "timeUnitSec": 10.29,
+      "slowSpeedKmh": 14.58,
+      "surcharges": [],
+      "note": "슈타인바흐(타우누스) 시 택시 요금입니다(2024년 9월 1일부터, 요금령 원문 확인): 기본 4.00유로, km당 2.40유로, 대기 시간당 35.00유로. 밤낮 요금이 같습니다.",
+      "effective": "2024-09-01",
+      "source": "https://www.stadt-steinbach.de/rathaus/veroeffentlichungen/bekanntmachungen/2024/taxentarife/",
+      "confidence": "high",
+      "verified": "2026-12-22"
     },
     {
       "id": "DE-KOENIGSTEIN",
@@ -98268,11 +98982,11 @@
       "timeFare": 0.1,
       "slowSpeedKmh": 16.67,
       "surcharges": [],
-      "note": "쾨니히슈타인 택시 요금입니다(2024-05-01 기준). 기본 4유로, km당 2.40유로, 대기 시간당 40유로입니다. 쾨니히슈타인 시(크론베르크 포함) 택시 요금입니다(2024년 5월부터, 택시 업계 자료 두 곳이 같은 값을 싣고 있음): 기본 4.00유로, km당 2.40유로, 대기 시간당 40유로. 밤낮 요금이 같습니다. 대형 택시와 짐·부르는 거리 추가금은 반영하지 않았습니다. 규정 원문은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.derinnenspiegel.de/taxitarife/uebersicht/hessen.php",
+      "note": "쾨니히슈타인 시 택시 요금입니다(2024년 5월 1일부터, 요금령 원문 확인): 기본 4.00유로, km당 2.40유로, 대기 시간당 40.00유로. 밤낮 요금이 같습니다.",
+      "source": "https://www.koenigstein.de/dokumente/satzungen-verordnungen/vo-befoerderungsentgelte-ab-01-05-2024.pdf?cid=7hk",
       "effective": "2024-05-01",
-      "verified": "2026-12-21",
-      "confidence": "medium",
+      "verified": "2026-12-22",
+      "confidence": "high",
       "match": {
         "regions": [
           "Hessen",
@@ -98280,12 +98994,52 @@
         ],
         "cities": [
           "Königstein im Taunus",
-          "Königstein",
+          "Königstein"
+        ]
+      }
+    },
+    {
+      "id": "DE-KRONBERG",
+      "country": "DE",
+      "region": "크론베르크",
+      "regionEn": "KRONBERG IM TAUNUS",
+      "population": 17730,
+      "lat": 50.181,
+      "lng": 8.513,
+      "radiusKm": 4,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4,
+      "match": {
+        "regions": [
+          "Hessen",
+          "Hesse"
+        ],
+        "cities": [
           "Kronberg",
           "Kronberg Tal",
           "Kronberg im Taunus"
         ]
-      }
+      },
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 41.67,
+          "fare": 0.1
+        }
+      ],
+      "timeFare": 0.1,
+      "timeUnitSec": 9,
+      "slowSpeedKmh": 16.67,
+      "surcharges": [],
+      "note": "크론베르크 시 택시 요금입니다(2024년 4월부터, 요금령 원문 확인): 기본 4.00유로, km당 2.40유로, 대기 시간당 40.00유로. 밤낮 요금이 같습니다.",
+      "effective": "2024-04",
+      "source": "https://www.kronberg.de/stadtleben-aktuelles/aktuelles/amtliche-bekanntmachungen/2024/bekanntmachung-verordnung-ueber-die-befoerderungsentgelte-und-befoerderungsbedingungen-fuer-den-verkehr-mit-taxen-in-der-stadt-kronberg-im-taunus/bekanntmachung-verordnung-taxentarife-und-befoerderungsbedingungen.pdf",
+      "confidence": "high",
+      "verified": "2026-12-22"
     },
     {
       "id": "DE-FRIEDRICHSDORF",
@@ -98442,14 +99196,15 @@
           "days": [
             0
           ],
-          "baseFare": 4
+          "baseFare": 4,
+          "timePercent": 0
         }
       ],
-      "note": "바트나우하임 택시 요금입니다(2026-06-01 기준). 기본 3.80유로, km당 2.30유로, 대기 시간당 36유로입니다. 바트나우하임 시 택시 요금입니다(2026년 6월부터, 택시 업계 자료 두 곳이 같은 값을 싣고 있음): 기본 3.80유로, km당 2.30유로, 대기 시간당 36유로. 일요일·공휴일은 기본 4유로입니다. 밤낮 요금은 같습니다. 대형 택시와 짐·부르는 거리 추가금은 반영하지 않았습니다. 규정 원문은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.derinnenspiegel.de/taxitarife/uebersicht/hessen.php",
+      "note": "바트나우하임 시 택시 요금입니다(2026년 6월 1일부터, 요금령 원문 확인): 기본 3.80유로, km당 2.30유로, 대기 시간당 36.00유로. 일요일·공휴일은 기본 4.00유로입니다.",
+      "source": "https://www.bad-nauheim.de/frontend/0_dokumente/4_buergernah/politik/stadtrecht/oeffentliche_sicherheit_und_ordnung/4-20_Taxi-Verordnung.pdf",
       "effective": "2026-06-01",
-      "verified": "2026-12-21",
-      "confidence": "medium",
+      "verified": "2026-12-22",
+      "confidence": "high",
       "match": {
         "regions": [
           "Hessen",
@@ -98489,11 +99244,11 @@
       "timeFare": 0.1,
       "slowSpeedKmh": 14.29,
       "surcharges": [],
-      "note": "프리트베르크 택시 요금입니다(2023-04-01 기준). 기본 3.20유로, km당 2.10유로, 대기 시간당 30유로입니다. 프리트베르크 시(로스바흐 포함) 택시 요금입니다(2023년 4월부터, 택시 업계 자료 두 곳이 같은 값을 싣고 있음): 기본 3.20유로, km당 2.10유로, 대기 시간당 30유로. 밤낮 요금이 같습니다. 대형 택시와 짐·부르는 거리 추가금은 반영하지 않았습니다. 규정 원문은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.derinnenspiegel.de/taxitarife/uebersicht/hessen.php",
-      "effective": "2023-04-01",
-      "verified": "2026-12-21",
-      "confidence": "medium",
+      "note": "프리트베르크(헤센) 시 택시 요금입니다(2023년 3월 1일부터, 요금령 원문 확인): 기본 3.20유로, km당 2.10유로, 대기 시간당 30.00유로. 밤낮 요금이 같습니다. 이웃 로스바흐는 자체 요금을 찾지 못해 이 값을 보여 줍니다.",
+      "source": "https://www.friedberg-hessen.de/de/pdf-dokumente/04-verwaltung-politik/staedtische-verwaltung/ortsrecht/kraftdroschkenverordnung/01-befoerderungsentgelt-und-bedingungen-eing.-7.-n..pdf?cid=1hp",
+      "effective": "2023-03-01",
+      "verified": "2026-12-22",
+      "confidence": "high",
       "match": {
         "regions": [
           "Hessen",
@@ -98701,10 +99456,10 @@
       "timeFare": 0.1,
       "slowSpeedKmh": 11.54,
       "surcharges": [],
-      "note": "헤르보른 택시 요금입니다(2025-01-01 기준). 기본 4유로, km당 2.60유로, 대기 시간당 30유로입니다. 헤르보른 시(딜렌부르크 포함) 택시 요금입니다(2025년 1월부터, 택시 업계 자료 두 곳이 같은 값을 싣고 있음): 기본 4.00유로, km당 2.60유로, 대기 시간당 30유로. 밤낮 요금이 같습니다. 대형 택시와 짐·부르는 거리 추가금은 반영하지 않았습니다. 규정 원문은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "note": "헤르보른 시 택시 요금입니다(2025년 1월 1일부터, 택시 업계 자료의 값): 기본 4.00유로, km당 2.60유로, 대기 시간당 30.00유로. 밤낮 요금이 같습니다.",
       "source": "https://www.derinnenspiegel.de/taxitarife/uebersicht/hessen.php",
       "effective": "2025-01-01",
-      "verified": "2026-12-21",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -98712,10 +99467,72 @@
           "Hesse"
         ],
         "cities": [
-          "Herborn",
+          "Herborn"
+        ]
+      },
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "baseFare": 5,
+            "baseDistanceM": 0,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 37.04,
+                "fare": 0.1
+              }
+            ],
+            "timeFare": 0.1,
+            "timeUnitSec": 10.29,
+            "slowSpeedKmh": 12.96,
+            "surcharges": [],
+            "note": "헤르보른 시 택시 요금입니다(2027년 1월 1일부터, 요금령 원문 확인): 기본 5.00유로, km당 2.70유로, 대기 시간당 35.00유로. 밤낮 요금이 같습니다. 시·군 밖으로 가는 요금은 미리 합의할 수 있습니다."
+          }
+        }
+      ],
+      "source2": "https://www.herborn.de/fileadmin/user_upload/herborn.de/rathaus-politik/ortsrecht/Taxitarifordnung_2026.pdf"
+    },
+    {
+      "id": "DE-DILLENBURG",
+      "country": "DE",
+      "region": "딜렌부르크",
+      "regionEn": "DILLENBURG",
+      "population": 22974,
+      "lat": 50.74114,
+      "lng": 8.28699,
+      "radiusKm": 5,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4,
+      "match": {
+        "regions": [
+          "Hessen",
+          "Hesse"
+        ],
+        "cities": [
           "Dillenburg"
         ]
-      }
+      },
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 38.46,
+          "fare": 0.1
+        }
+      ],
+      "timeFare": 0.1,
+      "timeUnitSec": 12,
+      "slowSpeedKmh": 11.54,
+      "surcharges": [],
+      "note": "딜렌부르크 시 택시 요금입니다(2025년 1월 1일부터, 택시 업계 자료의 값): 기본 4.00유로, km당 2.60유로, 대기 시간당 30.00유로. 밤낮 요금이 같습니다. 이웃 헤르보른은 2027년 1월에 오르지만, 딜렌부르크는 요금령이 따로라 인상 소식을 확인하지 못했습니다.",
+      "effective": "2025-01-01",
+      "source": "https://www.derinnenspiegel.de/taxitarife/uebersicht/hessen.php",
+      "confidence": "medium",
+      "verified": "2026-12-22"
     },
     {
       "id": "DE-HAIGER",
@@ -98908,7 +99725,7 @@
       ],
       "timeUnitSec": 10.29,
       "timeFare": 0.1,
-      "slowSpeedKmh": 13.99,
+      "slowSpeedKmh": 14,
       "surcharges": [
         {
           "name": "Nacht 22-6",
@@ -98916,25 +99733,26 @@
           "endHour": 6,
           "percent": 4,
           "baseFare": 3.9,
-          "timePercent": 0
+          "timePercent": 11.43
         },
         {
-          "name": "Sonn- und Feiertage (holidays)",
+          "name": "Wochenende und Feiertage (holidays)",
           "startHour": 0,
           "endHour": 24,
           "days": [
-            0
+            0,
+            6
           ],
           "percent": 4,
           "baseFare": 3.9,
-          "timePercent": 0
+          "timePercent": 11.43
         }
       ],
-      "note": "로텐부르크안데어풀다 택시 요금입니다(2025-06-01 기준). 기본 3.90유로, km당 2.50유로, 대기 시간당 35유로입니다. 22~6시 km당 2.60유로 / 일요일 하루 종일 km당 2.60유로. 로텐부르크안데어풀다 시 택시 요금입니다(2025년 6월부터, 택시 업계 자료 두 곳이 같은 값을 싣고 있음): 기본 3.90유로, km당 2.50유로, 대기 시간당 35유로. 밤 22~6시와 일요일·공휴일은 km당 2.60유로입니다. 대형 택시와 짐·부르는 거리 추가금은 반영하지 않았습니다. 규정 원문은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.derinnenspiegel.de/taxitarife/uebersicht/hessen.php",
+      "note": "로텐부르크안데어풀다 시 택시 요금입니다(2025년 6월 1일부터, 요금령 원문 확인): 기본 3.90유로, km당 2.50유로, 대기 시간당 35.00유로. 밤 22~6시와 주말·공휴일은 km당 2.60유로, 대기 시간당 39.00유로입니다. 시·군 밖으로 가는 요금은 미리 합의할 수 있습니다.",
+      "source": "https://www.rotenburg.de/dokumente/satzungen/11.-verordnung-zur-aenderung-der-befoerderungsentgelte-fuer-taxen-und-mietwagen.pdf?cid=649",
       "effective": "2025-06-01",
-      "verified": "2026-12-21",
-      "confidence": "medium",
+      "verified": "2026-12-22",
+      "confidence": "high",
       "match": {
         "regions": [
           "Hessen",
@@ -99139,11 +99957,11 @@
       "timeFare": 0.1,
       "slowSpeedKmh": 10,
       "surcharges": [],
-      "note": "코르바흐 시 택시 요금입니다(2026년 2월 1일부터, 시 결정을 옮긴 택시 회사 공시 기준): 기본 4.00유로, 2km까지 km당 3.00유로, 그 뒤 km당 2.70유로, 대기 시간당 30.00유로. 밤낮 요금이 같습니다.",
-      "source": "https://www.taxi-korbach.de/",
+      "note": "코르바흐 시 택시 요금입니다(2026년 2월 1일부터, 요금령 원문 확인): 기본 4.00유로, 2km까지 km당 3.00유로, 그 뒤 km당 2.70유로, 대기 시간당 30.00유로. 밤낮 요금이 같습니다.",
+      "source": "https://www.korbach.de/loadDocument.phtml?FID=3889.1410.1&Ext=PDF",
       "effective": "2026-02-01",
       "verified": "2026-12-22",
-      "confidence": "medium",
+      "confidence": "high",
       "match": {
         "regions": [
           "Hessen",
@@ -99342,7 +100160,7 @@
       "timeFare": 0.1,
       "slowSpeedKmh": 12.5,
       "surcharges": [],
-      "note": "포겔스베르크 택시 요금입니다(2022-07-01 기준). 기본 2.60유로, km당 2.40유로, 대기 시간당 30유로입니다. 포겔스베르크 군(알스펠트·슐리츠·홈베르크 등) 택시 요금입니다(2022년 7월부터, 요금령 원문 확인): 기본 2.60유로, km당 2.40유로, 대기 시간당 30유로. 밤낮 요금이 같습니다. 대형 택시와 짐·부르는 거리 추가금은 반영하지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "note": "포겔스베르크 택시 요금입니다(2022-07-01 기준). 기본 2.60유로, km당 2.40유로, 대기 시간당 30유로입니다. 포겔스베르크 군(홈베르크·라우터바흐 등, 알스펠트·슐리츠 시는 따로) 택시 요금입니다(2022년 7월부터, 요금령 원문 확인): 기본 2.60유로, km당 2.40유로, 대기 시간당 30유로. 밤낮 요금이 같습니다. 대형 택시와 짐·부르는 거리 추가금은 반영하지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
       "source": "https://www.vogelsbergkreis.de/media/hpa/amtliche-bekanntmachungen/2022/05/befoevo.12.5.2022.pdf?cid=1k63",
       "effective": "2022-07-01",
       "verified": "2026-12-22",
@@ -99355,7 +100173,6 @@
         "cities": [
           "Ulrichstein",
           "Schwalmtal",
-          "Schlitz",
           "Romrod",
           "Lautertal",
           "Kirtorf",
@@ -99365,7 +100182,6 @@
           "Grebenhain",
           "Grebenau",
           "Freiensteinau",
-          "Alsfeld",
           "Antriftal",
           "Vogelsbergkreis"
         ],
@@ -99373,6 +100189,88 @@
           "Malsfeld"
         ]
       }
+    },
+    {
+      "id": "DE-ALSFELD",
+      "country": "DE",
+      "region": "알스펠트",
+      "regionEn": "ALSFELD",
+      "population": 15945,
+      "lat": 50.75185,
+      "lng": 9.27082,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.6,
+      "match": {
+        "regions": [
+          "Hessen",
+          "Hesse"
+        ],
+        "cities": [
+          "Alsfeld"
+        ]
+      },
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 41.67,
+          "fare": 0.1
+        }
+      ],
+      "timeFare": 0.1,
+      "timeUnitSec": 12,
+      "slowSpeedKmh": 12.5,
+      "surcharges": [],
+      "note": "알스펠트 시 택시 요금입니다(2022년 7월 17일부터, 요금령 원문 확인): 기본 2.60유로, km당 2.40유로, 대기 시간당 30.00유로. 밤낮 요금이 같습니다. 시·군 밖으로 가는 요금은 미리 합의할 수 있습니다.",
+      "effective": "2022-07-17",
+      "source": "https://www.alsfeld.de/wp-content/uploads/2022/07/Verordnung-%C3%BCber-die-Bef%C3%B6rderungsentgelte-und-Bef%C3%B6rderungsbedingungen-f%C3%BCr-den-Verkehr-mit-Taxen-in-der-Stadt-Alsfeld.pdf",
+      "confidence": "high",
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "DE-SCHLITZ",
+      "country": "DE",
+      "region": "슐리츠",
+      "regionEn": "SCHLITZ",
+      "population": 10258,
+      "lat": 50.67416,
+      "lng": 9.56102,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.6,
+      "match": {
+        "regions": [
+          "Hessen",
+          "Hesse"
+        ],
+        "cities": [
+          "Schlitz"
+        ]
+      },
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 41.67,
+          "fare": 0.1
+        }
+      ],
+      "timeFare": 0.1,
+      "timeUnitSec": 12,
+      "slowSpeedKmh": 12.5,
+      "surcharges": [],
+      "note": "슐리츠 시 택시 요금입니다(2025년 3월 20일부터, 요금령 원문 확인): 기본 2.60유로, km당 2.40유로, 대기 시간당 30.00유로. 밤낮 요금이 같습니다. 5명 이상 추가금 4.00유로는 반영하지 않았습니다.",
+      "effective": "2025-03-20",
+      "source": "https://www.schlitz.de/rathaus/satzungen/b/1.-nachtrag-zur-aenderung-der-verordnung-ueber-die-befoerderungsentgelte-und-befoerderungsbedingungen-fuer-den-gelegenheitsverkehr-mit-taxen-der-stadt-schlitz.pdf?cid=ubq",
+      "confidence": "high",
+      "verified": "2026-12-22"
     },
     {
       "id": "DE-IDSTEIN",
@@ -99409,11 +100307,11 @@
           "timePercent": 0
         }
       ],
-      "note": "이트슈타인 택시 요금입니다(2023-01-01 기준). 기본 3.20유로, km당 2.10유로, 대기 시간당 36유로입니다. 22~6시 기본 3.30유로, km당 2.20유로. 이트슈타인 시 택시 요금입니다(2023년 1월부터, 택시 업계 자료 두 곳이 같은 값을 싣고 있음): 기본 3.20유로, km당 2.10유로, 대기 시간당 36유로. 밤 22~6시는 기본 3.30유로, km당 2.20유로입니다. 대형 택시와 짐·부르는 거리 추가금은 반영하지 않았습니다. 규정 원문은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.derinnenspiegel.de/taxitarife/uebersicht/hessen.php",
+      "note": "이트슈타인 시 택시 요금입니다(2023년 1월 1일부터, 요금령 원문 확인): 기본 3.20유로, km당 2.10유로, 대기 시간당 36.00유로. 밤 22~6시는 기본 3.30유로, km당 2.20유로입니다.",
+      "source": "https://www.idstein.de/pdf/stadtrecht-satzungen/3-recht-sicherheit-und-ordnung/351-taxitarifverordnung.pdf?cid=tcc",
       "effective": "2023-01-01",
       "verified": "2026-12-22",
-      "confidence": "medium",
+      "confidence": "high",
       "match": {
         "regions": [
           "Hessen",
@@ -102360,30 +103258,30 @@
       "symbol": "€",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 3.8,
+      "baseFare": 4.1,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": 5000,
-          "unitM": 32.26,
+          "unitM": 29.41,
           "fare": 0.1
         },
         {
           "uptoM": null,
-          "unitM": 55.56,
+          "unitM": 43.48,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 12,
+      "timeUnitSec": 8.57,
       "timeFare": 0.1,
-      "slowSpeedKmh": 9.68,
+      "slowSpeedKmh": 12.35,
       "surcharges": [
         {
           "name": "Nacht 22-6",
           "startHour": 22,
           "endHour": 6,
-          "percent": 8.78,
-          "baseFare": 4,
+          "percent": 8.8,
+          "baseFare": 4.4,
           "timePercent": 0
         },
         {
@@ -102393,16 +103291,16 @@
           "days": [
             0
           ],
-          "percent": 8.78,
-          "baseFare": 4,
+          "percent": 8.8,
+          "baseFare": 4.4,
           "timePercent": 0
         }
       ],
-      "note": "로스토크 군 택시 요금입니다(2022-10-01 기준). 기본 3.80유로, 5km까지 km당 3.10유로, 그 뒤 km당 1.80유로, 대기 시간당 30유로입니다. 22~6시 기본 4유로, 5km까지 km당 3.30유로, 그 뒤 km당 2유로 / 일요일 하루 종일 기본 4유로, 5km까지 km당 3.30유로, 그 뒤 km당 2유로. 로스토크 군 (귀스트로·바트도베란 등) 택시 요금입니다(2022년 10월부터, 택시 업계 자료 두 곳이 같은 값을 싣고 있음): 기본 3.80유로, 5km까지 km당 3.10유로, 그 뒤 1.80유로, 대기 시간당 30유로. 밤 22~6시와 일요일·공휴일은 기본 4.00유로, 5km까지 km당 3.30유로, 그 뒤 2.00유로입니다. 대형 택시와 짐·부르는 거리 추가금은 반영하지 않았습니다. 규정 원문은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.derinnenspiegel.de/taxitarife/uebersicht/mecklenburg-vorpommern.php",
-      "effective": "2022-10-01",
+      "note": "로스토크 군(귀스트로·바트도베란·테테로 등, 로스토크 시는 따로) 택시 요금입니다(2026년 11월 1일부터, 요금령 원문 확인): 기본 4.10유로, 5km까지 km당 3.40유로, 그 뒤 km당 2.30유로, 대기 시간당 42.00유로. 밤 22~6시와 일요일·공휴일은 기본 4.40유로, 5km까지 km당 3.70유로, 그 뒤 km당 2.50유로입니다. 택시 회사가 새 요금으로 바꾸는 데 두 달까지 걸릴 수 있습니다. 다른 시·읍으로 부르러 가는 거리(km당 1.50유로)와 5명 이상 추가금 8.00유로는 반영하지 않았습니다.",
+      "source": "https://www.landkreis-rostock.de/datei/anzeigen/id/133595,1295/verordnung_des_landtrates_des_landkerises_rostock_ber_die_bef_rderungsbedingungen_und_entgelte_im_gelegenheitsverkehr_mit_taxen.pdf",
+      "effective": "2026-11-01",
       "verified": "2026-12-22",
-      "confidence": "medium",
+      "confidence": "high",
       "match": {
         "regions": [
           "Mecklenburg-Vorpommern",
@@ -208240,7 +209138,7 @@
       "note": "프랑크푸르트(오데르) 시가 정한 택시 요금입니다(2024년 2월 1일 시행): 기본 4유로, 2km까지 km당 2.70유로, 그 뒤 2.40유로, 대기 분당 0.60유로. 밤·휴일 할증은 없습니다. 다섯째~여덟째 손님은 한 명에 2유로가 붙습니다. 짐·호출·대형 택시 추가금은 반영하지 않았습니다.",
       "source": "https://www.frankfurt-oder.de/PDF/Amtsblatt_Nr_11_vom_20_12_2023.PDF?ObjSvrID=2616&ObjID=13132&ObjLa=1&Ext=PDF#page=43",
       "effective": "2024-02-01",
-      "verified": "2026-12-21",
+      "verified": "2026-12-22",
       "confidence": "high",
       "match": {
         "regions": [
@@ -208252,6 +209150,10 @@
           "Frankfurt Oder",
           "Frankfurt"
         ]
+      },
+      "review": {
+        "on": "2027-01-10",
+        "why": "2026년 5월 시의회 안건 26/SVV/0658 새 요금 확정 여부 확인"
       }
     },
     {
@@ -246398,37 +247300,31 @@
       "symbol": "€",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 3,
+      "baseFare": 3.5,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": 4000,
-          "unitM": 41.67,
+          "unitM": 37.04,
           "fare": 0.1
         },
         {
           "uptoM": null,
-          "unitM": 52.63,
+          "unitM": 45.45,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 12.41,
+      "timeUnitSec": 10.29,
       "timeFare": 0.1,
-      "slowSpeedKmh": 15.26,
+      "slowSpeedKmh": 12.96,
       "surcharges": [
-        {
-          "name": "Nacht 23-6",
-          "startHour": 23,
-          "endHour": 6,
-          "percent": 36,
-          "baseFare": 4.5
-        },
         {
           "name": "Nacht 22-6",
           "startHour": 22,
           "endHour": 6,
-          "percent": 36,
-          "baseFare": 3.5
+          "percent": 28.16,
+          "baseFare": 4,
+          "timePercent": 14.29
         },
         {
           "name": "Sonn- und Feiertage (holidays)",
@@ -246437,15 +247333,16 @@
           "days": [
             0
           ],
-          "percent": 36,
-          "baseFare": 3.5
+          "percent": 28.16,
+          "baseFare": 4,
+          "timePercent": 14.29
         }
       ],
-      "note": "바트슈발바흐 택시 요금입니다(2023-01부터, 독일 택시 업계의 2026년 6월 요금표): 기본 3.00유로, 4km까지 km당 2.40유로, 그 뒤 1.90유로, 대기 시간당 29유로. 밤 22~6시와 일요일·공휴일은 기본 3.50유로, 4km까지 km당 3.20유로, 그 뒤 2.70유로, 대기 시간당 35유로이고 23~6시에는 1.00유로가 더 붙습니다(앱은 밤 요금을 낮의 36% 가산으로 계산). 요금령 원문은 확인하지 못했습니다. 짐·호출·대형 택시 추가금은 반영하지 않았습니다.",
-      "source": "https://www.derinnenspiegel.de/taxitarife/uebersicht/hessen.php",
-      "effective": "2023-01",
+      "note": "바트슈발바흐 시 택시 요금입니다(2026년 2월 15일부터, 요금령 원문 확인): 기본 3.50유로, 4km까지 km당 2.70유로, 그 뒤 km당 2.20유로, 대기 시간당 35.00유로. 밤 22~6시와 일요일·공휴일은 기본 4.00유로, 4km까지 km당 3.40유로, 그 뒤 km당 2.90유로, 대기 시간당 40.00유로입니다.",
+      "source": "https://www.bad-schwalbach.de/pdfs/satzungen/3-recht-sicherheit-und-ordnung/350-taxentarif-2025-12-15.pdf?cid=eeh",
+      "effective": "2026-02-15",
       "verified": "2026-12-22",
-      "confidence": "medium",
+      "confidence": "high",
       "match": {
         "regions": [
           "Hessen",
@@ -246540,11 +247437,11 @@
       "timeFare": 0.1,
       "slowSpeedKmh": 17.14,
       "surcharges": [],
-      "note": "니더른하우젠 택시 요금입니다(2022-12부터, 독일 택시 업계의 2026년 6월 요금표): 기본 3.20유로, km당 2.10유로, 대기 시간당 36유로. 밤낮 요금이 같습니다. 요금령 원문은 확인하지 못했습니다. 짐·호출·대형 택시 추가금은 반영하지 않았습니다.",
-      "source": "https://www.derinnenspiegel.de/taxitarife/uebersicht/hessen.php",
-      "effective": "2022-12",
+      "note": "니더른하우젠 택시 요금입니다(2022년 12월 1일부터, 요금령 원문 확인): 기본 3.20유로, km당 2.10유로, 대기 시간당 36.00유로. 밤낮 요금이 같습니다.",
+      "source": "https://www.niedernhausen.de/dokumente/satzungen/sicherheit-und-ordnung/verordnung-ueber-die-befoerderung-mit-taxen-in-niedernhausen.pdf?cid=bav",
+      "effective": "2022-12-01",
       "verified": "2026-12-22",
-      "confidence": "medium",
+      "confidence": "high",
       "match": {
         "regions": [
           "Hessen",
@@ -246648,7 +247545,8 @@
           "startHour": 22,
           "endHour": 6,
           "percent": 8,
-          "baseFare": 3.8
+          "baseFare": 3.8,
+          "timePercent": 14.29
         },
         {
           "name": "Sonn- und Feiertage (holidays)",
@@ -246658,14 +247556,15 @@
             0
           ],
           "percent": 8,
-          "baseFare": 3.8
+          "baseFare": 3.8,
+          "timePercent": 14.29
         }
       ],
-      "note": "림바흐 택시 요금입니다(2022-07부터, 독일 택시 업계의 2026년 6월 요금표): 기본 3.40유로, km당 2.50유로, 대기 시간당 35유로. 밤 22~6시와 일요일·공휴일은 기본 3.80유로, km당 2.70유로, 대기 시간당 40유로입니다. 요금령 원문은 확인하지 못했습니다. 짐·호출·대형 택시 추가금은 반영하지 않았습니다.",
-      "source": "https://www.derinnenspiegel.de/taxitarife/uebersicht/hessen.php",
-      "effective": "2022-07",
+      "note": "림바흐 택시 요금입니다(2022년 7월 1일부터, 요금령 원문 확인): 기본 3.40유로, km당 2.50유로, 대기 시간당 35.00유로. 밤 22~6시와 일요일·공휴일은 기본 3.80유로, km당 2.70유로, 대기 시간당 40.00유로입니다.",
+      "source": "https://www.rimbach-odw.de/fileadmin/Dateien/Dateien/GB_I/Satzungen/Taxitarifverordnung-2022.pdf",
+      "effective": "2022-07-01",
       "verified": "2026-12-22",
-      "confidence": "medium",
+      "confidence": "high",
       "match": {
         "regions": [
           "Hessen",
@@ -246675,6 +247574,69 @@
           "Rimbach"
         ]
       }
+    },
+    {
+      "id": "DE-FUERTH-ODENWALD",
+      "country": "DE",
+      "region": "퓌르트(오덴발트)",
+      "regionEn": "FÜRTH (ODENWALD)",
+      "population": 11181,
+      "lat": 49.65083,
+      "lng": 8.78472,
+      "radiusKm": 5,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.7,
+      "match": {
+        "regions": [
+          "Hessen",
+          "Hesse"
+        ],
+        "cities": [
+          "Fürth",
+          "Fürth (Odenwald)",
+          "Furth"
+        ]
+      },
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 55.56,
+          "fare": 0.1
+        }
+      ],
+      "timeFare": 0.1,
+      "timeUnitSec": 12,
+      "slowSpeedKmh": 16.67,
+      "surcharges": [
+        {
+          "name": "Nacht 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 11.11,
+          "baseFare": 3,
+          "timePercent": 20
+        },
+        {
+          "name": "Sonn- und Feiertage (holidays)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 11.11,
+          "baseFare": 3,
+          "timePercent": 20
+        }
+      ],
+      "note": "오덴발트의 퓌르트 택시 요금입니다(2018년 3월 1일부터, 요금령 원문 확인, 그 뒤의 새 요금령은 찾지 못함): 기본 2.70유로, km당 1.80유로, 대기 시간당 30.00유로. 밤 22~6시와 일요일·공휴일은 기본 3.00유로, km당 2.00유로, 대기 시간당 36.00유로입니다. 대형 택시 추가금 7.00유로는 반영하지 않았습니다.",
+      "effective": "2018-03-01",
+      "source": "https://www.gemeinde-fuerth.de/rathaus/ortsrecht/taxi-tarif-iv.-nachtrag-gemvo-18.01.2018.pdf?cid=fis",
+      "confidence": "medium",
+      "verified": "2026-12-22"
     },
     {
       "id": "DE-BIBLIS",
@@ -246702,11 +247664,11 @@
       "timeFare": 0.1,
       "slowSpeedKmh": 13.04,
       "surcharges": [],
-      "note": "비블리스 택시 요금입니다(2024-10부터, 독일 택시 업계의 2026년 6월 요금표): 기본 3.00유로, km당 2.30유로, 대기 시간당 30유로. 밤낮 요금이 같습니다. 요금령 원문은 확인하지 못했습니다. 짐·호출·대형 택시 추가금은 반영하지 않았습니다.",
-      "source": "https://www.derinnenspiegel.de/taxitarife/uebersicht/hessen.php",
-      "effective": "2024-10",
+      "note": "비블리스 택시 요금입니다(2024년 10월 23일부터, 요금령 원문 확인): 기본 3.00유로, km당 2.30유로, 대기 시간당 30.00유로. 밤낮 요금이 같습니다.",
+      "source": "https://www.biblis.eu/rathaus/ortsrecht/satzungen/verordnung-ueber-die-befoerderungsentgelte-und-befoerderungsbedingungen-fuer-den-verkehr-mit-taxen-in-biblis.pdf?cid=dg1",
+      "effective": "2024-10-23",
       "verified": "2026-12-22",
-      "confidence": "medium",
+      "confidence": "high",
       "match": {
         "regions": [
           "Hessen",
@@ -246883,6 +247845,47 @@
       }
     },
     {
+      "id": "DE-ALTENSTADT-HESSEN",
+      "country": "DE",
+      "region": "알텐슈타트(헤센)",
+      "regionEn": "ALTENSTADT (HESSEN)",
+      "population": 12437,
+      "lat": 50.28747,
+      "lng": 8.94373,
+      "radiusKm": 5,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.1,
+      "match": {
+        "regions": [
+          "Hessen",
+          "Hesse"
+        ],
+        "cities": [
+          "Altenstadt"
+        ]
+      },
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 66.67,
+          "fare": 0.1
+        }
+      ],
+      "timeFare": 0.1,
+      "timeUnitSec": 17.14,
+      "slowSpeedKmh": 14,
+      "surcharges": [],
+      "note": "헤센 주 알텐슈타트 택시 요금입니다(2008년 3월 27일부터, 지금도 게시된 요금령 원문 확인): 기본 2.10유로, km당 1.50유로, 대기 시간당 21.00유로. 밤낮 요금이 같습니다. 2008년에 마지막으로 고친 값이라 실제로는 더 비쌀 수 있습니다.",
+      "effective": "2008-03-27",
+      "source": "https://www.altenstadt.de/rathaus/satzungen/verordnung-ueber-die-befoerderungsentgelte-und-befoerderungsbedingungen-fuer-den-verkehr-mit-taxen-2026-1.pdf?cid=sev",
+      "confidence": "medium",
+      "verified": "2026-12-22"
+    },
+    {
       "id": "DE-GLADENBACH",
       "country": "DE",
       "region": "글라덴바흐",
@@ -246895,29 +247898,29 @@
       "symbol": "€",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 3,
+      "baseFare": 4,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": 4000,
-          "unitM": 50,
+          "unitM": 33.33,
           "fare": 0.1
         },
         {
           "uptoM": null,
-          "unitM": 55.56,
+          "unitM": 37.04,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 12,
+      "timeUnitSec": 8,
       "timeFare": 0.1,
-      "slowSpeedKmh": 16.67,
+      "slowSpeedKmh": 15,
       "surcharges": [],
-      "note": "글라덴바흐 택시 요금입니다(2022-06부터, 독일 택시 업계의 2026년 6월 요금표): 기본 3.00유로, 4km까지 km당 2.00유로, 그 뒤 1.80유로, 대기 시간당 30유로. 밤낮 요금이 같습니다. 요금령 원문은 확인하지 못했습니다. 짐·호출·대형 택시 추가금은 반영하지 않았습니다.",
-      "source": "https://www.derinnenspiegel.de/taxitarife/uebersicht/hessen.php",
-      "effective": "2022-06",
+      "note": "글라덴바흐 시 택시 요금입니다(2026년 8월 1일부터, 요금령 원문 확인): 기본 4.00유로, 4km까지 km당 3.00유로, 그 뒤 km당 2.70유로, 대기 시간당 45.00유로. 밤낮 요금이 같습니다.",
+      "source": "https://www.gladenbach.de/uploads/PDF/Satzungen/102_Taxenverordnung_2026.pdf",
+      "effective": "2026-08-01",
       "verified": "2026-12-22",
-      "confidence": "medium",
+      "confidence": "high",
       "match": {
         "regions": [
           "Hessen",
@@ -247174,7 +248177,8 @@
           "startHour": 22,
           "endHour": 6,
           "percent": 10,
-          "baseFare": 3.2
+          "baseFare": 3.2,
+          "timePercent": 0
         },
         {
           "name": "Sonn- und Feiertage (holidays)",
@@ -247184,11 +248188,12 @@
             0
           ],
           "percent": 10,
-          "baseFare": 3.2
+          "baseFare": 3.2,
+          "timePercent": 0
         }
       ],
-      "note": "노이안스파흐·슈미텐 택시 요금입니다(2025-11부터, 독일 택시 업계의 2026년 6월 요금표): 기본 3.20유로, km당 2.00유로, 대기 시간당 34유로. 밤 22~6시와 일요일·공휴일은 km당 2.20유로입니다. 요금령 원문은 확인하지 못했습니다. 노이안스파흐는 2022년 5월부터 같은 값입니다. 짐·호출·대형 택시 추가금은 반영하지 않았습니다.",
-      "source": "https://www.derinnenspiegel.de/taxitarife/uebersicht/hessen.php",
+      "note": "노이안스파흐 시(슈미텐 포함) 택시 요금입니다(2025년 11월부터, 이웃 슈미텐의 같은 요금령 원문 확인): 기본 3.20유로, km당 2.00유로, 대기 시간당 34.00유로. 밤 22~6시와 일요일·공휴일은 km당 2.20유로입니다.",
+      "source": "https://www.schmitten.de/rathaus-politik/rathaus/satzungen/rechtsverordnung-ueber-befoerderungsentgelte-taxi.pdf?cid=7ft",
       "effective": "2025-11",
       "verified": "2026-12-22",
       "confidence": "medium",
@@ -247234,25 +248239,28 @@
           "name": "Nacht 22-6",
           "startHour": 22,
           "endHour": 6,
-          "percent": 5,
-          "baseFare": 3.2
+          "percent": 10,
+          "baseFare": 3.2,
+          "timePercent": 0
         },
         {
-          "name": "Sonn- und Feiertage (holidays)",
+          "name": "Wochenende und Feiertage (holidays)",
           "startHour": 0,
           "endHour": 24,
           "days": [
-            0
+            0,
+            6
           ],
-          "percent": 5,
-          "baseFare": 3.2
+          "percent": 10,
+          "baseFare": 3.2,
+          "timePercent": 0
         }
       ],
-      "note": "베르하임 택시 요금입니다(2022-10부터, 독일 택시 업계의 2026년 6월 요금표): 기본 3.20유로, km당 2.00유로, 대기 시간당 34유로. 밤 22~6시와 일요일·공휴일은 km당 2.10유로입니다. 요금령 원문은 확인하지 못했습니다. 짐·호출·대형 택시 추가금은 반영하지 않았습니다.",
-      "source": "https://www.derinnenspiegel.de/taxitarife/uebersicht/hessen.php",
-      "effective": "2022-10",
+      "note": "베르하임 택시 요금입니다(2022년 10월 1일부터, 요금령 원문 확인): 기본 3.20유로, km당 2.00유로, 대기 시간당 34.00유로. 밤 22~6시와 주말·공휴일은 km당 2.20유로입니다.",
+      "source": "https://www.wehrheim.de/pdf-dokumente/gemeinderecht-satzungen/befoerderungsentgelte-und-bedingungen-fuer-den-verkehr-mit-taxen/taxivo-17.08.22.pdf?cid=bq4",
+      "effective": "2022-10-01",
       "verified": "2026-12-22",
-      "confidence": "medium",
+      "confidence": "high",
       "match": {
         "regions": [
           "Hessen",
@@ -247294,7 +248302,8 @@
           "startHour": 22,
           "endHour": 6,
           "percent": 5,
-          "baseFare": 4
+          "baseFare": 4,
+          "timePercent": 0
         },
         {
           "name": "Sonn- und Feiertage (holidays)",
@@ -247304,14 +248313,15 @@
             0
           ],
           "percent": 10,
-          "baseFare": 4
+          "baseFare": 4,
+          "timePercent": 0
         }
       ],
-      "note": "크리프텔 택시 요금입니다(2022-07-01부터, 독일 택시 업계의 2026년 6월 요금표): 기본 4.00유로, km당 2.00유로, 대기 시간당 40유로. 밤 22~6시는 km당 2.10유로, 일요일·공휴일은 2.20유로입니다. 요금령 원문은 확인하지 못했습니다. 짐·호출·대형 택시 추가금은 반영하지 않았습니다.",
-      "source": "https://www.derinnenspiegel.de/taxitarife/uebersicht/hessen.php",
+      "note": "크리프텔 택시 요금입니다(2022년 7월 1일부터, 요금령 원문 확인): 기본 4.00유로, km당 2.00유로, 대기 시간당 40.00유로. 밤 22~6시는 km당 2.10유로입니다. 일요일·공휴일은 km당 2.20유로입니다.",
+      "source": "https://www.kriftel.de/pdf-pool-formulare-etc/satzungen/taxiverordnung.pdf?cid=9ar",
       "effective": "2022-07-01",
       "verified": "2026-12-22",
-      "confidence": "medium",
+      "confidence": "high",
       "match": {
         "regions": [
           "Hessen",
@@ -247440,24 +248450,24 @@
       "symbol": "€",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 3.2,
+      "baseFare": 3.7,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 50,
+          "unitM": 38.46,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 12,
+      "timeUnitSec": 10.29,
       "timeFare": 0.1,
-      "slowSpeedKmh": 15,
+      "slowSpeedKmh": 13.46,
       "surcharges": [],
-      "note": "마인하우젠 택시 요금입니다(2024-10부터, 독일 택시 업계의 2026년 6월 요금표): 기본 3.20유로, km당 2.00유로, 대기 시간당 30유로. 밤낮 요금이 같습니다. 요금령 원문은 확인하지 못했습니다. 짐·호출·대형 택시 추가금은 반영하지 않았습니다.",
-      "source": "https://www.derinnenspiegel.de/taxitarife/uebersicht/hessen.php",
-      "effective": "2024-10",
+      "note": "마인하우젠 택시 요금입니다(2026년 8월 1일부터, 요금령 원문 확인): 기본 3.70유로, km당 2.60유로, 대기 시간당 35.00유로. 밤낮 요금이 같습니다. 5명 이상 추가금 7.00유로는 반영하지 않았습니다.",
+      "source": "https://www.mainhausen.de/fileadmin/Dateien/Cross7/Startseite/Amtliche_Bekanntmachungen/2026-06-10_Amtliche_Bekanntmachung_Taxitarif.pdf",
+      "effective": "2026-08-01",
       "verified": "2026-12-22",
-      "confidence": "medium",
+      "confidence": "high",
       "match": {
         "regions": [
           "Hessen",
@@ -247639,11 +248649,11 @@
       "timeFare": 0.1,
       "slowSpeedKmh": 13.64,
       "surcharges": [],
-      "note": "트레부어 택시 요금입니다(2022-07부터, 독일 택시 업계의 2026년 6월 요금표): 기본 3.50유로, km당 2.20유로, 대기 시간당 30유로. 밤낮 요금이 같습니다. 요금령 원문은 확인하지 못했습니다. 짐·호출·대형 택시 추가금은 반영하지 않았습니다.",
-      "source": "https://www.derinnenspiegel.de/taxitarife/uebersicht/hessen.php",
-      "effective": "2022-07",
+      "note": "트레부어 택시 요금입니다(2022년 7월 25일부터, 요금령 원문 확인): 기본 3.50유로, km당 2.20유로, 대기 시간당 30.00유로. 밤낮 요금이 같습니다.",
+      "source": "https://trebur.de/fileadmin/media/01_politik/satzungen/Taxiordnung_25.7.2022.pdf",
+      "effective": "2022-07-25",
       "verified": "2026-12-22",
-      "confidence": "medium",
+      "confidence": "high",
       "match": {
         "regions": [
           "Hessen",
@@ -247717,26 +248727,26 @@
       "symbol": "€",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 2.3,
+      "baseFare": 4,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 58.82,
+          "unitM": 38.46,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 15.65,
+      "timeUnitSec": 7.83,
       "timeFare": 0.1,
-      "slowSpeedKmh": 13.53,
+      "slowSpeedKmh": 17.69,
       "surcharges": [
         {
           "name": "Nacht 22-6",
           "startHour": 22,
           "endHour": 6,
-          "percent": 5.88,
-          "baseFare": 2.3,
-          "timePercent": 21.74
+          "percent": 3.85,
+          "baseFare": 4,
+          "timePercent": 4.35
         },
         {
           "name": "Wochenende und Feiertage (holidays)",
@@ -247746,23 +248756,29 @@
             0,
             6
           ],
-          "percent": 5.88,
-          "baseFare": 2.3,
-          "timePercent": 21.74
+          "percent": 3.85,
+          "baseFare": 4,
+          "timePercent": 4.35
         }
       ],
-      "note": "바일부르크 택시 요금입니다(2019-05부터, 독일 택시 업계의 2026년 6월 요금표): 기본 2.30유로, km당 1.70유로, 대기 시간당 23유로. 밤 22~6시와 토·일요일·공휴일은 km당 1.80유로, 대기 시간당 28유로입니다. 요금령 원문은 확인하지 못했습니다. 짐·호출·대형 택시 추가금은 반영하지 않았습니다.",
-      "source": "https://www.derinnenspiegel.de/taxitarife/uebersicht/hessen.php",
-      "effective": "2019-05",
+      "note": "바일부르크 시 택시 요금입니다(2026년 7월 1일부터, 요금령 원문 확인): 기본 4.00유로, km당 2.60유로, 대기 시간당 46.00유로. 밤 22~6시와 주말·공휴일은 km당 2.70유로, 대기 시간당 48.00유로입니다.",
+      "source": "https://www.weilburg.de/fileadmin/weilburg/downloads/Verordnung_Befoerderungsentgelte_Fassung_15.06.2026.pdf",
+      "effective": "2026-07-01",
       "verified": "2026-12-22",
-      "confidence": "medium",
+      "confidence": "high",
       "match": {
         "regions": [
           "Hessen",
           "Hesse"
         ],
         "cities": [
-          "Weilburg"
+          "Weilburg",
+          "Drommershausen",
+          "Gaudernbach",
+          "Hirschhausen",
+          "Kubach",
+          "Odersbach",
+          "Waldhausen"
         ]
       }
     },
@@ -247792,11 +248808,11 @@
       "timeFare": 0.1,
       "slowSpeedKmh": 11.76,
       "surcharges": [],
-      "note": "바트조덴알렌도르프 택시 요금입니다(2019-04부터, 독일 택시 업계의 2026년 6월 요금표): 기본 2.70유로, km당 1.70유로, 대기 시간당 20유로. 밤낮 요금이 같습니다. 요금령 원문은 확인하지 못했습니다. 짐·호출·대형 택시 추가금은 반영하지 않았습니다.",
-      "source": "https://www.derinnenspiegel.de/taxitarife/uebersicht/hessen.php",
-      "effective": "2019-04",
+      "note": "바트조덴알렌도르프 시 택시 요금입니다(2019년 4월 1일부터, 요금령 원문 확인): 기본 2.70유로, km당 1.70유로, 대기 시간당 20.00유로. 밤낮 요금이 같습니다.",
+      "source": "https://www.bad-sooden-allendorf.de/fileadmin//verwaltung/downloads/satzungen/Taxen-Verordnung_mit_Nachtraegen_1-6.pdf",
+      "effective": "2019-04-01",
       "verified": "2026-12-22",
-      "confidence": "medium",
+      "confidence": "high",
       "match": {
         "regions": [
           "Hessen",
@@ -248013,11 +249029,11 @@
       "timeFare": 0.1,
       "slowSpeedKmh": 17.14,
       "surcharges": [],
-      "note": "로펠덴 택시 요금입니다(2022-02부터, 독일 택시 업계의 2026년 6월 요금표): 기본 4.00유로, km당 2.10유로, 대기 시간당 36유로. 밤낮 요금이 같습니다. 요금령 원문은 확인하지 못했습니다. 짐·호출·대형 택시 추가금은 반영하지 않았습니다.",
-      "source": "https://www.derinnenspiegel.de/taxitarife/uebersicht/hessen.php",
+      "note": "로펠덴 택시 요금입니다(2022년 2월부터, 요금령 원문 확인): 기본 4.00유로, km당 2.10유로, 대기 시간당 36.00유로. 밤낮 요금이 같습니다.",
+      "source": "https://www.lohfelden.de/de/pdfs/rathaus/verwaltung/satzungen/or-586.pdf?cid=7qx",
       "effective": "2022-02",
       "verified": "2026-12-22",
-      "confidence": "medium",
+      "confidence": "high",
       "match": {
         "regions": [
           "Hessen",
@@ -248146,24 +249162,24 @@
       "symbol": "€",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 3.5,
+      "baseFare": 4,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 40,
+          "unitM": 35.71,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 10.29,
+      "timeUnitSec": 9.47,
       "timeFare": 0.1,
-      "slowSpeedKmh": 14,
+      "slowSpeedKmh": 13.57,
       "surcharges": [],
-      "note": "빌링겐(자우어란트) 택시 요금입니다(2023-07부터, 독일 택시 업계의 2026년 6월 요금표): 기본 3.50유로, km당 2.50유로, 대기 시간당 35유로. 밤낮 요금이 같습니다. 요금령 원문은 확인하지 못했습니다. 짐·호출·대형 택시 추가금은 반영하지 않았습니다.",
-      "source": "https://www.derinnenspiegel.de/taxitarife/uebersicht/hessen.php",
-      "effective": "2023-07",
+      "note": "빌링겐 택시 요금입니다(2026년 9월 1일부터, 요금령 원문 확인): 기본 4.00유로, km당 2.80유로, 대기 시간당 38.00유로. 밤낮 요금이 같습니다.",
+      "source": "https://www.landkreis-waldeck-frankenberg.de/:translation/en/landkreis-waldeck-frankenberg/informieren-beantragen/demokratie-gestalten/satzungen-verordnungen/2.-aenderung-willingen.pdf?cid=par",
+      "effective": "2026-09-01",
       "verified": "2026-12-22",
-      "confidence": "medium",
+      "confidence": "high",
       "match": {
         "regions": [
           "Hessen",
@@ -248204,13 +249220,13 @@
       ],
       "timeUnitSec": 10.59,
       "timeFare": 0.1,
-      "slowSpeedKmh": 13.08,
+      "slowSpeedKmh": 12.14,
       "surcharges": [],
-      "note": "헤링겐(베라) 택시 요금입니다(2023-06부터, 독일 택시 업계의 2026년 6월 요금표): 기본 3.80유로, 2km까지 km당 2.80유로, 그 뒤 2.60유로, 대기 시간당 34유로. 밤낮 요금이 같습니다. 요금령 원문은 확인하지 못했습니다. 짐·호출·대형 택시 추가금은 반영하지 않았습니다.",
-      "source": "https://www.derinnenspiegel.de/taxitarife/uebersicht/hessen.php",
-      "effective": "2023-06",
+      "note": "헤링겐(베라) 시 택시 요금입니다(2023년 6월 1일부터, 요금령 원문 확인): 기본 3.80유로, 2km까지 km당 2.80유로, 그 뒤 km당 2.60유로, 대기 시간당 34.00유로. 밤낮 요금이 같습니다.",
+      "source": "https://webedit.dd-media.eu/webeditupload/heringen-de/dateien/amtl_bekanntmachungen/2023/VO-Bef%C3%B6rderungsentgelte%202023.pdf",
+      "effective": "2023-06-01",
       "verified": "2026-12-22",
-      "confidence": "medium",
+      "confidence": "high",
       "match": {
         "regions": [
           "Hessen",
@@ -248234,24 +249250,24 @@
       "symbol": "€",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 3.5,
+      "baseFare": 4,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 40,
+          "unitM": 35.71,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 12,
+      "timeUnitSec": 10.29,
       "timeFare": 0.1,
-      "slowSpeedKmh": 12,
+      "slowSpeedKmh": 12.5,
       "surcharges": [],
-      "note": "발데크프랑켄베르크 군(작은 시·읍) 택시 요금입니다(2023-07부터, 독일 택시 업계의 2026년 6월 요금표): 기본 3.50유로, km당 2.50유로, 대기 시간당 30유로. 밤낮 요금이 같습니다. 요금령 원문은 확인하지 못했습니다. 주민 7,500명이 안 되는 군내 작은 시·읍에 군이 정한 요금입니다. 짐·호출·대형 택시 추가금은 반영하지 않았습니다.",
-      "source": "https://www.derinnenspiegel.de/taxitarife/uebersicht/hessen.php",
-      "effective": "2023-07",
+      "note": "발데크프랑켄베르크 군(바트아롤젠·바트빌둥겐·프랑켄베르크·코르바흐·발데크·빌링겐은 따로) 택시 요금입니다(2026년 9월 1일부터, 요금령 원문 확인): 기본 4.00유로, km당 2.80유로, 대기 시간당 35.00유로. 밤낮 요금이 같습니다.",
+      "source": "https://www.landkreis-waldeck-frankenberg.de/:translation/en/landkreis-waldeck-frankenberg/informieren-beantragen/demokratie-gestalten/satzungen-verordnungen/4.-aenderung-kreisgebiet.pdf?cid=pap",
+      "effective": "2026-09-01",
       "verified": "2026-12-22",
-      "confidence": "medium",
+      "confidence": "high",
       "match": {
         "regions": [
           "Hessen",
