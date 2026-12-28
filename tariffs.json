@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 718,
+  "version": 719,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -30799,10 +30799,10 @@
           "baseFare": 120
         }
       ],
-      "note": "자이 택시 요금(참고용)입니다(2022-05-01 기준). 기본 100대만 달러(1250m 포함), km당 22.73대만 달러, 대기 시간당 180대만 달러입니다. 22~6시 기본 120대만 달러. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 낮 기본요금 100대만달러는 이웃 윈린현과 같다고 본 값입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://news.ltn.com.tw/news/life/breakingnews/3894214",
+      "note": "자이시와 자이현의 택시 요금입니다: 처음 1.25km까지 100대만달러, 그 뒤 220m마다 5대만달러(km당 약 22.73대만달러), 느리게 가거나 멈춰 있을 때 100초마다 5대만달러. 밤 10시~새벽 6시에는 기본요금이 120대만달러입니다. 대만 택시 호출 회사 LINE GO가 각 시·현 공고를 모아 2026년 10월 기준으로 실은 표와 같습니다. 설 연휴 할증은 해마다 따로 공고합니다(반영하지 않음).",
+      "source": "https://www.linego.me/news/426",
       "effective": "2022-05-01",
-      "confidence": "low",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Chiayi County",
@@ -30814,7 +30814,9 @@
           "嘉义市"
         ],
         "wholeRegion": true
-      }
+      },
+      "source2": "https://news.ltn.com.tw/news/life/breakingnews/3894214",
+      "verified": "2026-12-22"
     },
     {
       "id": "TW-KINMEN",
@@ -171690,7 +171692,7 @@
       "currency": "USD",
       "symbol": "$",
       "decimals": 2,
-      "baseFare": 3.5,
+      "baseFare": 6,
       "baseDistanceM": 322,
       "distanceTiers": [
         {
@@ -171703,10 +171705,10 @@
       "timeFare": 0.5,
       "slowSpeedKmh": 12.88,
       "surcharges": [],
-      "note": "브라운즈빌 택시 요금입니다(2008-06-03 기준). 기본 3.50달러(322m 포함), km당 1.55달러, 대기 시간당 20달러입니다. 브라운즈빌(텍사스) 시 조례(106-34조)가 정한 택시 최고 요금입니다(2008년 6월 3일 개정된 현행 조문, 시 조례 원문 확인). 탈 때 3.50달러(처음 5분의 1마일 포함), 그 뒤 5분의 1마일마다 0.50달러(마일당 2.50달러). 대기 요금은 조문에 \"20.00\"이라고만 적혀 있어 시간당 20달러로 넣었습니다. 승객이 늘면 1명에 0.50~1달러가 붙습니다(반영하지 않음). 2008년에 정한 요금표라 실제와 조금 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "note": "브라운즈빌(텍사스) 택시 최고 요금입니다. 2026년 4월 7일 시의회가 기본요금을 3.50달러에서 6달러로 올렸습니다(처음 5분의 1마일 포함). 그 뒤는 5분의 1마일마다 0.50달러(마일당 2.50달러), 대기 시간당 20달러로, 시 조례(106-34조)에 있던 값입니다. 거리·대기 요금도 바뀌었다는 기록은 찾지 못했습니다. 승객이 늘면 1명에 0.50~1달러가 붙습니다(반영하지 않음).",
       "source": "https://library.municode.com/tx/brownsville/codes/code_of_ordinances?nodeId=PTIICOOR_CH106VEHI_ARTIITA_DIV1GE_S106-34FARA",
-      "effective": "2008-06-03",
-      "verified": "2026-12-21",
+      "effective": "2026-04-07",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -171716,7 +171718,8 @@
         "cities": [
           "Brownsville"
         ]
-      }
+      },
+      "source2": "https://www.krgv.com/news/taxi-rates-in-brownsville-jump-to-6-as-drivers-face-rising-costs"
     },
     {
       "id": "US-ROANOKE",
@@ -172893,6 +172896,51 @@
           "Kingston Mills"
         ]
       }
+    },
+    {
+      "id": "CA-GANANOQUE",
+      "country": "CA",
+      "region": "가나노크(온타리오)",
+      "regionEn": "GANANOQUE  ONTARIO",
+      "population": 5458,
+      "lat": 44.33342,
+      "lng": -76.16607,
+      "radiusKm": 4,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 13,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 1000000,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "가나노크 읍 안은 어디든 편도 정액 13캐나다달러입니다(2026년 5월 20일 읍의회가 10달러에서 올림, 휠체어 택시 포함). 기다리는 시간은 처음 5분은 무료, 그 뒤 5분마다 4달러입니다(반영하지 않음). 읍 밖으로 가는 요금은 읍이 정한 표에서 확인하지 못했으니 타기 전에 값을 정하세요.",
+      "source": "https://www.gananoque.ca/town-hall/139/town-of-gananoque-news-for-council-may-20-2026",
+      "effective": "2026-05-20",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Ontario"
+        ],
+        "cities": [
+          "Gananoque"
+        ]
+      },
+      "beyond": [
+        {
+          "name": "Outside the city (agreed fare)",
+          "negotiated": true
+        }
+      ]
     },
     {
       "id": "CA-BURLINGTON",
@@ -269852,6 +269900,184 @@
       ]
     },
     {
+      "id": "US-WHITEPLAINS-NY",
+      "country": "US",
+      "region": "화이트플레인스(뉴욕주)",
+      "regionEn": "WHITE PLAINS  NEW YORK",
+      "population": 58459,
+      "lat": 41.03399,
+      "lng": -73.76291,
+      "radiusKm": 4,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 402.34,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 201.17,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 0.5,
+      "slowSpeedKmh": 20.12,
+      "surcharges": [
+        {
+          "name": "Night 22:00-05:00",
+          "startHour": 22,
+          "endHour": 5,
+          "flat": 1
+        }
+      ],
+      "note": "화이트플레인스 시 조례(제4-15-19조, 2026년 10월 5일 의결)가 정한 요금입니다: 처음 8분의 2마일(약 402m)까지 5달러, 그 뒤 8분의 1마일(약 201m)마다 0.30달러(마일당 2.40달러), 대기 5분마다 2.50달러. 밤 10시~새벽 5시에는 1달러가 더 붙습니다. 1월 1일·메모리얼데이·7월 4일·노동절·추수감사절·성탄절에도 1달러, 같은 곳으로 가는 일행이 한 명 늘 때마다 1달러가 붙습니다(반영하지 않음). 시 밖으로 가는 길은 통행료까지 넣어 미리 합의한 정액입니다. 2016년 뒤 처음 오른 요금이고, 시내 모든 택시가 2026년 10월 19일~12월 7일에 새 요금으로 바꿨습니다.",
+      "source": "https://www.cityofwhiteplains.com/AgendaCenter/ViewFile/Minutes/_10052026-2653",
+      "source2": "https://whiteplainscnr.com/2026/11/01/november-1-november-in-white-plains-new-york-usa/",
+      "effective": "2026-10-19",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "New York",
+          "NY"
+        ],
+        "cities": [
+          "White Plains"
+        ]
+      },
+      "beyond": [
+        {
+          "name": "Outside the city (agreed fare)",
+          "negotiated": true
+        }
+      ]
+    },
+    {
+      "id": "US-SCARSDALE-NY",
+      "country": "US",
+      "region": "스카스데일(뉴욕주)",
+      "regionEn": "SCARSDALE  NEW YORK",
+      "population": 17885,
+      "lat": 41.0051,
+      "lng": -73.78458,
+      "radiusKm": 2.5,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 800,
+          "unitM": 800,
+          "fare": 1
+        },
+        {
+          "uptoM": 2400,
+          "unitM": 1600,
+          "fare": 1
+        },
+        {
+          "uptoM": 3200,
+          "unitM": 800,
+          "fare": 1
+        },
+        {
+          "uptoM": 4000,
+          "unitM": 800,
+          "fare": 2
+        },
+        {
+          "uptoM": null,
+          "unitM": 1000000,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "스카스데일 마을 택시는 스카스데일역에서 얼마나 먼 구역인지로 값이 정해집니다. 2026년 5월 28일 마을 이사회가 2022년 뒤 처음으로 올린 요금: 0구역 7달러, 1·2구역 8달러, 3구역 9달러, 4구역 10달러, 5구역 12달러. 앱은 거리로 구역을 어림합니다. 이사회 자료의 검색 발췌로 확인한 값이라 원문 표와 조금 다를 수 있습니다.",
+      "source": "https://citizenportal.ai/articles/10894000/New-York/Westchester-County/Scarsdale/Scarsdale-trustees-approve-taxi-rate-increase-first-since-2022",
+      "source2": "https://www.scarsdale.gov/1088/Taxi-Information",
+      "effective": "2026-05-28",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "New York",
+          "NY"
+        ],
+        "cities": [
+          "Scarsdale"
+        ]
+      },
+      "beyond": [
+        {
+          "name": "Outside the city (agreed fare)",
+          "negotiated": true
+        }
+      ]
+    },
+    {
+      "id": "US-LONGBEACH-NY",
+      "country": "US",
+      "region": "롱비치(뉴욕주)",
+      "regionEn": "LONG BEACH  NEW YORK",
+      "population": 33550,
+      "lat": 40.58844,
+      "lng": -73.65791,
+      "radiusKm": 3.5,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 7,
+      "baseDistanceM": 2400,
+      "distanceTiers": [
+        {
+          "uptoM": 3200,
+          "unitM": 800,
+          "fare": 0.5
+        },
+        {
+          "uptoM": 4800,
+          "unitM": 1600,
+          "fare": 0.25
+        },
+        {
+          "uptoM": null,
+          "unitM": 1000000,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "롱비치 시(뉴욕주)의 구역 요금입니다. 2026년 6월 2일 시의회가 택시 요금을 2달러 올려, 한 명에 1·2구역 7달러, 3구역 7.50달러, 4구역 7.75달러로 봅니다(조례에 있던 5·5·5.50·5.75달러에 2달러를 더한 값이고, 새 표 자체는 보지 못했습니다). 노인은 1달러 쌉니다. 여럿이 타면 사람 수만큼 냅니다. 앱은 거리로 구역을 어림합니다.",
+      "source": "https://www.longbeachny.gov/vertical/sites/%7BC3C1054A-3D3A-41B3-8896-814D00B86D2A%7D/uploads/6.2.26_Minutes_-_FINAL.pdf",
+      "source2": "https://www.longbeachny.gov/vertical/sites/%7BC3C1054A-3D3A-41B3-8896-814D00B86D2A%7D/uploads/6.2.26_Agenda.pdf",
+      "effective": "2026-06-02",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "New York",
+          "NY"
+        ],
+        "cities": [
+          "Long Beach"
+        ]
+      },
+      "beyond": [
+        {
+          "name": "Outside the city (agreed fare)",
+          "negotiated": true
+        }
+      ]
+    },
+    {
       "id": "US-KINGSTON-NY",
       "country": "US",
       "region": "킹스턴(뉴욕주)",
@@ -270366,13 +270592,13 @@
       "currency": "USD",
       "symbol": "$",
       "decimals": 2,
-      "baseFare": 4.5,
+      "baseFare": 4.75,
       "baseDistanceM": 800,
       "distanceTiers": [
         {
           "uptoM": 7200,
           "unitM": 800,
-          "fare": 0.75
+          "fare": 0.84
         },
         {
           "uptoM": null,
@@ -270391,15 +270617,11 @@
           "flat": 1
         }
       ],
-      "note": "그레이트넥플라자 마을 조례(제193장)가 정한 구역 최고 요금입니다(2024년 2월 1일부터): 1구역 안 4.50달러, 2구역 6달러, 멀어질수록 올라 7구역 9.25달러, 8구역 10.50달러. 밤 10시~새벽 5시에 타면 1달러가 더 붙고, 일행이 한 명 늘 때마다 보통 3달러입니다. 마을은 2026년 8월에 요금을 3년에 걸쳐 올리는 안의 공청회를 잡았는데 확정 여부는 확인하지 못했습니다. 앱은 거리로 구역을 어림합니다.",
+      "note": "그레이트넥플라자 마을의 구역 최고 요금입니다. 2026년 8월 19일 마을 이사회가 2028년까지 해마다 올리기로 했습니다: 1구역 4.75달러(2026)·5달러(2027)·5.50달러(2028), 8구역 11.50달러(2026)·12.50달러(2027)·13.50달러(2028). 가운데 구역의 값은 보도에 없어 앱은 거리로 고르게 나눠 어림합니다. 인상일은 안에 적혔던 8월 1일로 봅니다. 밤 10시~새벽 5시에 타면 1달러가 더 붙고, 일행이 한 명 늘 때마다 보통 3달러입니다(반영하지 않음).",
       "source": "https://ecode360.com/11777944",
-      "effective": "2024-02-01",
+      "effective": "2026-08-19",
       "verified": "2026-12-22",
       "confidence": "low",
-      "review": {
-        "on": "2027-01-20",
-        "why": "그레이트넥플라자 택시 요금 3년 단계 인상안(2026-08-05 공청회) 확정 여부"
-      },
       "match": {
         "regions": [
           "New York",
@@ -270413,6 +270635,47 @@
         {
           "name": "Outside the city (agreed fare)",
           "negotiated": true
+        }
+      ],
+      "source2": "https://www.longislandpress.com/2026/08/21/great-neck-taxi-fare/",
+      "upcoming": [
+        {
+          "effective": "2027-08-01",
+          "set": {
+            "baseFare": 5,
+            "distanceTiers": [
+              {
+                "uptoM": 7200,
+                "unitM": 800,
+                "fare": 0.94
+              },
+              {
+                "uptoM": null,
+                "unitM": 1000000,
+                "fare": 1
+              }
+            ],
+            "note": "그레이트넥플라자 마을의 구역 최고 요금입니다. 2026년 8월 19일 마을 이사회가 2028년까지 해마다 올리기로 했습니다: 1구역 4.75달러(2026)·5달러(2027)·5.50달러(2028), 8구역 11.50달러(2026)·12.50달러(2027)·13.50달러(2028). 가운데 구역의 값은 보도에 없어 앱은 거리로 고르게 나눠 어림합니다. 인상일은 안에 적혔던 8월 1일로 봅니다. 밤 10시~새벽 5시에 타면 1달러가 더 붙고, 일행이 한 명 늘 때마다 보통 3달러입니다(반영하지 않음)."
+          }
+        },
+        {
+          "effective": "2028-08-01",
+          "set": {
+            "baseFare": 5.5,
+            "distanceTiers": [
+              {
+                "uptoM": 7200,
+                "unitM": 800,
+                "fare": 1
+              },
+              {
+                "uptoM": null,
+                "unitM": 1000000,
+                "fare": 1
+              }
+            ],
+            "note": "그레이트넥플라자 마을의 구역 최고 요금입니다. 2026년 8월 19일 마을 이사회가 2028년까지 해마다 올리기로 했습니다: 1구역 4.75달러(2026)·5달러(2027)·5.50달러(2028), 8구역 11.50달러(2026)·12.50달러(2027)·13.50달러(2028). 가운데 구역의 값은 보도에 없어 앱은 거리로 고르게 나눠 어림합니다. 인상일은 안에 적혔던 8월 1일로 봅니다. 밤 10시~새벽 5시에 타면 1달러가 더 붙고, 일행이 한 명 늘 때마다 보통 3달러입니다(반영하지 않음)."
+          }
         }
       ]
     },
