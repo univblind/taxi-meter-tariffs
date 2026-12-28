@@ -190,6 +190,8 @@ function validTariffBody(t) {
         return false;
     if (t.minFare !== undefined && (!isNum(t.minFare) || t.minFare < 0))
         return false;
+    if (t.minFarePlusFlat !== undefined && typeof t.minFarePlusFlat !== 'boolean')
+        return false;
     if (t.discountAbove !== undefined) {
         const d = t.discountAbove;
         if (!d || !isNum(d.fare) || d.fare <= 0 || !isNum(d.percent) || d.percent <= 0 || d.percent >= 100)
@@ -209,6 +211,10 @@ function validTariffBody(t) {
         if (s.flat !== undefined && !isNum(s.flat))
             return false;
         if (s.baseFare !== undefined && !isNum(s.baseFare))
+            return false;
+        if (s.timePercent !== undefined && !isNum(s.timePercent))
+            return false;
+        if (s.minFare !== undefined && (!isNum(s.minFare) || s.minFare < 0))
             return false;
     }
     if (t.extras !== undefined) {
