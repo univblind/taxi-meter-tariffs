@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 720,
+  "version": 721,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -104514,24 +104514,23 @@
       "currency": "CHF",
       "symbol": "CHF",
       "decimals": 2,
-      "baseFare": 8,
+      "baseFare": 6,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 20,
+          "unitM": 26.32,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 4.51,
+      "timeUnitSec": 5.22,
       "timeFare": 0.1,
-      "slowSpeedKmh": 15.96,
+      "slowSpeedKmh": 18.16,
       "surcharges": [],
-      "note": "취리히 택시 요금(참고용)입니다. 취리히주는 2024년 1월 1일 새 주법 시행 뒤로 법정 최고 요금이 없고, 택시마다 요금을 정해 차 오른쪽 바깥에 게시합니다(2026년 1월부터 의무). 앱은 예전에 취리히시가 정했던 최고 요금(기본 8프랑, km당 5프랑, 대기 분당 1.33프랑)으로 계산하므로 실제 요금은 대개 이보다 낮습니다. 반대로 훨씬 비싸게 받는 택시도 있으니(2026년 11월 보도: 4km에 128프랑) 타기 전에 차에 적힌 요금을 확인하거나 기사에게 예상 요금을 물어보세요.",
-      "source": "https://www.stadt-zuerich.ch/dam/web/de/politik-verwaltung/politik-recht/amtliche-sammlung/935/440/935.440_Taxitarif%20V3.pdf",
-      "effective": "2015-01-01",
-      "verified": "2026-12-20",
-      "confidence": "low",
+      "note": "취리히 택시의 일반적인 요금입니다. 취리히 관광청은 대부분의 택시가 기본 약 6프랑에 km당 3.80프랑을 받는다고 안내합니다. 대기 시간당 69프랑은 폴키 택시(Volki Taxi)의 공시 값입니다. 취리히주는 2024년 1월 1일 새 주법 시행 뒤로 법정 최고 요금이 없고, 택시마다 요금을 정해 차 오른쪽 바깥에 게시합니다(2026년 1월부터 의무). 훨씬 비싸게 받는 택시도 있으니(2026년 11월 보도: 4km에 128프랑) 타기 전에 차에 적힌 요금을 확인하거나 기사에게 예상 요금을 물어보세요. 공항~시내는 보통 50~70프랑입니다.",
+      "source": "https://www.zuerich.com/de/informieren-planen/anreise-und-mobilitaet-vor-ort/unterwegs-in-zuerich/taxifahren",
+      "verified": "2026-12-22",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Zurich",
@@ -167576,10 +167575,10 @@
       "timeFare": 0.7,
       "slowSpeedKmh": 17.49,
       "surcharges": [],
-      "note": "솔트레이크시티 택시 요금(참고용)입니다(2023-01-01 기준). 기본 2.50달러, 마일당 2.30달러, 대기 시간당 25달러입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.Slcairport.Com/assets/pdfDocuments/Ground-Transportation/Yellow-Cab-Taxi-Rates-JAN23.pdf",
+      "note": "솔트레이크시티 택시 회사 Yellow Cab Utah가 홈페이지에 올린 미터 요금입니다(2026년 12월 확인): 기본 2.50달러, 마일당 2.30달러. 대기 시간당 25달러는 공항이 올려 둔 2023년 1월 요금표 값입니다. 공항에서 탈 때는 기본 5달러에 마일당 2.70달러, 최저 25달러로 더 비싸고 공항 출입료가 따로 붙으며, 앱에는 넣지 않았습니다. 공항~시내는 정액 요금이 있으니 9A 승차장에서 확인하세요.",
+      "source": "https://yellowcabutah.com/",
       "effective": "2023-01-01",
-      "confidence": "low",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Utah"
@@ -167590,7 +167589,9 @@
         "exclude": [
           "Lake City"
         ]
-      }
+      },
+      "source2": "https://www.Slcairport.Com/assets/pdfDocuments/Ground-Transportation/Yellow-Cab-Taxi-Rates-JAN23.pdf",
+      "verified": "2026-12-22"
     },
     {
       "id": "US-PITTSBURGH",
@@ -200330,22 +200331,32 @@
       "symbol": "G$",
       "symbolAfter": false,
       "decimals": 0,
-      "baseFare": 900,
-      "baseDistanceM": 0,
+      "baseFare": 2000,
+      "baseDistanceM": 3000,
       "distanceTiers": [
         {
+          "uptoM": 32000,
+          "unitM": 26.67,
+          "fare": 10
+        },
+        {
+          "uptoM": 36000,
+          "unitM": 6.84,
+          "fare": 10
+        },
+        {
           "uptoM": null,
-          "unitM": 100,
-          "fare": 50
+          "unitM": 27.78,
+          "fare": 10
         }
       ],
-      "timeUnitSec": 72,
-      "timeFare": 50,
-      "slowSpeedKmh": 5,
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
       "surcharges": [],
-      "note": "가이아나 택시는 미터기가 없고 실제로는 타기 전에 값을 정합니다. 정부(공공사업부·관광산업통상부)는 2026년 5월 \"승인된 요금 체계\"가 있고 인상은 승인하지 않았다며 공공서비스위원회(PUC)에 신고하라고 했지만 택시 요금표는 공개하지 않았고, 현지 언론은 정부가 택시 요금을 정할 법적 근거가 분명하지 않다고 지적합니다. 여기서는 기본 900가이아나달러 + 1km당 500가이아나달러, 대기 1시간 2,500가이아나달러(이용자 제보 평균)를 참고값으로 씁니다.",
-      "source": "https://www.numbeo.com/cost-of-living/in/Georgetown?displayCurrency=GYD",
-      "confidence": "low",
+      "note": "가이아나의 호출 택시 회사 GuyWay가 공개한 요금입니다(2026-12-28 기준): 처음 3km 약 2,000가이아나달러, 이후 km당 375가이아나달러. 34km를 넘으면 34km까지 18,000에 km당 360가이아나달러로 바뀌며, 앱은 32~36km 구간을 이어 붙여 어림합니다. 밤·공항 추가금은 없습니다. 길에서 잡는 택시는 미터기가 없어 타기 전에 값을 정하세요. 정부는 2026년 5월 \"승인된 요금 체계\"가 있다고 했지만 요금표는 공개하지 않았습니다.",
+      "source": "https://www.guyway.gy/taxi-guyana",
+      "confidence": "medium",
       "region": "조지타운",
       "regionEn": "GEORGETOWN",
       "match": {
@@ -200353,7 +200364,8 @@
       },
       "lat": 6.8013,
       "lng": -58.1551,
-      "radiusKm": 20
+      "radiusKm": 20,
+      "verified": "2026-12-22"
     },
     {
       "id": "SR-PARAMARIBO",
@@ -200362,22 +200374,39 @@
       "symbol": "SRD",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 81.27,
-      "baseDistanceM": 0,
+      "baseFare": 31,
+      "baseDistanceM": 700,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 100,
-          "fare": 5.74
+          "unitM": 41.67,
+          "fare": 1
         }
       ],
-      "timeUnitSec": 60,
-      "timeFare": 4.36,
-      "slowSpeedKmh": 5,
-      "surcharges": [],
-      "note": "수리남은 법으로 정한 택시 요금이 없고 택시 회사마다 요금을 정하며, 길에서 잡는 택시는 타기 전에 값을 정합니다(버스 요금만 정부가 승인). 파라마리보 기준 기본 약 81수리남달러 + 1km당 약 57수리남달러, 대기 1시간 약 262수리남달러(이용자 제보 평균)를 참고값으로 씁니다.",
-      "source": "https://www.numbeo.com/cost-of-living/in/Paramaribo?displayCurrency=SRD",
-      "confidence": "low",
+      "timeUnitSec": 15,
+      "timeFare": 1,
+      "slowSpeedKmh": 10,
+      "surcharges": [
+        {
+          "name": "Nacht tarief 1",
+          "startHour": 20,
+          "endHour": 24,
+          "percent": 0,
+          "baseFare": 37,
+          "timePercent": 25
+        },
+        {
+          "name": "Nacht tarief 2",
+          "startHour": 0,
+          "endHour": 6,
+          "percent": 0,
+          "baseFare": 38,
+          "timePercent": 25
+        }
+      ],
+      "note": "수리남에는 법으로 정한 택시 요금이 없고 회사마다 요금을 정합니다. 파라마리보의 택시 회사 Mavis Taxi(전화 1661)가 홈페이지에 올린 요금입니다(2026년 12월 확인, 페이지에 날짜 없음): 낮 6~20시 기본 31수리남달러(처음 700m 포함), km당 24수리남달러, 대기 1분 4수리남달러(처음 2분 무료). 밤에는 기본이 37(20~24시)·38(0~6시)로, 대기가 1분 5수리남달러로 오르고 km당 값은 같습니다. 길에서 잡는 택시는 미터기가 없으니 타기 전에 값을 정하세요.",
+      "source": "https://mavistaxi.com/tariffs/",
+      "confidence": "medium",
       "region": "파라마리보",
       "regionEn": "PARAMARIBO",
       "match": {
@@ -200385,7 +200414,8 @@
       },
       "lat": 5.852,
       "lng": -55.2038,
-      "radiusKm": 20
+      "radiusKm": 20,
+      "verified": "2026-12-22"
     },
     {
       "id": "PA-PANAMA",
@@ -200431,22 +200461,22 @@
       "symbol": "Q",
       "symbolAfter": false,
       "decimals": 2,
-      "baseFare": 40,
+      "baseFare": 6.5,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 100,
-          "fare": 0.5
+          "unitM": 25.06,
+          "fare": 0.1
         }
       ],
-      "timeUnitSec": 60,
-      "timeFare": 1.33,
-      "slowSpeedKmh": 16,
+      "timeUnitSec": 5.22,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 17.29,
       "surcharges": [],
-      "note": "과테말라시티 택시는 시(교통청 EMETRA)가 허가·규제하지만 어느 기관도 요금을 정하지 않아, 값은 타기 전에 기사와 정합니다(2024년 법학 논문: 택시는 정해진 요금이 없고 승객이 값을 받아들일지 정함). 그래서 기본 40케찰(이용자 제보 평균) + 1km당 5케찰, 대기 1시간 80케찰(택시 요금 안내 사이트 GoByTaxi 2026)을 참고값으로 씁니다.",
-      "source": "https://www.numbeo.com/cost-of-living/in/Guatemala-City?displayCurrency=GTQ",
-      "confidence": "low",
+      "note": "과테말라시티에서 미터기를 쓰는 노란 택시 회사 Taxi Amarillo(전화 1766)가 홈페이지에 올린 요금입니다(2026년 12월 확인): 기본 6.50케찰, km당 3.99케찰, 대기 1분 1.15케찰. 회사가 최저 요금을 두는지는 확인하지 못했습니다. 길에서 잡는 흰색 택시는 미터기가 없고 어느 기관도 요금을 정하지 않아 타기 전에 값을 정하며, 이보다 비싼 경우가 많습니다.",
+      "source": "https://www.amarilloexpress.com/",
+      "confidence": "medium",
       "region": "과테말라시티",
       "regionEn": "GUATEMALA CITY",
       "match": {
@@ -200454,7 +200484,8 @@
       },
       "lat": 14.6349,
       "lng": -90.5069,
-      "radiusKm": 30
+      "radiusKm": 30,
+      "verified": "2026-12-22"
     },
     {
       "id": "HN-TEGUCIGALPA",
@@ -200680,21 +200711,21 @@
       "symbol": "TT$",
       "symbolAfter": false,
       "decimals": 2,
-      "baseFare": 7,
+      "baseFare": 20,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 100,
+          "unitM": 200,
           "fare": 1
         }
       ],
-      "timeUnitSec": 60,
-      "timeFare": 2.5,
-      "slowSpeedKmh": 15,
+      "timeUnitSec": 30,
+      "timeFare": 1,
+      "slowSpeedKmh": 5,
       "surcharges": [],
-      "note": "트리니다드 토바고에는 미터 택시와 정부가 정한 택시 거리 요금이 없습니다. 노선 택시 요금은 각 택시협회가 정해 차 안에 붙이고(예: 2026년 5월 페널·데베 협회 요금표), 개인 전세(호출) 택시는 타기 전에 값을 정합니다. 여기서는 기본 TT$7 + km당 TT$10, 대기 1시간 TT$150(이용자 제보 평균)을 참고값으로 씁니다. 피아르코 공항 택시는 도착장에 붙은 요금표를 따릅니다.",
-      "source": "https://www.numbeo.com/cost-of-living/in/Port-Of-Spain?displayCurrency=TTD",
+      "note": "트리니다드 토바고에는 미터 택시와 정부가 정한 택시 거리 요금이 없습니다. 개인 호출 택시의 참고값으로 다바디의 택시 회사 Dwight's Delivery and Taxi Service가 홈페이지에 올린 요금을 넣었습니다(2026년 12월 확인): 기본 TT$20, km당 TT$5, 대기 1분 TT$2, 최저 예약 요금 TT$100. 회사마다 다르니 타기 전에 값을 정하세요. 여럿이 함께 타는 노선 택시는 각 택시협회가 정한 훨씬 싼 1인 요금을 차 안에 붙입니다. 피아르코 공항 택시는 도착장에 붙은 요금표를 따릅니다.",
+      "source": "https://ttddts.com/",
       "confidence": "low",
       "region": "포트오브스페인",
       "regionEn": "PORT OF SPAIN",
@@ -200703,7 +200734,9 @@
       },
       "lat": 10.6549,
       "lng": -61.5019,
-      "radiusKm": 40
+      "radiusKm": 40,
+      "minFare": 100,
+      "verified": "2026-12-22"
     },
     {
       "id": "CU-HAVANA",
@@ -202969,23 +203002,66 @@
       "baseDistanceM": 0,
       "distanceTiers": [
         {
+          "uptoM": 5000,
+          "unitM": 5000,
+          "fare": 1
+        },
+        {
+          "uptoM": 15000,
+          "unitM": 5000,
+          "fare": 0.5
+        },
+        {
+          "uptoM": 30000,
+          "unitM": 5000,
+          "fare": 1
+        },
+        {
+          "uptoM": 50000,
+          "unitM": 10000,
+          "fare": 1
+        },
+        {
           "uptoM": null,
           "unitM": 1000000,
           "fare": 1
         }
       ],
-      "timeUnitSec": 0,
+      "timeUnitSec": 3600,
       "timeFare": 0,
       "slowSpeedKmh": 0,
-      "surcharges": [],
-      "note": "마요트 택시는 미터 없이 승객 1인당 정액을 받는 합승 택시이며, 도청과 노조 합의로 2022년 8월 2일부터 마무주 시내(taxi-ville) 요금이 1인당 1.60유로에서 2유로로 올랐습니다. 읍·면 사이 노선 요금과 야간·일요일 할증(2019년 고시 기준 약 1.5배)은 반영하지 못했습니다.",
-      "source": "https://www.mayottehebdo.com/?p=39945",
+      "surcharges": [
+        {
+          "name": "Soir (19 h–23 h)",
+          "startHour": 19,
+          "endHour": 23,
+          "percent": 50
+        },
+        {
+          "name": "Dimanche",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 50
+        },
+        {
+          "name": "Nuit (23 h–5 h)",
+          "startHour": 23,
+          "endHour": 5,
+          "percent": 150
+        }
+      ],
+      "note": "마요트 택시는 미터기 없이 거리 구간에 따라 승객 1인당 정액을 받는 합승 택시입니다. 도청 고시 2022-SG-902호(2022년 8월 2일 시행)의 낮 요금: 5km 미만 2유로, 10km 미만 3유로, 15km 미만 3.50유로, 20km 미만 4유로, 25km 미만 5유로, 30km 미만 6유로, 40km 미만 7유로, 50km 미만 8유로, 그 이상 9유로. 저녁 19~23시와 일요일·공휴일은 1.5배, 밤 23~5시는 2.5배입니다(10센트 단위로 올려 받아 앱과 몇 센트 다를 수 있음). 택시를 혼자 통째로 빌리면 낮 5km 미만 7유로, 10km 미만 10.50유로처럼 더 비싸며 앱에는 넣지 않았습니다. 고시 금액은 고시를 옮긴 현지 안내 글로 확인했고, 더 새로운 고시는 찾지 못했습니다. 공휴일은 앱이 자동으로 알지 못합니다.",
+      "source": "https://lemahorais.com/mayotte/se-deplacer-a-mayotte/grille-tarifaire-officielle-des-taxis-a-mayotte/",
       "effective": "2022-08-02",
-      "verified": "2026-11-23",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "country": true
-      }
+      },
+      "source2": "https://www.mayottehebdo.com/?p=39945"
     },
     {
       "id": "KH-PHNOM-PENH",
@@ -203000,29 +203076,30 @@
       "symbol": "៛",
       "symbolAfter": true,
       "decimals": 0,
-      "baseFare": 4500,
+      "baseFare": 3000,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 24.55,
+          "unitM": 50,
           "fare": 100
         }
       ],
-      "timeUnitSec": 17.5,
-      "timeFare": 100,
-      "slowSpeedKmh": 5.05,
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
       "surcharges": [],
-      "note": "캄보디아에는 법으로 정한 택시 요금이 없습니다. 공공사업교통부는 택시 회사·호출 앱의 등록과 면허만 관리하고, 요금은 회사(미터 택시)나 Grab·PassApp 같은 앱이 탑승 전에 정합니다. Numbeo 이용자 제보 평균(2026-11-22)을 참고 요금으로 씁니다: 기본 약 4,500리엘, km당 약 4,070리엘, 대기 1시간 약 20,570리엘.",
-      "source": "https://www.numbeo.com/taxi-fare/in/Phnom-Penh?displayCurrency=KHR",
-      "effective": "2026-11",
-      "confidence": "low",
+      "note": "캄보디아에는 법으로 정한 택시 요금이 없습니다. 많이 쓰는 호출 앱 패스앱(PassApp)이 홈페이지에 올린 승용차(Classic) 요금을 넣었습니다(2026년 12월 확인, 페이지에 날짜 없음): 기본 3,000리엘, km당 2,000리엘, 최저 5,000리엘. 시간 요금은 없습니다. 더 큰 차(SUV)는 km당 2,300리엘에 최저 6,000리엘, 툭툭은 km당 1,300리엘에 최저 4,000리엘입니다. 길에서 잡는 택시는 이보다 비싸게 부르는 경우가 많으니 타기 전에 값을 정하세요.",
+      "source": "https://www.passapptaxis.com/classic",
+      "confidence": "medium",
       "match": {
         "cities": [
           "Phnom Penh",
           "ភ្នំពេញ"
         ]
-      }
+      },
+      "minFare": 5000,
+      "verified": "2026-12-22"
     },
     {
       "id": "MM-YANGON",
@@ -206261,23 +206338,86 @@
       "symbol": "kr",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 23,
+      "baseFare": 29,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 100,
-          "fare": 1.79
+          "unitM": 50,
+          "fare": 1
         }
       ],
-      "timeUnitSec": 60,
-      "timeFare": 0.83,
-      "slowSpeedKmh": 5,
-      "surcharges": [],
-      "note": "그린란드는 법으로 정한 택시 요금이 없습니다. 택시는 덴마크 교통부 소관인데, 요금 상한(시의회가 정함)과 미터기 의무를 담은 택시 규정은 2024년 초안 뒤 아직 시행되지 않았습니다(2025-07-14 그린란드 정부 답변: \"택시 영업이 규제되지 않은 상태\"). 그래서 Numbeo 이용자 제보 평균을 참고 요금으로 씁니다 (2026-08-30 기준): 기본 약 23크로나 + km당 약 17.9크로나, 대기 시간당 약 50크로나. 요금 비교 사이트는 기본 29.5크로나 + km당 20크로나로 적고 있습니다.",
-      "source": "https://www.combien-coute.net/taxi/groenland/nuuk/",
-      "effective": "2026-08-30",
-      "confidence": "low",
+      "timeUnitSec": 8,
+      "timeFare": 1,
+      "slowSpeedKmh": 22.5,
+      "surcharges": [
+        {
+          "name": "Takst 2 (평일 저녁)",
+          "startHour": 16,
+          "endHour": 23,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "percent": 5,
+          "baseFare": 29,
+          "timePercent": 0
+        },
+        {
+          "name": "Takst 3 (평일 밤)",
+          "startHour": 23,
+          "endHour": 8,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "percent": 15,
+          "baseFare": 31,
+          "timePercent": 0
+        },
+        {
+          "name": "Takst 4 (주말)",
+          "startHour": 16,
+          "endHour": 24,
+          "days": [
+            5
+          ],
+          "percent": 20,
+          "baseFare": 31,
+          "timePercent": 0
+        },
+        {
+          "name": "Takst 4 (주말)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            6,
+            0
+          ],
+          "percent": 20,
+          "baseFare": 31,
+          "timePercent": 0
+        },
+        {
+          "name": "Takst 4 (주말)",
+          "startHour": 0,
+          "endHour": 8,
+          "days": [
+            1
+          ],
+          "percent": 20,
+          "baseFare": 31,
+          "timePercent": 0
+        }
+      ],
+      "note": "누크의 택시 회사 Nuuk Taxi A/S가 2026년 12월 1일부터 받는 요금입니다(4명까지). 평일 낮 8~16시 기본 29크로네, km당 20크로네 / 월~목 저녁 16~23시 29·21 / 평일 밤 23~8시 31·23 / 금요일 16시~월요일 8시와 공휴일 31·24. 대기는 늘 시간당 450크로네입니다. 공휴일은 앱이 자동으로 알지 못합니다. 누크 공항 추가금(20크로네)은 공항이 아직 걷지 않아 회사도 받지 않는다고 밝혀 넣지 않았습니다. 그린란드에는 법으로 정한 택시 요금이 없어 다른 도시는 요금이 다를 수 있습니다.",
+      "source": "http://www.nuuktaxi.gl/?page_id=16",
+      "effective": "2026-12-01",
+      "confidence": "medium",
       "region": "누크",
       "regionEn": "NUUK",
       "match": {
@@ -206285,7 +206425,8 @@
       },
       "lat": 64.1835,
       "lng": -51.7216,
-      "radiusKm": 20
+      "radiusKm": 20,
+      "verified": "2026-12-22"
     },
     {
       "id": "TC-PROVIDENCIALES",
@@ -206638,9 +206779,9 @@
       "slowSpeedKmh": 0,
       "minFare": 10,
       "surcharges": [],
-      "note": "쿡 제도에는 법으로 정한 택시 요금이 없고 회사마다 요금을 정합니다(교통부 육상교통국장: 요금은 교통면허청·교통부 소관이 아님, 2023-12). 현지 안내서(Cook Islands Pocket Guide)의 라로통가 미터 요금 km당 약 NZ$3, 낮 최저 NZ$10을 참고 요금으로 씁니다. 밤 최저 NZ$15, 공항·크루즈 부두→아바루아 1인 NZ$15 정액이며, 택시는 전화로 불러야 합니다.",
-      "source": "https://cookislandspocketguide.com/?p=259475",
-      "confidence": "low",
+      "note": "쿡 제도 택시협회(CITA, 밝은 초록색 차)의 요금입니다. 라로통가 공항이 안내하는 값은 km당 NZ$3이고, 공항에서 숙소까지는 NZ$15~40 정액입니다. 낮 최저 NZ$10과 밤 최저 NZ$15는 현지 안내서(Cook Islands Pocket Guide) 값이며, 밤 시간대가 적혀 있지 않아 앱은 하루 종일 최저 NZ$10으로 계산합니다. 법으로 정한 요금은 없어 회사마다 다를 수 있고, 택시는 전화로 불러야 합니다.",
+      "source": "https://www.airport.gov.ck/airport-taxis-1",
+      "confidence": "medium",
       "region": "아바루아(라로통가)",
       "regionEn": "AVARUA",
       "match": {
@@ -206648,7 +206789,8 @@
       },
       "lat": -21.2075,
       "lng": -159.775,
-      "radiusKm": 20
+      "radiusKm": 20,
+      "verified": "2026-12-22"
     },
     {
       "id": "FK-STANLEY",
@@ -285456,21 +285598,31 @@
       "symbol": "G$",
       "symbolAfter": false,
       "decimals": 0,
-      "baseFare": 900,
-      "baseDistanceM": 0,
+      "baseFare": 2000,
+      "baseDistanceM": 3000,
       "distanceTiers": [
         {
+          "uptoM": 32000,
+          "unitM": 26.67,
+          "fare": 10
+        },
+        {
+          "uptoM": 36000,
+          "unitM": 6.84,
+          "fare": 10
+        },
+        {
           "uptoM": null,
-          "unitM": 100,
-          "fare": 50
+          "unitM": 27.78,
+          "fare": 10
         }
       ],
-      "timeUnitSec": 72,
-      "timeFare": 50,
-      "slowSpeedKmh": 5,
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
       "surcharges": [],
-      "note": "이 지역의 요금표를 찾지 못해 조지타운의 참고 요금을 빌려 씁니다. 가이아나 택시는 미터기가 없고 실제로는 타기 전에 값을 정합니다. 정부(공공사업부·관광산업통상부)는 2026년 5월 \"승인된 요금 체계\"가 있고 인상은 승인하지 않았다며 공공서비스위원회(PUC)에 신고하라고 했지만 택시 요금표는 공개하지 않았고, 현지 언론은 정부가 택시 요금을 정할 법적 근거가 분명하지 않다고 지적합니다. 여기서는 기본 900가이아나달러 + 1km당 500가이아나달러, 대기 1시간 2,500가이아나달러(이용자 제보 평균)를 참고값으로 씁니다.",
-      "source": "https://www.numbeo.com/cost-of-living/in/Georgetown?displayCurrency=GYD",
+      "note": "이 지역의 요금표를 찾지 못해 조지타운에서 쓰는 호출 택시 회사 GuyWay의 요금(2026-12-28 기준)을 빌려 씁니다: 처음 3km 약 2,000가이아나달러, 이후 km당 375가이아나달러(34km를 넘으면 km당 360). 가이아나 택시는 미터기가 없고 실제로는 타기 전에 값을 정하니 참고로만 쓰세요.",
+      "source": "https://www.guyway.gy/taxi-guyana",
       "confidence": "low",
       "region": "가이아나 서부(바티카·레템)",
       "regionEn": "ESSEQUIBO",
