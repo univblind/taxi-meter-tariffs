@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 703,
+  "version": 704,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -242949,6 +242949,499 @@
         ],
         "cities": [
           "Alegre"
+        ]
+      }
+    },
+    {
+      "id": "BR-VOTORANTIM",
+      "country": "BR",
+      "region": "보토란칭",
+      "regionEn": "VOTORANTIM",
+      "population": 133510,
+      "lat": -23.54667,
+      "lng": -47.43778,
+      "radiusKm": 8,
+      "currency": "BRL",
+      "symbol": "R$",
+      "decimals": 2,
+      "baseFare": 5.8,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 23.26,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 9.3,
+      "surcharges": [
+        {
+          "name": "Bandeira 2",
+          "startHour": 19,
+          "endHour": 6,
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "percent": 20,
+          "baseFare": 5.8,
+          "timePercent": 0
+        },
+        {
+          "name": "Bandeira 2 (sábado)",
+          "startHour": 13,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "percent": 20,
+          "baseFare": 5.8,
+          "timePercent": 0
+        },
+        {
+          "name": "Bandeira 2 (domingo/feriado)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 20,
+          "baseFare": 5.8,
+          "timePercent": 0
+        }
+      ],
+      "note": "보토란칭시가 정한 택시 요금입니다(시행령 8.241호, 2026년 1월 27일): 기본 5.80헤알, km당 4.30헤알, 정차 시간당 40헤알. 평일 밤 19~6시, 토요일 13시부터, 일요일과 공휴일에는 km 요금이 20% 비쌉니다. 60cm가 넘는 짐은 개당 1헤알입니다(반영하지 않음).",
+      "source": "https://www.votorantim.sp.gov.br/portal/diario-oficial/ver/517/",
+      "effective": "2026-01-30",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "São Paulo",
+          "State of São Paulo",
+          "Estado de São Paulo"
+        ],
+        "cities": [
+          "Votorantim"
+        ]
+      }
+    },
+    {
+      "id": "BR-VINHEDO",
+      "country": "BR",
+      "region": "비녜두",
+      "regionEn": "VINHEDO",
+      "population": 76540,
+      "lat": -23.02972,
+      "lng": -46.97528,
+      "radiusKm": 6,
+      "currency": "BRL",
+      "symbol": "R$",
+      "decimals": 2,
+      "baseFare": 7.9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 22.17,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6.02,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 13.26,
+      "surcharges": [
+        {
+          "name": "Bandeira 2 (dezembro, o dia todo)",
+          "startHour": 0,
+          "endHour": 24,
+          "percent": 18.63,
+          "baseFare": 7.9,
+          "timePercent": 0
+        }
+      ],
+      "note": "비녜두시가 정한 택시 요금입니다(시행령 55호, 2025년 2월 관보): 기본 7.90헤알, km당 4.51헤알, 정차 시간당 59.80헤알, 최소 17헤알. 할증(반데이라 2, km당 5.35헤알)은 12월 한 달 동안 하루 종일 받을 수 있습니다. 시 밖으로 가는 길도 할증 요금입니다. 트렁크 이용료 5헤알은 반영하지 않았습니다.",
+      "source": "https://www.vinhedo.sp.gov.br/portal/diario-oficial/ver/1920/",
+      "effective": "2025-02-13",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "São Paulo",
+          "State of São Paulo",
+          "Estado de São Paulo"
+        ],
+        "cities": [
+          "Vinhedo"
+        ]
+      },
+      "minFare": 17,
+      "beyond": [
+        {
+          "name": "Bandeira 2 (fora do município)",
+          "percent": 18.63,
+          "percentWhenSurcharged": 18.63,
+          "distanceOnly": true
+        }
+      ],
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "surcharges": [
+              {
+                "name": "Bandeira 2",
+                "startHour": 18,
+                "endHour": 6,
+                "percent": 18.63,
+                "baseFare": 7.9,
+                "timePercent": 0
+              },
+              {
+                "name": "Bandeira 2 (domingo/feriado)",
+                "startHour": 0,
+                "endHour": 24,
+                "days": [
+                  0
+                ],
+                "percent": 18.63,
+                "baseFare": 7.9,
+                "timePercent": 0
+              }
+            ],
+            "note": "비녜두시가 정한 택시 요금입니다(시행령 55호, 2025년 2월 관보): 기본 7.90헤알, km당 4.51헤알, 정차 시간당 59.80헤알, 최소 17헤알. 밤 18~6시, 일요일과 공휴일, 시 밖으로 가는 길은 할증(반데이라 2, km당 5.35헤알)입니다. 12월에는 하루 종일 할증을 받을 수 있습니다. 트렁크 이용료 5헤알은 반영하지 않았습니다."
+          }
+        }
+      ],
+      "review": {
+        "on": "2027-11-25",
+        "why": "12월 한 달 하루 종일 반데이라 2 를 다시 넣을지 확인"
+      }
+    },
+    {
+      "id": "BR-ILHABELA",
+      "country": "BR",
+      "region": "일랴벨라",
+      "regionEn": "ILHABELA",
+      "population": 35591,
+      "lat": -23.77806,
+      "lng": -45.35806,
+      "radiusKm": 14,
+      "currency": "BRL",
+      "symbol": "R$",
+      "decimals": 2,
+      "baseFare": 5.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 17.09,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 5,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 12.31,
+      "surcharges": [
+        {
+          "name": "Bandeira 2 (alta temporada, 16/12–15/1)",
+          "startHour": 0,
+          "endHour": 24,
+          "percent": 29.91,
+          "baseFare": 5.5,
+          "timePercent": 0
+        }
+      ],
+      "note": "일랴벨라시가 정한 택시 요금입니다(시행령 9.207호, 2022년 4월): 기본 5.50헤알, km당 5.85헤알, 시간당 72헤알. 12월 16일부터 1월 15일까지는 성수기라 하루 종일 할증(km당 7.60헤알)입니다(2025년 12월 시법). 이보다 새 요금 고시는 찾지 못했습니다.",
+      "source": "https://www.ilhabela.sp.gov.br/portal/diario-oficial/ver/2468/",
+      "effective": "2022-04-18",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "São Paulo",
+          "State of São Paulo",
+          "Estado de São Paulo"
+        ],
+        "cities": [
+          "Ilhabela"
+        ]
+      },
+      "source2": "https://www.ilhabela.sp.gov.br/portal/diario-oficial/ver/3462/",
+      "upcoming": [
+        {
+          "effective": "2027-01-16",
+          "set": {
+            "surcharges": [
+              {
+                "name": "Bandeira 2",
+                "startHour": 20,
+                "endHour": 6,
+                "percent": 29.91,
+                "baseFare": 5.5,
+                "timePercent": 0
+              },
+              {
+                "name": "Bandeira 2 (sábado/domingo/feriado)",
+                "startHour": 0,
+                "endHour": 24,
+                "days": [
+                  0,
+                  6
+                ],
+                "percent": 29.91,
+                "baseFare": 5.5,
+                "timePercent": 0
+              }
+            ],
+            "note": "일랴벨라시가 정한 택시 요금입니다(시행령 9.207호, 2022년 4월): 기본 5.50헤알, km당 5.85헤알, 시간당 72헤알. 밤 20~6시와 토·일요일, 공휴일에는 km당 7.60헤알입니다. 12월 16일부터 1월 15일까지는 성수기라 하루 종일 할증입니다. 이보다 새 요금 고시는 찾지 못했습니다."
+          }
+        }
+      ],
+      "review": {
+        "on": "2027-12-10",
+        "why": "12월 16일부터 성수기 하루 종일 반데이라 2 를 다시 넣기"
+      }
+    },
+    {
+      "id": "BR-ITAUNA",
+      "country": "BR",
+      "region": "이타우나",
+      "regionEn": "ITAÚNA",
+      "population": 97669,
+      "lat": -20.07528,
+      "lng": -44.57639,
+      "radiusKm": 8,
+      "currency": "BRL",
+      "symbol": "R$",
+      "decimals": 2,
+      "baseFare": 5.9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 23.53,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 13.26,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 6.39,
+      "surcharges": [
+        {
+          "name": "Bandeira 2",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 20,
+          "baseFare": 5.9,
+          "timePercent": 0
+        },
+        {
+          "name": "Bandeira 2 (domingo/feriado)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 20,
+          "baseFare": 5.9,
+          "timePercent": 0
+        }
+      ],
+      "note": "이타우나시가 정한 택시 요금입니다(시행령 8.762호, 2024년 10월 17일): 기본 5.90헤알, km당 4.25헤알, 정차 시간당 27.15헤알, 할증(반데이라 2)은 km당 5.10헤알입니다. 시골 지역으로 가면 시간과 상관없이 할증 요금입니다. 밤 할증 시간은 원문에서 확인하지 못해 브라질에서 흔한 22~6시와 일요일·공휴일로 넣었습니다.",
+      "source": "https://www.itauna.mg.gov.br/portal/diario-oficial/ver/1835/",
+      "effective": "2024-10-18",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Minas Gerais",
+          "State of Minas Gerais",
+          "MG"
+        ],
+        "cities": [
+          "Itaúna"
+        ],
+        "exclude": [
+          "Itaúna do Sul"
+        ]
+      }
+    },
+    {
+      "id": "BR-CATANDUVA",
+      "country": "BR",
+      "region": "카탄두바",
+      "regionEn": "CATANDUVA",
+      "population": 119275,
+      "lat": -21.13778,
+      "lng": -48.97278,
+      "radiusKm": 8,
+      "currency": "BRL",
+      "symbol": "R$",
+      "decimals": 2,
+      "baseFare": 4.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 22.73,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 8,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 10.23,
+      "surcharges": [
+        {
+          "name": "Bandeira 2",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 34.09,
+          "baseFare": 4.5,
+          "timePercent": 0
+        },
+        {
+          "name": "Bandeira 2 (domingo/feriado)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 34.09,
+          "baseFare": 4.5,
+          "timePercent": 0
+        }
+      ],
+      "note": "카탄두바시가 정한 택시 요금입니다(2022년 11월 7일 시행령): 기본 4.50헤알, km당 4.40헤알, 정차 시간당 45헤알, 할증(반데이라 2)은 km당 5.90헤알입니다. 할증 시간은 원문에서 확인하지 못해 브라질에서 흔한 22~6시와 일요일·공휴일로 넣었습니다. 이보다 새 고시는 찾지 못했습니다.",
+      "source": "https://www.catanduva.sp.gov.br/portal/diario-oficial/ver/427/",
+      "effective": "2022-11-29",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "São Paulo",
+          "State of São Paulo",
+          "Estado de São Paulo"
+        ],
+        "cities": [
+          "Catanduva"
+        ]
+      }
+    },
+    {
+      "id": "BR-PATOSDEMINAS",
+      "country": "BR",
+      "region": "파투스지미나스",
+      "regionEn": "PATOS DE MINAS",
+      "population": 159235,
+      "lat": -18.57889,
+      "lng": -46.51806,
+      "radiusKm": 9,
+      "currency": "BRL",
+      "symbol": "R$",
+      "decimals": 2,
+      "baseFare": 6.64,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25.51,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 14.91,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 6.16,
+      "surcharges": [
+        {
+          "name": "Bandeira 2",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 30.87,
+          "baseFare": 6.64,
+          "timePercent": 0
+        },
+        {
+          "name": "Bandeira 2 (domingo/feriado)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 30.87,
+          "baseFare": 6.64,
+          "timePercent": 0
+        }
+      ],
+      "note": "파투스지미나스시가 정한 택시 요금입니다(2022년 7월 시행령): 기본 6.64헤알, km당 3.92헤알, 정차 시간당 24.15헤알, 할증(반데이라 2)은 km당 5.13헤알입니다. 할증 시간은 원문에서 확인하지 못해 브라질에서 흔한 22~6시와 일요일·공휴일로 넣었습니다. 이보다 새 고시는 찾지 못했습니다.",
+      "source": "https://www.patosdeminas.mg.gov.br/portal/diario-oficial/ver/1529/",
+      "effective": "2022-07-13",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Minas Gerais",
+          "State of Minas Gerais",
+          "MG"
+        ],
+        "cities": [
+          "Patos de Minas"
+        ]
+      }
+    },
+    {
+      "id": "BR-NOVASERRANA",
+      "country": "BR",
+      "region": "노바세하나",
+      "regionEn": "NOVA SERRANA",
+      "population": 114791,
+      "lat": -19.87611,
+      "lng": -44.98361,
+      "radiusKm": 7,
+      "currency": "BRL",
+      "symbol": "R$",
+      "decimals": 2,
+      "baseFare": 6.9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 29.41,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 14.4,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 7.35,
+      "surcharges": [
+        {
+          "name": "Bandeira 2",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 25,
+          "baseFare": 6.9,
+          "timePercent": 0
+        }
+      ],
+      "note": "노바세하나시가 정한 택시 요금입니다(시행령, 2018년 8월): 기본 6.90헤알, km당 3.40헤알, 정차 시간당 25헤알, 밤 22~6시는 km당 4.25헤알입니다. 2018년 값이고 이보다 새 택시 요금 고시는 시 관보에서 찾지 못했으니 지금은 더 비쌀 수 있습니다.",
+      "source": "https://www.novaserrana.mg.gov.br/portal/diario-oficial/ver/2258/",
+      "effective": "2018-08-13",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Minas Gerais",
+          "State of Minas Gerais",
+          "MG"
+        ],
+        "cities": [
+          "Nova Serrana"
         ]
       }
     },
