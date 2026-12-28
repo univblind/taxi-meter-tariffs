@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 706,
+  "version": 707,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -38216,22 +38216,22 @@
           "fare": 1
         }
       ],
-      "timeUnitSec": 3600,
-      "timeFare": 0,
-      "slowSpeedKmh": 0,
+      "timeUnitSec": 180,
+      "timeFare": 1,
+      "slowSpeedKmh": 0.87,
       "surcharges": [
         {
-          "name": "Night (1.5 x normal rate; hours assumed 22:00-05:00)",
+          "name": "Night 22:00-05:00 (one-and-a-half fare)",
           "startHour": 22,
           "endHour": 5,
           "percent": 50
         }
       ],
-      "note": "망갈루루·다크시나칸나다(오토릭샤) 택시 요금입니다(2026-11-01 기준). 기본 40루피(1500m 포함), km당 23루피입니다. 22~5시 50% 추가. 망갈루루와 다크시나칸나다 지역에서는 길에서 잡는 탈것이 주로 오토릭샤라, 지역 교통 당국(RTA)이 정한 오토릭샤 요금을 씁니다(2026년 11월 1일 시행). 처음 1.5km까지 40루피(승객 3명까지), 그 뒤 1km마다 23루피. 밤에는 1.5배입니다(시간대가 보도에 없어 카르나타카의 다른 지역처럼 밤 10시~새벽 5시로 계산). 대기 요금은 확인하지 못해 넣지 않았습니다. 택시(승용차)는 카르나타카 주 통일 요금을 따릅니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://newskarnataka.com/mangaluru/mangaluru-auto-fares-revised-rs-40-minimum-from-nov-1/06102026/",
+      "note": "망갈루루·다크시나칸나다 지역 교통 당국(RTA)이 정한 오토릭샤 요금입니다(2026년 11월 1일 시행): 처음 1.5km 40루피(승객 3명까지), 그 뒤 km당 23루피. 밤 10시~오전 5시는 1.5배입니다. 기다리는 요금은 처음 10분 무료, 그 뒤 15분마다 5루피이고 앱은 1시간 20루피로 계산합니다. 짐은 20kg까지 무료, 그 뒤 20kg마다 5루피이며 반영하지 않았습니다. 이 지역에서 길에서 잡는 탈것은 주로 오토릭샤이고, 승용차 택시는 카르나타카 주 통일 요금을 따릅니다.",
+      "source": "https://www.karavalitimes.in/2026/10/Auto-Rixa-Fare-Revised-in-Mangalore.html",
       "effective": "2026-11-01",
-      "verified": "2026-12-21",
-      "confidence": "medium",
+      "verified": "2026-12-22",
+      "confidence": "high",
       "match": {
         "regions": [
           "Karnataka",
@@ -38251,6 +38251,83 @@
         "subregions": [
           "Dakshina Kannada",
           "ದಕ್ಷಿಣ ಕನ್ನಡ"
+        ]
+      },
+      "source2": "https://www.varthabharati.in/dakshinakannada/--2280410"
+    },
+    {
+      "id": "IN-UDUPI",
+      "country": "IN",
+      "region": "우두피(오토릭샤)",
+      "regionEn": "UDUPI  AUTO-RICKSHAW",
+      "population": 165000,
+      "lat": 13.33467,
+      "lng": 74.74617,
+      "radiusKm": 30,
+      "currency": "INR",
+      "symbol": "₹",
+      "decimals": 0,
+      "baseFare": 40,
+      "baseDistanceM": 1500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 50,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Night",
+          "startHour": 22,
+          "endHour": 5,
+          "percent": 50
+        }
+      ],
+      "note": "우두피 지역 교통 당국이 정한 오토릭샤 미터 요금입니다(2022년 10월 시행, 2023년 12월 군수가 같은 값을 다시 확인): 처음 1.5km 40루피, 그 뒤 km당 20루피, 밤 10시~오전 5시 1.5배. 그 뒤 새 결정은 찾지 못했습니다(이웃 망갈루루는 2026년 11월부터 km당 23루피). 대기 요금은 확인하지 못했습니다. 승용차 택시는 카르나타카 주 통일 요금을 따릅니다.",
+      "source": "https://sahilonline.org/district-collector-vidya-kumari-issues-stern-warning-on-non-metered-auto-services",
+      "effective": "2022-10-01",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Karnataka",
+          "ಕರ್ನಾಟಕ"
+        ],
+        "cities": [
+          "Udupi",
+          "ಉಡುಪಿ",
+          "Manipal",
+          "Malpe",
+          "Kundapura",
+          "Karkala",
+          "Byndoor",
+          "Gangolli",
+          "Saligram",
+          "Udiyavara",
+          "Nadisal",
+          "Koteshwar",
+          "Badagabettu",
+          "Badagrama",
+          "Tonse East",
+          "Mallar",
+          "Sanuru",
+          "Varamballi",
+          "Alevur",
+          "Tenkanidiyur",
+          "Mudabettu",
+          "Manipura",
+          "Korangarapadi",
+          "Herur",
+          "Pangala",
+          "Hebri",
+          "Brahmavar"
+        ],
+        "subregions": [
+          "Udupi"
         ]
       }
     },
@@ -223275,6 +223352,69 @@
       }
     },
     {
+      "id": "IN-HUBBALLI",
+      "country": "IN",
+      "region": "후발리·다르와드(오토릭샤)",
+      "regionEn": "HUBBALLI-DHARWAD  AUTO-RICKSHAW",
+      "population": 943788,
+      "lat": 15.34776,
+      "lng": 75.13378,
+      "radiusKm": 25,
+      "currency": "INR",
+      "symbol": "₹",
+      "decimals": 0,
+      "baseFare": 30,
+      "baseDistanceM": 1600,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 66.67,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Night",
+          "startHour": 22,
+          "endHour": 5,
+          "percent": 50
+        }
+      ],
+      "note": "후발리·다르와드 지역 교통 당국(RTA)이 정한 오토릭샤 미터 요금입니다(2024년 가을로 보이는 결정): 처음 1.6km 30루피, 그 뒤 km당 15루피, 밤 10시~오전 5시 50% 추가. 기사 원문 전체를 열지 못해 검색에 나온 내용으로 옮겼고, 그 뒤 새 결정은 찾지 못했습니다. 대기 요금은 확인하지 못했습니다. 승용차 택시는 카르나타카 주 통일 요금(처음 4km 100루피, km당 24루피)을 따릅니다. 타기 전에 미터를 켜 달라고 하세요.",
+      "source": "https://www.inkl.com/news/minimum-auto-fare-up-to-30-in-hubballi-dharwad",
+      "effective": "2024-10",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Karnataka",
+          "ಕರ್ನಾಟಕ"
+        ],
+        "cities": [
+          "Hubballi",
+          "Hubli",
+          "Dharwad",
+          "Hubballi-Dharwad",
+          "ಹುಬ್ಬಳ್ಳಿ",
+          "ಧಾರವಾಡ",
+          "Navalgund",
+          "Annigeri",
+          "Kundgol",
+          "Kalghatgi"
+        ],
+        "subregions": [
+          "Dharwad"
+        ]
+      },
+      "review": {
+        "on": "2027-06-01",
+        "why": "후발리·다르와드 오토릭샤 요금 인상 여부 확인"
+      }
+    },
+    {
       "id": "IN-MIZORAM",
       "country": "IN",
       "region": "미조람주(아이졸)",
@@ -223308,6 +223448,208 @@
         "regions": [
           "Mizoram",
           "मिज़ोरम"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "IN-KOHIMA",
+      "country": "IN",
+      "region": "나갈랜드 코히마(택시)",
+      "regionEn": "KOHIMA  NAGALAND",
+      "population": 99039,
+      "lat": 25.67467,
+      "lng": 94.11099,
+      "radiusKm": 20,
+      "currency": "INR",
+      "symbol": "₹",
+      "decimals": 0,
+      "baseFare": 80,
+      "baseDistanceM": 1200,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 23.81,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 1,
+      "slowSpeedKmh": 2.86,
+      "surcharges": [],
+      "note": "나갈랜드주 코히마 지역 교통 당국(RTA)이 정한 택시 요금에 맞춘 값입니다. 당국은 2022년 10월에 기본 80루피에 km당 42루피로 정했고, 2024년 11월에 다시 공고한 구간 요금표(예: 1.40km 100루피, 3.10km 159루피, 5.29km 251루피, 11.34km 506루피)를 앱이 그대로 따라가도록 1.2km까지 80루피, 그 뒤 km당 42루피로 계산합니다. 기다리는 요금은 1시간에 120루피입니다. 이보다 새로운 공고는 찾지 못했습니다. 합승은 한 사람 값이 따로 있습니다.",
+      "source": "https://ipr.nagaland.gov.in/node/15459",
+      "source2": "https://ipr.nagaland.gov.in/node/9554",
+      "effective": "2024-11-18",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Nagaland"
+        ],
+        "cities": [
+          "Kohima",
+          "Tseminyu"
+        ]
+      },
+      "review": {
+        "on": "2027-11-20",
+        "why": "코히마 RTA가 혼빌 축제 전에 내는 택시 요금표 새로 나왔는지 확인"
+      }
+    },
+    {
+      "id": "IN-DIMAPUR",
+      "country": "IN",
+      "region": "나갈랜드 디마푸르·추무케디마(오토릭샤)",
+      "regionEn": "DIMAPUR  NAGALAND  AUTO-RICKSHAW",
+      "population": 135860,
+      "lat": 25.91174,
+      "lng": 93.7217,
+      "radiusKm": 20,
+      "currency": "INR",
+      "symbol": "₹",
+      "decimals": 0,
+      "baseFare": 100,
+      "baseDistanceM": 1500,
+      "distanceTiers": [
+        {
+          "uptoM": 4800,
+          "unitM": 22.22,
+          "fare": 1
+        },
+        {
+          "uptoM": null,
+          "unitM": 62.5,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "디마푸르 지역 교통 당국이 정하고 2026년 2월 1일부터 요금책으로 시행한 오토릭샤 구간 요금을 거리로 어림한 참고 요금입니다(미터가 아니라 구간별 정액입니다). 뉴마켓에서 출발할 때: 기차역 100루피, 버마캠프 150루피, 푸라나바자르 200루피, 3마일 250루피, 4.5마일 300루피, 7마일 350루피, 추무케디마 400루피. 앱은 1.5km까지 100루피, 4.8km까지 km당 45루피, 그 뒤 km당 16루피로 계산합니다. 밤 요금은 정해져 있지 않아 기사와 정합니다. 기사에게 요금책을 보여 달라고 하세요.",
+      "source": "https://nagalandpost.com/nagaland-ddadu-fare-book-to-be-enforced-from-feb-1/",
+      "source2": "https://nagalandnewstoday.com/updated-dimapur-auto-rickshaw-fares/",
+      "effective": "2026-02-01",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Nagaland"
+        ],
+        "cities": [
+          "Dimapur",
+          "Dimāpur",
+          "Chumukedima",
+          "Chümoukedima",
+          "Kuda",
+          "Diphupar 'A'",
+          "Diphupar",
+          "Medziphema"
+        ]
+      }
+    },
+    {
+      "id": "IN-SIKKIM",
+      "country": "IN",
+      "region": "시킴주(강토크)",
+      "regionEn": "GANGTOK  SIKKIM",
+      "population": 100286,
+      "lat": 27.32574,
+      "lng": 88.61216,
+      "radiusKm": 30,
+      "currency": "INR",
+      "symbol": "₹",
+      "decimals": 0,
+      "baseFare": 100,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": 4000,
+          "unitM": 2000,
+          "fare": 100
+        },
+        {
+          "uptoM": 15000,
+          "unitM": 25,
+          "fare": 1
+        },
+        {
+          "uptoM": 50000,
+          "unitM": 26.32,
+          "fare": 1
+        },
+        {
+          "uptoM": 75000,
+          "unitM": 30.3,
+          "fare": 1
+        },
+        {
+          "uptoM": null,
+          "unitM": 41.67,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Night 22:00-04:00 (local trips)",
+          "startHour": 22,
+          "endHour": 4,
+          "percent": 50
+        }
+      ],
+      "note": "시킴주 교통국이 고시한 택시 상한 요금입니다(2024년 7월 1일 문서, 소형차 기준): 2km까지 100루피, 4km까지 200루피, 그 뒤 15km까지 km당 40루피, 50km까지 38루피, 75km까지 33루피, 그 뒤 24루피. 시내 이동은 밤 10시~새벽 4시에 50%를 더합니다. 고시 원문을 직접 열지 못하고 검색에 나온 본문으로 옮겼으니 참고로 보세요. 큰 차는 더 비싸고, 앱으로 부르면 10~15%가 더 붙을 수 있습니다. 대기 요금은 확인하지 못했습니다.",
+      "source": "https://transportdepartment.sikkim.gov.in/notificationdoc/notificationdoc-ghFzdQc2B3LCDcAUiTPGBkk3SDhfh0qbD5ngtHon.pdf",
+      "effective": "2024-07-01",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Sikkim",
+          "सिक्किम"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
+      "id": "IN-TRIPURA",
+      "country": "IN",
+      "region": "트리푸라주 아가르탈라(오토릭샤)",
+      "regionEn": "AGARTALA  TRIPURA  AUTO-RICKSHAW",
+      "population": 400004,
+      "lat": 23.83605,
+      "lng": 91.27939,
+      "radiusKm": 30,
+      "currency": "INR",
+      "symbol": "₹",
+      "decimals": 0,
+      "baseFare": 20,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 1,
+      "slowSpeedKmh": 6,
+      "surcharges": [],
+      "note": "트리푸라주 정부가 2021년 4월에 정한 미터 오토릭샤 요금으로 어림한 값입니다: km당 10루피, 기다리는 시간 5분에 5루피. 최저 요금 20루피는 2019년 요금 구조의 값입니다. 그 뒤의 새 결정은 찾지 못했습니다. 아가르탈라에서는 미터를 켜지 않고 값을 부르는 일이 많아 실제로는 더 나올 수 있으니 타기 전에 값을 정하세요.",
+      "source": "https://www.republicworld.com/india/tripura-govt-approves-20-25-per-cent-hike-in-fare-in-public-transport/",
+      "source2": "https://eastmojo.com/news/2019/06/21/now-auto-rickshaws-in-tripura-will-run-on-meter-system/",
+      "effective": "2021-04-27",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Tripura",
+          "ত্রিপুরা",
+          "त्रिपुरा"
         ],
         "wholeRegion": true
       }
@@ -223394,7 +223736,7 @@
     {
       "id": "IN-R-NORTHEAST",
       "country": "IN",
-      "region": "인도 북동부(트리푸라·마니푸르·나갈랜드·아루나찰)",
+      "region": "인도 북동부(마니푸르·나갈랜드·아루나찰)",
       "regionEn": "NORTHEAST INDIA  REFERENCE",
       "population": 400000,
       "lat": 25.45,
@@ -223416,14 +223758,13 @@
       "timeFare": 0,
       "slowSpeedKmh": 0,
       "surcharges": [],
-      "note": "이 주의 공식 택시 요금을 찾지 못해, 옆 아삼주 정부의 휘발유 택시 상한 요금(2019년 고시)을 빌려 어림한 참고 요금입니다: 처음 1km 37.50루피, 그 뒤 km당 20.31루피. 실제 요금과 다를 수 있으니 타기 전에 값을 정하세요.",
+      "note": "이 주의 공식 택시 요금을 찾지 못해, 옆 아삼주 정부의 휘발유 택시 상한 요금(2019년 고시)을 빌려 어림한 참고 요금입니다: 처음 1km 37.50루피, 그 뒤 km당 20.31루피. 실제 요금과 다를 수 있으니 타기 전에 값을 정하세요. 나갈랜드의 코히마와 디마푸르는 그 도시 요금을 따로 씁니다.",
       "source": "https://www.scribd.com/document/516057816/Fare-Revision",
       "effective": "2019-11-20",
-      "verified": "2026-12-21",
+      "verified": "2026-12-22",
       "confidence": "low",
       "match": {
         "regions": [
-          "Tripura",
           "Manipur",
           "Nagaland",
           "Arunachal Pradesh"
@@ -266702,6 +267043,47 @@
       "effective": "2026-02-05"
     },
     {
+      "id": "IN-ANDAMAN",
+      "country": "IN",
+      "region": "안다만니코바르(스리비자야푸람·포트블레어 오토릭샤)",
+      "regionEn": "PORT BLAIR  ANDAMAN & NICOBAR  AUTO-RICKSHAW",
+      "population": 112050,
+      "lat": 11.66613,
+      "lng": 92.74635,
+      "radiusKm": 30,
+      "currency": "INR",
+      "symbol": "₹",
+      "decimals": 0,
+      "baseFare": 30,
+      "baseDistanceM": 1200,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 66.67,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "안다만니코바르 정부가 정한 오토릭샤 미터 요금입니다(2023년 1월 11일 고시, 세 지역 공통): 처음 1.2km 30루피, 그 뒤 km당 15루피. 2025년 11월 교통 당국이 이 요금이 지금도 유효하다고 밝혔습니다. 2026년 8월에 기사 단체가 인상을 요구했으나 오른 기록은 찾지 못했습니다. 밤·대기 요금은 확인하지 못해 넣지 않았습니다. 공항 선불 택시는 정액이 따로 있습니다.",
+      "source": "https://ecostat.andamannicobar.gov.in/basicstatPDF2024_25/18.Transport.pdf",
+      "source2": "https://nicobartimes.com/local-news/sta-warns-auto-drivers-against-plying-without-using-fare-meters-enforcement-drives-to-intensify/",
+      "effective": "2023-01-11",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Andaman and Nicobar Islands",
+          "Andaman and Nicobar",
+          "Andaman & Nicobar Islands",
+          "Andaman & Nicobar"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
       "country": "IT",
       "currency": "EUR",
       "symbol": "€",
@@ -276720,8 +277102,8 @@
     {
       "id": "IN-SRINAGAR",
       "country": "IN",
-      "region": "스리나가르·카슈미르·라다크",
-      "regionEn": "SRINAGAR  KASHMIR  LADAKH",
+      "region": "스리나가르·카슈미르·카르길",
+      "regionEn": "SRINAGAR  KASHMIR  KARGIL",
       "population": 1206419,
       "lat": 34.08565,
       "lng": 74.80555,
@@ -276742,7 +277124,7 @@
       "timeFare": 0,
       "slowSpeedKmh": 0,
       "surcharges": [],
-      "note": "잠무카슈미르(스리나가르·잠무) 택시 요금(참고용)입니다(2026-04-29 기준). 기본 25루피(1000m 포함), km당 20루피입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 잠무카슈미르 정부가 2026년 4월에 고시한 전기 오토릭샤 요금입니다(첫 1km 25루피, 그 뒤 km당 20루피). 휘발유 오토릭샤와 택시는 같은 때 18% 올랐지만 금액을 확인하지 못해, 실제 요금은 이와 다를 수 있습니다. 미터 없이 흥정하는 일이 많습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다. 라다크(레·카르길)는 관광지별 정액 요금이 따로 있어 이 값과 많이 다릅니다.",
+      "note": "잠무카슈미르(스리나가르·잠무) 택시 요금(참고용)입니다(2026-04-29 기준). 기본 25루피(1000m 포함), km당 20루피입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 잠무카슈미르 정부가 2026년 4월에 고시한 전기 오토릭샤 요금입니다(첫 1km 25루피, 그 뒤 km당 20루피). 휘발유 오토릭샤와 택시는 같은 때 18% 올랐지만 금액을 확인하지 못해, 실제 요금은 이와 다를 수 있습니다. 미터 없이 흥정하는 일이 많습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다. 라다크의 레는 택시 조합 요금표가 따로 있고, 카르길도 관광지로 갈 때는 정액이라 이 값과 많이 다릅니다.",
       "source": "https://kashmirreader.com/2026/04/30/jk-govt-clears-18-transport-fare-hike-across-ut/",
       "effective": "2026-04-29",
       "confidence": "low",
@@ -276754,7 +277136,6 @@
         ],
         "cities": [
           "Srinagar",
-          "Leh",
           "Kargil",
           "Unisoo",
           "Poonch",
@@ -276799,10 +277180,68 @@
           "Arwani",
           "Drugmulla",
           "Qaimoh",
-          "Diver Anderbugh"
+          "Diver Anderbugh",
+          "Padam"
         ]
       },
       "verified": "2026-12-22"
+    },
+    {
+      "id": "IN-LEH",
+      "country": "IN",
+      "region": "라다크 레(택시 조합)",
+      "regionEn": "LEH  LADAKH  TAXI UNION",
+      "population": 37475,
+      "lat": 34.16504,
+      "lng": 77.58402,
+      "radiusKm": 30,
+      "currency": "INR",
+      "symbol": "₹",
+      "decimals": 0,
+      "baseFare": 167,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": 13000,
+          "unitM": 22.22,
+          "fare": 1
+        },
+        {
+          "uptoM": null,
+          "unitM": 26.32,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "라다크 택시 조합의 2025-26년 요금표(2025년 4월 1일부터, 2026년에도 그대로 사용)에 나온 구간별 정액을 거리로 어림한 값입니다(이노바급 차, 편도, 한 대 전체): 창스파 167루피, 샨티 스투파 233루피, 스피툭 곰파 412루피, 초글람사르 436루피, 피 마을 663루피, 바스고 1,661루피, 알치 2,698루피. 승합차(이코)는 10~15%쯤 쌉니다. 공항에서 레 시내 7km 안은 606루피 정액입니다. 기다리는 요금은 첫 1시간 무료, 그 뒤 1시간에 345루피이고 앱 계산에는 넣지 않았습니다. 다시 돌아오면 편도의 약 1.3배입니다.",
+      "source": "https://discoverwithdheeraj.com/leh-ladakh-taxi-rates/",
+      "effective": "2025-04-01",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Ladakh"
+        ],
+        "cities": [
+          "Leh",
+          "Choglamsar",
+          "Pituk",
+          "Spituk",
+          "Thang"
+        ],
+        "wholeRegion": true,
+        "exclude": [
+          "Kargil",
+          "Padam"
+        ]
+      },
+      "review": {
+        "on": "2027-04-10",
+        "why": "라다크 택시 조합 새 요금표(4월) 확인"
+      }
     },
     {
       "id": "IN-JAMMU",
