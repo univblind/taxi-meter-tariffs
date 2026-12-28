@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 702,
+  "version": 703,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -178555,11 +178555,11 @@
           "timePercent": 0
         }
       ],
-      "note": "캄피나스 택시 요금입니다(2025-02-10 기준). 기본 5.49헤알, km당 3.94헤알, 대기 시간당 48.68헤알입니다. 20~6시 km당 5.12헤알 / 토요일 14~24시 km당 5.12헤알 / 일요일 하루 종일 km당 5.12헤알. 공휴일에도 일요일처럼 할증 요금을 받습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://horacampinas.com.br/novas-tarifas-do-servico-de-taxi-em-campinas-valem-a-partir-desta-segunda/",
+      "note": "캄피나스시가 정한 택시 최고 요금입니다(시행령 23.770호, 2025년 2월 10일 시행): 기본 5.49헤알, km당 3.94헤알, 정차 시간당 48.68헤알. 할증(반데이라 2)은 km당 5.12헤알로 20~6시, 토요일 14시부터, 일요일과 공휴일 온종일입니다. 시 밖으로 가면 시간과 상관없이 할증 요금(km당 5.12헤알)을 받습니다. 정해진 요금표가 있는 승차장에서는 미터와 요금표 중에 고를 수 있습니다.",
+      "source": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/56026/decreto_no_23.770-2025.pdf",
       "effective": "2025-02-10",
-      "verified": "2026-12-17",
-      "confidence": "medium",
+      "verified": "2026-12-22",
+      "confidence": "high",
       "match": {
         "regions": [
           "São Paulo",
@@ -178570,9 +178570,22 @@
           "SP"
         ],
         "cities": [
-          "Campinas"
+          "Campinas",
+          "Sousas",
+          "Souzas",
+          "Joaquim Egídio",
+          "Barão Geraldo",
+          "Nova Aparecida"
         ]
-      }
+      },
+      "beyond": [
+        {
+          "name": "Bandeira 2 (fora do município)",
+          "percent": 29.95,
+          "percentWhenSurcharged": 29.95,
+          "distanceOnly": true
+        }
+      ]
     },
     {
       "id": "BR-JOAOPESSOA",
@@ -181161,11 +181174,11 @@
       "timeFare": 0,
       "slowSpeedKmh": 0,
       "surcharges": [],
-      "note": "바이아블랑카 택시 요금입니다(2026-06-18 기준). 기본 2,153아르헨티나 페소, km당 1,610아르헨티나 페소입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.villamitredigital.com/post/desde-hoy-vale-m%C3%A1s-andar-en-taxi-en-bah%C3%ADa-blanca",
+      "note": "바이아블랑카 택시·레미스 최고 요금입니다(시 조례 22384호, 2026년 6월 18일 시행): 기본 2,153페소, 100m마다 161페소입니다. 조례에 밤 할증과 대기 요금은 나와 있지 않습니다.",
+      "source": "https://sibom.slyt.gba.gob.ar/bulletins/15201/contents/2406489",
       "effective": "2026-06-18",
-      "verified": "2026-12-17",
-      "confidence": "medium",
+      "verified": "2026-12-22",
+      "confidence": "high",
       "match": {
         "regions": [
           "Buenos Aires",
@@ -181560,10 +181573,10 @@
         }
       ],
       "note": "탄딜 택시 요금입니다(2026-07-01 기준). 기본 2,100아르헨티나 페소, km당 1,810.35아르헨티나 페소, 대기 시간당 12,600아르헨티나 페소입니다. 22~6시 기본 2,520아르헨티나 페소, km당 2,172.41아르헨티나 페소. 시가지 밖은 포장도로 km당 1,116페소(밤 1,339페소)입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.laopiniondetandil.com.ar/2026/06/26/viajas-en-taxi-se-aprobo-un-nuevo-aumento-y-asi-quedaron-las-tarifas-en-tandil/",
+      "source": "https://sibom.slyt.gba.gob.ar/bulletins/15286/contents/2411019",
       "effective": "2026-07-01",
-      "verified": "2026-12-17",
-      "confidence": "medium",
+      "verified": "2026-12-22",
+      "confidence": "high",
       "match": {
         "regions": [
           "Buenos Aires",
@@ -242807,6 +242820,139 @@
       }
     },
     {
+      "id": "BR-MIGUELPEREIRA",
+      "country": "BR",
+      "region": "미겔페레이라",
+      "regionEn": "MIGUEL PEREIRA",
+      "population": 28123,
+      "lat": -22.45389,
+      "lng": -43.46889,
+      "radiusKm": 9,
+      "currency": "BRL",
+      "symbol": "R$",
+      "decimals": 2,
+      "baseFare": 15,
+      "baseDistanceM": 4054,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 27.03,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 16.22,
+      "surcharges": [
+        {
+          "name": "22h-6h",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 20,
+          "timePercent": 0
+        }
+      ],
+      "note": "미겔페레이라시가 정한 택시 최고 요금표입니다(시행령 7.622호, 2025년 12월 4일): 가까운 동네는 최소 15헤알(밤 18헤알)이고 먼 곳은 목적지마다 금액이 정해져 있습니다(예: 고베르나도르포르텔라 중심 23헤알, 콘라두 82헤알, 파이스레미 102헤알). 요금표에 적힌 km당 3.70헤알로 계산하므로 실제 표 금액과 조금 다를 수 있습니다. 밤 22~6시는 20% 할증, 기다리는 시간당 60헤알입니다. 돌아가거나 왕복하면 50%가 더 붙습니다(반영하지 않음).",
+      "source": "https://sapl.miguelpereira.rj.leg.br/media/sapl/public/normajuridica/2025/11426/dc_7622_2025.pdf",
+      "effective": "2025-12-05",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Rio de Janeiro",
+          "State of Rio de Janeiro",
+          "Estado do Rio de Janeiro"
+        ],
+        "cities": [
+          "Miguel Pereira"
+        ]
+      }
+    },
+    {
+      "id": "BR-CACERES",
+      "country": "BR",
+      "region": "카세레스(브라질)",
+      "regionEn": "CÁCERES",
+      "population": 89681,
+      "lat": -16.07056,
+      "lng": -57.67889,
+      "radiusKm": 9,
+      "currency": "BRL",
+      "symbol": "R$",
+      "decimals": 2,
+      "baseFare": 15,
+      "baseDistanceM": 5000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "카세레스시가 법으로 정한 택시 요금입니다(시법 2.770호, 2019년 6월): km당 3헤알, 최소 15헤알. 시내에서 동네로 가는 요금은 대부분 15~20헤알이고, 새 공항은 45헤알입니다. 20시 이후와 주말·공휴일에는 추가금이 붙지만 금액을 확인하지 못해 반영하지 않았습니다. 2019년 값이고 이보다 새 고시는 찾지 못했으니 지금은 더 비쌀 수 있습니다.",
+      "source": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2019/173/lei_no_2.770_de_27_de_junho_de_2019.pdf",
+      "effective": "2019-07-01",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Mato Grosso",
+          "State of Mato Grosso",
+          "Estado de Mato Grosso",
+          "MT"
+        ],
+        "cities": [
+          "Cáceres"
+        ]
+      }
+    },
+    {
+      "id": "BR-ALEGRE-ES",
+      "country": "BR",
+      "region": "알레그리(이스피리투산투)",
+      "regionEn": "ALEGRE",
+      "population": 29177,
+      "lat": -20.76361,
+      "lng": -41.53306,
+      "radiusKm": 6,
+      "currency": "BRL",
+      "symbol": "R$",
+      "decimals": 2,
+      "baseFare": 14.99,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 62.5,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "알레그리시가 법으로 정한 택시 요금입니다(시법 3.703호, 2022년 5월): 기본 14.99헤알이고, 다른 마을이나 다른 도시로 갈 때는 달린 km마다 1.60헤알이 더해집니다. 앱에서는 처음 3km를 기본요금으로 보고 그 뒤부터 km 요금을 더합니다. 시청이 해마다 11월에 요금을 고칠 수 있어 지금은 더 비쌀 수 있습니다.",
+      "source": "https://sapl.alegre.es.leg.br/media/sapl/public/normajuridica/2022/3811/lei_no_3703..pdf",
+      "effective": "2022-05-18",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Espírito Santo",
+          "State of Espírito Santo",
+          "Estado de Espírito Santo",
+          "ES"
+        ],
+        "cities": [
+          "Alegre"
+        ]
+      }
+    },
+    {
       "id": "AR-VILLAMERLO",
       "country": "AR",
       "region": "비야데메를로",
@@ -271605,6 +271751,248 @@
         ],
         "cities": [
           "Formosa"
+        ]
+      }
+    },
+    {
+      "id": "AR-PUNTAALTA",
+      "country": "AR",
+      "region": "푼타알타",
+      "regionEn": "PUNTA ALTA",
+      "population": 64244,
+      "lat": -38.8805,
+      "lng": -62.07503,
+      "radiusKm": 8,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 2000,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 100,
+      "slowSpeedKmh": 6,
+      "surcharges": [],
+      "note": "푼타알타(코로넬로살레스군) 택시 요금입니다(군 조례 4468호, 2026년 4월 23일 의결, 7월 관보): 기본 2,000페소, 100m마다 또는 기다리는 1분마다 100페소. 24시간 365일 같은 요금이라 밤이나 휴일 할증이 없습니다. 거리 단위(100m)와 대기 계산은 택시 조례 3592호에 따릅니다.",
+      "source": "https://sibom.slyt.gba.gob.ar/bulletins/15226/contents/2405896",
+      "source2": "https://sibom.slyt.gba.gob.ar/bulletins/2618/contents/1367452",
+      "effective": "2026-07-13",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Buenos Aires",
+          "Buenos Aires Province",
+          "Provincia de Buenos Aires",
+          "Provincia del Buenos Aires"
+        ],
+        "cities": [
+          "Punta Alta",
+          "Coronel Rosales",
+          "Villa del Mar"
+        ]
+      }
+    },
+    {
+      "id": "AR-CARMENDEPATAGONES",
+      "country": "AR",
+      "region": "카르멘데파타고네스",
+      "regionEn": "CARMEN DE PATAGONES",
+      "population": 25982,
+      "lat": -40.80255,
+      "lng": -62.98349,
+      "radiusKm": 6,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 2687,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 168
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Tarifa nocturna",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 10.12,
+          "baseFare": 2963
+        }
+      ],
+      "note": "카르멘데파타고네스 택시 요금입니다(파타고네스군 시행령 1257호, 2026년 6월 17일 시행): 기본 2,687페소, 미터 한 단위마다 168페소. 밤에는 기본 2,963페소, 한 단위 185페소입니다. 장애인증(CUD)이 있으면 기본 2,411페소, 한 단위 151페소입니다. 시행령에 한 단위의 거리와 밤 시간이 적혀 있지 않아, 한 단위 금액이 똑같은 강 건너 비에드마 기준(100m, 22~6시)을 썼습니다. 대기 요금은 확인하지 못했습니다.",
+      "source": "https://sibom.slyt.gba.gob.ar/bulletins/15324/contents/2413566",
+      "effective": "2026-06-17",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Buenos Aires",
+          "Buenos Aires Province",
+          "Provincia de Buenos Aires",
+          "Provincia del Buenos Aires"
+        ],
+        "cities": [
+          "Carmen de Patagones",
+          "Patagones"
+        ],
+        "exclude": [
+          "Viedma"
+        ]
+      }
+    },
+    {
+      "id": "AR-MONTEHERMOSO",
+      "country": "AR",
+      "region": "몬테에르모소",
+      "regionEn": "MONTE HERMOSO",
+      "population": 7844,
+      "lat": -38.9825,
+      "lng": -61.29472,
+      "radiusKm": 9,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 2700,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 200
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 200,
+      "slowSpeedKmh": 6,
+      "surcharges": [],
+      "note": "몬테에르모소 택시 요금입니다(군 조례 3517호, 2025년 12월 5일 시행, 2026년 8월 관보): 기본 2,700페소, 100m마다 200페소, 기다리는 1분마다 200페소. 국도 구간도 km당 2,000페소로 같습니다. 연금 생활자와 장애인은 증명서를 보이면 기본 2,200페소, 100m마다 160페소입니다. 조례에 밤 할증은 없습니다. 여름철 전에 다시 오를 수 있습니다.",
+      "source": "https://sibom.slyt.gba.gob.ar/bulletins/15542/contents/2426596",
+      "effective": "2025-12-05",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-01-20",
+        "why": "2025년 12월 요금이라 이번 여름 새 조례가 나왔는지 부에노스아이레스주 관보에서 확인"
+      },
+      "match": {
+        "regions": [
+          "Buenos Aires",
+          "Buenos Aires Province",
+          "Provincia de Buenos Aires",
+          "Provincia del Buenos Aires"
+        ],
+        "cities": [
+          "Monte Hermoso"
+        ]
+      }
+    },
+    {
+      "id": "AR-MAGDALENA",
+      "country": "AR",
+      "region": "막달레나(부에노스아이레스주)",
+      "regionEn": "MAGDALENA",
+      "population": 15338,
+      "lat": -35.07997,
+      "lng": -57.51368,
+      "radiusKm": 7,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 1500,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 165
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 165,
+      "slowSpeedKmh": 12,
+      "surcharges": [
+        {
+          "name": "Tarifa nocturna",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 12.12,
+          "baseFare": 1725
+        }
+      ],
+      "note": "막달레나 택시 요금입니다(군 조례 4372/26호, 2026년 3월 23일 시행): 기본 1,500페소, 100m마다 또는 기다리는 30초마다 165페소. 밤에는 기본 1,725페소, 한 단위 185페소입니다. 조례에 밤 시간이 적혀 있지 않아 이 지역에서 흔한 22~6시로 넣었습니다.",
+      "source": "https://sibom.slyt.gba.gob.ar/bulletins/15603/contents/2430806",
+      "source2": "https://sibom.slyt.gba.gob.ar/bulletins/12237/contents/2176940",
+      "effective": "2026-03-23",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Buenos Aires",
+          "Buenos Aires Province",
+          "Provincia de Buenos Aires",
+          "Provincia del Buenos Aires"
+        ],
+        "cities": [
+          "Magdalena"
+        ]
+      }
+    },
+    {
+      "id": "AR-COLON-BA",
+      "country": "AR",
+      "region": "콜론(부에노스아이레스주)",
+      "regionEn": "COLÓN",
+      "population": 26067,
+      "lat": -33.89713,
+      "lng": -61.09942,
+      "radiusKm": 6,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 2500,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 150
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 115,
+      "slowSpeedKmh": 4.6,
+      "surcharges": [],
+      "note": "콜론(부에노스아이레스주)의 레미스(대절 택시) 요금입니다(군 조례 4703호, 2026년 7월 29일 공포): 시내는 기본 2,500페소, 100m마다 150페소, 기다리는 시간당 6,900페소. 군 안의 먼 길은 포장도로 km당 1,100페소, 흙길 km당 1,890페소이고, 피어슨 27,600페소, 사라사 40,000페소, 비야마누엘포마르 13,800페소로 정해져 있습니다(반영하지 않음). 조례에 밤 할증은 없습니다.",
+      "source": "https://sibom.slyt.gba.gob.ar/bulletins/15606/contents/2430757",
+      "effective": "2026-07-29",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Buenos Aires",
+          "Buenos Aires Province",
+          "Provincia de Buenos Aires",
+          "Provincia del Buenos Aires"
+        ],
+        "cities": [
+          "Colón",
+          "Colon"
+        ],
+        "exclude": [
+          "Colonia"
         ]
       }
     },
