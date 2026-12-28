@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 717,
+  "version": 718,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -61058,7 +61058,11 @@
           "percentWhenSurcharged": 35.4
         }
       ],
-      "population": 11300000
+      "population": 11300000,
+      "review": {
+        "on": "2027-02-01",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      }
     },
     {
       "id": "FR-LYON",
@@ -61124,7 +61128,11 @@
           "Metropolitan Lyon"
         ]
       },
-      "population": 2300000
+      "population": 2300000,
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      }
     },
     {
       "id": "FR-MARSEILLE",
@@ -61191,7 +61199,11 @@
       },
       "lat": 43.2965,
       "lng": 5.3698,
-      "radiusKm": 30
+      "radiusKm": 30,
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      }
     },
     {
       "id": "FR-LILLE",
@@ -61260,6 +61272,10 @@
           "Mouscron",
           "Kortrijk"
         ]
+      },
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
       }
     },
     {
@@ -61323,6 +61339,10 @@
           "Gironde"
         ],
         "exclude": []
+      },
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
       }
     },
     {
@@ -61391,6 +61411,10 @@
           "Saint-Raphaël",
           "Fréjus"
         ]
+      },
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
       }
     },
     {
@@ -61452,7 +61476,11 @@
       },
       "lat": 47.2184,
       "lng": -1.5536,
-      "radiusKm": 25
+      "radiusKm": 25,
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
+      }
     },
     {
       "id": "FR-STRASBOURG",
@@ -61519,6 +61547,10 @@
           "Mulhouse",
           "Baden-Baden"
         ]
+      },
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
       }
     },
     {
@@ -61587,6 +61619,10 @@
           "Aigues-Mortes",
           "Le Grau-du-Roi"
         ]
+      },
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
       }
     },
     {
@@ -61650,6 +61686,10 @@
           "Ille-et-Vilaine"
         ],
         "exclude": []
+      },
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
       }
     },
     {
@@ -61718,6 +61758,10 @@
           "Lyon",
           "Valence"
         ]
+      },
+      "review": {
+        "on": "2027-02-15",
+        "why": "2027년 도지사 고시(보통 1~3월)로 요금이 바뀌는지 확인"
       }
     },
     {
@@ -135040,6 +135084,217 @@
       ]
     },
     {
+      "id": "ES-JAVEA",
+      "country": "ES",
+      "region": "하베아",
+      "regionEn": "JÁVEA (XÀBIA)",
+      "population": 28016,
+      "lat": 38.78333,
+      "lng": 0.16667,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.95,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 8.77,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.57,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 20.2,
+      "minFare": 5,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 (nocturna)",
+          "startHour": 21,
+          "endHour": 7,
+          "percent": 28.95,
+          "baseFare": 5.05,
+          "minFare": 6,
+          "timePercent": 33.42
+        },
+        {
+          "name": "Tarifa 2 (sábados, domingos y festivos)",
+          "startHour": 7,
+          "endHour": 21,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 28.95,
+          "baseFare": 5.05,
+          "minFare": 6,
+          "timePercent": 33.42
+        }
+      ],
+      "note": "하베아(샤비아)시 택시 미터 요금입니다(현지 택시 회사가 공시한 현행 공식 요금표). 평일 낮 7~21시는 기본 3.95유로, km당 1.14유로, 대기 시간당 22.98유로, 최저 5유로입니다. 밤 21~7시와 토·일·공휴일은 기본 5.05유로, km당 1.47유로, 대기 시간당 30.66유로, 최저 6유로입니다. 크리스마스이브와 12월 31일 밤 추가금 6유로는 반영하지 않았습니다. 다른 시·읍으로 나가면 경계부터 시외 요금(편도 km당 약 1.46유로)으로 계산합니다. 시외 요금은 출발할 때부터 매기기도 해서 실제로는 더 나올 수 있습니다.",
+      "source": "https://taxijavea.es/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Valencian Community",
+          "Comunidad Valenciana",
+          "Comunitat Valenciana"
+        ],
+        "cities": [
+          "Xàbia",
+          "Jávea",
+          "Javea",
+          "Xabia"
+        ]
+      },
+      "beyond": [
+        {
+          "name": "Tarifa interurbana",
+          "where": {
+            "regions": [
+              "Andalusia",
+              "Andalucía",
+              "Aragon",
+              "Aragón",
+              "Asturias",
+              "Principality of Asturias",
+              "Principado de Asturias",
+              "Cantabria",
+              "Castilla-La Mancha",
+              "Castile-La Mancha",
+              "Castile–La Mancha",
+              "Castille-La Mancha",
+              "Castile and León",
+              "Castile and Leon",
+              "Castilla y León",
+              "Catalonia",
+              "Catalunya",
+              "Cataluña",
+              "Extremadura",
+              "Galicia",
+              "Galiza",
+              "Community of Madrid",
+              "Comunidad de Madrid",
+              "Region of Murcia",
+              "Región de Murcia",
+              "Navarre",
+              "Navarra",
+              "Nafarroa",
+              "Basque Country",
+              "País Vasco",
+              "Euskadi",
+              "La Rioja"
+            ],
+            "subregions": [
+              "Castellón",
+              "Castelló",
+              "Castellon",
+              "Valencia",
+              "València"
+            ],
+            "cities": [
+              "Benitachell",
+              "Gata de Gorgos",
+              "Teulada",
+              "Denia",
+              "Moraira",
+              "Pedreguer",
+              "Benissa",
+              "Ondara",
+              "els Poblets",
+              "Beniarbeig",
+              "Vergel",
+              "Jalón",
+              "Benidoleig",
+              "Alcalalí",
+              "Calp",
+              "Orba",
+              "Parcent",
+              "Pego",
+              "Altea",
+              "Polop",
+              "la Nucia",
+              "l'Alfàs del Pi",
+              "Benidorm",
+              "Finestrat",
+              "Planes",
+              "Villajoyosa",
+              "Relleu",
+              "Beniarrés",
+              "Benilloba",
+              "Muro del Alcoy",
+              "Cocentaina",
+              "Aigües",
+              "Alcoy",
+              "Agres",
+              "Busot",
+              "El Campello",
+              "Xixona",
+              "Ibi",
+              "Mutxamel",
+              "Sant Joan d'Alacant",
+              "Tibi",
+              "San Vicent del Raspeig",
+              "Alicante",
+              "Onil",
+              "Castalla",
+              "Agost",
+              "Beneixama",
+              "Biar",
+              "El Altet",
+              "Monforte del Cid",
+              "Sax",
+              "Elda",
+              "Villena",
+              "Santa Pola",
+              "Novelda",
+              "Aspe",
+              "Elche",
+              "Monóvar",
+              "Salinas",
+              "Hondón de las Nieves",
+              "La Romana",
+              "Crevillente",
+              "Guardamar del Segura",
+              "Dolores",
+              "Catral",
+              "Rojales",
+              "Daya Nueva",
+              "Hondón de los Frailes",
+              "Ciudad Quesada",
+              "Benijofar",
+              "Formentera de Segura",
+              "Almoradí",
+              "Albatera",
+              "Algueña",
+              "Pinoso",
+              "Algorfa",
+              "Los Montesinos",
+              "Granja de Rocamora",
+              "Torrevieja",
+              "Cox",
+              "Rafal",
+              "Callosa de Segura",
+              "Benejúzar",
+              "Redován",
+              "Jacarilla",
+              "Benferri",
+              "San Miguel de Salinas",
+              "Bigastro",
+              "Orihuela",
+              "Pilar de la Horadada"
+            ]
+          },
+          "percent": 28.03,
+          "percentWhenSurcharged": 47.32,
+          "distanceOnly": true
+        }
+      ]
+    },
+    {
       "id": "ES-MARINABAIXA",
       "country": "ES",
       "region": "마리나 바이샤(비야호요사·알테아)",
@@ -197109,6 +197364,42 @@
           "name": "Recargo después del perímetro urbano",
           "flat": 5200
         }
+      ],
+      "upcoming": [
+        {
+          "effective": "2027-01-02",
+          "set": {
+            "baseFare": 2200,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 80,
+                "fare": 192
+              }
+            ],
+            "timeFare": 192,
+            "minFare": 7200,
+            "surcharges": [
+              {
+                "name": "Recargo nocturno",
+                "startHour": 19,
+                "endHour": 6,
+                "flat": 1500
+              },
+              {
+                "name": "Recargo dominical/festivo",
+                "startHour": 6,
+                "endHour": 19,
+                "days": [
+                  0
+                ],
+                "flat": 1500
+              }
+            ],
+            "source": "https://www.alerta.com.co/bolsillo/armenia-aumento-tarifas-taxi-bus-enero-2027-257253",
+            "note": "아르메니아 택시의 2027년 공식 미터 요금입니다(Decreto 379, 2026년 12월 22일): 기본 2,200페소, 80m 또는 대기 50초마다 192페소, 최소 7,200페소. 밤·일요일·공휴일에는 1,500페소를 더 받습니다(밤 시간은 이웃 도시처럼 19~6시로 가정). 시 밖으로 나가면 5,200페소를 더해 계산하는데, 이 금액은 2026년 값이고 2027년 금액은 확인하지 못했습니다. 시 외곽과 공항 추가금은 반영하지 않았습니다."
+          }
+        }
       ]
     },
     {
@@ -212672,6 +212963,103 @@
           "Vanderbijlpark",
           "Meyerton",
           "Sebokeng"
+        ]
+      }
+    },
+    {
+      "country": "ZA",
+      "currency": "ZAR",
+      "symbol": "R",
+      "decimals": 2,
+      "baseDistanceM": 0,
+      "timeUnitSec": 30,
+      "timeFare": 0.5,
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "ZA-JEFFREYSBAY",
+      "region": "제프리스베이",
+      "regionEn": "JEFFREYS BAY",
+      "population": 32477,
+      "lat": -34.04526,
+      "lng": 24.92146,
+      "radiusKm": 20,
+      "baseFare": 15,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 35.71,
+          "fare": 0.5
+        }
+      ],
+      "slowSpeedKmh": 4.29,
+      "minFare": 35,
+      "surcharges": [
+        {
+          "name": "Min charge after midnight",
+          "startHour": 0,
+          "endHour": 2,
+          "minFare": 50
+        },
+        {
+          "name": "Min charge 2am-6am",
+          "startHour": 2,
+          "endHour": 6,
+          "minFare": 75
+        }
+      ],
+      "note": "남아공 미터 택시 요금은 회사마다 다릅니다. 이 값은 제프리스베이의 택시 회사(J-Bay Cabs)가 공시한 시내 요금입니다: 기본 15랜드, km당 14랜드, 대기 분당 1랜드, 최저 35랜드(자정 이후 50랜드, 새벽 2~6시 75랜드). 같은 도시의 다른 회사(Friendly Cabs)는 기본 10랜드, km당 13랜드, 대기 분당 1.50랜드입니다. 타기 전에 차에 붙은 요금표를 확인하세요.",
+      "source": "https://www.jbaycabs.com/",
+      "match": {
+        "regions": [
+          "Eastern Cape"
+        ],
+        "cities": [
+          "Jeffreys Bay",
+          "Humansdorp",
+          "St Francis Bay",
+          "Cape St Francis",
+          "Paradise Beach",
+          "Aston Bay"
+        ]
+      }
+    },
+    {
+      "country": "ZA",
+      "currency": "ZAR",
+      "symbol": "R",
+      "decimals": 2,
+      "baseDistanceM": 0,
+      "timeUnitSec": 30,
+      "timeFare": 0.5,
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "id": "ZA-MAKHANDA",
+      "region": "마칸다(그레이엄스타운)",
+      "regionEn": "MAKHANDA (GRAHAMSTOWN)",
+      "population": 91548,
+      "lat": -33.30422,
+      "lng": 26.53276,
+      "radiusKm": 12,
+      "baseFare": 15,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 50,
+          "fare": 0.5
+        }
+      ],
+      "slowSpeedKmh": 6,
+      "minFare": 40,
+      "surcharges": [],
+      "note": "남아공 미터 택시 요금은 회사마다 다릅니다. 이 값은 마칸다의 택시 회사(ATL Shuttles & Cabs)가 2025년 요금으로 공시한 값입니다: 기본 15랜드, km당 10랜드, 대기 시간당 60랜드, 최저 40랜드. 타기 전에 요금을 확인하세요.",
+      "source": "https://www.atlshuttles.co.za/rates-services/",
+      "match": {
+        "regions": [
+          "Eastern Cape"
+        ],
+        "cities": [
+          "Makhanda",
+          "Grahamstown"
         ]
       }
     },
