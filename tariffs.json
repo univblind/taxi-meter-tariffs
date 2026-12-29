@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 765,
+  "version": 766,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -50243,7 +50243,7 @@
           "flat": 0.4
         }
       ],
-      "note": "사우스래너크셔 의회의 이스트킬브라이드 구역 택시 요금표입니다(2026년 11월 5일 시행, 의회 페이지 확인). 처음 880야드(약 805m)까지 4.30파운드, 그 뒤 146.7야드마다 0.20파운드를 여섯 번, 이어서 295.3야드마다 0.30파운드를 여섯 번, 그 뒤로는 117.3야드마다 0.10파운드(2마일 약 7.50파운드), 대기 1분마다 0.25파운드. 밤 10시~새벽 5시에 타면 0.80파운드가 더 붙고, 금·토요일 밤에는 0.40파운드가 또 붙습니다. 구역 밖으로 가면 3분의 1 할증, 성탄절·새해 연휴는 절반 할증입니다.",
+      "note": "사우스래너크셔 의회의 이스트킬브라이드 구역 택시 요금표입니다(2026년 11월 5일 시행, 의회 페이지 확인). 처음 880야드(약 805m)까지 4.30파운드, 그 뒤 146.7야드마다 0.20파운드를 여섯 번, 이어서 295.3야드마다 0.30파운드를 여섯 번, 그 뒤로는 117.3야드마다 0.10파운드(2마일 약 7.50파운드), 대기 1분마다 0.25파운드. 밤 10시~새벽 5시에 타면 0.80파운드가 더 붙고, 금·토요일 밤에는 0.40파운드가 또 붙습니다. 구역 밖으로 가면 3분의 1 할증이 붙을 수 있어 앱은 구역 밖 구간에 더해 계산하고, 성탄절·새해 연휴는 절반 할증입니다(연휴 할증은 반영하지 않음).",
       "source": "https://www.southlanarkshire.gov.uk/taxiprivate-hire-car-licences-1/taxi-fare-review/3",
       "effective": "2026-11-05",
       "verified": "2026-12-22",
@@ -50257,7 +50257,27 @@
           "East Kilbride"
         ]
       },
-      "source2": "https://dmnews.co.uk/south-lanarkshire-approves-revised-east-kilbride-taxi-fares-from-5-november/"
+      "source2": "https://dmnews.co.uk/south-lanarkshire-approves-revised-east-kilbride-taxi-fares-from-5-november/",
+      "beyond": [
+        {
+          "name": "East Kilbride zone",
+          "where": {
+            "cities": [
+              "East Kilbride",
+              "Strathaven",
+              "Thorntonhall",
+              "Jackton",
+              "Auldhouse",
+              "Chapelton",
+              "Glassford"
+            ]
+          }
+        },
+        {
+          "name": "Beyond the East Kilbride zone (+1/3)",
+          "percent": 33.33
+        }
+      ]
     },
     {
       "id": "GB-DENBIGHSHIRE",
@@ -107060,10 +107080,10 @@
           "baseFare": 7.5
         }
       ],
-      "note": "나폴리 시(Comune di Napoli) 흰색 택시의 시내 미터 요금으로, 시 집행부 결의 제258호(2024-06-27) 요금표입니다. 라디오택시 호출 1.70유로, 공항 출발·도착 5유로, 큰 짐 개당 0.50유로, 미니밴 5유로와 공항·항구·역 사이 정액 요금(예: 공항↔중앙역 21유로), 시 경계 밖 시외 요금은 반영하지 않았습니다.",
+      "note": "나폴리 시(Comune di Napoli) 흰색 택시의 미터 요금으로, 시 집행부 결의 제258호(2024-06-27) 요금표입니다: 기본 4유로(밤 22~6시와 일요일·공휴일 7.50유로), 42m마다 0.05유로, 최저 5유로. 시 밖으로 나가면 42m마다 0.11유로(km당 약 2.62유로)입니다. 규정으로는 시외 요금을 출발할 때부터 매기지만 앱은 시 경계를 넘은 뒤부터 계산하므로 실제 요금이 더 나올 수 있습니다. 미터 대신 고를 수 있는 시외 편도 정액: 바이아 55유로, 베수비오 65유로, 폼페이 유적 70유로, 쿠마 75유로, 카세르타 왕궁 85유로, 소렌토 125유로, 포시타노 145유로, 아말피 155유로, 라벨로 160유로(고속도로 통행료 별도). 라디오택시 호출 1.70유로, 공항 출발·도착 5유로, 큰 짐 개당 0.50유로, 미니밴 5유로와 공항·항구·역 사이 시내 정액 요금은 반영하지 않았습니다.",
       "source": "https://www.dma.unina.it/izzo/pdetd25/Taxi_ordinary_rates_2024.pdf",
       "effective": "2024-06-27",
-      "verified": "2026-11-22",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -107084,7 +107104,191 @@
           "Caserta",
           "Casola di Napoli"
         ]
-      }
+      },
+      "beyond": [
+        {
+          "name": "Tariffa extraurbana",
+          "outside": {
+            "cities": [
+              "Naples",
+              "Napoli",
+              "Fuorigrotta",
+              "Pianura",
+              "Soccavo",
+              "Bagnoli",
+              "Ponticelli",
+              "Barra",
+              "Secondigliano",
+              "San Giovanni a Teduccio",
+              "Posillipo",
+              "Poggioreale",
+              "Piscinola",
+              "Miano",
+              "Scampia",
+              "Chiaiano",
+              "Vomero",
+              "Arenella",
+              "Chiaia",
+              "San Pietro a Patierno"
+            ]
+          },
+          "percent": 120,
+          "percentWhenSurcharged": 120,
+          "distanceOnly": true
+        }
+      ]
+    },
+    {
+      "id": "IT-POZZUOLI",
+      "country": "IT",
+      "region": "포추올리",
+      "regionEn": "POZZUOLI",
+      "population": 81231,
+      "lat": 40.8439,
+      "lng": 14.0952,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 42,
+          "fare": 0.05
+        }
+      ],
+      "timeUnitSec": 7,
+      "timeFare": 0.05,
+      "slowSpeedKmh": 20,
+      "surcharges": [
+        {
+          "name": "NOTTURNA",
+          "startHour": 22,
+          "endHour": 6,
+          "baseFare": 7.5
+        },
+        {
+          "name": "FESTIVA",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "baseFare": 7.5
+        }
+      ],
+      "match": {
+        "regions": [
+          "Campania"
+        ],
+        "cities": [
+          "Pozzuoli",
+          "Arco Felice",
+          "Lucrino",
+          "Toiano",
+          "Monterusciello",
+          "Monte di Procida"
+        ]
+      },
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "minFare": 5,
+      "beyond": [
+        {
+          "name": "Tariffa extraurbana",
+          "outside": {
+            "cities": [
+              "Pozzuoli",
+              "Arco Felice",
+              "Lucrino",
+              "Toiano",
+              "Monterusciello"
+            ]
+          },
+          "percent": 120,
+          "percentWhenSurcharged": 120,
+          "distanceOnly": true
+        }
+      ],
+      "note": "포추올리 시 택시의 미터 요금입니다(2025년 2월 지역 신문이 전한 새 요금표): 기본 4유로(밤 22~6시와 공휴일 7.50유로), 42m마다 또는 7초 정차마다 0.05유로, 최저 5유로. 시 밖으로 나가는 시외 요금은 42m마다 0.11유로(km당 약 2.62유로)입니다. 규정으로는 시외 요금을 출발할 때부터 매기지만 앱은 시 경계를 넘은 뒤부터 계산하므로 실제 요금이 더 나올 수 있습니다. 라디오택시 호출 1.70유로, 짐 0.50유로, 나폴리 공항 출발·도착 5유로, 미니밴 5유로는 반영하지 않았습니다. 이웃 바콜리와 몬테디프로치다는 따로 정한 요금을 찾지 못해 가까운 이 요금을 빌려 씁니다.",
+      "source": "https://www.pozzuolinews24.it/taxi-nuove-tariffe-pozzuoli/",
+      "source2": "https://www.digitaxi.it/tariffe_citta.php?city=pozzuoli",
+      "effective": "2025-02"
+    },
+    {
+      "id": "IT-SANGIORGIOACREMANO",
+      "country": "IT",
+      "region": "산조르조아크레마노",
+      "regionEn": "SAN GIORGIO A CREMANO",
+      "population": 45463,
+      "lat": 40.8326,
+      "lng": 14.3416,
+      "radiusKm": 2,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 42,
+          "fare": 0.05
+        }
+      ],
+      "timeUnitSec": 7,
+      "timeFare": 0.05,
+      "slowSpeedKmh": 20,
+      "surcharges": [
+        {
+          "name": "NOTTURNA",
+          "startHour": 22,
+          "endHour": 6,
+          "baseFare": 7.5
+        },
+        {
+          "name": "FESTIVA",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "baseFare": 7.5
+        }
+      ],
+      "match": {
+        "regions": [
+          "Campania"
+        ],
+        "cities": [
+          "San Giorgio a Cremano"
+        ],
+        "exclude": [
+          "San Giorgio"
+        ]
+      },
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "minFare": 5,
+      "beyond": [
+        {
+          "name": "Tariffa extraurbana",
+          "outside": {
+            "cities": [
+              "San Giorgio a Cremano"
+            ]
+          },
+          "percent": 100,
+          "percentWhenSurcharged": 100,
+          "distanceOnly": true
+        }
+      ],
+      "note": "산조르조아크레마노 시 택시의 미터 요금입니다(택시 앱 디지택시 공시, 2026-12-30 확인): 기본 4유로(밤 22~6시와 공휴일 7.50유로), 42m마다 또는 7초 정차마다 0.05유로, 낮 최저 5유로. 시 밖 구간은 거리 요금이 두 배입니다. 정액 요금: 나폴리 중앙역 30유로, 나폴리 항구 35유로, 나폴리 공항 40유로, 베수비오 65유로, 폼페이 유적 70유로, 소렌토 125유로. 짐 0.50유로와 5명 이상 5유로는 반영하지 않았습니다. 언제 정한 값인지는 적혀 있지 않지만 이웃 나폴리의 지금 요금과 같습니다.",
+      "source": "https://www.digitaxi.it/tariffe_citta.php?city=san_giorgio_a_cremano"
     },
     {
       "id": "IT-TURIN",
@@ -121786,7 +121990,7 @@
       "note": "이스키아 시 택시의 미터 요금입니다(2024년 시 집행부 결의 제18호, 섬 안내 사이트와 교통규제청 자료에서 확인): 기본 3유로, km당 3유로, 정차 시간당 20유로, 최저 15유로이며 밤 22~06시에는 3유로가 더해집니다. 손님은 미터 대신 구간별 정액 요금(예: 이스키아 시내 15유로, 섬 일주 100유로)을 고를 수 있으니 타기 전에 물어보세요. 시 밖으로 갈 때 추가금과 짐 추가금은 반영하지 않았습니다.",
       "source": "https://www.ischia.it/en/how-to-get-ischia/by-train/taxis-in-naples-and-ischia",
       "effective": "2024",
-      "verified": "2026-12-21",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -121800,11 +122004,265 @@
         ],
         "exclude": [
           "Ponte",
-          "Porto"
+          "Porto",
+          "Barano d'Ischia",
+          "Forio d'Ischia"
         ]
       },
       "minFare": 15,
       "source2": "https://bdt.autorita-trasporti.it/wp-content/uploads/dcat/D33-Importi-fissi-tariffario-TAXI-2025.csv"
+    },
+    {
+      "id": "IT-FORIO",
+      "country": "IT",
+      "region": "포리오(이스키아 섬)",
+      "regionEn": "FORIO",
+      "population": 15969,
+      "lat": 40.7376,
+      "lng": 13.86,
+      "radiusKm": 3,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 18,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 6.67,
+      "surcharges": [
+        {
+          "name": "NOTTURNO 22-07",
+          "startHour": 22,
+          "endHour": 7,
+          "percent": 30
+        },
+        {
+          "name": "FESTIVO",
+          "startHour": 7,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 30
+        }
+      ],
+      "match": {
+        "regions": [
+          "Campania"
+        ],
+        "cities": [
+          "Forio"
+        ]
+      },
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "minFare": 15,
+      "effective": "2024-03",
+      "source": "https://caboom.it/tariffe-taxi-ischia",
+      "source2": "https://www.ilgolfo24.it/taxi-e-microtaxi-a-forio-ecco-le-nuove-tariffe/",
+      "note": "이스키아 섬 포리오 시 택시의 미터 요금입니다(2024년 3월 시 집행부 결의 제79호, 섬의 택시 회사 공시): 기본 3유로, km당 3유로, 정차 시간당 20유로, 낮밤 최저 15유로. 밤 22~7시와 공휴일에는 30%가 더해집니다. 짐·반려동물·5명 이상 추가금은 반영하지 않았습니다. 섬에서는 구간별 정액 요금을 쓰는 일도 많으니 타기 전에 물어보세요."
+    },
+    {
+      "id": "IT-CASAMICCIOLATERME",
+      "country": "IT",
+      "region": "카사미촐라테르메(이스키아 섬)",
+      "regionEn": "CASAMICCIOLA TERME",
+      "population": 8011,
+      "lat": 40.7466,
+      "lng": 13.912,
+      "radiusKm": 2,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 20,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 6,
+      "surcharges": [
+        {
+          "name": "NOTTURNO 22-06",
+          "startHour": 22,
+          "endHour": 6,
+          "flat": 3
+        }
+      ],
+      "match": {
+        "regions": [
+          "Campania"
+        ],
+        "cities": [
+          "Casamicciola Terme",
+          "Casamicciola"
+        ]
+      },
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "minFare": 15,
+      "source": "https://caboom.it/tariffe-taxi-ischia",
+      "note": "이스키아 섬 카사미촐라테르메 시 택시의 미터 요금입니다(섬의 택시 회사 공시, 2026-12-30 확인): 기본 3유로, km당 3유로, 정차 1분 0.30유로, 낮밤 최저 15유로. 밤 22~6시에는 3유로가 더해집니다. 언제 정한 값인지는 적혀 있지 않습니다. 짐·반려동물·5명 이상 추가금은 반영하지 않았습니다. 섬에서는 구간별 정액 요금을 쓰는 일도 많으니 타기 전에 물어보세요."
+    },
+    {
+      "id": "IT-LACCOAMENO",
+      "country": "IT",
+      "region": "라코아메노(이스키아 섬)",
+      "regionEn": "LACCO AMENO",
+      "population": 4083,
+      "lat": 40.749,
+      "lng": 13.8872,
+      "radiusKm": 2,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 90,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 4,
+      "surcharges": [
+        {
+          "name": "NOTTURNO 22-06.30",
+          "startHour": 22,
+          "endHour": 6.5,
+          "percent": 30
+        }
+      ],
+      "match": {
+        "regions": [
+          "Campania"
+        ],
+        "cities": [
+          "Lacco Ameno"
+        ]
+      },
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "minFare": 10,
+      "effective": "2023-04-07",
+      "source": "https://caboom.it/tariffe-taxi-ischia",
+      "note": "이스키아 섬 라코아메노 시 택시의 미터 요금입니다(2023년 4월 7일 시 집행부 결의 제43호, 섬의 택시 회사 공시): 기본 3유로, 100m마다 0.30유로(km당 3유로), 정차 1분 0.20유로, 낮밤 최저 10유로. 밤 22시~6시 30분에는 30%가 더해집니다. 그 뒤 새 결정은 찾지 못했습니다. 짐·반려동물·5명 이상 추가금은 반영하지 않았습니다. 섬에서는 구간별 정액 요금을 쓰는 일도 많으니 타기 전에 물어보세요."
+    },
+    {
+      "id": "IT-BARANODISCHIA",
+      "country": "IT",
+      "region": "바라노디스키아(이스키아 섬)",
+      "regionEn": "BARANO D'ISCHIA",
+      "population": 9044,
+      "lat": 40.7147,
+      "lng": 13.9252,
+      "radiusKm": 3,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 72,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 5,
+      "surcharges": [
+        {
+          "name": "NOTTURNO 22-06",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 30,
+          "minFare": 19.5
+        }
+      ],
+      "match": {
+        "regions": [
+          "Campania"
+        ],
+        "cities": [
+          "Barano"
+        ]
+      },
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "minFare": 15,
+      "effective": "2024-06-28",
+      "source": "https://caboom.it/tariffe-taxi-ischia",
+      "note": "이스키아 섬 바라노디스키아 시 택시의 미터 요금입니다(2024년 6월 28일 시 집행부 결의 제99호, 섬의 택시 회사 공시): 기본 3유로, 100m마다 0.30유로(km당 3유로), 정차 1분 0.25유로, 최저 15유로. 밤 22~6시에는 30%가 더해지고 최저도 19.50유로가 됩니다. 짐·반려동물·5명 이상 추가금은 반영하지 않았습니다. 섬에서는 구간별 정액 요금을 쓰는 일도 많으니 타기 전에 물어보세요."
+    },
+    {
+      "id": "IT-SERRARAFONTANA",
+      "country": "IT",
+      "region": "세라라폰타나(이스키아 섬)",
+      "regionEn": "SERRARA FONTANA",
+      "population": 1697,
+      "lat": 40.7148,
+      "lng": 13.8959,
+      "radiusKm": 3,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 90,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 4,
+      "surcharges": [
+        {
+          "name": "NOTTURNO 22-07",
+          "startHour": 22,
+          "endHour": 7,
+          "percent": 30,
+          "minFare": 13
+        }
+      ],
+      "match": {
+        "regions": [
+          "Campania"
+        ],
+        "cities": [
+          "Serrara Fontana"
+        ]
+      },
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "minFare": 10,
+      "effective": "2026-04-30",
+      "source": "https://caboom.it/tariffe-taxi-ischia",
+      "note": "이스키아 섬 세라라폰타나 시(산탄젤로 포함) 택시의 미터 요금입니다(2026년 4월 30일 시 집행부 결의 제66호, 섬의 택시 회사 공시): 기본 3유로, 100m마다 0.30유로(km당 3유로), 정차 1분 0.20유로, 최저 10유로. 밤 22~7시에는 30%가 더해지고 최저도 13유로가 됩니다. 짐·반려동물·5명 이상 추가금은 반영하지 않았습니다. 섬에서는 구간별 정액 요금을 쓰는 일도 많으니 타기 전에 물어보세요."
     },
     {
       "id": "IT-CASTELLAMMARE",
@@ -220829,7 +221287,7 @@
           "timePercent": 0
         }
       ],
-      "note": "자브제·비톰에서 영업하는 Lider Taxi가 공시한 요금입니다: 기본 9즈워티, 시내 km당 2.89즈워티, 밤 22~06시와 일요일·공휴일은 km당 3.59즈워티, 대기 시간당 50즈워티입니다. 시 구역 밖으로 가면 km 요금이 약 두 배가 됩니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "note": "자브제·비톰에서 영업하는 Lider Taxi가 공시한 요금입니다: 기본 9즈워티, 시내 km당 2.89즈워티, 밤 22~06시와 일요일·공휴일은 km당 3.59즈워티, 대기 시간당 50즈워티입니다. 시 밖으로 나가면 km당 4.79즈워티(밤·휴일 5.29즈워티)로 계산합니다. 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
       "source": "https://lider-taxi.pl/taxi-zabrze/",
       "verified": "2026-12-21",
       "confidence": "medium",
@@ -220847,7 +221305,15 @@
         "exclude": [
           "Zabrzeg"
         ]
-      }
+      },
+      "beyond": [
+        {
+          "name": "Taryfa 3/4 (poza miastem)",
+          "percent": 65.74,
+          "percentWhenSurcharged": 83.04,
+          "distanceOnly": true
+        }
+      ]
     },
     {
       "id": "PL-BIALYSTOK",
@@ -220895,7 +221361,7 @@
           "timePercent": 0
         }
       ],
-      "note": "비아위스토크 택시 요금의 참고용 값입니다(요금 비교 사이트에 실린 Radio Taxi Non Stop의 요금): 기본 8즈워티, 시내 km당 2.6즈워티, 밤 22~06시와 일요일·공휴일은 km당 3.9즈워티, 대기 시간당 52즈워티입니다. 시 구역 밖으로 가면 km 요금이 약 두 배가 됩니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "note": "비아위스토크 택시 요금의 참고용 값입니다(요금 비교 사이트에 실린 Radio Taxi Non Stop의 요금): 기본 8즈워티, 시내 km당 2.6즈워티, 밤 22~06시와 일요일·공휴일은 km당 3.9즈워티, 대기 시간당 52즈워티입니다. 시 밖으로 나가면 km당 5.20즈워티(밤·휴일 7.80즈워티)로 계산합니다. 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
       "source": "https://taxiways.pl/bialystok/radio-taxi-non-stop/",
       "verified": "2026-12-21",
       "confidence": "low",
@@ -220909,7 +221375,15 @@
         "cities": [
           "Białystok"
         ]
-      }
+      },
+      "beyond": [
+        {
+          "name": "Taryfa 3/4 (poza miastem)",
+          "percent": 100,
+          "percentWhenSurcharged": 200,
+          "distanceOnly": true
+        }
+      ]
     },
     {
       "id": "CZ-PLZEN",
@@ -222446,7 +222920,7 @@
           "timePercent": 0
         }
       ],
-      "note": "소스노비에츠 일대(자그웽비에)에서 영업하는 Taxi Zagłębie가 공시한 요금입니다: 기본 9즈워티, 1구역 km당 2.89즈워티, 밤 22~06시와 일요일·공휴일 km당 3.39즈워티, 대기 시간당 50즈워티. 2구역은 km당 3.99즈워티(밤 4.89즈워티)인데, 구역 경계는 확인하지 못해 1구역 요금만 넣었습니다. 다른 회사 Eko Taxi도 비슷합니다(기본 9, km당 2.78, 밤 3.60즈워티). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "note": "소스노비에츠 일대(자그웽비에)에서 영업하는 Taxi Zagłębie가 공시한 요금입니다: 기본 9즈워티, 1구역 km당 2.89즈워티, 밤 22~06시와 일요일·공휴일 km당 3.39즈워티, 대기 시간당 50즈워티. 시 밖으로 나가면 km당 3.99즈워티(밤·휴일 4.89즈워티)로 계산합니다(회사의 2구역 요금이며, 구역 경계는 시 경계로 보았습니다). 다른 회사 Eko Taxi도 비슷합니다(기본 9, km당 2.78, 밤 3.60즈워티). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
       "source": "https://taxizaglebie.pl/cennik.html",
       "verified": "2026-12-22",
       "confidence": "medium",
@@ -222466,7 +222940,15 @@
           "Czeladź"
         ]
       },
-      "source2": "https://katowice.ekotaxi.pl/taxi-w-sosnowcu"
+      "source2": "https://katowice.ekotaxi.pl/taxi-w-sosnowcu",
+      "beyond": [
+        {
+          "name": "Taryfa 3/4 (poza miastem)",
+          "percent": 38.06,
+          "percentWhenSurcharged": 69.2,
+          "distanceOnly": true
+        }
+      ]
     },
     {
       "id": "PL-ELBLAG",
@@ -222584,7 +223066,7 @@
           "baseFare": 10
         }
       ],
-      "note": "브워츠와베크 택시 회사 MPT Taxi의 요금으로 비교 사이트에 실린 값입니다(참고용): 기본 10즈워티, km당 4즈워티, 두 번째 요금(밤 22~06시·일요일·공휴일로 봄) km당 5즈워티. 대기 요금은 확인하지 못해 넣지 않았습니다. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "note": "브워츠와베크 택시 회사 MPT Taxi의 요금으로 비교 사이트에 실린 값입니다(참고용): 기본 10즈워티, km당 4즈워티, 두 번째 요금(밤 22~06시·일요일·공휴일로 봄) km당 5즈워티. 대기 요금은 확인하지 못해 넣지 않았습니다. 시 밖으로 나가면 km당 8즈워티(밤·휴일 10즈워티)로 계산합니다. 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
       "source": "https://taxiways.pl/wloclawek/mpt-taxi/",
       "verified": "2026-12-21",
       "confidence": "low",
@@ -222599,7 +223081,15 @@
           "Włocławek",
           "Wloclawek"
         ]
-      }
+      },
+      "beyond": [
+        {
+          "name": "Taryfa 3/4 (poza miastem)",
+          "percent": 100,
+          "percentWhenSurcharged": 150,
+          "distanceOnly": true
+        }
+      ]
     },
     {
       "id": "ES-GUADALAJARA",
@@ -223210,7 +223700,7 @@
           "timePercent": 0
         }
       ],
-      "note": "레그니차 택시 회사 Super Radio Taxi가 공시한 요금입니다: 기본 10즈워티, km당 4즈워티, 밤 22~06시와 일요일·공휴일 km당 5즈워티, 대기 시간당 40즈워티. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "note": "레그니차 택시 회사 Super Radio Taxi가 공시한 요금입니다: 기본 10즈워티, km당 4즈워티, 밤 22~06시와 일요일·공휴일 km당 5즈워티, 대기 시간당 40즈워티. 시 밖으로 나가면 km당 6즈워티(밤·휴일 8즈워티)로 계산합니다. 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
       "source": "https://superradiotaxi.pl/cennik",
       "verified": "2026-12-21",
       "confidence": "medium",
@@ -223224,7 +223714,15 @@
         "cities": [
           "Legnica"
         ]
-      }
+      },
+      "beyond": [
+        {
+          "name": "Taryfa 3/4 (poza miastem)",
+          "percent": 50,
+          "percentWhenSurcharged": 100,
+          "distanceOnly": true
+        }
+      ]
     },
     {
       "id": "PL-SZCZECINEK",
@@ -224482,7 +224980,7 @@
           "timePercent": 0
         }
       ],
-      "note": "노비송치 시의회가 2022년 9월 정한 최고 요금입니다: 기본 14즈워티, km당 5즈워티, 밤 22~06시와 일요일·공휴일 km당 7.5즈워티, 대기 시간당 60즈워티. 최고 요금이라 실제로는 더 싼 회사가 많을 수 있습니다. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "note": "노비송치 시의회가 2022년 9월 정한 최고 요금입니다: 기본 14즈워티, km당 5즈워티, 밤 22~06시와 일요일·공휴일 km당 7.5즈워티, 대기 시간당 60즈워티. 최고 요금이라 실제로는 더 싼 회사가 많을 수 있습니다. 시 밖 요금은 시의회가 정하지 않으니 타기 전에 값을 확인하세요. 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
       "source": "https://nowy-sacz.eska.pl/w-nowym-saczu-zaplacimy-wiecej-za-przejazd-taksowka-tak-zdecydowala-rada-miasta-aa-E4Rm-wo9N-pXJC.html",
       "source2": "https://miastons.pl/nowy-sacz/taksowki-w-nowym-saczu-100-w-gore-decyzja-w-rekach-radnych/",
       "effective": "2022-09",
@@ -224499,7 +224997,13 @@
           "Nowy Sącz",
           "Nowy Sacz"
         ]
-      }
+      },
+      "beyond": [
+        {
+          "name": "Poza miastem (cena umowna)",
+          "negotiated": true
+        }
+      ]
     },
     {
       "id": "ES-BENIDORM",
@@ -225479,7 +225983,7 @@
           "timePercent": 0
         }
       ],
-      "note": "리브니크 택시 회사 Taxi Bravo가 공시한 요금입니다: 기본 8즈워티, km당 4즈워티, 밤 22~06시와 일요일·공휴일 km당 5즈워티, 대기 시간당 60즈워티. 다른 회사 Taxi Duet은 km당 5즈워티(밤 6즈워티)입니다. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "note": "리브니크 택시 회사 Taxi Bravo가 공시한 요금입니다: 기본 8즈워티, km당 4즈워티, 밤 22~06시와 일요일·공휴일 km당 5즈워티, 대기 시간당 60즈워티. 다른 회사 Taxi Duet은 km당 5즈워티(밤 6즈워티)입니다. 시 밖으로 나가면 km당 6즈워티(밤·휴일 8즈워티)로 계산합니다. 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
       "source": "https://taxibravo.pl/rybnik/",
       "source2": "https://taxiduet.pl/cennik/",
       "verified": "2026-12-21",
@@ -225494,7 +225998,15 @@
         "cities": [
           "Rybnik"
         ]
-      }
+      },
+      "beyond": [
+        {
+          "name": "Taryfa 3/4 (poza miastem)",
+          "percent": 50,
+          "percentWhenSurcharged": 100,
+          "distanceOnly": true
+        }
+      ]
     },
     {
       "id": "AR-VILLAMARIA",
@@ -241112,7 +241624,7 @@
           "timePercent": 0
         }
       ],
-      "note": "티히 택시 회사 City Taxi가 공시한 요금입니다: 기본 9즈워티, km당 4즈워티, 밤 22~06시와 일요일·공휴일 km당 5즈워티, 대기 시간당 50즈워티. 다른 회사 Yellow Taxi는 기본 8즈워티, km당 3.50즈워티입니다. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "note": "티히 택시 회사 City Taxi가 공시한 요금입니다: 기본 9즈워티, km당 4즈워티, 밤 22~06시와 일요일·공휴일 km당 5즈워티, 대기 시간당 50즈워티. 다른 회사 Yellow Taxi는 기본 8즈워티, km당 3.50즈워티입니다. 시 밖으로 나가면 km당 6즈워티(밤·휴일 7즈워티)로 계산합니다. 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
       "source": "https://taxitychy.pl/cennik/",
       "verified": "2026-12-21",
       "confidence": "medium",
@@ -241126,7 +241638,15 @@
         "cities": [
           "Tychy"
         ]
-      }
+      },
+      "beyond": [
+        {
+          "name": "Taryfa 3/4 (poza miastem)",
+          "percent": 50,
+          "percentWhenSurcharged": 75,
+          "distanceOnly": true
+        }
+      ]
     },
     {
       "id": "PL-WALBRZYCH",
@@ -241246,7 +241766,7 @@
           "timePercent": 0
         }
       ],
-      "note": "택시 회사 Lider Taxi가 야보즈노·미스워비체에 똑같이 공시한 요금입니다: 기본 9즈워티, km당 2.89즈워티, 밤 22~06시와 일요일·공휴일 km당 3.59즈워티, 대기 시간당 50즈워티. 야보즈노의 다른 회사 Taxi Szofer도 낮 요금이 같고 밤은 km당 3.39즈워티입니다. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "note": "택시 회사 Lider Taxi가 야보즈노·미스워비체에 똑같이 공시한 요금입니다: 기본 9즈워티, km당 2.89즈워티, 밤 22~06시와 일요일·공휴일 km당 3.59즈워티, 대기 시간당 50즈워티. 야보즈노의 다른 회사 Taxi Szofer도 낮 요금이 같고 밤은 km당 3.39즈워티입니다. 시 밖으로 나가면 km당 4.79즈워티(밤·휴일 5.29즈워티)로 계산합니다. 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
       "source": "https://lider-taxi.pl/taxi-jaworzno/",
       "source2": "https://jaworzno.taxiszofer.pl/",
       "verified": "2026-12-21",
@@ -241266,7 +241786,15 @@
         "exclude": [
           "Jawor"
         ]
-      }
+      },
+      "beyond": [
+        {
+          "name": "Taryfa 3/4 (poza miastem)",
+          "percent": 65.74,
+          "percentWhenSurcharged": 83.04,
+          "distanceOnly": true
+        }
+      ]
     },
     {
       "id": "PL-JASTRZEBIE",
@@ -241395,7 +241923,7 @@
           "timePercent": 0
         }
       ],
-      "note": "택시 회사 Trio Taxi가 전화로 부른 택시에 공시한 요금입니다: 기본 9즈워티, km당 4즈워티, 밤 22~06시와 일요일·공휴일 km당 5즈워티, 대기 시간당 50즈워티. 다른 회사 Lider Taxi는 기본 8즈워티, km당 2.69즈워티로 더 쌉니다. 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "note": "택시 회사 Trio Taxi가 전화로 부른 택시에 공시한 요금입니다: 기본 9즈워티, km당 4즈워티, 밤 22~06시와 일요일·공휴일 km당 5즈워티, 대기 시간당 50즈워티. 다른 회사 Lider Taxi는 기본 8즈워티, km당 2.69즈워티로 더 쌉니다. 시 밖으로 나가면 km당 5.50즈워티(밤·휴일 6.50즈워티)로 계산합니다(같은 도시 다른 회사의 시외 요금). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
       "source": "https://triotaxi.pl/cennik/",
       "source2": "https://lider-taxi.pl/taxi-siemianowice-slaskie/",
       "verified": "2026-12-22",
@@ -241412,7 +241940,15 @@
           "Świętochłowice",
           "Swietochlowice"
         ]
-      }
+      },
+      "beyond": [
+        {
+          "name": "Taryfa 3/4 (poza miastem)",
+          "percent": 37.5,
+          "percentWhenSurcharged": 62.5,
+          "distanceOnly": true
+        }
+      ]
     },
     {
       "id": "PL-TARNOWSKIEGORY",
@@ -242090,7 +242626,7 @@
           "timePercent": 0
         }
       ],
-      "note": "오스트로비에츠에서 영업하는 택시 회사 Lider Taxi가 공시한 요금입니다: 기본 7.5즈워티, km당 2.49즈워티, 밤 22~06시와 일요일·공휴일 km당 3.69즈워티, 대기 시간당 45즈워티. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "note": "오스트로비에츠에서 영업하는 택시 회사 Lider Taxi가 공시한 요금입니다: 기본 7.5즈워티, km당 2.49즈워티, 밤 22~06시와 일요일·공휴일 km당 3.69즈워티, 대기 시간당 45즈워티. 시 밖으로 나가면 km당 3.99즈워티(밤·휴일 4.99즈워티)로 계산합니다. 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
       "source": "https://lider-taxi.pl/taxi-ostrowiec/",
       "verified": "2026-12-21",
       "confidence": "medium",
@@ -242105,7 +242641,15 @@
         "cities": [
           "Ostrowiec"
         ]
-      }
+      },
+      "beyond": [
+        {
+          "name": "Taryfa 3/4 (poza miastem)",
+          "percent": 60.24,
+          "percentWhenSurcharged": 100.4,
+          "distanceOnly": true
+        }
+      ]
     },
     {
       "id": "PL-ZAKOPANE",
@@ -242364,7 +242908,7 @@
           "timePercent": 0
         }
       ],
-      "note": "볼레스와비에츠 택시 회사 Taxi Bolesławiec이 공시한 요금입니다: 기본 15즈워티, km당 4즈워티, 밤 22~06시와 일요일·공휴일 km당 6즈워티, 대기 시간당 50즈워티. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "note": "볼레스와비에츠 택시 회사 Taxi Bolesławiec이 공시한 요금입니다: 기본 15즈워티, km당 4즈워티, 밤 22~06시와 일요일·공휴일 km당 6즈워티, 대기 시간당 50즈워티. 시 밖으로 나가면 km당 8즈워티(밤·휴일 12즈워티)로 계산합니다. 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
       "source": "https://taxiboleslawiec24.pl/",
       "verified": "2026-12-21",
       "confidence": "medium",
@@ -242379,7 +242923,15 @@
           "Bolesławiec",
           "Boleslawiec"
         ]
-      }
+      },
+      "beyond": [
+        {
+          "name": "Taryfa 3/4 (poza miastem)",
+          "percent": 100,
+          "percentWhenSurcharged": 200,
+          "distanceOnly": true
+        }
+      ]
     },
     {
       "id": "PL-KLODZKO",
@@ -242496,7 +243048,7 @@
           "timePercent": 0
         }
       ],
-      "note": "오와바 택시 회사 Olavia Taxi가 공시한 요금입니다(기본요금에 처음 1km 포함): 기본 15즈워티, km당 3즈워티, 밤 22~06시와 일요일·공휴일 km당 4.5즈워티, 대기 시간당 50즈워티. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "note": "오와바 택시 회사 Olavia Taxi가 공시한 요금입니다(기본요금에 처음 1km 포함): 기본 15즈워티, km당 3즈워티, 밤 22~06시와 일요일·공휴일 km당 4.5즈워티, 대기 시간당 50즈워티. 시 밖으로 나가면 km당 6즈워티(밤·휴일 9즈워티)로 계산합니다. 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
       "source": "https://taxi.olawa.pl/ceny-taksowek-w-olawie/",
       "verified": "2026-12-21",
       "confidence": "medium",
@@ -242511,7 +243063,15 @@
           "Oława",
           "Olawa"
         ]
-      }
+      },
+      "beyond": [
+        {
+          "name": "Taryfa 3/4 (poza miastem)",
+          "percent": 100,
+          "percentWhenSurcharged": 200,
+          "distanceOnly": true
+        }
+      ]
     },
     {
       "id": "PL-BIALAPODLASKA",
@@ -242692,7 +243252,7 @@
           "baseFare": 10
         }
       ],
-      "note": "니사 택시 회사 Luk Taxi가 공시한 요금입니다(기본요금에 처음 1km 포함): 기본 10즈워티, km당 4즈워티, 밤 22~06시와 일요일·공휴일 km당 6즈워티. 대기 요금은 공시에 없습니다. 밤 시간대와 일요일 요금은 폴란드의 일반 기준으로 보았습니다. 시 밖은 더 비쌉니다(반영하지 않음). 회사 누리집이 2026년 12월에 닫혀 지금 값인지 다시 확인하지 못했습니다. 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "note": "니사 택시 회사 Luk Taxi가 공시한 요금입니다(기본요금에 처음 1km 포함): 기본 10즈워티, km당 4즈워티, 밤 22~06시와 일요일·공휴일 km당 6즈워티. 대기 요금은 공시에 없습니다. 밤 시간대와 일요일 요금은 폴란드의 일반 기준으로 보았습니다. 시 밖으로 나가면 km당 5즈워티(밤·휴일 6즈워티)로 계산합니다(밤 시외 요금은 따로 없어 밤 요금 그대로). 회사 누리집이 2026년 12월에 닫혀 지금 값인지 다시 확인하지 못했습니다. 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
       "source": "https://www.taxinysa.pl/",
       "verified": "2026-12-21",
       "confidence": "low",
@@ -242706,7 +243266,15 @@
         "cities": [
           "Nysa"
         ]
-      }
+      },
+      "beyond": [
+        {
+          "name": "Taryfa 3/4 (poza miastem)",
+          "percent": 25,
+          "percentWhenSurcharged": 50,
+          "distanceOnly": true
+        }
+      ]
     },
     {
       "id": "PL-GIZYCKO",
@@ -242823,7 +243391,7 @@
           "timePercent": 0
         }
       ],
-      "note": "켕트신 택시 회사 Radio Taxi가 공시한 요금입니다: 기본 10즈워티, km당 4즈워티, 밤 22~06시와 일요일·공휴일 km당 4.5즈워티, 대기 시간당 50즈워티. 다른 회사 Euro Taxi는 km당 3즈워티(밤 4즈워티), 대기 시간당 60즈워티입니다. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "note": "켕트신 택시 회사 Radio Taxi가 공시한 요금입니다: 기본 10즈워티, km당 4즈워티, 밤 22~06시와 일요일·공휴일 km당 4.5즈워티, 대기 시간당 50즈워티. 다른 회사 Euro Taxi는 km당 3즈워티(밤 4즈워티), 대기 시간당 60즈워티입니다. 시 밖으로 나가면 km당 5즈워티(밤·휴일 7즈워티)로 계산합니다(같은 도시 다른 회사 Euro Taxi의 시외 요금). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
       "source": "http://radio-taxi.ketrzyn.pl/cennik-g22.html",
       "source2": "https://www.ketrzyntaxi.pl/",
       "verified": "2026-12-21",
@@ -242839,7 +243407,15 @@
           "Kętrzyn",
           "Ketrzyn"
         ]
-      }
+      },
+      "beyond": [
+        {
+          "name": "Taryfa 3/4 (poza miastem)",
+          "percent": 25,
+          "percentWhenSurcharged": 75,
+          "distanceOnly": true
+        }
+      ]
     },
     {
       "id": "PL-ILAWA",
@@ -242930,7 +243506,7 @@
       "timeFare": 0.1,
       "slowSpeedKmh": 13.1,
       "surcharges": [],
-      "note": "치에신 택시 회사 TeleTaxi가 공시한 요금입니다(최소 12즈워티): 기본 9즈워티, km당 4.2즈워티, 대기 시간당 55즈워티. 밤에도 낮과 같고, 주요 공휴일에는 km당 7즈워티입니다. 다른 회사 Taxi Stela는 기본 7즈워티에 하루 종일 km당 5즈워티입니다. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "note": "치에신 택시 회사 TeleTaxi가 공시한 요금입니다(최소 12즈워티): 기본 9즈워티, km당 4.2즈워티, 대기 시간당 55즈워티. 밤에도 낮과 같고, 주요 공휴일에는 km당 7즈워티입니다. 다른 회사 Taxi Stela는 기본 7즈워티에 하루 종일 km당 5즈워티입니다. 시 밖으로 나가면 km당 5즈워티로 계산합니다. 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
       "source": "https://teletaxicieszyn.pl/cennik",
       "source2": "https://taxi.cieszyn.pl/cennik/",
       "verified": "2026-12-22",
@@ -242946,7 +243522,15 @@
           "Cieszyn"
         ]
       },
-      "minFare": 12
+      "minFare": 12,
+      "beyond": [
+        {
+          "name": "Taryfa 3/4 (poza miastem)",
+          "percent": 19.05,
+          "percentWhenSurcharged": 19.05,
+          "distanceOnly": true
+        }
+      ]
     },
     {
       "id": "PL-ZYWIEC",
@@ -242994,7 +243578,7 @@
           "timePercent": 0
         }
       ],
-      "note": "지비에츠 택시 회사 Maxi Taxi가 공시한 요금입니다: 기본 10즈워티, km당 3.5즈워티, 밤 22~06시와 일요일·공휴일 km당 4.5즈워티, 대기 시간당 60즈워티. 다른 회사 Kaban Taxi는 기본 12즈워티, km당 5즈워티(밤 6즈워티)로 더 비쌉니다. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "note": "지비에츠 택시 회사 Maxi Taxi가 공시한 요금입니다: 기본 10즈워티, km당 3.5즈워티, 밤 22~06시와 일요일·공휴일 km당 4.5즈워티, 대기 시간당 60즈워티. 다른 회사 Kaban Taxi는 기본 12즈워티, km당 5즈워티(밤 6즈워티)로 더 비쌉니다. 시 밖으로 나가면 km당 6즈워티(밤·휴일 7.50즈워티)로 계산합니다. 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
       "source": "https://taxi-zywiec.eu/cennik",
       "source2": "https://kabantaxizywiec.com/cennik.html",
       "verified": "2026-12-21",
@@ -243010,7 +243594,15 @@
           "Żywiec",
           "Zywiec"
         ]
-      }
+      },
+      "beyond": [
+        {
+          "name": "Taryfa 3/4 (poza miastem)",
+          "percent": 71.43,
+          "percentWhenSurcharged": 114.29,
+          "distanceOnly": true
+        }
+      ]
     },
     {
       "id": "PL-MIKOLOW",
@@ -243058,7 +243650,7 @@
           "timePercent": 0
         }
       ],
-      "note": "미코우프 택시 회사 Radio Taxi Mikołów가 공시한 요금입니다: 기본 10즈워티, km당 4즈워티, 밤 22~06시와 일요일·공휴일 km당 5즈워티, 대기 시간당 60즈워티. 다른 회사 Lider Taxi는 기본 9즈워티, km당 2.89즈워티로 더 쌉니다. 밤 시간대는 회사가 따로 적지 않아 폴란드의 일반 기준으로 보았습니다. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "note": "미코우프 택시 회사 Radio Taxi Mikołów가 공시한 요금입니다: 기본 10즈워티, km당 4즈워티, 밤 22~06시와 일요일·공휴일 km당 5즈워티, 대기 시간당 60즈워티. 다른 회사 Lider Taxi는 기본 9즈워티, km당 2.89즈워티로 더 쌉니다. 밤 시간대는 회사가 따로 적지 않아 폴란드의 일반 기준으로 보았습니다. 시 밖으로 나가면 km당 5.50즈워티(밤·휴일 7즈워티)로 계산합니다. 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
       "source": "https://www.xn--taxi-mikow-obb16g.pl/",
       "source2": "https://lider-taxi.pl/taxi-mikolow/",
       "verified": "2026-12-21",
@@ -243074,7 +243666,15 @@
           "Mikołów",
           "Mikolow"
         ]
-      }
+      },
+      "beyond": [
+        {
+          "name": "Taryfa 3/4 (poza miastem)",
+          "percent": 37.5,
+          "percentWhenSurcharged": 75,
+          "distanceOnly": true
+        }
+      ]
     },
     {
       "id": "PL-STARACHOWICE",
@@ -243122,7 +243722,7 @@
           "timePercent": 0
         }
       ],
-      "note": "스타라호비체 택시 회사 Plus Taxi가 공시한 요금입니다: 기본 8즈워티, km당 3즈워티, 밤 22~06시와 일요일·공휴일 km당 4.5즈워티, 대기 시간당 50즈워티. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "note": "스타라호비체 택시 회사 Plus Taxi가 공시한 요금입니다: 기본 8즈워티, km당 3즈워티, 밤 22~06시와 일요일·공휴일 km당 4.5즈워티, 대기 시간당 50즈워티. 시 밖으로 나가면 km당 6즈워티(밤·휴일 9즈워티)로 계산합니다. 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
       "source": "https://plus-taxi.pl/cennik/",
       "verified": "2026-12-21",
       "confidence": "medium",
@@ -243137,7 +243737,15 @@
         "cities": [
           "Starachowice"
         ]
-      }
+      },
+      "beyond": [
+        {
+          "name": "Taryfa 3/4 (poza miastem)",
+          "percent": 100,
+          "percentWhenSurcharged": 200,
+          "distanceOnly": true
+        }
+      ]
     },
     {
       "id": "PL-LOWICZ",
@@ -243675,7 +244283,7 @@
           "timePercent": 0
         }
       ],
-      "note": "베이헤로보 택시 회사 Taxi Plus가 공시한 요금입니다(2026년 12월 확인): 기본 14즈워티, km당 3.50즈워티, 밤 22~06시와 일요일·공휴일 km당 5.25즈워티, 대기 시간당 60즈워티. 시 밖(3·4구간)은 km당 7즈워티와 10.50즈워티로 더 비싸며 앱에는 반영하지 않았습니다. 밤 시간대는 폴란드에서 보통 쓰는 시간으로 넣었습니다. 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "note": "베이헤로보 택시 회사 Taxi Plus가 공시한 요금입니다(2026년 12월 확인): 기본 14즈워티, km당 3.50즈워티, 밤 22~06시와 일요일·공휴일 km당 5.25즈워티, 대기 시간당 60즈워티. 시 밖으로 나가면 km당 7즈워티(밤·휴일 10.50즈워티)로 계산합니다. 밤 시간대는 폴란드에서 보통 쓰는 시간으로 넣었습니다. 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
       "source": "https://taxiwejherowo.eu/?page_id=56",
       "verified": "2026-12-22",
       "confidence": "medium",
@@ -243689,7 +244297,15 @@
         "cities": [
           "Wejherowo"
         ]
-      }
+      },
+      "beyond": [
+        {
+          "name": "Taryfa 3/4 (poza miastem)",
+          "percent": 100,
+          "percentWhenSurcharged": 200,
+          "distanceOnly": true
+        }
+      ]
     },
     {
       "id": "PL-SWIECIE",
@@ -243951,7 +244567,7 @@
           "timePercent": 0
         }
       ],
-      "note": "오트보츠크 택시 회사 Ósemka Taxi가 공시한 요금입니다: 기본 9즈워티, km당 2.6즈워티, 밤 22~06시와 일요일·공휴일 km당 3.9즈워티, 대기 시간당 40즈워티. 다른 회사 Taxi Otwock은 기본 20즈워티, km당 3즈워티(밤 4.50즈워티)로 더 비쌉니다. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "note": "오트보츠크 택시 회사 Ósemka Taxi가 공시한 요금입니다: 기본 9즈워티, km당 2.6즈워티, 밤 22~06시와 일요일·공휴일 km당 3.9즈워티, 대기 시간당 40즈워티. 다른 회사 Taxi Otwock은 기본 20즈워티, km당 3즈워티(밤 4.50즈워티)로 더 비쌉니다. 시 밖으로 나가면 km당 5.20즈워티(밤·휴일 7.80즈워티)로 계산합니다. 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
       "source": "http://www.osemkataxi.pl/oferta/",
       "source2": "https://www.taxiotwock.com.pl/home,4,cennik.html",
       "verified": "2026-12-21",
@@ -243966,7 +244582,15 @@
         "cities": [
           "Otwock"
         ]
-      }
+      },
+      "beyond": [
+        {
+          "name": "Taryfa 3/4 (poza miastem)",
+          "percent": 100,
+          "percentWhenSurcharged": 200,
+          "distanceOnly": true
+        }
+      ]
     },
     {
       "id": "PL-PIASECZNO",
@@ -278165,7 +278789,7 @@
       "timeFare": 0.1,
       "slowSpeedKmh": 96.56,
       "surcharges": [],
-      "note": "위스콘신주 워소 택시 회사 Northwoods Cab이 공시한 요금입니다: 워소·리브마운틴·웨스턴 안에서 기본 10달러, 마일당 1달러. 시외로 나가면 기본 10달러에 마일당 2달러입니다(미반영). 추가 승객 1명당 3달러, 들르는 곳은 3달러(5분 포함)이고 그 뒤 1분 1달러입니다. 워소 공항(CWA)은 정액 40달러입니다.",
+      "note": "위스콘신주 워소 택시 회사 Northwoods Cab이 공시한 요금입니다: 워소·리브마운틴·웨스턴 안에서 기본 10달러, 마일당 1달러. 시외로 나가면 기본 10달러에 마일당 2달러이고, 앱도 시외 구간을 마일당 2달러로 계산합니다. 추가 승객 1명당 3달러, 들르는 곳은 3달러(5분 포함)이고 그 뒤 1분 1달러입니다. 워소 공항(CWA)은 정액 40달러입니다.",
       "source": "https://northwoodscab.com/",
       "verified": "2026-12-22",
       "confidence": "medium",
@@ -278182,7 +278806,14 @@
           "Rothschild"
         ],
         "exclude": []
-      }
+      },
+      "beyond": [
+        {
+          "name": "Outside the Wausau area",
+          "percent": 100,
+          "distanceOnly": true
+        }
+      ]
     },
     {
       "id": "US-SOUTHLAKETAHOE",
@@ -286187,7 +286818,7 @@
           "timePercent": 0
         }
       ],
-      "note": "올쿠시 택시 회사 tele TAXI의 공시 요금입니다(2026년 12월 확인): 기본 10즈워티, km당 2.50즈워티, 밤 22~06시와 일요일·공휴일 km당 3.50즈워티. 시내는 보통 15~25즈워티라고 안내합니다. 대기 요금은 공시에 없어 넣지 않았습니다. 시 밖은 더 비쌉니다(반영하지 않음). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "note": "올쿠시 택시 회사 tele TAXI의 공시 요금입니다(2026년 12월 확인): 기본 10즈워티, km당 2.50즈워티, 밤 22~06시와 일요일·공휴일 km당 3.50즈워티. 시내는 보통 15~25즈워티라고 안내합니다. 대기 요금은 공시에 없어 넣지 않았습니다. 시 밖으로 나가면 km당 5즈워티(밤·휴일 7즈워티)로 계산합니다(회사가 돌아가는 길 값도 받는다고 해 두 배로 보았습니다). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
       "source": "https://teletaxiolkusz.pl/cennik/",
       "verified": "2026-12-22",
       "confidence": "medium",
@@ -286201,7 +286832,15 @@
         "cities": [
           "Olkusz"
         ]
-      }
+      },
+      "beyond": [
+        {
+          "name": "Taryfa 3/4 (poza miastem)",
+          "percent": 100,
+          "percentWhenSurcharged": 180,
+          "distanceOnly": true
+        }
+      ]
     },
     {
       "id": "PL-KATYWROCLAWSKIE",
@@ -312470,7 +313109,7 @@
           "timePercent": 0
         }
       ],
-      "note": "스타로가르트 그단스키 택시 요금의 참고용 값입니다. StarTaxi 공시: 기본 8즈워티, km당 4.60즈워티, 대기 시간당 50즈워티, 비싼 단계는 6.90·9.20·13.80즈워티. 앱은 6.90즈워티를 밤 22~06시와 일요일·공휴일에 적용합니다. 다른 택시는 2019년 공시로 기본 8즈워티, km당 3즈워티(밤·휴일 4.50즈워티)입니다. 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "note": "스타로가르트 그단스키 택시 요금의 참고용 값입니다. StarTaxi 공시: 기본 8즈워티, km당 4.60즈워티, 대기 시간당 50즈워티, 비싼 단계는 6.90·9.20·13.80즈워티. 앱은 6.90즈워티를 밤 22~06시와 일요일·공휴일에 적용합니다. 다른 택시는 2019년 공시로 기본 8즈워티, km당 3즈워티(밤·휴일 4.50즈워티)입니다. 시 밖으로 나가면 km당 9.20즈워티(밤·휴일 13.80즈워티)로 계산합니다. 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
       "source": "https://startaxi.pl/",
       "source2": "https://taxistarogard.wixsite.com/taxi/our-services",
       "verified": "2026-12-22",
@@ -312485,7 +313124,15 @@
         "cities": [
           "Starogard Gdański"
         ]
-      }
+      },
+      "beyond": [
+        {
+          "name": "Taryfa 3/4 (poza miastem)",
+          "percent": 100,
+          "percentWhenSurcharged": 200,
+          "distanceOnly": true
+        }
+      ]
     },
     {
       "id": "PL-TOMASZOWLUB",
@@ -312937,7 +313584,7 @@
           "timePercent": 0
         }
       ],
-      "note": "다르워보 택시 회사 Lex Taxi의 공시 요금입니다(2026년 12월 확인): 기본 12즈워티, 1구역 평일 06~22시 km당 4즈워티, 밤과 일요일·공휴일 km당 6즈워티, 시간 요금 1분당 1즈워티. 2구역은 km당 8즈워티(밤·휴일 12즈워티)이고, 더 먼 곳은 미리 값을 정합니다. 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "note": "다르워보 택시 회사 Lex Taxi의 공시 요금입니다(2026년 12월 확인): 기본 12즈워티, 1구역 평일 06~22시 km당 4즈워티, 밤과 일요일·공휴일 km당 6즈워티, 시간 요금 1분당 1즈워티. 2구역(시 밖으로 봄)은 km당 8즈워티(밤·휴일 12즈워티)로 계산하고, 더 먼 곳은 미리 값을 정합니다. 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
       "source": "https://lextaxidarlowo.pl/",
       "verified": "2026-12-22",
       "confidence": "low",
@@ -312952,7 +313599,15 @@
           "Darłowo",
           "Darłówko"
         ]
-      }
+      },
+      "beyond": [
+        {
+          "name": "Taryfa 3/4 (poza miastem)",
+          "percent": 100,
+          "percentWhenSurcharged": 200,
+          "distanceOnly": true
+        }
+      ]
     },
     {
       "id": "PL-USTRON",
