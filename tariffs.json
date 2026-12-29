@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 743,
+  "version": 744,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -193975,7 +193975,7 @@
       "note": "클루지나포카 택시 요금입니다(2026-11-06 기준). 기본 4.78레우, km당 4.78레우, 대기 시간당 47.80레우입니다. 22~6시 기본 5.62레우, km당 5.62레우. 시의회가 정한 최고 요금입니다. 회사에 따라 더 쌀 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
       "source": "https://viacluj.tv/scumpiri-la-taxi-in-cluj-napoca-consiliul-local-a-aprobat-noile-tarife-maxime-pe-kilometru/",
       "effective": "2026-11-06",
-      "verified": "2026-12-16",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -193983,7 +193983,6 @@
         ],
         "cities": [
           "Cluj-Napoca",
-          "Florești",
           "Cluj"
         ]
       }
@@ -246226,6 +246225,608 @@
           "Topliţa",
           "Toplita",
           "Maroshévíz"
+        ]
+      }
+    },
+    {
+      "id": "RO-PREDEAL",
+      "country": "RO",
+      "region": "프레데알",
+      "regionEn": "PREDEAL",
+      "population": 5615,
+      "lat": 45.5,
+      "lng": 25.56667,
+      "radiusKm": 6,
+      "currency": "RON",
+      "symbol": "lei",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 7.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 1.33,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 0.48,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 10,
+      "surcharges": [
+        {
+          "name": "Noapte",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 13.33,
+          "baseFare": 8.5,
+          "timePercent": 13.33
+        }
+      ],
+      "note": "프레데알 택시 회사(Raven Taxi)가 2026년 12월 23일에 공시한 요금입니다: 낮 km당 6.00레우(2026년 12월 27일~2027년 1월 11일은 7.50레우), 밤 km당 8.50레우. 시의회가 2026년 8월에 정한 최고 요금은 낮 7.50레우, 밤 9.00레우입니다. 기본요금은 km 요금과 같게, 대기 요금은 시간당 km 요금의 10배로 보았습니다(루마니아에서 흔한 방식). 밤은 22~6시입니다. 차 문에 적힌 값을 확인하세요.",
+      "source": "https://taxipredeal.com/tarife-taxi-predeal.html",
+      "source2": "https://www.primaria-predeal.ro/hcl-141-03-08-2026/",
+      "effective": "2026-12-27",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Brașov County",
+          "Brasov County",
+          "Brașov"
+        ],
+        "cities": [
+          "Predeal"
+        ]
+      },
+      "upcoming": [
+        {
+          "effective": "2027-01-12",
+          "set": {
+            "baseFare": 6,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 1.67,
+                "fare": 0.01
+              }
+            ],
+            "timeUnitSec": 0.6,
+            "surcharges": [
+              {
+                "name": "Noapte",
+                "startHour": 22,
+                "endHour": 6,
+                "percent": 41.67,
+                "baseFare": 8.5,
+                "timePercent": 41.67
+              }
+            ],
+            "note": "프레데알 택시 회사(Raven Taxi)가 2026년 12월 23일에 공시한 요금입니다: 낮 km당 6.00레우(2026년 12월 27일~2027년 1월 11일은 7.50레우), 밤 km당 8.50레우. 시의회가 2026년 8월에 정한 최고 요금은 낮 7.50레우, 밤 9.00레우입니다. 기본요금은 km 요금과 같게, 대기 요금은 시간당 km 요금의 10배로 보았습니다(루마니아에서 흔한 방식). 밤은 22~6시입니다. 차 문에 적힌 값을 확인하세요."
+          }
+        }
+      ]
+    },
+    {
+      "id": "RO-SINAIA",
+      "country": "RO",
+      "region": "시나이아",
+      "regionEn": "SINAIA",
+      "population": 11918,
+      "lat": 45.35,
+      "lng": 25.55,
+      "radiusKm": 6,
+      "currency": "RON",
+      "symbol": "lei",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 1.67,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 0.6,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 10,
+      "surcharges": [
+        {
+          "name": "Noapte",
+          "startHour": 22,
+          "endHour": 7,
+          "percent": 33.33,
+          "baseFare": 8,
+          "timePercent": 33.33
+        }
+      ],
+      "note": "시나이아 시의회가 2024년 8월에 정한 택시 최고 요금입니다: 낮(7~22시) km당 6.00레우, 밤(22~7시) km당 8.00레우. 그 뒤의 새 결정은 찾지 못했고, 회사에 따라 이보다 쌀 수 있습니다. 기본요금은 km 요금과 같게, 대기 요금은 시간당 km 요금의 10배로 보았습니다(루마니아에서 흔한 방식). 차 문에 적힌 값을 확인하세요.",
+      "source": "https://www.primaria-sinaia.ro/2024/09/09/hotararea-nr-89-din-29-08-2024-modificarea-tarifelor-maximale-de-distanta-lei-km-pentru-serviciului-transport-cu-autoturisme-in-regim-de-taxi-si-in-regim-de-inchiriere-in-orasul-sinaia-consiliul-loca/",
+      "effective": "2024-08-29",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Prahova County",
+          "Prahova"
+        ],
+        "cities": [
+          "Sinaia"
+        ]
+      }
+    },
+    {
+      "id": "RO-FLORESTI-CLUJ",
+      "country": "RO",
+      "region": "플로레슈티(클루지)",
+      "regionEn": "FLORESTI",
+      "population": 7397,
+      "lat": 46.74574,
+      "lng": 23.49375,
+      "radiusKm": 3.5,
+      "currency": "RON",
+      "symbol": "lei",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.99,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 2.51,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 0.9,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 10,
+      "surcharges": [
+        {
+          "name": "Noapte",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 10.03,
+          "baseFare": 4.39,
+          "timePercent": 10.03
+        }
+      ],
+      "note": "플로레슈티(클루지나포카 옆)가 2025년 9월부터 쓰려고 만든 택시 요금안입니다: 기본 3.99레우(밤 4.39), 낮 km당 3.99레우, 밤 km당 4.39레우, 대기 시간당 낮 39.90레우·밤 43.90레우. 시의회가 그대로 통과시켰는지는 확인하지 못했습니다. 클루지나포카 택시를 타면 요금이 더 비쌉니다. 밤은 22~6시로 계산합니다. 차 문에 적힌 값을 확인하세요.",
+      "source": "https://floresticluj.ro/wp-content/uploads/bsk-pdf-manager/2025/08/Proiect-de-hotarare-100-2025.pdf",
+      "effective": "2025-09-01",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Cluj County",
+          "Cluj"
+        ],
+        "cities": [
+          "Florești",
+          "Floreşti",
+          "Floresti",
+          "Szászfenes"
+        ]
+      }
+    },
+    {
+      "id": "RO-AIUD",
+      "country": "RO",
+      "region": "아이우드",
+      "regionEn": "AIUD",
+      "population": 28341,
+      "lat": 46.31006,
+      "lng": 23.72128,
+      "radiusKm": 6,
+      "currency": "RON",
+      "symbol": "lei",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.75,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 2.11,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 0.76,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 10,
+      "surcharges": [
+        {
+          "name": "Noapte",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 15.79,
+          "baseFare": 5.5,
+          "timePercent": 15.79
+        }
+      ],
+      "note": "아이우드 시의회가 2023년에 정한 택시 최고 요금입니다: 기본 4.75레우(밤 5.50), 낮 km당 4.75레우, 밤 km당 5.50레우, 대기 시간당 낮 47.50레우·밤 55레우. 회사는 낮 2.50레우, 밤 3.00레우까지 싸게 받을 수 있고, 그 뒤의 새 결정은 찾지 못했습니다. 밤은 22~6시로 계산합니다. 차 문에 적힌 값을 확인하세요.",
+      "source": "https://cityalert.aiud.ro/Registratura/DetaliuHCL?nr=6&an=2023",
+      "effective": "2023",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Alba County",
+          "Alba"
+        ],
+        "cities": [
+          "Aiud",
+          "Nagyenyed"
+        ]
+      }
+    },
+    {
+      "id": "RO-SEBES",
+      "country": "RO",
+      "region": "세베슈",
+      "regionEn": "SEBES",
+      "population": 27246,
+      "lat": 45.95646,
+      "lng": 23.571,
+      "radiusKm": 6,
+      "currency": "RON",
+      "symbol": "lei",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.75,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 2.11,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 0.76,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 10,
+      "surcharges": [
+        {
+          "name": "Noapte",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 5.26,
+          "baseFare": 5,
+          "timePercent": 5.26
+        }
+      ],
+      "note": "세베슈 시의회가 2022년 6월에 정한 택시 최고 요금입니다(시 안팎 같음): 기본 4.75레우(밤 5.00), 낮 km당 4.75레우, 밤 km당 5.00레우, 대기 시간당 낮 47.50레우·밤 50레우. 그 뒤의 새 금액은 찾지 못했고, 회사에 따라 이보다 쌀 수 있습니다. 밤은 22~6시로 계산합니다. 차 문에 적힌 값을 확인하세요.",
+      "source": "https://www.primariasebes.ro/wp-content/uploads/2022/07/hcl-155.pdf",
+      "effective": "2022-06-30",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Alba County",
+          "Alba"
+        ],
+        "cities": [
+          "Sebeș",
+          "Sebeş",
+          "Sebes"
+        ]
+      }
+    },
+    {
+      "id": "RO-REGHIN",
+      "country": "RO",
+      "region": "레긴",
+      "regionEn": "REGHIN",
+      "lat": 46.7742,
+      "lng": 24.70216,
+      "radiusKm": 6,
+      "currency": "RON",
+      "symbol": "lei",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 6,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 1.67,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 0.6,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 10,
+      "surcharges": [
+        {
+          "name": "Noapte",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 9,
+          "timePercent": 50
+        }
+      ],
+      "note": "레긴 시의회가 2023년 1월에 정한 택시 최고 요금입니다: 기본 6.00레우, 낮 km당 6.00레우, 대기 시간당 60레우이고, 밤(22~6시)에는 낮보다 최대 50% 비싸게 받을 수 있습니다. 앱은 밤에 이 최고값을 씁니다. 실제로는 이보다 쌀 수 있습니다. 차 문에 적힌 값을 확인하세요.",
+      "source": "https://www.primariareghin.ro//ro/consiliul-local/hotararile-consiliului-local-reghin/detalii/hotararea-nr-21-2-11351",
+      "effective": "2023-01-26",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Mureș County",
+          "Mures County",
+          "Mureș"
+        ],
+        "cities": [
+          "Reghin",
+          "Szászrégen"
+        ]
+      }
+    },
+    {
+      "id": "RO-ORASTIE",
+      "country": "RO",
+      "region": "오러슈티에",
+      "regionEn": "ORASTIE",
+      "population": 20763,
+      "lat": 45.83333,
+      "lng": 23.2,
+      "radiusKm": 6,
+      "currency": "RON",
+      "symbol": "lei",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4.8,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 2.08,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 0.75,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 10,
+      "surcharges": [
+        {
+          "name": "Noapte",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 7.2,
+          "timePercent": 50
+        }
+      ],
+      "note": "오러슈티에 시가 2026년 6월에 내놓은 택시 최고 요금안입니다(9월 1일부터 쓰는 것으로 적혀 있음): 기본 4.80레우, 낮 km당 4.80레우, 밤 km당 최고 7.20레우, 대기 요금은 시간당 km 요금의 10배. 시의회가 그대로 통과시켰는지는 확인하지 못했고, 실제로는 이보다 쌀 수 있습니다. 밤은 22~6시로 계산합니다. 차 문에 적힌 값을 확인하세요.",
+      "source": "https://www.orastie.info.ro/portal/hunedoara/orastie/portal.nsf/AllByUNID/Proiecte-HCL-0000AE4A",
+      "effective": "2026-09-01",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Hunedoara County",
+          "Hunedoara"
+        ],
+        "cities": [
+          "Orăștie",
+          "Orăştie",
+          "Orastie"
+        ]
+      }
+    },
+    {
+      "id": "RO-COMANESTI",
+      "country": "RO",
+      "region": "코머네슈티",
+      "regionEn": "COMANESTI",
+      "population": 23729,
+      "lat": 46.42135,
+      "lng": 26.43645,
+      "radiusKm": 6,
+      "currency": "RON",
+      "symbol": "lei",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.73,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 2.68,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 0.97,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 10,
+      "surcharges": [
+        {
+          "name": "Noapte",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50.13,
+          "baseFare": 5.6,
+          "timePercent": 50.13
+        }
+      ],
+      "note": "코머네슈티 시의회가 2022년 4월에 정한 택시 최고 요금입니다: 낮(6~22시) km당 3.73레우, 밤(22~6시) km당 5.60레우. 그 뒤의 새 결정은 찾지 못했고, 실제로는 이보다 쌀 수 있습니다. 기본요금은 km 요금과 같게, 대기 요금은 시간당 km 요금의 10배로 보았습니다(루마니아에서 흔한 방식). 차 문에 적힌 값을 확인하세요.",
+      "source": "https://www.primariacomanesti.ro/docs/hotarari/2022/hcl-086-19.04.2022.pdf",
+      "effective": "2022-04-19",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Bacău County",
+          "Bacau County",
+          "Bacău"
+        ],
+        "cities": [
+          "Comănești",
+          "Comăneşti",
+          "Comanesti"
+        ],
+        "exclude": [
+          "Coman"
+        ]
+      }
+    },
+    {
+      "id": "RO-MOINESTI",
+      "country": "RO",
+      "region": "모이네슈티",
+      "regionEn": "MOINESTI",
+      "population": 23981,
+      "lat": 46.47523,
+      "lng": 26.48907,
+      "radiusKm": 6,
+      "currency": "RON",
+      "symbol": "lei",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.85,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 2.6,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 0.94,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 10,
+      "surcharges": [
+        {
+          "name": "Noapte",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50.13,
+          "baseFare": 5.78,
+          "timePercent": 50.13
+        }
+      ],
+      "note": "모이네슈티 시가 2024년 7월에 내놓은 택시 최고 요금안입니다: 낮 km당 3.85레우이고, 밤에는 낮보다 최대 50% 비싸게 받을 수 있습니다. 앱은 밤에 이 최고값을 씁니다. 시의회가 그대로 통과시켰는지는 확인하지 못했고, 실제로는 이보다 쌀 수 있습니다. 기본요금은 km 요금과 같게, 대기 요금은 시간당 km 요금의 10배로 보았습니다(루마니아에서 흔한 방식). 밤은 22~6시로 계산합니다. 차 문에 적힌 값을 확인하세요.",
+      "source": "https://moinesti.ro/wp-content/uploads/2024/07/Proiect-de-Hotarare.pdf",
+      "effective": "2024-07",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Bacău County",
+          "Bacau County",
+          "Bacău"
+        ],
+        "cities": [
+          "Moinești",
+          "Moineşti",
+          "Moinesti"
+        ]
+      }
+    },
+    {
+      "id": "RO-CALAFAT",
+      "country": "RO",
+      "region": "칼라파트",
+      "regionEn": "CALAFAT",
+      "population": 18643,
+      "lat": 43.99069,
+      "lng": 22.93328,
+      "radiusKm": 6,
+      "currency": "RON",
+      "symbol": "lei",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.8,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 3.57,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.29,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 10,
+      "surcharges": [
+        {
+          "name": "Noapte",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 4.2,
+          "timePercent": 50
+        }
+      ],
+      "note": "칼라파트 시의회가 2022년 1월에 정한 택시 요금입니다: 기본 2.80레우, 낮 km당 2.80레우, 대기 시간당 28레우이고, 밤(22~6시)에는 낮보다 최대 50% 비싸게 받을 수 있습니다. 앱은 밤에 이 최고값을 씁니다. 그 뒤 올랐을 수 있습니다. 차 문에 적힌 값을 확인하세요.",
+      "source": "https://municipiulcalafat.ro/wp-content/uploads/2022/02/HCL-7-din-31.01.2022-privind-aprobarea-majorarii-tarifului-de-activitate-serviciu-de-transport-in-regim-de-TAXI-la-nivelul-UAT-Calafat.pdf",
+      "effective": "2022-01-31",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Dolj County",
+          "Dolj"
+        ],
+        "cities": [
+          "Calafat"
+        ]
+      }
+    },
+    {
+      "id": "RO-SIGHET",
+      "country": "RO",
+      "region": "시게투마르마치에이",
+      "regionEn": "SIGHETU MARMATIEI",
+      "population": 40653,
+      "lat": 47.93195,
+      "lng": 23.88603,
+      "radiusKm": 7,
+      "currency": "RON",
+      "symbol": "lei",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.79,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 2.64,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 0.95,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 10,
+      "surcharges": [
+        {
+          "name": "Noapte",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 13.19,
+          "baseFare": 4.29,
+          "timePercent": 13.19
+        }
+      ],
+      "note": "시게투마르마치에이 택시 회사(ProTaxi) 공시 요금입니다(2026년 12월 확인, 시행일은 적혀 있지 않음): 낮 km당 3.79레우, 밤 km당 4.29레우. 기본요금은 km 요금과 같게, 대기 요금은 시간당 km 요금의 10배로 보았습니다(루마니아에서 흔한 방식). 밤은 22~6시로 계산합니다. 차 문에 적힌 값을 확인하세요.",
+      "source": "https://www.protaxisighet.ro/",
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Maramureș County",
+          "Maramures County",
+          "Maramureș"
+        ],
+        "cities": [
+          "Sighetu Marmației",
+          "Sighetu Marmaţiei",
+          "Sighetu Marmatiei",
+          "Sighet",
+          "Máramarossziget"
         ]
       }
     },
