@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 749,
+  "version": 750,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -175574,7 +175574,7 @@
       "id": "CA-STJOHNS",
       "country": "CA",
       "region": "세인트존스",
-      "regionEn": "ST  JOHN S",
+      "regionEn": "ST. JOHN'S",
       "population": 110525,
       "lat": 47.5649,
       "lng": -52.7093,
@@ -175582,31 +175582,305 @@
       "currency": "CAD",
       "symbol": "$",
       "decimals": 2,
-      "baseFare": 3.92,
+      "baseFare": 4.5,
       "baseDistanceM": 100,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 45.87,
-          "fare": 0.1
+          "unitM": 100,
+          "fare": 0.25
         }
       ],
-      "timeUnitSec": 10.22,
-      "timeFare": 0.1,
-      "slowSpeedKmh": 16.16,
+      "timeUnitSec": 22.22,
+      "timeFare": 0.25,
+      "slowSpeedKmh": 16.2,
       "surcharges": [],
-      "note": "세인트존스 택시 요금입니다. 기본 3.92캐나다 달러(100m 포함), km당 2.18캐나다 달러, 대기 시간당 35.22캐나다 달러입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://taxirates.ca/st-johns.html",
-      "verified": "2026-12-17",
-      "confidence": "medium",
+      "note": "세인트존스 시 택시 조례(1462호) 별표 A의 요금입니다. 조례에는 세금 전 값으로 처음 100m 3.92달러, 100m마다 0.218달러, 대기 시간당 35.22달러가 적혀 있고, 판매세 15%를 더해 미터에 표시할 수 있습니다. 그래서 손님이 내는 값은 시가 발표한 대로 처음 100m 4.50달러, km당 2.50달러, 대기 시간당 40.50달러이며 앱도 이 값으로 셈합니다. 마운트펄 시 규정도 같은 금액입니다(세금 포함).",
+      "source": "https://apps.stjohns.ca/bylaws.nsf/nwByLawNum/1462",
+      "verified": "2026-12-22",
+      "confidence": "high",
       "match": {
         "regions": [
-          "Newfoundland and Labrador"
+          "Newfoundland and Labrador",
+          "Newfoundland",
+          "Terre-Neuve-et-Labrador"
         ],
         "cities": [
           "St. John's",
           "Mount Pearl",
+          "Conception Bay South",
+          "Torbay",
+          "Portugal Cove-St. Philip's",
+          "Bay Roberts",
+          "Carbonear",
+          "Clarenville"
+        ]
+      },
+      "effective": "2022-01-03"
+    },
+    {
+      "id": "CA-PARADISE",
+      "country": "CA",
+      "region": "패러다이스",
+      "regionEn": "PARADISE",
+      "population": 22957,
+      "lat": 47.52909,
+      "lng": -52.88136,
+      "radiusKm": 6,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.25,
+      "baseDistanceM": 143,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 142.86,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 30.1,
+      "timeFare": 0.25,
+      "slowSpeedKmh": 17.09,
+      "surcharges": [],
+      "note": "패러다이스 읍 택시 규정 별표 A의 요금입니다: 처음 7분의 1km 3.25캐나다달러, 그 뒤 7분의 1km마다 0.25달러(km당 1.75달러), 대기 시간당 29.90달러. 읍 안과 읍 경계 밖 1.5km까지는 이 표 그대로 받아야 합니다. 장보기 봉투가 3개를 넘으면 0.50달러를 더할 수 있습니다(반영하지 않음). 오래된 규정이지만 읍 누리집에 현행으로 올라 있습니다. 세인트존스에서 타면 세인트존스 요금입니다.",
+      "source": "https://www.paradise.ca/government-engage/by-laws/taxi-regulations/",
+      "effective": "2013",
+      "confidence": "medium",
+      "verified": "2026-12-22",
+      "match": {
+        "regions": [
+          "Newfoundland and Labrador",
+          "Newfoundland",
+          "Terre-Neuve-et-Labrador"
+        ],
+        "cities": [
           "Paradise"
+        ]
+      }
+    },
+    {
+      "id": "CA-GRANDFALLSWINDSOR",
+      "country": "CA",
+      "region": "그랜드폴스윈저",
+      "regionEn": "GRAND FALLS-WINDSOR",
+      "population": 13853,
+      "lat": 48.93324,
+      "lng": -55.66492,
+      "radiusKm": 12,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "그랜드폴스윈저 읍 택시 규정 별표 A의 요금입니다(2018년 6월 19일 의회 개정): 출발 4.00캐나다달러, 0.1km마다 0.25달러(km당 2.50달러). 규정에 대기 요금이 적혀 있지 않아 서 있는 시간은 셈하지 않습니다. 이보다 새로운 결정은 찾지 못했습니다.",
+      "source": "https://grandfallswindsor.com/town-hall/by-laws/taxi-regulations/",
+      "effective": "2018-06-19",
+      "confidence": "medium",
+      "verified": "2026-12-22",
+      "match": {
+        "regions": [
+          "Newfoundland and Labrador",
+          "Newfoundland",
+          "Terre-Neuve-et-Labrador"
+        ],
+        "cities": [
+          "Grand Falls-Windsor",
+          "Bishop's Falls",
+          "Lewisporte"
+        ]
+      }
+    },
+    {
+      "id": "CA-GANDER",
+      "country": "CA",
+      "region": "갠더",
+      "regionEn": "GANDER",
+      "population": 11880,
+      "lat": 48.95624,
+      "lng": -54.61647,
+      "radiusKm": 8,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 8,
+      "baseDistanceM": 2500,
+      "distanceTiers": [
+        {
+          "uptoM": 3000,
+          "unitM": 500,
+          "fare": 4
+        },
+        {
+          "uptoM": 5000,
+          "unitM": 2000,
+          "fare": 3
+        },
+        {
+          "uptoM": null,
+          "unitM": 1000000,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "갠더 읍 택시 규정(2022년) 별표 A의 구역 정액 요금입니다(1~4명): 같은 구역 안 8캐나다달러, 다른 구역으로 가면 12달러, 공항은 어느 구역에서든 15달러. 구역은 1구역(시내)과 2구역(서쪽)입니다. 앱은 구역을 알 수 없어 2.5km까지 8달러, 3km부터 12달러, 5km부터 15달러로 어림합니다. 기다리는 시간은 5분에 2달러, 시간당 25달러이며 반영하지 않았습니다. 읍 밖은 타기 전에 값을 정하세요.",
+      "source": "https://www.gander.ca/media/idwf0yeb/taxi-and-limousine-regulations-2022.pdf",
+      "effective": "2022",
+      "confidence": "medium",
+      "verified": "2026-12-22",
+      "match": {
+        "regions": [
+          "Newfoundland and Labrador",
+          "Newfoundland",
+          "Terre-Neuve-et-Labrador"
+        ],
+        "cities": [
+          "Gander"
+        ]
+      },
+      "beyond": [
+        {
+          "name": "Outside the town (agreed fare)",
+          "negotiated": true
+        }
+      ]
+    },
+    {
+      "id": "CA-DEERLAKE",
+      "country": "CA",
+      "region": "디어레이크",
+      "regionEn": "DEER LAKE",
+      "population": 5319,
+      "lat": 49.16671,
+      "lng": -57.43163,
+      "radiusKm": 12,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 9,
+      "baseDistanceM": 3500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 62.5,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "디어레이크 읍 택시 조례(2026년 5월 11일 시행)의 정액 요금입니다(세금 포함): 읍 안 9캐나다달러, 공항-읍내 12달러, 읍내에서 리드빌 20달러, 코맥 30~40달러. 목적지마다 값이 정해져 있어 앱은 3.5km까지 9달러, 그 뒤 km당 1.60달러로 표와 비슷하게 어림합니다. 대기는 처음 5분 무료, 그 뒤 1분에 1달러, 중간에 들르면 2달러, 12월 24·25일은 2달러를 더하며 반영하지 않았습니다.",
+      "source": "https://deerlake.ca/wp-content/uploads/2026/05/TOWN-OF-DEER-LAKE-TAXI-BY.pdf",
+      "effective": "2026-05-11",
+      "confidence": "medium",
+      "verified": "2026-12-22",
+      "match": {
+        "regions": [
+          "Newfoundland and Labrador",
+          "Newfoundland",
+          "Terre-Neuve-et-Labrador"
+        ],
+        "cities": [
+          "Deer Lake",
+          "Reidville",
+          "Cormack"
+        ]
+      }
+    },
+    {
+      "id": "CA-LABRADORCITY",
+      "country": "CA",
+      "region": "래브라도시티",
+      "regionEn": "LABRADOR CITY",
+      "population": 7220,
+      "lat": 52.94626,
+      "lng": -66.91137,
+      "radiusKm": 5,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 7.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 33.33,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 9.09,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 13.2,
+      "surcharges": [],
+      "note": "래브라도시티 읍의회가 2026년 5월 13일에 고친 택시 요금표입니다(세금 포함): 기본 7.50캐나다달러, km당 3.00달러, 손님이 부탁한 대기는 1분에 0.66달러. 공항은 정액 30달러, 퍼먼트 110달러, 마운트라이트 160달러이며 정액은 반영하지 않았습니다. 같은 표에 25분의 1km마다 0.10달러(km당 2.50달러)와 대기 75달러라는 줄도 함께 있어 원문이 서로 맞지 않으므로 등급은 중간입니다.",
+      "source": "https://labradorwest.com/labrador-city/wp-content/uploads/sites/2/2026/05/Schedule-F-Amended-May-13-2026_Taxi-Rates.pdf",
+      "effective": "2026-05-13",
+      "confidence": "medium",
+      "verified": "2026-12-22",
+      "match": {
+        "regions": [
+          "Newfoundland and Labrador",
+          "Newfoundland",
+          "Terre-Neuve-et-Labrador"
+        ],
+        "cities": [
+          "Labrador City"
+        ]
+      }
+    },
+    {
+      "id": "CA-WABUSH",
+      "country": "CA",
+      "region": "와부시",
+      "regionEn": "WABUSH",
+      "population": 1964,
+      "lat": 52.90015,
+      "lng": -66.86541,
+      "radiusKm": 4,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 6.1,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 40,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 9.11,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 15.8,
+      "surcharges": [],
+      "note": "와부시 읍 택시 조례(2025년 7월 24일) 별표 A의 요금입니다: 기본 6.10캐나다달러, 25분의 1km마다 0.10달러(km당 2.50달러), 손님이 부탁한 대기는 1분에 0.66달러(시간당 39.50달러). 공항은 정액 21달러, 퍼먼트 90달러, 마운트라이트 140달러이며 정액은 반영하지 않았습니다. 이웃 래브라도시티는 2026년 5월에 기본 7.50달러, 공항 30달러로 올렸으니 타기 전에 확인하세요.",
+      "source": "https://labradorwest.com/wabush/wp-content/uploads/sites/3/2026/02/Taxi-ByLaw-1.pdf",
+      "effective": "2025-07-24",
+      "confidence": "high",
+      "verified": "2026-12-22",
+      "match": {
+        "regions": [
+          "Newfoundland and Labrador",
+          "Newfoundland",
+          "Terre-Neuve-et-Labrador"
+        ],
+        "cities": [
+          "Wabush"
         ]
       }
     },
@@ -175722,6 +175996,53 @@
         ],
         "cities": [
           "Barrie"
+        ]
+      }
+    },
+    {
+      "id": "CA-GEORGINA",
+      "country": "CA",
+      "region": "조지나(케직)",
+      "regionEn": "GEORGINA (KESWICK)",
+      "population": 21000,
+      "lat": 44.25011,
+      "lng": -79.46632,
+      "radiusKm": 12,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 135,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 135,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 36,
+      "timeFare": 0.25,
+      "slowSpeedKmh": 13.5,
+      "surcharges": [],
+      "note": "조지나 읍(케직·서턴) 영업 허가 조례(2002-0169호) 별표 C의 미터 요금입니다(세금 포함): 처음 135m 3.00캐나다달러, 그 뒤 135m마다 0.25달러(km당 약 1.85달러), 대기 시간당 25달러. 읍 누리집에 현행으로 올라 있지만 오래된 조례라 실제 요금은 더 비쌀 수 있습니다. 타기 전에 확인하세요.",
+      "source": "https://www.georgina.ca/sites/default/files/page_assets/2002-0169_licensing_by-law_0.pdf",
+      "effective": "2002",
+      "confidence": "low",
+      "verified": "2026-12-22",
+      "match": {
+        "regions": [
+          "Ontario"
+        ],
+        "cities": [
+          "Georgina",
+          "Keswick",
+          "Sutton",
+          "Sutton West",
+          "Jackson's Point",
+          "Pefferlaw"
+        ],
+        "exclude": [
+          "Sutton Mills"
         ]
       }
     },
@@ -175848,7 +176169,93 @@
           "Ontario"
         ],
         "cities": [
-          "Windsor"
+          "Windsor",
+          "LaSalle",
+          "Lakeshore",
+          "Essex"
+        ],
+        "exclude": [
+          "Lakeshore Village",
+          "Lakeshore North-Conservation"
+        ]
+      }
+    },
+    {
+      "id": "CA-AMHERSTBURG",
+      "country": "CA",
+      "region": "앰허스트버그",
+      "regionEn": "AMHERSTBURG",
+      "population": 13910,
+      "lat": 42.10009,
+      "lng": -83.09985,
+      "radiusKm": 8,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 66.7,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.17
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 0.22,
+      "slowSpeedKmh": 7.76,
+      "surcharges": [],
+      "note": "앰허스트버그 읍 택시 조례 별표 A의 요금입니다(2023년 11월 27일 개정, 세금 포함): 처음 15분의 1km 3.50캐나다달러, 그 뒤 0.1km마다 0.17달러(km당 1.70달러), 대기 1분에 0.22달러. 트렁크 짐은 하나에 0.25~0.50달러를 더할 수 있습니다(반영하지 않음). 시간으로 빌리면 시간당 25달러입니다.",
+      "source": "https://www.amherstburg.ca/media/rvyllepj/2023-091-taxicab-by-law-rm.pdf",
+      "effective": "2023-11-27",
+      "confidence": "high",
+      "verified": "2026-12-22",
+      "match": {
+        "regions": [
+          "Ontario"
+        ],
+        "cities": [
+          "Amherstburg"
+        ]
+      }
+    },
+    {
+      "id": "CA-TECUMSEH",
+      "country": "CA",
+      "region": "테컴세",
+      "regionEn": "TECUMSEH",
+      "population": 23229,
+      "lat": 42.316,
+      "lng": -82.884,
+      "radiusKm": 5,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.8,
+      "baseDistanceM": 105,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 69,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 13.33,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 18.63,
+      "surcharges": [],
+      "note": "테컴세 읍 영업용 차량 조례(137-2007호, 2015년 9월 9일 개정)의 요금입니다: 처음 105m 3.80캐나다달러, 그 뒤 69m마다 0.10달러(km당 약 1.45달러), 대기 시간당 27달러. 이보다 새로운 결정은 찾지 못했습니다. 윈저에서 온 택시는 윈저 요금(기본 4.25달러, km당 1.76달러)을 받을 수 있습니다.",
+      "source": "https://www.tecumseh.ca/media/rpwhybpi/137-2007-public-vehicle-licensing.pdf",
+      "effective": "2015-09-09",
+      "confidence": "medium",
+      "verified": "2026-12-22",
+      "match": {
+        "regions": [
+          "Ontario"
+        ],
+        "cities": [
+          "Tecumseh",
+          "St. Clair Beach"
         ]
       }
     },
@@ -271530,6 +271937,45 @@
         ],
         "cities": [
           "Collingwood"
+        ]
+      }
+    },
+    {
+      "id": "CA-OWENSOUND",
+      "country": "CA",
+      "region": "오언사운드",
+      "regionEn": "OWEN SOUND",
+      "population": 21341,
+      "lat": 44.56717,
+      "lng": -80.94349,
+      "radiusKm": 10,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 37.04,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 11.11,
+      "surcharges": [],
+      "note": "오언사운드 경찰위원회 조례(2024-01호) 별표 B의 택시 요금입니다: 출발 5.00캐나다달러(세금 포함), km당 2.70달러, 대기 1분에 0.50달러. 시간으로 빌리면 시간당 39달러입니다. 시 안에서만 가는 길은 이 표대로 받아야 합니다.",
+      "source": "https://www.owensoundpolice.com/media/5ghkxatd/2024-01-owen-sound-private-transportation-bylaw-final-july-2024.pdf",
+      "effective": "2024-07",
+      "confidence": "high",
+      "verified": "2026-12-22",
+      "match": {
+        "regions": [
+          "Ontario"
+        ],
+        "cities": [
+          "Owen Sound"
         ]
       }
     },
