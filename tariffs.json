@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 739,
+  "version": 740,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -232294,6 +232294,70 @@
         ]
       },
       "minFare": 6500
+    },
+    {
+      "id": "CO-JAMUNDI",
+      "country": "CO",
+      "region": "하문디",
+      "regionEn": "JAMUNDI  VALLE DEL CAUCA",
+      "population": 44833,
+      "lat": 3.26177,
+      "lng": -76.54021,
+      "radiusKm": 9,
+      "currency": "COP",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 0,
+      "baseFare": 2610,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 80,
+          "fare": 145
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 145,
+      "slowSpeedKmh": 4.8,
+      "minFare": 7000,
+      "minFarePlusFlat": true,
+      "surcharges": [
+        {
+          "name": "Night 19:00-06:00 surcharge",
+          "startHour": 19,
+          "endHour": 6,
+          "flat": 800
+        },
+        {
+          "name": "Sundays and holidays 06:00-19:00 surcharge",
+          "startHour": 6,
+          "endHour": 19,
+          "days": [
+            0
+          ],
+          "flat": 800
+        }
+      ],
+      "note": "하문디(칼리 남쪽) 택시 요금입니다(하문디시 시장령 215호, 2025년 11월 지역 신문 확인): 기본 2,610페소, 80m마다 145페소(km당 약 1,813페소), 대기 1분에 145페소, 최소 7,000페소. 밤과 일요일·공휴일에는 800페소가 더 붙습니다. 2025년 12월 1일부터 미터기를 쓰지 않으면 처벌합니다. 밤 시간대는 기사에 없어 이웃 칼리와 같은 19~6시로 보여 줍니다. 그 뒤에 나온 새 시장령은 찾지 못했습니다.",
+      "source": "https://occidente.co/regionales/valle-del-cauca/implementan-taximetro-en-jamundi/",
+      "effective": "2025-11-20",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-01-20",
+        "why": "하문디 2027년 새 시장령 확인"
+      },
+      "match": {
+        "regions": [
+          "Valle del Cauca",
+          "Valle del Cauca Department"
+        ],
+        "cities": [
+          "Jamundí",
+          "Jamundi"
+        ]
+      }
     },
     {
       "id": "PT-MADEIRA",
