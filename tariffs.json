@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 744,
+  "version": 745,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -244587,6 +244587,59 @@
       "source2": "https://www.obspazardzhik.com/p/1900/reshenie-78-aktualizirane-na-minimalnite-i-maksimalni-tseni-za-taksimetrov"
     },
     {
+      "id": "BG-BOBOVDOL",
+      "country": "BG",
+      "region": "보보프돌",
+      "regionEn": "BOBOV DOL",
+      "population": 6184,
+      "lat": 42.36378,
+      "lng": 22.99827,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.12,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 17.86,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 2.31,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 27.86,
+      "surcharges": [
+        {
+          "name": "Нощна тарифа",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 8.93,
+          "baseFare": 1.23,
+          "timePercent": 0
+        }
+      ],
+      "note": "보보프돌 시의회가 정한 택시 최고 요금입니다(2025년 11월 27일 유로로 바꿔 의결): 기본 1.12유로(밤 1.23), 낮 km당 0.56유로, 밤 km당 0.61유로, 대기 분당 0.26유로. 2026년 9월에 요금을 고치는 안건이 다시 올라왔는데 결과는 확인하지 못했습니다. 밤은 22~6시로 계산합니다. 차에 붙은 요금표를 확인하세요.",
+      "source": "https://viaranews.com/news/17636561303339/predstoyashto-zasedanie-na-obs-bobov-dol-opredelyat-tsenite-na-taksitata-v-evro",
+      "source2": "https://utroruse.com/article/1172523/",
+      "effective": "2026-01-01",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Kyustendil",
+          "Kyustendil Province",
+          "Кюстендил"
+        ],
+        "cities": [
+          "Bobov Dol",
+          "Бобов дол"
+        ]
+      }
+    },
+    {
       "id": "RO-ALBAIULIA",
       "country": "RO",
       "region": "알바이울리아",
@@ -245978,6 +246031,61 @@
         ],
         "cities": [
           "Caracal"
+        ]
+      }
+    },
+    {
+      "id": "RO-ROSIORIIDEVEDE",
+      "country": "RO",
+      "region": "로시오리데베데",
+      "regionEn": "ROSIORII DE VEDE",
+      "population": 27416,
+      "lat": 44.11667,
+      "lng": 24.98333,
+      "radiusKm": 7,
+      "currency": "RON",
+      "symbol": "lei",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 2.5,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 0.9,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 10,
+      "surcharges": [
+        {
+          "name": "Noapte",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 4,
+          "timePercent": 0
+        }
+      ],
+      "note": "로시오리데베데 시의회가 2026년 4월 28일에 정한 택시 최고 요금입니다(결정 52호): 기본 4.00레우, 낮 km당 4.00레우, 밤 km당 6.00레우, 대기 시간당 40레우. 회사에 따라 이보다 쌀 수 있습니다. 밤은 22~6시로 계산합니다. 차 문에 적힌 값을 확인하세요.",
+      "source": "https://primariarosioriidevede.ro/ro/consiliul-local/hotarari",
+      "effective": "2026-04-28",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Teleorman County",
+          "Teleorman"
+        ],
+        "cities": [
+          "Roșiorii de Vede",
+          "Roşiorii de Vede",
+          "Rosiorii de Vede",
+          "Roșiori de Vede",
+          "Roşiori de Vede",
+          "Rosiori de Vede"
         ]
       }
     },
@@ -264288,6 +264396,60 @@
         ],
         "cities": [
           "Palanga"
+        ]
+      }
+    },
+    {
+      "id": "LT-PLUNGE",
+      "country": "LT",
+      "region": "플룽게",
+      "regionEn": "PLUNGE",
+      "population": 18904,
+      "lat": 55.91139,
+      "lng": 21.84417,
+      "radiusKm": 8,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 13.33,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 2.4,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 20,
+      "minFare": 4,
+      "surcharges": [
+        {
+          "name": "Naktis",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 33.33,
+          "baseFare": 1,
+          "timePercent": 0,
+          "minFare": 5
+        }
+      ],
+      "note": "플룽게 택시 회사(Plungės taksi)가 홈페이지에 올린 요금입니다(올린 날짜는 적혀 있지 않음): 기본 1유로, 낮(6~22시) km당 0.75유로·최저 4유로, 밤(22~6시) km당 1.00유로·최저 5유로, 대기 분당 0.25유로. 리투아니아는 법으로 정한 택시 요금이 없어 회사와 수요에 따라 다를 수 있습니다.",
+      "source": "https://plungestaksi.com/tariffs/",
+      "effective": "2026",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Telšiai County",
+          "Telšių apskritis",
+          "Telsiai"
+        ],
+        "cities": [
+          "Plungė",
+          "Plunge"
         ]
       }
     },
