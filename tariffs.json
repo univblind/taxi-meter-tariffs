@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 755,
+  "version": 756,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -198214,7 +198214,8 @@
           "Mostar",
           "Мостар"
         ]
-      }
+      },
+      "verified": "2026-12-22"
     },
     {
       "id": "MK-SKOPJE",
@@ -204389,10 +204390,18 @@
       "timeUnitSec": 60,
       "timeFare": 1.25,
       "slowSpeedKmh": 12.5,
-      "surcharges": [],
-      "note": "퀴라소 택시는 미터가 없고 섬 정부 고시 「택시 요금 고시 2008」(Eilandsbesluit taxi-tarieven Curaçao, A.B. 2008 no. 41)의 고정 요금을 따릅니다(1~4명 기준, 추가 승객 25%, 밤 11시~오전 6시 할증). 고시의 요금표 원문은 공개돼 있지 않고 2026년 2월 택시노조(SINUSTA)는 요금 적용이 들쭉날쭉하다고 밝혔습니다. 여기서는 기본 25 + km당 6 + 대기 1시간 75(카리브 길더) 참고값을 쓰며 야간·인원 할증은 반영하지 않았습니다.",
-      "source": "https://www.gobytaxi.com/north-america/curacao/willemstad",
-      "effective": "2008",
+      "surcharges": [
+        {
+          "name": "Night 23-06",
+          "startHour": 23,
+          "endHour": 6,
+          "percent": 25,
+          "timePercent": 0
+        }
+      ],
+      "note": "퀴라소 택시는 미터가 없고 행선지별 정액을 받습니다. 법으로는 「택시 요금 고시 2008」(A.B. 2008 no. 41)의 최고 요금이 있지만 요금표가 공개돼 있지 않습니다. 앱은 2017년에 만들었으나 확정되지 않은 요금안을 씁니다. 많은 기사가 이 값을 기준으로 삼는다고 현지 안내(2026년 10월)가 전합니다: 기본 25길더 + km당 6길더, 대기 1시간 약 75길더. 밤 11시~오전 6시는 25% 더하고, 5번째 승객부터도 25%씩 더하지만 이것은 반영하지 않았습니다. 2026년 공항에서 푼다까지는 50~70달러(약 90~125길더)를 받습니다. 타기 전에 값을 정하세요.",
+      "source": "https://curacaoairportcars.com/taxi-or-rental-car-curacao",
+      "effective": "2026-10-05",
       "confidence": "low",
       "region": "빌렘스타트",
       "regionEn": "WILLEMSTAD",
@@ -204401,7 +204410,8 @@
       },
       "lat": 12.1091,
       "lng": -68.9316,
-      "radiusKm": 25
+      "radiusKm": 25,
+      "verified": "2026-12-22"
     },
     {
       "id": "VI-CHARLOTTE-AMALIE",
@@ -205635,13 +205645,14 @@
       "timeFare": 1.67,
       "slowSpeedKmh": 5,
       "surcharges": [],
-      "note": "잠비아는 도로교통안전청(RTSA)이 버스 요금만 운수업자 협회와 정하고, 시내 택시 요금은 법으로 정하지 않아 미터 없이 타기 전에 값을 정합니다. 이용자 제보 평균(2026-11-20)을 참고값으로 씁니다: 기본 50콰차 + km당 30콰차 + 대기 시간당 100콰차. Yango·inDrive 등 앱 요금과는 다를 수 있습니다.",
+      "note": "잠비아는 도로교통안전청(RTSA)이 버스 요금만 운수업자 협회와 정하고, 시내 택시 요금은 법으로 정하지 않아 미터 없이 타기 전에 값을 정합니다. 이용자 제보 평균(2026-11-20)을 참고값으로 씁니다: 기본 50콰차 + km당 30콰차 + 대기 시간당 100콰차. 앱으로 부르는 Yango 이코노미는 훨씬 쌉니다: 누리집 공시로 최저 21.1콰차(1.7km·6분 포함), 이후 km당 최고 3.2콰차 + 1분 0.9콰차이며 태우러 오는 값은 따로입니다(2026년 12월 검색으로 확인).",
       "source": "https://en.wikivoyage.org/wiki/Lusaka",
       "effective": "2026-11-20",
       "confidence": "low",
       "match": {
         "country": true
-      }
+      },
+      "verified": "2026-12-22"
     },
     {
       "id": "ZW-HARARE",
@@ -206752,7 +206763,7 @@
       "symbol": "$",
       "symbolAfter": false,
       "decimals": 2,
-      "baseFare": 2,
+      "baseFare": 3,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
@@ -206765,13 +206776,15 @@
       "timeFare": 0,
       "slowSpeedKmh": 0,
       "surcharges": [],
-      "note": "마셜제도에는 법으로 정한 택시 요금이 없고, 마주로 택시기사협회가 스스로 정한 합승 택시 1인 정액 요금을 받습니다(2024년 4월 인상, 정부 승인 없음). 시내(DUD 지역) 1인 $2를 넣었고, 라이록→시내 $3, 로라↔시내 $5, 시내→공항 $8이며 다리를 건너면 $1이 더 붙습니다.",
-      "source": "https://marshallislandsjournal.com/taxis-hike-hits-hard/",
-      "effective": "2024-04",
-      "confidence": "low",
+      "note": "마셜제도에는 법으로 정한 택시 요금이 없고, 마주로 택시기사협회가 스스로 정한 합승 택시 1인 정액 요금을 받습니다. 2026년 봄 연료값이 크게 올라 50% 인상되어 시내(DUD 지역) 1인 2달러에서 3달러가 되었습니다. 시내→공항은 8~10달러, 시내→로라는 15달러부터입니다(2026년 7월 현지 안내). 앱은 시내 3달러만 보여 주므로 공항·로라는 타기 전에 값을 확인하세요.",
+      "source": "https://marshallislandspocketguide.com/taxis-in-majuro-the-marshall-islands-taxi-fares-how-to-use-more",
+      "effective": "2026-04",
+      "confidence": "medium",
       "match": {
         "country": true
-      }
+      },
+      "source2": "https://marshallislandsjournal.com/taxis-hike-hits-hard/",
+      "verified": "2026-12-22"
     },
     {
       "id": "KI-SOUTH-TARAWA",
@@ -206854,19 +206867,29 @@
       "baseDistanceM": 1500,
       "distanceTiers": [
         {
-          "uptoM": null,
+          "uptoM": 6500,
           "unitM": 83.33,
+          "fare": 10
+        },
+        {
+          "uptoM": 16500,
+          "unitM": 105.26,
+          "fare": 10
+        },
+        {
+          "uptoM": null,
+          "unitM": 125,
           "fare": 10
         }
       ],
-      "timeUnitSec": 0,
-      "timeFare": 0,
-      "slowSpeedKmh": 0,
+      "timeUnitSec": 24,
+      "timeFare": 10,
+      "slowSpeedKmh": 12.5,
       "minFare": 300,
       "surcharges": [],
-      "note": "티라나 시는 택시 시장을 자유화해 법으로 정한 택시 요금이 없고 회사마다 요금을 정합니다(미터 사용만 의무). 그래서 대형 택시 회사들이 공개한 요금을 참고 요금으로 씁니다: 기본 300레크(1.5km 포함) + 시내(A구역) 120레크/km. 바깥 B·C구역은 km당 95·80레크입니다.",
-      "source": "https://shqiptarja.com/lajm/veliaj-me-kompanite-e-taksive-tirana-qyteti-me-me-shume-taksi-elektrike-ne-rajon-liberalizimi-i-tregut-modernizoi-sherbimin",
-      "confidence": "low",
+      "note": "티라나 시는 택시 시장을 자유화해 법으로 정한 택시 요금이 없고 회사마다 요금을 정합니다(미터 사용만 의무). 여러 택시 회사가 쓰는 미터 요금입니다: 1.5km까지 300레크, 6.5km까지 km당 120레크, 16.5km까지 95레크, 그 뒤 80레크이고 막히거나 기다리면 1분에 25레크입니다(6.5km 뒤에는 21.25, 16.5km 뒤에는 20레크로 내려가지만 앱은 25레크로 셈함). 스피드 택시처럼 km당 150레크에 밤에는 더 받는 회사도 있습니다.",
+      "source": "https://www.tiranaairporttaxi.org/tirana-taximeter-charges/",
+      "confidence": "medium",
       "region": "티라나",
       "regionEn": "TIRANA",
       "match": {
@@ -206874,7 +206897,10 @@
       },
       "lat": 41.3275,
       "lng": 19.8187,
-      "radiusKm": 15
+      "radiusKm": 15,
+      "source2": "https://shqiptarja.com/lajm/veliaj-me-kompanite-e-taksive-tirana-qyteti-me-me-shume-taksi-elektrike-ne-rajon-liberalizimi-i-tregut-modernizoi-sherbimin",
+      "effective": "2024-02-07",
+      "verified": "2026-12-22"
     },
     {
       "id": "EE-TALLINN",
@@ -210124,12 +210150,12 @@
       "symbol": "£",
       "symbolAfter": false,
       "decimals": 2,
-      "baseFare": 3.82,
-      "baseDistanceM": 0,
+      "baseFare": 5,
+      "baseDistanceM": 3500,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 65.44,
+          "unitM": 86.96,
           "fare": 0.1
         }
       ],
@@ -210137,9 +210163,9 @@
       "timeFare": 0,
       "slowSpeedKmh": 0,
       "surcharges": [],
-      "note": "포클랜드 제도는 법으로 정한 택시 요금이 없고 스탠리의 택시 회사(Bonners, Town Taxis, Simon's, Stanley Cabs)가 각자 요금을 정해 페이스북 등에 알립니다. 그래서 2026년 2월 여행 안내 사이트의 최저값(기본 US$5 + km당 US$2)을 파운드로 바꾼 참고 요금(기본 약 £3.82 + km당 약 £1.53)을 씁니다. 타기 전에 요금을 확인하세요. 마운트플레전트 공항↔스탠리 이동 서비스는 편도 £14(펭귄 트래블)입니다.",
-      "source": "https://360nations.com/south-america/falkland-islands/cost-transportation.html",
-      "confidence": "low",
+      "note": "포클랜드 제도는 법으로 정한 택시 요금이 없고 미터기도 없어 회사가 정한 행선지별 정액을 받습니다. JS Cabs가 누리집에 공시한 요금(2026년 8월 24일): 스탠리 시내 5파운드(노인 4), 무디브룩 6, 피파스 부두 7, 스탠리 공항 9, 마운트플레전트 공항 편도 65·왕복 120파운드(차 한 대 값). 앱은 3.5km까지 5파운드, 그 뒤 km당 1.15파운드로 이어 어림하므로 스탠리 공항처럼 가까운 정액지는 실제보다 조금 적게 나올 수 있습니다. Stanley Cabs는 시내 5파운드부터, 마운트플레전트 공항 100파운드로 더 비쌉니다.",
+      "source": "https://www.jscabs.com/blog/book-your-falkland-islands-taxi",
+      "confidence": "medium",
       "region": "스탠리",
       "regionEn": "STANLEY",
       "match": {
@@ -210147,7 +210173,10 @@
       },
       "lat": -51.6921,
       "lng": -57.8589,
-      "radiusKm": 15
+      "radiusKm": 15,
+      "effective": "2026-08-24",
+      "source2": "https://www.stanleycabs.com/services",
+      "verified": "2026-12-22"
     },
     {
       "id": "MP-SAIPAN",
@@ -210367,7 +210396,7 @@
       "timeFare": 0,
       "slowSpeedKmh": 0,
       "surcharges": [],
-      "note": "왈리스 퓌튀나에는 대중교통도 법으로 정한 택시 요금도 없어 값을 미리 정합니다. 공식 관광청 교통 안내도 택시 보트와 렌터카만 소개합니다. 앱은 여행 안내 사이트의 최저값(기본 US$5 + km당 US$2)을 퍼시픽프랑으로 바꾼 참고 요금(기본 약 544프랑 + km당 약 218프랑)을 씁니다. 숙소 공항 이동은 약 1,000프랑 정액인 곳이 있습니다.",
+      "note": "공식 관광청은 왈리스 퓌튀나에 대중교통도 택시도 없어 차를 빌려야 한다고 안내합니다. 개인이 값을 정해 태워 주는 경우만 있습니다. 그래서 앱은 여행 안내 사이트의 최저값(기본 US$5 + km당 US$2)을 퍼시픽프랑으로 바꾼 참고 요금(기본 약 544프랑 + km당 약 218프랑)을 씁니다. 숙소 공항 이동은 약 1,000프랑 정액인 곳이 있습니다.",
       "source": "https://360nations.com/oceania/wallis-and-futuna/cost-transportation.html",
       "confidence": "low",
       "region": "마타우투",
@@ -210377,7 +210406,8 @@
       },
       "lat": -13.2825,
       "lng": -176.1745,
-      "radiusKm": 20
+      "radiusKm": 20,
+      "verified": "2026-12-22"
     },
     {
       "id": "NF-BURNT-PINE",
@@ -210386,21 +210416,21 @@
       "symbol": "$",
       "symbolAfter": false,
       "decimals": 2,
-      "baseFare": 7.55,
+      "baseFare": 10,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 33.1,
-          "fare": 0.1
+          "unitM": 1000000,
+          "fare": 1
         }
       ],
       "timeUnitSec": 0,
       "timeFare": 0,
       "slowSpeedKmh": 0,
       "surcharges": [],
-      "note": "노퍽섬에는 법으로 정한 택시 요금이 없습니다. 교통법(Traffic Act 2010)은 영업용 차량 등록만 정하고 요금 조항이 없으며, 택시가 매우 적어 값을 미리 정합니다. 앱은 여행 안내 사이트의 값(기본 US$5 + km당 US$2)을 호주 달러로 바꾼 참고 요금(기본 약 A$7.55 + km당 약 A$3.02)을 씁니다. 공항에서 번트파인 상점가까지는 약 1.5km입니다.",
-      "source": "https://360nations.com/oceania/norfolk-island/cost-transportation.html",
+      "note": "노퍽섬에는 법으로 정한 택시 요금이 없습니다. 섬에 택시 회사가 하나뿐이며 1인당 10호주달러 정액을 받는다고 섬 숙소의 방문객 안내가 전합니다(안내 날짜는 적혀 있지 않음). 두 명이면 20달러입니다. 거리에 따라 늘지 않으며, 미리 전화로 불러야 합니다.",
+      "source": "https://www.seaviewnorfolkisland.com.au/norfolk-island",
       "confidence": "low",
       "region": "번트파인",
       "regionEn": "BURNT PINE",
@@ -210409,7 +210439,8 @@
       },
       "lat": -29.0333,
       "lng": 167.9667,
-      "radiusKm": 10
+      "radiusKm": 10,
+      "verified": "2026-12-22"
     },
     {
       "id": "CC-WEST-ISLAND",
