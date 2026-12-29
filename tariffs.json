@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 764,
+  "version": 765,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -200421,7 +200421,7 @@
       "note": "부카라망가 택시 요금입니다(2026-01 기준). 기본 5,253콜롬비아 페소, km당 1,600콜롬비아 페소, 대기 시간당 5,760콜롬비아 페소, 최저 9,100콜롬비아 페소입니다. 19~5시 1,100콜롬비아 페소 추가. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
       "source": "https://www.amb.gov.co/download/40945/",
       "effective": "2026-01",
-      "verified": "2026-12-16",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -200434,7 +200434,34 @@
           "Girón",
           "Piedecuesta"
         ]
-      }
+      },
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "baseFare": 5300,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 60,
+                "fare": 100
+              }
+            ],
+            "timeFare": 100,
+            "minFare": 9600,
+            "surcharges": [
+              {
+                "name": "Recargo nocturno 19:00-05:00",
+                "startHour": 19,
+                "endHour": 5,
+                "flat": 1200
+              }
+            ],
+            "note": "부카라망가 광역권(플로리다블랑카·히론·피에데쿠에스타 포함) 택시의 2027년 요금입니다(광역청 합의 014호, 2026년 12월 29일): 최저 9,600페소는 미터 40~83단위까지이고, 84단위부터 1단위마다 100페소가 붙습니다. 1단위는 60m로 계산했습니다(광역청 2019년 공시). 공식 시작 요금은 5,616페소지만, 84단위에서 9,700페소가 되는 공식 요금표에 맞도록 앱은 5,300페소에서 셈합니다. 밤(19~5시)에는 1,200페소가 더 붙습니다. 공항 추가금 22,000페소는 반영하지 않았습니다.",
+            "source": "https://metropolitano.com.co/asi-quedaron-las-nuevas-tarifas-del-transporte-publico-para-2027-en-bucaramanga/"
+          }
+        }
+      ]
     },
     {
       "id": "CO-TUNJA",
@@ -201273,12 +201300,12 @@
         {
           "uptoM": null,
           "unitM": 125,
-          "fare": 203
+          "fare": 223
         }
       ],
-      "timeUnitSec": 3600,
-      "timeFare": 0,
-      "slowSpeedKmh": 0,
+      "timeUnitSec": 60,
+      "timeFare": 223,
+      "slowSpeedKmh": 7.5,
       "minFare": 6300,
       "minFarePlusFlat": true,
       "surcharges": [
@@ -201298,10 +201325,10 @@
           "flat": 1000
         }
       ],
-      "note": "마니살레스 택시의 2026년 요금입니다: 기본 3,700페소, 최소 6,300페소, 밤·일요일·공휴일 1,000페소 추가(밤 시간은 이웃 도시처럼 19~6시로 가정). 125m마다 203페소는 2025년 값이라 실제 2026년 미터는 이보다 조금 더 나올 수 있습니다. 공항 추가금 4,700페소와 대기 요금은 반영하지 않았습니다.",
-      "source": "https://aquimanizales.com/manizales-ajusta-tarifas-del-transporte-publico-para-el-2026/",
+      "note": "마니살레스 택시의 2026년 요금입니다: 기본 3,700페소, 125m 또는 대기 60초마다 223페소(km당 1,784페소), 최소 6,300페소. 밤(19~6시)과 일요일·공휴일에는 1,000페소가 더 붙습니다(공휴일은 자동으로 반영되지 않습니다). 거리 요금은 시 발표문을 검색 발췌로 확인했고, 밤 시간은 택시 회사 안내를 따랐습니다(2024년 시 발표문에는 20시부터로 나옵니다). 공항 4,700페소와 호출 추가금은 반영하지 않았습니다.",
+      "source": "https://centrodeinformacion.manizales.gov.co/manizales-define-tarifas-de-transporte-publico-para-2027/",
       "effective": "2026-01",
-      "confidence": "low",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Caldas",
@@ -201312,7 +201339,26 @@
           "Villamaría"
         ]
       },
-      "verified": "2026-12-22"
+      "verified": "2026-12-22",
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "baseFare": 3900,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 125,
+                "fare": 236
+              }
+            ],
+            "timeFare": 236,
+            "minFare": 6600,
+            "note": "마니살레스 택시의 2027년 요금입니다(시 발표, 검색 발췌로 확인): 기본 3,900페소, 125m 또는 대기 60초마다 236페소(km당 1,888페소), 최소 6,600페소. 밤(19~6시)과 일요일·공휴일에는 1,000페소가 더 붙습니다(공휴일은 자동으로 반영되지 않습니다). 밤 시간은 택시 회사 안내를 따랐습니다. 공항 4,900페소와 호출 추가금은 반영하지 않았습니다.",
+            "source": "https://centrodeinformacion.manizales.gov.co/manizales-define-tarifas-de-transporte-publico-para-2027/"
+          }
+        }
+      ]
     },
     {
       "id": "CO-PASTO",
