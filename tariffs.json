@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 741,
+  "version": 742,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -189142,9 +189142,9 @@
       "timeFare": 0,
       "slowSpeedKmh": 0,
       "surcharges": [],
-      "note": "네이피어·헤이스팅스 택시 요금(참고용)입니다. 기본 3.30뉴질랜드 달러, km당 3.90뉴질랜드 달러입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. Baywide Taxis 요금이며 대기 요금은 확인하지 못해 넣지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "note": "네이피어·헤이스팅스 택시 회사 Baywide Taxis의 요금입니다(호크스베이 광역의회 안내, 2026년 12월 확인): 기본 3.30뉴질랜드 달러, km당 3.90. 다른 회사는 HB Combined Taxis 기본 3.90 + 서비스료 3.00 + km당 3.70, Hastings Taxis 기본 16.00 + km당 3.00처럼 요금이 다르니 차에 붙은 요금표를 확인하세요. 대기 요금은 안내에 금액이 없어 넣지 않았습니다.",
       "source": "https://www.hbrc.govt.nz/services/transport/total-mobility/",
-      "confidence": "low",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Hawke's Bay Region"
@@ -189154,7 +189154,8 @@
           "Hastings",
           "Havelock North"
         ]
-      }
+      },
+      "verified": "2026-12-22"
     },
     {
       "id": "ET-ADDIS-ABABA",
@@ -193866,10 +193867,10 @@
           "flat": 1
         }
       ],
-      "note": "푸에르토리코 교통·공공서비스청(NTSP) 규정 9358(Código de Reglamentos) 8.09~8.13조의 섬 전체 공통 미터 요금: 기본 $3.75 + 1/19마일(약 85m)마다 $0.10, 대기 25초마다 $0.10, 최소 $5, 밤 10시~오전 6시 $1 추가. 공항 출발 고정 요금은 이슬라베르데 $12, 콘다도·오션파크 $17, 올드 산후안·크루즈 부두 $21이며, 짐 1개 $1·호출 $1·통행료는 따로 받습니다. 2026년 4월 NTSP가 유가 조정으로 요금에 최대 $3를 더할 수 있게 했습니다.",
+      "note": "푸에르토리코 교통·공공서비스청(NTSP) 규정 9358(Código de Reglamentos) 8.09~8.13조의 섬 전체 공통 미터 요금: 기본 $3.75 + 1/19마일(약 85m)마다 $0.10, 대기 25초마다 $0.10, 최소 $5, 밤 10시~오전 6시 $1 추가. 공항 출발 고정 요금은 이슬라베르데 $12, 콘다도·오션파크 $17, 올드 산후안·크루즈 부두 $21이며, 짐 1개 $1·호출 $1·통행료는 따로 받습니다. 2026년 4월 9일 NTSP가 넉 달 동안 허용한 유류 할증 $3는 기간이 지났고 연장 발표를 찾지 못해 넣지 않았습니다.",
       "source": "https://ntsp.pr.gov/ServiciosProgramas/Secretaria/Reglamentos/Reglamentos/9358%20C%C3%B3digo%20de%20Reglamentos%20de%20la%20NTSP.pdf",
       "effective": "2022",
-      "verified": "2026-11-22",
+      "verified": "2026-12-22",
       "confidence": "high",
       "region": "산후안",
       "regionEn": "SAN JUAN",
@@ -202888,23 +202889,23 @@
       "symbol": "B$",
       "symbolAfter": false,
       "decimals": 2,
-      "baseFare": 3,
+      "baseFare": 3.3,
       "baseDistanceM": 402.34,
       "distanceTiers": [
         {
           "uptoM": null,
           "unitM": 402.34,
-          "fare": 0.4
+          "fare": 0.44
         }
       ],
       "timeUnitSec": 60,
-      "timeFare": 0.4,
+      "timeFare": 0.44,
       "slowSpeedKmh": 24.14,
       "surcharges": [],
-      "note": "바하마 도로교통법 택시 최고 요금 규칙(Taxi-Cab Maximum Fares Regulations, S.I. 145/2001 개정)의 미터 요금: 2인까지 처음 1/4마일 $3, 이후 1/4마일마다 40센트(1km당 약 $1), 대기 1분 40센트, 3번째 승객부터 1인당 $3. 공항·케이블비치·다운타운·파라다이스섬 같은 구역 사이는 별도 구역 정액표(예: 공항→다운타운 약 $36)가 우선이며, 2024년 3월 고시된 10% 인상은 반영하지 못했을 수 있습니다.",
-      "source": "https://www.roadtraffic.gov.bs/wp-content/uploads/2016/04/Taxi-CabMaximumFareRegulations_1.pdf",
-      "effective": "2001",
-      "verified": "2026-11-22",
+      "note": "바하마 택시 최고 요금 규칙(2024년 3월 18일 관보, S.I. 15/2024, 10% 인상)의 미터 요금입니다: 2인까지 처음 1/4마일 3.30달러, 이후 1/4마일마다 44센트(1km당 약 1.09달러), 대기 1분 44센트. 3번째 승객부터는 1인당 추가 요금이 있고, 공항·케이블비치·다운타운·파라다이스섬 같은 구역 사이는 별도 구역 정액표가 우선합니다. 택시 노조가 2026년 10월에 5달러 인상을 요구했지만 아직 결정되지 않았습니다.",
+      "source": "https://laws.bahamas.gov.bs/cms/images/LEGISLATION/AMENDING/2024/2024-0015S/2024-0015S.pdf",
+      "effective": "2024-03-18",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "region": "나소",
       "regionEn": "NASSAU",
@@ -202913,7 +202914,12 @@
       },
       "lat": 25.0443,
       "lng": -77.3504,
-      "radiusKm": 30
+      "radiusKm": 30,
+      "source2": "https://www.roadtraffic.gov.bs/wp-content/uploads/2016/04/Taxi-CabMaximumFareRegulations_1.pdf",
+      "review": {
+        "on": "2027-02-15",
+        "why": "바하마 택시 노조의 5달러 인상 요구 결과 확인"
+      }
     },
     {
       "id": "BB-BRIDGETOWN",
@@ -204321,23 +204327,38 @@
       "symbol": "€",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 4.5,
+      "baseFare": 3,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 100,
-          "fare": 0.35
+          "unitM": 28.57,
+          "fare": 0.1
         }
       ],
-      "timeUnitSec": 60,
-      "timeFare": 0.83,
-      "slowSpeedKmh": 14.29,
-      "surcharges": [],
-      "note": "룩셈부르크는 법으로 정한 택시 요금이 없습니다. 2016년 택시법(2016-09-01 시행)이 최고요금 규정(2004년 대공국 규칙)을 없애고 요금을 회사가 자유롭게 정해 차 안에 붙이도록 했습니다. 그래서 Numbeo 이용자 제보 평균을 참고 요금으로 씁니다 (2026-11-20 기준): 기본 4.50유로 + km당 3.50유로, 대기 1시간 50유로. 회사마다 요금이 다르고 Webtaxi 등은 예약 때 확정 요금을 제시합니다.",
-      "source": "https://transports.public.lu/dam-assets/taxis/reforme-taxis-volet-client.pdf",
-      "effective": "2026-11-20",
-      "confidence": "low",
+      "timeUnitSec": 8.57,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 12,
+      "surcharges": [
+        {
+          "name": "NIGHT",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 10
+        },
+        {
+          "name": "SUNDAY",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 25
+        }
+      ],
+      "note": "룩셈부르크는 법으로 정한 택시 요금이 없고 회사마다 요금을 정해 차 안에 붙입니다(2016년 택시법). 큰 회사인 Webtaxi가 공시한 일반 택시(eco) 요금을 씁니다(2026년 12월 확인): 기본 3.00유로 + km당 3.50유로, 대기 1분 0.70유로, 밤 22~6시 10%, 일요일·공휴일 25% 할증. 대기는 처음 5분이 무료인데 미터 계산에는 반영하지 못했고, 공휴일 할증도 자동으로 붙지 않습니다. 다른 회사 Taxi Maxi는 기본 5.00유로, km당 3.50유로, 대기 1분 1.20유로로 더 비쌉니다. Webtaxi는 예약할 때 확정 요금을 알려 줍니다.",
+      "source": "https://webtaxi.lu/en/services/",
+      "confidence": "medium",
       "region": "룩셈부르크",
       "regionEn": "LUXEMBOURG",
       "match": {
@@ -204349,7 +204370,9 @@
       "review": {
         "on": "2027-03-01",
         "why": "택시 개혁 법안 8624(승차장·길 택시 미터 km 요금을 대공국 규칙 요금표로 정함) 통과와 요금표 규칙 공포 여부 확인"
-      }
+      },
+      "source2": "https://taxi-maxi.lu/taxi-luxembourg-ville-kirchberg",
+      "verified": "2026-12-22"
     },
     {
       "id": "LI-VADUZ",
@@ -208823,9 +208846,9 @@
         }
       ],
       "note": "생마르탱(프랑스령) 택시는 미터 없이 섬 정부가 정한 구역별 정액 요금(유로, 1~2인 기준)을 받습니다. 마리고 구역 안 이동 €10을 기본으로 넣었고, 밤 22~24시 25%, 0~7시 50% 할증입니다. 마리고→그랑카즈·쥘리아나 공항은 €25, 3인부터는 1인당 요금이며, 대기 시간당 €50, 짐·언덕 지역 추가금은 반영하지 않았습니다.",
-      "source": "https://comsaintmartin.cdn.prismic.io/comsaintmartin/Z6S0UJbqstJ9-TEy_A3TAXIFARESNAFSANSQRCODE.pdf",
+      "source": "https://www.com-saint-martin.fr/thematiques/mobilite-et-transport/taxis-a-saint-martin/tarifs-des-taxis-a-saint-martin",
       "effective": "2023-07-03",
-      "verified": "2026-11-23",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "country": true
