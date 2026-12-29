@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 740,
+  "version": 741,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -36904,14 +36904,18 @@
       "slowSpeedKmh": 6.86,
       "surcharges": [],
       "note": "필리핀 일반(흰색) 택시의 LTFRB 요금입니다: 기본요금 65페소(2026년 9월 28일부터 잠정 인상, 종전 50페소), km당 13.50페소, 이동 시간 1분당 2페소. 거리와 시간 요금이 달리는 내내 함께 붙으므로, 앱은 시내 평균 시속 30km로 달린다고 보고 둘을 합쳐 km당 17.50페소로 계산합니다. 길이 많이 막히면 실제 미터기가 조금 더 나올 수 있습니다. 공항 택시(노란색)와 통행료는 반영하지 않았습니다.",
-      "source": "https://www.sunstar.com.ph/manila/ltfrb-sets-new-puv-rates-effective-sept-28",
+      "source": "https://www.dzrh.com.ph/post/ltfrb-implements-puv-fare-hike-on-sept-28-amid-oil-crisis",
       "effective": "2026-09-28",
       "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "country": true
       },
-      "source2": "https://www.panaynews.net/commuters-feel-pinch-as-taxi-flag-down-fare-rises-to-p65/"
+      "source2": "https://ptvnews.ph/ltfrb-releases-new-matrices-for-puv-fare-hikes-effective-sept-28/",
+      "review": {
+        "on": "2027-01-10",
+        "why": "잠정 요금 65페소가 2026-12-31 까지. 2027년 1월 정식 요금표 확인"
+      }
     },
     {
       "id": "IN-MUMBAI",
@@ -39529,10 +39533,10 @@
       "slowSpeedKmh": 6,
       "minFare": 200,
       "surcharges": [],
-      "note": "코자엘리 전체 택시 요금(참고용)입니다(2026-05-25 기준). 기본 55리라, km당 55리라, 대기 시간당 330리라, 최저 200리라입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.hemenhesap.com/hesap/taksi/kocaeli",
+      "note": "코자엘리 택시 요금입니다(2026년 말까지, 지역 신문 확인): 기본 55리라, km당 55리라, 짧은 거리 최저 200리라, 대기 시간당 330리라. 짐·호출 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.ozgunkocaeli.com.tr/kocaeli-taksi-ucreti-2027",
       "effective": "2026-05-25",
-      "confidence": "low",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Kocaeli"
@@ -39559,7 +39563,7 @@
           }
         }
       ],
-      "verified": "2026-12-21"
+      "verified": "2026-12-22"
     },
     {
       "id": "TR-MANISA",
@@ -40283,7 +40287,7 @@
         {
           "uptoM": null,
           "unitM": 100,
-          "fare": 5
+          "fare": 6.5
         }
       ],
       "timeUnitSec": 3600,
@@ -40291,16 +40295,18 @@
       "slowSpeedKmh": 0,
       "minFare": 200,
       "surcharges": [],
-      "note": "으스파르타 전체 택시 요금(참고용)입니다(2026-05-08 기준). 기본 65리라, km당 50리라, 최저 200리라입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.hemenhesap.com/hesap/taksi/isparta",
-      "effective": "2026-05-08",
-      "confidence": "low",
+      "note": "으스파르타 택시 요금입니다(2026년 5월 6일부터, 지역 신문 두 곳 확인): 기본 65리라, km당 65리라, 짧은 거리 최저 200리라. km 요금은 신문 한 곳, 기본요금은 다른 신문 한 곳에만 나옵니다. 대기 요금은 확인하지 못해 넣지 않았습니다. 짐·호출 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.davrazhaber.com.tr/haber-isparta-taksici-esnafina-nefes-aldiran-duzenleme-6021.html",
+      "effective": "2026-05-06",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Isparta"
         ],
         "wholeRegion": true
-      }
+      },
+      "source2": "https://www.haber32.com.tr/ispartada-taksi-ucretleri-guncellendi",
+      "verified": "2026-12-22"
     },
     {
       "id": "TR-NEVSEHIR",
@@ -40680,8 +40686,8 @@
       "slowSpeedKmh": 6.67,
       "minFare": 150,
       "surcharges": [],
-      "note": "마르딘 전체 택시 요금(참고용)입니다(2026-01-08 기준). 기본 50리라, km당 45리라, 대기 시간당 300리라, 최저 150리라입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다. 2026년 12월에 택시 요금도 올랐다는 지역 보도가 있으나 새 금액을 확인하지 못했으니 실제 요금이 더 나올 수 있습니다.",
-      "source": "https://www.hemenhesap.com/hesap/taksi/mardin",
+      "note": "마르딘 택시 요금입니다(2026년 1월, 누사이빈 택시 승강장 공시 확인): 기본 50리라, km당 45리라, 짧은 거리 최저 150리라, 대기 시간당 300리라. 대기 요금은 비교 자료 값입니다. 2026년 12월에 택시 요금도 올랐다는 지역 보도가 있으나 새 금액을 확인하지 못했으니 실제 요금이 더 나올 수 있습니다. 짐·호출 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://nusaybintaksiduragi.com/nusaybin-ekonomik-taksi-secenekleri/",
       "effective": "2026-01-08",
       "confidence": "low",
       "match": {
@@ -40693,7 +40699,9 @@
       "review": {
         "on": "2027-01-05",
         "why": "2026-12-02 대중교통 22% 인상 때 택시도 올랐다는 보도. 새 금액 확인"
-      }
+      },
+      "source2": "https://www.hemenhesap.com/arastirma/iller-arasi-taksi-ucretleri-2026",
+      "verified": "2026-12-22"
     },
     {
       "id": "TR-ADIYAMAN",
@@ -40798,21 +40806,22 @@
           "fare": 7
         }
       ],
-      "timeUnitSec": 3600,
-      "timeFare": 0,
-      "slowSpeedKmh": 0,
+      "timeUnitSec": 46.67,
+      "timeFare": 7,
+      "slowSpeedKmh": 7.71,
       "minFare": 200,
       "surcharges": [],
-      "note": "오스마니예 전체 택시 요금(참고용)입니다(2026-12-11 기준). 기본 60리라, km당 70리라, 최저 200리라입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.hemenhesap.com/arastirma/iller-arasi-taksi-ucretleri-2026",
-      "effective": "2026-12-11",
-      "confidence": "low",
+      "note": "오스마니예 택시 요금입니다(2026년 5월 새 요금표, 지역 신문 확인): 기본 60리라, km당 70리라, 짧은 거리 최저 200리라, 대기 시간당 540리라. 짐·호출 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.medyagazete.com/haber/osmaniyede-taksi-ucretleri-guncellendi-1380457",
+      "effective": "2026-05-12",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Osmaniye"
         ],
         "wholeRegion": true
-      }
+      },
+      "verified": "2026-12-22"
     },
     {
       "id": "TR-KARABUK",
@@ -40840,9 +40849,9 @@
       "slowSpeedKmh": 0,
       "minFare": 200,
       "surcharges": [],
-      "note": "카라뷔크 전체 택시 요금(참고용)입니다(2026-12-11 기준). 기본 80리라, km당 50리라, 최저 200리라입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.hemenhesap.com/arastirma/iller-arasi-taksi-ucretleri-2026",
-      "effective": "2026-12-11",
+      "note": "카라뷔크 택시 요금입니다(2026년 3월 새 요금표, 기본·최저 요금은 지역 신문 확인): 기본 80리라, km당 50리라, 짧은 거리 최저 200리라. km 요금은 비교 자료 값입니다. 대기 요금은 확인하지 못해 넣지 않았습니다. 짐·호출 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.sozcu18.com/karabukte-sehirici-ulasima-zam-geldi-52841h.htm",
+      "effective": "2026-03-15",
       "confidence": "low",
       "match": {
         "regions": [
@@ -40851,7 +40860,8 @@
           "Karabük Province"
         ],
         "wholeRegion": true
-      }
+      },
+      "source2": "https://www.hemenhesap.com/arastirma/iller-arasi-taksi-ucretleri-2026"
     },
     {
       "id": "TR-KIRIKKALE",
@@ -41066,21 +41076,22 @@
           "fare": 5
         }
       ],
-      "timeUnitSec": 3600,
-      "timeFare": 0,
-      "slowSpeedKmh": 0,
+      "timeUnitSec": 27.27,
+      "timeFare": 5,
+      "slowSpeedKmh": 13.2,
       "minFare": 150,
       "surcharges": [],
-      "note": "시노프 전체 택시 요금(참고용)입니다(2026-12-11 기준). 기본 150리라, km당 50리라, 최저 150리라입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.hemenhesap.com/arastirma/iller-arasi-taksi-ucretleri-2026",
-      "effective": "2026-12-11",
-      "confidence": "low",
+      "note": "시노프 택시 요금입니다(2026년 4월 새 요금표, 지역 신문 확인): 기본 150리라, km당 50리라, 짧은 거리 최저 150리라, 대기 시간당 660리라. 짐·호출 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.sinopflashaber.com/sinopta-ulasim-ucretlerine-dev-zam-yeni-tarife-yururluge-girdi/228663",
+      "effective": "2026-04-08",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Sinop"
         ],
         "wholeRegion": true
-      }
+      },
+      "verified": "2026-12-22"
     },
     {
       "id": "TR-KASTAMONU",
@@ -41117,6 +41128,137 @@
           "Kastamonu"
         ],
         "wholeRegion": true
+      }
+    },
+    {
+      "id": "TR-CATALZEYTIN",
+      "country": "TR",
+      "region": "차탈제이틴",
+      "regionEn": "CATALZEYTIN",
+      "population": 3273,
+      "lat": 41.95314,
+      "lng": 34.21627,
+      "radiusKm": 12,
+      "currency": "TRY",
+      "symbol": "₺",
+      "decimals": 2,
+      "baseFare": 90,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 6
+        }
+      ],
+      "timeUnitSec": 72,
+      "timeFare": 6,
+      "slowSpeedKmh": 5,
+      "minFare": 180,
+      "surcharges": [],
+      "note": "차탈제이틴(카스타모누주) 택시 요금입니다(2026년 4월 9일, 지역 신문 확인): 기본 90리라, km당 60리라, 짧은 거리 최저 180리라, 대기 시간당 300리라. 짐·호출 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.taskoprupostasi.com/kastamonuda-o-ilcede-taksi-ucretleri-zamlandi",
+      "effective": "2026-04-09",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Kastamonu"
+        ],
+        "cities": [
+          "Çatalzeytin",
+          "Catalzeytin"
+        ]
+      }
+    },
+    {
+      "id": "TR-CIDE",
+      "country": "TR",
+      "region": "지데",
+      "regionEn": "CIDE",
+      "population": 12095,
+      "lat": 41.89211,
+      "lng": 33.00439,
+      "radiusKm": 12,
+      "currency": "TRY",
+      "symbol": "₺",
+      "decimals": 2,
+      "baseFare": 90,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 50000,
+          "unitM": 100,
+          "fare": 6
+        },
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 5
+        }
+      ],
+      "timeUnitSec": 72,
+      "timeFare": 6,
+      "slowSpeedKmh": 5,
+      "minFare": 240,
+      "surcharges": [],
+      "note": "지데(카스타모누주) 택시 요금입니다(2026년 4월 23일부터, 지역 신문 확인): 기본 90리라, km당 60리라(50km 넘는 부분은 50리라), 짧은 거리 최저 240리라, 대기 시간당 300리라. 짐·호출 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.kastamonuistiklal.com/cidede-taksimetre-ucretleri-guncellendi",
+      "effective": "2026-04-23",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Kastamonu"
+        ],
+        "cities": [
+          "Cide"
+        ]
+      }
+    },
+    {
+      "id": "TR-TOSYA",
+      "country": "TR",
+      "region": "토시아",
+      "regionEn": "TOSYA",
+      "population": 24013,
+      "lat": 41.01545,
+      "lng": 34.04013,
+      "radiusKm": 12,
+      "currency": "TRY",
+      "symbol": "₺",
+      "decimals": 2,
+      "baseFare": 90,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 50000,
+          "unitM": 100,
+          "fare": 6
+        },
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 5
+        }
+      ],
+      "timeUnitSec": 72,
+      "timeFare": 6,
+      "slowSpeedKmh": 5,
+      "minFare": 240,
+      "surcharges": [],
+      "note": "토시아(카스타모누주) 택시 요금입니다(2026년 4월 12일부터, 지역 신문 확인): 기본 90리라, km당 60리라(50km 넘는 부분은 50리라), 짧은 거리 최저 240리라, 대기 시간당 300리라. 짐·호출 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.kastamonuistiklal.com/taksi-ucretlerine-zam-geldi",
+      "effective": "2026-04-12",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Kastamonu"
+        ],
+        "cities": [
+          "Tosya"
+        ]
       }
     },
     {
@@ -41415,16 +41557,18 @@
       "slowSpeedKmh": 0,
       "minFare": 250,
       "surcharges": [],
-      "note": "에르진잔 전체 택시 요금(참고용)입니다(2026-12-11 기준). 기본 65리라, km당 65리라, 최저 250리라입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.hemenhesap.com/arastirma/iller-arasi-taksi-ucretleri-2026",
-      "effective": "2026-12-11",
-      "confidence": "low",
+      "note": "에르진잔 택시 요금입니다(2026년 3월 새 요금표, 지역 신문 두 곳 확인): 기본 65리라, km당 65리라, 짧은 거리 최저 250리라. 대기 요금은 확인하지 못해 넣지 않았습니다. 짐·호출 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.erzincannet.com/erzincanda-taksimetre-degisti-zam-resmen-uygulanmaya-basladi",
+      "effective": "2026-03-18",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Erzincan"
         ],
         "wholeRegion": true
-      }
+      },
+      "source2": "https://www.ciglikmedya.com/erzincanda-taksi-ucretlerine-zam-indi-bindi-250-tl-oldu",
+      "verified": "2026-12-22"
     },
     {
       "id": "TR-BAYBURT",
@@ -41580,16 +41724,17 @@
       "slowSpeedKmh": 0,
       "minFare": 200,
       "surcharges": [],
-      "note": "아르다한 전체 택시 요금(참고용)입니다(2026-12-11 기준). 기본 75리라, km당 70리라, 최저 200리라입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.hemenhesap.com/arastirma/iller-arasi-taksi-ucretleri-2026",
-      "effective": "2026-12-11",
-      "confidence": "low",
+      "note": "아르다한 택시 요금입니다(2026년 4월 12일부터, 지역 신문 확인): 기본 75리라, km당 70리라, 짧은 거리 최저 200리라. 대기 요금은 확인하지 못해 넣지 않았습니다. 짐·호출 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.ardahanhaber.com.tr/ardahanda-taksiye-rekor-zam-indi-bindi-200/64001",
+      "effective": "2026-04-12",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Ardahan"
         ],
         "wholeRegion": true
-      }
+      },
+      "verified": "2026-12-22"
     },
     {
       "id": "TR-KARS",
@@ -41689,14 +41834,14 @@
           "fare": 4
         }
       ],
-      "timeUnitSec": 3600,
-      "timeFare": 0,
-      "slowSpeedKmh": 0,
+      "timeUnitSec": 96,
+      "timeFare": 4,
+      "slowSpeedKmh": 3.75,
       "minFare": 150,
       "surcharges": [],
-      "note": "아으르 전체 택시 요금(참고용)입니다(2026-12-11 기준). 기본 70리라, km당 40리라, 최저 150리라입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.hemenhesap.com/arastirma/iller-arasi-taksi-ucretleri-2026",
-      "effective": "2026-12-11",
+      "note": "아으르 택시 요금입니다(2025년 2월 새 요금표, 지역 신문 확인): 기본 70리라, km당 40리라, 짧은 거리 최저 150리라, 대기 시간당 150리라. 그 뒤의 인상 결정은 찾지 못했지만 오래된 값이라 지금은 더 비쌀 수 있습니다. 짐·호출 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.agri04haber.com/agri/agri-da-taksi-ucretleri-zamlandi-h7102.html",
+      "effective": "2025-02-08",
       "confidence": "low",
       "match": {
         "regions": [
@@ -41704,7 +41849,8 @@
           "Agri"
         ],
         "wholeRegion": true
-      }
+      },
+      "verified": "2026-12-22"
     },
     {
       "id": "TR-MUS",
@@ -41882,16 +42028,17 @@
       "slowSpeedKmh": 0,
       "minFare": 200,
       "surcharges": [],
-      "note": "시이르트 전체 택시 요금(참고용)입니다(2026-12-11 기준). 기본 75리라, km당 60리라, 최저 200리라입니다. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.hemenhesap.com/arastirma/iller-arasi-taksi-ucretleri-2026",
-      "effective": "2026-12-11",
+      "note": "시이르트 택시 요금입니다(2026년 3월 새 요금표, 기본·최저 요금은 지역 신문 확인): 기본 75리라, km당 60리라, 짧은 거리 최저 200리라. km 요금은 비교 자료 값입니다. 대기 요금은 확인하지 못해 넣지 않았습니다. 짐·호출 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://www.siirtmanset.com/siirtte-taksi-ucretlerine-yeni-duzenleme",
+      "effective": "2026-03-12",
       "confidence": "low",
       "match": {
         "regions": [
           "Siirt"
         ],
         "wholeRegion": true
-      }
+      },
+      "source2": "https://www.hemenhesap.com/arastirma/iller-arasi-taksi-ucretleri-2026"
     },
     {
       "id": "TR-SIRNAK",
@@ -144368,10 +144515,10 @@
           "baseFare": 2.05
         }
       ],
-      "note": "포르투갈 전국 공통 택시 기준 요금(4인 이하)으로, 2026-10-23 시행된 새 요금 규정(AMT 규정 1324-A/2026)에 따라 2026-10-29 승인된 값입니다. 기본요금 2.05유로에 km당 0.60유로와 분당 0.37유로(야간·주말·공휴일은 0.46~0.65유로)를 주행 내내 함께 받는 방식이며, 미터기 교체 기한인 2027-01-21까지는 옛 요금(기본 3.25유로) 택시가 섞여 있습니다. 호출·예약 추가금 0.80유로와 통행료는 반영하지 않았습니다.",
+      "note": "포르투갈 전국 공통 택시 기준 요금(4인 이하)으로, 2026-10-23 시행된 새 요금 규정(AMT 규정 1324-A/2026)에 따라 2026-10-29 승인된 값입니다. 기본요금 2.05유로에 km당 0.60유로와 분당 0.37유로(야간·주말·공휴일은 0.46~0.65유로)를 주행 내내 함께 받는 방식이며, 미터기 교체 기한인 2027-01-21까지는 옛 요금(기본 3.25유로) 택시가 섞여 있습니다. 호출·예약 추가금 0.80유로와 통행료는 반영하지 않았습니다. 승객이 적고 흩어진 지역에서는 지자체가 따로 정할 때까지 km당 1.19유로·분당 0.37유로의 과도기 기준을 쓸 수 있습니다.",
       "source": "https://www.amt-autoridade.pt/media/6186/comunicado-tarifas-a-vigor-nos-táxis-em-2027.pdf",
       "effective": "2026-10-29",
-      "verified": "2026-11-21",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "country": true
@@ -177918,6 +178065,79 @@
       ]
     },
     {
+      "id": "BR-GARANHUNS",
+      "country": "BR",
+      "region": "가라뉸스",
+      "regionEn": "GARANHUNS",
+      "population": 151803,
+      "lat": -8.88202,
+      "lng": -36.50216,
+      "radiusKm": 15,
+      "currency": "BRL",
+      "symbol": "R$",
+      "decimals": 2,
+      "baseFare": 5.29,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 27.47,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 18.79,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 5.26,
+      "surcharges": [
+        {
+          "name": "Bandeira 2",
+          "startHour": 20,
+          "endHour": 6,
+          "percent": 41.76,
+          "baseFare": 5.29,
+          "timePercent": 0
+        },
+        {
+          "name": "Bandeira 2 (sábado)",
+          "startHour": 13,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "percent": 41.76,
+          "baseFare": 5.29,
+          "timePercent": 0
+        },
+        {
+          "name": "Bandeira 2 (domingo)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 41.76,
+          "baseFare": 5.29,
+          "timePercent": 0
+        }
+      ],
+      "note": "가라뉸스 택시 요금입니다(시 법령 019/2025호, 2025년 5월 2일 공포): 기본 5.29헤알, km당 3.64헤알, 할증 요금 반데이라 2는 km당 5.16헤알, 대기 시간당 19.16헤알. 반데이라 2 시간은 기사에 없어 같은 주 헤시피의 시간(평일 20~06시, 토요일 13시부터 일요일)을 넣었습니다. 미터기 검사를 마친 차부터 새 요금을 받으므로 더 싼 택시가 있을 수 있습니다. 짐 요금(2.40헤알)은 반영하지 않았습니다.",
+      "source": "https://www.blogdocarloseugenio.com.br/apos-dez-anos-tarifas-de-taxi-serao-reajustadas-em-garanhuns-aumento-ainda-depende-do-inmetro/",
+      "effective": "2025-05-02",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Pernambuco",
+          "State of Pernambuco",
+          "Estado de Pernambuco",
+          "PE"
+        ],
+        "cities": [
+          "Garanhuns"
+        ]
+      }
+    },
+    {
       "id": "BR-FORTALEZA",
       "country": "BR",
       "region": "포르탈레자",
@@ -196821,6 +197041,52 @@
       }
     },
     {
+      "id": "BA-GRADISKA",
+      "country": "BA",
+      "region": "그라디슈카",
+      "regionEn": "GRADISKA",
+      "population": 13346,
+      "lat": 45.14484,
+      "lng": 17.25453,
+      "radiusKm": 10,
+      "currency": "BAM",
+      "symbol": "KM",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 50,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "그라디슈카 택시 요금입니다(2026년 10월 지역 보도): 기본 3마르카, km당 2마르카. 대기 요금은 확인하지 못해 넣지 않았습니다. 짐·호출 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://micromreza.com/koliko-kosta-taksi-u-gradisci-provjerili-smo-cijene-voznje/",
+      "effective": "2026-10",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Republika Srpska",
+          "Republic of Srpska",
+          "Srpska",
+          "Република Српска"
+        ],
+        "cities": [
+          "Gradiška",
+          "Gradiska",
+          "Bosanska Gradiška",
+          "Градишка"
+        ]
+      }
+    },
+    {
       "id": "BA-MOSTAR",
       "country": "BA",
       "region": "모스타르",
@@ -207790,18 +208056,18 @@
       "symbol": "€",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 7.38,
+      "baseFare": 7.5,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 45.18,
+          "unitM": 44.5,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 5.87,
+      "timeUnitSec": 5.79,
       "timeFare": 0.1,
-      "slowSpeedKmh": 27.71,
+      "slowSpeedKmh": 27.66,
       "surcharges": [
         {
           "name": "KVÄLL/NATT",
@@ -207815,7 +208081,7 @@
             4,
             5
           ],
-          "baseFare": 10.67
+          "baseFare": 10.8
         },
         {
           "name": "LÖRDAG",
@@ -207824,7 +208090,7 @@
           "days": [
             6
           ],
-          "baseFare": 10.67
+          "baseFare": 10.8
         },
         {
           "name": "SÖNDAG",
@@ -207833,17 +208099,71 @@
           "days": [
             0
           ],
-          "baseFare": 10.67
+          "baseFare": 10.8
         }
       ],
-      "note": "올란드 자치정부가 정한 섬 전체 택시 최고 요금(2025년 7월 1일 시행) 1~2인 기준에 부가세 13.5%를 더한 값: 기본요금 평일 06~20시(토요일 06~16시) €7.38, 그 밖의 시간·일요일 €10.67, km당 약 €2.21(연료 할증 포함), 대기 시간당 약 €61.29. 3인 이상 요금(Taxa II~IV), 사전 예약 €8, 큰 짐·개 €3.05, 공휴일 요금은 반영하지 않았습니다.",
-      "source": "https://www.regeringen.ax/sites/default/files/attachments/article/%C3%85LANDS%20LANDSKAPSREGERINGS%20BESLUT%20om%20taxitaxor%20inom%20%C3%85land_0.pdf",
-      "effective": "2025-07-01",
-      "verified": "2026-11-23",
-      "confidence": "medium",
+      "note": "올란드 자치정부가 정한 섬 전체 택시 최고 요금(2026년 7월 1일 시행) 1~2인 기준에 부가세 13.5%를 더한 값입니다: 기본요금 평일 06~20시(토요일 06~16시) 7.50유로, 그 밖의 시간·일요일 10.80유로, km당 약 2.25유로, 대기 시간당 약 62.16유로. 3인 이상 요금(Taxa II~IV), 사전 예약 9.10유로, 큰 짐·개 3.50유로, 공휴일 요금은 반영하지 않았습니다.",
+      "source": "https://www.regeringen.ax/sites/default/files/attachments/page/Beslut%20om%20taxitaxor%20p%C3%A5%20%C3%85land%202026.pdf",
+      "effective": "2026-07-01",
+      "verified": "2026-12-22",
+      "confidence": "high",
       "match": {
         "country": true
-      }
+      },
+      "upcoming": [
+        {
+          "effective": "2027-01-04",
+          "set": {
+            "baseFare": 7.5,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 42.98,
+                "fare": 0.1
+              }
+            ],
+            "timeUnitSec": 5.59,
+            "timeFare": 0.1,
+            "slowSpeedKmh": 27.67,
+            "surcharges": [
+              {
+                "name": "KVÄLL/NATT",
+                "startHour": 20,
+                "endHour": 6,
+                "days": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "baseFare": 10.8
+              },
+              {
+                "name": "LÖRDAG",
+                "startHour": 16,
+                "endHour": 6,
+                "days": [
+                  6
+                ],
+                "baseFare": 10.8
+              },
+              {
+                "name": "SÖNDAG",
+                "startHour": 6,
+                "endHour": 20,
+                "days": [
+                  0
+                ],
+                "baseFare": 10.8
+              }
+            ],
+            "note": "올란드 자치정부가 정한 섬 전체 택시 최고 요금(2027년 1월 4일 시행) 1~2인 기준에 부가세 13.5%를 더한 값입니다: 기본요금 평일 06~20시(토요일 06~16시) 7.50유로, 그 밖의 시간·일요일 10.80유로, km당 약 2.33유로, 대기 시간당 약 64.38유로. 3인 이상 요금(Taxa II~IV), 사전 예약 9.10유로, 큰 짐·개 3.50유로, 공휴일 요금은 반영하지 않았습니다.",
+            "source": "https://www.regeringen.ax/sites/default/files/attachments/article/Beslut%20om%20justering%20av%20taxitaxor%20p%C3%A5%20%C3%85land%202027.pdf"
+          }
+        }
+      ]
     },
     {
       "id": "VA-VATICAN",
