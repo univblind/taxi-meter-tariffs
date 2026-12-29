@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 761,
+  "version": 762,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -67894,7 +67894,7 @@
       "note": "베를린 일반 택시 표준요금(Tarifstufe 2, 주야 동일), 2022-12-20 시행 후 요금액 변동 없음(2024년 개정은 예약 정액요금 도입만). 길에서 잡은 2km 이내 단거리 정액 6유로, BER 공항 출발 가산 1.50유로·공항요금제, 5인 이상 대형택시 6유로는 반영하지 않음. 시 경계를 넘는 운행은 출발 전에 기사와 요금을 정할 수 있고 정하지 않으면 미터 요금입니다(화면에 표시). BER 공항은 미터 요금이 그대로 적용됩니다.",
       "source": "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/gvbl/g22520606.pdf",
       "effective": "2022-12-20",
-      "verified": "2026-11-21",
+      "verified": "2026-12-22",
       "confidence": "high",
       "match": {
         "regions": [
@@ -67927,7 +67927,16 @@
           "negotiated": true
         }
       ],
-      "population": 3900000
+      "population": 3900000,
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "note": "베를린 일반 택시 표준요금(Tarifstufe 2, 주야 동일), 2022-12-20 시행 후 요금액 변동 없음(2024년 개정은 예약 정액요금 도입만). 길에서 잡은 2km 이내 단거리 정액 6유로, 5인 이상 대형택시 6유로는 반영하지 않음. 시 경계를 넘는 운행은 출발 전에 기사와 요금을 정할 수 있고 정하지 않으면 미터 요금입니다(화면에 표시). 2027년부터 베를린 택시는 BER 공항 승강장에서 손님을 기다릴 수 없습니다. 공항에서 베를린 택시를 타려면 앱이나 전화로 불러야 하고, 이때 미터 요금보다 10% 싼 값에서 20% 비싼 값 사이로 정액 요금을 미리 정할 수 있습니다. 공항 승강장의 택시는 쇠네펠트에 등록된 택시입니다."
+          }
+        }
+      ],
+      "source2": "https://taxi-times.com/festpreise-am-hauptstadtflughafen-jetzt-muss-in-berlin-auch-das-mbe-her/"
     },
     {
       "id": "DE-MUNICH",
@@ -82589,53 +82598,96 @@
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 37.04,
+          "unitM": 34.48,
           "fare": 0.1
         }
       ],
       "timeUnitSec": 9,
       "timeFare": 0.1,
-      "slowSpeedKmh": 14.82,
+      "slowSpeedKmh": 13.79,
       "surcharges": [
         {
           "name": "Nachttarif 22-06",
           "startHour": 22,
           "endHour": 6,
-          "percent": 3.7,
+          "percent": 3.45,
           "baseFare": 5.5,
           "timePercent": 0
         },
         {
-          "name": "Nachttarif Sonntag",
+          "name": "Nachttarif Sonn- und Feiertage (holidays)",
           "startHour": 6,
           "endHour": 22,
           "days": [
             0
           ],
-          "percent": 3.7,
+          "percent": 3.45,
           "baseFare": 5.5,
           "timePercent": 0
         }
       ],
-      "note": "빌헬름스하펜 택시 요금입니다(2024년 6월 시행). 기본 5.50유로, km당 2.70유로, 대기 시간당 40유로입니다. 22~6시와 일요일은 km당 2.80유로입니다(공휴일도 같지만 자동으로 반영되지 않습니다). 2027년 7월 1일부터 기본요금이 5.80유로로 오를 예정입니다. 5명 이상 타는 큰 택시는 기본 11.40유로입니다. 짐·호출 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.wilhelmshaven.de/PDF/Stadtrecht/Sr39-04_Lesefassung_Taxenverordnun_2024.pdf?m=1715610847",
-      "effective": "2024-06-01",
-      "confidence": "medium",
+      "note": "빌헬름스하펜시가 정한 택시 요금입니다(2026년 7월 1일부터, 시 요금령 원문 확인): 기본 5.50유로, km당 2.90유로, 대기 시간당 40유로. 밤 22~6시와 일요일·공휴일은 km당 3유로입니다. 2027년 7월 1일부터 기본 5.80유로, km당 3.10유로(밤·일요일·공휴일 3.20유로), 대기 시간당 42유로로 오르며 그날 자동으로 바뀝니다. 5인승(기사 포함)보다 큰 택시의 요금, 휠체어 10유로와 자전거 2유로 추가금은 반영하지 않았습니다. 시 밖으로 나가는 운행은 출발 전에 기사와 요금을 정합니다.",
+      "source": "https://www.wilhelmshaven.de/medien/satzungen/900000179_sr39_04_lesefassung_taxenverordnung_2026.pdf",
+      "effective": "2026-07-01",
+      "confidence": "high",
       "match": {
         "regions": [
           "Niedersachsen",
           "Lower Saxony"
         ],
         "cities": [
-          "Wilhelmshaven"
+          "Wilhelmshaven",
+          "Fedderwarden",
+          "Sengwarden"
         ]
       },
-      "verified": "2026-12-21",
-      "source2": "https://www.taxirechner.de/ort/wilhelmshaven-26382.html",
-      "review": {
-        "on": "2027-06-15",
-        "why": "2027-07-01 기본요금 5.80유로 인상 예정(지역 신문·업계지). 새 km당 요금을 확인해 반영"
-      }
+      "verified": "2026-12-22",
+      "upcoming": [
+        {
+          "effective": "2027-07-01",
+          "set": {
+            "baseFare": 5.8,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 32.26,
+                "fare": 0.1
+              }
+            ],
+            "timeUnitSec": 8.57,
+            "timeFare": 0.1,
+            "slowSpeedKmh": 13.55,
+            "surcharges": [
+              {
+                "name": "Nachttarif 22-06",
+                "startHour": 22,
+                "endHour": 6,
+                "percent": 3.23,
+                "baseFare": 5.8,
+                "timePercent": 0
+              },
+              {
+                "name": "Nachttarif Sonn- und Feiertage (holidays)",
+                "startHour": 6,
+                "endHour": 22,
+                "days": [
+                  0
+                ],
+                "percent": 3.23,
+                "baseFare": 5.8,
+                "timePercent": 0
+              }
+            ],
+            "note": "빌헬름스하펜시가 정한 택시 요금입니다(2027년 7월 1일부터, 시 요금령 원문 확인): 기본 5.80유로, km당 3.10유로, 대기 시간당 42유로. 밤 22~6시와 일요일·공휴일은 km당 3.20유로입니다. 5인승(기사 포함)보다 큰 택시의 요금, 휠체어 10유로와 자전거 2유로 추가금은 반영하지 않았습니다. 시 밖으로 나가는 운행은 출발 전에 기사와 요금을 정합니다."
+          }
+        }
+      ],
+      "beyond": [
+        {
+          "name": "Außerhalb Wilhelmshavens (Preis frei vereinbar)",
+          "negotiated": true
+        }
+      ]
     },
     {
       "id": "DE-WORMS",
@@ -85242,8 +85294,8 @@
         ]
       },
       "review": {
-        "on": "2026-12-30",
-        "why": "하펠란트 군 관보 24/2026의 새 금액 확인"
+        "on": "2027-01-20",
+        "why": "하펠란트 군 관보 24/2026의 새 금액 확인(2026-12-30 군 홈페이지 응답 없음)"
       }
     },
     {
@@ -93434,7 +93486,16 @@
           "Wusterhausen",
           "Dahme"
         ]
-      }
+      },
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "note": "다메슈프레발트 택시 요금입니다(2023-02-01 기준). 기본 4.30유로, 5km까지 km당 2.50유로, 그 뒤 km당 1.90유로, 대기 시간당 36유로입니다. 22~6시 5km까지 km당 2.60유로, 그 뒤 km당 2유로 / 일요일 하루 종일 5km까지 km당 2.60유로, 그 뒤 km당 2유로. 다메슈프레발트 군(쾨니히스부스터하우젠·뤼벤·쇠네펠트 등) 택시 요금입니다(2023년 2월부터, 요금령 원문 확인): 기본 4.30유로, 5km까지 km당 2.50유로, 그 뒤 1.90유로, 대기 시간당 36유로. 밤 22~6시와 일요일·공휴일은 5km까지 km당 2.60유로, 그 뒤 2.00유로입니다. 대형 택시와 짐 추가금은 반영하지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다. 2027년 1월 1일부터 BER 공항 승강장에서는 쇠네펠트에 등록된 택시만 손님을 태울 수 있고, 베를린과 함께 쓰던 공항 전용 요금은 없어집니다."
+          }
+        }
+      ],
+      "source2": "https://taxi-times.com/behoerden-bestaetigen-ber-aus-fuer-berliner-taxis-kuenftig-festpreisfahrten/"
     },
     {
       "id": "DE-LK-ODER-SPREE",
@@ -251622,6 +251683,923 @@
       "radiusKm": 8,
       "source2": "https://stolica.bg/obshtestvo/novite-tarifi-na-taksitata-v-sofiya-tragvat-ot-1-dekemvri-0-79-evro-na-kilometar-prez-denya-i-1-59-evro-nachalna-taksa",
       "population": 82467
+    },
+    {
+      "id": "BG-KARLOVO",
+      "country": "BG",
+      "region": "카를로보",
+      "regionEn": "KARLOVO",
+      "population": 30340,
+      "lat": 42.63333,
+      "lng": 24.8,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.52,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 6.29,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Нощна тарифа 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 0,
+          "baseFare": 1.92,
+          "timePercent": 0
+        }
+      ],
+      "note": "카를로보 시의회가 정한 최고 요금입니다(2026년 12월 17일 의결): km당 낮 1.59유로. 밤에도 같은 요금입니다. 최저는 낮 0.76유로라 더 싸게 받는 회사도 있습니다. 기본요금은 불가리아 규정에서 그 도시 최저 km 요금의 2~3배로 정해져 있어 가장 적은 1.52유로(밤 1.92유로)를 넣었습니다. 회사에 따라 조금 더 비쌀 수 있습니다. 대기 요금은 회사마다 달라 넣지 않았습니다.",
+      "source": "https://ploshtad.bg/karlovo/resheniya/1154-aktualizirane-na-minimalni-i-maksimalni-ceni-za-taksimetrov-prevoz-na-patnici-za-edin-kilo",
+      "effective": "2026-12-17",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Plovdiv",
+          "Пловдив"
+        ],
+        "cities": [
+          "Karlovo",
+          "Карлово"
+        ]
+      }
+    },
+    {
+      "id": "BG-HISARYA",
+      "country": "BG",
+      "region": "히사랴",
+      "regionEn": "HISARYA",
+      "population": 7903,
+      "lat": 42.5,
+      "lng": 24.7,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 0.92,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 12.99,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Нощна тарифа 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 29.87,
+          "baseFare": 1.22,
+          "timePercent": 0
+        }
+      ],
+      "note": "히사랴 시의회가 정한 최고 요금입니다(2025년 1월 1일부터): km당 낮 0.77유로, 밤(22~6시) 1.00유로. 최저는 낮 0.46유로라 더 싸게 받는 회사도 있습니다. 기본요금은 불가리아 규정에서 그 도시 최저 km 요금의 2~3배로 정해져 있어 가장 적은 0.92유로(밤 1.22유로)를 넣었습니다. 회사에 따라 조금 더 비쌀 수 있습니다. 대기 요금은 회사마다 달라 넣지 않았습니다. 레프로 정한 금액을 유로로 바꾼 값입니다. 그 뒤의 결정을 찾지 못해 이 요금을 보여 드리며, 지금은 더 비쌀 수 있습니다.",
+      "source": "https://ploshtad.bg/hisarya/resheniya/178-opredelyane-na-minimalni-i-maksimalni-ceni-za-taksimetrov-prevoz-na-patnici-za-edin-kilomet",
+      "effective": "2025-01-01",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Plovdiv",
+          "Пловдив"
+        ],
+        "cities": [
+          "Hisarya",
+          "Hisar",
+          "Hissarya",
+          "Хисар",
+          "Хисаря"
+        ]
+      }
+    },
+    {
+      "id": "BG-OMURTAG",
+      "country": "BG",
+      "region": "오무르타크",
+      "regionEn": "OMURTAG",
+      "population": 9070,
+      "lat": 43.1,
+      "lng": 26.41667,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 10,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.2,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 30,
+      "surcharges": [],
+      "note": "오무르타크 시의회가 정한 최고 요금입니다(2027년): km당 낮 1.00유로. 밤에도 같은 요금입니다. 최저는 낮 0.60유로라 더 싸게 받는 회사도 있습니다. 기본요금도 시의회가 정한 최고액 2.00유로입니다. 대기는 분당 0.50유로까지입니다. 전화로 부르면 0.50유로까지 더 붙을 수 있습니다(반영하지 않음).",
+      "source": "https://utroruse.com/article/1350957/",
+      "effective": "2027-01-01",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Targovishte",
+          "Търговище"
+        ],
+        "cities": [
+          "Omurtag",
+          "Омуртаг"
+        ]
+      }
+    },
+    {
+      "id": "BG-ASENOVGRAD",
+      "country": "BG",
+      "region": "아세노브그라드",
+      "regionEn": "ASENOVGRAD",
+      "population": 54778,
+      "lat": 42.01667,
+      "lng": 24.86667,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 0.76,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 15.15,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Нощна тарифа 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 16.67,
+          "baseFare": 0.76,
+          "timePercent": 0
+        }
+      ],
+      "note": "아세노브그라드 시의회가 정한 최고 요금입니다(2024년 12월 17일 의결): km당 낮 0.66유로, 밤(22~6시) 0.77유로. 최저는 낮 0.38유로라 더 싸게 받는 회사도 있습니다. 기본요금은 불가리아 규정에서 그 도시 최저 km 요금의 2~3배로 정해져 있어 가장 적은 0.76유로를 넣었습니다. 회사에 따라 조금 더 비쌀 수 있습니다. 대기 요금은 회사마다 달라 넣지 않았습니다. 레프로 정한 금액을 유로로 바꾼 값입니다. 그 뒤의 결정을 찾지 못해 이 요금을 보여 드리며, 지금은 더 비쌀 수 있습니다.",
+      "source": "https://utroruse.com/article/1063583/",
+      "effective": "2024-12-17",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Plovdiv",
+          "Пловдив"
+        ],
+        "cities": [
+          "Asenovgrad",
+          "Асеновград"
+        ]
+      },
+      "source2": "https://www.taxiclub.bg/%d1%80%d0%b5%d1%81%d1%83%d1%80%d1%81%d0%b8/%d1%82%d0%b0%d0%ba%d1%81%d0%b8%d0%bc%d0%b5%d1%82%d1%80%d0%be%d0%b2-%d0%bf%d1%80%d0%b5%d0%b2%d0%be%d0%b7-%d0%b2-%d0%b1%d1%8a%d0%bb%d0%b3%d0%b0%d1%80%d0%b8%d1%8f/%d0%be%d0%b1%d0%bb%d0%b0%d1%81%d1%82-%d0%bf%d0%bb%d0%be%d0%b2%d0%b4%d0%b8%d0%b2/%d0%be%d0%b1%d1%89%d0%b8%d0%bd%d0%b0-%d0%b0%d1%81%d0%b5%d0%bd%d0%be%d0%b2%d0%b3%d1%80%d0%b0%d0%b4/"
+    },
+    {
+      "id": "BG-KAZANLAK",
+      "country": "BG",
+      "region": "카잔러크",
+      "regionEn": "KAZANLAK",
+      "population": 47918,
+      "lat": 42.61667,
+      "lng": 25.4,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.08,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 12.66,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 4,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 11.39,
+      "surcharges": [
+        {
+          "name": "Нощна тарифа 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 8.86,
+          "baseFare": 1.22,
+          "timePercent": 0
+        }
+      ],
+      "note": "카잔러크 시의회가 정한 최고 요금입니다(2022년 4월 28일 의결): km당 낮 0.79유로, 밤(22~6시) 0.86유로. 최저는 낮 0.54유로라 더 싸게 받는 회사도 있습니다. 기본요금은 불가리아 규정에서 그 도시 최저 km 요금의 2~3배로 정해져 있어 가장 적은 1.08유로(밤 1.22유로)를 넣었습니다. 회사에 따라 조금 더 비쌀 수 있습니다. 대기는 분당 0.15유로까지입니다. 레프로 정한 금액을 유로로 바꾼 값입니다. 그 뒤의 결정을 찾지 못해 이 요금을 보여 드리며, 지금은 더 비쌀 수 있습니다.",
+      "source": "https://www.taxiclub.bg/%d1%80%d0%b5%d1%81%d1%83%d1%80%d1%81%d0%b8/%d1%82%d0%b0%d0%ba%d1%81%d0%b8%d0%bc%d0%b5%d1%82%d1%80%d0%be%d0%b2-%d0%bf%d1%80%d0%b5%d0%b2%d0%be%d0%b7-%d0%b2-%d0%b1%d1%8a%d0%bb%d0%b3%d0%b0%d1%80%d0%b8%d1%8f/%d0%be%d0%b1%d0%bb%d0%b0%d1%81%d1%82-%d1%81%d1%82%d0%b0%d1%80%d0%b0-%d0%b7%d0%b0%d0%b3%d0%be%d1%80%d0%b0/%d0%be%d0%b1%d1%89%d0%b8%d0%bd%d0%b0-%d0%ba%d0%b0%d0%b7%d0%b0%d0%bd%d0%bb%d1%8a%d0%ba/",
+      "effective": "2022-04-28",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Stara Zagora",
+          "Стара Загора",
+          "Област Стара Загора"
+        ],
+        "cities": [
+          "Kazanlak",
+          "Kazanlŭk",
+          "Kazanluk",
+          "Казанлък"
+        ]
+      },
+      "source2": "https://kazanlak.com/news-36704.html"
+    },
+    {
+      "id": "BG-SAMOKOV",
+      "country": "BG",
+      "region": "사모코프",
+      "regionEn": "SAMOKOV",
+      "population": 26765,
+      "lat": 42.33855,
+      "lng": 23.55805,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 0.82,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 15.15,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Нощна тарифа 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 16.67,
+          "baseFare": 1.02,
+          "timePercent": 0
+        }
+      ],
+      "note": "사모코프 시의회가 정한 최고 요금입니다(2022년 7월 조사 기준): km당 낮 0.66유로, 밤(22~6시) 0.77유로. 최저는 낮 0.41유로라 더 싸게 받는 회사도 있습니다. 기본요금은 불가리아 규정에서 그 도시 최저 km 요금의 2~3배로 정해져 있어 가장 적은 0.82유로(밤 1.02유로)를 넣었습니다. 회사에 따라 조금 더 비쌀 수 있습니다. 대기 요금은 회사마다 달라 넣지 않았습니다. 레프로 정한 금액을 유로로 바꾼 값입니다. 그 뒤의 결정을 찾지 못해 이 요금을 보여 드리며, 지금은 더 비쌀 수 있습니다.",
+      "source": "https://www.taxiclub.bg/%d1%80%d0%b5%d1%81%d1%83%d1%80%d1%81%d0%b8/%d1%82%d0%b0%d0%ba%d1%81%d0%b8%d0%bc%d0%b5%d1%82%d1%80%d0%be%d0%b2-%d0%bf%d1%80%d0%b5%d0%b2%d0%be%d0%b7-%d0%b2-%d0%b1%d1%8a%d0%bb%d0%b3%d0%b0%d1%80%d0%b8%d1%8f/%d0%be%d0%b1%d0%bb%d0%b0%d1%81%d1%82-%d1%81%d0%be%d1%84%d0%b8%d1%8f/%d0%be%d0%b1%d1%89%d0%b8%d0%bd%d0%b0-%d1%81%d0%b0%d0%bc%d0%be%d0%ba%d0%be%d0%b2/",
+      "effective": "2022-07-25",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Sofia Province",
+          "Sofia Oblast",
+          "Софийска област",
+          "Област София"
+        ],
+        "cities": [
+          "Samokov",
+          "Самоков"
+        ]
+      }
+    },
+    {
+      "id": "BG-BANSKO",
+      "country": "BG",
+      "region": "반스코",
+      "regionEn": "BANSKO",
+      "population": 9232,
+      "lat": 41.8361,
+      "lng": 23.48745,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.56,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 7.81,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.18,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 23.91,
+      "surcharges": [
+        {
+          "name": "Нощна тарифа 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 19.53,
+          "baseFare": 3.07,
+          "timePercent": 0
+        }
+      ],
+      "note": "반스코 시의회가 정한 최고 요금입니다(2021년 4월 27일 의결): km당 낮 1.28유로, 밤(22~6시) 1.53유로. 최저는 낮 0.77유로라 더 싸게 받는 회사도 있습니다. 기본요금도 시의회가 정한 최고액 2.56유로(밤 3.07유로)입니다. 대기는 분당 0.51유로까지입니다. 레프로 정한 금액을 유로로 바꾼 값입니다. 그 뒤의 결정을 찾지 못해 이 요금을 보여 드리며, 지금은 더 비쌀 수 있습니다. 전화로 부르면 0.51유로까지 더 붙을 수 있습니다(반영하지 않음).",
+      "source": "https://www.taxiclub.bg/%d1%80%d0%b5%d1%81%d1%83%d1%80%d1%81%d0%b8/%d1%82%d0%b0%d0%ba%d1%81%d0%b8%d0%bc%d0%b5%d1%82%d1%80%d0%be%d0%b2-%d0%bf%d1%80%d0%b5%d0%b2%d0%be%d0%b7-%d0%b2-%d0%b1%d1%8a%d0%bb%d0%b3%d0%b0%d1%80%d0%b8%d1%8f/%d0%be%d0%b1%d0%bb-%d0%b1%d0%bb%d0%b0%d0%b3%d0%be%d0%b5%d0%b2%d0%b3%d1%80%d0%b0%d0%b42/%d0%be%d0%b1%d1%89%d0%b8%d0%bd%d0%b0-%d0%b1%d0%b0%d0%bd%d1%81%d0%ba%d0%be/",
+      "effective": "2021-04-27",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Blagoevgrad",
+          "Благоевград"
+        ],
+        "cities": [
+          "Bansko",
+          "Банско"
+        ]
+      },
+      "source2": "https://ilindenpres.bg/22009-s-taksi-v-bansko-ot-1-50-do-3-00-leva-na-kilometur/"
+    },
+    {
+      "id": "BG-RAZLOG",
+      "country": "BG",
+      "region": "라즐로그",
+      "regionEn": "RAZLOG",
+      "population": 12486,
+      "lat": 41.8863,
+      "lng": 23.46714,
+      "radiusKm": 4,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 0.72,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 9.8,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Нощна тарифа 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 25.49,
+          "baseFare": 1.02,
+          "timePercent": 0
+        }
+      ],
+      "note": "라즐로그 시의회가 정한 최고 요금입니다(2022년 7월 조사 기준): km당 낮 1.02유로, 밤(22~6시) 1.28유로. 최저는 낮 0.36유로라 더 싸게 받는 회사도 있습니다. 기본요금은 불가리아 규정에서 그 도시 최저 km 요금의 2~3배로 정해져 있어 가장 적은 0.72유로(밤 1.02유로)를 넣었습니다. 회사에 따라 조금 더 비쌀 수 있습니다. 대기 요금은 회사마다 달라 넣지 않았습니다. 레프로 정한 금액을 유로로 바꾼 값입니다. 그 뒤의 결정을 찾지 못해 이 요금을 보여 드리며, 지금은 더 비쌀 수 있습니다.",
+      "source": "https://www.taxiclub.bg/%d1%80%d0%b5%d1%81%d1%83%d1%80%d1%81%d0%b8/%d1%82%d0%b0%d0%ba%d1%81%d0%b8%d0%bc%d0%b5%d1%82%d1%80%d0%be%d0%b2-%d0%bf%d1%80%d0%b5%d0%b2%d0%be%d0%b7-%d0%b2-%d0%b1%d1%8a%d0%bb%d0%b3%d0%b0%d1%80%d0%b8%d1%8f/%d0%be%d0%b1%d0%bb-%d0%b1%d0%bb%d0%b0%d0%b3%d0%be%d0%b5%d0%b2%d0%b3%d1%80%d0%b0%d0%b42/%d0%be%d0%b1%d1%89%d0%b8%d0%bd%d0%b0-%d1%80%d0%b0%d0%b7%d0%bb%d0%be%d0%b3/",
+      "effective": "2022-07-25",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Blagoevgrad",
+          "Благоевград"
+        ],
+        "cities": [
+          "Razlog",
+          "Разлог"
+        ]
+      }
+    },
+    {
+      "id": "BG-BOTEVGRAD",
+      "country": "BG",
+      "region": "보테브그라드",
+      "regionEn": "BOTEVGRAD",
+      "population": 20909,
+      "lat": 42.90799,
+      "lng": 23.79274,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 0.8,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 12.99,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Нощна тарифа 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 32.47,
+          "baseFare": 0.92,
+          "timePercent": 0
+        }
+      ],
+      "note": "보테브그라드 시의회가 정한 최고 요금입니다(2022년 7월 조사 기준): km당 낮 0.77유로, 밤(22~6시) 1.02유로. 최저는 낮 0.40유로라 더 싸게 받는 회사도 있습니다. 기본요금은 불가리아 규정에서 그 도시 최저 km 요금의 2~3배로 정해져 있어 가장 적은 0.80유로(밤 0.92유로)를 넣었습니다. 회사에 따라 조금 더 비쌀 수 있습니다. 대기 요금은 회사마다 달라 넣지 않았습니다. 2026년부터 낮 0.97유로, 밤 1.28유로로 올리자는 안이 있었지만 통과됐는지 확인하지 못했습니다. 레프로 정한 금액을 유로로 바꾼 값입니다. 그 뒤의 결정을 찾지 못해 이 요금을 보여 드리며, 지금은 더 비쌀 수 있습니다.",
+      "source": "https://www.taxiclub.bg/%d1%80%d0%b5%d1%81%d1%83%d1%80%d1%81%d0%b8/%d1%82%d0%b0%d0%ba%d1%81%d0%b8%d0%bc%d0%b5%d1%82%d1%80%d0%be%d0%b2-%d0%bf%d1%80%d0%b5%d0%b2%d0%be%d0%b7-%d0%b2-%d0%b1%d1%8a%d0%bb%d0%b3%d0%b0%d1%80%d0%b8%d1%8f/%d0%be%d0%b1%d0%bb%d0%b0%d1%81%d1%82-%d1%81%d0%be%d1%84%d0%b8%d1%8f/%d0%be%d0%b1%d1%89%d0%b8%d0%bd%d0%b0-%d0%b1%d0%be%d1%82%d0%b5%d0%b2%d0%b3%d1%80%d0%b0%d0%b4/",
+      "effective": "2022-07-25",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Sofia Province",
+          "Sofia Oblast",
+          "Софийска област",
+          "Област София"
+        ],
+        "cities": [
+          "Botevgrad",
+          "Ботевград"
+        ]
+      },
+      "source2": "https://balkanec.bg/novi-tseni-na-taksimetrovite-uslugi-v-botevgrad-ot-2026-g-70097.html"
+    },
+    {
+      "id": "BG-PRAVETS",
+      "country": "BG",
+      "region": "프라베츠",
+      "regionEn": "PRAVETS",
+      "population": 4400,
+      "lat": 42.89163,
+      "lng": 23.91525,
+      "radiusKm": 4,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 0.76,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 15.15,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Нощна тарифа 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 16.67,
+          "baseFare": 0.86,
+          "timePercent": 0
+        }
+      ],
+      "note": "프라베츠 시의회가 정한 최고 요금입니다(2022년 7월 조사 기준): km당 낮 0.66유로, 밤(22~6시) 0.77유로. 최저는 낮 0.38유로라 더 싸게 받는 회사도 있습니다. 기본요금은 불가리아 규정에서 그 도시 최저 km 요금의 2~3배로 정해져 있어 가장 적은 0.76유로(밤 0.86유로)를 넣었습니다. 회사에 따라 조금 더 비쌀 수 있습니다. 대기 요금은 회사마다 달라 넣지 않았습니다. 레프로 정한 금액을 유로로 바꾼 값입니다. 그 뒤의 결정을 찾지 못해 이 요금을 보여 드리며, 지금은 더 비쌀 수 있습니다.",
+      "source": "https://www.taxiclub.bg/%d1%80%d0%b5%d1%81%d1%83%d1%80%d1%81%d0%b8/%d1%82%d0%b0%d0%ba%d1%81%d0%b8%d0%bc%d0%b5%d1%82%d1%80%d0%be%d0%b2-%d0%bf%d1%80%d0%b5%d0%b2%d0%be%d0%b7-%d0%b2-%d0%b1%d1%8a%d0%bb%d0%b3%d0%b0%d1%80%d0%b8%d1%8f/%d0%be%d0%b1%d0%bb%d0%b0%d1%81%d1%82-%d1%81%d0%be%d1%84%d0%b8%d1%8f/%d0%be%d0%b1%d1%89%d0%b8%d0%bd%d0%b0-%d0%bf%d1%80%d0%b0%d0%b2%d0%b5%d1%86/",
+      "effective": "2022-07-25",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Sofia Province",
+          "Sofia Oblast",
+          "Софийска област",
+          "Област София"
+        ],
+        "cities": [
+          "Pravets",
+          "Правец"
+        ]
+      }
+    },
+    {
+      "id": "BG-KARNOBAT",
+      "country": "BG",
+      "region": "카르노바트",
+      "regionEn": "KARNOBAT",
+      "population": 19709,
+      "lat": 42.65,
+      "lng": 26.98333,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 0.76,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 16.39,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Нощна тарифа 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 26.23,
+          "baseFare": 0.86,
+          "timePercent": 0
+        }
+      ],
+      "note": "카르노바트 시의회가 정한 최고 요금입니다(2022년 7월 조사 기준): km당 낮 0.61유로, 밤(22~6시) 0.77유로. 최저는 낮 0.38유로라 더 싸게 받는 회사도 있습니다. 기본요금은 불가리아 규정에서 그 도시 최저 km 요금의 2~3배로 정해져 있어 가장 적은 0.76유로(밤 0.86유로)를 넣었습니다. 회사에 따라 조금 더 비쌀 수 있습니다. 대기 요금은 회사마다 달라 넣지 않았습니다. 레프로 정한 금액을 유로로 바꾼 값입니다. 그 뒤의 결정을 찾지 못해 이 요금을 보여 드리며, 지금은 더 비쌀 수 있습니다.",
+      "source": "https://www.taxiclub.bg/%d1%80%d0%b5%d1%81%d1%83%d1%80%d1%81%d0%b8/%d1%82%d0%b0%d0%ba%d1%81%d0%b8%d0%bc%d0%b5%d1%82%d1%80%d0%be%d0%b2-%d0%bf%d1%80%d0%b5%d0%b2%d0%be%d0%b7-%d0%b2-%d0%b1%d1%8a%d0%bb%d0%b3%d0%b0%d1%80%d0%b8%d1%8f/%d0%be%d0%b1%d0%bb-%d0%b1%d1%83%d1%80%d0%b3%d0%b0%d1%81/%d0%be%d0%b1%d1%89%d0%b8%d0%bd%d0%b0-%d0%ba%d0%b0%d1%80%d0%bd%d0%be%d0%b1%d0%b0%d1%82/",
+      "effective": "2022-07-25",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Burgas",
+          "Бургас"
+        ],
+        "cities": [
+          "Karnobat",
+          "Карнобат"
+        ]
+      }
+    },
+    {
+      "id": "BG-PRIMORSKO",
+      "country": "BG",
+      "region": "프리모르스코",
+      "regionEn": "PRIMORSKO",
+      "population": 3531,
+      "lat": 42.26791,
+      "lng": 27.75611,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.54,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 7.81,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Нощна тарифа 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 10.16,
+          "baseFare": 1.74,
+          "timePercent": 0
+        }
+      ],
+      "note": "프리모르스코 시의회가 정한 최고 요금입니다(2022년 7월 조사 기준): km당 낮 1.28유로, 밤(22~6시) 1.41유로. 최저는 낮 0.77유로라 더 싸게 받는 회사도 있습니다. 기본요금은 불가리아 규정에서 그 도시 최저 km 요금의 2~3배로 정해져 있어 가장 적은 1.54유로(밤 1.74유로)를 넣었습니다. 회사에 따라 조금 더 비쌀 수 있습니다. 대기 요금은 회사마다 달라 넣지 않았습니다. 레프로 정한 금액을 유로로 바꾼 값입니다. 그 뒤의 결정을 찾지 못해 이 요금을 보여 드리며, 지금은 더 비쌀 수 있습니다.",
+      "source": "https://www.taxiclub.bg/%d1%80%d0%b5%d1%81%d1%83%d1%80%d1%81%d0%b8/%d1%82%d0%b0%d0%ba%d1%81%d0%b8%d0%bc%d0%b5%d1%82%d1%80%d0%be%d0%b2-%d0%bf%d1%80%d0%b5%d0%b2%d0%be%d0%b7-%d0%b2-%d0%b1%d1%8a%d0%bb%d0%b3%d0%b0%d1%80%d0%b8%d1%8f/%d0%be%d0%b1%d0%bb-%d0%b1%d1%83%d1%80%d0%b3%d0%b0%d1%81/%d0%be%d0%b1%d1%89%d0%b8%d0%bd%d0%b0-%d0%bf%d1%80%d0%b8%d0%bc%d0%be%d1%80%d1%81%d0%ba%d0%be/",
+      "effective": "2022-07-25",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Burgas",
+          "Бургас"
+        ],
+        "cities": [
+          "Primorsko",
+          "Kiten",
+          "Китен",
+          "Приморско"
+        ]
+      }
+    },
+    {
+      "id": "BG-TSAREVO",
+      "country": "BG",
+      "region": "차레보",
+      "regionEn": "TSAREVO",
+      "population": 6085,
+      "lat": 42.16955,
+      "lng": 27.84541,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 2.56,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 4.88,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Нощна тарифа 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 4.88,
+          "baseFare": 2.76,
+          "timePercent": 0
+        }
+      ],
+      "note": "차레보 시의회가 정한 최고 요금입니다(2022년 7월 조사 기준): km당 낮 2.05유로, 밤(22~6시) 2.15유로. 최저는 낮 1.28유로라 더 싸게 받는 회사도 있습니다. 기본요금은 불가리아 규정에서 그 도시 최저 km 요금의 2~3배로 정해져 있어 가장 적은 2.56유로(밤 2.76유로)를 넣었습니다. 회사에 따라 조금 더 비쌀 수 있습니다. 대기 요금은 회사마다 달라 넣지 않았습니다. 레프로 정한 금액을 유로로 바꾼 값입니다. 그 뒤의 결정을 찾지 못해 이 요금을 보여 드리며, 지금은 더 비쌀 수 있습니다.",
+      "source": "https://www.taxiclub.bg/%d1%80%d0%b5%d1%81%d1%83%d1%80%d1%81%d0%b8/%d1%82%d0%b0%d0%ba%d1%81%d0%b8%d0%bc%d0%b5%d1%82%d1%80%d0%be%d0%b2-%d0%bf%d1%80%d0%b5%d0%b2%d0%be%d0%b7-%d0%b2-%d0%b1%d1%8a%d0%bb%d0%b3%d0%b0%d1%80%d0%b8%d1%8f/%d0%be%d0%b1%d0%bb-%d0%b1%d1%83%d1%80%d0%b3%d0%b0%d1%81/%d0%be%d0%b1%d1%89%d0%b8%d0%bd%d0%b0-%d1%86%d0%b0%d1%80%d0%b5%d0%b2%d0%be/",
+      "effective": "2022-07-25",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Burgas",
+          "Бургас"
+        ],
+        "cities": [
+          "Tsarevo",
+          "Lozenets",
+          "Лозенец",
+          "Царево"
+        ]
+      }
+    },
+    {
+      "id": "BG-PESHTERA",
+      "country": "BG",
+      "region": "페슈테라",
+      "regionEn": "PESHTERA",
+      "population": 18676,
+      "lat": 42.03372,
+      "lng": 24.29995,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 0.82,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 15.15,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Нощна тарифа 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 16.67,
+          "baseFare": 0.92,
+          "timePercent": 0
+        }
+      ],
+      "note": "페슈테라 시의회가 정한 최고 요금입니다(2022년 7월 조사 기준): km당 낮 0.66유로, 밤(22~6시) 0.77유로. 최저는 낮 0.41유로라 더 싸게 받는 회사도 있습니다. 기본요금은 불가리아 규정에서 그 도시 최저 km 요금의 2~3배로 정해져 있어 가장 적은 0.82유로(밤 0.92유로)를 넣었습니다. 회사에 따라 조금 더 비쌀 수 있습니다. 대기 요금은 회사마다 달라 넣지 않았습니다. 레프로 정한 금액을 유로로 바꾼 값입니다. 그 뒤의 결정을 찾지 못해 이 요금을 보여 드리며, 지금은 더 비쌀 수 있습니다.",
+      "source": "https://www.taxiclub.bg/%d1%80%d0%b5%d1%81%d1%83%d1%80%d1%81%d0%b8/%d1%82%d0%b0%d0%ba%d1%81%d0%b8%d0%bc%d0%b5%d1%82%d1%80%d0%be%d0%b2-%d0%bf%d1%80%d0%b5%d0%b2%d0%be%d0%b7-%d0%b2-%d0%b1%d1%8a%d0%bb%d0%b3%d0%b0%d1%80%d0%b8%d1%8f/%d0%be%d0%b1%d0%bb%d0%b0%d1%81%d1%82-%d0%bf%d0%b0%d0%b7%d0%b0%d1%80%d0%b4%d0%b6%d0%b8%d0%ba/%d0%be%d0%b1%d1%89%d0%b8%d0%bd%d0%b0-%d0%bf%d0%b5%d1%89%d0%b5%d1%80%d0%b0/",
+      "effective": "2022-07-25",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Pazardzhik",
+          "Пазарджик"
+        ],
+        "cities": [
+          "Peshtera",
+          "Пещера"
+        ]
+      }
+    },
+    {
+      "id": "BG-IHTIMAN",
+      "country": "BG",
+      "region": "이흐티만",
+      "regionEn": "IHTIMAN",
+      "population": 14154,
+      "lat": 42.43821,
+      "lng": 23.81608,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.22,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 16.39,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Нощна тарифа 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 42.62,
+          "baseFare": 1.74,
+          "timePercent": 0
+        }
+      ],
+      "note": "이흐티만 시의회가 정한 최고 요금입니다(2022년 7월 조사 기준): km당 낮 0.61유로, 밤(22~6시) 0.87유로. 기본요금은 불가리아 규정에서 그 도시 최저 km 요금의 2~3배로 정해져 있어 가장 적은 1.22유로(밤 1.74유로)를 넣었습니다. 회사에 따라 조금 더 비쌀 수 있습니다. 대기 요금은 회사마다 달라 넣지 않았습니다. 레프로 정한 금액을 유로로 바꾼 값입니다. 그 뒤의 결정을 찾지 못해 이 요금을 보여 드리며, 지금은 더 비쌀 수 있습니다.",
+      "source": "https://www.taxiclub.bg/%d1%80%d0%b5%d1%81%d1%83%d1%80%d1%81%d0%b8/%d1%82%d0%b0%d0%ba%d1%81%d0%b8%d0%bc%d0%b5%d1%82%d1%80%d0%be%d0%b2-%d0%bf%d1%80%d0%b5%d0%b2%d0%be%d0%b7-%d0%b2-%d0%b1%d1%8a%d0%bb%d0%b3%d0%b0%d1%80%d0%b8%d1%8f/%d0%be%d0%b1%d0%bb%d0%b0%d1%81%d1%82-%d1%81%d0%be%d1%84%d0%b8%d1%8f/%d0%be%d0%b1%d1%89%d0%b8%d0%bd%d0%b0-%d0%b8%d1%85%d1%82%d0%b8%d0%bc%d0%b0%d0%bd/",
+      "effective": "2022-07-25",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Sofia Province",
+          "Sofia Oblast",
+          "Софийска област",
+          "Област София"
+        ],
+        "cities": [
+          "Ihtiman",
+          "Ихтиман"
+        ]
+      }
+    },
+    {
+      "id": "BG-ELINPELIN",
+      "country": "BG",
+      "region": "엘린펠린",
+      "regionEn": "ELIN PELIN",
+      "population": 7373,
+      "lat": 42.66667,
+      "lng": 23.6,
+      "radiusKm": 4,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.18,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 15.15,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Нощна тарифа 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 16.67,
+          "baseFare": 1.4,
+          "timePercent": 0
+        }
+      ],
+      "note": "엘린펠린 시의회가 정한 최고 요금입니다(2022년 7월 조사 기준): km당 낮 0.66유로, 밤(22~6시) 0.77유로. 최저는 낮 0.59유로라 더 싸게 받는 회사도 있습니다. 기본요금은 불가리아 규정에서 그 도시 최저 km 요금의 2~3배로 정해져 있어 가장 적은 1.18유로(밤 1.40유로)를 넣었습니다. 회사에 따라 조금 더 비쌀 수 있습니다. 대기 요금은 회사마다 달라 넣지 않았습니다. 레프로 정한 금액을 유로로 바꾼 값입니다. 그 뒤의 결정을 찾지 못해 이 요금을 보여 드리며, 지금은 더 비쌀 수 있습니다.",
+      "source": "https://www.taxiclub.bg/%d1%80%d0%b5%d1%81%d1%83%d1%80%d1%81%d0%b8/%d1%82%d0%b0%d0%ba%d1%81%d0%b8%d0%bc%d0%b5%d1%82%d1%80%d0%be%d0%b2-%d0%bf%d1%80%d0%b5%d0%b2%d0%be%d0%b7-%d0%b2-%d0%b1%d1%8a%d0%bb%d0%b3%d0%b0%d1%80%d0%b8%d1%8f/%d0%be%d0%b1%d0%bb%d0%b0%d1%81%d1%82-%d1%81%d0%be%d1%84%d0%b8%d1%8f/%d0%be%d0%b1%d1%89%d0%b8%d0%bd%d0%b0-%d0%b5%d0%bb%d0%b8%d0%bd-%d0%bf%d0%b5%d0%bb%d0%b8%d0%bd/",
+      "effective": "2022-07-25",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Sofia Province",
+          "Sofia Oblast",
+          "Софийска област",
+          "Област София"
+        ],
+        "cities": [
+          "Elin Pelin",
+          "Елин Пелин"
+        ]
+      }
+    },
+    {
+      "id": "BG-KOTEL",
+      "country": "BG",
+      "region": "코텔",
+      "regionEn": "KOTEL",
+      "population": 6421,
+      "lat": 42.88333,
+      "lng": 26.45,
+      "radiusKm": 6,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 0.62,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 12.99,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "코텔 시의회가 정한 최고 요금입니다(2022년 7월 조사 기준): km당 낮 0.77유로. 밤에도 같은 요금입니다. 최저는 낮 0.31유로라 더 싸게 받는 회사도 있습니다. 기본요금은 불가리아 규정에서 그 도시 최저 km 요금의 2~3배로 정해져 있어 가장 적은 0.62유로를 넣었습니다. 회사에 따라 조금 더 비쌀 수 있습니다. 대기 요금은 회사마다 달라 넣지 않았습니다. 레프로 정한 금액을 유로로 바꾼 값입니다. 그 뒤의 결정을 찾지 못해 이 요금을 보여 드리며, 지금은 더 비쌀 수 있습니다.",
+      "source": "https://www.taxiclub.bg/%d1%80%d0%b5%d1%81%d1%83%d1%80%d1%81%d0%b8/%d1%82%d0%b0%d0%ba%d1%81%d0%b8%d0%bc%d0%b5%d1%82%d1%80%d0%be%d0%b2-%d0%bf%d1%80%d0%b5%d0%b2%d0%be%d0%b7-%d0%b2-%d0%b1%d1%8a%d0%bb%d0%b3%d0%b0%d1%80%d0%b8%d1%8f/%d0%be%d0%b1%d0%bb%d0%b0%d1%81%d1%82-%d1%81%d0%bb%d0%b8%d0%b2%d0%b5%d0%bd/%d0%be%d0%b1%d1%89%d0%b8%d0%bd%d0%b0-%d0%ba%d0%be%d1%82%d0%b5%d0%bb/",
+      "effective": "2022-07-25",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Sliven",
+          "Сливен",
+          "Област Сливен",
+          "Sliven Province"
+        ],
+        "cities": [
+          "Kotel",
+          "Котел"
+        ]
+      }
+    },
+    {
+      "id": "BG-LYUBIMETS",
+      "country": "BG",
+      "region": "류비메츠",
+      "regionEn": "LYUBIMETS",
+      "population": 8065,
+      "lat": 41.84432,
+      "lng": 26.08115,
+      "radiusKm": 5,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 0.52,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 12.2,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "류비메츠 시의회가 정한 최고 요금입니다(2022년 7월 조사 기준): km당 낮 0.82유로. 밤에도 같은 요금입니다. 최저는 낮 0.26유로라 더 싸게 받는 회사도 있습니다. 기본요금은 불가리아 규정에서 그 도시 최저 km 요금의 2~3배로 정해져 있어 가장 적은 0.52유로를 넣었습니다. 회사에 따라 조금 더 비쌀 수 있습니다. 대기 요금은 회사마다 달라 넣지 않았습니다. 레프로 정한 금액을 유로로 바꾼 값입니다. 그 뒤의 결정을 찾지 못해 이 요금을 보여 드리며, 지금은 더 비쌀 수 있습니다.",
+      "source": "https://www.taxiclub.bg/%d1%80%d0%b5%d1%81%d1%83%d1%80%d1%81%d0%b8/%d1%82%d0%b0%d0%ba%d1%81%d0%b8%d0%bc%d0%b5%d1%82%d1%80%d0%be%d0%b2-%d0%bf%d1%80%d0%b5%d0%b2%d0%be%d0%b7-%d0%b2-%d0%b1%d1%8a%d0%bb%d0%b3%d0%b0%d1%80%d0%b8%d1%8f/%d0%be%d0%b1%d0%bb%d0%b0%d1%81%d1%82-%d1%85%d0%b0%d1%81%d0%ba%d0%be%d0%b2%d0%be/%d0%be%d0%b1%d1%89%d0%b8%d0%bd%d0%b0-%d0%bb%d1%8e%d0%b1%d0%b8%d0%bc%d0%b5%d1%86/",
+      "effective": "2022-07-25",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Haskovo",
+          "Хасково"
+        ],
+        "cities": [
+          "Lyubimets",
+          "Любимец"
+        ]
+      }
     },
     {
       "id": "ME-BUDVA",
