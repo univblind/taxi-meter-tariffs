@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 759,
+  "version": 760,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -253388,6 +253388,551 @@
           "Gurupi"
         ]
       }
+    },
+    {
+      "id": "BR-BARBACENA",
+      "country": "BR",
+      "region": "바르바세나",
+      "regionEn": "BARBACENA",
+      "population": 125317,
+      "lat": -21.22583,
+      "lng": -43.77361,
+      "radiusKm": 9,
+      "currency": "BRL",
+      "symbol": "R$",
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 18.52,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 10.67,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 6.25,
+      "surcharges": [
+        {
+          "name": "Bandeira 2 (dezembro, o dia todo)",
+          "startHour": 0,
+          "endHour": 24,
+          "percent": 24.63,
+          "baseFare": 5,
+          "timePercent": 0
+        }
+      ],
+      "note": "바르바세나 택시 요금입니다(2022년 6월 시 명령, 지역 신문 보도. 그 뒤 새 명령은 찾지 못함): 기본 5.00헤알, km당 5.40헤알(반데이라 2는 6.73헤알), 대기 시간당 33.75헤알. 반데이라 2는 평일 밤 20~6시, 토요일 14시부터, 일요일·공휴일이고, 12월 한 달은 하루 종일 받을 수 있습니다.",
+      "source": "https://barbacenaonline.com.br/noticia/2022/06/14/reajustados-valores-das-tarifas-de-taxis-em-barbacena",
+      "effective": "2022-06",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Minas Gerais",
+          "State of Minas Gerais",
+          "Estado de Minas Gerais",
+          "MG"
+        ],
+        "cities": [
+          "Barbacena"
+        ]
+      },
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "surcharges": [
+              {
+                "name": "Bandeira 2 (20-6)",
+                "startHour": 20,
+                "endHour": 6,
+                "percent": 24.63,
+                "baseFare": 5,
+                "timePercent": 0
+              },
+              {
+                "name": "Bandeira 2 (sábado 14h)",
+                "startHour": 14,
+                "endHour": 20,
+                "days": [
+                  6
+                ],
+                "percent": 24.63,
+                "baseFare": 5,
+                "timePercent": 0
+              },
+              {
+                "name": "Bandeira 2 (domingo/feriado)",
+                "startHour": 6,
+                "endHour": 20,
+                "days": [
+                  0
+                ],
+                "percent": 24.63,
+                "baseFare": 5,
+                "timePercent": 0
+              }
+            ]
+          }
+        }
+      ],
+      "review": {
+        "on": "2027-11-25",
+        "why": "12월 한 달 하루 종일 반데이라 2 다시 넣기"
+      }
+    },
+    {
+      "id": "BR-COLATINA",
+      "country": "BR",
+      "region": "콜라티나",
+      "regionEn": "COLATINA",
+      "population": 129000,
+      "lat": -19.53944,
+      "lng": -40.63056,
+      "radiusKm": 9,
+      "currency": "BRL",
+      "symbol": "R$",
+      "decimals": 2,
+      "baseFare": 6.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 16.69,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 10.51,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 5.72,
+      "surcharges": [
+        {
+          "name": "Bandeira 2 (dezembro, o dia todo)",
+          "startHour": 0,
+          "endHour": 24,
+          "percent": 8.35,
+          "baseFare": 6.5,
+          "timePercent": 0
+        }
+      ],
+      "note": "콜라티나 택시의 공식 요금입니다(시 명령 26.882호, 2022-05-09. 2026-12-29 시 법령 누리집에 시행 중으로 표시): 기본 6.50헤알, km당 5.99헤알(반데이라 2는 6.49헤알), 대기 시간당 34.24헤알. 반데이라 2는 평일 밤 22시 이후와 주말·공휴일이고(아침 6시까지로 보았습니다), 12월 한 달은 하루 종일입니다.",
+      "source": "https://colatina.legonline.com.br/legislacao/detalhes/19269",
+      "effective": "2022-05-09",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Espírito Santo",
+          "State of Espírito Santo",
+          "Estado do Espírito Santo",
+          "Estado de Espírito Santo",
+          "ES"
+        ],
+        "cities": [
+          "Colatina"
+        ]
+      },
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "surcharges": [
+              {
+                "name": "Bandeira 2 (22-6)",
+                "startHour": 22,
+                "endHour": 6,
+                "percent": 8.35,
+                "baseFare": 6.5,
+                "timePercent": 0
+              },
+              {
+                "name": "Bandeira 2 (sábado/domingo/feriado)",
+                "startHour": 6,
+                "endHour": 22,
+                "days": [
+                  0,
+                  6
+                ],
+                "percent": 8.35,
+                "baseFare": 6.5,
+                "timePercent": 0
+              }
+            ]
+          }
+        }
+      ],
+      "review": {
+        "on": "2027-11-25",
+        "why": "12월 한 달 하루 종일 반데이라 2 다시 넣기"
+      }
+    },
+    {
+      "id": "BR-UMUARAMA",
+      "country": "BR",
+      "region": "우무아라마",
+      "regionEn": "UMUARAMA",
+      "population": 123000,
+      "lat": -23.76639,
+      "lng": -53.325,
+      "radiusKm": 9,
+      "currency": "BRL",
+      "symbol": "R$",
+      "decimals": 2,
+      "baseFare": 7.56,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 18.32,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 9.54,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 6.91,
+      "surcharges": [
+        {
+          "name": "Bandeira 2 (22-6)",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 10.62,
+          "baseFare": 7.56,
+          "timePercent": 0
+        },
+        {
+          "name": "Bandeira 2 (domingo/feriado)",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 10.62,
+          "baseFare": 7.56,
+          "timePercent": 0
+        }
+      ],
+      "note": "우무아라마 택시의 공식 요금입니다(시 명령 153/2022호, 시청 소식. 그 뒤 새 명령은 찾지 못함): 기본 7.56헤알, km당 5.46헤알(반데이라 2는 6.04헤알), 대기 시간당 37.74헤알. 반데이라 2 시간대는 자료에 없어 브라질의 일반 기준(밤 22~6시, 일요일·공휴일)으로 보았습니다.",
+      "source": "https://www.umuarama.pr.gov.br/noticias/umutrans/metrologistas-do-ipem-pr-aferem-taximetros-em-verificacao-de-rotina",
+      "effective": "2022",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Paraná",
+          "State of Paraná",
+          "Parana",
+          "Estado do Paraná",
+          "PR"
+        ],
+        "cities": [
+          "Umuarama"
+        ]
+      }
+    },
+    {
+      "id": "BR-BOTUCATU",
+      "country": "BR",
+      "region": "보투카투",
+      "regionEn": "BOTUCATU",
+      "population": 145155,
+      "lat": -22.88583,
+      "lng": -48.445,
+      "radiusKm": 9,
+      "currency": "BRL",
+      "symbol": "R$",
+      "decimals": 2,
+      "baseFare": 5.9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 20,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 14.4,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 5,
+      "surcharges": [
+        {
+          "name": "Bandeira 2 (22-6)",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 17.8,
+          "baseFare": 5.9,
+          "timePercent": 0
+        },
+        {
+          "name": "Bandeira 2 (domingo/feriado)",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 17.8,
+          "baseFare": 5.9,
+          "timePercent": 0
+        }
+      ],
+      "note": "보투카투 택시 요금입니다(2018년 4월 시 명령, 2018-06-01 시행. 그 뒤 새 명령은 찾지 못해 실제로는 더 비쌀 수 있습니다): 기본 5.90헤알, km당 5.00헤알(반데이라 2는 5.89헤알), 대기 시간당 25헤알. 반데이라 2 시간대는 자료에 없어 브라질의 일반 기준(밤 22~6시, 일요일·공휴일)으로 보았습니다.",
+      "source": "https://14news.com.br/botucatu/servico-de-taxi-tera-novos-valores-em-botucatu/",
+      "effective": "2018-06-01",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "São Paulo",
+          "State of São Paulo",
+          "Estado de São Paulo",
+          "Estado do São Paulo",
+          "SP"
+        ],
+        "cities": [
+          "Botucatu"
+        ]
+      }
+    },
+    {
+      "id": "BR-UBATUBA",
+      "country": "BR",
+      "region": "우바투바",
+      "regionEn": "UBATUBA",
+      "population": 91824,
+      "lat": -23.43389,
+      "lng": -45.07111,
+      "radiusKm": 9,
+      "currency": "BRL",
+      "symbol": "R$",
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 15.38,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 10.29,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 5.38,
+      "surcharges": [
+        {
+          "name": "Bandeira 2 (22-6)",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 20,
+          "baseFare": 5,
+          "timePercent": 0
+        },
+        {
+          "name": "Bandeira 2 (domingo/feriado)",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 20,
+          "baseFare": 5,
+          "timePercent": 0
+        }
+      ],
+      "note": "우바투바 택시의 공식 요금입니다(시 명령 7923호, 2022-07-06. 그 뒤 새 명령은 찾지 못함): 기본 5.00헤알, km당 6.50헤알(반데이라 2는 7.80헤알), 대기 시간당 35헤알. 반데이라 2 시간대는 자료에 없어 브라질의 일반 기준(밤 22~6시, 일요일·공휴일)으로 보았습니다.",
+      "source": "https://www.ubatuba.sp.gov.br/wp-content/uploads/sites/2/2022/07/D7923-reajuste-taxi.pdf",
+      "effective": "2022-07-06",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "São Paulo",
+          "State of São Paulo",
+          "Estado de São Paulo",
+          "Estado do São Paulo",
+          "SP"
+        ],
+        "cities": [
+          "Ubatuba"
+        ]
+      }
+    },
+    {
+      "id": "BR-OUROPRETO",
+      "country": "BR",
+      "region": "오루프레투",
+      "regionEn": "OURO PRETO",
+      "population": 77914,
+      "lat": -20.39484,
+      "lng": -43.50517,
+      "radiusKm": 9,
+      "currency": "BRL",
+      "symbol": "R$",
+      "decimals": 2,
+      "baseFare": 8.03,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 15.55,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 9,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 6.22,
+      "surcharges": [
+        {
+          "name": "Bandeira 2 (22-6)",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 3.89,
+          "baseFare": 9.29,
+          "timePercent": 0
+        },
+        {
+          "name": "Bandeira 2 (sábado 14h)",
+          "startHour": 14,
+          "endHour": 22,
+          "days": [
+            6
+          ],
+          "percent": 3.89,
+          "baseFare": 9.29,
+          "timePercent": 0
+        },
+        {
+          "name": "Bandeira 2 (domingo/feriado)",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 3.89,
+          "baseFare": 9.29,
+          "timePercent": 0
+        }
+      ],
+      "note": "오루프레투 택시의 공식 미터 요금입니다(시 명령 6.916호, 2023-04-05): 기본 8.03헤알, km당 6.43헤알, 대기 시간당 40헤알. 반데이라 2(평일·토요일 밤 22~6시, 토요일 14시부터, 일요일·공휴일)는 기본 9.29헤알, km당 6.68헤알입니다. 시내 헤이나우두 아우베스 지 브리투 광장 승강장에서 떠날 때는 2023년 6월에 시가 정한 목적지별 요금표(명령 7.020호)를 쓰기도 하니 타기 전에 확인하세요.",
+      "source": "https://www.ouropreto.mg.gov.br/transparencia/diario-publicacoes/3175",
+      "source2": "https://www.ouropreto.mg.gov.br/noticia/1135",
+      "effective": "2023-04-10",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Minas Gerais",
+          "State of Minas Gerais",
+          "Estado de Minas Gerais",
+          "MG"
+        ],
+        "cities": [
+          "Ouro Preto"
+        ]
+      }
+    },
+    {
+      "id": "BR-BARRADOPIRAI",
+      "country": "BR",
+      "region": "바하두피라이",
+      "regionEn": "BARRA DO PIRAI",
+      "population": 100764,
+      "lat": -22.47,
+      "lng": -43.82556,
+      "radiusKm": 9,
+      "currency": "BRL",
+      "symbol": "R$",
+      "decimals": 2,
+      "baseFare": 9,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 30.86,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 18,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 6.17,
+      "surcharges": [
+        {
+          "name": "Bandeira 2 (dezembro, o dia todo)",
+          "startHour": 0,
+          "endHour": 24,
+          "percent": 22.22,
+          "baseFare": 9,
+          "timePercent": 0
+        }
+      ],
+      "note": "바하두피라이 택시의 공식 요금입니다(시 명령 1241호, 2026-10-14): 기본 9.00헤알, km당 3.24헤알(반데이라 2는 3.96헤알), 대기 시간당 20헤알. 반데이라 2는 평일 밤 21~6시, 토요일 12시부터, 일요일·공휴일이고, 12월 한 달은 하루 종일입니다(시 명령 137/2014호). 시 밖으로 나가는 운행은 언제나 반데이라 2이고 통행료는 기사와 정합니다. 한 사람에 한 개를 넘는 짐은 하나에 1헤알이며 반영하지 않았습니다. 새 요금은 검사를 받은 미터기만 받을 수 있습니다.",
+      "source": "https://transparencia.portalbarradopirai.com.br/images/documentos/governo/decretos/2026/DECRETO%20N%C2%BA%201241%20-%20ALTERA%20O%20ART.%2036%20DO%20SERVI%C3%87O%20DE%20TRANSP.%20INDIV.%20DE%20PASSAGEIROS%28TAXI%29%20%282%29.pdf",
+      "source2": "https://transparencia.portalbarradopirai.com.br/images/documentos/governo/decretos/2014/Decreto%20n%C2%BA137%20de%2002%20de%20dezembro%20de%202014%20-%20Re-ratifica%20o%20Decreto%20042-2009%20com%20as%20altera%C3%A7%C3%B5es%20introduzidas%20pelos%20Decretos%20051-2009%20e%20001-2014%20-%20TRANSPORTE%20INDIVIDUAL%20DE%20PASSAGEIROS.pdf",
+      "effective": "2026-10-14",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Rio de Janeiro",
+          "State of Rio de Janeiro",
+          "Estado do Rio de Janeiro",
+          "RJ"
+        ],
+        "cities": [
+          "Barra do Piraí"
+        ]
+      },
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "surcharges": [
+              {
+                "name": "Bandeira 2 (21-6)",
+                "startHour": 21,
+                "endHour": 6,
+                "percent": 22.22,
+                "baseFare": 9,
+                "timePercent": 0
+              },
+              {
+                "name": "Bandeira 2 (sábado 12h)",
+                "startHour": 12,
+                "endHour": 21,
+                "days": [
+                  6
+                ],
+                "percent": 22.22,
+                "baseFare": 9,
+                "timePercent": 0
+              },
+              {
+                "name": "Bandeira 2 (domingo/feriado)",
+                "startHour": 6,
+                "endHour": 21,
+                "days": [
+                  0
+                ],
+                "percent": 22.22,
+                "baseFare": 9,
+                "timePercent": 0
+              }
+            ]
+          }
+        }
+      ],
+      "review": {
+        "on": "2027-11-25",
+        "why": "12월 한 달 하루 종일 반데이라 2 다시 넣기"
+      },
+      "beyond": [
+        {
+          "name": "Fora do município (bandeira 2)",
+          "percent": 22.22,
+          "percentWhenSurcharged": 22.22,
+          "distanceOnly": true
+        }
+      ]
     },
     {
       "id": "AR-VILLAMERLO",
