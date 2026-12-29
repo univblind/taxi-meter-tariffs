@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 766,
+  "version": 767,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -170534,7 +170534,7 @@
       "timeFare": 0.1,
       "slowSpeedKmh": 32.19,
       "surcharges": [],
-      "note": "콘웨이 옐로캡 요금입니다. 지역 병원(Conway Regional)이 환자 안내용으로 올린 회사 요금표에 따름(날짜는 적혀 있지 않음): 시내는 기본 6달러에 1마일마다 1달러, 기다리는 시간 3분에 1달러, 한 번 들를 때마다 1달러. 시 바로 바깥에서 타면 기본 10달러, 다른 도시로 가면 1마일에 2달러이거나 정액입니다(반영하지 않음). 지금은 기본요금이 더 올랐을 수 있으니 타기 전에 확인하세요.",
+      "note": "콘웨이 옐로캡 요금입니다. 지역 병원(Conway Regional)이 환자 안내용으로 올린 회사 요금표에 따름(날짜는 적혀 있지 않음): 시내는 기본 6달러에 1마일마다 1달러, 기다리는 시간 3분에 1달러, 한 번 들를 때마다 1달러. 다른 도시로 가면 1마일에 2달러이거나 정액이며, 앱은 시 밖에서 1마일에 2달러로 계산합니다. 시 바로 바깥에서 타면 기본 10달러입니다(반영하지 않음). 지금은 기본요금이 더 올랐을 수 있으니 타기 전에 확인하세요.",
       "source": "https://www.conwayregional.org/docs/default-source/crhs/conway-yellow-caba7976475645b405e8cb17b056999411d.pdf?sfvrsn=b8cc2436_0",
       "verified": "2026-12-22",
       "confidence": "low",
@@ -170546,7 +170546,14 @@
         "cities": [
           "Conway"
         ]
-      }
+      },
+      "beyond": [
+        {
+          "name": "Outside the city ($2/mile)",
+          "percent": 100,
+          "distanceOnly": true
+        }
+      ]
     },
     {
       "id": "US-MORRILTON-AR",
@@ -175471,9 +175478,9 @@
       "timeFare": 0.3,
       "slowSpeedKmh": 19.44,
       "surcharges": [],
-      "note": "킹스턴 택시 요금입니다. 기본 4.50캐나다 달러(135m 포함), km당 2.22캐나다 달러, 대기 시간당 43.20캐나다 달러입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "note": "킹스턴 택시 요금입니다. 기본 4.50캐나다 달러(135m 포함), km당 2.22캐나다 달러, 대기 시간당 43.20캐나다 달러입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다. 킹스턴에서 타서 시 경계 밖 5km보다 멀리 가면, 타기 전에 기사와 요금을 정하도록 되어 있습니다.",
       "source": "https://www.cityofkingston.ca/roads-parking-and-transportation/taking-a-taxi/",
-      "verified": "2026-12-16",
+      "verified": "2026-12-22",
       "confidence": "high",
       "match": {
         "regions": [
@@ -175486,7 +175493,53 @@
           "King",
           "Kingston Mills"
         ]
-      }
+      },
+      "beyond": [
+        {
+          "name": "Kingston area (meter applies)",
+          "where": {
+            "cities": [
+              "Amherstview",
+              "Glenburnie",
+              "Joyceville",
+              "Elginburg",
+              "Barriefield",
+              "Cataraqui",
+              "Collins Bay",
+              "Reddendale",
+              "Westbrook",
+              "Kingston Mills",
+              "Auden Park",
+              "Bayridge",
+              "Calvin Park",
+              "Grenville Park",
+              "Kingscourt",
+              "Polson Park",
+              "Ravensview",
+              "Rideau Heights",
+              "Strathcona Park",
+              "Alwington",
+              "Williamsville",
+              "Markers Acres",
+              "CFB Kingston",
+              "Greenwood",
+              "Sharpton",
+              "Glenvale",
+              "Lemoine Point",
+              "Mile Square",
+              "Woodbine",
+              "Gardiners",
+              "Waterloo Village",
+              "Westwoods",
+              "Sutton Mills"
+            ]
+          }
+        },
+        {
+          "name": "More than 5 km outside the city (agreed fare)",
+          "negotiated": true
+        }
+      ]
     },
     {
       "id": "CA-GANANOQUE",
@@ -239495,6 +239548,87 @@
       }
     },
     {
+      "id": "US-JANESVILLE",
+      "country": "US",
+      "region": "제인스빌(위스콘신)",
+      "regionEn": "JANESVILLE",
+      "population": 64123,
+      "lat": 42.6828,
+      "lng": -89.0187,
+      "radiusKm": 10,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 8.5,
+      "baseDistanceM": 3218.69,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 32.19,
+      "effective": "2021-01-25",
+      "note": "제인스빌 그린캡의 요금(참고용)입니다. 이웃 군의 노인·장애인 안내 센터에 실린 2021년 요금으로, 처음 2마일까지 8.50달러, 그 뒤 0.1마일마다 0.30달러, 대기 1분에 1달러입니다. 벨로이트까지는 30달러 정액이고 시 밖으로 나가면 1마일에 2.50달러가 더 붙는다고 되어 있습니다(반영하지 않음). 오래된 값이라 지금은 더 비쌀 수 있으니 부를 때 확인하세요.",
+      "source": "https://jeffersoncountyadrc.assistguide.net/AGISModules/ProviderSearch/ProviderDetails.aspx?OrgID=620219&letter=G&mid=471&pageid=0",
+      "surcharges": [],
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Wisconsin",
+          "WI"
+        ],
+        "cities": [
+          "Janesville"
+        ]
+      }
+    },
+    {
+      "id": "US-AUBURN-AL",
+      "country": "US",
+      "region": "오번(앨라배마)",
+      "regionEn": "AUBURN",
+      "population": 62059,
+      "lat": 32.6099,
+      "lng": -85.4808,
+      "radiusKm": 12,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 80.47,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 9.66,
+      "note": "오번·오펄라이카 택시 요금(참고용)입니다. 여행 안내 글(위키보이지)에 실린 트윈시티 택시 요금으로, 기본 3달러에 1마일마다 2달러입니다. 다른 회사 타이거 택시는 기본 1.85달러에 1마일마다 2달러, 1분에 0.20달러로 알려져 있어 대기 요금은 이 값을 넣었습니다. 회사가 요금을 정하고 날짜가 적혀 있지 않으니 타기 전에 확인하세요.",
+      "source": "https://en.wikivoyage.org/wiki/Auburn_(Alabama)",
+      "source2": "https://www.aotourism.com/plan/transportation/",
+      "surcharges": [],
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Alabama",
+          "AL"
+        ],
+        "cities": [
+          "Auburn",
+          "Opelika"
+        ]
+      }
+    },
+    {
       "id": "US-EUGENE",
       "country": "US",
       "region": "유진·스프링필드(오리건)",
@@ -295207,7 +295341,7 @@
           "percent": 42.86
         }
       ],
-      "note": "이 지역에서는 러시아 루블로 냅니다. 공식 요금표가 없어 현지 호출 회사(택시 666)가 2026년 12월 20일 기준으로 공시한 이코노미 요금을 씁니다: 낮에 처음 2km까지 210루블, 그 뒤 km당 35루블. 시간대마다 달라 밤 9시~새벽 4시에는 300루블 + km당 50루블입니다. 세워 두면 분당 약 10루블, 궂은 날씨에는 웃돈이 붙습니다(반영하지 않음). 다른 회사는 더 쌉니다(택시 977: 200루블 + km당 25루블, 택시 555: 160루블 + km당 24루블부터).",
+      "note": "이 지역에서는 러시아 루블로 냅니다. 공식 요금표가 없어 현지 호출 회사(택시 666)가 2026년 12월 20일 기준으로 공시한 이코노미 요금을 씁니다: 낮에 처음 2km까지 210루블, 그 뒤 km당 35루블. 시간대마다 달라 밤 9시~새벽 4시에는 300루블 + km당 50루블입니다. 시 밖은 km당 낮 51.8루블, 밤 9시~새벽 4시 74루블이며, 앱은 저녁과 밤의 시 밖 요금을 km당 약 69루블로 어림합니다. 세워 두면 분당 약 10루블, 궂은 날씨에는 웃돈이 붙습니다(반영하지 않음). 다른 회사는 더 쌉니다(택시 977: 200루블 + km당 25루블, 택시 555: 160루블 + km당 24루블부터).",
       "source": "https://taxi666.ru/tarify.html",
       "effective": "2026-12-20",
       "verified": "2026-12-22",
@@ -295262,7 +295396,15 @@
           "Луганська область",
           "Луганская область"
         ]
-      }
+      },
+      "beyond": [
+        {
+          "name": "За городом",
+          "percent": 48,
+          "percentWhenSurcharged": 98,
+          "distanceOnly": true
+        }
+      ]
     },
     {
       "id": "UA-MARIUPOL",
@@ -295437,7 +295579,7 @@
       },
       "beyond": [
         {
-          "name": "За городом",
+          "name": "Межгород",
           "percent": 37.5,
           "distanceOnly": true
         }
