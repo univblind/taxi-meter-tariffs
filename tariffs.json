@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 751,
+  "version": 752,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -175644,7 +175644,7 @@
       "timeFare": 0.25,
       "slowSpeedKmh": 17.09,
       "surcharges": [],
-      "note": "패러다이스 읍 택시 규정 별표 A의 요금입니다: 처음 7분의 1km 3.25캐나다달러, 그 뒤 7분의 1km마다 0.25달러(km당 1.75달러), 대기 시간당 29.90달러. 읍 안과 읍 경계 밖 1.5km까지는 이 표 그대로 받아야 합니다. 장보기 봉투가 3개를 넘으면 0.50달러를 더할 수 있습니다(반영하지 않음). 오래된 규정이지만 읍 누리집에 현행으로 올라 있습니다. 세인트존스에서 타면 세인트존스 요금입니다.",
+      "note": "패러다이스 읍 택시 규정 별표 A의 요금입니다: 처음 7분의 1km 3.25캐나다달러, 그 뒤 7분의 1km마다 0.25달러(km당 1.75달러), 대기 시간당 29.90달러. 미터에 나오는 값에 세금이 들어 있어야 한다고 정했습니다. 읍 안과 읍 경계 밖 1.5km까지는 이 표 그대로 받아야 합니다. 장보기 봉투가 3개를 넘으면 0.50달러를 더할 수 있습니다(반영하지 않음). 오래된 규정이지만 읍 누리집에 현행으로 올라 있습니다. 세인트존스에서 타면 세인트존스 요금입니다.",
       "source": "https://www.paradise.ca/government-engage/by-laws/taxi-regulations/",
       "effective": "2013",
       "confidence": "medium",
@@ -206244,7 +206244,7 @@
       "symbol": "F",
       "symbolAfter": true,
       "decimals": 0,
-      "baseFare": 324,
+      "baseFare": 320,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
@@ -206256,7 +206256,7 @@
       "timeUnitSec": 13.98,
       "timeFare": 10,
       "slowSpeedKmh": 22.01,
-      "minFare": 571,
+      "minFare": 555,
       "surcharges": [
         {
           "name": "야간(B요금)",
@@ -206271,7 +206271,7 @@
             5
           ],
           "percent": 32.5,
-          "baseFare": 324,
+          "baseFare": 320,
           "timePercent": 0
         },
         {
@@ -206283,15 +206283,14 @@
             0
           ],
           "percent": 32.5,
-          "baseFare": 324,
+          "baseFare": 320,
           "timePercent": 0
         }
       ],
-      "note": "뉴칼레도니아 정부 고시(arrêté 2013-483/GNC, 2013-749/GNC로 개정, 2013-04-04 관보) 최고 요금(세금 제외). 기본 324프랑, km당 117프랑(평일 6~18시 A요금), 대기 1시간 2,575프랑, 최저 571프랑. 평일 18~6시와 토·일은 km당 155프랑(B요금). 공휴일과 시 경계 밖 하차는 km당 179프랑(C요금)입니다. 앱은 누메아에서 타서 시 밖으로 나간 구간을 C요금으로 계산합니다(공휴일은 넣지 않음). 무선 호출 162프랑, 짐 1개 42프랑, 5명 이상 421프랑 추가.",
-      "source": "https://juridoc.gouv.nc/JuriDoc/JdJonc.nsf/0/1FB8C2DCC4E9744C4B257B46007EA695/$File/8891.pdf",
-      "effective": "2013-04-04",
+      "note": "뉴칼레도니아 관광청이 알리는 누메아 택시 요금입니다(2026년 11월에 고친 쪽): 한 번 탈 때 기본 320프랑, 평일 낮(6~18시, A요금) km당 117프랑, 밤(18~6시)과 주말(금요일 18시~월요일 6시, B요금) km당 155프랑, 대기 1시간 2,575프랑, 최저 555프랑. 공휴일과 시 경계 밖 하차는 km당 179프랑(C요금)입니다. 앱은 누메아에서 타서 시 밖으로 나간 구간을 C요금으로 계산합니다(공휴일은 넣지 않음). 무선 호출 170프랑, 짐 1개 44프랑, 5명 이상 440프랑 추가는 반영하지 않았습니다. 세금이 포함된 값인지는 적혀 있지 않습니다.",
+      "source": "https://www.nouvellecaledonie.travel/offres/taxis-de-noumea-noumea-fr-3915915/",
       "verified": "2026-12-22",
-      "confidence": "high",
+      "confidence": "medium",
       "region": "누메아",
       "regionEn": "NOUMEA",
       "match": {
@@ -269097,7 +269096,25 @@
         "cities": [
           "Lloydminster"
         ]
-      }
+      },
+      "upcoming": [
+        {
+          "effective": "2028-01-01",
+          "set": {
+            "baseFare": 4,
+            "baseDistanceM": 110,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 110,
+                "fare": 0.25
+              }
+            ],
+            "slowSpeedKmh": 26.4,
+            "note": "로이드민스터 시 조례(17-2025호)의 2028년부터의 택시 요금입니다: 첫 110m까지 4.00캐나다달러, 그 뒤 110m마다 0.25달러(km당 약 2.27달러), 대기 시간당 60달러. 밴이나 트럭을 부르면 10달러가 붙습니다(반영하지 않음)."
+          }
+        }
+      ]
     },
     {
       "id": "CA-CORNERBROOK",
