@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 735,
+  "version": 736,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -176469,7 +176469,8 @@
           "El Marqués",
           "Huimilpan"
         ]
-      }
+      },
+      "verified": "2026-12-22"
     },
     {
       "id": "MX-CIUDADVALLES",
@@ -188915,22 +188916,21 @@
       "symbol": "Br",
       "symbolAfter": false,
       "decimals": 0,
-      "baseFare": 150,
-      "baseDistanceM": 0,
+      "baseFare": 135,
+      "baseDistanceM": 1000,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 34.97,
+          "unitM": 33.38,
           "fare": 1
         }
       ],
-      "timeUnitSec": 15,
+      "timeUnitSec": 10.17,
       "timeFare": 1,
-      "slowSpeedKmh": 8.39,
+      "slowSpeedKmh": 11.82,
       "surcharges": [],
-      "note": "아디스아바바에서 택시 한 대를 부르는 요금(앱·계약 택시)은 시가 정하지 않고 회사끼리 경쟁으로 정해지므로, 앱 RIDE 공시 요금을 참고값으로 씁니다: 기본 150비르 + km당 19비르 + 시간당 240비르(2025년 8월 기준). 시 교통국이 정하는 공식 요금은 합승 미니버스 1인 요금(2024년 10월 요금표, 거리에 따라 4.5~65비르)입니다.",
-      "source": "https://en.wikivoyage.org/wiki/Addis_Ababa",
-      "effective": "2025-08",
+      "note": "아디스아바바에서 택시 한 대를 부르는 요금(앱·계약 택시)은 시가 정하지 않고 회사끼리 경쟁으로 정해지므로, 호출 앱 Yango가 공시한 이코노미 요금(2026-12-29 확인)을 참고값으로 씁니다: 최소 135비르(1km·3분 포함), 이후 km당 최대 15.8비르 + 분당 최대 5.9비르(시외도 같음). 거리와 시간이 함께 붙는 요금이라 어림해 계산합니다. 다른 앱 RIDE는 기본 150비르 + km당 19비르 + 시간당 240비르(2025년 8월)로 조금 비쌉니다. 수요가 몰릴 때 붙는 배율은 반영하지 못했습니다. 시 교통국이 정하는 공식 요금은 합승 미니버스 1인 요금(2024년 10월 요금표, 거리에 따라 4.5~65비르)입니다.",
+      "source": "https://yango.com/addis_ababa/tariff/",
       "confidence": "low",
       "region": "아디스아바바",
       "regionEn": "ADDIS ABABA",
@@ -188939,7 +188939,10 @@
       },
       "lat": 9.03,
       "lng": 38.74,
-      "radiusKm": 30
+      "radiusKm": 30,
+      "minFare": 135,
+      "source2": "https://en.wikivoyage.org/wiki/Addis_Ababa",
+      "verified": "2026-12-22"
     },
     {
       "id": "ET-ADAMA",
@@ -188986,6 +188989,147 @@
           "name": "Suburbs",
           "percent": 53.38,
           "percentWhenSurcharged": 53.38,
+          "distanceOnly": true
+        }
+      ]
+    },
+    {
+      "id": "ET-BISHOFTU",
+      "country": "ET",
+      "region": "비쇼프투(데브레제이트)",
+      "regionEn": "BISHOFTU",
+      "population": 207400,
+      "lat": 8.7523,
+      "lng": 38.9785,
+      "radiusKm": 15,
+      "currency": "ETB",
+      "symbol": "Br",
+      "symbolAfter": false,
+      "decimals": 0,
+      "baseFare": 105,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 40.75,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 13.04,
+      "timeFare": 1,
+      "slowSpeedKmh": 11.25,
+      "minFare": 105,
+      "surcharges": [],
+      "note": "비쇼프투(데브레제이트)에서 택시 한 대를 부르는 요금은 시가 정한 것을 찾지 못해, 호출 앱 Yango가 공시한 이코노미 요금(2026-12-29 확인)을 참고값으로 씁니다: 최소 105비르(1km·3분 포함), 이후 km당 최대 13.5비르 + 분당 최대 4.6비르, 시외는 km당 최대 26.6비르. 거리와 시간이 함께 붙는 요금이라 어림해 계산합니다. 수요가 몰릴 때 붙는 배율은 반영하지 못했습니다. 시 밖으로 나가면 시 밖 단가로 계산합니다.",
+      "source": "https://yango.com/bishoftu/tariff/",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Bishoftu",
+          "Debre Zeyit",
+          "Debre Zeit",
+          "ቢሾፍቱ"
+        ]
+      },
+      "verified": "2026-12-22",
+      "beyond": [
+        {
+          "name": "Suburbs",
+          "percent": 53.38,
+          "percentWhenSurcharged": 53.38,
+          "distanceOnly": true
+        }
+      ]
+    },
+    {
+      "id": "ET-DIREDAWA",
+      "country": "ET",
+      "region": "디레다와",
+      "regionEn": "DIRE DAWA",
+      "population": 343000,
+      "lat": 9.5931,
+      "lng": 41.8661,
+      "radiusKm": 15,
+      "currency": "ETB",
+      "symbol": "Br",
+      "symbolAfter": false,
+      "decimals": 0,
+      "baseFare": 121,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 42.02,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 13.33,
+      "timeFare": 1,
+      "slowSpeedKmh": 11.34,
+      "minFare": 121,
+      "surcharges": [],
+      "note": "디레다와에서 택시 한 대를 부르는 요금은 시가 정한 것을 찾지 못해, 호출 앱 Yango가 공시한 이코노미 요금(2026-12-29 확인)을 참고값으로 씁니다: 최소 121비르(2km·1분 포함), 이후 km당 최대 13비르 + 분당 최대 4.5비르, 시외는 km당 최대 26비르. 거리와 시간이 함께 붙는 요금이라 어림해 계산합니다. 삼륜 택시는 이보다 쌉니다. 수요가 몰릴 때 붙는 배율은 반영하지 못했습니다. 시 밖으로 나가면 시 밖 단가로 계산합니다.",
+      "source": "https://yango.com/dire_dawa/tariff/",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Dire Dawa",
+          "ድሬዳዋ"
+        ]
+      },
+      "verified": "2026-12-22",
+      "beyond": [
+        {
+          "name": "Suburbs",
+          "percent": 54.62,
+          "percentWhenSurcharged": 54.62,
+          "distanceOnly": true
+        }
+      ]
+    },
+    {
+      "id": "ET-BAHIRDAR",
+      "country": "ET",
+      "region": "바히르다르",
+      "regionEn": "BAHIR DAR",
+      "population": 350000,
+      "lat": 11.5936,
+      "lng": 37.3908,
+      "radiusKm": 15,
+      "currency": "ETB",
+      "symbol": "Br",
+      "symbolAfter": false,
+      "decimals": 0,
+      "baseFare": 121,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 44.25,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 15,
+      "timeFare": 1,
+      "slowSpeedKmh": 10.62,
+      "minFare": 121,
+      "surcharges": [],
+      "note": "바히르다르에서 택시 한 대를 부르는 요금은 시가 정한 것을 찾지 못해, 호출 앱 Yango가 공시한 이코노미 요금(2026-12-29 확인)을 참고값으로 씁니다: 최소 121비르(1km·3분 포함), 이후 km당 최대 13비르 + 분당 최대 4비르, 시외는 km당 최대 26.6비르. 거리와 시간이 함께 붙는 요금이라 어림해 계산합니다. 삼륜 택시는 이보다 쌉니다. 수요가 몰릴 때 붙는 배율은 반영하지 못했습니다. 시 밖으로 나가면 시 밖 단가로 계산합니다.",
+      "source": "https://yango.com/bahir_dar/tariff/",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Bahir Dar",
+          "ባሕር ዳር",
+          "ባህር ዳር"
+        ]
+      },
+      "verified": "2026-12-22",
+      "beyond": [
+        {
+          "name": "Suburbs",
+          "percent": 60.18,
+          "percentWhenSurcharged": 60.18,
           "distanceOnly": true
         }
       ]
@@ -191173,18 +191317,17 @@
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 8,
+          "unitM": 7.09,
           "fare": 1
         }
       ],
-      "timeUnitSec": 2.31,
+      "timeUnitSec": 1.88,
       "timeFare": 1,
-      "slowSpeedKmh": 12.47,
+      "slowSpeedKmh": 13.62,
       "minFare": 370,
       "surcharges": [],
-      "note": "카자흐스탄은 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 외스케멘(우스티카메노고르스크) '이코노미' 최대 요금을 참고값으로 씁니다: 처음 1km 370텡게, 이후 km당 73텡게 + 분당 26텡게(분당 요금은 이 도시 값을 확인하지 못해 아스타나 값을 썼습니다). 거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다. 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
-      "source": "https://www.nur.kz/society/2312583-skolko-stoit-poezdka-na-taksi-v-gorodah-kazahstana/",
-      "effective": "2025-11",
+      "note": "카자흐스탄은 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 외스케멘(우스티카메노고르스크) '이코노미' 요금을 참고값으로 씁니다: 최소 370텡게(1km·3.5분 포함), 이후 km당 77텡게 + 분당 32텡게. 거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다. 혼잡할 때는 수요 배율로 더 오를 수 있습니다.",
+      "source": "https://taxi.yandex.kz/ru_kz/ust_kamenogorsk/tariff/",
       "confidence": "low",
       "match": {
         "cities": [
@@ -191194,7 +191337,8 @@
           "Усть-Каменогорск",
           "Өскемен"
         ]
-      }
+      },
+      "verified": "2026-12-22"
     },
     {
       "id": "KZ-PETROPAVL",
@@ -192991,6 +193135,301 @@
           "Özgön",
           "Узген",
           "Өзгөн"
+        ]
+      },
+      "verified": "2026-12-22",
+      "beyond": [
+        {
+          "name": "За пределами города",
+          "percent": 106.67,
+          "percentWhenSurcharged": 106.67,
+          "distanceOnly": true
+        }
+      ]
+    },
+    {
+      "id": "KG-BAZARKORGON",
+      "country": "KG",
+      "region": "바자르코르곤",
+      "regionEn": "BAZAR-KORGON",
+      "population": 41011,
+      "lat": 41.0376,
+      "lng": 72.7459,
+      "radiusKm": 8,
+      "currency": "KGS",
+      "symbol": "сом",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 22,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 105.26,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 1,
+      "slowSpeedKmh": 12.63,
+      "surcharges": [],
+      "note": "키르기스스탄은 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 바자르코르곤 '이코노미' 요금을 참고값으로 씁니다: 승차 22솜, 이후 km당 5.5솜 + 분당 2솜. 거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다. 혼잡할 때는 수요 배율로 더 오를 수 있습니다. 시 밖으로 나가면 km당 20솜으로 계산합니다.",
+      "source": "https://taxi.yandex.com/ru_kg/bazar_korgon/tariff/",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Bazar-Korgon",
+          "Базар-Коргон"
+        ],
+        "exclude": [
+          "Korgon"
+        ]
+      },
+      "verified": "2026-12-22",
+      "beyond": [
+        {
+          "name": "За пределами города",
+          "percent": 152.63,
+          "percentWhenSurcharged": 152.63,
+          "distanceOnly": true
+        }
+      ]
+    },
+    {
+      "id": "KG-CHOLPONATA",
+      "country": "KG",
+      "region": "촐폰아타",
+      "regionEn": "CHOLPON-ATA",
+      "population": 14237,
+      "lat": 42.6494,
+      "lng": 77.0823,
+      "radiusKm": 12,
+      "currency": "KGS",
+      "symbol": "сом",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 41,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 66.67,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 20,
+      "timeFare": 1,
+      "slowSpeedKmh": 12,
+      "surcharges": [],
+      "note": "키르기스스탄은 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 촐폰아타 '이코노미' 요금을 참고값으로 씁니다: 승차 41솜, 이후 km당 9솜 + 분당 3솜. 거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다. 혼잡할 때는 수요 배율로 더 오를 수 있습니다. 시 밖으로 나가면 km당 20솜으로 계산합니다.",
+      "source": "https://taxi.yandex.com/ru_kg/cholpon_ata/tariff/",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Cholpon-Ata",
+          "Чолпон-Ата"
+        ]
+      },
+      "verified": "2026-12-22",
+      "beyond": [
+        {
+          "name": "За пределами города",
+          "percent": 73.33,
+          "percentWhenSurcharged": 73.33,
+          "distanceOnly": true
+        }
+      ]
+    },
+    {
+      "id": "KG-BATKEN",
+      "country": "KG",
+      "region": "바트켄",
+      "regionEn": "BATKEN",
+      "population": 27730,
+      "lat": 40.0604,
+      "lng": 70.8193,
+      "radiusKm": 12,
+      "currency": "KGS",
+      "symbol": "сом",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 30,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 66.67,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 24,
+      "timeFare": 1,
+      "slowSpeedKmh": 10,
+      "surcharges": [],
+      "note": "키르기스스탄은 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 바트켄 '이코노미' 요금을 참고값으로 씁니다: 승차 30솜, 이후 km당 10솜 + 분당 2.5솜. 거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다. 혼잡할 때는 수요 배율로 더 오를 수 있습니다. 시 밖으로 나가면 km당 30솜으로 계산합니다.",
+      "source": "https://taxi.yandex.com/ru_kg/batken/tariff/",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Batken",
+          "Batken Region",
+          "Batken Oblast",
+          "Баткенская область",
+          "Баткен облусу"
+        ],
+        "cities": [
+          "Batken",
+          "Баткен"
+        ]
+      },
+      "verified": "2026-12-22",
+      "beyond": [
+        {
+          "name": "За пределами города",
+          "percent": 133.33,
+          "percentWhenSurcharged": 133.33,
+          "distanceOnly": true
+        }
+      ]
+    },
+    {
+      "id": "KG-KYZYLKYYA",
+      "country": "KG",
+      "region": "키질키야",
+      "regionEn": "KYZYL-KYYA",
+      "population": 32000,
+      "lat": 40.2568,
+      "lng": 72.1279,
+      "radiusKm": 12,
+      "currency": "KGS",
+      "symbol": "сом",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 24,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 83.33,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 24,
+      "timeFare": 1,
+      "slowSpeedKmh": 12.5,
+      "surcharges": [],
+      "note": "키르기스스탄은 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 키질키야 '이코노미' 요금을 참고값으로 씁니다: 승차 24솜, 이후 km당 7솜 + 분당 2.5솜. 거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다. 혼잡할 때는 수요 배율로 더 오를 수 있습니다. 시 밖으로 나가면 km당 26솜으로 계산합니다.",
+      "source": "https://taxi.yandex.com/ru_kg/kyzyl_kyya/tariff/",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Kyzyl-Kyya",
+          "Kyzyl-Kiya",
+          "Кызыл-Кия"
+        ]
+      },
+      "verified": "2026-12-22",
+      "beyond": [
+        {
+          "name": "За пределами города",
+          "percent": 158.33,
+          "percentWhenSurcharged": 158.33,
+          "distanceOnly": true
+        }
+      ]
+    },
+    {
+      "id": "KG-KARABALTA",
+      "country": "KG",
+      "region": "카라발타",
+      "regionEn": "KARA-BALTA",
+      "population": 48278,
+      "lat": 42.8142,
+      "lng": 73.8481,
+      "radiusKm": 12,
+      "currency": "KGS",
+      "symbol": "сом",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 35,
+      "baseDistanceM": 800,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 95.24,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 1,
+      "slowSpeedKmh": 11.43,
+      "minFare": 35,
+      "surcharges": [],
+      "note": "키르기스스탄은 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 카라발타 '이코노미' 요금을 참고값으로 씁니다: 최소 35솜(0.8km·1분 포함), 이후 km당 6.5솜 + 분당 2솜. 거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다. 혼잡할 때는 수요 배율로 더 오를 수 있습니다. 시 밖으로 나가면 km당 20솜으로 계산합니다.",
+      "source": "https://taxi.yandex.com/ru_kg/kara_balta/tariff/",
+      "confidence": "low",
+      "match": {
+        "cities": [
+          "Kara-Balta",
+          "Кара-Балта"
+        ]
+      },
+      "verified": "2026-12-22",
+      "beyond": [
+        {
+          "name": "За пределами города",
+          "percent": 128.57,
+          "percentWhenSurcharged": 128.57,
+          "distanceOnly": true
+        }
+      ]
+    },
+    {
+      "id": "KG-JALALABAD",
+      "country": "KG",
+      "region": "잘랄아바트",
+      "regionEn": "JALAL-ABAD",
+      "population": 123239,
+      "lat": 40.945,
+      "lng": 72.9931,
+      "radiusKm": 15,
+      "currency": "KGS",
+      "symbol": "сом",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 23,
+      "baseDistanceM": 200,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 66.67,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 1,
+      "slowSpeedKmh": 8,
+      "minFare": 23,
+      "surcharges": [],
+      "note": "키르기스스탄은 법으로 정한 택시 요금이 없어, Yandex Go가 공시한 잘랄아바트 '이코노미' 요금을 참고값으로 씁니다: 최소 23솜(0.2km·0.5분 포함), 이후 km당 11솜 + 분당 2솜. 거리와 시간이 함께 붙는 요금이라 시속 30km로 어림해 계산합니다. 혼잡할 때는 수요 배율로 더 오를 수 있습니다. 시 밖으로 나가면 km당 27솜으로 계산합니다.",
+      "source": "https://taxi.yandex.com/ru_kg/jalal_abad/tariff/",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Jalal-Abad",
+          "Jalal-Abad Region",
+          "Jalal-Abad Oblast",
+          "Jalalabad Region",
+          "Джалал-Абадская область",
+          "Жалал-Абад облусу"
+        ],
+        "cities": [
+          "Jalal-Abad",
+          "Jalalabad",
+          "Manas",
+          "Джалал-Абад",
+          "Жалал-Абад",
+          "Манас"
         ]
       },
       "verified": "2026-12-22",
@@ -199321,7 +199760,8 @@
           "Manizales",
           "Villamaría"
         ]
-      }
+      },
+      "verified": "2026-12-22"
     },
     {
       "id": "CO-PASTO",
