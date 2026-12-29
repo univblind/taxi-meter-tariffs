@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 760,
+  "version": 761,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -200311,7 +200311,7 @@
       "minFare": 8300,
       "surcharges": [],
       "note": "메데인 택시 요금입니다(2026-02-02 기준). 기본 5,900콜롬비아 페소, km당 2,439.02콜롬비아 페소, 대기 시간당 18,000콜롬비아 페소, 최저 8,300콜롬비아 페소입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.elcolombiano.com/medellin/nueva-tarifa-taxi-medellin-2026-CH33075430",
+      "source": "https://belloantioquia.micolombiadigital.gov.co/noticias/alcaldia-de-bello-actualiza-las-tarifas-para-el-transporte",
       "effective": "2026-02-02",
       "verified": "2026-12-22",
       "confidence": "high",
@@ -234031,6 +234031,1096 @@
         "cities": [
           "Jamundí",
           "Jamundi"
+        ]
+      }
+    },
+    {
+      "id": "CO-FUSAGASUGA",
+      "country": "CO",
+      "region": "푸사가수가",
+      "regionEn": "FUSAGASUGÁ  CUNDINAMARCA",
+      "population": 88820,
+      "lat": 4.33646,
+      "lng": -74.36378,
+      "radiusKm": 3,
+      "currency": "COP",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 0,
+      "baseFare": 8450,
+      "baseDistanceM": 2500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 300
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "푸사가수가시 시장령 16호(2026년 2월 5일)가 정한 요금입니다: 시내 8,450페소. 밤·휴일 추가 요금은 받을 수 없게 되어 있습니다. 먼 곳은 구역별 정액입니다: 인디오~라셸 9,300페소, 라글로리에타·라스브리사스 13,550페소, 트레스에스키나스 19,500페소, 티에라네그라 22,200페소, 라아과디타 32,500페소, 톨게이트 41,700페소. 앱은 2.5km까지 시내 요금으로 보여 주고, 그보다 멀면 행선지별 요금에 맞춰 km당 3,000페소로 어림합니다.",
+      "source": "https://alcaldia-municipal-de-fusagasuga.micolombiadigital.gov.co/sites/alcaldia-municipal-de-fusagasuga/content/files/000534/26658_decreto-no-16-de-2026.pdf",
+      "effective": "2026-02-05",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-01-20",
+        "why": "2027년 새 시장령 확인(콜롬비아 공용 게시판 keyword=taxi, tarifas)"
+      },
+      "match": {
+        "regions": [
+          "Cundinamarca",
+          "Cundinamarca Department"
+        ],
+        "cities": [
+          "Fusagasugá",
+          "Fusagasuga"
+        ]
+      }
+    },
+    {
+      "id": "CO-LETICIA",
+      "country": "CO",
+      "region": "레티시아",
+      "regionEn": "LETICIA  AMAZONAS",
+      "population": 48144,
+      "lat": -4.21079,
+      "lng": -69.93944,
+      "radiusKm": 3,
+      "currency": "COP",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 0,
+      "baseFare": 10000,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 400
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Tarifa nocturna",
+          "startHour": 19,
+          "endHour": 6,
+          "flat": 2000,
+          "minFare": 15000
+        }
+      ],
+      "note": "레티시아시 시장령 32호(2026년 4월 8일)가 정한 요금입니다: 낮(6~19시) 최소 10,000페소, 밤(19~6시) 최소 15,000페소. 바깥쪽 동네는 낮 12,000페소, 밤 14,000페소, 공항~중심은 낮 15,000페소, 밤 17,000페소입니다. 도로변은 km별 정액(낮)입니다: 6km 30,000페소, 7~8km 35,000페소, 14km 60,000페소, 25km 100,000페소. 밤에는 2,000페소가 더 붙습니다. 시간제는 1시간 40,000페소, 시내 관광은 2시간부터입니다(반영하지 않음). 브라질 타바팅가로 갈 때는 요금을 미리 정하세요. 앱은 2km까지 시내 요금으로 보여 주고, 그보다 멀면 행선지별 요금에 맞춰 km당 4,000페소로 어림합니다.",
+      "source": "https://leticiaamazonas.micolombiadigital.gov.co/sites/leticiaamazonas/content/files/001672/83595_003208-abril-2026.pdf",
+      "effective": "2026-04-08",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-01-20",
+        "why": "2027년 새 시장령 확인(콜롬비아 공용 게시판 keyword=taxi, tarifas)"
+      },
+      "match": {
+        "regions": [
+          "Amazonas",
+          "Amazonas Department"
+        ],
+        "cities": [
+          "Leticia"
+        ]
+      }
+    },
+    {
+      "id": "CO-LADORADA",
+      "country": "CO",
+      "region": "라도라다",
+      "regionEn": "LA DORADA  CALDAS",
+      "population": 81950,
+      "lat": 5.44783,
+      "lng": -74.66311,
+      "radiusKm": 3,
+      "currency": "COP",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 0,
+      "baseFare": 7000,
+      "baseDistanceM": 2500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 170
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Recargo nocturno",
+          "startHour": 21,
+          "endHour": 5,
+          "flat": 800
+        },
+        {
+          "name": "Recargo dominical/festivo",
+          "startHour": 5,
+          "endHour": 21,
+          "days": [
+            0
+          ],
+          "flat": 1100
+        }
+      ],
+      "note": "라도라다시 시장령 79호(2026년 5월 26일)가 정한 요금입니다: 시내 최소 7,000페소, 부캄바~중심 8,000페소, 부캄바~도매시장 13,000페소. 밤 21~5시 800페소, 일요일·공휴일 1,100페소가 붙습니다(둘이 겹치는 시간은 밤 추가만 보여 줍니다). 공개된 고시에는 구역표의 앞부분만 있습니다. 앱은 2.5km까지 시내 요금으로 보여 주고, 그보다 멀면 행선지별 요금에 맞춰 km당 1,700페소로 어림합니다.",
+      "source": "https://ladoradacaldas.micolombiadigital.gov.co/sites/ladoradacaldas/content/files/003728/186372_decreto-no-079-de-mayo-del-2026-tarifas-de-transporte-publico.pdf",
+      "effective": "2026-05-26",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-01-20",
+        "why": "2027년 새 시장령 확인(콜롬비아 공용 게시판 keyword=taxi, tarifas)"
+      },
+      "match": {
+        "regions": [
+          "Caldas",
+          "Caldas Department"
+        ],
+        "cities": [
+          "La Dorada"
+        ]
+      }
+    },
+    {
+      "id": "CO-GUASCA",
+      "country": "CO",
+      "region": "과스카",
+      "regionEn": "GUASCA  CUNDINAMARCA",
+      "population": 3540,
+      "lat": 4.86601,
+      "lng": -73.87748,
+      "radiusKm": 3,
+      "currency": "COP",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 0,
+      "baseFare": 7600,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 300
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Recargo nocturno",
+          "startHour": 20,
+          "endHour": 5,
+          "flat": 1100
+        },
+        {
+          "name": "Recargo dominical/festivo",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "flat": 1100
+        }
+      ],
+      "note": "과스카시 시장령 64호(2026년 9월)가 정한 요금입니다: 1구역 최소 7,600페소, 밤 20~5시와 일요일·공휴일에 1,100페소씩 붙고 겹치면 2,200페소입니다. 농촌은 구역별 정액으로 9,400페소, 12,800페소, 18,000페소, 24,200페소, 36,000페소 등이며 가장 먼 구역은 70,000페소입니다. 앱은 2km까지 시내 요금으로 보여 주고, 그보다 멀면 행선지별 요금에 맞춰 km당 3,000페소로 어림합니다.",
+      "source": "https://guascacundinamarca.micolombiadigital.gov.co/sites/guascacundinamarca/content/files/001310/65461_decreto-no-064-de-2026.pdf",
+      "effective": "2026-09-10",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-01-20",
+        "why": "2027년 새 시장령 확인(콜롬비아 공용 게시판 keyword=taxi, tarifas)"
+      },
+      "match": {
+        "regions": [
+          "Cundinamarca",
+          "Cundinamarca Department"
+        ],
+        "cities": [
+          "Guasca"
+        ]
+      }
+    },
+    {
+      "id": "CO-GUATAVITA",
+      "country": "CO",
+      "region": "과타비타",
+      "regionEn": "GUATAVITA  CUNDINAMARCA",
+      "population": 1920,
+      "lat": 4.93658,
+      "lng": -73.83314,
+      "radiusKm": 3,
+      "currency": "COP",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 0,
+      "baseFare": 5600,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 280
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Recargo nocturno",
+          "startHour": 20,
+          "endHour": 6,
+          "flat": 2100
+        },
+        {
+          "name": "Recargo dominical/festivo",
+          "startHour": 6,
+          "endHour": 20,
+          "days": [
+            0
+          ],
+          "flat": 2100
+        }
+      ],
+      "note": "과타비타시 시장령 51호(2026년 5월 27일)가 정한 요금입니다: 시내 최소 5,600페소, 밤과 휴일 2,100페소 추가. 밤 시간은 고시에 적혀 있지 않아 20~6시로 보여 줍니다. 호수 8,900페소, 농촌은 행선지별 6,500~36,800페소, 아몰라데로 119,000페소, 몬켄티바 131,000페소입니다. 앱은 2km까지 시내 요금으로 보여 주고, 그보다 멀면 행선지별 요금에 맞춰 km당 2,800페소로 어림합니다.",
+      "source": "https://guatavitacundinamarca.micolombiadigital.gov.co/sites/guatavitacundinamarca/content/files/001541/77042_decreto-n051-de-2026.pdf",
+      "effective": "2026-05-27",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-01-20",
+        "why": "2027년 새 시장령 확인(콜롬비아 공용 게시판 keyword=taxi, tarifas)"
+      },
+      "match": {
+        "regions": [
+          "Cundinamarca",
+          "Cundinamarca Department"
+        ],
+        "cities": [
+          "Guatavita"
+        ]
+      }
+    },
+    {
+      "id": "CO-NOCAIMA",
+      "country": "CO",
+      "region": "노카이마",
+      "regionEn": "NOCAIMA  CUNDINAMARCA",
+      "population": 2475,
+      "lat": 5.06696,
+      "lng": -74.38439,
+      "radiusKm": 3,
+      "currency": "COP",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 0,
+      "baseFare": 5700,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 280
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Recargo nocturno",
+          "startHour": 20,
+          "endHour": 5,
+          "flat": 1000
+        },
+        {
+          "name": "Recargo dominical/festivo",
+          "startHour": 5,
+          "endHour": 20,
+          "days": [
+            0
+          ],
+          "flat": 1000
+        }
+      ],
+      "note": "노카이마시 시장령 14호(2026년 1월 22일)가 정한 요금입니다: 시내 5,700페소, 밤 20~5시와 일요일·공휴일 6,700페소. 시내 밖은 행선지별 정액입니다: 엘크루세 12,500페소, 케브라다온다 17,400페소, 나란할 20,800페소, 토비아치카 25,100페소, 보케론 31,400페소이고 밤과 휴일에는 1,000페소가 더 붙습니다. 앱은 2km까지 시내 요금으로 보여 주고, 그보다 멀면 행선지별 요금에 맞춰 km당 2,800페소로 어림합니다.",
+      "source": "https://nocaimacundinamarca.micolombiadigital.gov.co/sites/nocaimacundinamarca/content/files/001198/59867_decreto-0142026-tarifas-transporte-publico.pdf",
+      "effective": "2026-01-22",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-01-20",
+        "why": "2027년 새 시장령 확인(콜롬비아 공용 게시판 keyword=taxi, tarifas)"
+      },
+      "match": {
+        "regions": [
+          "Cundinamarca",
+          "Cundinamarca Department"
+        ],
+        "cities": [
+          "Nocaima"
+        ]
+      }
+    },
+    {
+      "id": "CO-SUTAMARCHAN",
+      "country": "CO",
+      "region": "수타마르찬",
+      "regionEn": "SUTAMARCHÁN  BOYACÁ",
+      "population": 1432,
+      "lat": 5.61538,
+      "lng": -73.61701,
+      "radiusKm": 3,
+      "currency": "COP",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 0,
+      "baseFare": 5700,
+      "baseDistanceM": 1500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 350
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "수타마르찬시 결정 61호(2026년 3월 27일, 4월 1일부터)가 정한 요금입니다: 시내 5,700페소. 시내 밖은 행선지별 정액으로 5,700~59,900페소이고 산토에세오모 수도원은 38,600페소입니다. 밤·휴일 추가 요금은 고시에 없습니다. 앱은 1.5km까지 시내 요금으로 보여 주고, 그보다 멀면 행선지별 요금에 맞춰 km당 3,500페소로 어림합니다.",
+      "source": "https://sutamarchanboyaca.micolombiadigital.gov.co/sites/sutamarchanboyaca/content/files/000958/47851_resolucion-061-de-2026-tarifas-de-taxis.pdf",
+      "effective": "2026-04-01",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-01-20",
+        "why": "2027년 새 시장령 확인(콜롬비아 공용 게시판 keyword=taxi, tarifas)"
+      },
+      "match": {
+        "regions": [
+          "Boyacá",
+          "Boyacá Department",
+          "Boyaca",
+          "Boyaca Department"
+        ],
+        "cities": [
+          "Sutamarchán",
+          "Sutamarchan"
+        ]
+      }
+    },
+    {
+      "id": "CO-OIBA",
+      "country": "CO",
+      "region": "오이바",
+      "regionEn": "OIBA  SANTANDER",
+      "population": 3959,
+      "lat": 6.26387,
+      "lng": -73.29876,
+      "radiusKm": 3,
+      "currency": "COP",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 0,
+      "baseFare": 4950,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 180
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Recargo nocturno",
+          "startHour": 20,
+          "endHour": 6,
+          "flat": 1250
+        }
+      ],
+      "note": "오이바시 시장령 40호(2025년 1월 22일)가 정한 요금입니다: 시내 4,950페소, 다른 행선지는 10,000페소까지 정액입니다. 밤에는 1,250페소가 붙는데, 밤 시간은 고시에 적혀 있지 않아 20~6시로 보여 줍니다. 연말에는 1,000페소가 더 붙습니다(반영하지 않음). 시가 공개한 목록에서 그 뒤에 나온 택시 요금은 찾지 못했습니다. 앱은 2km까지 시내 요금으로 보여 주고, 그보다 멀면 행선지별 요금에 맞춰 km당 1,800페소로 어림합니다.",
+      "source": "https://oibasantander.micolombiadigital.gov.co/sites/oibasantander/content/files/000359/17901_decreto-n40-de-22-de-22-enero-2025.pdf",
+      "effective": "2025-01-22",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "review": {
+        "on": "2027-01-20",
+        "why": "2027년 새 시장령 확인(콜롬비아 공용 게시판 keyword=taxi, tarifas)"
+      },
+      "match": {
+        "regions": [
+          "Santander",
+          "Santander Department"
+        ],
+        "cities": [
+          "Oiba"
+        ]
+      }
+    },
+    {
+      "id": "CO-SARAVENA",
+      "country": "CO",
+      "region": "사라베나",
+      "regionEn": "SARAVENA  ARAUCA",
+      "lat": 6.96319,
+      "lng": -71.8823,
+      "radiusKm": 3,
+      "currency": "COP",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 0,
+      "baseFare": 8000,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 150
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Recargo nocturno",
+          "startHour": 21,
+          "endHour": 5,
+          "flat": 2000
+        }
+      ],
+      "note": "사라베나시 시장령 171호(2023년 12월 20일, 2024년 1월 1일부터)가 정한 요금입니다: 낮 최소 8,000페소, 밤 21~5시 10,000페소, 공항 10,000페소. 먼 동네는 낮 10,000페소, 밤 12,000페소, 변전소와 베요오리손테는 20,000/25,000페소, 푸에르토나리뇨는 30,000/40,000페소입니다. 시가 공개한 목록에서 그 뒤에 나온 택시 요금은 찾지 못했습니다. 앱은 3km까지 시내 요금으로 보여 주고, 그보다 멀면 행선지별 요금에 맞춰 km당 1,500페소로 어림합니다.",
+      "source": "https://saravenaarauca.micolombiadigital.gov.co/sites/saravenaarauca/content/files/001058/52854_decreto-no171-20-de-diciembre-de-2023.pdf",
+      "effective": "2024-01-01",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "review": {
+        "on": "2027-01-20",
+        "why": "2027년 새 시장령 확인(콜롬비아 공용 게시판 keyword=taxi, tarifas)"
+      },
+      "match": {
+        "regions": [
+          "Arauca",
+          "Arauca Department"
+        ],
+        "cities": [
+          "Saravena"
+        ]
+      }
+    },
+    {
+      "id": "CO-TINJACA",
+      "country": "CO",
+      "region": "틴하카",
+      "regionEn": "TINJACÁ  BOYACÁ",
+      "population": 400,
+      "lat": 5.57916,
+      "lng": -73.64486,
+      "radiusKm": 3,
+      "currency": "COP",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 0,
+      "baseFare": 5000,
+      "baseDistanceM": 1500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 350
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "틴하카시 시장령 69호(2024년 9월 12일)가 정한 요금입니다: 중심 최소 5,000페소. 시내 밖은 행선지별 정액입니다: 푼사 학교 6,000페소, 묘지 7,000페소, 로마산페드로 12,000페소, 캄포에르모소 21,000페소, 시아티바바호 학교 27,000페소, 티호 학교 45,000페소, 산미겔 경계 59,000페소. 밤·휴일 추가 요금은 고시에 없습니다. 시가 공개한 목록에서 그 뒤에 나온 택시 요금은 찾지 못했습니다. 앱은 1.5km까지 시내 요금으로 보여 주고, 그보다 멀면 행선지별 요금에 맞춰 km당 3,500페소로 어림합니다.",
+      "source": "https://tinjacaboyaca.micolombiadigital.gov.co/sites/tinjacaboyaca/content/files/000842/42093_decreto-069.pdf",
+      "effective": "2024-09-12",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "review": {
+        "on": "2027-01-20",
+        "why": "2027년 새 시장령 확인(콜롬비아 공용 게시판 keyword=taxi, tarifas)"
+      },
+      "match": {
+        "regions": [
+          "Boyacá",
+          "Boyacá Department",
+          "Boyaca",
+          "Boyaca Department"
+        ],
+        "cities": [
+          "Tinjacá",
+          "Tinjaca"
+        ]
+      }
+    },
+    {
+      "id": "CO-MACANAL",
+      "country": "CO",
+      "region": "마카날",
+      "regionEn": "MACANAL  BOYACÁ",
+      "population": 734,
+      "lat": 4.97214,
+      "lng": -73.31959,
+      "radiusKm": 3,
+      "currency": "COP",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 0,
+      "baseFare": 4000,
+      "baseDistanceM": 1500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 350
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "마카날시 시장령(2024년 5월 17일)이 정한 2024년 최고 요금입니다: 시내 4,000페소, 다른 행선지는 6,000~50,000페소 정액입니다. 밤·휴일 추가 요금은 고시에 없습니다. 시가 공개한 목록에서 그 뒤에 나온 택시 요금은 찾지 못해 지금은 더 올랐을 수 있습니다. 앱은 1.5km까지 시내 요금으로 보여 주고, 그보다 멀면 행선지별 요금에 맞춰 km당 3,500페소로 어림합니다.",
+      "source": "https://macanalboyaca.micolombiadigital.gov.co/sites/macanalboyaca/content/files/000650/32476_aumento-de-tarifas-taxi_0001_0001.pdf",
+      "effective": "2024-05-17",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "review": {
+        "on": "2027-01-20",
+        "why": "2027년 새 시장령 확인(콜롬비아 공용 게시판 keyword=taxi, tarifas)"
+      },
+      "match": {
+        "regions": [
+          "Boyacá",
+          "Boyacá Department",
+          "Boyaca",
+          "Boyaca Department"
+        ],
+        "cities": [
+          "Macanal"
+        ]
+      }
+    },
+    {
+      "id": "CO-CHINAVITA",
+      "country": "CO",
+      "region": "치나비타",
+      "regionEn": "CHINAVITA  BOYACÁ",
+      "population": 1113,
+      "lat": 5.16723,
+      "lng": -73.36823,
+      "radiusKm": 3,
+      "currency": "COP",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 0,
+      "baseFare": 5000,
+      "baseDistanceM": 1500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 350
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "치나비타시 시장령 61호(2025년 7월 31일)가 정한 요금입니다: 시내 5,000페소. 시내 밖은 행선지별 정액입니다: 정수장 10,000페소, 카사페르난데스 15,000페소, 산하아바호 학교 20,000페소, 알토델모혼 40,000페소, 로스필라토스 65,000페소이고 가장 먼 곳은 80,000페소입니다. 밤·휴일 추가 요금은 요금표에 없습니다. 앱은 1.5km까지 시내 요금으로 보여 주고, 그보다 멀면 행선지별 요금에 맞춰 km당 3,500페소로 어림합니다.",
+      "source": "https://chinavitaboyaca.micolombiadigital.gov.co/sites/chinavitaboyaca/content/files/000870/43484_decreto-no-061_0001.pdf",
+      "effective": "2025-07-31",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-01-20",
+        "why": "2027년 새 시장령 확인(콜롬비아 공용 게시판 keyword=taxi, tarifas)"
+      },
+      "match": {
+        "regions": [
+          "Boyacá",
+          "Boyacá Department",
+          "Boyaca",
+          "Boyaca Department"
+        ],
+        "cities": [
+          "Chinavita"
+        ]
+      }
+    },
+    {
+      "id": "CO-JARDIN",
+      "country": "CO",
+      "region": "하르딘(안티오키아)",
+      "regionEn": "JARDÍN  ANTIOQUIA",
+      "population": 7747,
+      "lat": 5.59902,
+      "lng": -75.81976,
+      "radiusKm": 3,
+      "currency": "COP",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 0,
+      "baseFare": 6000,
+      "baseDistanceM": 1500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 340
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "하르딘시(안티오키아) 결정 54호(2026년 2월 12일)가 정한 2026년 요금입니다: 시내 최소 6,000페소, 왕복이나 두 번 가는 운행은 12,000페소. 시내 밖은 행선지별 정액입니다: 발란두 호텔 7,000페소, 몬테마르 송어장 9,000페소, 차르코코라손 12,000페소, 5km 송어장 18,000페소, 크리스티아니아 22,000페소, 크리스토레이 30,000페소, 라스브리사스 45,000페소. 밤·휴일 추가 요금은 요금표에 없습니다. 앱은 1.5km까지 시내 요금으로 보여 주고, 그보다 멀면 행선지별 요금에 맞춰 km당 3,400페소로 어림합니다.",
+      "source": "https://jardinantioquia.micolombiadigital.gov.co/sites/jardinantioquia/content/files/001891/94502_alc1005801054.pdf",
+      "effective": "2026-02-12",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-01-20",
+        "why": "2027년 새 시장령 확인(콜롬비아 공용 게시판 keyword=taxi, tarifas)"
+      },
+      "match": {
+        "regions": [
+          "Antioquia",
+          "Antioquia Department"
+        ],
+        "cities": [
+          "Jardín",
+          "Jardin"
+        ]
+      }
+    },
+    {
+      "id": "CO-SANANTONIOTEQUENDAMA",
+      "country": "CO",
+      "region": "산안토니오델테켄다마",
+      "regionEn": "SAN ANTONIO DEL TEQUENDAMA  CUNDINAMARCA",
+      "population": 1020,
+      "lat": 4.61617,
+      "lng": -74.352,
+      "radiusKm": 3,
+      "currency": "COP",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 0,
+      "baseFare": 7000,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 200
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "산안토니오델테켄다마시 시장령 10호(2026년 2월)가 정한 택시 요금입니다: 최소 7,000페소. 다른 행선지는 정액입니다: 파티오데볼라스 10,000페소, 이게론 14,000페소, 카이세도 학교 16,000페소, 사라고사 18,000페소, 푸에르토치카케 28,000페소, 산탄데르시토~산안토니오 13,000페소. 밤·휴일 추가 요금은 요금표에 없습니다. 앱은 2km까지 시내 요금으로 보여 주고, 그보다 멀면 행선지별 요금에 맞춰 km당 2,000페소로 어림합니다.",
+      "source": "https://sanantoniodeltequendamacundinamarca.micolombiadigital.gov.co/sites/sanantoniodeltequendamacundinamarca/content/files/001386/69299_decreto-no-010-2026-tarifas-servicio-publico20260212_08164902.pdf",
+      "effective": "2026-02-09",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-01-20",
+        "why": "2027년 새 시장령 확인(콜롬비아 공용 게시판 keyword=taxi, tarifas)"
+      },
+      "match": {
+        "regions": [
+          "Cundinamarca",
+          "Cundinamarca Department"
+        ],
+        "cities": [
+          "San Antonio del Tequendama",
+          "Santandercito"
+        ]
+      }
+    },
+    {
+      "id": "CO-CAJAMARCA",
+      "country": "CO",
+      "region": "카하마르카(톨리마)",
+      "regionEn": "CAJAMARCA  TOLIMA",
+      "population": 9309,
+      "lat": 4.44234,
+      "lng": -75.42874,
+      "radiusKm": 3,
+      "currency": "COP",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 0,
+      "baseFare": 5400,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 190
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Recargo dominical/festivo",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 15,
+          "timePercent": 0
+        }
+      ],
+      "note": "카하마르카시(톨리마) 시장령 22호(2025년 3월 31일, 5월 1일부터)가 정한 택시 요금입니다. 행선지별 정액이고 가장 가까운 곳이 5,400페소입니다: 엘베르헬 8,000페소, 추소 10,600페소, 아나이메 14,500페소, 라비르헨 15,200페소, 플라나다스 22,500페소, 톨게이트 37,000페소. 일요일·공휴일에는 15% 붙습니다. 시내만 도는 요금은 따로 적혀 있지 않아 가장 낮은 금액을 씁니다. 앱은 2km까지 시내 요금으로 보여 주고, 그보다 멀면 행선지별 요금에 맞춰 km당 1,900페소로 어림합니다.",
+      "source": "https://cajamarcatolima.micolombiadigital.gov.co/sites/cajamarcatolima/content/files/000709/35435_decreto-022-tarifas-transporte-publico.pdf",
+      "effective": "2025-05-01",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "review": {
+        "on": "2027-01-20",
+        "why": "2027년 새 시장령 확인(콜롬비아 공용 게시판 keyword=taxi, tarifas)"
+      },
+      "match": {
+        "regions": [
+          "Tolima",
+          "Tolima Department"
+        ],
+        "cities": [
+          "Cajamarca"
+        ]
+      }
+    },
+    {
+      "id": "CO-GACHETA",
+      "country": "CO",
+      "region": "가체타",
+      "regionEn": "GACHETÁ  CUNDINAMARCA",
+      "population": 4088,
+      "lat": 4.81854,
+      "lng": -73.63659,
+      "radiusKm": 3,
+      "currency": "COP",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 0,
+      "baseFare": 4000,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 300
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "가체타시 시장령 98호(2024년 11월 27일)가 정한 택시 요금입니다: 최소 4,000페소. 만타 방면 도로는 거리별 정액입니다: 2km 10,000페소, 4km 12,000페소, 6km 17,000페소, 8km 25,000페소, 10km 30,000페소, 15km 60,000페소. 밤·휴일 추가 요금은 요금표에 없습니다. 시가 공개한 목록에서 그 뒤에 나온 택시 요금은 찾지 못했습니다. 앱은 1km까지 시내 요금으로 보여 주고, 그보다 멀면 행선지별 요금에 맞춰 km당 3,000페소로 어림합니다.",
+      "source": "https://gachetacundinamarca.micolombiadigital.gov.co/sites/gachetacundinamarca/content/files/000791/39515_decreto-098-de-2024.pdf",
+      "effective": "2024-11-28",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "review": {
+        "on": "2027-01-20",
+        "why": "2027년 새 시장령 확인(콜롬비아 공용 게시판 keyword=taxi, tarifas)"
+      },
+      "match": {
+        "regions": [
+          "Cundinamarca",
+          "Cundinamarca Department"
+        ],
+        "cities": [
+          "Gachetá",
+          "Gacheta"
+        ]
+      }
+    },
+    {
+      "id": "CO-CARMENDEVIBORAL",
+      "country": "CO",
+      "region": "엘카르멘데비보랄",
+      "regionEn": "EL CARMEN DE VIBORAL  ANTIOQUIA",
+      "population": 49642,
+      "lat": 6.08236,
+      "lng": -75.33509,
+      "radiusKm": 3,
+      "currency": "COP",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 0,
+      "baseFare": 8100,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 300
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "엘카르멘데비보랄시 시장령 4호(2024년 1월 25일)가 정한 2024년 요금입니다: 최소 8,100페소, 중앙 공원에서 비야마리아 8,700페소, 라스브리사스 10,300페소, 푸엔테라르가 15,100페소, 에스타데로 도냐루이사 21,300페소. 2026년 2월 3일에 새 택시 시장령(18호)이 나왔지만, 시 누리집에 버스 요금 파일이 잘못 걸려 있어 금액을 확인하지 못했습니다. 지금은 이보다 비쌀 수 있습니다. 앱은 2km까지 시내 요금으로 보여 주고, 그보다 멀면 행선지별 요금에 맞춰 km당 3,000페소로 어림합니다.",
+      "source": "https://elcarmendeviboralantioquia.micolombiadigital.gov.co/sites/elcarmendeviboralantioquia/content/files/001082/54053_res-004-individual.pdf",
+      "effective": "2024-01-25",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "review": {
+        "on": "2027-01-20",
+        "why": "2027년 새 시장령 확인(콜롬비아 공용 게시판 keyword=taxi, tarifas)"
+      },
+      "match": {
+        "regions": [
+          "Antioquia",
+          "Antioquia Department"
+        ],
+        "cities": [
+          "El Carmen de Viboral",
+          "Carmen de Viboral"
+        ]
+      }
+    },
+    {
+      "id": "CO-ANDES",
+      "country": "CO",
+      "region": "안데스(안티오키아)",
+      "regionEn": "ANDES  ANTIOQUIA",
+      "population": 16419,
+      "lat": 5.65576,
+      "lng": -75.87959,
+      "radiusKm": 3,
+      "currency": "COP",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 0,
+      "baseFare": 8600,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 200
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "안데스시(안티오키아) 시장령 30호(2026년 2월 17일)가 정한 요금입니다: 시내 8,600페소, 농촌은 행선지별로 8,600~17,200페소(캄파멘토 13,900페소, 로스알멘드로스·엘보스케 17,200페소). 원문을 직접 열지 못해 검색 결과에 실린 고시 문구로 확인했습니다. 앱은 2km까지 시내 요금으로 보여 주고, 그보다 멀면 행선지별 요금에 맞춰 km당 2,000페소로 어림합니다.",
+      "source": "https://www.andes-antioquia.gov.co/Transparencia/Normatividad/DECRETO%200030%20DE%202026%20NUEVAS%20TARIFAS%20TRANSPORTE%20PUBLICO%202026.pdf",
+      "effective": "2026-02-17",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "review": {
+        "on": "2027-01-20",
+        "why": "2027년 새 시장령 확인(콜롬비아 공용 게시판 keyword=taxi, tarifas)"
+      },
+      "match": {
+        "regions": [
+          "Antioquia",
+          "Antioquia Department"
+        ],
+        "cities": [
+          "Andes"
+        ]
+      }
+    },
+    {
+      "id": "CO-QUIBDO",
+      "country": "CO",
+      "region": "키브도",
+      "regionEn": "QUIBDÓ  CHOCÓ",
+      "population": 129237,
+      "lat": 5.69188,
+      "lng": -76.65835,
+      "radiusKm": 3,
+      "currency": "COP",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 0,
+      "baseFare": 8700,
+      "baseDistanceM": 2850,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 300
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Recargo nocturno",
+          "startHour": 22,
+          "endHour": 5,
+          "flat": 1000
+        },
+        {
+          "name": "Recargo dominical/festivo",
+          "startHour": 5,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "flat": 2200
+        }
+      ],
+      "note": "키브도시의 2025년 택시 요금 시장령 초안에 적힌 값입니다: 2.85km까지 최소 8,700페소, 밤 1,000페소, 일요일·공휴일 2,200페소 추가. 밤 시간은 예전 고시의 22~5시를 씁니다. 2026년 1월에 새 시장령이 나왔지만 금액을 확인하지 못했고, 원문도 직접 열지 못해 검색 결과에 실린 문구로 확인했으니 실제 요금과 다를 수 있습니다. 앱은 2.85km보다 멀면 최소 요금의 평균에 맞춰 km당 3,000페소로 어림합니다.",
+      "source": "https://www.quibdo-choco.gov.co/Transparencia/ProyectoAcuerdo/Proyecto%20Decreto%20-%20Tarifas%20Transporte%20P%C3%BAblico%20-%20TAXI.pdf",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "review": {
+        "on": "2027-01-20",
+        "why": "2027년 새 시장령 확인(콜롬비아 공용 게시판 keyword=taxi, tarifas)"
+      },
+      "match": {
+        "regions": [
+          "Chocó",
+          "Chocó Department",
+          "Choco",
+          "Choco Department"
+        ],
+        "cities": [
+          "Quibdó",
+          "Quibdo"
+        ]
+      }
+    },
+    {
+      "id": "CO-GIRARDOT",
+      "country": "CO",
+      "region": "히라르도트",
+      "regionEn": "GIRARDOT  CUNDINAMARCA",
+      "population": 107324,
+      "lat": 4.30079,
+      "lng": -74.80754,
+      "radiusKm": 3,
+      "currency": "COP",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 0,
+      "baseFare": 6500,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 200
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Recargo nocturno",
+          "startHour": 20,
+          "endHour": 5,
+          "flat": 1000
+        }
+      ],
+      "note": "히라르도트시 시장령 372호(2023년 11월 15일)와 2024년 초안에 적힌 요금입니다: 최소 6,500페소, 밤 20~5시 1,000페소 추가. 원문을 직접 열지 못해 검색 결과에 실린 문구로 확인했고, 그 뒤 새 요금은 찾지 못해 지금은 더 비쌀 수 있습니다. 앱은 3km까지 최소 요금으로 보여 주고, 그보다 멀면 km당 2,000페소로 어림합니다.",
+      "source": "https://girardot-cundinamarca.gov.co/Transparencia/Normatividad/Avisos%20por%20Notificaci%C3%B3n%20-%20Tr%C3%A1nsito%20y%20Transporte/PROYECTO%20DECRETO%20TARIFAS%20TAXIS%202024%20-%20DECRETO.pdf",
+      "effective": "2023-11-15",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "review": {
+        "on": "2027-01-20",
+        "why": "2027년 새 시장령 확인(콜롬비아 공용 게시판 keyword=taxi, tarifas)"
+      },
+      "match": {
+        "regions": [
+          "Cundinamarca",
+          "Cundinamarca Department"
+        ],
+        "cities": [
+          "Girardot",
+          "Girardot City"
+        ]
+      }
+    },
+    {
+      "id": "CO-SANJOSEDELGUAVIARE",
+      "country": "CO",
+      "region": "산호세델과비아레",
+      "regionEn": "SAN JOSÉ DEL GUAVIARE  GUAVIARE",
+      "population": 52815,
+      "lat": 2.56799,
+      "lng": -72.63972,
+      "radiusKm": 3,
+      "currency": "COP",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 0,
+      "baseFare": 5300,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 200
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Recargo nocturno",
+          "startHour": 21,
+          "endHour": 5,
+          "flat": 1500
+        }
+      ],
+      "note": "산호세델과비아레시 시장령 73호(2023년 7월 31일)가 정한 요금입니다: 시내 5,300페소, 밤 21시부터 1,500페소 추가. 시가 공개한 2026년 고시 첫 목록에서 새 택시 요금은 찾지 못했습니다. 지금은 더 비쌀 수 있습니다. 앱은 3km까지 시내 요금으로 보여 주고, 그보다 멀면 km당 2,000페소로 어림합니다.",
+      "source": "https://marandua.com.co/nuevas-tarifas-de-taxi-en-san-jose-del-guaviare/",
+      "effective": "2023-07-31",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "review": {
+        "on": "2027-01-20",
+        "why": "2027년 새 시장령 확인(콜롬비아 공용 게시판 keyword=taxi, tarifas)"
+      },
+      "match": {
+        "regions": [
+          "Guaviare",
+          "Guaviare Department"
+        ],
+        "cities": [
+          "San José del Guaviare",
+          "San Jose del Guaviare"
         ]
       }
     },
@@ -289033,6 +290123,48 @@
         ],
         "cities": [
           "Mercedes"
+        ]
+      }
+    },
+    {
+      "id": "AR-CONCORDIA",
+      "country": "AR",
+      "region": "콩코르디아(아르헨티나)",
+      "regionEn": "CONCORDIA  ENTRE RÍOS",
+      "population": 145210,
+      "lat": -31.39195,
+      "lng": -58.01706,
+      "radiusKm": 8,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 1200,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 130,
+          "fare": 180
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "콩코르디아 레미스(대절 택시) 요금입니다(2026년 12월, 레미스 회사 모임이 현지 신문에 밝힌 값): 기본 1,200페소, 한 구간마다 180페소, 10km에 약 15,000페소. 구간 길이는 기사에 없어 10km 금액에 맞는 130m로 넣었습니다. 기사 원문을 직접 열지 못해 검색 결과에 실린 문구로 확인했고, 회사마다 다를 수 있으니 타기 전에 요금을 물어보세요. 대기 요금은 확인하지 못해 넣지 않았습니다.",
+      "source": "https://diarioriouruguay.com/concordia/remiseros-concordienses-advierten-que-hay-mas-de-mil-autos-trabajando-con-aplicaciones-sin-habilitacion.htm",
+      "effective": "2026-12-01",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Entre Ríos",
+          "Entre Rios",
+          "Entre Ríos Province",
+          "Provincia de Entre Ríos"
+        ],
+        "cities": [
+          "Concordia"
         ]
       }
     },
