@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 732,
+  "version": 733,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -266215,10 +266215,10 @@
       "timeFare": 0.1,
       "slowSpeedKmh": 15.84,
       "surcharges": [],
-      "note": "서스캐처원주 프린스앨버트 택시 회사 Checker & Family Taxi의 공시 요금입니다(2026년 12월 확인): 처음 33m까지 3.50캐나다달러, 33m마다 0.10달러(km당 약 3.03달러), 대기 시간당 48달러. 2022년 시의회 자료의 요금과 같습니다.",
-      "source": "https://checkerfamilytaxi.ca/",
+      "note": "프린스앨버트시(서스캐처원) 택시 조례 29-2020호 부표 B가 정한 요금입니다(세금 포함, 2026년 12월 택시 회사 공시와 같음): 처음 33m까지 3.50캐나다달러, 33m마다 0.10달러(km당 약 3.03달러), 대기 1분마다 0.80달러. 시 밖으로 가면 km당 1.85달러, 대기 시간당 45달러입니다. 카드로 내면 최대 1.50달러가 더 붙을 수 있습니다(반영하지 않음). 시가 2027년 초 조례를 다시 검토할 예정입니다.",
+      "source": "https://www.citypa.ca/media/m1vlkyfh/20-10-13-taxi-bylaw-byl-29-2020.pdf",
       "verified": "2026-12-22",
-      "confidence": "medium",
+      "confidence": "high",
       "match": {
         "regions": [
           "Saskatchewan",
@@ -266227,6 +266227,12 @@
         "cities": [
           "Prince Albert"
         ]
+      },
+      "effective": "2020-10-13",
+      "source2": "https://checkerfamilytaxi.ca/",
+      "review": {
+        "on": "2027-02-20",
+        "why": "시가 2027년 1~2월에 택시 조례 개정안을 의회에 다시 올리기로 함"
       }
     },
     {
@@ -274487,6 +274493,61 @@
         "manual": true
       },
       "verified": "2026-12-22"
+    },
+    {
+      "id": "MX-TIZIMIN",
+      "country": "MX",
+      "region": "티시민",
+      "regionEn": "TIZIMÍN",
+      "population": 46971,
+      "lat": 21.14304,
+      "lng": -88.15188,
+      "radiusKm": 5,
+      "currency": "MXN",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 35,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 1000000,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Tarifa nocturna",
+          "startHour": 22,
+          "endHour": 6,
+          "flat": 5
+        }
+      ],
+      "beyond": [
+        {
+          "name": "Outside the city (agreed fare)",
+          "negotiated": true
+        }
+      ],
+      "note": "티시민(유카탄) 시내 택시 정액 요금입니다(시 교통국 공지, 2026년 1월 보도): 거리와 상관없이 낮 35페소, 밤 40페소. 밤 시간은 공지에 없어 22~6시로 계산합니다. 2025년 12월 교통국장 설명으로는 도시 끝에서 끝이나 먼 동네는 낮 50·밤 70페소이고, 1월 축제 기간에는 낮에도 40페소를 받습니다(반영하지 않음). 시 밖으로 가면 값을 미리 정하세요.",
+      "source": "https://www.yucatan.com.mx/yucatan/2026/01/31/taxistas-de-tizimin-mantienen-sus-tarifas-elevadas-pese-a-que-ya-termino-la-feria-de-reyes.html",
+      "source2": "https://www.yucatan.com.mx/yucatan/2025/12/29/sube-tarifa-de-taxi-en-tizimin-por-inicio-de-la-expo-feria-2026-estos-son-los-nuevos-precios.html",
+      "effective": "2026-01",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Yucatán",
+          "Yucatan"
+        ],
+        "cities": [
+          "Tizimín",
+          "Tizimin"
+        ]
+      }
     },
     {
       "id": "MX-ACAPULCO",
