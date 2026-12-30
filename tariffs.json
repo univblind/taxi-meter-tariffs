@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 804,
+  "version": 805,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -182339,7 +182339,7 @@
       "note": "리우데자네이루 일반 노란 택시(Convencional) 요금입니다(기본 6.30헤알, 정차 시간당 48.51헤알). 2026년 12월 1일부터 31일 밤 21시까지는 시 교통국 결정(SMTR 3.973호)으로 온종일 할증 요금 '타리파 II'(km당 4.62헤알)를 받습니다. 평소에는 낮에 km당 3.85헤알이고, 밤 21시~06시와 일요일·공휴일에만 타리파 II 입니다. 큰 짐(개당 3.85헤알), 가파른 언덕 지역의 타리파 II 적용, 공항 정액 요금은 반영하지 않았습니다. 매년 1월 초에 요금이 조정되므로 2027년 1월에 다시 확인이 필요합니다.",
       "source": "https://www.normasbrasil.com.br/norma/resolucao-3893-2025-rio-de-janeiro_488787.html",
       "effective": "2026-01-02",
-      "verified": "2026-12-21",
+      "verified": "2026-12-22",
       "confidence": "high",
       "match": {
         "regions": [
@@ -182381,7 +182381,7 @@
                 "startHour": 21,
                 "endHour": 6,
                 "percent": 20,
-                "baseFare": 6.3,
+                "baseFare": 6.4,
                 "timePercent": 0
               },
               {
@@ -182392,14 +182392,31 @@
                   0
                 ],
                 "percent": 20,
-                "baseFare": 6.3,
+                "baseFare": 6.4,
                 "timePercent": 0
               }
             ],
-            "note": "리우데자네이루 일반 노란 택시(Convencional) 요금으로 2026년 1월 2일부터 시행 중입니다(기본 6.30헤알, km당 3.85헤알, 정차 시간당 48.51헤알). 밤 21시~06시와 일요일·공휴일은 km당 4.62헤알(20% 할증)인 '타리파 II'가 적용됩니다. 큰 짐(개당 3.85헤알), 가파른 언덕 지역과 카니발 기간의 타리파 II 적용, 공항 정액 요금은 반영하지 않았습니다. 매년 1월 초에 요금이 조정되므로 2027년 1월에 다시 확인이 필요합니다."
+            "note": "리우데자네이루 일반 노란 택시(Convencional)의 2027년 요금입니다(시 관보 2026년 12월 30일 게재, 2027년 1월 1일 시행): 기본 6.40헤알, km당 4.05헤알, 정차 시간당 51.03헤알. 밤 21시~06시와 일요일·공휴일은 km당 4.86헤알(20% 할증)인 \"타리파 II\"가 적용됩니다. 큰 짐(개당 4.05헤알), 가파른 언덕 지역과 카니발 기간의 타리파 II 적용, 공항 정액 요금은 반영하지 않았습니다.",
+            "baseFare": 6.4,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 24.69,
+                "fare": 0.1
+              }
+            ],
+            "timeUnitSec": 7.05,
+            "timeFare": 0.1,
+            "slowSpeedKmh": 12.6,
+            "source": "https://agendadopoder.com.br/taxi-fica-mais-caro-no-rio-a-partir-de-1o-de-janeiro/",
+            "source2": "https://temporealrj.com/prefeitura-decreta-aumento-taxi/"
           }
         }
-      ]
+      ],
+      "review": {
+        "on": "2027-12-28",
+        "why": "리우 2028년 요금(해마다 12월 말 시 관보)"
+      }
     },
     {
       "id": "BR-BELOHORIZONTE",
