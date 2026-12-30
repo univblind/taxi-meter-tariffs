@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 776,
+  "version": 777,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -183434,6 +183434,109 @@
       }
     },
     {
+      "country": "BR",
+      "currency": "BRL",
+      "symbol": "R$",
+      "decimals": 2,
+      "id": "BR-MURIAE",
+      "region": "무리아에·마뉴아수(미나스제라이스주 동남부)",
+      "regionEn": "MURIAE / MANHUACU",
+      "lat": -21.1306,
+      "lng": -42.3664,
+      "radiusKm": 20,
+      "baseFare": 6.83,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 29.15,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 11.72,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 8.95,
+      "surcharges": [
+        {
+          "name": "Bandeira 2",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 19.53,
+          "baseFare": 6.83,
+          "timePercent": 0
+        },
+        {
+          "name": "Bandeira 2 (sábado)",
+          "startHour": 14,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "percent": 19.53,
+          "baseFare": 6.83,
+          "timePercent": 0
+        },
+        {
+          "name": "Bandeira 2 (domingo/feriado)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 19.53,
+          "baseFare": 6.83,
+          "timePercent": 0
+        }
+      ],
+      "note": "미나스제라이스주 동남부(무리아에·마뉴아수·카랑골라 등)에 쓰는 참고 요금입니다. 이 지역의 택시 요금표를 찾지 못해, 같은 주 주이스지포라 요금(2023년 7월)을 빌렸습니다: 기본 6.83헤알, km당 3.43헤알, 대기 시간당 30.72헤알. 밤 22~6시, 토요일 14시부터, 일요일·공휴일은 km당 4.10헤알입니다. 실제 요금은 다를 수 있으니 타기 전에 확인하세요.",
+      "source": "https://www.pjf.mg.gov.br/secretarias/smu/portal-de-servicos/transporte/taxi.html",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Minas Gerais",
+          "State of Minas Gerais",
+          "Estado de Minas Gerais",
+          "MG"
+        ],
+        "cities": [
+          "Muriaé",
+          "Manhuaçu",
+          "Carangola",
+          "Espera Feliz",
+          "Lajinha",
+          "Manhumirim",
+          "Simonésia",
+          "Santa Margarida",
+          "São João do Manhuaçu",
+          "Eugenópolis",
+          "Fervedouro",
+          "Santana do Manhuaçu",
+          "Miradouro",
+          "Tombos",
+          "Orizânia",
+          "Martins Soares",
+          "Araponga",
+          "Reduto",
+          "Durandé",
+          "Sericita",
+          "Pedra Bonita",
+          "Luisburgo",
+          "Chalé",
+          "Alto Caparaó",
+          "Caiana",
+          "Caparaó",
+          "Barão do Monte Alto",
+          "Rosário da Limeira",
+          "Vieiras",
+          "Faria Lemos",
+          "Pedra Dourada",
+          "São José do Mantimento",
+          "Antônio Prado de Minas"
+        ]
+      }
+    },
+    {
       "id": "BR-UBERLANDIA",
       "country": "BR",
       "region": "우베를란지아",
@@ -240554,6 +240657,46 @@
       }
     },
     {
+      "id": "US-BELLINGHAM",
+      "country": "US",
+      "region": "벨링햄(워싱턴)",
+      "regionEn": "BELLINGHAM WA",
+      "population": 91000,
+      "lat": 48.7596,
+      "lng": -122.4882,
+      "radiusKm": 25,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 2.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 114.95,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 30,
+      "timeFare": 0.3,
+      "slowSpeedKmh": 8.57,
+      "surcharges": [],
+      "note": "워싱턴주 벨링햄의 옐로캡(Yellow Cab)이 공시한 미터 요금입니다: 기본 2.50달러, 14분의 1마일마다 0.30달러(마일당 4.20달러, km당 약 2.61달러), 대기 1분 0.60달러. 왓컴·스캐짓 카운티를 다니는 회사이고, 외곽에서는 따로 최저 요금이 있으니 전화로 물어보라고 합니다. 다른 회사는 요금이 다를 수 있습니다.",
+      "source": "https://www.yellowcabinc.com/cab-fares.html",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Washington",
+          "WA"
+        ],
+        "subregions": [
+          "Whatcom County",
+          "Skagit County"
+        ]
+      }
+    },
+    {
       "id": "US-BRICK-NJ",
       "country": "US",
       "region": "브릭(뉴저지)",
@@ -256567,6 +256710,72 @@
       }
     },
     {
+      "country": "BR",
+      "currency": "BRL",
+      "symbol": "R$",
+      "decimals": 2,
+      "id": "BR-ITAPERUNA",
+      "region": "이타페루나(리우데자네이루주 북서부)",
+      "regionEn": "ITAPERUNA",
+      "population": 101000,
+      "lat": -21.205,
+      "lng": -41.8878,
+      "radiusKm": 20,
+      "baseFare": 5.58,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 42.92,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 27.33,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 5.65,
+      "surcharges": [
+        {
+          "name": "Bandeira 2",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 19.31,
+          "baseFare": 5.58,
+          "timePercent": 0
+        },
+        {
+          "name": "Bandeira 2 (domingo/feriado)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 19.31,
+          "baseFare": 5.58,
+          "timePercent": 0
+        }
+      ],
+      "note": "리우데자네이루주 북서부(이타페루나·봉제주스두이타바포아나 등)에 쓰는 참고 요금입니다. 이 지역의 택시 요금표를 찾지 못해, 같은 주 캄푸스두스고이타카지스 요금(2023년 1월)을 빌렸습니다: 기본 5.58헤알, km당 2.33헤알, 대기 시간당 13.17헤알, 할증 때 km당 2.78헤알. 할증 시간은 흔히 쓰는 밤 22~6시와 일요일·공휴일로 넣었습니다. 실제 요금은 더 비쌀 수 있습니다.",
+      "source": "https://leismunicipais.com.br/a/rj/c/campos-dos-goytacazes/decreto/2023/1/9/decreto-n-9-2023-dispoe-sobre-o-reajuste-das-tarifas-de-taxi-no-municipio-de-campos-dos-goytacazes-rj-e-da-outras-providencias",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Rio de Janeiro",
+          "State of Rio de Janeiro",
+          "Estado do Rio de Janeiro",
+          "RJ"
+        ],
+        "cities": [
+          "Itaperuna",
+          "Bom Jesus do Itabapoana",
+          "Porciúncula",
+          "Natividade",
+          "Varre-Sai",
+          "Laje do Muriaé"
+        ]
+      }
+    },
+    {
       "id": "BR-IBIRAMA",
       "country": "BR",
       "region": "이비라마",
@@ -257845,6 +258054,104 @@
       }
     },
     {
+      "country": "BR",
+      "currency": "BRL",
+      "symbol": "R$",
+      "decimals": 2,
+      "id": "BR-CACHOEIRO-ES",
+      "region": "카쇼에이루지이타페미링(이스피리투산투주 남부)",
+      "regionEn": "CACHOEIRO DE ITAPEMIRIM",
+      "population": 198000,
+      "lat": -20.8489,
+      "lng": -41.1128,
+      "radiusKm": 20,
+      "baseFare": 6.2,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 21.1,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12.04,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 6.31,
+      "surcharges": [
+        {
+          "name": "Bandeira 2",
+          "startHour": 20,
+          "endHour": 6,
+          "percent": 13.71,
+          "baseFare": 6.2,
+          "timePercent": 0
+        },
+        {
+          "name": "Bandeira 2 (sábado)",
+          "startHour": 14,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "percent": 13.71,
+          "baseFare": 6.2,
+          "timePercent": 0
+        },
+        {
+          "name": "Bandeira 2 (domingo/feriado)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 13.71,
+          "baseFare": 6.2,
+          "timePercent": 0
+        }
+      ],
+      "note": "이스피리투산투주 남부(카쇼에이루지이타페미링·마라타이지스·카스텔루 등)에 쓰는 참고 요금입니다. 이 지역의 택시 요금표를 찾지 못해, 같은 주의 주도 비토리아 요금을 빌렸습니다: 기본 6.20헤알, km당 4.74헤알, 대기 시간당 29.90헤알. 평일 밤 20시~06시, 토요일 14시 이후, 일요일·공휴일은 km당 5.39헤알(반데이라 2)입니다. 실제 요금은 다를 수 있으니 타기 전에 확인하세요.",
+      "source": "https://www.vitoria.es.gov.br/turista/taxis",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Espírito Santo",
+          "State of Espírito Santo",
+          "Estado do Espírito Santo",
+          "Estado de Espírito Santo",
+          "ES"
+        ],
+        "cities": [
+          "Cachoeiro de Itapemirim",
+          "Marataizes",
+          "Marataízes",
+          "Castelo",
+          "Itapemirim",
+          "Guaçuí",
+          "Iúna",
+          "Ibatiba",
+          "Mimoso do Sul",
+          "Vargem Alta",
+          "Muniz Freire",
+          "Muqui",
+          "Irupi",
+          "Presidente Kennedy",
+          "Brejetuba",
+          "Conceição do Castelo",
+          "Jerônimo Monteiro",
+          "Rio Novo do Sul",
+          "São José do Calçado",
+          "Atilio Vivacqua",
+          "Bom Jesus do Norte",
+          "Ibitirama",
+          "Apiacá",
+          "Dores do Rio Preto",
+          "Divino de São Lourenço",
+          "Venda Nova do Imigrante"
+        ]
+      }
+    },
+    {
       "id": "BR-VOTORANTIM",
       "country": "BR",
       "region": "보토란칭",
@@ -258564,6 +258871,151 @@
           "negotiated": true
         }
       ]
+    },
+    {
+      "country": "BR",
+      "currency": "BRL",
+      "symbol": "R$",
+      "decimals": 2,
+      "id": "BR-SAOJOSEDORIOPRETO",
+      "region": "상조제두히우프레투",
+      "regionEn": "SAO JOSE DO RIO PRETO",
+      "population": 480000,
+      "lat": -20.8113,
+      "lng": -49.3758,
+      "radiusKm": 20,
+      "baseFare": 4.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 29.41,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 18,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 5.88,
+      "surcharges": [
+        {
+          "name": "Bandeira 2",
+          "startHour": 18,
+          "endHour": 6,
+          "percent": 20,
+          "baseFare": 4.5,
+          "timePercent": 0
+        },
+        {
+          "name": "Bandeira 2 (sábado)",
+          "startHour": 12,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "percent": 20,
+          "baseFare": 4.5,
+          "timePercent": 0
+        },
+        {
+          "name": "Bandeira 2 (domingo/feriado)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 20,
+          "baseFare": 4.5,
+          "timePercent": 0
+        }
+      ],
+      "note": "상조제두히우프레투 택시의 참고 요금입니다. 지역 신문 지아리우 다 헤지앙(Diário da Região)이 2022년 무렵 전한 km당 3.40헤알(반데이라 1)을 씁니다. 그때 이미 7년째 그대로라 기사들이 인상을 요구하고 있었으니 지금은 더 비쌀 수 있습니다. 기본요금·대기·할증은 확인하지 못해, 가까운 카탄두바의 기본 4.50헤알과 올림피아의 대기 1시간 20헤알, 할증 20%(저녁 6시~아침 6시, 토요일 낮 12시부터, 일요일·공휴일)를 빌렸습니다.",
+      "source": "https://www.catanduva.sp.gov.br/portal/diario-oficial/ver/427/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "São Paulo",
+          "State of São Paulo",
+          "Estado de São Paulo",
+          "SP"
+        ],
+        "cities": [
+          "São José do Rio Preto",
+          "Mirassol"
+        ]
+      }
+    },
+    {
+      "country": "BR",
+      "currency": "BRL",
+      "symbol": "R$",
+      "decimals": 2,
+      "id": "BR-VOTUPORANGA",
+      "region": "보투포랑가",
+      "regionEn": "VOTUPORANGA",
+      "population": 97000,
+      "lat": -20.4227,
+      "lng": -49.9728,
+      "radiusKm": 15,
+      "baseFare": 4.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 22.22,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 18,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 4.44,
+      "surcharges": [
+        {
+          "name": "Bandeira 2",
+          "startHour": 18,
+          "endHour": 6,
+          "percent": 22.22,
+          "baseFare": 4.5,
+          "timePercent": 0
+        },
+        {
+          "name": "Bandeira 2 (sábado)",
+          "startHour": 12,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "percent": 22.22,
+          "baseFare": 4.5,
+          "timePercent": 0
+        },
+        {
+          "name": "Bandeira 2 (domingo/feriado)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 22.22,
+          "baseFare": 4.5,
+          "timePercent": 0
+        }
+      ],
+      "note": "보투포랑가 시청이 2024년 4월에 알린 km 요금입니다: 평일 아침 6시~저녁 6시(반데이라 1) km당 4.50헤알, 저녁 6시~아침 6시와 토요일 낮 12시부터 월요일 아침 6시까지(반데이라 2) km당 5.50헤알. 시내에서는 미터기를 반드시 켜야 합니다. 기본요금과 대기 요금은 알림에 없어, 가까운 카탄두바의 기본 4.50헤알과 올림피아의 대기 1시간 20헤알을 빌린 어림값입니다.",
+      "source": "https://www.votuporanga.sp.gov.br/portal/noticias/0/3/15168/ipem-realizara-verificacao-de-taximetros-em-votuporanga-de-22-a-26-de-abril",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "São Paulo",
+          "State of São Paulo",
+          "Estado de São Paulo",
+          "SP"
+        ],
+        "cities": [
+          "Votuporanga"
+        ]
+      }
     },
     {
       "id": "BR-GURUPI",
