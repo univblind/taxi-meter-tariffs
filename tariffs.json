@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 767,
+  "version": 768,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -205550,22 +205550,29 @@
       "symbol": "ریال",
       "symbolAfter": true,
       "decimals": 0,
-      "baseFare": 687300,
+      "baseFare": 700000,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 24.25,
-          "fare": 10000
+          "unitM": 52.63,
+          "fare": 5000
         }
       ],
-      "timeUnitSec": 9.75,
-      "timeFare": 10000,
-      "slowSpeedKmh": 8.96,
-      "surcharges": [],
-      "note": "테헤란 택시 요금은 시의회가 해마다 승인합니다(2026-09-23~2027-03-20 적용분: 전화·133 택시 70만 리알, 앱 호출은 기본·km·대기 요금으로 계산). 거리 요금의 지금 금액이 공개되지 않아 Numbeo 이용자 제보 평균을 참고 요금으로 씁니다: 기본 687,300리알 + km당 412,380리알, 대기 1시간 약 369만 리알. 시의회 규정상 밤 22~6시 20% 할증, 눈·폭우 때 최대 40% 할증이 있습니다. 시의회가 2026-12-15에 택시 요금을 올해 초 승인 요금보다 20% 올리기로 했고, 시의회 대변인이 2026-12-21 무렵 이 인상을 적용했다고 밝혔습니다. 위 참고 요금은 인상 전 이용자 제보라서 실제 요금은 이보다 약 20% 높을 수 있습니다. 이란에서는 흔히 토만(=10리알)으로 말합니다.",
-      "source": "https://www.numbeo.com/cost-of-living/in/Tehran?displayCurrency=IRR",
-      "effective": "2026-11-20",
+      "timeUnitSec": 10,
+      "timeFare": 5000,
+      "slowSpeedKmh": 18.95,
+      "surcharges": [
+        {
+          "name": "Night 22-06",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 20
+        }
+      ],
+      "note": "테헤란 전화 택시·133 택시의 기본요금 700,000리알은 시의회와 시장조정본부가 정한 공식 금액입니다(2026-09-23~2027-03-20). 테헤란은 거리·대기 단가를 공개하지 않아, 앱은 시라즈 시의회의 승인 단가(1km에 95,000리알, 대기 1분에 30,000리알)를 빌려 어림합니다. 실제 요금은 다를 수 있으니 타기 전에 값을 물어보세요. 시의회 규정상 밤 22~6시는 20%가 붙고, 눈·폭우 때는 최대 40%가 붙을 수 있습니다(눈·폭우는 반영하지 않음). 시의회가 2026-12-15에 올해 초 승인 요금보다 20% 올리기로 했고 대변인이 2026-12-21 무렵 적용했다고 밝혔지만, 새 기본요금은 확인하지 못했습니다. 이란에서는 흔히 토만(=10리알)으로 말합니다.",
+      "source": "https://fararu.com/fa/news/1005217/",
+      "effective": "2026-09-23",
       "confidence": "low",
       "region": "테헤란",
       "regionEn": "TEHRAN",
@@ -205971,6 +205978,195 @@
           "Saghez",
           "سقز"
         ]
+      }
+    },
+    {
+      "id": "IR-BIRJAND",
+      "country": "IR",
+      "region": "비르잔드",
+      "regionEn": "BIRJAND",
+      "population": 196982,
+      "lat": 32.86628,
+      "lng": 59.22114,
+      "radiusKm": 12,
+      "currency": "IRR",
+      "symbol": "ریال",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [
+        {
+          "name": "Night 21-06",
+          "startHour": 21,
+          "endHour": 6,
+          "percent": 20
+        },
+        {
+          "name": "Friday",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            5
+          ],
+          "percent": 10
+        }
+      ],
+      "baseFare": 400000,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 6875
+        }
+      ],
+      "timeUnitSec": 26.4,
+      "timeFare": 6875,
+      "slowSpeedKmh": 13.64,
+      "beyond": [
+        {
+          "name": "Suburban routes",
+          "percent": 72.73,
+          "percentWhenSurcharged": 107.27,
+          "distanceOnly": true
+        }
+      ],
+      "note": "비르잔드시 교통국이 게시한 이란력 1405년 승인 요금표의 무전·전화 택시와 전세(다르바스트) 요금입니다: 기본 400,000리알, 100m마다 6,875리알(1km에 68,750리알), 대기 1분에 15,625리알. 시 외곽 노선은 1km에 118,750리알. 밤에는 20%가 붙으며, 밤은 이란력 상반기 22~6시, 하반기 21~6시입니다(지금은 하반기). 금요일과 공휴일은 10%가 붙습니다(공휴일은 앱에 반영하지 않음). 30kg이 넘는 짐은 20%가 붙습니다(반영하지 않음). 버스터미널에서 타면 구역별 625,000~1,625,000리알, 공항에서 타면 1,375,000~3,125,000리알의 정액입니다. 길에서 잡아 여럿이 타는 합승 택시는 훨씬 쌉니다.",
+      "source": "https://utmo.ir/%d8%aa%d8%b9%d8%b1%d9%81%d9%87-%d9%87%d8%a7%db%8c-%d9%85%d8%b5%d9%88%d8%a8-%d9%86%d8%b1%d8%ae-%da%a9%d8%b1%d8%a7%db%8c%d9%87-%d8%a7%d9%86%d9%88%d8%a7%d8%b9-%d8%aa%d8%a7%da%a9%d8%b3%db%8c-%d8%af%d8%b1.htm",
+      "effective": "2026-10-07",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "South Khorasan",
+          "South Khorasan Province",
+          "Khorasan-e Jonubi",
+          "استان خراسان جنوبی",
+          "خراسان جنوبی"
+        ],
+        "cities": [
+          "Birjand",
+          "Bīrjand",
+          "بیرجند"
+        ]
+      },
+      "verified": "2026-12-22",
+      "review": {
+        "on": "2027-04-25",
+        "why": "이란력 1406년 새 요금표와 밤 시간(상반기 22~6시)"
+      }
+    },
+    {
+      "id": "IR-SIRJAN",
+      "country": "IR",
+      "region": "시르잔",
+      "regionEn": "SIRJAN",
+      "population": 199704,
+      "lat": 29.45137,
+      "lng": 55.6809,
+      "radiusKm": 10,
+      "currency": "IRR",
+      "symbol": "ریال",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [
+        {
+          "name": "Night 00-05",
+          "startHour": 0,
+          "endHour": 5,
+          "percent": 20
+        }
+      ],
+      "baseFare": 570000,
+      "baseDistanceM": 7000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 8500
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "note": "시르잔시가 게시한 이란력 1405년 콜택시·무전 택시·호출 앱 택시 요금표입니다: 시내는 거리에 상관없이 570,000리알, 외곽 마을에서 시내는 600,000리알, 시 밖은 포장도로 1km에 85,000리알(비포장 95,000리알). 앱은 7km를 넘으면 시 밖 요율로 어림합니다. 자정~5시는 20%가 붙습니다. 기다리는 요금은 1분에 16,500리알이며 앱에는 반영하지 않습니다. 시의회가 2026년 12월 1일 택시와 콜택시 요금을 40% 올리기로 의결했지만, 시행됐는지와 새 금액은 확인하지 못했습니다. 이미 올랐다면 시내가 800,000리알쯤입니다.",
+      "source": "https://www.sirjan.ir/fa/rate/93030",
+      "source2": "https://www.sirjan.ir/fa/municipality/news/3628-5847585",
+      "effective": "2026-05-17",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Kerman",
+          "Kerman Province",
+          "استان کرمان",
+          "کرمان"
+        ],
+        "cities": [
+          "Sirjan",
+          "Sīrjān",
+          "Sa'idabad",
+          "سیرجان"
+        ]
+      },
+      "verified": "2026-12-22",
+      "review": {
+        "on": "2027-01-15",
+        "why": "40% 인상 시행 여부와 새 금액"
+      }
+    },
+    {
+      "id": "IR-KISH",
+      "country": "IR",
+      "region": "키시섬",
+      "regionEn": "KISH ISLAND",
+      "population": 39853,
+      "lat": 26.55778,
+      "lng": 54.01944,
+      "radiusKm": 15,
+      "currency": "IRR",
+      "symbol": "ریال",
+      "symbolAfter": true,
+      "decimals": 0,
+      "surcharges": [],
+      "baseFare": 1500000,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 7000,
+          "unitM": 100,
+          "fare": 11000
+        },
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 13000
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 10000,
+      "slowSpeedKmh": 5,
+      "note": "키시섬 교통 기관이 이란력 1405년에 내려보낸 미터 요금표입니다(교통 전문 매체 틴뉴스 2026년 11월 보도): 기본 1,500,000리알, 7km까지 1km에 110,000리알, 그 뒤 1km에 130,000리알, 멈춰 기다리면 1분에 100,000리알. 공항에서 타면 기본이 4,500,000리알, 섬 서쪽 지역에서 타면 3,200,000리알, 미르모한나 구역은 1,400,000리알, 사파리 공원은 2,000,000리알입니다(앱에는 반영하지 않으니 공항에서 타면 3,000,000리알을 더해 보세요). 현지에서는 토만으로 말하는 일이 많습니다(10리알 = 1토만).",
+      "source": "https://www.tinn.ir/%D8%A8%D8%AE%D8%B4-%D8%AD%D9%85%D9%84-%D9%86%D9%82%D9%84-%D8%B9%D9%85%D9%88%D9%85%DB%8C-59/326294-%D8%B9%D8%A8%D9%88%D8%B1-%D8%AA%D8%A7%DA%A9%D8%B3%DB%8C%D8%B1%D8%A7%D9%86%DB%8C-%DA%A9%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%A8%D8%AD%D8%B1%D8%A7%D9%86-%D9%81%D8%B1%D8%B3%D9%88%D8%AF%DA%AF%DB%8C-%D9%86%D8%B1%D8%AE-%D9%88%D8%B1%D9%88%D8%AF%DB%8C-%D9%81%D8%B1%D9%88%D8%AF%DA%AF%D8%A7%D9%87-%D9%87%D8%B2%D8%A7%D8%B1-%D8%AA%D9%88%D9%85%D8%A7%D9%86-%D8%B4%D8%AF",
+      "effective": "2026-11-02",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Hormozgan",
+          "Hormozgan Province",
+          "Hormozgān",
+          "استان هرمزگان",
+          "هرمزگان"
+        ],
+        "cities": [
+          "Kish",
+          "Kīsh",
+          "Kish Island",
+          "کیش",
+          "جزیره کیش"
+        ]
+      },
+      "verified": "2026-12-22",
+      "review": {
+        "on": "2027-04-25",
+        "why": "이란력 1406년 새 요금표"
       }
     },
     {
