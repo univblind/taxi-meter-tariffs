@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 801,
+  "version": 802,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -319268,6 +319268,274 @@
         ]
       },
       "verified": "2026-12-22"
+    },
+    {
+      "id": "ES-ALFAS",
+      "country": "ES",
+      "region": "랄파스델피(알비르)",
+      "regionEn": "L'ALFÀS DEL PI",
+      "population": 21011,
+      "lat": 38.5786,
+      "lng": -0.0905,
+      "radiusKm": 4,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 10.42,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 1.8,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 20.83,
+      "minFare": 3.95,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 (noche)",
+          "startHour": 21,
+          "endHour": 7,
+          "percent": 14.58,
+          "baseFare": 3.85,
+          "minFare": 6.4,
+          "timePercent": 20
+        },
+        {
+          "name": "Tarifa 2 (sábados, domingos y festivos)",
+          "startHour": 7,
+          "endHour": 21,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 14.58,
+          "baseFare": 3.85,
+          "minFare": 6.4,
+          "timePercent": 20
+        }
+      ],
+      "note": "랄파스델피 시의회가 2025년 8월 7일 승인한 시내 택시 요금입니다(시청이 2026년 9월 공고에서 현행 요금으로 다시 확인): 평일 07~21시 기본 3.30유로, km당 0.96유로, 대기 시간당 20유로, 최저 3.95유로. 밤 21~07시와 토·일·공휴일은 기본 3.85유로, km당 1.10유로, 대기 시간당 24유로, 최저 6.40유로입니다. 5번째 좌석부터 3.50유로와 12월 24·31일·1월 5일 밤 3.50유로는 반영하지 않았습니다. 택시 단체가 2027년 요금으로 기본 3.50유로, km당 1.03유로를 제안했지만 확정 공고는 아직 없습니다. 다른 시·읍으로 나가면 경계부터 시외 요금(편도 km당 약 1.49유로)으로 계산합니다. 시외 요금은 출발할 때부터 매기기도 해서 실제로는 더 나올 수 있습니다.",
+      "source": "https://www.lalfas.es/wp-content/uploads/2025/08/Edicto-tarifas.pdf",
+      "source2": "https://www.lalfas.es/wp-content/uploads/2026/09/Tarifas-taxi-2027.pdf",
+      "effective": "2025-08",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Valencia",
+          "Comunidad Valenciana",
+          "Comunitat Valenciana",
+          "Valencian Community"
+        ],
+        "cities": [
+          "l'Alfàs del Pi",
+          "Alfaz del Pi",
+          "Alfàs del Pi",
+          "El Albir",
+          "Albir"
+        ]
+      },
+      "beyond": [
+        {
+          "name": "Tarifa interurbana",
+          "where": {
+            "regions": [
+              "Andalusia",
+              "Andalucía",
+              "Aragon",
+              "Aragón",
+              "Asturias",
+              "Principality of Asturias",
+              "Principado de Asturias",
+              "Cantabria",
+              "Castilla-La Mancha",
+              "Castile-La Mancha",
+              "Castile–La Mancha",
+              "Castille-La Mancha",
+              "Castile and León",
+              "Castile and Leon",
+              "Castilla y León",
+              "Catalonia",
+              "Catalunya",
+              "Cataluña",
+              "Extremadura",
+              "Galicia",
+              "Galiza",
+              "Community of Madrid",
+              "Comunidad de Madrid",
+              "Region of Murcia",
+              "Región de Murcia",
+              "Navarre",
+              "Navarra",
+              "Nafarroa",
+              "Basque Country",
+              "País Vasco",
+              "Euskadi",
+              "La Rioja"
+            ],
+            "subregions": [
+              "Castellón",
+              "Castelló",
+              "Castellon",
+              "Valencia",
+              "València"
+            ],
+            "cities": [
+              "Benidorm",
+              "la Nucia",
+              "Finestrat",
+              "Altea",
+              "Polop",
+              "Villajoyosa",
+              "Relleu",
+              "Calp",
+              "Aigües",
+              "Parcent",
+              "Jalón",
+              "Alcalalí",
+              "Benissa",
+              "Busot",
+              "El Campello",
+              "Orba",
+              "Moraira",
+              "Teulada",
+              "Benidoleig",
+              "Benilloba",
+              "Pedreguer",
+              "Mutxamel",
+              "Sant Joan d'Alacant",
+              "Benitachell",
+              "Gata de Gorgos",
+              "Beniarbeig",
+              "Xixona",
+              "Planes",
+              "Pego",
+              "Ondara",
+              "Cocentaina",
+              "Alcoy",
+              "Vergel",
+              "Javea",
+              "els Poblets",
+              "Alicante",
+              "Beniarrés",
+              "Muro del Alcoy",
+              "San Vicent del Raspeig",
+              "Denia",
+              "Tibi",
+              "Ibi",
+              "Agres",
+              "Agost",
+              "El Altet",
+              "Castalla",
+              "Onil",
+              "Santa Pola",
+              "Monforte del Cid",
+              "Biar",
+              "Elda",
+              "Beneixama",
+              "Novelda",
+              "Elche",
+              "Aspe",
+              "Sax",
+              "Monóvar",
+              "Villena",
+              "Crevillente",
+              "Guardamar del Segura",
+              "Hondón de las Nieves",
+              "Salinas",
+              "La Romana",
+              "Dolores",
+              "Catral",
+              "Rojales",
+              "Daya Nueva",
+              "Ciudad Quesada",
+              "Benijofar",
+              "Formentera de Segura",
+              "Almoradí",
+              "Hondón de los Frailes",
+              "Albatera",
+              "Algorfa",
+              "Los Montesinos",
+              "Torrevieja",
+              "Rafal",
+              "Granja de Rocamora",
+              "Algueña",
+              "Cox",
+              "Callosa de Segura",
+              "Benejúzar",
+              "Pinoso",
+              "Redován",
+              "Jacarilla",
+              "San Miguel de Salinas",
+              "Benferri",
+              "Bigastro",
+              "Orihuela",
+              "Pilar de la Horadada"
+            ]
+          },
+          "percent": 55.21,
+          "percentWhenSurcharged": 78.13,
+          "distanceOnly": true
+        }
+      ],
+      "review": {
+        "on": "2027-01-20",
+        "why": "2027년 제안(3.50/1.03/21.40/5.00, 밤 4.10/1.17/25.70/6.50) 확정 여부"
+      }
+    },
+    {
+      "id": "AR-NECOCHEA",
+      "country": "AR",
+      "region": "네코체아",
+      "regionEn": "NECOCHEA",
+      "population": 73557,
+      "lat": -38.5545,
+      "lng": -58.7396,
+      "radiusKm": 9,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 2500,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 130,
+          "fare": 200
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 200,
+      "slowSpeedKmh": 7.8,
+      "surcharges": [],
+      "note": "네코체아(케켄 포함) 택시의 현행 요금입니다(2026년 12월 현지 신문 확인): 기본 2,500아르헨티나 페소, 한 칸 200페소. 한 칸은 130m 또는 대기 1분입니다(2024년 12월 시의회 승인 요금 기사 기준). 밤 요금은 발표된 자료가 없어 넣지 않았습니다. 택시 기사들이 기본 3,000페소, 한 칸 300페소로 올려 달라고 신청해 시의회가 검토하고 있습니다.",
+      "source": "https://elecos.com.ar/el-concejo-analizara-un-pedido-para-aumentar-la-tarifa-de-taxis-en-necochea",
+      "source2": "https://diarionecochea.com/2024/12/19/rige-el-aumento-de-transporte-publico-en-necochea-el-boleto-de-colectivo-ya-cuesta-1-090/",
+      "effective": "2025-12",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Buenos Aires",
+          "Buenos Aires Province",
+          "Provincia de Buenos Aires",
+          "Provincia del Buenos Aires"
+        ],
+        "cities": [
+          "Necochea",
+          "Quequén",
+          "Quequen"
+        ]
+      },
+      "review": {
+        "on": "2027-01-20",
+        "why": "3,000/300 인상 신청 승인 여부(시의회 교통위 12-30 심의)"
+      }
     }
   ]
 }
