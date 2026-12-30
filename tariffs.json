@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 802,
+  "version": 803,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -270234,9 +270234,9 @@
           "timePercent": 0
         }
       ],
-      "note": "볼프하겐 택시 요금입니다(2025-03부터, 독일 택시 업계의 2026년 6월 요금표): 기본 3.90유로, 1km까지 km당 2.90유로, 그 뒤 2.50유로, 대기 시간당 30유로. 밤 22~6시와 일요일·공휴일은 1km까지 km당 3.40유로, 그 뒤 2.70유로입니다(앱은 9% 가산으로 계산). 요금령 원문은 확인하지 못했습니다. 짐·호출·대형 택시 추가금은 반영하지 않았습니다.",
-      "source": "https://www.derinnenspiegel.de/taxitarife/uebersicht/hessen.php",
-      "effective": "2025-03",
+      "note": "볼프하겐 택시 요금입니다(시 요금령 9차 개정, 2025년 3월 1일 시행): 기본 3.90유로, 1km까지 km당 2.90유로, 그 뒤 2.50유로, 대기 시간당 30유로. 밤 22~6시와 일요일·공휴일은 1km까지 km당 3.40유로, 그 뒤 2.70유로입니다(앱은 9% 가산으로 계산). 대기 요금과 일요일·공휴일 적용은 개정문에 나와 있지 않아 독일 택시 업계의 2026년 6월 요금표를 따랐습니다. 짐·호출·대형 택시 추가금은 반영하지 않았습니다.",
+      "source": "https://www.wolfhagen.de/wp-content/uploads/2024/12/Amtliche-Bekanntmachung-9.-Aenderung-Verordnung-Taxi-Tarif-Wolfhagen-vom-09.12.2024.pdf",
+      "effective": "2025-03-01",
       "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
@@ -270247,7 +270247,8 @@
         "cities": [
           "Wolfhagen"
         ]
-      }
+      },
+      "source2": "https://www.derinnenspiegel.de/taxitarife/uebersicht/hessen.php"
     },
     {
       "id": "DE-WALDECK",
@@ -295903,13 +295904,13 @@
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 100,
+          "unitM": 90,
           "fare": 98
         }
       ],
       "timeUnitSec": 45,
       "timeFare": 98,
-      "slowSpeedKmh": 8,
+      "slowSpeedKmh": 7.2,
       "surcharges": [
         {
           "name": "Tarifa nocturna",
@@ -295929,11 +295930,11 @@
           "baseFare": 2352
         }
       ],
-      "note": "산타페주 산로렌소 택시의 공식 요금입니다(시의회 의결, 2026년 6월 8일): 기본 2,092페소, 100m 또는 대기 45초마다 98페소. 밤(22~6시)과 공휴일·일요일에는 기본 2,352페소, 한 칸 110페소입니다. 10월에 기사들이 낮 요금을 20% 내려 달라고 했지만 통과됐다는 소식은 없습니다. 레미스(호출 택시)는 기본 2,980페소, 100m마다 146페소로 더 비쌉니다.",
-      "source": "https://laradio.com.ar/contenido/4261/aumenta-la-tarifa-de-taxis-en-san-lorenzo",
+      "note": "산타페주 산로렌소 택시의 공식 요금입니다(시 조례 4311호, 2026년 6월 8일): 기본 2,092페소, 90m 또는 대기 45초마다 98페소. 밤(22~6시)과 공휴일·일요일에는 기본 2,352페소, 한 칸 110페소입니다. 10월에 기사들이 낮 요금을 20% 내려 달라고 했지만 통과됐다는 소식은 없습니다. 레미스(호출 택시)는 기본 2,980페소, 100m마다 146페소로 더 비쌉니다.",
+      "source": "https://sanlorenzo.gob.ar/wp-content/uploads/2026/06/No-4311-Tarifa-Taxis-080626.pdf",
       "effective": "2026-06-08",
       "verified": "2026-12-22",
-      "confidence": "medium",
+      "confidence": "high",
       "match": {
         "regions": [
           "Santa Fe",
@@ -295967,9 +295968,9 @@
           "fare": 140
         }
       ],
-      "timeUnitSec": 3600,
-      "timeFare": 0,
-      "slowSpeedKmh": 0,
+      "timeUnitSec": 30,
+      "timeFare": 140,
+      "slowSpeedKmh": 12,
       "surcharges": [
         {
           "name": "Tarifa nocturna",
@@ -295989,11 +295990,11 @@
           "baseFare": 3100
         }
       ],
-      "note": "카실다 택시·레미스의 공식 요금입니다(시의회 의결, 2026년 4월): 기본 2,800페소, 한 칸 140페소. 밤과 공휴일에는 기본 3,100페소, 한 칸 150페소입니다. 최저 연금을 받는 은퇴자는 기본 2,200페소, 한 칸 110페소입니다. 밤 요금은 월~토 22~6시와 일요일·공휴일 하루 종일입니다. 한 칸 거리(100m)는 보도에 없어 이 지역에서 흔한 값으로 넣었습니다.",
-      "source": "https://www.casildaplus.com/actualidad/sociedad/nuevo-aumento-en-taxis--ya-rigen-las-tarifas-actualizadas_a69e21efc5284ab00dfcfa61f",
-      "effective": "2026-04",
+      "note": "카실다 택시·레미스의 공식 요금입니다(시 조례 3583호, 2026년 4월 9일 의결): 기본 2,800페소, 100m 또는 대기 30초마다 140페소. 밤(월~토 22~6시)과 일요일·공휴일 하루 종일은 기본 3,100페소, 한 칸 150페소입니다. 최저 연금을 받는 은퇴자·장애인은 평일 6~22시에 기본 2,200페소, 한 칸 110페소입니다(반영하지 않음).",
+      "source": "https://www.casilda.gob.ar/web/wp-content/uploads/2026/04/ORD-No-3583-2026-EXPTE-3174-2026-TARIFA-TRANSPORTE-PUBLICO-TAXIS-Y-REMISES.pdf",
+      "effective": "2026-04-09",
       "verified": "2026-12-22",
-      "confidence": "low",
+      "confidence": "high",
       "match": {
         "regions": [
           "Santa Fe",
@@ -319535,6 +319536,304 @@
       "review": {
         "on": "2027-01-20",
         "why": "3,000/300 인상 신청 승인 여부(시의회 교통위 12-30 심의)"
+      }
+    },
+    {
+      "id": "ES-MOTRIL",
+      "country": "ES",
+      "region": "모트릴",
+      "regionEn": "MOTRIL",
+      "population": 60592,
+      "lat": 36.75066,
+      "lng": -3.5179,
+      "radiusKm": 7,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 10.53,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 2,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 18.95,
+      "minFare": 4.5,
+      "surcharges": [
+        {
+          "name": "Tarifa 2 (noche)",
+          "startHour": 22,
+          "endHour": 7,
+          "percent": 20,
+          "baseFare": 2.04,
+          "minFare": 5,
+          "timePercent": 20
+        },
+        {
+          "name": "Tarifa 2 (sábados, domingos y festivos)",
+          "startHour": 7,
+          "endHour": 22,
+          "percent": 20,
+          "baseFare": 2.04,
+          "days": [
+            0,
+            6
+          ],
+          "minFare": 5,
+          "timePercent": 20
+        }
+      ],
+      "note": "모트릴의 공식 택시 요금입니다(안달루시아 주정부 2016년 6월 21일 승인, 관보 2016년 143호). 모트릴 시청 누리집이 지금도 이 요금표를 안내하고 있고, 그 뒤의 새 결정은 찾지 못했습니다. 평일 7~22시는 기본 1.70유로, km당 0.95유로, 대기 시간당 18유로, 최저 4.50유로입니다. 밤 22~7시와 토·일요일·공휴일은 기본·거리·대기가 20% 비싸고(기본 2.04유로, km당 1.14유로, 시간당 21.60유로) 최저 5유로입니다. 축제 기간과 12월 24·31일 밤은 여기서 25%가 더 비싸고 최저 6유로입니다(반영하지 않음). 짐 0.50유로, 버스터미널·항구 1유로가 더 붙고, 전화로 부르면 오는 거리만큼 최고 3유로(밤·휴일 5유로)까지 더 받습니다(반영하지 않음). 다른 시·읍으로 나가면 경계부터 시외 요금(편도 km당 약 1.42유로)으로 계산합니다. 시외 요금은 출발할 때부터 매기기도 해서 실제로는 더 나올 수 있습니다.",
+      "source": "https://motril.es/wp-content/uploads/2024/11/TARIFAS_URBANAS_BOJA_2016.pdf",
+      "source2": "https://motril.es/trafico-y-transportes/taxis/",
+      "effective": "2016-07-27",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Andalusia",
+          "Andalucía"
+        ],
+        "cities": [
+          "Motril",
+          "Calahonda",
+          "Carchuna"
+        ]
+      },
+      "beyond": [
+        {
+          "name": "Tarifa interurbana",
+          "where": {
+            "regions": [
+              "Aragon",
+              "Aragón",
+              "Asturias",
+              "Principality of Asturias",
+              "Principado de Asturias",
+              "Cantabria",
+              "Castilla-La Mancha",
+              "Castile-La Mancha",
+              "Castile–La Mancha",
+              "Castille-La Mancha",
+              "Castile and León",
+              "Castile and Leon",
+              "Castilla y León",
+              "Catalonia",
+              "Catalunya",
+              "Cataluña",
+              "Extremadura",
+              "Galicia",
+              "Galiza",
+              "Community of Madrid",
+              "Comunidad de Madrid",
+              "Region of Murcia",
+              "Región de Murcia",
+              "Navarre",
+              "Navarra",
+              "Nafarroa",
+              "Basque Country",
+              "País Vasco",
+              "Euskadi",
+              "La Rioja",
+              "Valencian Community",
+              "Comunidad Valenciana",
+              "Comunitat Valenciana"
+            ],
+            "subregions": [
+              "Almería",
+              "Almeria",
+              "Cádiz",
+              "Cadiz",
+              "Córdoba",
+              "Cordoba",
+              "Huelva",
+              "Jaén",
+              "Jaen",
+              "Málaga",
+              "Malaga",
+              "Seville",
+              "Sevilla"
+            ],
+            "cities": [
+              "Salobreña",
+              "Molvízar",
+              "El Varadero",
+              "Torrenueva",
+              "Vélez de Benaudalla",
+              "Albuñuelas",
+              "Jayena",
+              "Gualchos",
+              "Lanjarón",
+              "Castell de Ferro",
+              "Nigüelas",
+              "Órgiva",
+              "Dúrcal",
+              "Arenas del Rey",
+              "Padul",
+              "Polopos",
+              "Escúzar",
+              "Sorvilán",
+              "Dílar",
+              "Otura",
+              "Alhama de Granada",
+              "Alhendín",
+              "Gójar",
+              "Ogíjares",
+              "Albuñol",
+              "Zubia",
+              "Albondón",
+              "Las Gabias",
+              "Chimeneas",
+              "Cájar",
+              "Churriana de la Vega",
+              "Armilla",
+              "Monachil",
+              "Cúllar-Vega",
+              "Huétor Vega",
+              "Trevélez",
+              "Zafarraya",
+              "Cenes de la Vega",
+              "Santafé",
+              "Pinos Genil",
+              "Granada",
+              "Cádiar",
+              "Bérchules",
+              "Chauchina",
+              "Güéjar-Sierra",
+              "Cijuela",
+              "Láchar",
+              "Maracena",
+              "Moraleda de Zafayona",
+              "Murtas",
+              "Atarfe",
+              "Fuente Vaqueros",
+              "Pulianas",
+              "Albolote",
+              "Peligros",
+              "Huétor Santillán",
+              "Víznar",
+              "Beas de Granada",
+              "Salar",
+              "Alfacar",
+              "Pinos Puente",
+              "Güevéjar",
+              "Huétor-Tájar",
+              "Válor",
+              "Ugíjar",
+              "Loja",
+              "Illora",
+              "Deifontes",
+              "Moclín",
+              "Jérez del Marquesado",
+              "Colomera",
+              "Montefrío",
+              "Alquife",
+              "Zagra",
+              "Cogollos de Guadix",
+              "Diezma",
+              "Aldeire",
+              "Iznalloz",
+              "Darro",
+              "Benalúa de las Villas",
+              "Algarinejo",
+              "Purullena",
+              "Guadix",
+              "Huéneja",
+              "Caniles",
+              "Baza",
+              "Huéscar",
+              "Almuñécar",
+              "La Herradura"
+            ]
+          },
+          "percent": 49.47,
+          "percentWhenSurcharged": 72.63,
+          "distanceOnly": true
+        }
+      ]
+    },
+    {
+      "id": "BR-BARREIRAS",
+      "country": "BR",
+      "region": "바헤이라스",
+      "regionEn": "BARREIRAS",
+      "population": 171634,
+      "lat": -12.15278,
+      "lng": -44.99,
+      "radiusKm": 10,
+      "currency": "BRL",
+      "symbol": "R$",
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 22.22,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 6.67,
+      "surcharges": [
+        {
+          "name": "Bandeira 2",
+          "startHour": 20,
+          "endHour": 6,
+          "percent": 22.22,
+          "baseFare": 5,
+          "timePercent": 0
+        },
+        {
+          "name": "Bandeira 2 (sábado)",
+          "startHour": 13,
+          "endHour": 24,
+          "days": [
+            6
+          ],
+          "percent": 22.22,
+          "baseFare": 5,
+          "timePercent": 0
+        },
+        {
+          "name": "Bandeira 2 (domingo/feriado)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0
+          ],
+          "percent": 22.22,
+          "baseFare": 5,
+          "timePercent": 0
+        }
+      ],
+      "note": "바헤이라스 택시 요금(참고용)입니다. 거리 요금은 시청이 2026년 1월 14일에 밝힌 값입니다: 낮(반데이라 1) km당 4.50헤알, 밤·휴일(반데이라 2) km당 5.50헤알. 기본요금과 대기 요금, 반데이라 2 시간은 시청 글에 없어서 같은 바이아주의 비토리아다콩키스타 값(기본 5헤알, 대기 시간당 30헤알, 밤 20~6시·토요일 13시부터·일요일)으로 넣었으니 실제와 다를 수 있습니다. 이 요금은 9년 동안 오르지 않아 시와 택시 기사들이 새 요금을 의논하고 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "source": "https://barreiras.ba.gov.br/prefeitura-de-barreiras-dialoga-com-taxistas-e-discute-melhorias-para-o-setor/",
+      "effective": "2026-01-14",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Bahia",
+          "State of Bahia",
+          "Estado de Bahia",
+          "Estado do Bahia",
+          "Estado da Bahia",
+          "BA"
+        ],
+        "cities": [
+          "Barreiras"
+        ]
+      },
+      "review": {
+        "on": "2027-02-10",
+        "why": "바헤이라스 새 택시 요금 결정 확인"
       }
     }
   ]
