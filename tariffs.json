@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 779,
+  "version": 780,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -190226,19 +190226,19 @@
       "symbol": "$",
       "decimals": 2,
       "baseFare": 22.1,
-      "baseDistanceM": 0,
+      "baseDistanceM": 7120,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 1000000,
-          "fare": 1
+          "unitM": 40,
+          "fare": 0.1
         }
       ],
       "timeUnitSec": 0,
       "timeFare": 0,
       "slowSpeedKmh": 0,
       "surcharges": [],
-      "note": "노던준주 테넌트크리크 택시 구역의 법정 최고 요금입니다(정부 관보 S53호, 2026년 7월 1일 시행). 구역 안에서 움직이면 거리와 상관없이 한 번에 22.10달러입니다. 구역 밖으로 나가면 정액 대신 기본 4.30달러·km당 2.50달러, 대기 4초마다 0.10달러로 계산하니(앱에는 반영하지 않음) 멀리 갈 때는 타기 전에 값을 확인하세요.",
+      "note": "노던준주 테넌트크리크 택시 구역의 법정 최고 요금입니다(정부 관보 S53호, 2026년 7월 1일 시행). 구역 안에서 움직이면 거리와 상관없이 한 번에 22.10달러입니다. 구역 밖으로 나가면 정액 대신 기본 4.30달러·km당 2.50달러, 대기 4초마다 0.10달러로 계산합니다. 두 요금이 같아지는 7.12km를 넘으면 구역 밖으로 보고 앱도 km당 2.50달러로 올립니다(구역 밖 대기 요금은 반영하지 않음).",
       "source": "https://nt.gov.au/__data/assets/pdf_file/0010/1620658/S53.pdf",
       "effective": "2026-07-01",
       "verified": "2026-12-22",
@@ -194153,11 +194153,16 @@
       "symbolAfter": false,
       "decimals": 0,
       "baseFare": 30,
-      "baseDistanceM": 0,
+      "baseDistanceM": 3500,
       "distanceTiers": [
         {
+          "uptoM": 4500,
+          "unitM": 25,
+          "fare": 1
+        },
+        {
           "uptoM": null,
-          "unitM": 1000000,
+          "unitM": 216.67,
           "fare": 1
         }
       ],
@@ -194166,10 +194171,10 @@
       "slowSpeedKmh": 0,
       "minFare": 30,
       "surcharges": [],
-      "note": "몰디브 교통부가 정한 대(大)말레 지역 택시 고정요금(6인승 미만): 말레·훌후말레 1·2단계 안 이동은 거리와 상관없이 30루피야. 구역 사이 요금(말레~훌후말레 1단계 85, 2단계 100, 말레~공항 70루피야)과 짐 4개째부터 1개당 5루피야는 반영하지 못했습니다.",
+      "note": "몰디브 교통부가 정한 대(大)말레 지역 택시 고정요금(6인승 미만): 말레·훌후말레 1·2단계 안 이동은 거리와 상관없이 30루피야. 구역 사이는 말레~공항 70, 말레~훌후말레 1단계 85, 2단계 100, 훌후말레 1·2단계 사이 40, 훌후말레~공항 80~85루피야입니다. 앱은 구역 대신 거리로 어림해 3.5km까지 30루피야, 4.5km에서 70, 11km에서 100루피야가 되게 했습니다. 짐 4개째부터 1개당 5루피야는 반영하지 않았습니다.",
       "source": "https://plus.mv/?p=86812",
       "effective": "2024-05-20",
-      "verified": "2026-11-23",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -205273,21 +205278,26 @@
       "symbolAfter": false,
       "decimals": 2,
       "baseFare": 18,
-      "baseDistanceM": 100000,
+      "baseDistanceM": 4500,
       "distanceTiers": [
         {
+          "uptoM": 5500,
+          "unitM": 71.43,
+          "fare": 0.5
+        },
+        {
           "uptoM": null,
-          "unitM": 1000000,
-          "fare": 1
+          "unitM": 163.33,
+          "fare": 0.5
         }
       ],
       "timeUnitSec": 60,
       "timeFare": 1.33,
       "slowSpeedKmh": 5,
       "surcharges": [],
-      "note": "모나코 택시(Taxi Monaco)는 모나코 안 이동이 정액제입니다: 바로 호출·승차 18유로(사전 예약 28유로), 정체로 3분 넘게 지체되면 분당 1.33유로 추가. 인접 프랑스 마을(캅다이·보솔레유·로크브륀)은 25유로, 니스 공항은 약 100유로로 이 앱의 계산에 반영하지 않았습니다.",
+      "note": "모나코 택시(Taxi Monaco)는 모나코 안 이동이 정액제입니다: 바로 호출·승차 18유로(사전 예약 28유로), 정체로 3분 넘게 지체되면 분당 1.33유로 추가. 인접 프랑스 마을(캅다이·보솔레유·로크브륀)은 25유로, 니스 공항은 100유로입니다. 앱은 거리로 어림해 4.5km까지 18유로, 이웃 마을 거리에서 25유로, 30km쯤에서 100유로가 되게 했습니다. 프랑스에서 모나코로 올 때는 프랑스 택시를 타야 합니다(니스 공항에서 95유로).",
       "source": "https://cvb.visitmonaco.com/en/practical-information/getting-around/getting-around-by-taxi",
-      "verified": "2026-11-23",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "country": true
@@ -206411,11 +206421,16 @@
       "symbolAfter": false,
       "decimals": 2,
       "baseFare": 13,
-      "baseDistanceM": 0,
+      "baseDistanceM": 1000,
       "distanceTiers": [
         {
+          "uptoM": 3500,
+          "unitM": 125,
+          "fare": 1
+        },
+        {
           "uptoM": null,
-          "unitM": 1000000,
+          "unitM": 227.27,
           "fare": 1
         }
       ],
@@ -206423,10 +206438,10 @@
       "timeFare": 0,
       "slowSpeedKmh": 0,
       "surcharges": [],
-      "note": "세인트빈센트 택시는 미터가 없고 내각이 승인한 고정 요금(2022년 9월 1일 시행)을 받습니다. '킹스타운 시내와 주변' 요금은 승객 1인당 EC$13(영업시간 외 EC$17)이며, 주변 마을은 1인당 EC$20~46, 공항→킹스타운은 1~3인 EC$91입니다.",
+      "note": "세인트빈센트 택시는 미터가 없고 내각이 승인한 고정 요금(2022년 9월 1일 시행)을 받습니다. '킹스타운 시내와 주변' 요금은 승객 1인당 EC$13(영업시간 외 EC$17)이며, 에딘보로 EC$20, 아노스베일 33, 칼리아쿠아 39, 다이아몬드 59, 아가일 91, 조지타운 163처럼 갈 곳마다 정해져 있습니다. 앱은 이 표를 거리로 풀어 3.5km에서 EC$33, 그 뒤 km당 약 EC$4.40으로 어림하며, 모두 1인 요금입니다. 공항에서 킹스타운으로 올 때는 1~3인 EC$91입니다. 영업시간 외에는 약 25% 비싸지만 시간대가 적혀 있지 않아 반영하지 않았습니다.",
       "source": "https://www.gov.vc/images/pdf_documents/Approval_for_Bus_and_Taxi_Fares_SVG.pdf",
       "effective": "2022-09-01",
-      "verified": "2026-11-23",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "country": true
@@ -206481,11 +206496,16 @@
       "symbolAfter": false,
       "decimals": 2,
       "baseFare": 13,
-      "baseDistanceM": 0,
+      "baseDistanceM": 1500,
       "distanceTiers": [
         {
+          "uptoM": 5000,
+          "unitM": 184.21,
+          "fare": 1
+        },
+        {
           "uptoM": null,
-          "unitM": 1000000,
+          "unitM": 526.32,
           "fare": 1
         }
       ],
@@ -206500,10 +206520,10 @@
           "flat": 54
         }
       ],
-      "note": "세인트키츠 택시는 미터가 없고 법정 최고 요금표(2021년 관보 6호)를 따릅니다. 바스테르 시내(Ponds Pasture~Cunningham Street) 1~4인 EC$13(US$5)을 정액으로 넣었고, 밤 11시~새벽 5시 US$20(약 EC$54) 추가를 반영했습니다. 바스테르 동쪽 주변은 EC$22, 프리깃베이는 EC$32~55입니다.",
+      "note": "세인트키츠 택시는 미터가 없고 법정 최고 요금표(2021년 관보 6호)를 따릅니다. 바스테르 시내(Ponds Pasture~Cunningham Street) 1~4인 EC$13(US$5)을 정액으로 넣었고, 밤 11시~새벽 5시 US$20(약 EC$54) 추가를 반영했습니다. 시 밖은 갈 곳마다 정해져 있습니다(바스테르에서 케이온 EC$32, 올드로드 43, 샌디포인트 48, 세인트폴스 65). 앱은 이 표를 거리로 풀어 5km에서 EC$32, 그 뒤 km당 약 EC$1.90으로 어림합니다. 바스테르 동쪽 주변은 EC$22이고, 남쪽 관광지는 훨씬 비쌉니다(프리깃베이 EC$55, 프라이어스베이 76, 코클셸베이 109).",
       "source": "https://www.seereiseplanung-kreuzfahrten.de/wp-content/uploads/Taxi-Fares-in-St.-Kitts.pdf",
       "effective": "2021-02-04",
-      "verified": "2026-11-23",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "country": true
@@ -208855,22 +208875,22 @@
       "symbolAfter": false,
       "decimals": 2,
       "baseFare": 4.2,
-      "baseDistanceM": 0,
+      "baseDistanceM": 1700,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 1000000,
-          "fare": 1
+          "unitM": 48.78,
+          "fare": 0.1
         }
       ],
       "timeUnitSec": 0,
       "timeFare": 0,
       "slowSpeedKmh": 0,
       "surcharges": [],
-      "note": "사모아 육상교통청(LTA)이 정한 택시 구간 요금표(2026년 7월 31일 시행, 약 30% 인상) 중 아피아 시내(TOWN AREA) 요금 4.20탈라를 씁니다. 사모아 택시는 미터가 아니라 출발지·목적지별 정액 요금이라 실제 요금은 구간에 따라 다르며(예: 애기 그레이 호텔 5.40, 아피아 파크 8.60, 팔레올로 공항 70.50탈라), 이 앱은 시내 요금만 보여 줍니다.",
+      "note": "사모아 육상교통청(LTA)이 정한 택시 구간 요금표(2026년 7월 31일 시행, 약 30% 인상) 중 아피아 시내(TOWN AREA) 요금 4.20탈라를 씁니다. 사모아 택시는 미터가 아니라 출발지·목적지별 정액 요금이라 실제 요금은 구간에 따라 다르며(예: 애기 그레이 호텔 5.40, 아피아 파크 8.60, 바이텔레 12.00, 솔로솔로 37.60, 팔레올로 공항 70.50탈라). 앱은 이 표를 거리로 풀어 시내는 4.20탈라, 1.7km를 넘으면 km당 약 2.05탈라로 어림합니다.",
       "source": "https://lta.gov.ws/wp-content/uploads/2026/08/Bus-Taxi-Fare-List.pdf",
       "effective": "2026-07-31",
-      "verified": "2026-11-23",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "country": true
@@ -209188,19 +209208,24 @@
       "symbolAfter": false,
       "decimals": 2,
       "baseFare": 3,
-      "baseDistanceM": 0,
+      "baseDistanceM": 6000,
       "distanceTiers": [
         {
+          "uptoM": 14000,
+          "unitM": 333.33,
+          "fare": 0.25
+        },
+        {
           "uptoM": null,
-          "unitM": 1000000,
-          "fare": 1
+          "unitM": 1291.67,
+          "fare": 0.25
         }
       ],
       "timeUnitSec": 0,
       "timeFare": 0,
       "slowSpeedKmh": 0,
       "surcharges": [],
-      "note": "마셜제도에는 법으로 정한 택시 요금이 없고, 마주로 택시기사협회가 스스로 정한 합승 택시 1인 정액 요금을 받습니다. 2026년 봄 연료값이 크게 올라 50% 인상되어 시내(DUD 지역) 1인 2달러에서 3달러가 되었습니다. 시내→공항은 8~10달러, 시내→로라는 15달러부터입니다(2026년 7월 현지 안내). 앱은 시내 3달러만 보여 주므로 공항·로라는 타기 전에 값을 확인하세요.",
+      "note": "마셜제도에는 법으로 정한 택시 요금이 없고, 마주로 택시기사협회가 스스로 정한 합승 택시 1인 정액 요금을 받습니다. 2026년 봄 연료값이 크게 올라 50% 인상되어 시내(DUD 지역) 1인 2달러에서 3달러가 되었습니다. 시내→공항은 8~10달러, 시내→로라는 15달러부터입니다(2026년 7월 현지 안내). 앱은 이 값을 거리로 풀어 6km까지 3달러, 공항 거리(14km쯤)에서 9달러, 로라 거리(45km쯤)에서 15달러가 되게 어림합니다. 다른 손님을 태우지 않는 전세 택시는 훨씬 비싸니 타기 전에 값을 확인하세요.",
       "source": "https://marshallislandspocketguide.com/taxis-in-majuro-the-marshall-islands-taxi-fares-how-to-use-more",
       "effective": "2026-04",
       "confidence": "medium",
@@ -209218,19 +209243,19 @@
       "symbolAfter": false,
       "decimals": 2,
       "baseFare": 5,
-      "baseDistanceM": 0,
+      "baseDistanceM": 4000,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 1000000,
-          "fare": 1
+          "unitM": 866.67,
+          "fare": 0.5
         }
       ],
       "timeUnitSec": 0,
       "timeFare": 0,
       "slowSpeedKmh": 0,
       "surcharges": [],
-      "note": "키리바시 사우스타라와에는 법으로 정한 택시 요금이 없고 택시(전세 미니버스)는 타기 전에 값을 흥정합니다. 정해진 요금은 시의회(테이나이나노 시의회·베티오 시의회)가 관리하는 합승 버스 요금뿐입니다(1인 50센트~1달러). 앱은 한 마을 안 짧은 거리 5호주달러만 보여 주며, 베시오~본리키 전 구간은 20호주달러까지 받습니다.",
+      "note": "키리바시 사우스타라와에는 법으로 정한 택시 요금이 없고 택시(전세 미니버스)는 타기 전에 값을 흥정합니다. 정해진 요금은 시의회(테이나이나노 시의회·베티오 시의회)가 관리하는 합승 버스 요금뿐입니다(1인 50센트~1달러). 앱은 한 마을 안 짧은 거리 5호주달러에서 시작해, 베시오~본리키 전 구간(30km쯤)에서 20호주달러가 되게 거리로 어림합니다.",
       "source": "https://visiearth.pages.dev/ki/getting-around-when-to-go-and-budget/",
       "confidence": "low",
       "region": "사우스타라와",
@@ -211972,11 +211997,11 @@
       "symbolAfter": false,
       "decimals": 2,
       "baseFare": 15,
-      "baseDistanceM": 0,
+      "baseDistanceM": 1000,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 1000000,
+          "unitM": 285.71,
           "fare": 1
         }
       ],
@@ -211991,10 +212016,10 @@
           "percent": 25
         }
       ],
-      "note": "몬트세랫 정부 '승객 요금 규정 2023'(S.R.O. 10/2023)의 택시 최고 요금은 출발지·목적지별 정액입니다. 표에 없는 짧은 거리의 최고 요금 EC$15(US$5)를 기본으로 넣었고, 밤 7시~새벽 5시는 25% 할증입니다. 브레이즈→제럴즈 공항 EC$25, 리틀베이 EC$20 등 노선 요금은 앱이 계산하지 못합니다.",
+      "note": "몬트세랫 정부 '승객 요금 규정 2023'(S.R.O. 10/2023)의 택시 최고 요금은 출발지·목적지별 정액입니다. 표에 없는 짧은 거리의 최고 요금 EC$15(US$5)를 기본으로 넣었고, 밤 7시~새벽 5시는 25% 할증입니다. 브레이즈에서 리틀베이 EC$20, 제럴즈 공항 EC$25, 올드타운 EC$45처럼 갈 곳마다 정해져 있습니다. 앱은 이 표를 거리로 풀어 1km를 넘으면 km당 약 EC$3.50으로 어림합니다.",
       "source": "https://www.gov.ms/wp-content/uploads/2023/05/SRO-No.-10-of-2023-Passenger-Fares-Regulations.pdf",
       "effective": "2023-05",
-      "verified": "2026-11-23",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "country": true
@@ -212422,12 +212447,12 @@
       "symbolAfter": true,
       "decimals": 2,
       "baseFare": 10,
-      "baseDistanceM": 0,
+      "baseDistanceM": 2000,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 1000000,
-          "fare": 1
+          "unitM": 150,
+          "fare": 0.5
         }
       ],
       "timeUnitSec": 0,
@@ -212447,7 +212472,7 @@
           "percent": 50
         }
       ],
-      "note": "생마르탱(프랑스령) 택시는 미터 없이 섬 정부가 정한 구역별 정액 요금(유로, 1~2인 기준)을 받습니다. 마리고 구역 안 이동 €10을 기본으로 넣었고, 밤 22~24시 25%, 0~7시 50% 할증입니다. 마리고→그랑카즈·쥘리아나 공항은 €25, 3인부터는 1인당 요금이며, 대기 시간당 €50, 짐·언덕 지역 추가금은 반영하지 않았습니다.",
+      "note": "생마르탱(프랑스령) 택시는 미터 없이 섬 정부가 정한 구역별 정액 요금(유로, 1~2인 기준)을 받습니다. 마리고 구역 안 이동 €10을 기본으로 넣었고, 밤 22~24시 25%, 0~7시 50% 할증입니다. 마리고→그랑카즈·쥘리아나 공항은 €25입니다. 앱은 거리로 어림해 2km까지 €10, 6.5km에서 €25, 그 뒤도 같은 비율로 셈합니다. 3인부터는 1인당 요금이며, 대기 시간당 €50, 짐·언덕 지역 추가금은 반영하지 않았습니다.",
       "source": "https://www.com-saint-martin.fr/thematiques/mobilite-et-transport/taxis-a-saint-martin/tarifs-des-taxis-a-saint-martin",
       "effective": "2023-07-03",
       "verified": "2026-12-22",
@@ -212470,19 +212495,19 @@
       "symbolAfter": false,
       "decimals": 2,
       "baseFare": 5,
-      "baseDistanceM": 0,
+      "baseDistanceM": 3000,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 1000000,
-          "fare": 1
+          "unitM": 666.67,
+          "fare": 0.25
         }
       ],
       "timeUnitSec": 0,
       "timeFare": 0,
       "slowSpeedKmh": 0,
       "surcharges": [],
-      "note": "아메리칸사모아 택시는 미터 없이 상무위원회(Commerce Commission)가 2011년에 정한 노선별 정액 요금을 받습니다. 정부가 2019년 \"공식 요금은 오르지 않았다\"고 밝히며 예로 든 공식 요금(코코랜드→오토빌 편도 $5)을 기본으로 넣었습니다. 공항→우툴레이 약 $8, 파가토고 시장→우툴레이 약 $2이며, 노선별 요금은 앱이 계산하지 못합니다.",
+      "note": "아메리칸사모아 택시는 미터 없이 상무위원회(Commerce Commission)가 2011년에 정한 노선별 정액 요금을 받습니다. 정부가 2019년 \"공식 요금은 오르지 않았다\"고 밝히며 예로 든 공식 요금(코코랜드→오토빌 편도 $5)을 기본으로 넣었습니다. 공항→우툴레이 약 $8, 파가토고 시장→우툴레이 약 $2이며, 앱은 노선 대신 거리로 어림해 3km까지 $5, 11km에서 $8이 되게 했습니다.",
       "source": "https://www.samoanews.com/node/108539",
       "verified": "2026-11-22",
       "confidence": "medium",
@@ -212504,12 +212529,12 @@
       "symbolAfter": false,
       "decimals": 2,
       "baseFare": 15,
-      "baseDistanceM": 0,
+      "baseDistanceM": 3000,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 1000000,
-          "fare": 1
+          "unitM": 500,
+          "fare": 0.5
         }
       ],
       "timeUnitSec": 0,
@@ -212526,10 +212551,10 @@
           "flat": 3
         }
       ],
-      "note": "보네르 섬 정부(행정위원회)가 정한 택시 정액 요금(2023년 3월 개정)으로, 공항→크랄렌데이크 시내와 하토→크랄렌데이크가 US$15라서 이를 기본으로 넣었습니다. 일요일·공휴일은 US$3을 더하고, 트렁크가 닫히지 않을 만큼 짐이 많으면 US$3을 더 받습니다. 공항→리조트·마을별 요금(US$15~51)은 앱이 계산하지 못하며, 사바·신트외스타티우스에는 각 섬의 요금이 따로 있습니다.",
+      "note": "보네르 섬 정부(행정위원회)가 정한 택시 정액 요금(2023년 3월 개정)으로, 공항→크랄렌데이크 시내와 하토→크랄렌데이크가 US$15라서 이를 기본으로 넣었습니다. 일요일·공휴일은 US$3을 더하고, 트렁크가 닫히지 않을 만큼 짐이 많으면 US$3을 더 받습니다. 공항에서 안트리올 US$18, 하토 쪽 리조트 19, 린콘 26, 소로본 26, 카르파타 31, 플라야프란스 51처럼 갈 곳마다 정해져 있습니다. 앱은 이 표를 거리로 풀어 3km를 넘으면 km당 약 US$1로 어림하므로, 먼 북쪽 해변은 실제가 더 비쌉니다. 사바·신트외스타티우스에는 각 섬의 요금이 따로 있습니다.",
       "source": "https://repository.officiele-overheidspublicaties.nl/externebijlagen/exb-2023-29614/currentitem",
       "effective": "2023-03-15",
-      "verified": "2026-11-23",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "country": true
@@ -278340,19 +278365,19 @@
       "symbol": "$",
       "decimals": 2,
       "baseFare": 8,
-      "baseDistanceM": 0,
+      "baseDistanceM": 4000,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 1000000,
-          "fare": 1
+          "unitM": 125,
+          "fare": 0.5
         }
       ],
       "timeUnitSec": 0,
       "timeFare": 0,
       "slowSpeedKmh": 0,
       "surcharges": [],
-      "note": "이누빅 시 조례가 정한 정액 요금입니다(2023년 2월부터): 시내는 8캐나다달러이고, 어른이 둘 이상이면 한 사람에 8달러씩입니다. 공항은 혼자 40달러, 둘 이상이면 한 사람에 25달러입니다. 시내 밖은 가는 곳에 따라 10~25달러, 기다리게 하면 3분 뒤부터 1분에 1.60달러, 중간에 들르면 한 곳에 4달러입니다. 앱은 시내 한 사람 요금만 보여 줍니다.",
+      "note": "이누빅 시 조례가 정한 정액 요금입니다(2023년 2월부터): 시내는 8캐나다달러이고, 어른이 둘 이상이면 한 사람에 8달러씩입니다. 공항은 혼자 40달러, 둘 이상이면 한 사람에 25달러입니다. 시내 밖은 가는 곳에 따라 10~25달러, 기다리게 하면 3분 뒤부터 1분에 1.60달러, 중간에 들르면 한 곳에 4달러입니다. 앱은 한 사람 기준으로 4km까지 시내 요금, 그 뒤는 공항(12km쯤)에서 40달러가 되게 거리로 어림합니다.",
       "source": "https://www.inuvik.ca/media/nesek2i5/2704-lp-23-amendment-to-passenger-transportation-by-law-2577-schedule-c.pdf",
       "effective": "2023-02",
       "verified": "2026-12-22",
@@ -286215,12 +286240,17 @@
       "symbol": "$",
       "decimals": 2,
       "baseFare": 35,
-      "baseDistanceM": 0,
+      "baseDistanceM": 4000,
       "distanceTiers": [
         {
+          "uptoM": 5000,
+          "unitM": 33.33,
+          "fare": 0.5
+        },
+        {
           "uptoM": null,
-          "unitM": 1000000,
-          "fare": 1
+          "unitM": 166.67,
+          "fare": 0.5
         }
       ],
       "timeUnitSec": 3600,
@@ -286240,7 +286270,7 @@
           "negotiated": true
         }
       ],
-      "note": "티시민(유카탄) 시내 택시 정액 요금입니다(시 교통국 공지, 2026년 1월 보도): 거리와 상관없이 낮 35페소, 밤 40페소. 밤 시간은 공지에 없어 22~6시로 계산합니다. 2025년 12월 교통국장 설명으로는 도시 끝에서 끝이나 먼 동네는 낮 50·밤 70페소이고, 1월 축제 기간에는 낮에도 40페소를 받습니다(반영하지 않음). 시 밖으로 가면 값을 미리 정하세요.",
+      "note": "티시민(유카탄) 시내 택시 정액 요금입니다(시 교통국 공지, 2026년 1월 보도): 거리와 상관없이 낮 35페소, 밤 40페소. 밤 시간은 공지에 없어 22~6시로 계산합니다. 2025년 12월 교통국장 설명으로는 도시 끝에서 끝이나 먼 동네는 낮 50·밤 70페소이고, 1월 축제 기간에는 낮에도 40페소를 받습니다(반영하지 않음). 앱은 4km를 넘으면 먼 동네 요금 50페소로 올리고, 그 뒤는 옆 캄페체시 요금처럼 km당 3페소로 어림합니다. 시 밖으로 가면 값을 미리 정하세요.",
       "source": "https://www.yucatan.com.mx/yucatan/2026/01/31/taxistas-de-tizimin-mantienen-sus-tarifas-elevadas-pese-a-que-ya-termino-la-feria-de-reyes.html",
       "source2": "https://www.yucatan.com.mx/yucatan/2025/12/29/sube-tarifa-de-taxi-en-tizimin-por-inicio-de-la-expo-feria-2026-estos-son-los-nuevos-precios.html",
       "effective": "2026-01",
@@ -288428,12 +288458,12 @@
       "symbolAfter": true,
       "decimals": 2,
       "baseFare": 13,
-      "baseDistanceM": 0,
+      "baseDistanceM": 1000,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 1000000,
-          "fare": 1
+          "unitM": 277.78,
+          "fare": 0.5
         }
       ],
       "timeUnitSec": 3600,
@@ -288447,7 +288477,7 @@
           "flat": 5
         }
       ],
-      "note": "폰차 섬은 미터가 아니라 항구를 기준으로 한 목적지별 정액입니다(2023년 11월 24일 시 결의 제177호). 앱은 가장 짧은 구간의 최저 요금 13유로만 보여 줍니다. 항구에서(또는 항구까지) 마돈나 거리·코르소 움베르토 14유로, 콘티·잔코스·피차 15유로, 트레벤티 16유로, 스코티 18~20유로, 캄포 잉글레제 18유로, 레 포르나 성당 22유로, 피아나·칼라 페올라 25유로, 칼라카파라 27유로, 프론토네 30유로입니다. 밤(22~7시)은 5유로가 붙습니다. 5분 기다릴 때마다 5유로, 호출 2유로, 예약 5유로, 짐 1유로, 다섯 번째 손님부터 한 명에 5유로는 반영하지 않았습니다. 섬 일주는 흥정합니다.",
+      "note": "폰차 섬은 미터가 아니라 항구를 기준으로 한 목적지별 정액입니다(2023년 11월 24일 시 결의 제177호). 앱은 이 표를 거리로 풀어 1km까지 최저 요금 13유로, 그 뒤 km당 약 1.80유로로 어림합니다. 항구에서(또는 항구까지) 마돈나 거리·코르소 움베르토 14유로, 콘티·잔코스·피차 15유로, 트레벤티 16유로, 스코티 18~20유로, 캄포 잉글레제 18유로, 레 포르나 성당 22유로, 피아나·칼라 페올라 25유로, 칼라카파라 27유로, 프론토네 30유로입니다. 밤(22~7시)은 5유로가 붙습니다. 5분 기다릴 때마다 5유로, 호출 2유로, 예약 5유로, 짐 1유로, 다섯 번째 손님부터 한 명에 5유로는 반영하지 않았습니다. 섬 일주는 흥정합니다.",
       "source": "https://www.comune.ponza.lt.it/Regolamenti/VIABILITA/TARIFFE/D.G.M._177.2023.pdf",
       "effective": "2023-11-24",
       "verified": "2026-12-22",
