@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 808,
+  "version": 809,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -45797,7 +45797,7 @@
       ],
       "timeUnitSec": 30,
       "timeFare": 0.1,
-      "slowSpeedKmh": 0,
+      "slowSpeedKmh": 10.2,
       "surcharges": [
         {
           "name": "Tariff 2 night 23:00-07:00",
@@ -45810,7 +45810,7 @@
       "note": "워링턴 의회의 택시 최고 요금표입니다(2026년 7월 9일 시행, 의회 페이지 확인). 07~23시: 처음 783.6야드(약 717m)까지 3.45파운드, 그 뒤 93야드(약 85m)마다 0.10파운드(첫 1마일 4.65파운드, 그 뒤 6마일까지 마일당 2파운드), 6마일을 넘으면 마일당 3.10파운드, 대기 30초마다 0.10파운드. 23~07시는 시작 3.95파운드에 93야드마다 0.15파운드, 대기 30초마다 0.15파운드입니다(6마일을 넘으면 마일당 3.30파운드인데 앱은 낮 요금의 1.5배로 계산해 조금 높게 나올 수 있습니다). 공휴일은 93야드마다 0.20파운드이고(반영하지 않음), 5명 이상이 타면 50%가 더 붙습니다. 공식 기본 거리는 716.5m이고, 영국 시 요금표의 일반 방식(남는 거리도 한 구간)대로 그 거리를 넘는 순간 첫 구간 요금이 바로 오르도록 계산용 거리를 맞춰 두었습니다.",
       "source": "https://www.warrington.gov.uk/taxi-fares",
       "effective": "2026-07-09",
-      "verified": "2026-12-21",
+      "verified": "2026-12-22",
       "confidence": "high",
       "match": {
         "regions": [
@@ -46266,7 +46266,7 @@
       ],
       "timeUnitSec": 26.4,
       "timeFare": 0.2,
-      "slowSpeedKmh": 0,
+      "slowSpeedKmh": 17.33,
       "surcharges": [
         {
           "name": "Weekend 02:00-05:00",
@@ -46323,34 +46323,29 @@
       "currency": "GBP",
       "symbol": "£",
       "decimals": 2,
-      "baseFare": 4,
+      "baseFare": 3.5,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
-          "uptoM": 91.4,
-          "unitM": 91.4,
-          "fare": 0.2
-        },
-        {
           "uptoM": null,
-          "unitM": 155.45,
-          "fare": 0.2
+          "unitM": 91.44,
+          "fare": 0.1
         }
       ],
-      "timeUnitSec": 60,
-      "timeFare": 0.3,
-      "slowSpeedKmh": 0,
+      "timeUnitSec": 30,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 10.97,
       "surcharges": [
         {
           "name": "Tariff 2 night 23-06",
           "startHour": 23,
           "endHour": 6,
-          "baseFare": 5
+          "baseFare": 4.5
         }
       ],
-      "note": "뉴포트 시의회가 정한 택시 최고 요금입니다(2026년 10월 5일 시행, 시의 법정 공고 원문 확인): 처음 100야드(약 91m)까지 4파운드, 그 뒤 170야드마다 0.20파운드(km당 약 1.29파운드), 대기 60초마다 0.30파운드. 밤 23~6시에는 기본이 5파운드입니다. 공휴일에는 한 번 3파운드, 성탄절·새해 전후에는 7파운드가 더 붙습니다. 5번째 손님부터 한 사람에 2파운드, 동물은 2파운드이고 짐·유모차·휠체어는 무료입니다. 공고 뒤 확정본은 확인하지 못했습니다. 공식 기본 거리는 91.4m이고, 그 거리를 넘는 순간 첫 구간 요금이 바로 오릅니다(조례·요금표의 \"남는 거리도 한 구간\" 규정). 앱도 같은 때에 오르도록 계산용 거리를 맞춰 두었습니다.",
-      "source": "https://publicnoticeportal.uk/notice/statutory/6aad06ef1cc05b4bc7aa6ee7",
-      "effective": "2026-10-05",
+      "note": "뉴포트 시의회의 택시 요금표입니다(2022년 9월 23일 시행, 2026년 12월에도 시 사이트에 현행으로 게시): 처음 100야드(약 91m)까지 3.50파운드, 그 뒤 100야드마다 0.10파운드(km당 약 1.09파운드), 대기 30초마다 0.10파운드. 밤 23~6시에는 기본이 4.50파운드입니다. 공휴일에는 한 번에 1.50파운드가 더 붙고, 성탄절·새해 전후에는 두 배입니다(반영하지 않음). 5번째 손님부터 한 사람에 1파운드, 동물은 2파운드이고 짐·유모차·휠체어는 무료입니다. 2026년 10월 5일부터 기본 4파운드(밤 5파운드), 170야드마다 0.20파운드로 올린다고 공고했지만 시행됐다는 자료를 찾지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다. 공식 기본 거리는 91.44m이고, 그 거리를 넘는 순간 첫 구간 요금이 바로 오릅니다. 앱도 같은 때에 오르도록 계산용 거리를 맞춰 두었습니다.",
+      "source": "https://www.newport.gov.uk/sites/default/files/media/media-documents/Hackney%20carriage%20rates.pdf",
+      "effective": "2022-09-23",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -46361,8 +46356,13 @@
           "Nash"
         ]
       },
-      "verified": "2026-12-20",
-      "includedM": 91.4
+      "verified": "2026-12-22",
+      "includedM": 91.44,
+      "source2": "https://publicnoticeportal.uk/notice/statutory/6aad06ef1cc05b4bc7aa6ee7",
+      "review": {
+        "on": "2027-01-20",
+        "why": "2026-10-05 시행 예정이던 인상안(4.00/5.00)이 시행됐는지 시 요금표 다시 확인"
+      }
     },
     {
       "id": "GB-BRADFORD",
@@ -46376,7 +46376,7 @@
       "currency": "GBP",
       "symbol": "£",
       "decimals": 2,
-      "baseFare": 3,
+      "baseFare": 2.5,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
@@ -46386,41 +46386,33 @@
         }
       ],
       "timeUnitSec": 60,
-      "timeFare": 0.2,
-      "slowSpeedKmh": 10.56,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 5.28,
       "surcharges": [
         {
-          "name": "Tariff 2 night 22:00-07:00 Mon-Sat",
-          "startHour": 22,
+          "name": "Tariff 2 night 23-07",
+          "startHour": 23,
           "endHour": 7,
-          "days": [
-            1,
-            2,
-            3,
-            4,
-            5,
-            6
-          ],
           "percent": 10,
-          "baseFare": 3,
-          "timePercent": 0
+          "baseFare": 2.5,
+          "timePercent": 100
         },
         {
-          "name": "Tariff 2 Sundays and holidays 07:00-22:00",
+          "name": "Tariff 2 Sunday",
           "startHour": 7,
-          "endHour": 22,
+          "endHour": 23,
           "days": [
             0
           ],
           "percent": 10,
-          "baseFare": 3,
-          "timePercent": 0
+          "baseFare": 2.5,
+          "timePercent": 100
         }
       ],
-      "note": "브래드퍼드 택시 요금입니다(2026-06-19 기준). 기본 3파운드(88m 포함), km당 1.14파운드, 대기 시간당 12파운드(밤과 일요일에도 같음)입니다. 월·화·수·목·금·토요일 22~7시 km당 1.25파운드 / 일요일 7~22시 km당 1.25파운드. 짐·호출·공항 같은 추가금은 반영하지 않았습니다. 공식 기본 거리는 88m이고, 그 거리를 넘는 순간 첫 구간 요금이 바로 오릅니다(조례·요금표의 \"남는 거리도 한 구간\" 규정). 앱도 같은 때에 오르도록 계산용 거리를 맞춰 두었습니다.",
-      "source": "https://publicnoticeportal.uk/notice/statutory/6a3a800d5c144d7ec9d04c06",
-      "effective": "2026-06-19",
-      "verified": "2026-12-16",
+      "note": "브래드퍼드 시의회의 택시 최고 요금표입니다(2022년 6월 25일 서명본, 2026년 12월에도 시 사이트에 게시): 월~토 07~23시는 처음 88m까지 2.50파운드, 그 뒤 88m마다 0.10파운드(km당 약 1.14파운드), 대기 1분마다 0.10파운드. 월~토 23~07시와 일요일·공휴일은 80m마다 0.10파운드(km당 1.25파운드), 대기 1분마다 0.20파운드입니다(공휴일은 반영하지 않음). 시 경계를 넘는 주행도 밤 요금으로 받을 수 있습니다(반영하지 않음). 성탄절·새해에는 기본 3파운드에 80m마다 0.15파운드, 예약 호출은 1파운드입니다. 2026년 6월에 기본 3파운드, 밤 요금 22시 시작으로 올리는 안을 공고했지만 시행됐다는 자료를 찾지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다. 공식 기본 거리는 88m이고, 그 거리를 넘는 순간 첫 구간 요금이 바로 오릅니다. 앱도 같은 때에 오르도록 계산용 거리를 맞춰 두었습니다.",
+      "source": "https://www.bradford.gov.uk/media/5398/fare-cards.pdf",
+      "effective": "2022-06-25",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -46444,7 +46436,12 @@
           "Worth"
         ]
       },
-      "includedM": 88
+      "includedM": 88,
+      "source2": "https://publicnoticeportal.uk/notice/statutory/6a3a800d5c144d7ec9d04c06",
+      "review": {
+        "on": "2027-01-20",
+        "why": "2026-06-19 공고한 인상안(기본 3.00)이 시행됐는지 시 요금 카드 다시 확인"
+      }
     },
     {
       "id": "GB-PRESTON",
@@ -47382,7 +47379,7 @@
       ],
       "timeUnitSec": 60,
       "timeFare": 0.4,
-      "slowSpeedKmh": 0,
+      "slowSpeedKmh": 10.97,
       "surcharges": [
         {
           "name": "Tariff Two night 23:00-07:00",
@@ -47962,7 +47959,7 @@
       ],
       "timeUnitSec": 32,
       "timeFare": 0.2,
-      "slowSpeedKmh": 0,
+      "slowSpeedKmh": 13.92,
       "surcharges": [
         {
           "name": "Tariff 2 night 22:00-05:00",
@@ -50069,18 +50066,18 @@
       "currency": "GBP",
       "symbol": "£",
       "decimals": 2,
-      "baseFare": 3.4,
-      "baseDistanceM": 142.4,
+      "baseFare": 3.8,
+      "baseDistanceM": 138.25,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 57.6,
+          "unitM": 62,
           "fare": 0.1
         }
       ],
       "timeUnitSec": 17.14,
       "timeFare": 0.1,
-      "slowSpeedKmh": 12.1,
+      "slowSpeedKmh": 13.02,
       "surcharges": [
         {
           "name": "Night 23-06 +50%",
@@ -50089,11 +50086,11 @@
           "percent": 50
         }
       ],
-      "note": "스웨일(시팅본·시어니스·패버셤) 택시 요금입니다(2026-06-19 기준). 기본 3.40파운드(200m 포함), km당 1.74파운드, 대기 시간당 21파운드입니다. 23~6시 50% 추가. 스웨일 의회가 정한 택시 최고 요금입니다(2026년 6월 19일 시행 공고): 처음 200m 3.40파운드, 그 뒤 57.6m마다 0.10파운드(km당 약 1.74파운드), 대기 분당 0.35파운드. 밤 23~6시와 공휴일은 50%가 더 붙고, 성탄절·새해에는 거리 요금이 두 배입니다. 5명 이상이 타면 50%가 더 붙습니다. 공고에 따르면 2마일(약 3.2km)을 가면 8.70파운드입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다. 공식 기본 거리는 200m이고, 그 거리를 넘는 순간 첫 구간 요금이 바로 오릅니다(조례·요금표의 \"남는 거리도 한 구간\" 규정). 앱도 같은 때에 오르도록 계산용 거리를 맞춰 두었습니다.",
-      "source": "https://publicnoticeportal.uk/notice/other/6a199f5a4b1a8416d01a5bd3",
-      "effective": "2026-06-19",
-      "verified": "2026-12-21",
-      "confidence": "medium",
+      "note": "스웨일(시팅본·시어니스·패버셤) 의회의 택시 최고 요금입니다(의회 요금 안내 페이지의 현행 값, 2026년 9월 4일 시행 예정으로 공고한 표와 같음): 처음 219야드(약 200m)까지 3.80파운드, 그 뒤 68야드(62m)마다 0.10파운드(km당 약 1.61파운드), 대기 1분마다 0.35파운드. 밤 23~6시와 공휴일, 12월 24일 18~23시는 50%가 더 붙고, 성탄절·새해에는 두 배입니다(공휴일과 성탄절·새해는 반영하지 않음). 5명 이상이 타면 50%가 더 붙습니다. 공고에 따르면 2마일(약 3.2km)을 가면 8.70파운드입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다. 공식 기본 거리는 약 200m이고, 그 거리를 넘는 순간 첫 구간 요금이 바로 오릅니다. 앱도 같은 때에 오르도록 계산용 거리를 맞춰 두었습니다.",
+      "source": "https://swale.gov.uk/business-licensing-and-procurement/taxi-licensing/charging-a-fare",
+      "effective": "2026-09-04",
+      "verified": "2026-12-22",
+      "confidence": "high",
       "match": {
         "regions": [
           "England",
@@ -50134,7 +50131,8 @@
           "Church"
         ]
       },
-      "includedM": 200
+      "includedM": 200.25,
+      "source2": "https://swale.gov.uk/your-council/consultations/taxi-fares"
     },
     {
       "id": "GB-RENFREWSHIRE",
@@ -51123,7 +51121,7 @@
       ],
       "timeUnitSec": 60,
       "timeFare": 0.5,
-      "slowSpeedKmh": 0,
+      "slowSpeedKmh": 16.09,
       "surcharges": [
         {
           "name": "Night 23:00-07:00 surcharge",
@@ -51660,7 +51658,7 @@
       ],
       "timeUnitSec": 38,
       "timeFare": 0.2,
-      "slowSpeedKmh": 0,
+      "slowSpeedKmh": 10.16,
       "surcharges": [
         {
           "name": "Tariff 2 night 22:00-07:00",
@@ -51683,7 +51681,7 @@
       "note": "도싯 의회의 택시 요금표입니다(도싯 구역, 2025년 1월 1일 시행 — 웨이머스·포틀랜드 구역은 따로). 07~22시: 처음 704야드(약 644m)까지 3파운드, 그 뒤 117.33야드(약 107m)마다 0.20파운드(첫 1마일 4.80파운드, 그 뒤 마일당 3파운드), 서 있는 시간 38초마다 0.20파운드. 22~07시와 일요일·공휴일은 시작 4.50파운드에 117.33야드마다 0.30파운드(첫 1마일 7.20파운드, 그 뒤 마일당 4.50파운드)입니다. 짐·추가 승객·자전거·동물 하나에 0.30파운드, 예약 요금 0.90파운드가 붙고, 5~8명이 타면 1.5배, 성탄절·새해 연휴는 시작 6파운드입니다(반영하지 않음). 공식 기본 거리는 644m이고, 그 거리를 넘는 순간 첫 구간 요금이 바로 오릅니다. 앱도 같은 때에 오르도록 계산용 거리를 맞춰 두었습니다.",
       "source": "https://www.dorsetcouncil.gov.uk/documents/d/guest/tariff-card-2025-dorset-zone",
       "effective": "2025-01-01",
-      "verified": "2026-12-21",
+      "verified": "2026-12-22",
       "confidence": "high",
       "match": {
         "regions": [
@@ -53017,31 +53015,31 @@
       "currency": "GBP",
       "symbol": "£",
       "decimals": 2,
-      "baseFare": 4.5,
-      "baseDistanceM": 1474.89,
+      "baseFare": 4,
+      "baseDistanceM": 1475.23,
       "distanceTiers": [
         {
           "uptoM": null,
           "unitM": 134.11,
-          "fare": 0.23
+          "fare": 0.2
         }
       ],
-      "timeUnitSec": 69,
-      "timeFare": 0.23,
-      "slowSpeedKmh": 7,
+      "timeUnitSec": 60,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 8.05,
       "surcharges": [
         {
           "name": "Tariff 2 night 22-06",
           "startHour": 22,
           "endHour": 6,
-          "percent": 21.75,
-          "baseFare": 5.63,
+          "percent": 25,
+          "baseFare": 5,
           "timePercent": 0
         }
       ],
-      "note": "블라이나이귄트(에부베일·트레데거) 택시 요금입니다(2026-08-24 기준). 기본 4.50파운드(1609m 포함), km당 1.72파운드, 대기 시간당 12파운드입니다. 22~6시 기본 5.63파운드, km당 2.09파운드. 블라이나이귄트 의회가 정한 택시 최고 요금입니다(2026년 의회 공고의 요금표, 2026년 8월 24일 시행 예정이던 값): 낮(6~22시)에는 처음 1마일까지 4.50파운드, 그 뒤 12분의 1마일(약 134m)마다 0.23파운드(km당 약 1.72파운드). 밤(22~6시)에는 처음 1마일 5.63파운드, 그 뒤 0.28파운드. 대기는 30초마다 0.10파운드, 동물은 1파운드입니다. 공휴일과 5명 이상은 더 비쌉니다. 공고 뒤 확정본은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다. 공식 기본 거리는 1,609m이고, 그 거리를 넘는 순간 첫 구간 요금이 바로 오릅니다(조례·요금표의 \"남는 거리도 한 구간\" 규정). 앱도 같은 때에 오르도록 계산용 거리를 맞춰 두었습니다.",
-      "source": "https://publicnoticeportal.uk/notice/statutory/6a3bd46b97cf6511520920df",
-      "effective": "2026-08-24",
+      "note": "블라이나이귄트(에부베일·트레데거) 의회의 택시 최고 요금입니다: 낮(6~22시)에는 처음 1마일까지 4파운드, 그 뒤 12분의 1마일(약 134m)마다 0.20파운드(km당 약 1.49파운드). 밤(22~6시)에는 처음 1마일 5파운드, 그 뒤 0.25파운드. 대기는 30초마다 0.10파운드입니다. 2마일은 6.40파운드입니다(보도와 같음). 의회가 2026년 8월에 4.50파운드로 올리려 했지만 9월 3일 위원회가 올리지 않기로 해 지금 요금이 그대로입니다(업계지 보도). 밤 요금과 대기 요금은 의회 정책 문서의 요금표 발췌로 확인했습니다. 공휴일과 5명 이상은 더 비쌉니다(반영하지 않음). 짐·호출·공항 같은 추가금은 반영하지 않았습니다. 공식 기본 거리는 1,609m이고, 그 거리를 넘는 순간 첫 구간 요금이 바로 오릅니다. 앱도 같은 때에 오르도록 계산용 거리를 맞춰 두었습니다.",
+      "source": "https://www.taxi-point.co.uk/post/blaenau-gwent-licensing-committee-keeps-hackney-fares-on-hold-despite-driver-calls-for-rise",
+      "effective": "2022",
       "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
@@ -53064,7 +53062,8 @@
           "Bryn"
         ]
       },
-      "includedM": 1609
+      "includedM": 1609.34,
+      "source2": "https://nation.cymru/news/taxi-fares-could-rise-across-county-under-new-council-proposal/"
     },
     {
       "id": "GB-VALEOFGLAMORGAN",
@@ -53089,7 +53088,7 @@
       ],
       "timeUnitSec": 20,
       "timeFare": 0.1,
-      "slowSpeedKmh": 0,
+      "slowSpeedKmh": 10.34,
       "surcharges": [
         {
           "name": "Tariff 2 night 23-06",
@@ -55786,25 +55785,26 @@
       "currency": "GBP",
       "symbol": "£",
       "decimals": 2,
-      "baseFare": 5,
-      "baseDistanceM": 1475.81,
+      "baseFare": 4.2,
+      "baseDistanceM": 1475.83,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 134.19,
-          "fare": 0.25
+          "unitM": 134.17,
+          "fare": 0.21
         }
       ],
-      "timeUnitSec": 50,
-      "timeFare": 0.25,
-      "slowSpeedKmh": 9.66,
+      "timeUnitSec": 42,
+      "timeFare": 0.21,
+      "slowSpeedKmh": 11.5,
       "surcharges": [
         {
           "name": "Tariff 2 night 00-07",
           "startHour": 0,
           "endHour": 7,
-          "percent": 50.03,
-          "baseFare": 7.5
+          "percent": 52.38,
+          "baseFare": 6.3,
+          "timePercent": 50
         },
         {
           "name": "Tariff 2 Sunday",
@@ -55813,14 +55813,15 @@
           "days": [
             0
           ],
-          "percent": 50.03,
-          "baseFare": 7.5
+          "percent": 52.38,
+          "baseFare": 6.3,
+          "timePercent": 50
         }
       ],
-      "note": "몰번힐스(그레이트몰번) 택시 요금입니다(2026-08-22 기준). 기본 5파운드(1610m 포함), km당 1.86파운드, 대기 시간당 18파운드입니다. 0~7시 기본 7.50파운드, km당 2.80파운드 / 일요일 7~24시 기본 7.50파운드, km당 2.80파운드. 몰번힐스 의회가 2026년 8월 7일 공고한 택시 요금표입니다(이의가 없으면 8월 22일부터 시행 — 확정본은 찾지 못해 참고용): 처음 1마일(1,610m)까지 5파운드, 그 뒤 약 134m마다 0.25파운드(마일당 3파운드, km당 약 1.86파운드), 대기 1분마다 0.30파운드. 자정~7시와 일요일·공휴일에는 처음 1마일 7.50파운드, 마일당 4.50파운드입니다. 세 번째 승객부터 한 사람에 0.20파운드가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다. 공식 기본 거리는 1,610m이고, 그 거리를 넘는 순간 첫 구간 요금이 바로 오릅니다(조례·요금표의 \"남는 거리도 한 구간\" 규정). 앱도 같은 때에 오르도록 계산용 거리를 맞춰 두었습니다.",
-      "source": "https://publicnoticeportal.uk/notice/statutory/6a79a562feada6e2c808f5bf",
-      "effective": "2026-08-22",
-      "verified": "2026-12-21",
+      "note": "몰번힐스(그레이트몰번) 의회의 택시 요금표입니다(2022년 7월 1일 시행, 2026년 12월에도 의회 사이트에 현행으로 게시): 처음 1마일(1,610m)까지 4.20파운드, 그 뒤 약 134m마다 0.21파운드(마일당 2.52파운드, km당 약 1.57파운드), 대기 1분마다 0.30파운드. 자정~7시와 일요일·공휴일에는 처음 1마일 6.30파운드, 약 134m마다 0.32파운드, 대기 1분에 0.45파운드입니다(공휴일은 반영하지 않음). 세 번째 승객부터 한 사람에 0.20파운드가 붙습니다. 2026년 8월에 첫 1마일 5파운드(밤 7.50파운드), 그 뒤 마일당 3파운드로 올리는 안을 공고했지만 시행됐다는 자료를 찾지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다. 공식 기본 거리는 1,610m이고, 그 거리를 넘는 순간 첫 구간 요금이 바로 오릅니다. 앱도 같은 때에 오르도록 계산용 거리를 맞춰 두었습니다.",
+      "source": "https://www.malvernhills.gov.uk/licensing/taxis-and-private-hire/vehicle-licencing",
+      "effective": "2022-07-01",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -55838,7 +55839,12 @@
           "Upton"
         ]
       },
-      "includedM": 1610
+      "includedM": 1610,
+      "source2": "https://publicnoticeportal.uk/notice/statutory/6a79a562feada6e2c808f5bf",
+      "review": {
+        "on": "2027-01-20",
+        "why": "2026-08-07 공고한 인상안(5.00/7.50)이 시행됐는지 의회 요금표 다시 확인"
+      }
     },
     {
       "id": "GB-FORESTOFDEAN",
@@ -58511,7 +58517,7 @@
       "currency": "GBP",
       "symbol": "£",
       "decimals": 2,
-      "baseFare": 4,
+      "baseFare": 3.8,
       "baseDistanceM": 1448.1,
       "distanceTiers": [
         {
@@ -58529,14 +58535,14 @@
           "startHour": 23.5,
           "endHour": 6,
           "percent": 35,
-          "baseFare": 5,
+          "baseFare": 4.8,
           "timePercent": 50
         }
       ],
-      "note": "머서티드빌 택시 요금입니다(2026 기준). 기본 4파운드(1609m 포함), km당 1.24파운드, 대기 시간당 12파운드입니다. 23.5~6시 기본 5파운드, km당 1.68파운드. 머서티드빌 의회의 택시 요금표입니다(의회 위원회 문서의 \"개정 요금\" — 시행일 칸이 비어 있어 시행 시점을 확인하지 못했고, 의회 공지의 \"2마일 5.50→6파운드\" 인상과 맞는 표라 참고용): 낮(6시~23시 30분)에는 처음 1마일(약 1.6km)까지 4파운드, 그 뒤 0.1마일(약 161m)마다 0.20파운드(km당 약 1.24파운드), 대기 1분에 0.20파운드. 밤 23시 30분~6시에는 처음 1마일 5파운드, 0.1마일마다 0.27파운드, 대기 1분에 0.30파운드. 공휴일에는 기본 6.50파운드, 5명 이상이 타면 한 단계 높은 요금이 적용됩니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다. 공식 기본 거리는 1,609m이고, 영국 시 요금표의 일반 방식(남는 거리도 한 구간)대로 그 거리를 넘는 순간 첫 구간 요금이 바로 오르도록 계산용 거리를 맞춰 두었습니다.",
-      "source": "https://democracy.merthyr.gov.uk/documents/s57455/Appendix%205.pdf",
-      "effective": "2026",
-      "verified": "2026-12-21",
+      "note": "머서티드빌 의회의 택시 요금입니다(2022년 8월 1일 시행). 의회 내각은 처음에 첫 1마일 4파운드로 올리려다 반대 의견을 받고 3.80파운드(밤 23시 30분 뒤 4.80파운드)로 낮춰 확정했습니다(의회 발표). 그 뒤 거리와 대기는 의회 문서의 요금표 값입니다: 낮(6시~23시 30분)에는 0.1마일(약 161m)마다 0.20파운드(km당 약 1.24파운드), 대기 1분에 0.20파운드. 밤 23시 30분~6시에는 0.1마일마다 0.27파운드, 대기 1분에 0.30파운드. 업계 비교표의 2마일 요금(5.80파운드)과 맞습니다. 공휴일과 5명 이상은 더 비쌉니다(반영하지 않음). 짐·호출·공항 같은 추가금은 반영하지 않았습니다. 공식 기본 거리는 1,609m이고, 그 거리를 넘는 순간 첫 구간 요금이 바로 오릅니다. 앱도 같은 때에 오르도록 계산용 거리를 맞춰 두었습니다.",
+      "source": "https://www.merthyr.gov.uk/news-and-events/latest-news/cabinet-agrees-happy-medium-on-taxi-fares-increase/",
+      "effective": "2022-08-01",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -58550,7 +58556,8 @@
           "Aberfan"
         ]
       },
-      "includedM": 1609
+      "includedM": 1609,
+      "source2": "https://democracy.merthyr.gov.uk/documents/s57455/Appendix%205.pdf"
     },
     {
       "id": "GB-WESTLINDSEY",
@@ -74501,13 +74508,6 @@
           "name": "Nacht 22-6",
           "startHour": 22,
           "endHour": 6,
-          "days": [
-            1,
-            2,
-            3,
-            4,
-            5
-          ],
           "percent": 7.57,
           "baseFare": 3.9,
           "timePercent": 0
@@ -74525,7 +74525,7 @@
           "timePercent": 0
         }
       ],
-      "note": "마그데부르크 택시 요금(참고용)입니다(2023-12-01 기준). 기본 3.90유로, 3km까지 km당 3.10유로, 그 뒤 km당 2.30유로, 대기 시간당 30유로입니다. 월·화·수·목·금요일 22~6시 3km까지 km당 3.30유로, 그 뒤 km당 2.50유로 / 일·토요일 하루 종일 3km까지 km당 3.30유로, 그 뒤 km당 2.50유로. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "note": "마그데부르크 택시 요금(참고용)입니다(2023-12-01 기준). 기본 3.90유로, 3km까지 km당 3.10유로, 그 뒤 km당 2.30유로, 대기 시간당 30유로입니다. 매일 22~6시 3km까지 km당 3.30유로, 그 뒤 km당 2.50유로 / 일·토요일 하루 종일 3km까지 km당 3.30유로, 그 뒤 km당 2.50유로. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
       "source": "https://www.taxirechner.de/ort/magdeburg-39104.html",
       "effective": "2023-12-01",
       "confidence": "medium",
@@ -184798,13 +184798,6 @@
           "name": "Bandeira 2 Mon-Fri 19-07",
           "startHour": 19,
           "endHour": 7,
-          "days": [
-            1,
-            2,
-            3,
-            4,
-            5
-          ],
           "percent": 25.23,
           "baseFare": 6.33,
           "timePercent": 0
@@ -184832,10 +184825,10 @@
           "timePercent": 0
         }
       ],
-      "note": "피라시카바 택시 요금입니다(2026-02-10 기준). 기본 6.33헤알, km당 4.44헤알, 대기 시간당 37.13헤알입니다. 월·화·수·목·금요일 19~7시 km당 5.56헤알 / 토요일 13~24시 km당 5.56헤알 / 일요일 하루 종일 km당 5.56헤알. 요금 구역 밖은 km당 1.78헤알인데 반영하지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "note": "피라시카바 택시 요금입니다(2026-02-10 기준). 기본 6.33헤알, km당 4.44헤알, 대기 시간당 37.13헤알입니다. 매일 19~7시 km당 5.56헤알 / 토요일 13~24시 km당 5.56헤알 / 일요일 하루 종일 km당 5.56헤알. 요금 구역 밖은 km당 1.78헤알인데 반영하지 않았습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
       "source": "https://piracicaba.sp.gov.br/wp-content/uploads/2024/01/2026-01-30-Decreto-21002_-Reajuste-tarifa-Taxi_original.pdf",
       "effective": "2026-02-10",
-      "verified": "2026-12-16",
+      "verified": "2026-12-22",
       "confidence": "high",
       "match": {
         "regions": [
