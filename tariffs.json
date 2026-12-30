@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 815,
+  "version": 816,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -208644,8 +208644,8 @@
       "symbol": "Bs",
       "symbolAfter": false,
       "decimals": 2,
-      "baseFare": 4.5,
-      "baseDistanceM": 1000,
+      "baseFare": 5,
+      "baseDistanceM": 3000,
       "distanceTiers": [
         {
           "uptoM": null,
@@ -208657,8 +208657,8 @@
       "timeFare": 0.1,
       "slowSpeedKmh": 14.46,
       "surcharges": [],
-      "note": "택시를 혼자 빌리는 요금은 정해진 공식 요금표가 없어 호출 앱 Yango가 공시한 타리하 이코노미 요금(2026-12-25 확인)을 참고값으로 씁니다: 최소 4.5볼리비아노(1km·3분 포함) + km당 0.7볼리비아노 + 분당 0.4볼리비아노. 길에서 잡는 택시는 더 비쌀 수 있으니 타기 전에 값을 정하세요. 수요가 몰릴 때 붙는 배율은 반영하지 못했습니다.",
-      "source": "https://yango.com/tarija/tariff/",
+      "note": "타리하 시장이 2026년 12월에 밝힌 시의 택시 요금은 5볼리비아노이고, 더 받으면 번호판을 떼는 벌을 준다고 했습니다. 9월에는 약 6볼리비아노라고 말한 적도 있고, 실제로는 시내에서도 8볼리비아노를 받는다는 불만이 있습니다. 10~12볼리비아노를 부르면 번호판을 찍어 시에 신고하라고 합니다. 몇 km까지인지는 나오지 않아 앱은 3km까지로 어림합니다. 그보다 먼 거리는 정해진 값이 없어 호출 앱 Yango가 공시한 타리하 이코노미 요금(km당 0.7볼리비아노 + 분당 0.4볼리비아노)을 참고값으로 더합니다. 미터기가 없으니 타기 전에 값을 정하세요.",
+      "source": "https://lavozdetarija.com/2026/12/01/johnny-torres-advierte-que-el-paro-de-transporte-presiona-a-las-familias-mas-humildes-de-tarija/",
       "confidence": "low",
       "match": {
         "regions": [
@@ -208671,7 +208671,9 @@
         ]
       },
       "minFare": 4.5,
-      "verified": "2026-12-22"
+      "verified": "2026-12-22",
+      "effective": "2026-12-01",
+      "source2": "https://yango.com/tarija/tariff/"
     },
     {
       "id": "BO-ORURO",
@@ -208686,8 +208688,8 @@
       "symbol": "Bs",
       "symbolAfter": false,
       "decimals": 2,
-      "baseFare": 4.5,
-      "baseDistanceM": 1000,
+      "baseFare": 5,
+      "baseDistanceM": 2000,
       "distanceTiers": [
         {
           "uptoM": null,
@@ -208699,8 +208701,8 @@
       "timeFare": 0.1,
       "slowSpeedKmh": 14.46,
       "surcharges": [],
-      "note": "택시를 혼자 빌리는 요금은 정해진 공식 요금표가 없어 호출 앱 Yango가 공시한 오루로 이코노미 요금(2026-12-25 확인)을 참고값으로 씁니다: 최소 4.5볼리비아노(1km·3분 포함) + km당 0.7볼리비아노 + 분당 0.4볼리비아노. 길에서 잡는 택시는 더 비쌀 수 있으니 타기 전에 값을 정하세요. 수요가 몰릴 때 붙는 배율은 반영하지 못했습니다.",
-      "source": "https://yango.com/oruro/tariff/",
+      "note": "오루로 시가 밝힌 택시 기본요금은 짧은 거리 5볼리비아노이고, 먼 거리는 기사와 값을 정합니다(2026년 9월 현지 신문). 짧은 거리가 몇 km인지는 나오지 않아 앱은 2km까지로 어림합니다. 그보다 먼 거리는 정해진 값이 없어 호출 앱 Yango가 공시한 오루로 이코노미 요금(km당 0.7볼리비아노 + 분당 0.4볼리비아노)을 참고값으로 더합니다. 미터기가 없으니 타기 전에 값을 정하세요.",
+      "source": "https://lapatria.bo/enfoque-nacional/gestion/gamo-inicia-controles-tarifas-minibuses-taxis-oruro/",
       "confidence": "low",
       "match": {
         "regions": [
@@ -208713,7 +208715,9 @@
         ]
       },
       "minFare": 4.5,
-      "verified": "2026-12-22"
+      "verified": "2026-12-22",
+      "effective": "2026-09-23",
+      "source2": "https://yango.com/oruro/tariff/"
     },
     {
       "id": "BO-SUCRE",
@@ -208728,22 +208732,27 @@
       "symbol": "Bs",
       "symbolAfter": false,
       "decimals": 2,
-      "baseFare": 4.5,
-      "baseDistanceM": 1000,
+      "baseFare": 6,
+      "baseDistanceM": 3000,
       "distanceTiers": [
         {
+          "uptoM": 5000,
+          "unitM": 50,
+          "fare": 0.1
+        },
+        {
           "uptoM": null,
-          "unitM": 60.24,
+          "unitM": 100,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 15,
-      "timeFare": 0.1,
-      "slowSpeedKmh": 14.46,
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
       "surcharges": [],
-      "note": "택시를 혼자 빌리는 요금은 정해진 공식 요금표가 없어 호출 앱 Yango가 공시한 수크레 이코노미 요금(2026-12-25 확인)을 참고값으로 씁니다: 최소 4.5볼리비아노(1km·3분 포함) + km당 0.7볼리비아노 + 분당 0.4볼리비아노. 길에서 잡는 택시는 더 비쌀 수 있으니 타기 전에 값을 정하세요. 수요가 몰릴 때 붙는 배율은 반영하지 못했습니다.",
-      "source": "https://yango.com/sucre/tariff/",
-      "confidence": "low",
+      "note": "수크레 시가 정한 택시 거리 요금입니다: 3km까지 6볼리비아노, 4km 8볼리비아노, 5km 10볼리비아노, 그 뒤로는 1km마다 1볼리비아노씩 올라 10km에 15볼리비아노입니다. 미터기가 없으니 타기 전에 거리를 확인하세요. 기사들은 최소 8볼리비아노를 요구해 왔고 시도 표보다 더 받는 일이 있다고 인정하며, 더 받으면 신고하라고 안내합니다. 2023년 시 규정에는 두 번째 승객 3볼리비아노 추가와 밤 할증이 있었지만 지금 표에는 밤 요금이 나오지 않아 앱은 더하지 않습니다. 대기 요금도 표에 없습니다.",
+      "source": "https://correodelsur.com/local/20260106/para-la-alcaldia-el-asunto-de-las-tarifas-del-transporte-publico-esta-cerrado.html",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Chuquisaca",
@@ -208755,7 +208764,9 @@
         ]
       },
       "minFare": 4.5,
-      "verified": "2026-12-22"
+      "verified": "2026-12-22",
+      "effective": "2025-12-22",
+      "source2": "https://www.visor21.com/sucre-alcaldia-difunde-tarifas-oficiales-del-transporte-y-pide-denunciar-cobros-excesivos/"
     },
     {
       "id": "BO-SANTACRUZ",
@@ -251455,8 +251466,8 @@
       "symbol": "S/",
       "symbolAfter": false,
       "decimals": 2,
-      "baseFare": 3.5,
-      "baseDistanceM": 1000,
+      "baseFare": 8,
+      "baseDistanceM": 2000,
       "distanceTiers": [
         {
           "uptoM": null,
@@ -251469,9 +251480,9 @@
       "slowSpeedKmh": 12.24,
       "minFare": 3.5,
       "surcharges": [],
-      "note": "페루는 법으로 정한 택시 요금이 없고 타기 전에 값을 정하므로 호출 앱 Yango가 공시한 이코노미 요금(2026-12-21 확인)을 참고값으로 씁니다: 최소 3.5솔(1km 포함) + km당 최대 0.5솔 + 분당 최대 0.2솔. 수요가 몰릴 때 붙는 배율은 반영하지 못했습니다.",
-      "source": "https://yango.com/trujillo/tariff/econom/",
-      "verified": "2026-12-21",
+      "note": "트루히요 택시의 실제 시세입니다. 미터가 없어 타기 전에 값을 정합니다. 2026년 3월 현지 신문에 따르면 연료값 때문에 한 번에 2~3솔씩 올라 가장 짧은 거리가 8~9솔입니다. 앱은 2km까지 8솔로 계산하고, 그 뒤는 호출 앱 Yango가 공시한 이코노미 요금(km당 최대 0.5솔 + 분당 최대 0.2솔)을 참고값으로 더합니다. Yango 앱으로 부르면 최소 3.5솔(1km 포함)로 더 쌉니다. 연료값에 따라 자주 바뀝니다.",
+      "source": "https://diariocorreo.pe/edicion/la-libertad/la-libertad-tarifa-de-pasajes-incrementa-por-alza-de-combustible-noticia/",
+      "verified": "2026-12-22",
       "confidence": "low",
       "match": {
         "regions": [
@@ -251482,7 +251493,9 @@
           "Nuevo Lima",
           "Miraflores"
         ]
-      }
+      },
+      "effective": "2026-03",
+      "source2": "https://yango.com/trujillo/tariff/econom/"
     },
     {
       "id": "PE-AREQUIPA",
@@ -251511,10 +251524,10 @@
       "slowSpeedKmh": 13.64,
       "minFare": 3.5,
       "surcharges": [],
-      "note": "페루는 법으로 정한 택시 요금이 없고 타기 전에 값을 정하므로 호출 앱 Yango가 공시한 이코노미 요금(2026-12-21 확인)을 참고값으로 씁니다: 최소 3.5솔(1km 포함) + km당 최대 0.6솔 + 분당 최대 0.3솔. 2026년 10월 연료값 때문에 길에서 잡는 택시가 최대 20% 올랐다는 현지 보도가 있어 실제로는 더 비쌀 수 있습니다. 수요가 몰릴 때 붙는 배율은 반영하지 못했습니다.",
+      "note": "페루는 법으로 정한 택시 요금이 없고 타기 전에 값을 정하므로 호출 앱 Yango가 공시한 이코노미 요금(2026-12-21 확인)을 참고값으로 씁니다: 최소 3.5솔(1km 포함) + km당 최대 0.6솔 + 분당 최대 0.3솔. 길에서 잡는 택시는 훨씬 비쌉니다. 연초에 평균 10솔이던 거리가 2026년 11월에는 15솔 넘게도 받는다는 현지 신문 보도가 있습니다. 수요가 몰릴 때 붙는 배율은 반영하지 못했습니다.",
       "source": "https://yango.com/arequipa/tariff/econom/",
       "source2": "https://diarioelpueblo.com.pe/2026/10/14/se-incrementan-tarifas-de-taxis-hasta-en-20-en-arequipa/",
-      "verified": "2026-12-21",
+      "verified": "2026-12-22",
       "confidence": "low",
       "match": {
         "regions": [
@@ -251815,7 +251828,7 @@
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 60.24,
+          "unitM": 100,
           "fare": 0.1
         }
       ],
@@ -325858,6 +325871,299 @@
         ]
       },
       "verified": "2026-12-22"
+    },
+    {
+      "id": "MA-ELJADIDA",
+      "country": "MA",
+      "region": "엘자디다",
+      "regionEn": "EL JADIDA",
+      "population": 212863,
+      "lat": 33.2549,
+      "lng": -8.506,
+      "radiusKm": 8,
+      "currency": "MAD",
+      "symbol": "DH",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 10,
+      "baseDistanceM": 8000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "엘자디다 프티 택시(소형 시내 택시)는 미터를 쓰지 않고 한 사람당 값을 부릅니다. 2026년 3월 현지 보도로는 시내에서 10~25디르함을 부른다고 해서 가장 낮은 10디르함을 넣었습니다. 공식 요금은 찾지 못했습니다. 타기 전에 값을 정하세요. 시내를 벗어나면 타기 전에 값을 정하세요(앱은 8km부터 km당 3디르함으로 어림합니다).",
+      "source": "https://achewa9e3.com/206169.html",
+      "effective": "2026-03",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Casablanca-Settat",
+          "الدار البيضاء سطات"
+        ],
+        "cities": [
+          "El Jadida",
+          "الجديدة"
+        ]
+      }
+    },
+    {
+      "id": "MA-AZEMMOUR",
+      "country": "MA",
+      "region": "아젬무르",
+      "regionEn": "AZEMMOUR",
+      "population": 40920,
+      "lat": 33.2878,
+      "lng": -8.3425,
+      "radiusKm": 8,
+      "currency": "MAD",
+      "symbol": "DH",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 8000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "아젬무르 프티 택시(소형 시내 택시)는 한 사람 5디르함, 두 사람 10디르함, 세 사람 15디르함을 받습니다(2026년 10월 현지 보도). 공식으로 승인된 요금인지는 확인되지 않았습니다. 화면의 값은 한 사람 요금입니다. 시내를 벗어나면 타기 전에 값을 정하세요(앱은 8km부터 km당 3디르함으로 어림합니다).",
+      "source": "https://eljadidanews.com/%D8%A3%D8%B2%D9%85%D9%88%D8%B1-%D8%AA%D8%B3%D8%B9%D9%8A%D8%B1%D8%A9-%D8%A7%D9%84%D8%B7%D8%A7%D9%83%D8%B3%D9%8A-%D8%A7%D9%84%D8%B5%D8%BA%D9%8A%D8%B1-%D8%AA%D8%AB%D9%8A%D8%B1-%D8%A7%D9%84%D8%AC%D8%AF/",
+      "effective": "2026-10",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Casablanca-Settat",
+          "الدار البيضاء سطات"
+        ],
+        "cities": [
+          "Azemmour",
+          "أزمور"
+        ]
+      }
+    },
+    {
+      "id": "MA-TIFLET",
+      "country": "MA",
+      "region": "티플레트",
+      "regionEn": "TIFLET",
+      "population": 86709,
+      "lat": 33.8947,
+      "lng": -6.3065,
+      "radiusKm": 8,
+      "currency": "MAD",
+      "symbol": "DH",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 7,
+      "baseDistanceM": 8000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "티플레트 프티 택시(소형 시내 택시)의 최저 요금입니다. 2022년 3월 기사들이 6디르함에서 7디르함으로 올렸고, 그때는 기름값이 내릴 때까지만이라고 했습니다. 그 뒤 바뀐 값은 찾지 못했습니다. 먼 곳은 더 받을 수 있으니 타기 전에 확인하세요. 시내를 벗어나면 타기 전에 값을 정하세요(앱은 8km부터 km당 3디르함으로 어림합니다).",
+      "source": "https://www.tifeltpress.com/108446.html",
+      "effective": "2022-03",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Rabat-Salé-Kénitra",
+          "Rabat-Sale-Kenitra",
+          "الرباط سلا القنيطرة"
+        ],
+        "cities": [
+          "Tiflet",
+          "Tifelt",
+          "تيفلت"
+        ]
+      }
+    },
+    {
+      "id": "PE-TACNA",
+      "country": "PE",
+      "region": "타크나",
+      "regionEn": "TACNA",
+      "population": 286240,
+      "lat": -18.0056,
+      "lng": -70.2483,
+      "radiusKm": 12,
+      "currency": "PEN",
+      "symbol": "S/",
+      "symbolAfter": false,
+      "decimals": 2,
+      "baseFare": 7,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 66.67,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "타크나 택시의 실제 시세입니다. 미터가 없어 타기 전에 값을 정합니다. 시내(세르카도) 안은 오래 6솔이었는데 2026년 3월부터 거리에 따라 7~8솔을 받는다고 택시 기사 단체(Fredetax)가 밝혔습니다. 앱은 2km까지 7솔로 계산합니다. 그보다 먼 거리는 정해진 값이 없어 쿠스코 현지 안내의 km당 1.50솔을 참고값으로 더합니다. 연료값에 따라 자주 바뀝니다.",
+      "source": "https://www.exitosanoticias.pe/exitosa-peru/escasez-glp-gas-domestico-genera-largas-colas-alza-tarifas-taxi-tacna-n170646",
+      "effective": "2026-03",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Tacna"
+        ],
+        "cities": [
+          "Tacna"
+        ]
+      }
+    },
+    {
+      "id": "PE-HUANCAYO",
+      "country": "PE",
+      "region": "우앙카요",
+      "regionEn": "HUANCAYO",
+      "population": 456250,
+      "lat": -12.0651,
+      "lng": -75.2049,
+      "radiusKm": 12,
+      "currency": "PEN",
+      "symbol": "S/",
+      "symbolAfter": false,
+      "decimals": 2,
+      "baseFare": 6,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 66.67,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "우앙카요 택시의 실제 시세입니다. 미터가 없어 타기 전에 값을 정합니다. 시내 기본값은 6솔이고, 기사 대표는 연료값 때문에 한 번에 1~1.50솔을 더 받아야 한다고 했습니다(2026년 3월 현지 신문). 앱은 2km까지 6솔로 계산합니다. 그보다 먼 거리는 정해진 값이 없어 쿠스코 현지 안내의 km당 1.50솔을 참고값으로 더합니다. 연료값에 따라 자주 바뀝니다.",
+      "source": "https://diariocorreo.pe/edicion/huancayo/huancayo-transportistas-imponen-alza-de-pasajes-hasta-en-50-noticia/",
+      "effective": "2026-03",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Junin",
+          "Junín"
+        ],
+        "cities": [
+          "Huancayo",
+          "El Tambo",
+          "Chilca"
+        ]
+      }
+    },
+    {
+      "id": "PE-PUNO",
+      "country": "PE",
+      "region": "푸노",
+      "regionEn": "PUNO",
+      "population": 128637,
+      "lat": -15.8402,
+      "lng": -70.0219,
+      "radiusKm": 10,
+      "currency": "PEN",
+      "symbol": "S/",
+      "symbolAfter": false,
+      "decimals": 2,
+      "baseFare": 8,
+      "baseDistanceM": 2500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 50,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "푸노 택시의 실제 시세입니다. 미터가 없어 타기 전에 값을 정합니다. 2026년 10월 현지 라디오에 시민들이 알린 값은 대학교에서 시내까지 8~10솔, 시내에서 살세도까지 15~20솔입니다. 앱은 낮은 쪽 값에 맞춰 2.5km까지 8솔, 그 뒤 km당 2솔로 어림합니다. 시민들이 비싸다고 항의하는 값이니 먼저 흥정하세요.",
+      "source": "https://radioondaazul.com/en-la-pregunta-del-dia-ciudadanos-de-puno-cuestionan-cobros-excesivos-de-taxis-y-mototaxis-y-exigen-fiscalizacion/",
+      "effective": "2026-10",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Puno"
+        ],
+        "cities": [
+          "Puno"
+        ]
+      }
+    },
+    {
+      "id": "PE-CHICLAYO",
+      "country": "PE",
+      "region": "치클라요",
+      "regionEn": "CHICLAYO",
+      "population": 609400,
+      "lat": -6.7736,
+      "lng": -79.8417,
+      "radiusKm": 12,
+      "currency": "PEN",
+      "symbol": "S/",
+      "symbolAfter": false,
+      "decimals": 2,
+      "baseFare": 8,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 66.67,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "치클라요 택시의 실제 시세입니다. 미터가 없어 타기 전에 값을 정합니다. 시내에서 레알플라사까지 7~8솔이던 값이 2026년 3월 연료값이 오르며 10솔까지 올랐다고 현지 신문이 전했고(발췌로 확인), 다른 신문도 2~3솔 인상을 예고했습니다. 앱은 2km까지 8솔로 계산합니다. 그보다 먼 거리는 정해진 값이 없어 쿠스코 현지 안내의 km당 1.50솔을 참고값으로 더합니다. 연료값에 따라 자주 바뀝니다.",
+      "source": "https://diariocorreo.pe/edicion/lambayeque/transportistas-exigen-fiscalizacion-ante-alza-de-combustibles-en-chiclayo-noticia/",
+      "effective": "2026-03",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Lambayeque"
+        ],
+        "cities": [
+          "Chiclayo",
+          "José Leonardo Ortiz",
+          "La Victoria"
+        ]
+      }
     }
   ]
 }
