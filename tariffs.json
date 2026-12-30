@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 774,
+  "version": 775,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -179375,6 +179375,103 @@
       }
     },
     {
+      "id": "MX-HUEJUTLA",
+      "country": "MX",
+      "currency": "MXN",
+      "symbol": "$",
+      "decimals": 2,
+      "region": "우에후틀라",
+      "regionEn": "HUEJUTLA DE REYES",
+      "population": 40015,
+      "lat": 21.14,
+      "lng": -98.41944,
+      "radiusKm": 12,
+      "baseFare": 30,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 250,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "우에후틀라 택시의 공식 최저 요금은 30페소입니다(2023년 2월 20일 주 관보). 미터기 없이 동네별 요금표로 받습니다. 36페소로 올리는 안이 있지만, 2026년 9월 26일 교통 당국은 아직 시행 전이라 30페소를 지켜야 한다고 밝혔습니다. 동네별 요금표를 구하지 못해 2km까지 30페소, 그 뒤는 파추카와 같은 km당 4페소로 어림했습니다. 실제로 먼 동네는 50페소쯤 받습니다. 공식 요금표를 보여 달라고 하세요.",
+      "source": "https://hidalgo.quadratin.com.mx/municipios/incrementa-20-tarifa-de-taxis-en-huejutla/",
+      "source2": "https://www.zunoticia.com/noticias-de-hidalgo/2026/09/26/aun-no-hay-aumento-de-tarifa-en-taxis-de-huejutla-transporte/",
+      "effective": "2023-02-20",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "review": {
+        "on": "2027-01-20",
+        "why": "우에후틀라 최저 36페소 시행 확인"
+      },
+      "match": {
+        "regions": [
+          "Hidalgo",
+          "Hgo.",
+          "HGO"
+        ],
+        "cities": [
+          "Huejutla de Reyes",
+          "Huejutla"
+        ]
+      }
+    },
+    {
+      "id": "MX-R-HIDALGO",
+      "country": "MX",
+      "currency": "MXN",
+      "symbol": "$",
+      "decimals": 2,
+      "region": "이달고주",
+      "regionEn": "HIDALGO",
+      "lat": 20.26896,
+      "lng": -98.94216,
+      "radiusKm": 12,
+      "baseFare": 45,
+      "baseDistanceM": 4000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 250,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 1,
+      "slowSpeedKmh": 15,
+      "surcharges": [
+        {
+          "name": "NOCTURNA",
+          "startHour": 0,
+          "endHour": 5,
+          "percent": 20
+        }
+      ],
+      "note": "이달고주에서 파추카 밖 도시(툴랑싱고·툴라·테페히·티사유카 등)에 쓰는 참고 요금입니다. 주 정부가 2026년 9월에 정한 파추카 요금을 빌렸습니다: 4km까지 45페소, 그 뒤 km당 4페소, 0~5시 20% 추가. 주 정부는 이 요금 체계를 84개 시·군으로 차례차례 넓히는 중이라, 이 도시들에는 아직 시행되지 않았습니다. 미터기 없이 값을 부르며, 툴랑싱고 시내는 50~60페소를 받는다고 합니다. 타기 전에 값을 정하세요.",
+      "source": "https://hidalgo.quadratin.com.mx/sucesos/taxis-subiran-a-45-pesos-hidalgo-regularizara-tarifas-en-84-municipios/",
+      "source2": "https://www.periodicoruta.com/necesaria-el-ajuste-de-tarifa-a-taxis-pero-tomando-en-cuenta-las-caracteristicas-de-la-region/",
+      "effective": "2026-09-23",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "review": {
+        "on": "2027-01-20",
+        "why": "이달고주 2·3단계 도시 요금 시행 확인"
+      },
+      "match": {
+        "regions": [
+          "Hidalgo",
+          "Hgo.",
+          "HGO"
+        ],
+        "wholeRegion": true
+      }
+    },
+    {
       "id": "MX-GUADALAJARA",
       "country": "MX",
       "region": "과달라하라",
@@ -179524,7 +179621,17 @@
           "SLP"
         ],
         "cities": [
-          "Ciudad Valles"
+          "Ciudad Valles",
+          "Tamazunchale",
+          "Axtla de Terrazas",
+          "Xilitla",
+          "Matlapa",
+          "San Martín Chalchicuautla",
+          "Tampacán",
+          "Chapulhuacanito"
+        ],
+        "exclude": [
+          "San Martín"
         ]
       }
     },
