@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 803,
+  "version": 804,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -125604,8 +125604,8 @@
         ]
       },
       "review": {
-        "on": "2027-01-07",
-        "why": "바스크 2027년 시내 요금 고시 확인(2026년 요금도 1월 1일 시행)"
+        "on": "2027-01-12",
+        "why": "2027년 요금이 12월 30일 바스크 관보(249호)에 빠져 있음 → 뒤이은 관보 확인"
       },
       "beyond": [
         {
@@ -128710,7 +128710,11 @@
           "percentWhenSurcharged": 33.95,
           "distanceOnly": true
         }
-      ]
+      ],
+      "review": {
+        "on": "2027-01-20",
+        "why": "루고 2027년 요금 확인"
+      }
     },
     {
       "id": "ES-GIJON",
@@ -129760,8 +129764,8 @@
         ]
       },
       "review": {
-        "on": "2027-01-07",
-        "why": "바스크 2027년 시내 요금 고시 확인(2026년 요금도 1월 1일 시행)"
+        "on": "2027-01-20",
+        "why": "바스크 관보 249호 비토리아 km 요금(1.2994, 1.2km 치로 보임) 정정 공고 확인"
       },
       "beyond": [
         {
@@ -129825,6 +129829,124 @@
           "percent": 63.12,
           "percentWhenSurcharged": 80.4,
           "distanceOnly": true
+        }
+      ],
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "baseFare": 4.85,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 9.23,
+                "fare": 0.01
+              }
+            ],
+            "timeUnitSec": 1.26,
+            "timeFare": 0.01,
+            "slowSpeedKmh": 26.37,
+            "surcharges": [
+              {
+                "name": "Tarifa 5 (noches de viernes y sábado)",
+                "startHour": 22,
+                "endHour": 7,
+                "days": [
+                  5,
+                  6
+                ],
+                "percent": 42.88,
+                "baseFare": 6.36,
+                "timePercent": 12.12
+              },
+              {
+                "name": "Tarifa 2 (noche)",
+                "startHour": 22,
+                "endHour": 7,
+                "percent": 42.88,
+                "baseFare": 5.93,
+                "timePercent": 12.12
+              },
+              {
+                "name": "Tarifa 2 (sábados, domingos y festivos)",
+                "startHour": 7,
+                "endHour": 22,
+                "days": [
+                  0,
+                  6
+                ],
+                "percent": 42.88,
+                "baseFare": 5.93,
+                "timePercent": 12.12
+              }
+            ],
+            "beyond": [
+              {
+                "name": "Tarifa interurbana",
+                "where": {
+                  "regions": [
+                    "Andalusia",
+                    "Andalucía",
+                    "Aragon",
+                    "Aragón",
+                    "Asturias",
+                    "Principality of Asturias",
+                    "Principado de Asturias",
+                    "Cantabria",
+                    "Castilla-La Mancha",
+                    "Castile-La Mancha",
+                    "Castile–La Mancha",
+                    "Castille-La Mancha",
+                    "Castile and León",
+                    "Castile and Leon",
+                    "Castilla y León",
+                    "Catalonia",
+                    "Catalunya",
+                    "Cataluña",
+                    "Extremadura",
+                    "Galicia",
+                    "Galiza",
+                    "Community of Madrid",
+                    "Comunidad de Madrid",
+                    "Region of Murcia",
+                    "Región de Murcia",
+                    "Navarre",
+                    "Navarra",
+                    "Nafarroa",
+                    "La Rioja",
+                    "Valencian Community",
+                    "Comunidad Valenciana",
+                    "Comunitat Valenciana"
+                  ],
+                  "subregions": [
+                    "Biscay",
+                    "Bizkaia",
+                    "Vizcaya",
+                    "Gipuzkoa",
+                    "Guipúzcoa"
+                  ],
+                  "cities": [
+                    "Murgia",
+                    "Agurain / Salvatierra",
+                    "Araia",
+                    "Bastida / Labastida",
+                    "Lezama",
+                    "Laguardia",
+                    "Amurrio",
+                    "Elciego",
+                    "Lapuebla de Labarca",
+                    "Laudio / Llodio",
+                    "Oion / Oyón"
+                  ]
+                },
+                "percent": 58.36,
+                "percentWhenSurcharged": 75.12,
+                "distanceOnly": true
+              }
+            ],
+            "note": "비토리아가스테이스 택시의 2027년 요금입니다(바스크 물가위원회 2026년 12월 9일 승인, 관보 249호, 2027년 1월 1일 시행, 부가세 포함). 낮 07~22시는 기본 4.85유로(1.2km 포함), km당 1.08유로, 대기 시간당 28.55유로입니다. 밤 22~07시와 토·일요일·공휴일은 기본 5.93유로, km당 1.55유로, 시간당 32.01유로입니다. 금·토요일 밤은 기본 6.36유로입니다. 관보 표의 km 요금(1.2994유로)은 기본요금에 든 1.2km 치 금액이라(3.5523+1.2994=4.85) 1.2로 나눈 값을 씁니다. 2026년 표에서도 같은 잘못이 나중에 정정됐습니다. 12월 24·31일에도 비싼 요금입니다. 다른 시·읍으로 나가면 경계부터 시외 요금(편도 km당 약 1.72유로)으로 계산합니다. 시외 요금은 출발할 때부터 매기기도 해서 실제로는 더 나올 수 있습니다.",
+            "source": "https://www.euskadi.eus/bopv2/datos/2026/12/2605478a.pdf"
+          }
         }
       ]
     },
@@ -129930,8 +130052,8 @@
         ]
       },
       "review": {
-        "on": "2027-01-07",
-        "why": "바스크 2027년 시내 요금 고시 확인(2026년 요금도 1월 1일 시행)"
+        "on": "2027-01-12",
+        "why": "2027년 요금이 12월 30일 바스크 관보(249호)에 빠져 있음 → 뒤이은 관보 확인"
       },
       "beyond": [
         {
@@ -141383,6 +141505,10 @@
         ],
         "rural": true,
         "manual": true
+      },
+      "review": {
+        "on": "2027-01-20",
+        "why": "갈리시아 2027년 시외 요금 확인(DOG)"
       }
     },
     {
@@ -143844,10 +143970,6 @@
           "Baracaldo"
         ]
       },
-      "review": {
-        "on": "2027-01-07",
-        "why": "바스크 2027년 시내 요금 고시 확인(2026년 요금도 1월 1일 시행)"
-      },
       "beyond": [
         {
           "name": "Tarifa interurbana",
@@ -143943,6 +144065,144 @@
           "percentWhenSurcharged": 51.34,
           "distanceOnly": true
         }
+      ],
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "baseFare": 6.6537,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 7.82,
+                "fare": 0.01
+              }
+            ],
+            "timeUnitSec": 1.46,
+            "timeFare": 0.01,
+            "slowSpeedKmh": 19.32,
+            "surcharges": [
+              {
+                "name": "T2 noche",
+                "startHour": 22,
+                "endHour": 7,
+                "percent": 14.89,
+                "baseFare": 7.419,
+                "timePercent": 8.7
+              },
+              {
+                "name": "T2 sábados, domingos y festivos",
+                "startHour": 7,
+                "endHour": 22,
+                "days": [
+                  0,
+                  6
+                ],
+                "percent": 14.89,
+                "baseFare": 7.419,
+                "timePercent": 8.7
+              }
+            ],
+            "beyond": [
+              {
+                "name": "Tarifa interurbana",
+                "where": {
+                  "regions": [
+                    "Andalusia",
+                    "Andalucía",
+                    "Aragon",
+                    "Aragón",
+                    "Asturias",
+                    "Principality of Asturias",
+                    "Principado de Asturias",
+                    "Cantabria",
+                    "Castilla-La Mancha",
+                    "Castile-La Mancha",
+                    "Castile–La Mancha",
+                    "Castille-La Mancha",
+                    "Castile and León",
+                    "Castile and Leon",
+                    "Castilla y León",
+                    "Catalonia",
+                    "Catalunya",
+                    "Cataluña",
+                    "Extremadura",
+                    "Galicia",
+                    "Galiza",
+                    "Community of Madrid",
+                    "Comunidad de Madrid",
+                    "Region of Murcia",
+                    "Región de Murcia",
+                    "Navarre",
+                    "Navarra",
+                    "Nafarroa",
+                    "La Rioja",
+                    "Valencian Community",
+                    "Comunidad Valenciana",
+                    "Comunitat Valenciana"
+                  ],
+                  "subregions": [
+                    "Álava",
+                    "Araba",
+                    "Alava",
+                    "Gipuzkoa",
+                    "Guipúzcoa"
+                  ],
+                  "cities": [
+                    "Sestao",
+                    "Erandio",
+                    "Portugalete",
+                    "Leioa",
+                    "Santurtzi",
+                    "Ortuella",
+                    "Bilbao",
+                    "Getxo",
+                    "Berango",
+                    "Santutxu",
+                    "Zierbena",
+                    "Sopela",
+                    "Derio",
+                    "Landa",
+                    "Zamudio",
+                    "Basauri",
+                    "Güeñes",
+                    "Gatika",
+                    "Zalla",
+                    "Arrigorriaga",
+                    "Sopuerta",
+                    "Zaratamo",
+                    "Mungia",
+                    "Elexalde",
+                    "Galdakao",
+                    "Avellaneda",
+                    "Balmaseda",
+                    "Amorebieta",
+                    "Gernika-Lumo",
+                    "Axpe-San Bartolome",
+                    "Bermeo",
+                    "Forua",
+                    "Mundaka",
+                    "Zeanuri",
+                    "Durango",
+                    "Urduña / Orduña",
+                    "Ea",
+                    "Berriz",
+                    "Lekeitio",
+                    "Elorrio",
+                    "Ermua",
+                    "Berriatua",
+                    "Ondarroa"
+                  ]
+                },
+                "percent": 34.11,
+                "percentWhenSurcharged": 48.32,
+                "distanceOnly": true
+              }
+            ],
+            "note": "바라칼도 택시의 2027년 요금입니다(바스크 물가위원회 2026년 12월 9일 승인, 관보 249호, 2027년 1월 1일 시행, 부가세 포함). 낮 07~22시는 기본 6.65유로(1.5km 포함), km당 1.28유로, 대기 시간당 24.70유로입니다. 밤 22~07시와 토·일요일·공휴일은 기본 7.42유로, km당 1.47유로, 시간당 26.85유로입니다. 12월 24·31일에도 비싼 요금입니다. 다른 시·읍으로 나가면 경계부터 시외 요금(편도 km당 약 1.72유로)으로 계산합니다. 시외 요금은 출발할 때부터 매기기도 해서 실제로는 더 나올 수 있습니다.",
+            "source": "https://www.euskadi.eus/bopv2/datos/2026/12/2605478a.pdf"
+          }
+        }
       ]
     },
     {
@@ -144021,10 +144281,6 @@
           "Las Arenas",
           "Areeta"
         ]
-      },
-      "review": {
-        "on": "2027-01-07",
-        "why": "바스크 2027년 시내 요금 고시 확인(2026년 요금도 1월 1일 시행)"
       },
       "beyond": [
         {
@@ -144121,6 +144377,154 @@
           "percentWhenSurcharged": 29.03,
           "distanceOnly": true
         }
+      ],
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "baseFare": 7.18,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 6.49,
+                "fare": 0.01
+              }
+            ],
+            "timeUnitSec": 1.71,
+            "timeFare": 0.01,
+            "slowSpeedKmh": 13.66,
+            "surcharges": [
+              {
+                "name": "T2 noche",
+                "startHour": 22,
+                "endHour": 7,
+                "percent": 9.74,
+                "baseFare": 7.83,
+                "timePercent": 41.18
+              },
+              {
+                "name": "T2 domingos y festivos",
+                "startHour": 7,
+                "endHour": 22,
+                "days": [
+                  0
+                ],
+                "percent": 9.74,
+                "baseFare": 7.83,
+                "timePercent": 41.18
+              },
+              {
+                "name": "T2 sábados desde las 13h",
+                "startHour": 13,
+                "endHour": 22,
+                "days": [
+                  6
+                ],
+                "percent": 9.74,
+                "baseFare": 7.83,
+                "timePercent": 41.18
+              }
+            ],
+            "beyond": [
+              {
+                "name": "Tarifa interurbana",
+                "where": {
+                  "regions": [
+                    "Andalusia",
+                    "Andalucía",
+                    "Aragon",
+                    "Aragón",
+                    "Asturias",
+                    "Principality of Asturias",
+                    "Principado de Asturias",
+                    "Cantabria",
+                    "Castilla-La Mancha",
+                    "Castile-La Mancha",
+                    "Castile–La Mancha",
+                    "Castille-La Mancha",
+                    "Castile and León",
+                    "Castile and Leon",
+                    "Castilla y León",
+                    "Catalonia",
+                    "Catalunya",
+                    "Cataluña",
+                    "Extremadura",
+                    "Galicia",
+                    "Galiza",
+                    "Community of Madrid",
+                    "Comunidad de Madrid",
+                    "Region of Murcia",
+                    "Región de Murcia",
+                    "Navarre",
+                    "Navarra",
+                    "Nafarroa",
+                    "La Rioja",
+                    "Valencian Community",
+                    "Comunidad Valenciana",
+                    "Comunitat Valenciana"
+                  ],
+                  "subregions": [
+                    "Álava",
+                    "Araba",
+                    "Alava",
+                    "Gipuzkoa",
+                    "Guipúzcoa"
+                  ],
+                  "cities": [
+                    "Berango",
+                    "Sopela",
+                    "Santurtzi",
+                    "Leioa",
+                    "Portugalete",
+                    "Landa",
+                    "Sestao",
+                    "Zierbena",
+                    "Ortuella",
+                    "Erandio",
+                    "Barakaldo",
+                    "Elexalde",
+                    "Gatika",
+                    "Derio",
+                    "Bilbao",
+                    "Mungia",
+                    "Santutxu",
+                    "Zamudio",
+                    "Sopuerta",
+                    "Basauri",
+                    "Zalla",
+                    "Güeñes",
+                    "Avellaneda",
+                    "Arrigorriaga",
+                    "Zaratamo",
+                    "Galdakao",
+                    "Balmaseda",
+                    "Bermeo",
+                    "Axpe-San Bartolome",
+                    "Mundaka",
+                    "Gernika-Lumo",
+                    "Forua",
+                    "Amorebieta",
+                    "Ea",
+                    "Zeanuri",
+                    "Durango",
+                    "Urduña / Orduña",
+                    "Lekeitio",
+                    "Berriz",
+                    "Berriatua",
+                    "Ermua",
+                    "Elorrio",
+                    "Ondarroa"
+                  ]
+                },
+                "percent": 11.35,
+                "percentWhenSurcharged": 23.14,
+                "distanceOnly": true
+              }
+            ],
+            "note": "게초 택시의 2027년 요금입니다(바스크 물가위원회 2026년 12월 9일 승인, 관보 249호, 2027년 1월 1일 시행, 부가세 포함). 낮 07~22시는 기본 7.18유로(1.5km 포함), km당 1.54유로, 대기 시간당 21.03유로입니다. 밤 22~07시와 토요일 13시 이후, 일요일·공휴일은 기본 7.83유로, km당 1.69유로, 시간당 29.69유로입니다. 12월 24·31일에도 비싼 요금입니다. 다른 시·읍으로 나가면 경계부터 시외 요금(편도 km당 약 1.72유로)으로 계산합니다. 시외 요금은 출발할 때부터 매기기도 해서 실제로는 더 나올 수 있습니다.",
+            "source": "https://www.euskadi.eus/bopv2/datos/2026/12/2605478a.pdf"
+          }
+        }
       ]
     },
     {
@@ -144189,10 +144593,6 @@
           "Fuenterrabía",
           "Fuenterrabia"
         ]
-      },
-      "review": {
-        "on": "2027-01-07",
-        "why": "바스크 2027년 시내 요금 고시 확인(2026년 요금도 1월 1일 시행)"
       },
       "beyond": [
         {
@@ -144284,6 +144684,140 @@
           "percent": 23.91,
           "percentWhenSurcharged": 37.03,
           "distanceOnly": true
+        }
+      ],
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "baseFare": 6.8194,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 6.97,
+                "fare": 0.01
+              }
+            ],
+            "timeUnitSec": 1.3,
+            "timeFare": 0.01,
+            "slowSpeedKmh": 19.3,
+            "surcharges": [
+              {
+                "name": "T2 noche",
+                "startHour": 22,
+                "endHour": 7,
+                "percent": 55.86,
+                "baseFare": 8.0219,
+                "timePercent": 53.84
+              },
+              {
+                "name": "T2 sábados, domingos y festivos",
+                "startHour": 7,
+                "endHour": 22,
+                "days": [
+                  0,
+                  6
+                ],
+                "percent": 55.86,
+                "baseFare": 8.0219,
+                "timePercent": 53.84
+              }
+            ],
+            "beyond": [
+              {
+                "name": "Tarifa interurbana",
+                "where": {
+                  "regions": [
+                    "Andalusia",
+                    "Andalucía",
+                    "Aragon",
+                    "Aragón",
+                    "Asturias",
+                    "Principality of Asturias",
+                    "Principado de Asturias",
+                    "Cantabria",
+                    "Castilla-La Mancha",
+                    "Castile-La Mancha",
+                    "Castile–La Mancha",
+                    "Castille-La Mancha",
+                    "Castile and León",
+                    "Castile and Leon",
+                    "Castilla y León",
+                    "Catalonia",
+                    "Catalunya",
+                    "Cataluña",
+                    "Extremadura",
+                    "Galicia",
+                    "Galiza",
+                    "Community of Madrid",
+                    "Comunidad de Madrid",
+                    "Region of Murcia",
+                    "Región de Murcia",
+                    "Navarre",
+                    "Navarra",
+                    "Nafarroa",
+                    "La Rioja",
+                    "Valencian Community",
+                    "Comunidad Valenciana",
+                    "Comunitat Valenciana"
+                  ],
+                  "subregions": [
+                    "Álava",
+                    "Araba",
+                    "Alava",
+                    "Biscay",
+                    "Bizkaia",
+                    "Vizcaya"
+                  ],
+                  "cities": [
+                    "Lezo",
+                    "Errenteria",
+                    "Pasaia",
+                    "Astigarraga",
+                    "Donostia / San Sebastián",
+                    "Hernani",
+                    "Urnieta",
+                    "Lasarte",
+                    "Oria",
+                    "Usurbil",
+                    "Andoain",
+                    "Villabona",
+                    "Orio",
+                    "Irura",
+                    "Asteasu",
+                    "Zarautz",
+                    "Tolosa",
+                    "Getaria",
+                    "Zumaia",
+                    "Legorreta",
+                    "Azpeitia",
+                    "Deba",
+                    "Azkoitia",
+                    "Beasain",
+                    "Olaberria",
+                    "Mutriku",
+                    "Ataun",
+                    "Mendaro",
+                    "Zumarraga",
+                    "Idiazabal",
+                    "Elgoibar",
+                    "Segura",
+                    "Bergara",
+                    "Eibar",
+                    "Oñati",
+                    "Arrasate / Mondragón",
+                    "Aretxabaleta",
+                    "Eskoriatza"
+                  ]
+                },
+                "percent": 19.47,
+                "percentWhenSurcharged": 32.12,
+                "distanceOnly": true
+              }
+            ],
+            "note": "이룬·온다리비아 택시의 2027년 요금입니다(바스크 물가위원회 2026년 12월 9일 승인, 관보 249호, 2027년 1월 1일 시행, 부가세 포함). 낮 07~22시는 기본 6.82유로(1.5km 포함), km당 1.44유로, 대기 시간당 27.70유로입니다. 밤 22~07시와 토·일요일·공휴일은 기본 8.02유로, km당 2.24유로, 시간당 42.61유로입니다. 12월 24·31일에도 비싼 요금입니다. 다른 시·읍으로 나가면 경계부터 시외 요금(편도 km당 약 1.72유로)으로 계산합니다. 시외 요금은 출발할 때부터 매기기도 해서 실제로는 더 나올 수 있습니다.",
+            "source": "https://www.euskadi.eus/bopv2/datos/2026/12/2605478a.pdf"
+          }
         }
       ]
     },
@@ -229246,7 +229780,7 @@
       "source": "https://lajornadaweb.com.ar/villa-carlos-paz-desde-septiembre-vuelven-a-subir-las-tasas-municipales-los-servicios-y-el-transporte/",
       "source2": "https://lajornadaweb.com.ar/villa-carlos-paz-cuanto-aumentaran-el-agua-las-cloacas-el-transporte-urbano-los-taxis-y-los-remises-desde-enero/",
       "effective": "2026-09-01",
-      "verified": "2026-12-21",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -229260,8 +229794,8 @@
         ]
       },
       "review": {
-        "on": "2027-01-05",
-        "why": "2,826/173 최종 의결·시행 확인"
+        "on": "2027-01-02",
+        "why": "2,826/173 — 12월 29일 최종 표결 예정이었음, 가결·시행 확인"
       }
     },
     {
@@ -229595,13 +230129,23 @@
           "endHour": 6,
           "percent": 21.54,
           "baseFare": 4441
+        },
+        {
+          "name": "Tarifa nocturna (domingos y feriados)",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 21.54,
+          "baseFare": 4441
         }
       ],
-      "note": "칼레타올리비아 택시 요금입니다(2026-10-27 시행): 기본 3,632페소, 100m마다 130페소. 밤 22~06시는 기본 4,441페소, 100m마다 158페소입니다. 대기 요금은 확인하지 못했습니다.",
-      "source": "https://examedia.com.ar/portada/post/88138294",
-      "source2": "https://movisur.com.ar/blog/viajar/cuanto-sale-el-kilometro-de-remis",
+      "note": "칼레타올리비아 택시 요금입니다(2026-10-27 시행): 기본 3,632페소, 약 100m마다 130페소. 밤 22~06시와 일요일·국경일은 기본 4,441페소, 약 100m마다 158페소입니다(일요일·국경일 적용은 시청의 2024년 12월 공고 기준). 대기 요금은 확인하지 못했습니다.",
+      "source": "https://www.tiemposur.com.ar/economia/taxis-la-bajada-de-bandera-diurna-ya-cuesta-3-632",
+      "source2": "https://caletaolivia.gov.ar/a-partir-de-las-22-horas-comienza-a-regir-la-nueva-tarifa-de-taxis-en-caleta-olivia/",
       "effective": "2026-10-27",
-      "verified": "2026-12-21",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -251087,6 +251631,10 @@
         ],
         "rural": true,
         "manual": true
+      },
+      "review": {
+        "on": "2027-01-07",
+        "why": "칸타브리아 2027년 시외 요금 명령(Orden FOM, 해마다 12월 말 BOC 게재) 확인"
       }
     },
     {
@@ -309082,10 +309630,6 @@
           "Bergara"
         ]
       },
-      "review": {
-        "on": "2027-01-07",
-        "why": "바스크 2027년 시내 요금 고시 확인(2026년 요금도 1월 1일 시행)"
-      },
       "beyond": [
         {
           "name": "Tarifa interurbana",
@@ -309174,6 +309718,137 @@
           "percentWhenSurcharged": 33.16,
           "distanceOnly": true
         }
+      ],
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "baseFare": 4.6934,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 6.8,
+                "fare": 0.01
+              }
+            ],
+            "timeUnitSec": 1.28,
+            "timeFare": 0.01,
+            "slowSpeedKmh": 19.1,
+            "surcharges": [
+              {
+                "name": "Tarifa 2 (noche)",
+                "startHour": 22,
+                "endHour": 7,
+                "percent": 59.5,
+                "baseFare": 4.6934,
+                "timePercent": 57.2
+              },
+              {
+                "name": "Tarifa 2 (sábados, domingos y festivos)",
+                "startHour": 7,
+                "endHour": 22,
+                "percent": 59.5,
+                "baseFare": 4.6934,
+                "days": [
+                  0,
+                  6
+                ],
+                "timePercent": 57.2
+              }
+            ],
+            "beyond": [
+              {
+                "name": "Tarifa interurbana",
+                "where": {
+                  "regions": [
+                    "Andalusia",
+                    "Andalucía",
+                    "Aragon",
+                    "Aragón",
+                    "Asturias",
+                    "Principality of Asturias",
+                    "Principado de Asturias",
+                    "Cantabria",
+                    "Castilla-La Mancha",
+                    "Castile-La Mancha",
+                    "Castile–La Mancha",
+                    "Castille-La Mancha",
+                    "Castile and León",
+                    "Castile and Leon",
+                    "Castilla y León",
+                    "Catalonia",
+                    "Catalunya",
+                    "Cataluña",
+                    "Extremadura",
+                    "Galicia",
+                    "Galiza",
+                    "Community of Madrid",
+                    "Comunidad de Madrid",
+                    "Region of Murcia",
+                    "Región de Murcia",
+                    "Navarre",
+                    "Navarra",
+                    "Nafarroa",
+                    "La Rioja",
+                    "Valencian Community",
+                    "Comunidad Valenciana",
+                    "Comunitat Valenciana"
+                  ],
+                  "subregions": [
+                    "Álava",
+                    "Araba",
+                    "Alava",
+                    "Biscay",
+                    "Bizkaia",
+                    "Vizcaya"
+                  ],
+                  "cities": [
+                    "Bergara",
+                    "Eibar",
+                    "Zumarraga",
+                    "Elgoibar",
+                    "Azkoitia",
+                    "Segura",
+                    "Idiazabal",
+                    "Azpeitia",
+                    "Mendaro",
+                    "Beasain",
+                    "Olaberria",
+                    "Ataun",
+                    "Legorreta",
+                    "Deba",
+                    "Mutriku",
+                    "Zumaia",
+                    "Tolosa",
+                    "Asteasu",
+                    "Getaria",
+                    "Zarautz",
+                    "Irura",
+                    "Villabona",
+                    "Orio",
+                    "Andoain",
+                    "Usurbil",
+                    "Lasarte",
+                    "Urnieta",
+                    "Hernani",
+                    "Donostia / San Sebastián",
+                    "Astigarraga",
+                    "Pasaia",
+                    "Errenteria",
+                    "Lezo",
+                    "Irun",
+                    "Hondarribia"
+                  ]
+                },
+                "percent": 16.63,
+                "percentWhenSurcharged": 28.98,
+                "distanceOnly": true
+              }
+            ],
+            "note": "아라사테·오냐티·아레차발레타·에스코리아차 택시의 2027년 요금입니다(바스크 물가위원회 2026년 12월 9일 승인, 관보 249호, 2027년 1월 1일 시행, 부가세 포함). 낮 07~22시는 기본 4.69유로, km당 1.47유로, 대기 시간당 28.08유로입니다. 밤 22~07시와 토·일요일·공휴일은 기본 4.69유로, km당 2.35유로, 시간당 44.14유로입니다. 12월 24·31일에도 비싼 요금입니다. 다른 시·읍으로 나가면 경계부터 시외 요금(편도 km당 약 1.72유로)으로 계산합니다. 시외 요금은 출발할 때부터 매기기도 해서 실제로는 더 나올 수 있습니다.",
+            "source": "https://www.euskadi.eus/bopv2/datos/2026/12/2605478a.pdf"
+          }
+        }
       ]
     },
     {
@@ -309238,10 +309913,6 @@
           "Bergara",
           "Vergara"
         ]
-      },
-      "review": {
-        "on": "2027-01-07",
-        "why": "바스크 2027년 시내 요금 고시 확인(2026년 요금도 1월 1일 시행)"
       },
       "beyond": [
         {
@@ -309335,6 +310006,140 @@
           "percentWhenSurcharged": 33.16,
           "distanceOnly": true
         }
+      ],
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "baseFare": 4.6934,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 6.8,
+                "fare": 0.01
+              }
+            ],
+            "timeUnitSec": 1.28,
+            "timeFare": 0.01,
+            "slowSpeedKmh": 19.1,
+            "surcharges": [
+              {
+                "name": "Tarifa 2 (noche)",
+                "startHour": 22,
+                "endHour": 6,
+                "percent": 59.5,
+                "baseFare": 4.6934,
+                "timePercent": 57.2
+              },
+              {
+                "name": "Tarifa 2 (domingos y festivos)",
+                "startHour": 6,
+                "endHour": 22,
+                "percent": 59.5,
+                "baseFare": 4.6934,
+                "days": [
+                  0
+                ],
+                "timePercent": 57.2
+              }
+            ],
+            "beyond": [
+              {
+                "name": "Tarifa interurbana",
+                "where": {
+                  "regions": [
+                    "Andalusia",
+                    "Andalucía",
+                    "Aragon",
+                    "Aragón",
+                    "Asturias",
+                    "Principality of Asturias",
+                    "Principado de Asturias",
+                    "Cantabria",
+                    "Castilla-La Mancha",
+                    "Castile-La Mancha",
+                    "Castile–La Mancha",
+                    "Castille-La Mancha",
+                    "Castile and León",
+                    "Castile and Leon",
+                    "Castilla y León",
+                    "Catalonia",
+                    "Catalunya",
+                    "Cataluña",
+                    "Extremadura",
+                    "Galicia",
+                    "Galiza",
+                    "Community of Madrid",
+                    "Comunidad de Madrid",
+                    "Region of Murcia",
+                    "Región de Murcia",
+                    "Navarre",
+                    "Navarra",
+                    "Nafarroa",
+                    "La Rioja",
+                    "Valencian Community",
+                    "Comunidad Valenciana",
+                    "Comunitat Valenciana"
+                  ],
+                  "subregions": [
+                    "Álava",
+                    "Araba",
+                    "Alava",
+                    "Biscay",
+                    "Bizkaia",
+                    "Vizcaya"
+                  ],
+                  "cities": [
+                    "Arrasate / Mondragón",
+                    "Zumarraga",
+                    "Eibar",
+                    "Oñati",
+                    "Azkoitia",
+                    "Elgoibar",
+                    "Aretxabaleta",
+                    "Eskoriatza",
+                    "Azpeitia",
+                    "Mendaro",
+                    "Segura",
+                    "Idiazabal",
+                    "Beasain",
+                    "Olaberria",
+                    "Deba",
+                    "Mutriku",
+                    "Legorreta",
+                    "Ataun",
+                    "Zumaia",
+                    "Getaria",
+                    "Asteasu",
+                    "Zarautz",
+                    "Tolosa",
+                    "Irura",
+                    "Orio",
+                    "Villabona",
+                    "Andoain",
+                    "Usurbil",
+                    "Oria",
+                    "Lasarte",
+                    "Urnieta",
+                    "Hernani",
+                    "Donostia / San Sebastián",
+                    "Astigarraga",
+                    "Pasaia",
+                    "Errenteria",
+                    "Lezo",
+                    "Irun",
+                    "Hondarribia"
+                  ]
+                },
+                "percent": 16.63,
+                "percentWhenSurcharged": 28.98,
+                "distanceOnly": true
+              }
+            ],
+            "note": "베르가라 택시의 2027년 요금입니다(바스크 물가위원회 2026년 12월 9일 승인, 관보 249호, 2027년 1월 1일 시행, 부가세 포함). 낮 06~22시는 기본 4.69유로, km당 1.47유로, 대기 시간당 28.08유로입니다. 밤 22~06시와 일요일은 기본 4.69유로, km당 2.35유로, 시간당 44.14유로입니다. 다른 시·읍으로 나가면 경계부터 시외 요금(편도 km당 약 1.72유로)으로 계산합니다. 시외 요금은 출발할 때부터 매기기도 해서 실제로는 더 나올 수 있습니다.",
+            "source": "https://www.euskadi.eus/bopv2/datos/2026/12/2605478a.pdf"
+          }
+        }
       ]
     },
     {
@@ -309371,18 +310176,19 @@
           "timePercent": 5.15
         },
         {
-          "name": "Tarifa 2 (domingos y festivos)",
+          "name": "Tarifa 2 (sábados, domingos y festivos)",
           "startHour": 7,
           "endHour": 22,
           "percent": 10.67,
           "baseFare": 7.0743,
           "days": [
-            0
+            0,
+            6
           ],
           "timePercent": 5.15
         }
       ],
-      "note": "에이바르·엘고이바르·데바·무트리쿠·멘다로·소랄루세 택시의 2026년 요금입니다(바스크 물가위원회 승인, 2026년 1월 1일 시행, 부가세 포함). 낮 07~22시는 최저 6.50유로(1.5km 포함), km당 1.63유로, 대기 시간당 21.74유로입니다. 밤 22~07시와 일요일·공휴일은 최저 7.07유로, km당 1.80유로, 시간당 22.87유로입니다. 12월 24·31일에도 밤 요금이고, 데바에서는 토요일도 밤 요금입니다(반영하지 않음). 다른 시·읍으로 나가면 경계부터 시외 요금(편도 km당 약 1.72유로)으로 계산합니다. 시외 요금은 출발할 때부터 매기기도 해서 실제로는 더 나올 수 있습니다.",
+      "note": "에이바르·엘고이바르·데바·무트리쿠·멘다로·소랄루세 택시의 2026년 요금입니다(바스크 물가위원회 승인, 2026년 1월 1일 시행, 부가세 포함). 낮 07~22시는 최저 6.50유로(1.5km 포함), km당 1.63유로, 대기 시간당 21.74유로입니다. 밤 22~07시와 토·일요일·공휴일은 최저 7.07유로, km당 1.80유로, 시간당 22.87유로입니다. 12월 24·31일에도 밤 요금입니다. 다른 시·읍으로 나가면 경계부터 시외 요금(편도 km당 약 1.72유로)으로 계산합니다. 시외 요금은 출발할 때부터 매기기도 해서 실제로는 더 나올 수 있습니다.",
       "source": "https://www.euskadi.eus/bopv2/datos/2025/12/2505418a.pdf",
       "effective": "2026-01-01",
       "verified": "2026-12-22",
@@ -309408,10 +310214,6 @@
           "Ermua",
           "Bergara"
         ]
-      },
-      "review": {
-        "on": "2027-01-07",
-        "why": "바스크 2027년 시내 요금 고시 확인(2026년 요금도 1월 1일 시행)"
       },
       "beyond": [
         {
@@ -309501,6 +310303,138 @@
           "percentWhenSurcharged": 16.66,
           "distanceOnly": true
         }
+      ],
+      "source2": "https://www.euskadi.eus/bopv2/datos/2026/01/2600210a.pdf",
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "baseFare": 6.7372,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 5.93,
+                "fare": 0.01
+              }
+            ],
+            "timeUnitSec": 1.6,
+            "timeFare": 0.01,
+            "slowSpeedKmh": 13.37,
+            "surcharges": [
+              {
+                "name": "Tarifa 2 (noche)",
+                "startHour": 22,
+                "endHour": 7,
+                "percent": 10.68,
+                "baseFare": 7.336,
+                "timePercent": 5.15
+              },
+              {
+                "name": "Tarifa 2 (sábados, domingos y festivos)",
+                "startHour": 7,
+                "endHour": 22,
+                "percent": 10.68,
+                "baseFare": 7.336,
+                "days": [
+                  0,
+                  6
+                ],
+                "timePercent": 5.15
+              }
+            ],
+            "beyond": [
+              {
+                "name": "Tarifa interurbana",
+                "where": {
+                  "regions": [
+                    "Andalusia",
+                    "Andalucía",
+                    "Aragon",
+                    "Aragón",
+                    "Asturias",
+                    "Principality of Asturias",
+                    "Principado de Asturias",
+                    "Cantabria",
+                    "Castilla-La Mancha",
+                    "Castile-La Mancha",
+                    "Castile–La Mancha",
+                    "Castille-La Mancha",
+                    "Castile and León",
+                    "Castile and Leon",
+                    "Castilla y León",
+                    "Catalonia",
+                    "Catalunya",
+                    "Cataluña",
+                    "Extremadura",
+                    "Galicia",
+                    "Galiza",
+                    "Community of Madrid",
+                    "Comunidad de Madrid",
+                    "Region of Murcia",
+                    "Región de Murcia",
+                    "Navarre",
+                    "Navarra",
+                    "Nafarroa",
+                    "La Rioja",
+                    "Valencian Community",
+                    "Comunidad Valenciana",
+                    "Comunitat Valenciana"
+                  ],
+                  "subregions": [
+                    "Álava",
+                    "Araba",
+                    "Alava",
+                    "Biscay",
+                    "Bizkaia",
+                    "Vizcaya"
+                  ],
+                  "cities": [
+                    "Bergara",
+                    "Azkoitia",
+                    "Azpeitia",
+                    "Arrasate / Mondragón",
+                    "Zumarraga",
+                    "Zumaia",
+                    "Oñati",
+                    "Aretxabaleta",
+                    "Eskoriatza",
+                    "Getaria",
+                    "Zarautz",
+                    "Beasain",
+                    "Segura",
+                    "Legorreta",
+                    "Idiazabal",
+                    "Orio",
+                    "Olaberria",
+                    "Asteasu",
+                    "Tolosa",
+                    "Ataun",
+                    "Irura",
+                    "Villabona",
+                    "Usurbil",
+                    "Andoain",
+                    "Oria",
+                    "Lasarte",
+                    "Urnieta",
+                    "Hernani",
+                    "Donostia / San Sebastián",
+                    "Astigarraga",
+                    "Pasaia",
+                    "Errenteria",
+                    "Lezo",
+                    "Irun",
+                    "Hondarribia"
+                  ]
+                },
+                "percent": 1.64,
+                "percentWhenSurcharged": 12.4,
+                "distanceOnly": true
+              }
+            ],
+            "note": "에이바르·엘고이바르·데바·무트리쿠·멘다로·소랄루세 택시의 2027년 요금입니다(바스크 물가위원회 2026년 12월 9일 승인, 관보 249호, 2027년 1월 1일 시행, 부가세 포함). 낮 07~22시는 기본 6.74유로(1.5km 포함), km당 1.69유로, 대기 시간당 22.55유로입니다. 밤 22~07시와 토·일요일·공휴일은 기본 7.34유로, km당 1.87유로, 시간당 23.71유로입니다. 12월 24·31일에도 비싼 요금입니다. 다른 시·읍으로 나가면 경계부터 시외 요금(편도 km당 약 1.72유로)으로 계산합니다. 시외 요금은 출발할 때부터 매기기도 해서 실제로는 더 나올 수 있습니다.",
+            "source": "https://www.euskadi.eus/bopv2/datos/2026/12/2605478a.pdf"
+          }
+        }
       ]
     },
     {
@@ -309568,12 +310502,9 @@
           "Idiazabal",
           "Ordizia",
           "Legorreta",
-          "Segura"
+          "Segura",
+          "Ataun"
         ]
-      },
-      "review": {
-        "on": "2027-01-07",
-        "why": "바스크 2027년 시내 요금 고시 확인(2026년 요금도 1월 1일 시행)"
       },
       "beyond": [
         {
@@ -309664,6 +310595,138 @@
           "percentWhenSurcharged": 35.44,
           "distanceOnly": true
         }
+      ],
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "baseFare": 4.6736,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 6.83,
+                "fare": 0.01
+              }
+            ],
+            "timeUnitSec": 1.29,
+            "timeFare": 0.01,
+            "slowSpeedKmh": 19.1,
+            "surcharges": [
+              {
+                "name": "Tarifa 2 (noche)",
+                "startHour": 22,
+                "endHour": 7,
+                "percent": 59.49,
+                "baseFare": 4.6736,
+                "timePercent": 57.17
+              },
+              {
+                "name": "Tarifa 2 (sábados, domingos y festivos)",
+                "startHour": 7,
+                "endHour": 22,
+                "percent": 59.49,
+                "baseFare": 4.6736,
+                "days": [
+                  0,
+                  6
+                ],
+                "timePercent": 57.17
+              }
+            ],
+            "beyond": [
+              {
+                "name": "Tarifa interurbana",
+                "where": {
+                  "regions": [
+                    "Andalusia",
+                    "Andalucía",
+                    "Aragon",
+                    "Aragón",
+                    "Asturias",
+                    "Principality of Asturias",
+                    "Principado de Asturias",
+                    "Cantabria",
+                    "Castilla-La Mancha",
+                    "Castile-La Mancha",
+                    "Castile–La Mancha",
+                    "Castille-La Mancha",
+                    "Castile and León",
+                    "Castile and Leon",
+                    "Castilla y León",
+                    "Catalonia",
+                    "Catalunya",
+                    "Cataluña",
+                    "Extremadura",
+                    "Galicia",
+                    "Galiza",
+                    "Community of Madrid",
+                    "Comunidad de Madrid",
+                    "Region of Murcia",
+                    "Región de Murcia",
+                    "Navarre",
+                    "Navarra",
+                    "Nafarroa",
+                    "La Rioja",
+                    "Valencian Community",
+                    "Comunidad Valenciana",
+                    "Comunitat Valenciana"
+                  ],
+                  "subregions": [
+                    "Álava",
+                    "Araba",
+                    "Alava",
+                    "Biscay",
+                    "Bizkaia",
+                    "Vizcaya"
+                  ],
+                  "cities": [
+                    "Olaberria",
+                    "Ataun",
+                    "Zumarraga",
+                    "Tolosa",
+                    "Azpeitia",
+                    "Azkoitia",
+                    "Irura",
+                    "Oñati",
+                    "Asteasu",
+                    "Bergara",
+                    "Villabona",
+                    "Andoain",
+                    "Arrasate / Mondragón",
+                    "Aretxabaleta",
+                    "Elgoibar",
+                    "Orio",
+                    "Zarautz",
+                    "Eibar",
+                    "Eskoriatza",
+                    "Mendaro",
+                    "Oria",
+                    "Zumaia",
+                    "Usurbil",
+                    "Urnieta",
+                    "Getaria",
+                    "Lasarte",
+                    "Deba",
+                    "Hernani",
+                    "Mutriku",
+                    "Astigarraga",
+                    "Donostia / San Sebastián",
+                    "Pasaia",
+                    "Errenteria",
+                    "Lezo",
+                    "Irun",
+                    "Hondarribia"
+                  ]
+                },
+                "percent": 17.2,
+                "percentWhenSurcharged": 29.61,
+                "distanceOnly": true
+              }
+            ],
+            "note": "베아사인·오르디시아·라스카오·아타운(고이에리) 택시의 2027년 요금입니다(바스크 물가위원회 2026년 12월 9일 승인, 관보 249호, 2027년 1월 1일 시행, 부가세 포함). 낮 07~22시는 기본 4.67유로, km당 1.46유로, 대기 시간당 27.95유로입니다. 밤 22~07시와 토·일요일·공휴일은 기본 4.67유로, km당 2.33유로, 시간당 43.92유로입니다. 12월 24·31일에도 비싼 요금입니다. 다른 시·읍으로 나가면 경계부터 시외 요금(편도 km당 약 1.72유로)으로 계산합니다. 시외 요금은 출발할 때부터 매기기도 해서 실제로는 더 나올 수 있습니다.",
+            "source": "https://www.euskadi.eus/bopv2/datos/2026/12/2605478a.pdf"
+          }
+        }
       ]
     },
     {
@@ -309729,10 +310792,6 @@
           "Legazpi",
           "Legazpia"
         ]
-      },
-      "review": {
-        "on": "2027-01-07",
-        "why": "바스크 2027년 시내 요금 고시 확인(2026년 요금도 1월 1일 시행)"
       },
       "beyond": [
         {
@@ -309826,6 +310885,141 @@
           "percentWhenSurcharged": 38.47,
           "distanceOnly": true
         }
+      ],
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "baseFare": 4.5258,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 7.03,
+                "fare": 0.01
+              }
+            ],
+            "timeUnitSec": 1.33,
+            "timeFare": 0.01,
+            "slowSpeedKmh": 19.1,
+            "surcharges": [
+              {
+                "name": "Tarifa 2 (noche)",
+                "startHour": 22,
+                "endHour": 7,
+                "percent": 59.49,
+                "baseFare": 4.5258,
+                "timePercent": 57.19
+              },
+              {
+                "name": "Tarifa 2 (sábados, domingos y festivos)",
+                "startHour": 7,
+                "endHour": 22,
+                "percent": 59.49,
+                "baseFare": 4.5258,
+                "days": [
+                  0,
+                  6
+                ],
+                "timePercent": 57.19
+              }
+            ],
+            "beyond": [
+              {
+                "name": "Tarifa interurbana",
+                "where": {
+                  "regions": [
+                    "Andalusia",
+                    "Andalucía",
+                    "Aragon",
+                    "Aragón",
+                    "Asturias",
+                    "Principality of Asturias",
+                    "Principado de Asturias",
+                    "Cantabria",
+                    "Castilla-La Mancha",
+                    "Castile-La Mancha",
+                    "Castile–La Mancha",
+                    "Castille-La Mancha",
+                    "Castile and León",
+                    "Castile and Leon",
+                    "Castilla y León",
+                    "Catalonia",
+                    "Catalunya",
+                    "Cataluña",
+                    "Extremadura",
+                    "Galicia",
+                    "Galiza",
+                    "Community of Madrid",
+                    "Comunidad de Madrid",
+                    "Region of Murcia",
+                    "Región de Murcia",
+                    "Navarre",
+                    "Navarra",
+                    "Nafarroa",
+                    "La Rioja",
+                    "Valencian Community",
+                    "Comunidad Valenciana",
+                    "Comunitat Valenciana"
+                  ],
+                  "subregions": [
+                    "Álava",
+                    "Araba",
+                    "Alava",
+                    "Biscay",
+                    "Bizkaia",
+                    "Vizcaya"
+                  ],
+                  "cities": [
+                    "Oñati",
+                    "Bergara",
+                    "Segura",
+                    "Idiazabal",
+                    "Beasain",
+                    "Olaberria",
+                    "Azkoitia",
+                    "Azpeitia",
+                    "Arrasate / Mondragón",
+                    "Ataun",
+                    "Legorreta",
+                    "Aretxabaleta",
+                    "Eibar",
+                    "Elgoibar",
+                    "Eskoriatza",
+                    "Mendaro",
+                    "Tolosa",
+                    "Asteasu",
+                    "Irura",
+                    "Deba",
+                    "Zumaia",
+                    "Villabona",
+                    "Mutriku",
+                    "Zarautz",
+                    "Getaria",
+                    "Orio",
+                    "Andoain",
+                    "Usurbil",
+                    "Oria",
+                    "Lasarte",
+                    "Urnieta",
+                    "Hernani",
+                    "Astigarraga",
+                    "Donostia / San Sebastián",
+                    "Pasaia",
+                    "Errenteria",
+                    "Lezo",
+                    "Irun",
+                    "Hondarribia"
+                  ]
+                },
+                "percent": 20.62,
+                "percentWhenSurcharged": 33.4,
+                "distanceOnly": true
+              }
+            ],
+            "note": "수마라가·레가스피 택시의 2027년 요금입니다(바스크 물가위원회 2026년 12월 9일 승인, 관보 249호, 2027년 1월 1일 시행, 부가세 포함). 낮 07~22시는 기본 4.53유로, km당 1.42유로, 대기 시간당 27.15유로입니다. 밤 22~07시와 토·일요일·공휴일은 기본 4.53유로, km당 2.27유로, 시간당 42.69유로입니다. 12월 24·31일에도 비싼 요금입니다. 다른 시·읍으로 나가면 경계부터 시외 요금(편도 km당 약 1.72유로)으로 계산합니다. 시외 요금은 출발할 때부터 매기기도 해서 실제로는 더 나올 수 있습니다.",
+            "source": "https://www.euskadi.eus/bopv2/datos/2026/12/2605478a.pdf"
+          }
+        }
       ]
     },
     {
@@ -309893,10 +311087,6 @@
           "Getaria",
           "Aia"
         ]
-      },
-      "review": {
-        "on": "2027-01-07",
-        "why": "바스크 2027년 시내 요금 고시 확인(2026년 요금도 1월 1일 시행)"
       },
       "beyond": [
         {
@@ -309987,6 +311177,138 @@
           "percentWhenSurcharged": 31.27,
           "distanceOnly": true
         }
+      ],
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "baseFare": 7.0238,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 6.67,
+                "fare": 0.01
+              }
+            ],
+            "timeUnitSec": 1.26,
+            "timeFare": 0.01,
+            "slowSpeedKmh": 19.1,
+            "surcharges": [
+              {
+                "name": "Tarifa 2 (noche)",
+                "startHour": 22,
+                "endHour": 7,
+                "percent": 59.49,
+                "baseFare": 8.361,
+                "timePercent": 63.23
+              },
+              {
+                "name": "Tarifa 2 (sábados, domingos y festivos)",
+                "startHour": 7,
+                "endHour": 22,
+                "percent": 59.49,
+                "baseFare": 8.361,
+                "days": [
+                  0,
+                  6
+                ],
+                "timePercent": 63.23
+              }
+            ],
+            "beyond": [
+              {
+                "name": "Tarifa interurbana",
+                "where": {
+                  "regions": [
+                    "Andalusia",
+                    "Andalucía",
+                    "Aragon",
+                    "Aragón",
+                    "Asturias",
+                    "Principality of Asturias",
+                    "Principado de Asturias",
+                    "Cantabria",
+                    "Castilla-La Mancha",
+                    "Castile-La Mancha",
+                    "Castile–La Mancha",
+                    "Castille-La Mancha",
+                    "Castile and León",
+                    "Castile and Leon",
+                    "Castilla y León",
+                    "Catalonia",
+                    "Catalunya",
+                    "Cataluña",
+                    "Extremadura",
+                    "Galicia",
+                    "Galiza",
+                    "Community of Madrid",
+                    "Comunidad de Madrid",
+                    "Region of Murcia",
+                    "Región de Murcia",
+                    "Navarre",
+                    "Navarra",
+                    "Nafarroa",
+                    "La Rioja",
+                    "Valencian Community",
+                    "Comunidad Valenciana",
+                    "Comunitat Valenciana"
+                  ],
+                  "subregions": [
+                    "Álava",
+                    "Araba",
+                    "Alava",
+                    "Biscay",
+                    "Bizkaia",
+                    "Vizcaya"
+                  ],
+                  "cities": [
+                    "Usurbil",
+                    "Asteasu",
+                    "Azpeitia",
+                    "Deba",
+                    "Lasarte",
+                    "Oria",
+                    "Andoain",
+                    "Azkoitia",
+                    "Villabona",
+                    "Mutriku",
+                    "Mendaro",
+                    "Irura",
+                    "Urnieta",
+                    "Hernani",
+                    "Donostia / San Sebastián",
+                    "Tolosa",
+                    "Elgoibar",
+                    "Astigarraga",
+                    "Pasaia",
+                    "Legorreta",
+                    "Errenteria",
+                    "Zumarraga",
+                    "Lezo",
+                    "Eibar",
+                    "Beasain",
+                    "Bergara",
+                    "Olaberria",
+                    "Idiazabal",
+                    "Ataun",
+                    "Segura",
+                    "Irun",
+                    "Oñati",
+                    "Hondarribia",
+                    "Arrasate / Mondragón",
+                    "Aretxabaleta",
+                    "Eskoriatza"
+                  ]
+                },
+                "percent": 14.4,
+                "percentWhenSurcharged": 26.52,
+                "distanceOnly": true
+              }
+            ],
+            "note": "사라우츠·수마이아·오리오·헤타리아·아이아(우롤라코스타) 택시의 2027년 요금입니다(바스크 물가위원회 2026년 12월 9일 승인, 관보 249호, 2027년 1월 1일 시행, 부가세 포함). 낮 07~22시는 기본 7.02유로(1.5km 포함), km당 1.50유로, 대기 시간당 28.63유로입니다. 밤 22~07시와 토·일요일·공휴일은 기본 8.36유로, km당 2.39유로, 시간당 46.73유로입니다. 12월 24·31일에도 비싼 요금입니다. 다른 시·읍으로 나가면 경계부터 시외 요금(편도 km당 약 1.72유로)으로 계산합니다. 시외 요금은 출발할 때부터 매기기도 해서 실제로는 더 나올 수 있습니다.",
+            "source": "https://www.euskadi.eus/bopv2/datos/2026/12/2605478a.pdf"
+          }
+        }
       ]
     },
     {
@@ -310053,10 +311375,6 @@
           "Beizama",
           "Zestoa"
         ]
-      },
-      "review": {
-        "on": "2027-01-07",
-        "why": "바스크 2027년 시내 요금 고시 확인(2026년 요금도 1월 1일 시행)"
       },
       "beyond": [
         {
@@ -310149,6 +311467,140 @@
           "percentWhenSurcharged": 34.87,
           "distanceOnly": true
         }
+      ],
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "baseFare": 4.6481,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 6.82,
+                "fare": 0.01
+              }
+            ],
+            "timeUnitSec": 1.29,
+            "timeFare": 0.01,
+            "slowSpeedKmh": 19.1,
+            "surcharges": [
+              {
+                "name": "Tarifa 2 (noche)",
+                "startHour": 22,
+                "endHour": 7,
+                "percent": 59.5,
+                "baseFare": 4.6898,
+                "timePercent": 57.19
+              },
+              {
+                "name": "Tarifa 2 (sábados, domingos y festivos)",
+                "startHour": 7,
+                "endHour": 22,
+                "percent": 59.5,
+                "baseFare": 4.6898,
+                "days": [
+                  0,
+                  6
+                ],
+                "timePercent": 57.19
+              }
+            ],
+            "beyond": [
+              {
+                "name": "Tarifa interurbana",
+                "where": {
+                  "regions": [
+                    "Andalusia",
+                    "Andalucía",
+                    "Aragon",
+                    "Aragón",
+                    "Asturias",
+                    "Principality of Asturias",
+                    "Principado de Asturias",
+                    "Cantabria",
+                    "Castilla-La Mancha",
+                    "Castile-La Mancha",
+                    "Castile–La Mancha",
+                    "Castille-La Mancha",
+                    "Castile and León",
+                    "Castile and Leon",
+                    "Castilla y León",
+                    "Catalonia",
+                    "Catalunya",
+                    "Cataluña",
+                    "Extremadura",
+                    "Galicia",
+                    "Galiza",
+                    "Community of Madrid",
+                    "Comunidad de Madrid",
+                    "Region of Murcia",
+                    "Región de Murcia",
+                    "Navarre",
+                    "Navarra",
+                    "Nafarroa",
+                    "La Rioja",
+                    "Valencian Community",
+                    "Comunidad Valenciana",
+                    "Comunitat Valenciana"
+                  ],
+                  "subregions": [
+                    "Álava",
+                    "Araba",
+                    "Alava",
+                    "Biscay",
+                    "Bizkaia",
+                    "Vizcaya"
+                  ],
+                  "cities": [
+                    "Zumarraga",
+                    "Elgoibar",
+                    "Mendaro",
+                    "Zumaia",
+                    "Zarautz",
+                    "Asteasu",
+                    "Bergara",
+                    "Deba",
+                    "Getaria",
+                    "Legorreta",
+                    "Beasain",
+                    "Orio",
+                    "Eibar",
+                    "Tolosa",
+                    "Irura",
+                    "Mutriku",
+                    "Villabona",
+                    "Olaberria",
+                    "Idiazabal",
+                    "Segura",
+                    "Oñati",
+                    "Andoain",
+                    "Usurbil",
+                    "Ataun",
+                    "Oria",
+                    "Arrasate / Mondragón",
+                    "Lasarte",
+                    "Urnieta",
+                    "Aretxabaleta",
+                    "Hernani",
+                    "Eskoriatza",
+                    "Donostia / San Sebastián",
+                    "Astigarraga",
+                    "Pasaia",
+                    "Errenteria",
+                    "Lezo",
+                    "Irun",
+                    "Hondarribia"
+                  ]
+                },
+                "percent": 16.92,
+                "percentWhenSurcharged": 29.3,
+                "distanceOnly": true
+              }
+            ],
+            "note": "아스페이티아·아스코이티아·베이사마 택시의 2027년 요금입니다(바스크 물가위원회 2026년 12월 9일 승인, 관보 249호, 2027년 1월 1일 시행, 부가세 포함). 낮 07~22시는 기본 4.65유로, km당 1.47유로, 대기 시간당 28.01유로입니다. 밤 22~07시와 토·일요일·공휴일은 기본 4.69유로, km당 2.34유로, 시간당 44.03유로입니다. 12월 24·31일에도 비싼 요금입니다. 다른 시·읍으로 나가면 경계부터 시외 요금(편도 km당 약 1.72유로)으로 계산합니다. 시외 요금은 출발할 때부터 매기기도 해서 실제로는 더 나올 수 있습니다.",
+            "source": "https://www.euskadi.eus/bopv2/datos/2026/12/2605478a.pdf"
+          }
+        }
       ]
     },
     {
@@ -310215,10 +311667,6 @@
           "Zizurkil",
           "Alegia"
         ]
-      },
-      "review": {
-        "on": "2027-01-07",
-        "why": "바스크 2027년 시내 요금 고시 확인(2026년 요금도 1월 1일 시행)"
       },
       "beyond": [
         {
@@ -310311,6 +311759,140 @@
           "percentWhenSurcharged": 48.53,
           "distanceOnly": true
         }
+      ],
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "baseFare": 5.4009,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 7.54,
+                "fare": 0.01
+              }
+            ],
+            "timeUnitSec": 1.5,
+            "timeFare": 0.01,
+            "slowSpeedKmh": 18.13,
+            "surcharges": [
+              {
+                "name": "Tarifa 2 (noche)",
+                "startHour": 22,
+                "endHour": 7,
+                "percent": 52.11,
+                "baseFare": 6.0953,
+                "timePercent": 47.3
+              },
+              {
+                "name": "Tarifa 2 (sábados, domingos y festivos)",
+                "startHour": 7,
+                "endHour": 22,
+                "percent": 52.11,
+                "baseFare": 6.0953,
+                "days": [
+                  0,
+                  6
+                ],
+                "timePercent": 47.3
+              }
+            ],
+            "beyond": [
+              {
+                "name": "Tarifa interurbana",
+                "where": {
+                  "regions": [
+                    "Andalusia",
+                    "Andalucía",
+                    "Aragon",
+                    "Aragón",
+                    "Asturias",
+                    "Principality of Asturias",
+                    "Principado de Asturias",
+                    "Cantabria",
+                    "Castilla-La Mancha",
+                    "Castile-La Mancha",
+                    "Castile–La Mancha",
+                    "Castille-La Mancha",
+                    "Castile and León",
+                    "Castile and Leon",
+                    "Castilla y León",
+                    "Catalonia",
+                    "Catalunya",
+                    "Cataluña",
+                    "Extremadura",
+                    "Galicia",
+                    "Galiza",
+                    "Community of Madrid",
+                    "Comunidad de Madrid",
+                    "Region of Murcia",
+                    "Región de Murcia",
+                    "Navarre",
+                    "Navarra",
+                    "Nafarroa",
+                    "La Rioja",
+                    "Valencian Community",
+                    "Comunidad Valenciana",
+                    "Comunitat Valenciana"
+                  ],
+                  "subregions": [
+                    "Álava",
+                    "Araba",
+                    "Alava",
+                    "Biscay",
+                    "Bizkaia",
+                    "Vizcaya"
+                  ],
+                  "cities": [
+                    "Irura",
+                    "Asteasu",
+                    "Legorreta",
+                    "Andoain",
+                    "Beasain",
+                    "Oria",
+                    "Urnieta",
+                    "Usurbil",
+                    "Lasarte",
+                    "Olaberria",
+                    "Azpeitia",
+                    "Ataun",
+                    "Orio",
+                    "Hernani",
+                    "Zarautz",
+                    "Idiazabal",
+                    "Azkoitia",
+                    "Astigarraga",
+                    "Zumarraga",
+                    "Segura",
+                    "Getaria",
+                    "Donostia / San Sebastián",
+                    "Zumaia",
+                    "Errenteria",
+                    "Pasaia",
+                    "Lezo",
+                    "Bergara",
+                    "Mendaro",
+                    "Deba",
+                    "Elgoibar",
+                    "Oñati",
+                    "Mutriku",
+                    "Eibar",
+                    "Irun",
+                    "Arrasate / Mondragón",
+                    "Hondarribia",
+                    "Aretxabaleta",
+                    "Eskoriatza"
+                  ]
+                },
+                "percent": 29.32,
+                "percentWhenSurcharged": 43.01,
+                "distanceOnly": true
+              }
+            ],
+            "note": "톨로사·비야보나·시수르킬·알레히아 택시의 2027년 요금입니다(바스크 물가위원회 2026년 12월 9일 승인, 관보 249호, 2027년 1월 1일 시행, 부가세 포함). 낮 07~22시는 기본 5.40유로, km당 1.33유로, 대기 시간당 24.04유로입니다. 밤 22~07시와 토·일요일·공휴일은 기본 6.10유로, km당 2.02유로, 시간당 35.41유로입니다. 12월 24·31일에도 비싼 요금입니다. 다른 시·읍으로 나가면 경계부터 시외 요금(편도 km당 약 1.72유로)으로 계산합니다. 시외 요금은 출발할 때부터 매기기도 해서 실제로는 더 나올 수 있습니다.",
+            "source": "https://www.euskadi.eus/bopv2/datos/2026/12/2605478a.pdf"
+          }
+        }
       ]
     },
     {
@@ -310386,10 +311968,6 @@
           "Leioa",
           "Lejona"
         ]
-      },
-      "review": {
-        "on": "2027-01-07",
-        "why": "바스크 2027년 시내 요금 고시 확인(2026년 요금도 1월 1일 시행)"
       },
       "beyond": [
         {
@@ -310485,6 +312063,154 @@
           "percent": 18.01,
           "percentWhenSurcharged": 30.51,
           "distanceOnly": true
+        }
+      ],
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "baseFare": 7.22,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 6.49,
+                "fare": 0.01
+              }
+            ],
+            "timeUnitSec": 1.57,
+            "timeFare": 0.01,
+            "slowSpeedKmh": 14.89,
+            "surcharges": [
+              {
+                "name": "Tarifa 2 (noche)",
+                "startHour": 22,
+                "endHour": 7,
+                "percent": 10.57,
+                "baseFare": 7.86,
+                "timePercent": 30.21
+              },
+              {
+                "name": "Tarifa 2 (domingos y festivos)",
+                "startHour": 7,
+                "endHour": 22,
+                "percent": 10.57,
+                "baseFare": 7.86,
+                "days": [
+                  0
+                ],
+                "timePercent": 30.21
+              },
+              {
+                "name": "Tarifa 2 (sábados desde las 13 h)",
+                "startHour": 13,
+                "endHour": 22,
+                "percent": 10.57,
+                "baseFare": 7.86,
+                "days": [
+                  6
+                ],
+                "timePercent": 30.21
+              }
+            ],
+            "beyond": [
+              {
+                "name": "Tarifa interurbana",
+                "where": {
+                  "regions": [
+                    "Andalusia",
+                    "Andalucía",
+                    "Aragon",
+                    "Aragón",
+                    "Asturias",
+                    "Principality of Asturias",
+                    "Principado de Asturias",
+                    "Cantabria",
+                    "Castilla-La Mancha",
+                    "Castile-La Mancha",
+                    "Castile–La Mancha",
+                    "Castille-La Mancha",
+                    "Castile and León",
+                    "Castile and Leon",
+                    "Castilla y León",
+                    "Catalonia",
+                    "Catalunya",
+                    "Cataluña",
+                    "Extremadura",
+                    "Galicia",
+                    "Galiza",
+                    "Community of Madrid",
+                    "Comunidad de Madrid",
+                    "Region of Murcia",
+                    "Región de Murcia",
+                    "Navarre",
+                    "Navarra",
+                    "Nafarroa",
+                    "La Rioja",
+                    "Valencian Community",
+                    "Comunidad Valenciana",
+                    "Comunitat Valenciana"
+                  ],
+                  "subregions": [
+                    "Álava",
+                    "Araba",
+                    "Alava",
+                    "Gipuzkoa",
+                    "Guipúzcoa"
+                  ],
+                  "cities": [
+                    "Sestao",
+                    "Portugalete",
+                    "Erandio",
+                    "Barakaldo",
+                    "Santurtzi",
+                    "Getxo",
+                    "Berango",
+                    "Ortuella",
+                    "Sopela",
+                    "Landa",
+                    "Zierbena",
+                    "Bilbao",
+                    "Derio",
+                    "Santutxu",
+                    "Gatika",
+                    "Zamudio",
+                    "Elexalde",
+                    "Mungia",
+                    "Basauri",
+                    "Sopuerta",
+                    "Güeñes",
+                    "Arrigorriaga",
+                    "Zalla",
+                    "Zaratamo",
+                    "Galdakao",
+                    "Avellaneda",
+                    "Balmaseda",
+                    "Bermeo",
+                    "Amorebieta",
+                    "Axpe-San Bartolome",
+                    "Gernika-Lumo",
+                    "Mundaka",
+                    "Forua",
+                    "Zeanuri",
+                    "Ea",
+                    "Durango",
+                    "Urduña / Orduña",
+                    "Berriz",
+                    "Lekeitio",
+                    "Berriatua",
+                    "Ermua",
+                    "Elorrio",
+                    "Ondarroa"
+                  ]
+                },
+                "percent": 11.3,
+                "percentWhenSurcharged": 23.09,
+                "distanceOnly": true
+              }
+            ],
+            "note": "레이오아 택시의 2027년 요금입니다(바스크 물가위원회 2026년 12월 9일 승인, 관보 249호, 2027년 1월 1일 시행, 부가세 포함). 낮 07~22시는 기본 7.22유로(1.5km 포함), km당 1.54유로, 대기 시간당 22.94유로입니다. 밤 22~07시와 토요일 13시 이후, 일요일·공휴일은 기본 7.86유로, km당 1.70유로, 시간당 29.87유로입니다. 다른 시·읍으로 나가면 경계부터 시외 요금(편도 km당 약 1.72유로)으로 계산합니다. 시외 요금은 출발할 때부터 매기기도 해서 실제로는 더 나올 수 있습니다.",
+            "source": "https://www.euskadi.eus/bopv2/datos/2026/12/2605478a.pdf"
+          }
         }
       ]
     },
