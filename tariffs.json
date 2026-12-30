@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 809,
+  "version": 810,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -124153,7 +124153,7 @@
       "symbol": "€",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 5,
+      "baseFare": 3.5,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
@@ -124168,26 +124168,25 @@
       "minFare": 7,
       "surcharges": [
         {
+          "name": "Notturno 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "flat": 3
+        },
+        {
           "name": "Festivo",
           "startHour": 6,
           "endHour": 22,
           "days": [
             0
           ],
-          "baseFare": 6,
           "flat": 2
-        },
-        {
-          "name": "Supplemento notturno 22-6",
-          "startHour": 22,
-          "endHour": 6,
-          "flat": 3
         }
       ],
-      "note": "몬탈치노 택시 요금(참고용)입니다(2026-03-19 기준). 기본 5유로, km당 1.50유로, 대기 시간당 20유로, 최저 7유로입니다. 22~6시 3유로 추가 / 일요일 6~22시 기본 6유로, 2유로 추가. 공식 요금표를 확인하지 못해 실제와 다를 수 있습니다. 몬탈치노 택시 요금의 참고용 값입니다. 시가 새 택시 면허 3대를 내면서 제안한 요금 체계로, 2026년 3월 이탈리아 교통규제청 의견서에 실려 있습니다(최종 확정본은 확인하지 못했습니다): 기본 5유로(공휴일 6유로), 시내 km당 1.50유로, 대기 시간당 20유로, 최저 7유로. 밤 22~6시는 3유로, 공휴일은 2유로가 더 붙습니다. 시 밖은 km당 1.70유로입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
-      "source": "https://www.autorita-trasporti.it/wp-content/uploads/2026/03/Parere-n.-19_2026_signed.pdf",
-      "effective": "2026-03-19",
-      "confidence": "low",
+      "note": "몬탈치노 시의 택시 요금표입니다(시 사이트에 올라 있는 표, 날짜 표시 없음): 기본 3.50유로, 시내 km당 1.50유로, 시내 표지판 밖은 km당 1.70유로, 대기 시간당 20유로, 최저 7유로. 밤 22~6시는 3유로, 공휴일은 2유로가 더 붙고 둘은 겹치지 않습니다. 시는 처음에 기본 5유로(공휴일 6유로)를 제안했지만, 2026년 3월 교통규제청이 낮추라는 의견을 내 3.50유로로 정했습니다. 다섯 번째 승객과 큰 짐은 1유로, 큰 개와 눈길은 2유로가 더 붙고, 50km를 넘으면 부가세 10%가 더해집니다(반영하지 않음). 몬탈치노 주민은 30%를 깎아 줍니다.",
+      "source": "https://montalcino-api.municipiumapp.it/s3/4225/allegati/taxi/taxi-tariffe-montalcino.pdf",
+      "effective": "2026",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Tuscany",
@@ -124286,7 +124285,8 @@
           "distanceOnly": true
         }
       ],
-      "verified": "2026-12-22"
+      "verified": "2026-12-22",
+      "source2": "https://www.autorita-trasporti.it/wp-content/uploads/2026/03/Parere-n.-19_2026_signed.pdf"
     },
     {
       "id": "IT-MARSCIANO",
@@ -171643,7 +171643,7 @@
       "timeFare": 0.33,
       "slowSpeedKmh": 17.4,
       "surcharges": [],
-      "note": "로스앤젤레스시(LADOT) 허가 택시의 미터 요금으로, LADOT '2023 개정 요금표' 기준입니다(정확한 시행일은 확인하지 못함). LAX 출발 추가금 $4.00, LAX 출발 최소요금 $16.50, LAX–다운타운 정액 $51.15는 반영하지 않았습니다. 2026년 12월 24일 LADOT 원문(기본 3.10달러로 첫 1/9마일, 1/9마일마다 0.33달러, 대기 37초마다 0.33달러)과 다시 대조했고, LADOT 택시 자료 목록에 이보다 새 요금표는 없습니다. 2025년 9월 시 택시위원회가 요금 인상안을 표결에 올린 기록이 있지만 시행 여부는 확인하지 못했습니다. 이미 올랐다면 표시보다 조금 더 나올 수 있습니다. 공식 기본 거리는 178.82m이고, 그 거리를 넘는 순간 첫 구간 요금이 바로 오릅니다(조례·요금표의 \"남는 거리도 한 구간\" 규정). 앱도 같은 때에 오르도록 계산용 거리를 맞춰 두었습니다.",
+      "note": "로스앤젤레스시(LADOT) 허가 택시의 미터 요금으로, LADOT '2023 개정 요금표' 기준입니다(정확한 시행일은 확인하지 못함). LAX 출발 추가금 $4.00, LAX 출발 최소요금 $16.50, LAX–다운타운 정액 $51.15는 반영하지 않았습니다. 2026년 12월 24일 LADOT 원문(기본 3.10달러로 첫 1/9마일, 1/9마일마다 0.33달러, 대기 37초마다 0.33달러)과 다시 대조했고, LADOT 택시 자료 목록에 이보다 새 요금표는 없습니다. 2025년 9월 시 택시위원회가 인상안(기본 3.65달러, 마일당 3.51달러, 대기 분당 0.63달러, LAX–다운타운 60.35달러)을 표결했고 10월에 공고했다는 기록이 있지만, 시 요금표와 택시 회사 공시는 2026년 12월에도 예전 금액 그대로입니다. 이미 오른 택시라면 표시보다 약 18% 더 나올 수 있으니 차 안의 요금표를 확인하세요. 공식 기본 거리는 178.82m이고, 그 거리를 넘는 순간 첫 구간 요금이 바로 오릅니다(조례·요금표의 \"남는 거리도 한 구간\" 규정). 앱도 같은 때에 오르도록 계산용 거리를 맞춰 두었습니다.",
       "source": "https://ladot.lacity.gov/sites/default/files/documents/taxicab-rates-2023.pdf",
       "verified": "2026-12-22",
       "confidence": "high",
@@ -171693,7 +171693,11 @@
         ]
       },
       "population": 12800000,
-      "includedM": 178.82
+      "includedM": 178.82,
+      "review": {
+        "on": "2027-02-01",
+        "why": "2025-10 공고된 미터 인상(3.65/3.51)이 시행됐는지 LADOT 요금표 다시 확인"
+      }
     },
     {
       "id": "US-CHICAGO",
@@ -253611,11 +253615,20 @@
       "timeUnitSec": 0.9,
       "timeFare": 0.01,
       "slowSpeedKmh": 10,
-      "surcharges": [],
-      "note": "지우르지우 택시 요금입니다(참고용): 2024년 10월부터 km당 4레우입니다. 기본 4레우와 대기 시간당 40레우는 루마니아에서 흔한 방식(km 요금과 같음, 시간당 10배)으로 어림했습니다. 밤에는 더 비쌉니다. 2026년에 km당 5레우로 올리는 안이 나왔지만 통과됐는지 확인하지 못했습니다. 차 문에 적힌 값을 확인하세요.",
+      "surcharges": [
+        {
+          "name": "Tarif de noapte 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "timePercent": 50,
+          "baseFare": 6
+        }
+      ],
+      "note": "지우르지우 택시 요금입니다(참고용): 2024년 10월부터 km당 4레우입니다. 기본 4레우와 대기 시간당 40레우는 루마니아에서 흔한 방식(km 요금과 같음, 시간당 10배)으로 어림했습니다. 밤에는 km당 6레우입니다(현지 택시 회사 공시, 밤 시간은 루마니아 표준인 22~6시로 넣음). 밤 기본과 대기도 같은 비율로 어림했습니다. 2026년에 km당 5레우로 올리는 안이 나왔지만 통과됐는지 확인하지 못했습니다. 차 문에 적힌 값을 확인하세요.",
       "source": "https://giurgiu-tribune.ro/taximetristii-din-giurgiu-cer-majorarea-tarifului-proiectul-a-intrat-in-dezbatere-publica/",
       "effective": "2024-10",
-      "verified": "2026-12-21",
+      "verified": "2026-12-22",
       "confidence": "low",
       "match": {
         "regions": [
@@ -253630,7 +253643,8 @@
       "review": {
         "on": "2027-01-20",
         "why": "지우르지우 5레우 인상안(111/2026) 통과 여부"
-      }
+      },
+      "source2": "https://taxigiurgiu.ro/deplasari-si-preturi/"
     },
     {
       "id": "RS-KRUSEVAC",
