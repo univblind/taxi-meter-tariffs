@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 812,
+  "version": 813,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -194926,9 +194926,9 @@
       "timeFare": 0.1,
       "slowSpeedKmh": 19.31,
       "surcharges": [],
-      "note": "오클랜드는 택시 요금이 자율화되어 회사마다 다릅니다. 여기서는 가장 큰 회사인 오클랜드 코옵 택시(Auckland Co-op Taxis)의 요금(기본 3.00달러, km당 2.95달러, 대기 분당 0.95달러)을 썼으며, 오클랜드 교통국(AT)이 2026년 10월 28일 갱신한 운영사 요금표 기준입니다. 다른 회사는 훨씬 비싸거나 쌀 수 있고(예: Corporate Cabs 기본 7.00달러·km당 약 4.15달러), 공항 출발 요금·카드 수수료·전화 예약료는 반영하지 않았습니다.",
+      "note": "오클랜드는 택시 요금이 자율화되어 회사마다 다릅니다. 여기서는 가장 큰 회사인 오클랜드 코옵 택시(Auckland Co-op Taxis)의 요금(기본 3.00달러, km당 2.95달러, 대기 분당 0.95달러)을 썼으며, 오클랜드 교통국(AT)이 2026년 12월 16일 갱신한 운영사 요금표 기준입니다. 다른 회사는 훨씬 비싸거나 쌀 수 있고(예: Corporate Cabs 기본 7.00달러·km당 약 4.15달러), 공항 출발 요금·카드 수수료·전화 예약료는 반영하지 않았습니다.",
       "source": "https://at.govt.nz/bus-train-ferry/accessible-travel/total-mobility-scheme/total-mobility-taxi-operators-fares",
-      "verified": "2026-11-21",
+      "verified": "2026-12-22",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -194937,7 +194937,6 @@
         ],
         "exclude": [
           "Waiheke Island",
-          "Pukekohe",
           "Warkworth",
           "Hamilton"
         ]
@@ -285227,7 +285226,7 @@
           "flat": 5
         }
       ],
-      "note": "블록아일랜드(뉴쇼럼 타운)가 정한 2025년 택시 요금입니다: 1명 기본 11달러, 구역 경계를 넘을 때마다 2달러, 추가 승객(6세 이상) 1명당 3달러, 대기 1분 1달러, 새벽 2~5시 5달러 추가, 비포장도로 최대 6달러 추가. 공식 정액 예(올드하버 출발): 뉴하버 11달러, 웨스트비치 17달러, 세틀러스록 19달러. 앱은 구역 대신 거리로 어림하니 정액표를 따르세요. 세금 7%가 들어 있습니다. 정액이라 신호에 서 있는 시간은 요금에 넣지 않았습니다. 따로 기다리게 하면 위 대기 요금이 붙습니다.",
+      "note": "블록아일랜드(뉴쇼럼 타운)가 정한 2025년 택시 요금입니다: 1명 기본 11달러, 구역 경계를 넘을 때마다 2달러, 추가 승객(6세 이상) 1명당 3달러, 대기 1분 1달러, 새벽 2~5시 5달러 추가, 비포장도로 최대 6달러 추가. 공식 정액 예(올드하버 출발): 뉴하버 11달러, 웨스트비치 17달러, 세틀러스록 19달러. 앱은 구역 대신 거리로 어림하니 정액표를 따르세요. 세금 7%가 들어 있습니다. 정액이라 신호에 서 있는 시간은 요금에 넣지 않았습니다. 따로 기다리게 하면 위 대기 요금이 붙습니다. 2026년 12월 9일 택시위원회가 구역당 추가 요금을 2달러에서 3달러로 올리는 안을 냈으며 아직 확정되지 않았습니다.",
       "source": "https://www.newshorehamri.gov/DocumentCenter/View/2070/Taxi-Rates",
       "verified": "2026-12-22",
       "confidence": "medium",
@@ -285241,6 +285240,10 @@
           "Block Island"
         ],
         "exclude": []
+      },
+      "review": {
+        "on": "2027-02-10",
+        "why": "블록아일랜드 구역 추가 2→3달러 등 인상안: 면허자 의견 2월 1일까지, 그 뒤 타운 의회 결정"
       }
     },
     {
@@ -324669,6 +324672,693 @@
       "review": {
         "on": "2027-02-10",
         "why": "바헤이라스 새 택시 요금 결정 확인"
+      }
+    },
+    {
+      "country": "US",
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "verified": "2026-12-22",
+      "effective": "2026-07",
+      "id": "US-NOME",
+      "region": "노메",
+      "regionEn": "NOME",
+      "population": 3699,
+      "lat": 64.5011,
+      "lng": -165.4064,
+      "radiusKm": 15,
+      "baseFare": 6,
+      "baseDistanceM": 2500,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 1600,
+          "fare": 2
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "알래스카주 노메에는 미터 요금이 없습니다. 2026년 7월 영업을 시작한 택시 회사(Bootz & Co.)가 지역 방송에 밝힌 정액입니다: 시내 6달러, 공항 8달러, 시 밖(노메벨츠 학교 등) 10달러. 앱은 2.5km까지 6달러로 하고 그 뒤 거리에 따라 공항·시외 요금에 맞춰 어림합니다. 정액을 기준으로 보세요.",
+      "source": "https://knom.org/2026/07/06/nome-finally-has-a-new-taxicab-operator/",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Alaska",
+          "AK"
+        ],
+        "cities": [
+          "Nome"
+        ]
+      }
+    },
+    {
+      "country": "US",
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "verified": "2026-12-22",
+      "effective": "2023-05-01",
+      "id": "US-UTQIAGVIK",
+      "region": "우트키아비크(배로)",
+      "regionEn": "UTQIAGVIK (BARROW)",
+      "population": 4927,
+      "lat": 71.2906,
+      "lng": -156.7886,
+      "radiusKm": 15,
+      "baseFare": 8,
+      "baseDistanceM": 4000,
+      "distanceTiers": [
+        {
+          "uptoM": 6000,
+          "unitM": 500,
+          "fare": 3
+        },
+        {
+          "uptoM": null,
+          "unitM": 1000,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "우트키아비크(옛 이름 배로) 시가 정한 택시 정액표입니다(2023년 5월 1일 시행): 배로·브라우어빌 시내 편도 8달러, 배로에서 아게악 거리 9달러, 날(NARL)·프레시워터 호수 20달러, 배로에서 가스전 22달러. 왕복은 두 배입니다. 어르신과 장애인은 편도 5달러, 추가 승객 2달러, 중간에 서면 2달러가 더해집니다. 전세는 30분 60달러, 1시간 100달러입니다. 앱은 4km까지 8달러, 6km 안팎부터 20달러로 어림합니다. 그 뒤 새 요금표는 찾지 못했습니다.",
+      "source": "https://www.utqiagvik.us/wp-content/uploads/2023/05/Taxicab-Fee-Schedule.pdf",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Alaska",
+          "AK"
+        ],
+        "cities": [
+          "Utqiagvik",
+          "Utqiaġvik",
+          "Barrow",
+          "Browerville"
+        ]
+      }
+    },
+    {
+      "country": "US",
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "verified": "2026-12-22",
+      "id": "US-SITKA",
+      "region": "싯카",
+      "regionEn": "SITKA",
+      "population": 8458,
+      "lat": 57.0531,
+      "lng": -135.33,
+      "radiusKm": 20,
+      "baseFare": 6,
+      "baseDistanceM": 1750,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 73,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "싯카 시 경찰이 공시한 택시 요금표로 어림한 값입니다. 목적지마다 정해진 기본요금에 기름값에 따른 할증 20~35%와 판매세 5~6%(4~9월 6%)가 붙습니다. 할증 25%와 세금 5%를 더하면 시내 가까운 곳 약 6달러, 공항에서 시내 약 9.20달러, 페리 터미널 약 19달러입니다. 기다리는 요금은 3분 뒤부터 1분에 약 1달러, 추가 승객은 약 0.65달러이며 반영하지 않았습니다. 시내 10달러, 시내와 공항 사이 12달러로 바꾸는 구역 정액제 조례안이 시의회에 올라가 있으나 2026년 11월까지 결정되지 않았습니다.",
+      "source": "https://www.cityofsitka.com/files/assets/sitka/v/1/spd/spd-forms/taxi-cab-fare-rates.pdf",
+      "source2": "https://alaskanews.com/c/alaska-news/sitka-moves-to-fix-its-late-night-ride-problem",
+      "confidence": "medium",
+      "review": {
+        "on": "2027-02-01",
+        "why": "싯카 구역 정액제 조례 2026-20 결정 여부(시내 10, 공항 12, 페리 30달러, 밤 5달러 추가)"
+      },
+      "match": {
+        "regions": [
+          "Alaska",
+          "AK"
+        ],
+        "cities": [
+          "Sitka"
+        ]
+      }
+    },
+    {
+      "country": "US",
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "verified": "2026-12-22",
+      "id": "US-HOMER",
+      "region": "호머",
+      "regionEn": "HOMER",
+      "population": 5522,
+      "lat": 59.6425,
+      "lng": -151.5483,
+      "radiusKm": 20,
+      "baseFare": 8,
+      "baseDistanceM": 3219,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 40.23,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "알래스카주 호머는 시가 정한 택시 요금을 찾지 못해, 현지 택시 회사(Bayside Taxi)가 홈페이지에 공시한 요금을 넣었습니다: 1마일(약 1.6km)에 4달러, 최소 2마일 값인 8달러부터. 다른 회사는 요금이 다를 수 있으니 타기 전에 확인하세요.",
+      "source": "https://www.baysidetaxiak.com/services",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Alaska",
+          "AK"
+        ],
+        "cities": [
+          "Homer",
+          "Kachemak",
+          "Diamond Ridge",
+          "Fritz Creek"
+        ]
+      }
+    },
+    {
+      "country": "US",
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "verified": "2026-12-22",
+      "effective": "2023",
+      "id": "US-SEWARD-AK",
+      "region": "수어드",
+      "regionEn": "SEWARD",
+      "population": 2717,
+      "lat": 60.1042,
+      "lng": -149.4422,
+      "radiusKm": 15,
+      "baseFare": 6,
+      "baseDistanceM": 3219,
+      "distanceTiers": [
+        {
+          "uptoM": 3319,
+          "unitM": 100,
+          "fare": 8.6
+        },
+        {
+          "uptoM": null,
+          "unitM": 27.93,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 10,
+      "surcharges": [],
+      "note": "알래스카주 수어드 택시 회사(Golden Cab)가 홈페이지에 공시한 요금입니다(2023년 여름 표): 시내 2마일(약 3.2km)까지는 정액 6달러(승객 2명, 큰 가방 4개까지). 그보다 멀면 기본 2.75달러에 1마일마다 2.75달러와 1분마다 1.25달러가 함께 붙습니다. 앱은 시속 40km로 달린다고 보고 거리로 바꿔 계산합니다. 대기는 1분에 1달러이고, 앵커리지까지는 정액 295달러입니다. 여름 뒤 오른 값이 있을 수 있으니 타기 전에 확인하세요.",
+      "source": "https://www.goldencabak.com/services/taxi-fee-rates",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Alaska",
+          "AK"
+        ],
+        "cities": [
+          "Seward",
+          "Lowell Point",
+          "Bear Creek"
+        ]
+      }
+    },
+    {
+      "country": "US",
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "verified": "2026-12-22",
+      "id": "US-PETERSBURG-AK",
+      "region": "피터즈버그(알래스카)",
+      "regionEn": "PETERSBURG",
+      "population": 3398,
+      "lat": 56.8125,
+      "lng": -132.9556,
+      "radiusKm": 15,
+      "baseFare": 8,
+      "baseDistanceM": 1609,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 40.23,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "알래스카주 피터즈버그의 택시 회사(L&L Taxi & Tours)가 홈페이지에 공시한 요금입니다: 시내에서 타면 8달러(첫 1마일, 약 1.6km 포함), 그 뒤 1마일마다 4달러. 공항과 페리 선착장은 태우러 가거나 내려 줄 때 정액 20달러입니다. 시가 정한 요금은 찾지 못했습니다. 다른 회사는 다를 수 있으니 타기 전에 확인하세요.",
+      "source": "https://www.lltaxitours.com/blank-1",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Alaska",
+          "AK"
+        ],
+        "cities": [
+          "Petersburg"
+        ]
+      }
+    },
+    {
+      "country": "US",
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "verified": "2026-12-22",
+      "effective": "2016",
+      "id": "US-VALDEZ-AK",
+      "region": "밸디즈",
+      "regionEn": "VALDEZ",
+      "population": 3985,
+      "lat": 61.1308,
+      "lng": -146.3483,
+      "radiusKm": 20,
+      "baseFare": 7,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 765,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "알래스카주 밸디즈 택시 요금(참고용)입니다. 2016년 지역 교통 계획서에 나온 편도 값으로 어림했습니다: 시내 7달러, 시 경계(10마일, 약 16km)까지 24달러. 10년 전 값이고 새 요금표를 찾지 못했으니 실제로는 더 비쌀 수 있습니다. 타기 전에 값을 확인하세요.",
+      "source": "https://dot.alaska.gov/transit/pub/CoorPlan-Valdez.pdf",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Alaska",
+          "AK"
+        ],
+        "cities": [
+          "Valdez"
+        ]
+      }
+    },
+    {
+      "country": "NZ",
+      "currency": "NZD",
+      "symbol": "$",
+      "decimals": 2,
+      "verified": "2026-12-22",
+      "id": "NZ-WAIHEKE",
+      "region": "와이헤케섬",
+      "regionEn": "WAIHEKE ISLAND",
+      "population": 9140,
+      "lat": -36.7982,
+      "lng": 175.0402,
+      "radiusKm": 14,
+      "baseFare": 6.8,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 18.18,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 2.5,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 15,
+      "surcharges": [],
+      "note": "와이헤케섬 택시 회사(Waiheke Island Taxis)의 요금입니다. 오클랜드 교통국(AT)이 2026년 12월 16일 갱신한 운영사 요금표 기준으로 기본 6.80뉴질랜드 달러, km당 5.50입니다. 시속 15km보다 느리거나 서 있으면 1분에 2.40이 붙습니다. 공휴일과 12월 31일, 승객 7~9명은 km당 7.00이고 카드 결제는 4달러가 더해지며 반영하지 않았습니다. 회사 홈페이지에는 평일 저녁 7시 전에 km당 5.00이라고 적혀 있어 조금 덜 나올 수 있습니다. 오클랜드 시내 택시보다 훨씬 비쌉니다.",
+      "source": "https://at.govt.nz/bus-train-ferry/accessible-travel/total-mobility-scheme/total-mobility-taxi-operators-fares",
+      "source2": "https://waiheketaxi.co.nz/faqs/",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Auckland",
+          "Tāmaki Makaurau"
+        ],
+        "cities": [
+          "Waiheke Island",
+          "Waiheke",
+          "Oneroa",
+          "Ostend",
+          "Onetangi",
+          "Surfdale",
+          "Blackpool",
+          "Rocky Bay",
+          "Omiha"
+        ]
+      }
+    },
+    {
+      "country": "NZ",
+      "currency": "NZD",
+      "symbol": "$",
+      "decimals": 2,
+      "verified": "2026-12-22",
+      "id": "NZ-WARKWORTH",
+      "region": "워크워스",
+      "regionEn": "WARKWORTH",
+      "population": 6910,
+      "lat": -36.4,
+      "lng": 174.6667,
+      "radiusKm": 12,
+      "baseFare": 5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 28.57,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 17.14,
+      "surcharges": [
+        {
+          "name": "Night",
+          "startHour": 18,
+          "endHour": 7,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "percent": 14.29,
+          "timePercent": 0,
+          "baseFare": 5
+        },
+        {
+          "name": "Weekend",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            0,
+            6
+          ],
+          "percent": 14.29,
+          "timePercent": 0,
+          "baseFare": 5
+        },
+        {
+          "name": "Monday early",
+          "startHour": 0,
+          "endHour": 7,
+          "days": [
+            1
+          ],
+          "percent": 14.29,
+          "timePercent": 0,
+          "baseFare": 5
+        }
+      ],
+      "note": "워크워스 택시 회사(Warkworth Taxis)의 요금입니다. 오클랜드 교통국(AT)이 2026년 12월 16일 갱신한 운영사 요금표 기준으로 평일 오전 7시~오후 6시 기본 5뉴질랜드 달러에 km당 3.50, 평일 저녁·밤과 주말은 km당 4.00입니다. 대기는 1분에 1달러입니다. 공휴일 요금은 안내에 없습니다.",
+      "source": "https://at.govt.nz/bus-train-ferry/accessible-travel/total-mobility-scheme/total-mobility-taxi-operators-fares",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Auckland",
+          "Tāmaki Makaurau"
+        ],
+        "cities": [
+          "Warkworth",
+          "Snells Beach",
+          "Matakana",
+          "Algies Bay"
+        ]
+      }
+    },
+    {
+      "country": "NZ",
+      "currency": "NZD",
+      "symbol": "$",
+      "decimals": 2,
+      "verified": "2026-12-22",
+      "id": "NZ-BAYOFISLANDS",
+      "region": "베이오브아일랜즈",
+      "regionEn": "BAY OF ISLANDS",
+      "population": 12000,
+      "lat": -35.2807,
+      "lng": 174.091,
+      "radiusKm": 25,
+      "baseFare": 20,
+      "baseDistanceM": 4000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 6,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 15,
+      "surcharges": [],
+      "note": "파이히아 택시 회사(Bay Cabs)가 공시한 요금입니다: 마을 안은 1명 5뉴질랜드 달러에 최소 20달러, 오푸아·하루루폭포까지는 최소 30달러, 그 밖은 기본 4달러에 km당 4달러, 대기 1분 1달러. 케리케리 공항에서 파이히아는 90달러, 오푸아는 110달러, 파이히아에서 왕가레이는 280달러 정액입니다. 앱은 4km까지 20달러, 그 뒤 km당 4달러로 계산합니다. 러셀로 가는 차량 페리 18달러는 따로입니다. 케리케리의 다른 회사는 요금이 다를 수 있습니다.",
+      "source": "https://baycabs.co.nz/our-rates/",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Northland"
+        ],
+        "cities": [
+          "Paihia",
+          "Kerikeri",
+          "Opua",
+          "Haruru",
+          "Russell",
+          "Waitangi",
+          "Haruru Falls"
+        ]
+      }
+    },
+    {
+      "country": "US",
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "verified": "2026-12-22",
+      "effective": "2026-06-11",
+      "id": "US-PROVINCETOWN",
+      "region": "프로빈스타운",
+      "regionEn": "PROVINCETOWN",
+      "population": 2642,
+      "lat": 42.053,
+      "lng": -70.1864,
+      "radiusKm": 8,
+      "baseFare": 12,
+      "baseDistanceM": 8000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 40.23,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Late night",
+          "startHour": 1,
+          "endHour": 6,
+          "flat": 1
+        }
+      ],
+      "note": "프로빈스타운(매사추세츠주 케이프코드) 허가위원회 규정이 정한 최고 요금입니다(2026년 6월 11일 시행판): 마을 안 어디든 1명 12달러, 페리 선착장과 공항은 1명 18달러, 국립해변은 1명 14달러. 새벽 1~6시는 1명 1달러가 더해집니다(반영). 짐은 2개까지 무료이고 넘으면 20달러, 자전거 20달러, 도중에 세우면 1분 2달러까지입니다. 이보다 싸게 받는 기사도 있습니다. 앱은 승객 1명 요금이니 여럿이면 사람 수를 곱하세요. 마을 밖은 정해진 요금이 없어 8km부터 마일당 4달러로 어림하니 타기 전에 값을 확인하세요.",
+      "source": "https://provincetown-ma.gov/DocumentCenter/View/9841/Rules-Regulations---Approved-5-26-26",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Massachusetts",
+          "MA"
+        ],
+        "cities": [
+          "Provincetown",
+          "North Truro"
+        ]
+      }
+    },
+    {
+      "country": "CA",
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "verified": "2026-12-22",
+      "effective": "2023-04",
+      "id": "CA-MELFORT",
+      "region": "멜포트(서스캐처원)",
+      "regionEn": "MELFORT",
+      "population": 5778,
+      "lat": 52.86673,
+      "lng": -104.61768,
+      "radiusKm": 8,
+      "baseFare": 15,
+      "baseDistanceM": 7895,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 52.63,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "멜포트 시의회가 2023년 4월에 승인한 요금입니다: 시내는 어디든 정액 15캐나다달러(전에는 10달러), 시 밖은 km당 1.90달러(전에는 1.75달러). 앱은 정액과 시외 요금이 이어지도록 약 8km부터 km당 1.90달러로 계산합니다. 그 뒤 오른 기록은 찾지 못했습니다.",
+      "source": "https://northeastnow.com/2023/04/11/taxi-fares-going-up-in-melfort/",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Saskatchewan",
+          "SK"
+        ],
+        "cities": [
+          "Melfort"
+        ]
+      }
+    },
+    {
+      "country": "CA",
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "verified": "2026-12-22",
+      "effective": "2023-09",
+      "id": "CA-LARONGE",
+      "region": "라롱주(서스캐처원)",
+      "regionEn": "LA RONGE",
+      "population": 5671,
+      "lat": 55.10013,
+      "lng": -105.28422,
+      "radiusKm": 15,
+      "baseFare": 4.2,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 31,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "라롱주 의회가 2023년 9월 조례로 올린 미터 요금 상한입니다: 기본 4.20캐나다달러, 31m마다 0.10달러(km당 약 3.23달러). 전에는 기본 3.90달러에 40m마다 0.10달러였습니다. 대기 요금은 확인하지 못해 넣지 않았습니다. 이웃한 에어롱주는 요금을 정하지 않지만 같은 택시가 다닙니다. 그 뒤 오른 기록은 찾지 못했습니다.",
+      "source": "https://northeastnow.com/2023/09/13/taxi-rates-rise-in-la-ronge-ridesharing-programs-now-regulated/",
+      "source2": "https://larongenow.com/2023/08/21/taxi-deregulation-rate-increase-to-be-discussed-at-upcoming-la-ronge-council-meeting/",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Saskatchewan",
+          "SK"
+        ],
+        "cities": [
+          "La Ronge",
+          "Air Ronge"
+        ]
+      }
+    },
+    {
+      "country": "CA",
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "verified": "2026-12-22",
+      "id": "CA-ELLIOTLAKE",
+      "region": "엘리엇레이크(온타리오)",
+      "regionEn": "ELLIOT LAKE",
+      "population": 12508,
+      "lat": 46.38336,
+      "lng": -82.63315,
+      "radiusKm": 12,
+      "baseFare": 3.75,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 18.18,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 12,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 5.45,
+      "surcharges": [],
+      "note": "엘리엇레이크 택시 회사(Taxi Plus)가 홈페이지에 공시한 시내 요금입니다: 기본 3.75캐나다달러, 100m마다 0.55달러(km당 5.50달러), 대기 1분 0.50달러. 시가 2025년에 택시 조례를 새로 만들었는데 요금표는 확인하지 못했고, 홈페이지에 날짜가 없어 참고 요금으로 넣었습니다. 타기 전에 확인하세요.",
+      "source": "https://taxiplus.ca/",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Ontario",
+          "ON"
+        ],
+        "cities": [
+          "Elliot Lake"
+        ]
+      }
+    },
+    {
+      "country": "CA",
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "verified": "2026-12-22",
+      "id": "CA-BAKERLAKE",
+      "region": "베이커레이크(누나부트)",
+      "regionEn": "BAKER LAKE",
+      "population": 2061,
+      "lat": 64.32009,
+      "lng": -96.02123,
+      "radiusKm": 10,
+      "baseFare": 5,
+      "baseDistanceM": 2500,
+      "distanceTiers": [
+        {
+          "uptoM": 3500,
+          "unitM": 1000,
+          "fare": 5
+        },
+        {
+          "uptoM": null,
+          "unitM": 1000000,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "누나부트 여행 안내가 전하는 현지 택시(Erin's Taxi) 정액입니다: 마을 안 어른 1명 5캐나다달러(어린이 3달러), 공항은 어른 1명 10달러(어린이 7달러). 날짜가 없는 오래된 안내라 참고 요금으로 넣었으니 타기 전에 확인하세요. 앱은 승객 1명 기준으로 2.5km까지 5달러, 그 뒤 10달러로 계산합니다.",
+      "source": "https://www.explorenunavut.com/communities/bakerlake/",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Nunavut",
+          "NU"
+        ],
+        "cities": [
+          "Baker Lake",
+          "Qamanittuaq"
+        ]
       }
     }
   ]
