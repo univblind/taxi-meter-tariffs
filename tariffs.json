@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 786,
+  "version": 787,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -206525,23 +206525,39 @@
       "symbol": "₲",
       "symbolAfter": false,
       "decimals": 0,
-      "baseFare": 8600,
+      "baseFare": 5000,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 100,
-          "fare": 900
+          "unitM": 80,
+          "fare": 400
         }
       ],
-      "timeUnitSec": 60,
-      "timeFare": 1000,
-      "slowSpeedKmh": 6.67,
-      "surcharges": [],
-      "note": "아순시온 택시는 시 조례(26/92)로 규제되고 시가 정한 요금이 있지만 오랫동안 조정되지 않아(택시협회장, 2026-07) 실제 요금과 맞지 않습니다. 택시 조합 대표가 2018년 2월 신문에 밝힌 미터 요금은 기본 5,000과라니에 80m마다 300과라니(밤·일요일·공휴일 400과라니)였습니다. 택시마다 요금이 달라 타기 전에 확인해야 하므로 이용자 제보 평균(2026-11-20)을 참고값으로 씁니다: 기본 8,600과라니 + 1km당 9,000과라니, 대기 1시간 60,000과라니. Bolt·Uber 같은 앱 요금은 이보다 낮은 경우가 많습니다.",
-      "source": "https://www.numbeo.com/cost-of-living/in/Asuncion?displayCurrency=PYG",
-      "effective": "2026-11-20",
-      "confidence": "low",
+      "timeUnitSec": 30,
+      "timeFare": 400,
+      "slowSpeedKmh": 9.6,
+      "surcharges": [
+        {
+          "name": "Nocturno 22-05",
+          "startHour": 22,
+          "endHour": 5,
+          "percent": 30
+        },
+        {
+          "name": "Domingo",
+          "days": [
+            0
+          ],
+          "startHour": 0,
+          "endHour": 24,
+          "percent": 30
+        }
+      ],
+      "note": "아순시온 택시 미터 요금입니다. 2026년 5월 현지 신문(La Tribuna)에 실린 택시 기사의 말대로 기본 5,000과라니에 80m마다 400과라니(km당 5,000)입니다. 서 있을 때는 30초마다 한 칸(400과라니)이 오르는 것으로 계산하며, 이 간격은 2016년 신문(Crónica)의 시 조례 설명에서 가져왔습니다. 같은 기사에 따르면 밤 22시 1분~4시 59분에는 조례로 30%가 붙고, 미터에는 표시되지 않아 기사가 환산표를 보여 줍니다. 일요일·공휴일에도 비싸다는 2018년 조합 설명과 2026년 공항 요금에 맞춰 일요일도 30%로 계산합니다. 공휴일은 자동으로 더하지 않습니다. 시의 현재 조례 원문은 찾지 못했습니다.",
+      "source": "https://www.latribuna.com.py/nacionales/locales/2026/05/25/de-compartir-vestuarios-y-canchas-a-recorrer-las-calles-de-asuncion/",
+      "effective": "2026-05-25",
+      "confidence": "medium",
       "region": "아순시온",
       "regionEn": "ASUNCION",
       "match": {
@@ -206549,7 +206565,9 @@
       },
       "lat": -25.2637,
       "lng": -57.5759,
-      "radiusKm": 25
+      "radiusKm": 25,
+      "source2": "https://www.cronica.com.py/2016/10/09/cuanto-deben-cobrar-los-taxis/",
+      "verified": "2026-12-22"
     },
     {
       "id": "GY-GEORGETOWN",
@@ -240445,7 +240463,39 @@
           "Milna"
         ]
       },
-      "source2": "https://narodne-novine.nn.hr/clanci/sluzbeni/2026_09_111_1318.html"
+      "source2": "https://narodne-novine.nn.hr/clanci/sluzbeni/2026_09_111_1318.html",
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "baseFare": 10,
+            "baseDistanceM": 0,
+            "distanceTiers": [
+              {
+                "uptoM": 2860,
+                "unitM": 143,
+                "fare": 0.5
+              },
+              {
+                "uptoM": 5000,
+                "unitM": 2140,
+                "fare": 0.0001
+              },
+              {
+                "uptoM": null,
+                "unitM": 62.5,
+                "fare": 0.1
+              }
+            ],
+            "note": "흐바르 섬 택시는 구간별 정액을 받습니다. 현지 회사(Taxi Hvar Deni)의 공시로 어림한 참고 요금입니다(차 한 대, 1~4명): 흐바르 시내 5km 안 20유로, 여객선 항구 40유로, 스타리그라드 50유로, 옐사 60유로. 5~8명은 구간마다 10유로, 짐은 하나에 2유로가 더 붙고 밤에는 더 비쌉니다. 앱은 5km까지 20유로, 그 뒤 km당 1.60유로로 계산합니다. 2027년 1월 1일부터 크로아티아 전국 택시 한도(관보 NN 111/2026: 기본 10유로, km당 2.50유로, 주행 분당 0.50유로)가 시행됩니다. 그래서 아주 짧은 거리(약 2.9km 미만)는 20유로 정액 대신 한도 금액(시속 30km로 볼 때 기본 10유로 + km당 3.50유로)까지만 계산합니다.",
+            "source2": "https://narodne-novine.nn.hr/clanci/sluzbeni/2026_09_111_1318.html"
+          }
+        }
+      ],
+      "review": {
+        "on": "2027-01-08",
+        "why": "NN 111/2026 한도 시행 뒤 회사 새 요금 확인"
+      }
     },
     {
       "id": "HR-ZAPRESIC",
@@ -240738,6 +240788,38 @@
           "Metkovic",
           "Opuzen"
         ]
+      },
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "baseFare": 10,
+            "baseDistanceM": 0,
+            "distanceTiers": [
+              {
+                "uptoM": 1430,
+                "unitM": 143,
+                "fare": 0.5
+              },
+              {
+                "uptoM": 5000,
+                "unitM": 3570,
+                "fare": 0.0001
+              },
+              {
+                "uptoM": null,
+                "unitM": 4,
+                "fare": 0.01
+              }
+            ],
+            "note": "메트코비치의 Taxi Damir가 안내하는 요금입니다: 시내 5km까지 15유로 정액, 그 밖에는 기본 10유로에 km당 2.50유로. 오푸젠까지 30유로, 플로체까지 70유로입니다. 앱은 5km까지 15유로, 그 뒤 km당 2.50유로로 계산하므로 먼 길은 실제가 더 비쌉니다. 크로아티아는 택시 요금을 회사가 정하므로 회사마다 다릅니다. 타기 전에 차에 붙은 요금표를 확인하세요. 2027년 1월 1일부터 크로아티아 전국 택시 한도(관보 NN 111/2026: 기본 10유로, km당 2.50유로, 주행 분당 0.50유로)가 시행됩니다. 그래서 아주 짧은 거리(약 1.4km 미만)는 15유로 정액 대신 한도 금액(시속 30km로 볼 때 기본 10유로 + km당 3.50유로)까지만 계산합니다.",
+            "source2": "https://narodne-novine.nn.hr/clanci/sluzbeni/2026_09_111_1318.html"
+          }
+        }
+      ],
+      "review": {
+        "on": "2027-01-08",
+        "why": "NN 111/2026 한도 시행 뒤 회사 새 요금 확인"
       }
     },
     {
@@ -240985,6 +241067,28 @@
         "exclude": [
           "Novigrad Podravski"
         ]
+      },
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "surcharges": [
+              {
+                "name": "Noćna tarifa",
+                "startHour": 22,
+                "endHour": 6,
+                "percent": 25,
+                "baseFare": 5
+              }
+            ],
+            "note": "우마그의 등록 택시가 CityBest에 공시한 요금입니다(2026-09-10 기준): 기본 5유로, km당 낮 2유로, 밤 3유로. 밤 시간은 적혀 있지 않아 22~6시로 계산합니다. 크로아티아는 택시 요금을 회사가 정하므로 회사마다 다릅니다. 타기 전에 차에 붙은 요금표를 확인하세요. 2027년 1월 1일부터 크로아티아 전국 택시 한도(관보 NN 111/2026: 기본 10유로, km당 2.50유로, 주행 분당 0.50유로)가 시행됩니다. 지금 밤 요금은 km당 3유로라 한도를 넘으므로, 그날부터 밤 km 요금을 2.50유로로 계산합니다. 회사가 새 요금을 공시하면 바꿉니다.",
+            "source2": "https://narodne-novine.nn.hr/clanci/sluzbeni/2026_09_111_1318.html"
+          }
+        }
+      ],
+      "review": {
+        "on": "2027-01-08",
+        "why": "NN 111/2026 한도 시행 뒤 citybest.hr 새 밤 요금 확인"
       }
     },
     {
@@ -241037,6 +241141,28 @@
           "Orsera",
           "Funtana"
         ]
+      },
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "surcharges": [
+              {
+                "name": "Noćna tarifa",
+                "startHour": 22,
+                "endHour": 6,
+                "percent": 0,
+                "baseFare": 5
+              }
+            ],
+            "note": "브르사르의 등록 택시가 CityBest에 공시한 요금입니다(2026-09-10 기준): 기본 5유로, km당 낮 2.50유로, 밤 3유로. 밤 시간은 적혀 있지 않아 22~6시로 계산합니다. 크로아티아는 택시 요금을 회사가 정하므로 회사마다 다릅니다. 타기 전에 차에 붙은 요금표를 확인하세요. 2027년 1월 1일부터 크로아티아 전국 택시 한도(관보 NN 111/2026: 기본 10유로, km당 2.50유로, 주행 분당 0.50유로)가 시행됩니다. 지금 밤 요금은 km당 3유로라 한도를 넘으므로, 그날부터 밤 km 요금을 2.50유로로 계산합니다. 회사가 새 요금을 공시하면 바꿉니다.",
+            "source2": "https://narodne-novine.nn.hr/clanci/sluzbeni/2026_09_111_1318.html"
+          }
+        }
+      ],
+      "review": {
+        "on": "2027-01-08",
+        "why": "NN 111/2026 한도 시행 뒤 citybest.hr 새 밤 요금 확인"
       }
     },
     {
