@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 781,
+  "version": 782,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -207105,12 +207105,21 @@
         }
       ],
       "timeUnitSec": 60,
-      "timeFare": 0.5,
+      "timeFare": 0.7,
       "slowSpeedKmh": 10,
       "minFare": 20,
-      "surcharges": [],
-      "note": "아시가바트 국영 택시 회사(Awtomobil ulag hyzmaty, 국가 자동차운송청 소속)의 '온라인 택시' 공시 요금(2022년 보도): 호출료 7마나트 + km당 1.20마나트, 최소 20마나트, 대기는 2분 무료 뒤 따로 받습니다. 오후·밤(14~6시) '스탠더드 2'는 호출료 9마나트 + km당 1.44마나트입니다. 길에서 잡는 개인 택시는 흥정합니다.",
-      "source": "https://turkmenportal.com/en/blog/45793/servis-onlayn-taksi-v-ashhabade-nachal-pokazyvat-stoimost-poezdki-v-prilozhenii-pered-zakazom",
+      "surcharges": [
+        {
+          "name": "Standart 2 (14–06)",
+          "startHour": 14,
+          "endHour": 6,
+          "percent": 20,
+          "baseFare": 9,
+          "timePercent": 28.57
+        }
+      ],
+      "note": "아시가바트 국영 택시 회사(Awtomobil ulag hyzmaty, 국가 자동차운송청 소속)의 '온라인 택시' 요금입니다(정부 누리집 2022년 1월 공시, 그 뒤 새 요금은 찾지 못함): 아침 6시~낮 2시는 호출료 7마나트 + km당 1.20마나트, 낮 2시~다음 날 아침 6시는 호출료 9마나트 + km당 1.44마나트이고 최소 20마나트입니다. 대기는 2분 무료 뒤 1분에 0.70마나트(낮 2시부터 0.90마나트)입니다. 길에서 잡는 개인 택시는 흥정합니다.",
+      "source": "https://turkmenistan.gov.tm/ru/post/59981/vyzvat-taksi-v-ashhabade-stalo-namnogo-proshche-i-udobnej",
       "effective": "2022-04-02",
       "verified": "2026-11-22",
       "confidence": "medium",
@@ -207121,7 +207130,8 @@
       },
       "lat": 37.9601,
       "lng": 58.3261,
-      "radiusKm": 25
+      "radiusKm": 25,
+      "source2": "https://turkmenportal.com/en/blog/45793/servis-onlayn-taksi-v-ashhabade-nachal-pokazyvat-stoimost-poezdki-v-prilozhenii-pered-zakazom"
     },
     {
       "id": "MN-ULAANBAATAR",
@@ -211196,15 +211206,25 @@
       "timeUnitSec": 0,
       "timeFare": 0,
       "slowSpeedKmh": 0,
-      "surcharges": [],
-      "note": "프라이아 시의회가 의결한 택시 요금 (의결 6/2011, 2011-04-29): 기본 80에스쿠도 + km당 100에스쿠도, 밤 시간 20% 할증. 법으로 미터 사용이 의무지만 기사들은 2005년 무렵부터 미터를 쓰지 않고 이보다 높게 받는 경우가 많습니다. 다른 섬은 시마다 요금이 다릅니다.",
+      "surcharges": [
+        {
+          "name": "Tarifa noturna 21-06",
+          "startHour": 21,
+          "endHour": 6,
+          "percent": 20,
+          "baseFare": 80,
+          "timePercent": 0
+        }
+      ],
+      "note": "프라이아 시의회가 의결한 택시 요금 (의결 6/2011, 2011-04-29): 기본 80에스쿠도 + km당 100에스쿠도, 밤 시간 20% 할증. 의결을 전한 보도에 밤이 몇 시부터인지 나오지 않아, 앱은 현지 택시 회사가 밤 요금 시간으로 적은 21~6시를 씁니다. 법으로 미터 사용이 의무지만 기사들은 2005년 무렵부터 미터를 쓰지 않고 이보다 높게 받는 경우가 많습니다. 다른 섬은 시마다 요금이 다릅니다.",
       "source": "https://caboverde24.info/2026/09/29/taxis-na-praia-a-lei-obriga-ao-taximetro-mas-a-classe-diz-que-deixou-de-o-usar-ha-20-anos-quem-deve-fixar-o-preco/",
       "effective": "2011-04-29",
       "verified": "2026-11-22",
       "confidence": "medium",
       "match": {
         "country": true
-      }
+      },
+      "source2": "https://www.taxicaboverde.cv/"
     },
     {
       "id": "CV-SAL",
@@ -244647,7 +244667,27 @@
       "timeUnitSec": 6,
       "timeFare": 0.1,
       "slowSpeedKmh": 10.02,
-      "surcharges": [],
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 0.17,
+          "baseFare": 10,
+          "timePercent": 0
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 0.17,
+          "baseFare": 10,
+          "timePercent": 0
+        }
+      ],
       "note": "코워브제크 택시 회사 두 곳(Multi Taxi, Pro Taxi)이 똑같이 공시한 요금입니다(기본요금에 처음 1km 포함): 기본 10즈워티, km당 5.99즈워티, 대기 시간당 60즈워티. 밤 22~06시와 일요일·공휴일은 km당 6.00즈워티로 거의 같습니다. 택시 업계는 km당 최고 요금을 8즈워티로 올려 달라고 시에 요청했습니다. 시 밖으로 나가면 km당 10즈워티(밤·일요일 12즈워티)로 계산합니다(그 차로 돌아오지 않을 때). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
       "source": "https://multitaxi.pl/taxi-kolobrzeg/cennik/",
       "source2": "https://protaxi.pl/cennik-taxi-kolobrzeg/",
@@ -248395,8 +248435,15 @@
       "timeUnitSec": 0,
       "timeFare": 0,
       "slowSpeedKmh": 0,
-      "surcharges": [],
-      "note": "포토시 택시는 미터기 없이 시내 정액으로 받습니다. 2026년 9월 시가 임시로 정한 최고 요금은 낮 8볼리비아노, 밤 10볼리비아노입니다. 밤이 몇 시부터인지 확인하지 못해 앱은 8볼리비아노로 계산합니다. 시청은 이 값을 승객 1명당 요금이라고 설명하므로, 여럿이 타면 사람 수만큼 낼 수 있습니다. 시내 밖은 따로 값을 정합니다. 시내를 벗어난 먼 길은 정해진 요금을 찾지 못해, 앱은 10km부터 가까운 수크레의 거리당 요금으로 어림합니다.",
+      "surcharges": [
+        {
+          "name": "Nocturno 22-06",
+          "startHour": 22,
+          "endHour": 6,
+          "flat": 2
+        }
+      ],
+      "note": "포토시 택시는 미터기 없이 시내 정액으로 받습니다. 2026년 9월 시가 임시로 정한 최고 요금은 낮 8볼리비아노, 밤 10볼리비아노입니다. 밤이 몇 시부터인지는 보도에 나오지 않아 앱은 밤 10시~아침 6시로 어림해 10볼리비아노로 계산합니다. 시청은 이 값을 승객 1명당 요금이라고 설명하므로, 여럿이 타면 사람 수만큼 낼 수 있습니다. 시내 밖은 따로 값을 정합니다. 시내를 벗어난 먼 길은 정해진 요금을 찾지 못해, 앱은 10km부터 가까운 수크레의 거리당 요금으로 어림합니다.",
       "source": "https://www.reduno.com.bo/noticias/potosi-y-sucre-fijan-tarifas-transitorias-para-el-transporte-publico-20269231211",
       "source2": "https://radiokollasuyo.bo/2026/09/21/intervinieron-a-mas-de-300-taxis-para-que-cobren-los-8-bolivianos-establecidos/",
       "effective": "2026-09-23",
@@ -271936,7 +271983,20 @@
       "timeUnitSec": 18,
       "timeFare": 0.1,
       "slowSpeedKmh": 18.18,
-      "surcharges": [],
+      "surcharges": [
+        {
+          "name": "Od 22:00 do 24:00",
+          "startHour": 22,
+          "endHour": 24,
+          "minFare": 3.5
+        },
+        {
+          "name": "Od 24:00 do 05:00",
+          "startHour": 0,
+          "endHour": 5,
+          "minFare": 4
+        }
+      ],
       "note": "코마르노 택시 회사 공시 요금입니다. City Taxi Komárno: 시내 3유로(밤 10시 이후 3.50, 자정~새벽 5시 4유로) 정액. 시 밖은 근교 정액표에서 환산한 km당 1.10유로로 계산합니다. 슬로바키아는 택시 요금을 법으로 정하지 않아 회사마다 다릅니다. 부를 때 요금을 확인하세요.",
       "source": "https://citytaxikomarno.sk/ceny-taxisluzby.php",
       "effective": "2024",
@@ -288865,8 +288925,15 @@
       "timeFare": 0,
       "slowSpeedKmh": 0,
       "minFare": 500,
-      "surcharges": [],
-      "note": "생루이 시내 택시(노랑·검정)는 정부가 정한 정액입니다: 낮에는 대부분 500세파프랑, 고쿠음바크·코르·시테 보베르·메디나 쿠르스는 550프랑, 버스터미널(가르 루티에르)과 소르 디아뉴는 600프랑이고, 밤에는 어디든 600프랑입니다(지역 상업국장 확인, 2025년 9월). 거리와 상관없는 정액이라 미터는 500프랑에서 움직이지 않습니다. 더 부르는 기사가 많다고 하니 타기 전에 값을 확인하세요. 시내를 벗어난 먼 길은 정해진 요금을 찾지 못해, 앱은 12km부터 가까운 티에스의 거리당 요금으로 어림합니다.",
+      "surcharges": [
+        {
+          "name": "Nuit 22-06",
+          "startHour": 22,
+          "endHour": 6,
+          "flat": 100
+        }
+      ],
+      "note": "생루이 시내 택시(노랑·검정)는 정부가 정한 정액입니다: 낮에는 대부분 500세파프랑, 고쿠음바크·코르·시테 보베르·메디나 쿠르스는 550프랑, 버스터미널(가르 루티에르)과 소르 디아뉴는 600프랑이고, 밤에는 어디든 600프랑입니다(지역 상업국장 확인, 2025년 9월). 거리와 상관없는 정액이라 시내에서는 미터가 낮 500프랑, 밤 600프랑에서 움직이지 않습니다. 밤이 몇 시부터인지는 보도에 나오지 않아 앱은 밤 10시~아침 6시로 어림했습니다. 더 부르는 기사가 많다고 하니 타기 전에 값을 확인하세요. 시내를 벗어난 먼 길은 정해진 요금을 찾지 못해, 앱은 12km부터 가까운 티에스의 거리당 요금으로 어림합니다.",
       "source": "https://www.ndarinfo.com/Saint-Louis-Vers-un-encadrement-strict-des-tarifs-des-taxis-urbains_a41625.html",
       "effective": "2025-09-25",
       "verified": "2026-12-22",
