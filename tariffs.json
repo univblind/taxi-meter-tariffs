@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 794,
+  "version": 795,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -178875,22 +178875,22 @@
       "currency": "CAD",
       "symbol": "$",
       "decimals": 2,
-      "baseFare": 3,
+      "baseFare": 3.5,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
           "unitM": 135,
-          "fare": 0.25
+          "fare": 0.27
         }
       ],
       "timeUnitSec": 36,
       "timeFare": 0.25,
-      "slowSpeedKmh": 13.5,
+      "slowSpeedKmh": 12.5,
       "surcharges": [],
-      "note": "조지나 읍(케직·서턴) 영업 허가 조례(2002-0169호) 별표 C의 미터 요금입니다(세금 포함): 처음 135m 3.00캐나다달러, 그 뒤 135m마다 0.25달러(km당 약 1.85달러), 대기 시간당 25달러. 읍 누리집에 현행으로 올라 있지만 오래된 조례라 실제 요금은 더 비쌀 수 있습니다. 타기 전에 확인하세요. 기본요금에 든 거리는 135m이고, 캐나다 도시 조례의 일반 방식(남는 거리도 한 구간)대로 그 거리를 넘는 순간 첫 구간 요금이 바로 오르도록 계산용 거리를 맞춰 두었습니다.",
-      "source": "https://www.georgina.ca/sites/default/files/page_assets/2002-0169_licensing_by-law_0.pdf",
-      "effective": "2002",
+      "note": "조지나 읍(케직·서턴)이 2022년 8월 의회에 올린 택시 미터 요금입니다(조례 2022-0083호 안건): 처음 135m 3.50캐나다달러, 그 뒤 135m마다 0.27달러(km당 2.00달러). 의회 안건을 검색 발췌로 확인했고 확정된 조례 원문은 보지 못했습니다. 대기 요금은 새 값을 찾지 못해 이전 조례의 시간당 25달러를 그대로 넣었습니다. 기본요금에 든 거리는 135m이고, 그 거리를 넘는 순간 첫 구간 요금이 바로 오르도록 계산용 거리를 맞춰 두었습니다.",
+      "source": "https://pub-georgina.escribemeetings.com/Meeting.aspx?Id=0c671c74-0405-4c19-ad80-c3ad2251e6ad&Agenda=Agenda&lang=English",
+      "effective": "2022-08-24",
       "confidence": "low",
       "verified": "2026-12-22",
       "match": {
@@ -178910,7 +178910,8 @@
           "Sutton Mills"
         ]
       },
-      "includedM": 135
+      "includedM": 135,
+      "source2": "https://www.georgina.ca/sites/default/files/page_assets/2002-0169_licensing_by-law_0.pdf"
     },
     {
       "id": "CA-GUELPH",
@@ -250880,12 +250881,12 @@
       "symbol": "€",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 1.46,
+      "baseFare": 1.99,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 7.41,
+          "unitM": 11.24,
           "fare": 0.01
         }
       ],
@@ -250897,12 +250898,13 @@
           "name": "Нощна тарифа 22-6",
           "startHour": 22,
           "endHour": 6,
-          "percent": 6.67,
-          "baseFare": 1.58
+          "percent": 7.87,
+          "baseFare": 1.99,
+          "timePercent": 0
         }
       ],
-      "note": "도브리치 시의회가 정한 (2026년 4월 의결) 최고 요금입니다: km당 낮 1.35유로, 밤(22~6시) 1.44유로. 최저는 낮 0.73유로라 더 싸게 받는 회사도 있습니다. 실제 회사 요금은 이보다 쌀 가능성이 큽니다. 기본요금은 불가리아 규정에서 그 도시 최저 km 요금의 2~3배로 정해져 있어 가장 적은 1.46유로(밤 1.58유로)를 넣었습니다. 회사에 따라 기본요금이 조금 더 비쌀 수 있습니다. 대기 요금은 회사마다 달라 넣지 않았습니다.",
-      "source": "https://tvdobrich.com/2026/04/28/obsthinskiyat-savet-v-dobrich-odobri-aktualizacziyata-na-czenite-za-taksimetrov-prevoz/",
+      "note": "도브리치 택시 업계가 2026년 4월 시의회에서 밝힌 요금입니다: 기본 1.99유로, km당 0.89유로. 시의회가 정한 범위는 km당 낮 0.73~1.35유로, 밤(22~6시) 1.44유로까지라 회사에 따라 다를 수 있습니다. 밤 요금은 업계가 요구한 0.96유로를 넣었으며 실제 금액은 확인하지 못했습니다. 대기 요금은 확인하지 못해 넣지 않았습니다.",
+      "source": "https://dobrudjabg.com/novina/obshtinski-syvet-dobrich-prie-kompromisni-novi-minimalni-tarifi-za-taksitata/112944",
       "effective": "2026-04",
       "verified": "2026-12-22",
       "confidence": "low",
@@ -250916,7 +250918,7 @@
           "Добрич"
         ]
       },
-      "source2": "https://www.obspazardzhik.com/p/1900/reshenie-78-aktualizirane-na-minimalnite-i-maksimalni-tseni-za-taksimetrov"
+      "source2": "https://tvdobrich.com/2026/04/28/obsthinskiyat-savet-v-dobrich-odobri-aktualizacziyata-na-czenite-za-taksimetrov-prevoz/"
     },
     {
       "id": "BG-HASKOVO",
@@ -250982,12 +250984,12 @@
       "symbol": "€",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 0.92,
+      "baseFare": 1.2,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 9.8,
+          "unitM": 11.11,
           "fare": 0.01
         }
       ],
@@ -250999,12 +251001,13 @@
           "name": "Нощна тарифа 22-6",
           "startHour": 22,
           "endHour": 6,
-          "percent": 9.8,
-          "baseFare": 1.02
+          "percent": 20,
+          "baseFare": 1.2,
+          "timePercent": 0
         }
       ],
-      "note": "얌볼 시의회가 정한 2026년 최고 요금입니다: km당 낮 1.02유로, 밤(22~6시) 1.12유로. 최저는 낮 0.46유로라 더 싸게 받는 회사도 있습니다. 기본요금은 불가리아 규정에서 그 도시 최저 km 요금의 2~3배로 정해져 있어 가장 적은 0.92유로(밤 1.02유로)를 넣었습니다. 회사에 따라 기본요금이 조금 더 비쌀 수 있습니다. 대기 요금은 회사마다 달라 넣지 않았습니다.",
-      "source": "https://yambol.bg/uploads/A1ECE740E39BA43134A38D15C7832C59",
+      "note": "얌볼에서 택시를 불러 주는 요택시가 안내하는 요금입니다: 기본 1.20유로, km당 약 0.90유로. 시의회가 정한 2026년 범위는 km당 낮 0.46~1.02유로, 밤(22~6시) 1.12유로까지라 회사에 따라 다를 수 있습니다. 밤 요금은 2025년 보도에서 기사 대부분이 받던 낮 1.49레프, 밤 1.79레프의 비율대로 20%를 더했습니다. 대기 요금은 확인하지 못해 넣지 않았습니다.",
+      "source": "https://site.yotaxi.bg/",
       "effective": "2026-01-01",
       "verified": "2026-12-22",
       "confidence": "medium",
@@ -251018,7 +251021,7 @@
           "Ямбол"
         ]
       },
-      "source2": "https://www.obspazardzhik.com/p/1900/reshenie-78-aktualizirane-na-minimalnite-i-maksimalni-tseni-za-taksimetrov"
+      "source2": "https://yambol.bg/uploads/A1ECE740E39BA43134A38D15C7832C59"
     },
     {
       "id": "BG-PAZARDZHIK",
