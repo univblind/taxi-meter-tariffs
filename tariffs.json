@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 785,
+  "version": 786,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -41356,6 +41356,49 @@
       "verified": "2026-12-22"
     },
     {
+      "id": "TR-MERZIFON",
+      "country": "TR",
+      "region": "메르지폰",
+      "regionEn": "MERZIFON",
+      "lat": 40.8739,
+      "lng": 35.4633,
+      "radiusKm": 12,
+      "currency": "TRY",
+      "symbol": "₺",
+      "decimals": 2,
+      "baseFare": 65,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 3.5
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 3.33,
+      "slowSpeedKmh": 5.7,
+      "minFare": 100,
+      "surcharges": [],
+      "note": "메르지폰(아마시아주) 택시 요금입니다(시의회 2026년 1월 6일 결정문 11호): 기본 65리라, km당 35리라, 짧은 거리 최저 100리라, 대기 시간당 200리라. 시의회가 2026년 7월 1일과 2027년 1월 1일에도 요금표를 고쳤지만 금액이 공개되지 않아, 실제 요금은 이보다 조금 높을 수 있습니다.",
+      "source": "https://merzifon.bel.tr/wp-content/uploads/2026/01/Ocak-2026-Ayi-Meclis-Karar-Ozeti.pdf",
+      "effective": "2026-01-06",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Amasya"
+        ],
+        "cities": [
+          "Merzifon"
+        ]
+      },
+      "verified": "2026-12-22",
+      "review": {
+        "on": "2027-02-10",
+        "why": "2026-07-01·2027-01-01 바뀐 택시 요금 금액 확인(시의회 1·2월 결정문, 지역 신문)"
+      }
+    },
+    {
       "id": "TR-SINOP",
       "country": "TR",
       "region": "시노프",
@@ -62170,10 +62213,10 @@
       "symbol": "€",
       "decimals": 2,
       "baseFare": 4.4,
-      "baseDistanceM": 500,
+      "baseDistanceM": 348.5,
       "distanceTiers": [
         {
-          "uptoM": 15045.5,
+          "uptoM": 15000,
           "unitM": 151.5,
           "fare": 0.2
         },
@@ -62216,14 +62259,15 @@
           "baseFare": 5.4
         }
       ],
-      "note": "아일랜드 전국 최고 택시 요금(NTA, Maximum Fares Order 2024), 2024년 12월 1일 시행. 공휴일은 일요일과 같은 할증 요율. 예약료 €3, 추가 승객 1인당 €1, 통행료, 성탄·새해 특별요율은 반영하지 않음.",
+      "note": "아일랜드 전국 최고 택시 요금(NTA, Maximum Fares Order 2024), 2024년 12월 1일 시행. 공휴일은 일요일과 같은 할증 요율. 예약료 €3, 추가 승객 1인당 €1, 통행료, 성탄·새해 특별요율은 반영하지 않음. 법령(S.I. 479/2024)대로 500m를 넘는 순간 0.20유로가 오르고, 합계가 23.80유로가 되면 더 비싼 거리 요율로 넘어감.",
       "source": "https://www.irishstatutebook.ie/eli/2024/si/479/made/en/print",
       "effective": "2024-12-01",
-      "verified": "2026-11-21",
+      "verified": "2026-12-22",
       "confidence": "high",
       "match": {
         "country": true
-      }
+      },
+      "includedM": 500
     },
     {
       "id": "FR-PARIS",
