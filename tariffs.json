@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 800,
+  "version": 801,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -316950,7 +316950,7 @@
           "endHour": 6,
           "percent": 15,
           "baseFare": 10,
-          "timePercent": 0
+          "timePercent": 20
         },
         {
           "name": "Taryfa 2 niedziele i święta",
@@ -316961,7 +316961,7 @@
           ],
           "percent": 15,
           "baseFare": 10,
-          "timePercent": 0
+          "timePercent": 20
         }
       ],
       "note": "프루슈쿠프·브르비누프에서 영업하는 Lajk Taxi의 공시 요금입니다(2026년 12월 확인): 기본 10즈워티, 월~토 06~22시 km당 4즈워티, 밤 22~06시와 일요일·공휴일 km당 4.60즈워티, 대기 시간당 50즈워티(밤 60즈워티). 시 밖으로 나가면 km당 5즈워티(밤·일요일 8즈워티)로 계산합니다(그 차로 돌아오지 않을 때). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
@@ -318978,6 +318978,296 @@
           "Бяла"
         ]
       }
+    },
+    {
+      "country": "RO",
+      "currency": "RON",
+      "symbol": "lei",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 20,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 0.72,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 10,
+      "surcharges": [
+        {
+          "name": "Noapte",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 40,
+          "baseFare": 7
+        }
+      ],
+      "id": "RO-FAGARAS",
+      "region": "퍼가라슈",
+      "regionEn": "FAGARAS",
+      "population": 30714,
+      "lat": 45.85,
+      "lng": 24.96667,
+      "radiusKm": 7,
+      "note": "퍼가라슈 시의회가 2026년 10월 29일에 만장일치로 정한 택시 최고 요금입니다(의결 248호): 낮 km당 5.00레우, 밤 km당 7.00레우. 기본요금은 km 요금과 같고 대기 요금은 시간당 km 요금의 10배(낮 50레우, 밤 70레우)로 정해져 있습니다. 그전에는 km당 3.50레우였습니다. 밤 시간은 루마니아에서 흔한 22~06시로 계산합니다. 회사가 이보다 싸게 받을 수도 있으니 차 문에 적힌 값을 확인하세요.",
+      "source": "https://www.primaria-fagaras.ro/mb/pdf/5_430.pdf",
+      "source2": "https://www.primaria-fagaras.ro/mb/pdf/1_93.pdf",
+      "effective": "2026-10-29",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Brașov County",
+          "Brasov County",
+          "Brașov"
+        ],
+        "cities": [
+          "Făgăraș",
+          "Făgăraş",
+          "Fagaras"
+        ]
+      },
+      "verified": "2026-12-22"
+    },
+    {
+      "country": "RO",
+      "currency": "RON",
+      "symbol": "lei",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 20,
+          "fare": 0.07
+        }
+      ],
+      "timeUnitSec": 1.03,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 10,
+      "surcharges": [
+        {
+          "name": "Noapte",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 14,
+          "baseFare": 3.99
+        }
+      ],
+      "id": "RO-PETROSANI",
+      "region": "페트로샤니",
+      "regionEn": "PETROSANI",
+      "population": 44187,
+      "lat": 45.41667,
+      "lng": 23.36667,
+      "radiusKm": 7,
+      "note": "페트로샤니 시청 누리집의 교통 안내에 실린 택시 요금입니다: 낮 km당 3.50레우, 밤 km당 3.99레우. 안내에 날짜가 없어 지금은 더 오른 값일 수 있습니다. 기본요금과 대기 요금, 밤 시간(22~06시)은 루마니아 택시법의 계산법과 흔한 방식(기본요금은 km 요금과 같음, 대기는 시간당 10배)으로 계산했습니다. 차 문에 적힌 값을 확인하세요.",
+      "source": "https://www.primariapetrosani.ro/dm_petrosani/portal.nsf/AllByUNID/transport-local-00006a46?OpenDocument=",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Hunedoara County",
+          "Hunedoara"
+        ],
+        "cities": [
+          "Petroșani",
+          "Petroşani",
+          "Petrosani"
+        ]
+      },
+      "verified": "2026-12-22"
+    },
+    {
+      "country": "RO",
+      "currency": "RON",
+      "symbol": "lei",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 20,
+          "fare": 0.06
+        }
+      ],
+      "timeUnitSec": 1.2,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 10,
+      "surcharges": [
+        {
+          "name": "Noapte",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "baseFare": 4.5
+        }
+      ],
+      "id": "RO-ROMAN",
+      "region": "로만",
+      "regionEn": "ROMAN",
+      "population": 67819,
+      "lat": 46.92119,
+      "lng": 26.92646,
+      "radiusKm": 7,
+      "note": "로만 시의회가 2021년 2월에 정한 택시 최고 요금입니다(의결 53호, 뒤에 바뀐 의결은 찾지 못했습니다): 낮 km당 3.00레우, 밤(22~06시)에는 낮보다 최대 50% 비싸게 받을 수 있습니다. 기본요금은 km 요금과 같고, 대기 요금은 루마니아 택시법의 계산법(시간당 km 요금의 10배)을 따랐습니다. 오래된 값이라 지금은 더 비쌀 수 있습니다. 차 문에 적힌 값을 확인하세요.",
+      "source": "https://primariaroman.ro/wp-content/uploads/2021/03/053-ANX-2021-02-aprobare-Regulament-Taxi.pdf",
+      "effective": "2021-02-25",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Neamț County",
+          "Neamt County",
+          "Neamț"
+        ],
+        "cities": [
+          "Roman"
+        ]
+      },
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "PL-ZYRARDOW",
+      "country": "PL",
+      "region": "지라르두프",
+      "regionEn": "ZYRARDOW",
+      "population": 41179,
+      "lat": 52.0488,
+      "lng": 20.44599,
+      "radiusKm": 7,
+      "currency": "PLN",
+      "symbol": "zł",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 10,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 25,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 7.2,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 12.5,
+      "surcharges": [
+        {
+          "name": "Taryfa 2 noc 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 15,
+          "baseFare": 10,
+          "timePercent": 20
+        },
+        {
+          "name": "Taryfa 2 niedziele i święta",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 15,
+          "baseFare": 10,
+          "timePercent": 20
+        }
+      ],
+      "note": "지라르두프에서 영업하는 Lajk Taxi의 공시 요금입니다(2026년 12월 확인): 기본 10즈워티, 월~토 06~22시 km당 4즈워티, 밤 22~06시와 일요일·공휴일 km당 4.60즈워티, 대기 시간당 50즈워티(밤·일요일 60즈워티). 시 밖으로 나가면 km당 5즈워티(밤·일요일 8즈워티)로 계산합니다(그 차로 돌아오지 않을 때). 회사마다 다르니 차에 붙은 요금표를 확인하세요.",
+      "source": "https://lajktaxi.pl/cennik/",
+      "source2": "http://fairplaytaxi.pl/cennik-lajk-taxi-pruszkow-brwinow/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Mazovia",
+          "Mazowieckie",
+          "Masovian Voivodeship",
+          "Województwo mazowieckie"
+        ],
+        "cities": [
+          "Żyrardów",
+          "Zyrardow"
+        ]
+      },
+      "beyond": [
+        {
+          "name": "Taryfa 3/4 (poza miastem)",
+          "percent": 25,
+          "percentWhenSurcharged": 100,
+          "distanceOnly": true
+        }
+      ]
+    },
+    {
+      "id": "GB-STRATFORD",
+      "country": "GB",
+      "region": "스트랫퍼드어폰에이번",
+      "regionEn": "STRATFORD ON AVON DISTRICT",
+      "population": 30495,
+      "lat": 52.19166,
+      "lng": -1.70734,
+      "radiusKm": 6,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 400.91,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 58.95,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 24,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 8.84,
+      "surcharges": [
+        {
+          "name": "Tariff 2 night 23-07",
+          "startHour": 23,
+          "endHour": 7,
+          "percent": 42.86,
+          "baseFare": 4.5,
+          "timePercent": 0
+        }
+      ],
+      "includedM": 459.86,
+      "note": "스트랫퍼드온에이번 의회가 정한 택시 최고 요금입니다(2023년 1월 9일부터, 전국 비교표의 2마일 7.68파운드와 같음): 기본 3.00파운드(처음 502.9야드, 약 460m), 그 뒤 1마일에 2.73파운드(km당 약 1.70파운드). 요금 2(밤 등)는 기본 4.50파운드에 1마일 3.90파운드, 성탄절·새해 요금 3은 기본 6.00파운드에 1마일 5.46파운드입니다. 요금 2가 적용되는 시간은 의회 문서를 열지 못해 영국에서 흔한 23~07시로 두었습니다. 대기 요금은 예전 표(144초에 0.60파운드, 시간당 15파운드)를 따랐습니다. 공식 기본 거리를 넘는 순간 첫 구간 요금이 바로 오르며, 앱도 같은 때에 오르도록 계산용 거리를 맞춰 두었습니다. 차 안의 요금표를 확인하세요.",
+      "source": "https://www.stratford.gov.uk/licences-permissions/taxi-fares.cfm",
+      "effective": "2023-01-09",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Stratford-upon-Avon",
+          "Shipston-on-Stour",
+          "Alcester",
+          "Southam",
+          "Henley-in-Arden",
+          "Wellesbourne",
+          "Bidford-on-Avon"
+        ],
+        "exclude": [
+          "Southampton",
+          "Stratford",
+          "Stony Stratford",
+          "Henley-on-Thames",
+          "Ford",
+          "Henley",
+          "Avon",
+          "Arden"
+        ]
+      },
+      "verified": "2026-12-22"
     }
   ]
 }
