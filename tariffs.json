@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 814,
+  "version": 815,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -325362,6 +325362,502 @@
           "Qamanittuaq"
         ]
       }
+    },
+    {
+      "id": "EC-BABAHOYO",
+      "country": "EC",
+      "region": "바바오요",
+      "regionEn": "BABAHOYO",
+      "population": 90191,
+      "lat": -1.8022,
+      "lng": -79.5344,
+      "radiusKm": 12,
+      "currency": "USD",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 2,
+      "baseFare": 0.45,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 50,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 8.57,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 21,
+      "minFare": 1.25,
+      "surcharges": [
+        {
+          "name": "Nocturna",
+          "startHour": 22,
+          "endHour": 5,
+          "percent": 10,
+          "baseFare": 0.45,
+          "minFare": 1.4,
+          "timePercent": 14.29
+        }
+      ],
+      "note": "바바오요 교통공사(Transvial EP)가 2021년 11월 27일부터 시행한 택시 요금입니다(결의 005-SD-2021, 지역 라디오 보도 발췌로 확인): 기본 0.45달러, km당 0.20달러(밤 0.22달러), 최저 낮 1.25달러·밤 1.40달러. 보도에 대기 요금 단위가 분명하지 않아 1분당 0.07달러(밤 0.08달러)로 보았고, 밤 시간은 전국 기준인 22~5시를 썼습니다.",
+      "source": "https://www.transvialep.gob.ec/",
+      "effective": "2021-11-27",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Los Ríos",
+          "Los Rios"
+        ],
+        "cities": [
+          "Babahoyo"
+        ]
+      },
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "EC-LATACUNGA",
+      "country": "EC",
+      "region": "라타쿵가",
+      "regionEn": "LATACUNGA",
+      "population": 98355,
+      "lat": -0.9352,
+      "lng": -78.6155,
+      "radiusKm": 12,
+      "currency": "USD",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 2,
+      "baseFare": 0.4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 38.46,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 10,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 13.85,
+      "minFare": 1.25,
+      "surcharges": [
+        {
+          "name": "Nocturna",
+          "startHour": 22,
+          "endHour": 5,
+          "percent": 15.38,
+          "baseFare": 0.44,
+          "minFare": 1.5,
+          "timePercent": 33.33
+        }
+      ],
+      "note": "라타쿵가 시의회가 2016년에 정한 택시 요금입니다: 기본 0.40달러(밤 0.44달러), 최저 1.25달러(밤 1.50달러). 그 뒤 바뀐 결정은 찾지 못했습니다. km당 요금은 시가 따로 알린 값을 찾지 못해 국가교통청의 2014년 전국 기준을 썼습니다: km당 0.26달러(밤 0.30달러), 대기 1분당 0.06달러(밤 0.08달러), 밤은 22~5시.",
+      "source": "https://www.elcomercio.com/actualidad/ecuador/incremento-pasajes-buses-taxis-latacunga/",
+      "effective": "2016-06",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Cotopaxi"
+        ],
+        "cities": [
+          "Latacunga"
+        ]
+      },
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "EC-PUYO",
+      "country": "EC",
+      "region": "푸요·파스타사주",
+      "regionEn": "PUYO PASTAZA",
+      "population": 36659,
+      "lat": -1.4924,
+      "lng": -78.0024,
+      "radiusKm": 15,
+      "currency": "USD",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 2,
+      "baseFare": 0.35,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 38.46,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 10,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 13.85,
+      "minFare": 1.25,
+      "surcharges": [
+        {
+          "name": "Nocturna",
+          "startHour": 22,
+          "endHour": 5,
+          "percent": 15.38,
+          "baseFare": 0.4,
+          "minFare": 1.32,
+          "timePercent": 33.33
+        }
+      ],
+      "note": "파스타사주 교통 연합(푸요·메라·산타클라라·아라후노)이 2022년 3월에 승인한 택시 최저요금은 낮 1.25달러, 밤 1.32달러입니다. 기본요금과 km당 요금은 시가 따로 알린 값을 찾지 못해 국가교통청의 2014년 전국 기준을 썼습니다: km당 0.26달러(밤 0.30달러), 대기 1분당 0.06달러(밤 0.08달러), 밤은 22~5시.",
+      "source": "https://elobservador.ec/nueva-tarifa-del-transporte-urbano-en-puyo-seria-de-040-centavos/",
+      "effective": "2022-03",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Pastaza"
+        ],
+        "cities": [
+          "Puyo",
+          "Mera",
+          "Shell",
+          "Santa Clara",
+          "Arajuno",
+          "Pastaza"
+        ]
+      },
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "EC-COCA",
+      "country": "EC",
+      "region": "코카(프란시스코데오레야나)",
+      "regionEn": "COCA ORELLANA",
+      "population": 48144,
+      "lat": -0.4663,
+      "lng": -76.987,
+      "radiusKm": 15,
+      "currency": "USD",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 2,
+      "baseFare": 0.35,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 38.46,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 10,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 13.85,
+      "minFare": 1.25,
+      "surcharges": [
+        {
+          "name": "Nocturna",
+          "startHour": 22,
+          "endHour": 5,
+          "percent": 15.38,
+          "baseFare": 0.4,
+          "minFare": 1.25,
+          "timePercent": 33.33
+        }
+      ],
+      "note": "코카(푸에르토프란시스코데오레야나)의 허가된 택시 최저요금은 1.25달러이고 미터기를 써야 합니다(2025년 10월 현지 라디오 보도). 더 달라고 하면 신고할 수 있습니다. 기본요금과 km당 요금은 시가 따로 알린 값을 찾지 못해 국가교통청의 2014년 전국 기준을 썼습니다: km당 0.26달러(밤 0.30달러), 대기 1분당 0.06달러(밤 0.08달러), 밤은 22~5시.",
+      "source": "https://www.radiomusicaldelcoca.com/2025/10/02/incremento-injustificado-del-precio-del-servicio-de-taxi-en-francisco-de-orellana/",
+      "effective": "2025-10",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Orellana"
+        ],
+        "cities": [
+          "Puerto Francisco de Orellana",
+          "Francisco de Orellana",
+          "El Coca",
+          "Coca"
+        ]
+      },
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "EC-LAGOAGRIO",
+      "country": "EC",
+      "region": "라고아그리오(누에바로하)",
+      "regionEn": "NUEVA LOJA LAGO AGRIO",
+      "population": 48562,
+      "lat": 0.0847,
+      "lng": -76.8828,
+      "radiusKm": 15,
+      "currency": "USD",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 2,
+      "baseFare": 0.35,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 38.46,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 10,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 13.85,
+      "minFare": 1.5,
+      "surcharges": [
+        {
+          "name": "Nocturna",
+          "startHour": 22,
+          "endHour": 5,
+          "percent": 15.38,
+          "baseFare": 0.4,
+          "minFare": 2,
+          "timePercent": 33.33
+        }
+      ],
+      "note": "라고아그리오(누에바로하)는 공식 요금표를 찾지 못했습니다. 사라고사대학교 실습생 안내서(2022년)에 나온 시내 한 번 값, 낮 1.50달러·밤 2달러를 최저요금으로 썼습니다. 타기 전에 값을 정하세요. 기본요금과 km당 요금은 시가 따로 알린 값을 찾지 못해 국가교통청의 2014년 전국 기준을 썼습니다: km당 0.26달러(밤 0.30달러), 대기 1분당 0.06달러(밤 0.08달러), 밤은 22~5시.",
+      "source": "https://universa.unizar.es/sites/universa/files/archivos/universtage/Consejos_practicos/America/Ecuador/lago_agrio-nueva_loja.pdf",
+      "effective": "2022",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Sucumbíos",
+          "Sucumbios"
+        ],
+        "cities": [
+          "Nueva Loja",
+          "Lago Agrio"
+        ]
+      },
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "EC-GUALAQUIZA",
+      "country": "EC",
+      "region": "구알라키사",
+      "regionEn": "GUALAQUIZA",
+      "population": 9000,
+      "lat": -3.4,
+      "lng": -78.5833,
+      "radiusKm": 12,
+      "currency": "USD",
+      "symbol": "$",
+      "symbolAfter": false,
+      "decimals": 2,
+      "baseFare": 0.44,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 28.57,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 8.57,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 12,
+      "minFare": 1.5,
+      "surcharges": [
+        {
+          "name": "Nocturna 19:00–06:00",
+          "startHour": 19,
+          "endHour": 6,
+          "percent": 8.57,
+          "baseFare": 0.48,
+          "minFare": 1.6,
+          "timePercent": 0
+        }
+      ],
+      "note": "구알라키사 시 조례(2026년 4월)가 정한 택시 최저요금은 낮 1.50달러, 밤 1.60달러입니다. 조례에 기본요금과 km당 요금이 없어 같은 주 모로나(마카스)의 공식 요금을 썼습니다: 기본 0.44달러, km당 0.35달러, 대기 1분당 0.07달러, 밤(19~6시) 기본 0.48달러에 km당 0.38달러.",
+      "source": "https://gadgualaquiza.gob.ec/x2/wp-content/uploads/2026/06/GACETA-ABRIL-1.pdf",
+      "effective": "2026-04-16",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Morona-Santiago",
+          "Morona Santiago",
+          "Morona-Santiago Province"
+        ],
+        "cities": [
+          "Gualaquiza"
+        ]
+      },
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "MN-ERDENET",
+      "country": "MN",
+      "region": "에르데네트",
+      "regionEn": "ERDENET",
+      "population": 97814,
+      "lat": 49.0333,
+      "lng": 104.0833,
+      "radiusKm": 12,
+      "currency": "MNT",
+      "symbol": "₮",
+      "symbolAfter": true,
+      "decimals": 0,
+      "baseFare": 2000,
+      "baseDistanceM": 1000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 100
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "에르데네트(오르혼 아이막)가 택시 회사들과 맺은 시내 택시 운행 계약(2025년 1월 1일)에 정한 요금입니다: 처음 1km까지 2,000투그릭, 그 뒤 1km마다 1,000투그릭. 2026년 7월 시민 신고에 교통센터가 이 요금을 다시 안내했습니다. 실제로는 km당 1,500투그릭을 부르는 기사가 있다고 하니 타기 전에 확인하세요. 대기 요금은 정해져 있지 않습니다.",
+      "source": "https://irgen.erdenet.mn/problem/detail/81039",
+      "effective": "2025-01-01",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Orkhon",
+          "Orhon",
+          "Орхон"
+        ],
+        "cities": [
+          "Erdenet",
+          "Эрдэнэт",
+          "Bayan-Öndör",
+          "Баян-Өндөр"
+        ]
+      },
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "ME-NIKSIC",
+      "country": "ME",
+      "region": "닉시치",
+      "regionEn": "NIKŠIĆ",
+      "population": 32046,
+      "lat": 42.7731,
+      "lng": 18.9445,
+      "radiusKm": 12,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.5,
+      "baseDistanceM": 1667,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 11.11,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3.6,
+      "timeFare": 0.01,
+      "slowSpeedKmh": 11.11,
+      "minFare": 1.5,
+      "surcharges": [],
+      "note": "닉시치 택시 회사 Quick Taxi가 공개한 요금입니다(날짜 없음, 2026년 12월에 확인): 기본요금 없이 km당 0.90유로, 최저 1.50유로(약 1.7km까지), 대기 1시간 10유로. 이 회사의 2번 요금은 km당 1유로, 3번 요금은 기본 1유로에 km당 1유로인데 언제 쓰는지는 밝히지 않습니다. 앱으로 부르는 블리츠 택시는 2027년 1월 1일부터 기본 3유로(2km 포함), km당 1.20유로, 분당 0.13유로로 더 비쌉니다.",
+      "source": "https://quicktaxi.me/",
+      "source2": "https://blictaxi.app/me/locations/niksic",
+      "effective": "2026-12",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Nikšić",
+          "Niksic",
+          "Nikšić Municipality",
+          "Opština Nikšić"
+        ],
+        "cities": [
+          "Nikšić",
+          "Niksic",
+          "Никшић"
+        ]
+      },
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "HN-CHOLUTECA",
+      "country": "HN",
+      "region": "촐루테카",
+      "regionEn": "CHOLUTECA",
+      "population": 86179,
+      "lat": 13.3007,
+      "lng": -87.1908,
+      "radiusKm": 12,
+      "currency": "HNL",
+      "symbol": "L",
+      "symbolAfter": false,
+      "decimals": 2,
+      "baseFare": 40,
+      "baseDistanceM": 800,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 5.25
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 2.08,
+      "slowSpeedKmh": 2.38,
+      "surcharges": [],
+      "note": "촐루테카는 미터가 없습니다. 승강장 택시의 짧은 거리(시내 4~8블록)는 2026년 4월 27일부터 30렘피라에서 40렘피라로 올랐고, 합승 택시는 1인 25렘피라입니다(육상교통청 승인). 그보다 멀리 가는 값은 정해져 있지 않아, 800m가 넘으면 수도 테구시갈파의 이용자 제보 평균(km당 52.5렘피라)을 참고값으로 더합니다. 타기 전에 값을 정하세요.",
+      "source": "https://www.metro.hn/noticias/choluteca/autorizan-el-aumento-de-5-lempiras-a-la-tarifa-del-taxi-colectivo-y-l10-al-taxi-selectivo-en-choluteca/",
+      "effective": "2026-04-27",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Choluteca"
+        ],
+        "cities": [
+          "Choluteca"
+        ]
+      },
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "NI-LEON",
+      "country": "NI",
+      "region": "레온",
+      "regionEn": "LEÓN",
+      "population": 144538,
+      "lat": 12.4356,
+      "lng": -86.8794,
+      "radiusKm": 8,
+      "currency": "NIO",
+      "symbol": "C$",
+      "symbolAfter": false,
+      "decimals": 2,
+      "baseFare": 50,
+      "baseDistanceM": 6000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 6
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "레온 택시는 미터가 없고 한 사람당 한 번 값으로 받습니다. 시내는 약 50코르도바입니다(레온 안내 누리집의 버스터미널~시내 값). 현지 라디오 온다로칼은 정해진 요금이 40코르도바인데 기사들이 더 받는다고 전했습니다. 다른 손님과 함께 타는 경우가 많습니다. 시내를 벗어나 6km가 넘으면 마나과의 이용자 제보 평균(km당 60코르도바)을 참고값으로 더합니다. 타기 전에 값을 정하세요.",
+      "source": "https://www.visitleon.info/taxis-en-leon.html",
+      "source2": "https://ondalocalni.com/locales/2462-personas-usuarias-quejan-aumento-tarifa-taxi-leon/",
+      "effective": "2026-12",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "León",
+          "Leon",
+          "León Department"
+        ],
+        "cities": [
+          "León",
+          "Leon",
+          "Santiago de los Caballeros de León"
+        ]
+      },
+      "verified": "2026-12-22"
     }
   ]
 }
