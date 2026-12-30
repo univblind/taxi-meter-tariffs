@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 775,
+  "version": 776,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -248244,6 +248244,92 @@
       }
     },
     {
+      "id": "US-R-PENNSYLVANIA",
+      "country": "US",
+      "region": "펜실베이니아주(필라델피아·피츠버그 밖)",
+      "regionEn": "PENNSYLVANIA (OUTSIDE PHILADELPHIA AND PITTSBURGH)",
+      "lat": 40.6084,
+      "lng": -75.4902,
+      "radiusKm": 10,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.75,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 1609.34,
+          "fare": 3.25
+        }
+      ],
+      "timeUnitSec": 60,
+      "timeFare": 0.55,
+      "slowSpeedKmh": 10,
+      "surcharges": [],
+      "note": "앨런타운·스크랜턴·이리·레딩 등 펜실베이니아주 여러 도시에 쓰는 참고 요금입니다. 이 도시들의 택시 요금표를 찾지 못해, 같은 주 랭커스터 택시의 미터 요금을 빌렸습니다: 기본 3.75달러, 마일당 3.25달러(km당 약 2.02달러), 대기 1분 0.55달러. 이 주에서는 필라델피아 밖 택시 요금을 주 공공요금위원회(PUC)가 회사마다 따로 승인하므로 실제와 다를 수 있습니다. 차 안 요금표를 확인하세요.",
+      "source": "https://www.uniquecablancasterpa.com/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Pennsylvania",
+          "PA"
+        ],
+        "subregions": [
+          "Adams County",
+          "Bedford County",
+          "Berks County",
+          "Blair County",
+          "Bradford County",
+          "Bucks County",
+          "Cambria County",
+          "Cameron County",
+          "Carbon County",
+          "Centre County",
+          "Clarion County",
+          "Clearfield County",
+          "Clinton County",
+          "Columbia County",
+          "Crawford County",
+          "Elk County",
+          "Erie County",
+          "Forest County",
+          "Franklin County",
+          "Fulton County",
+          "Huntingdon County",
+          "Indiana County",
+          "Jefferson County",
+          "Juniata County",
+          "Lackawanna County",
+          "Lehigh County",
+          "Luzerne County",
+          "Lycoming County",
+          "McKean County",
+          "Mercer County",
+          "Mifflin County",
+          "Monroe County",
+          "Montour County",
+          "Northampton County",
+          "Northumberland County",
+          "Pike County",
+          "Potter County",
+          "Schuylkill County",
+          "Snyder County",
+          "Somerset County",
+          "Sullivan County",
+          "Susquehanna County",
+          "Tioga County",
+          "Union County",
+          "Venango County",
+          "Warren County",
+          "Wayne County",
+          "Wyoming County",
+          "York County"
+        ]
+      }
+    },
+    {
       "id": "US-AMARILLO",
       "country": "US",
       "region": "애머릴로",
@@ -284738,7 +284824,13 @@
           "NY"
         ],
         "cities": [
-          "Hempstead"
+          "Hempstead",
+          "Bayville",
+          "Oyster Bay",
+          "Locust Valley",
+          "Lattingtown",
+          "Mill Neck",
+          "Matinecock"
         ],
         "exclude": [
           "New Hempstead"
@@ -284750,6 +284842,45 @@
           "negotiated": true
         }
       ]
+    },
+    {
+      "id": "US-SUFFOLK-NY",
+      "country": "US",
+      "region": "서퍽 카운티(롱아일랜드)",
+      "regionEn": "SUFFOLK COUNTY, LONG ISLAND",
+      "lat": 40.8154,
+      "lng": -73.1126,
+      "radiusKm": 20,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 2000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 321.87,
+          "fare": 0.7
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "뉴욕주 서퍽 카운티(헌팅턴·아이슬립·브룩헤이븐·햄프턴스 등)에 쓰는 어림 요금입니다. 이곳 택시는 미터기 없이 회사마다 정한 값을 받고, 카운티가 정한 요금표를 찾지 못했습니다. 앱은 2km까지 5달러, 그 뒤는 뉴욕시의 거리당 요금(마일당 3.50달러)으로 어림합니다. 참고로 맥아더 공항에서 스토니브룩까지(약 25km) 30~40달러, 몬톡에서 이스트햄프턴까지(약 22km) 50~60달러였는데, 둘 다 오래전 값입니다. 햄프턴스는 여름밤에 100달러 넘게 부르거나 사람 수대로 받기도 합니다. 타기 전에 값을 정하세요.",
+      "source": "https://www.easthamptonstar.com/archive/montauk-streets-paved-gold-cabbies",
+      "source2": "https://www.math.stonybrook.edu/~azinger/directions.html",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "New York",
+          "NY"
+        ],
+        "subregions": [
+          "Suffolk County"
+        ]
+      }
     },
     {
       "id": "US-SPRINGVALLEY-NY",
