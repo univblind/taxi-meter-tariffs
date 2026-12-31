@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 817,
+  "version": 818,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -207326,10 +207326,10 @@
           "percent": 20
         }
       ],
-      "note": "우루과이 그 밖의 주(파이산두·리베라 등) 택시 요금입니다(2026-07-05 기준). 기본 71.57우루과이 페소(250m 포함), km당 41.90우루과이 페소, 대기 시간당 638.36우루과이 페소입니다. 22~6시 20% 추가 / 일요일 6~22시 20% 추가. 우루과이 정부가 2026년 6월 30일 정한 택시 최고 요금입니다(결정 111/2026). 밤 22~6시와 일요일·공휴일에는 최대 20%가 더 붙습니다. 큰 여행 가방은 둘째부터 1개당 약 30페소가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "note": "우루과이 그 밖의 주(파이산두·리베라 등) 택시 요금입니다(2026-07-05 기준). 기본 71.57우루과이 페소(250m 포함), km당 41.90우루과이 페소, 대기 시간당 638.36우루과이 페소입니다. 22~6시 20% 추가 / 일요일 6~22시 20% 추가. 우루과이 정부가 2026년 6월 30일 정한 택시 최고 요금입니다(결정 111/2026). 밤 22~6시와 일요일·공휴일에는 최대 20%가 더 붙습니다. 큰 여행 가방은 둘째부터 1개당 약 30페소가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다. 파이산두에서는 주가 따로 승인한 요금을 써서 2024년 9월에도 기본 102페소(250m)를 받는다는 현지 보도가 있었습니다. 그곳에서는 화면보다 더 나올 수 있으니 차 안의 요금표를 확인하세요.",
       "source": "https://impo.com.uy/bases/resoluciones/111-2026",
       "effective": "2026-07-05",
-      "verified": "2026-12-20",
+      "verified": "2026-12-22",
       "confidence": "high",
       "match": {
         "regions": [
@@ -207377,7 +207377,8 @@
           "Departamento de Treinta y Tres"
         ],
         "wholeRegion": true
-      }
+      },
+      "source2": "https://www.20once.com.uy/2024/09/24/un-servicio-util-y-caro/"
     },
     {
       "id": "EC-QUITO",
@@ -231132,7 +231133,7 @@
       "timeFare": 0,
       "slowSpeedKmh": 0,
       "surcharges": [],
-      "note": "비야카를로스파스 택시 요금입니다(2026-09-01 시행): 기본 2,614페소, 100m마다 160페소. 더 싼 대체 요금(tarifa alternativa)도 있습니다. 2027년 1월에 기본 2,826페소, 100m당 173페소로 올리는 안이 1차 의결됐습니다. 대기 요금은 확인하지 못했습니다.",
+      "note": "비야카를로스파스 택시 요금입니다(2026-09-01 시행): 기본 2,614페소, 100m마다 160페소. 더 싼 대체 요금(tarifa alternativa)도 있습니다. 2027년 1월에 기본 2,826페소, 100m당 173페소로 오릅니다(2026년 12월 29일 시의회 최종 통과, 값은 1차 의결 때 보도 기준). 대기 요금은 확인하지 못했습니다.",
       "source": "https://lajornadaweb.com.ar/villa-carlos-paz-desde-septiembre-vuelven-a-subir-las-tasas-municipales-los-servicios-y-el-transporte/",
       "source2": "https://lajornadaweb.com.ar/villa-carlos-paz-cuanto-aumentaran-el-agua-las-cloacas-el-transporte-urbano-los-taxis-y-los-remises-desde-enero/",
       "effective": "2026-09-01",
@@ -231149,9 +231150,26 @@
           "Villa Carlos Paz"
         ]
       },
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "baseFare": 2826,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 100,
+                "fare": 173
+              }
+            ],
+            "note": "비야카를로스파스 택시 요금입니다(2027-01-01 시행): 기본 2,826페소, 100m마다 173페소. 값은 1차 의결 때 보도된 것입니다. 더 싼 대체 요금(tarifa alternativa, 기본 2,261페소·100m당 138페소)도 있습니다. 5월과 9월에 또 오를 예정입니다. 대기 요금은 확인하지 못했습니다.",
+            "source": "https://lajornadaweb.com.ar/villa-carlos-paz-cuanto-aumentaran-el-agua-las-cloacas-el-transporte-urbano-los-taxis-y-los-remises-desde-enero/"
+          }
+        }
+      ],
       "review": {
-        "on": "2027-01-02",
-        "why": "2,826/173 — 12월 29일 최종 표결 예정이었음, 가결·시행 확인"
+        "on": "2027-01-10",
+        "why": "2차 의결에서 일부 수정됨 — 2,826/173이 그대로 시행됐는지 확인, 5월·9월 추가 인상"
       }
     },
     {
@@ -326160,6 +326178,195 @@
           "La Victoria"
         ]
       }
+    },
+    {
+      "id": "AR-SANTAMARIACAT",
+      "country": "AR",
+      "region": "산타마리아(카타마르카주)",
+      "regionEn": "SANTA MARIA (CATAMARCA)",
+      "population": 22000,
+      "lat": -26.6955,
+      "lng": -66.047,
+      "radiusKm": 10,
+      "currency": "ARS",
+      "symbol": "$",
+      "decimals": 0,
+      "baseFare": 1450,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 130
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Tarifa nocturna",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 0,
+          "baseFare": 1670
+        }
+      ],
+      "note": "산타마리아(카타마르카주) 택시·레미스 요금입니다. 시의회가 2026년에 정한 값은 낮 기본 1,450페소, 거리 한 칸 130페소입니다(8월 현지 보도). 12월 15일 시의회가 다시 정한 1,670페소는 밤 기본요금으로 보고 계산합니다. 한 칸의 거리와 밤 시간은 보도에 없어 이 지역에서 흔한 100m, 밤 10시~아침 6시로 어림했습니다. 대기 요금은 확인하지 못했습니다.",
+      "source": "https://radiovalleviejo.com/catamarca-establecieron-nuevas-tarifas-para-taxis-y-remises-en-santa-maria/",
+      "effective": "2026-08",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Catamarca",
+          "Catamarca Province",
+          "Provincia de Catamarca"
+        ],
+        "cities": [
+          "Santa María",
+          "Santa Maria"
+        ]
+      },
+      "source2": "https://www.elancasti.com.ar/politica-y-economia/santa-maria-aprobo-el-presupuesto-2027-dos-votos-contra-n628066",
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "BO-YACUIBA",
+      "country": "BO",
+      "region": "야쿠이바",
+      "regionEn": "YACUIBA",
+      "population": 90000,
+      "lat": -22.0153,
+      "lng": -63.6772,
+      "radiusKm": 10,
+      "currency": "BOB",
+      "symbol": "Bs",
+      "symbolAfter": false,
+      "decimals": 2,
+      "baseFare": 8,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 60.24,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 15,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 14.46,
+      "surcharges": [],
+      "note": "야쿠이바 시장이 2025년 12월 말에 공식화한 임시 택시 요금은 8볼리비아노입니다. 정식 요금 조사가 끝날 때까지의 값이고, 2026년 9월 연료값이 오른 뒤 택시 요금이 바뀌었는지는 확인하지 못했습니다. 몇 km까지인지는 나오지 않아 앱은 3km까지로 어림합니다. 그보다 먼 거리와 막히는 시간은 정해진 값이 없어, 호출 앱 Yango가 공시한 타리하 요금(km당 0.7볼리비아노 + 분당 0.4볼리비아노)을 참고값으로 더합니다. 미터기가 없으니 타기 전에 값을 정하세요.",
+      "source": "https://www.reportechaco.com/post/molestia-en-carapari-por-el-incremento-de-pasajes-tras-el-retiro-de-la-subvencion-a-los-carburantes",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Tarija",
+          "Tarija Department",
+          "Departamento de Tarija"
+        ],
+        "cities": [
+          "Yacuiba",
+          "Yacuíba"
+        ]
+      },
+      "verified": "2026-12-22",
+      "effective": "2025-12-22",
+      "source2": "https://yango.com/tarija/tariff/"
+    },
+    {
+      "id": "BO-VILLAZON",
+      "country": "BO",
+      "region": "비야손",
+      "regionEn": "VILLAZON",
+      "population": 40000,
+      "lat": -22.0866,
+      "lng": -65.5942,
+      "radiusKm": 8,
+      "currency": "BOB",
+      "symbol": "Bs",
+      "symbolAfter": false,
+      "decimals": 2,
+      "baseFare": 6,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 60.24,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 15,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 14.46,
+      "surcharges": [],
+      "note": "비야손 시내 택시는 한 사람에 6볼리비아노입니다(2026년 9월 23일 시내버스 요금이 오를 때 택시는 그대로 두기로 함, 아르헨티나 후후이 언론 보도 발췌). 앱은 한 사람 요금만 계산하니 여럿이면 사람 수를 곱하세요. 몇 km까지인지는 나오지 않아 앱은 3km까지로 어림합니다. 그보다 먼 거리와 막히는 시간은 정해진 값이 없어, 호출 앱 Yango가 공시한 타리하 요금(km당 0.7볼리비아노 + 분당 0.4볼리비아노)을 참고값으로 더합니다. 미터기가 없으니 타기 전에 값을 정하세요.",
+      "source": "https://www.todojujuy.com/villazon-actualizo-las-tarifas-del-transporte-cuanto-cuestan-pesos-argentinos-n296446",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Potosí",
+          "Potosi",
+          "Potosí Department",
+          "Departamento de Potosí"
+        ],
+        "cities": [
+          "Villazón",
+          "Villazon"
+        ]
+      },
+      "verified": "2026-12-22",
+      "effective": "2026-09-23",
+      "source2": "https://yango.com/tarija/tariff/"
+    },
+    {
+      "id": "BA-LIVNO",
+      "country": "BA",
+      "region": "리브노",
+      "regionEn": "LIVNO",
+      "population": 34000,
+      "lat": 43.8269,
+      "lng": 17.0075,
+      "radiusKm": 10,
+      "currency": "BAM",
+      "symbol": "KM",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "리브노의 택시 회사 Li Taxi가 2023년 4월 영업을 시작하며 밝힌 요금입니다: 기본 1.50마르카, km당 1마르카. 그 뒤의 요금표를 찾지 못해 지금은 더 비쌀 수 있습니다. 회사 앱에서 출발지와 도착지를 넣으면 값이 미리 나옵니다. 대기 요금은 확인하지 못했습니다.",
+      "source": "https://www.livno-online.com/zupanija/46301-jos-malo-do-pocetka-rada-taxi-sluzbe-u-livnu-doznali-smo-koliko-kosta-i-kako-naruciti-voznju",
+      "effective": "2023-04",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Federation of B&H",
+          "Federation of Bosnia and Herzegovina",
+          "Federacija Bosne i Hercegovine",
+          "Federacija BiH",
+          "Canton 10",
+          "Kanton 10",
+          "Livno Canton",
+          "Hercegbosanska županija"
+        ],
+        "cities": [
+          "Livno",
+          "Ливно"
+        ]
+      },
+      "source2": "https://federalna.ba/livna-nakon-30-godina-dobilo-taksi-sluzbu-67fjt"
     }
   ]
 }
