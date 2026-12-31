@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 836,
+  "version": 837,
   "updated": "2026-12-31",
   "countries": [
     {
@@ -203003,7 +203003,8 @@
           "name": "Noapte",
           "startHour": 22,
           "endHour": 6,
-          "percent": 7.14
+          "percent": 7.14,
+          "baseFare": 4.2
         }
       ],
       "note": "플로이에슈티 시의회가 정한 택시 최고 요금입니다(2024년 11월 28일 제595호 결의 부속서 3): 기본 4.20레우(낮·밤 같음), 낮 km당 4.20레우, 밤(22~6시) km당 4.50레우, 대기 시간당 낮 42레우·밤 45레우. 시 밖으로 나가면 km당 낮 4.90레우, 밤 5.40레우입니다. 루마니아는 회사마다 값이 달라 차 문에 적힌 값을 확인하세요. 실제 회사들은 km당 3.50레우 안팎으로 더 싸게 받는다고 보도됐으니, 앱 금액보다 비싸면 이상한 것입니다.",
@@ -226646,7 +226647,9 @@
           "Suceava"
         ],
         "cities": [
-          "Suceava"
+          "Suceava",
+          "Câmpulung Moldovenesc",
+          "Campulung Moldovenesc"
         ]
       },
       "source2": "https://www.newsbucovina.ro/actualitate/387061/primaria-suceava-vrea-majorarea-la-5-lei-km-a-tarifului-de-distanta-maximal-pentru-transportul-in-regim-de-taxi"
@@ -257619,16 +257622,16 @@
       "symbol": "lei",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 4,
+      "baseFare": 5,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 2.5,
+          "unitM": 2,
           "fare": 0.01
         }
       ],
-      "timeUnitSec": 0.9,
+      "timeUnitSec": 0.72,
       "timeFare": 0.01,
       "slowSpeedKmh": 10,
       "surcharges": [
@@ -257638,14 +257641,14 @@
           "endHour": 6,
           "percent": 50,
           "timePercent": 50,
-          "baseFare": 6
+          "baseFare": 7.5
         }
       ],
-      "note": "지우르지우 택시 요금입니다(참고용): 2024년 10월부터 km당 4레우입니다. 기본 4레우와 대기 시간당 40레우는 루마니아에서 흔한 방식(km 요금과 같음, 시간당 10배)으로 어림했습니다. 밤에는 km당 6레우입니다(현지 택시 회사 공시, 밤 시간은 루마니아 표준인 22~6시로 넣음). 밤 기본과 대기도 같은 비율로 어림했습니다. 2026년에 km당 5레우로 올리는 안이 나왔지만 통과됐는지 확인하지 못했습니다. 차 문에 적힌 값을 확인하세요.",
-      "source": "https://giurgiu-tribune.ro/taximetristii-din-giurgiu-cer-majorarea-tarifului-proiectul-a-intrat-in-dezbatere-publica/",
-      "effective": "2024-10",
-      "verified": "2026-12-22",
-      "confidence": "low",
+      "note": "지우르지우 시의회가 2026년 6월 25일에 정한 최고 요금입니다(결의 138호, 원문 확인): 낮 기본 5레우, km당 5레우, 대기 시간당 50레우. 밤은 기본 7.50레우, km당 7.50레우, 대기 시간당 75레우입니다. 밤 시간은 결의에 없어 루마니아 표준인 22~6시로 넣었습니다. 최고값이라 더 싸게 받는 택시도 있습니다. 차 문에 적힌 값을 확인하세요.",
+      "source": "https://primariagiurgiu.ro/storage/formidable/334/HCL-138-fs.pdf",
+      "effective": "2026-06-25",
+      "verified": "2026-12-31",
+      "confidence": "high",
       "match": {
         "regions": [
           "Giurgiu County",
@@ -257655,12 +257658,7 @@
         "cities": [
           "Giurgiu"
         ]
-      },
-      "review": {
-        "on": "2027-01-20",
-        "why": "지우르지우 5레우 인상안(111/2026) 통과 여부"
-      },
-      "source2": "https://taxigiurgiu.ro/deplasari-si-preturi/"
+      }
     },
     {
       "id": "RS-KRUSEVAC",
@@ -260160,33 +260158,33 @@
       "symbol": "lei",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 2.8,
+      "baseFare": 3.5,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 3.57,
-          "fare": 0.01
+          "unitM": 20,
+          "fare": 0.07
         }
       ],
-      "timeUnitSec": 1.29,
-      "timeFare": 0.01,
+      "timeUnitSec": 7.2,
+      "timeFare": 0.07,
       "slowSpeedKmh": 10,
       "surcharges": [
         {
-          "name": "Noapte",
+          "name": "Tarif de noapte 22-6",
           "startHour": 22,
           "endHour": 6,
           "percent": 50,
-          "baseFare": 4.2,
-          "timePercent": 50
+          "timePercent": 0,
+          "baseFare": 3.5
         }
       ],
-      "note": "칼라파트 시의회가 2022년 1월에 정한 택시 요금입니다: 기본 2.80레우, 낮 km당 2.80레우, 대기 시간당 28레우이고, 밤(22~6시)에는 낮보다 최대 50% 비싸게 받을 수 있습니다. 앱은 밤에 이 최고값을 씁니다. 그 뒤 올랐을 수 있습니다. 차 문에 적힌 값을 확인하세요.",
-      "source": "https://municipiulcalafat.ro/wp-content/uploads/2022/02/HCL-7-din-31.01.2022-privind-aprobarea-majorarii-tarifului-de-activitate-serviciu-de-transport-in-regim-de-TAXI-la-nivelul-UAT-Calafat.pdf",
-      "effective": "2022-01-31",
-      "verified": "2026-12-22",
-      "confidence": "low",
+      "note": "칼라파트 시의회가 2025년 1월 27일에 정한 요금입니다(결의 7호, 원문 확인): 기본 3.50레우, 낮 km당 3.50레우, 대기 시간당 35레우. 밤(22~6시)은 낮보다 최대 50% 비쌀 수 있어 km당 5.25레우로 계산합니다. 밤에도 더 싸게 받는 택시가 있습니다. 차 문에 적힌 값을 확인하세요.",
+      "source": "https://municipiulcalafat.ro/wp-content/uploads/2025/01/HCL-nr.7-din-27.01.2025.pdf",
+      "effective": "2025-01-27",
+      "verified": "2026-12-31",
+      "confidence": "high",
       "match": {
         "regions": [
           "Dolj County",
@@ -260194,6 +260192,203 @@
         ],
         "cities": [
           "Calafat"
+        ]
+      }
+    },
+    {
+      "id": "RO-CAMPULUNG",
+      "country": "RO",
+      "currency": "RON",
+      "symbol": "lei",
+      "symbolAfter": true,
+      "decimals": 2,
+      "region": "큼풀룽(아르제슈)",
+      "regionEn": "CÂMPULUNG",
+      "population": 27574,
+      "lat": 45.2678,
+      "lng": 25.0464,
+      "radiusKm": 7,
+      "baseFare": 4.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 20,
+          "fare": 0.09
+        }
+      ],
+      "timeUnitSec": 7.2,
+      "timeFare": 0.09,
+      "slowSpeedKmh": 10,
+      "surcharges": [],
+      "note": "큼풀룽 시의회가 정한 택시 최고 요금입니다(결의 71호, 2023년 3월 30일, 원문 확인): km당 4.50레우. 시의회 결의 목록에 그 뒤 바뀐 요금은 없습니다. 기본요금은 km 요금과 같게, 대기 요금은 시간당 km 요금의 10배로 보았습니다(루마니아에서 흔한 방식). 밤 요금은 결의에 따로 없습니다. 최고 요금이라 더 싼 택시도 있습니다.",
+      "source": "https://primariacampulung.ro/file-zone/registre/HCL/2023/HCL%20nr.%2071%20din%2030.03.2023.pdf",
+      "effective": "2023-03-30",
+      "verified": "2026-12-31",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Argeș",
+          "Arges",
+          "Argeș County",
+          "Arges County"
+        ],
+        "cities": [
+          "Câmpulung",
+          "Campulung"
+        ],
+        "exclude": [
+          "Câmpulung Moldovenesc",
+          "Campulung Moldovenesc",
+          "Câmpulung la Tisa"
+        ]
+      }
+    },
+    {
+      "id": "RO-DOROHOI",
+      "country": "RO",
+      "currency": "RON",
+      "symbol": "lei",
+      "symbolAfter": true,
+      "decimals": 2,
+      "region": "도로호이",
+      "regionEn": "DOROHOI",
+      "population": 30776,
+      "lat": 47.95,
+      "lng": 26.4,
+      "radiusKm": 7,
+      "baseFare": 4.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 20,
+          "fare": 0.09
+        }
+      ],
+      "timeUnitSec": 7.2,
+      "timeFare": 0.09,
+      "slowSpeedKmh": 10,
+      "surcharges": [
+        {
+          "name": "Tarif de noapte 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 11.11,
+          "timePercent": 11.11,
+          "baseFare": 5
+        }
+      ],
+      "note": "도로호이 시의회가 정한 택시 최고 요금입니다(2025년 10월 30일 결의, 2025년 11월 1일부터, 원문 확인): 낮(6~22시) 기본 4.50레우, km당 4.50레우, 대기 시간당 45레우. 밤은 기본 5레우, km당 5레우, 대기 시간당 50레우입니다. 최고 요금이라 더 싼 택시도 있습니다.",
+      "source": "https://primariadorohoi.ro/files/2025/CONSILIU/23.30102025/HCL/PR_HCL_225%2030102025.pdf",
+      "effective": "2025-11-01",
+      "verified": "2026-12-31",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Botoșani",
+          "Botosani",
+          "Botoșani County",
+          "Botosani County"
+        ],
+        "cities": [
+          "Dorohoi"
+        ]
+      }
+    },
+    {
+      "id": "RO-VATRADORNEI",
+      "country": "RO",
+      "currency": "RON",
+      "symbol": "lei",
+      "symbolAfter": true,
+      "decimals": 2,
+      "region": "바트라도르네이",
+      "regionEn": "VATRA DORNEI",
+      "population": 14429,
+      "lat": 47.346,
+      "lng": 25.36,
+      "radiusKm": 7,
+      "baseFare": 3,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 20,
+          "fare": 0.06
+        }
+      ],
+      "timeUnitSec": 7.2,
+      "timeFare": 0.06,
+      "slowSpeedKmh": 10,
+      "surcharges": [
+        {
+          "name": "Tarif de noapte 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 50,
+          "timePercent": 50,
+          "baseFare": 4.5
+        }
+      ],
+      "note": "바트라도르네이 시의회의 택시 규정에 적힌 최고 요금입니다(결의 42호, 2008년): 낮(6~22시) 기본 3레우, km당 3레우. 밤은 기본 4.50레우, km당 4.50레우입니다. 대기는 시간당 km 요금의 10배입니다. 2021년 결의가 이 조항을 그대로 두었고 그 뒤 바꾼 결의는 찾지 못했습니다. 오래된 값이라 실제로는 더 비쌀 수 있습니다. 타기 전에 요금을 물어보세요.",
+      "source": "https://vatra-dornei.ro/documente_online/hotarari_cl/Hotarari%202008/HCL42.htm",
+      "source2": "http://www.vatra-dornei.ro/documente_online/hotarari_cl/Hotarari%202021/HCL73.pdf",
+      "effective": "2021-04-28",
+      "verified": "2026-12-31",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Suceava",
+          "Suceava County",
+          "Județul Suceava"
+        ],
+        "cities": [
+          "Vatra Dornei",
+          "Vatra-Dornei"
+        ]
+      }
+    },
+    {
+      "id": "RO-COVASNA",
+      "country": "RO",
+      "currency": "RON",
+      "symbol": "lei",
+      "symbolAfter": true,
+      "decimals": 2,
+      "region": "코바스나",
+      "regionEn": "COVASNA",
+      "population": 10114,
+      "lat": 45.849,
+      "lng": 26.185,
+      "radiusKm": 5,
+      "baseFare": 4.5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 20,
+          "fare": 0.09
+        }
+      ],
+      "timeUnitSec": 7.2,
+      "timeFare": 0.09,
+      "slowSpeedKmh": 10,
+      "surcharges": [],
+      "note": "코바스나 시의회가 정한 택시 최고 요금입니다(결의 115호, 2022년 8월 22일부터, 원문 확인): km당 4.50레우. 최저는 2.50레우라 회사에 따라 훨씬 쌀 수 있습니다. 시의회 결의 목록에 그 뒤 바뀐 요금은 없습니다. 기본요금은 km 요금과 같게, 대기 요금은 시간당 km 요금의 10배로 보았습니다(루마니아에서 흔한 방식). 밤 요금은 결의에 따로 없습니다. 차 문에 적힌 값을 확인하세요.",
+      "source": "https://www.primariacovasna.ro/fileadmin/documents/ro/hotarari/2022/hcl115.pdf",
+      "effective": "2022-08-22",
+      "verified": "2026-12-31",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Covasna",
+          "Covasna County",
+          "Județul Covasna"
+        ],
+        "cities": [
+          "Covasna",
+          "Kovászna"
         ]
       }
     },
@@ -261520,6 +261715,58 @@
         "cities": [
           "Gorna Oryahovitsa",
           "Горна Оряховица"
+        ]
+      },
+      "source2": "https://www.obspazardzhik.com/p/1900/reshenie-78-aktualizirane-na-minimalnite-i-maksimalni-tseni-za-taksimetrov"
+    },
+    {
+      "id": "BG-LYASKOVETS",
+      "country": "BG",
+      "region": "랴스코베츠",
+      "regionEn": "LYASKOVETS",
+      "population": 8488,
+      "lat": 43.1111,
+      "lng": 25.7283,
+      "radiusKm": 3,
+      "currency": "EUR",
+      "symbol": "€",
+      "symbolAfter": true,
+      "decimals": 2,
+      "baseFare": 1.4,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 10,
+          "fare": 0.01
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "Нощна тарифа 22-6",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 10,
+          "baseFare": 1.6
+        }
+      ],
+      "note": "랴스코베츠 시의회가 정한 2027년 최고 요금입니다(결의 502호, 2026년 9월 24일, 원문 확인): km당 낮 1.00유로, 밤(22~6시) 1.10유로. 최저는 낮 0.70유로, 밤 0.80유로라 더 싸게 받는 회사도 있습니다. 기본요금은 불가리아 규정에서 그 도시 최저 km 요금의 2~3배로 정해져 있어 가장 적은 1.40유로(밤 1.60유로)를 넣었습니다. 대기 요금은 회사마다 달라 넣지 않았습니다.",
+      "source": "https://lyaskovets.bg/mc_resolutions/resolution.php?id=20260924_0502",
+      "effective": "2027-01-01",
+      "verified": "2026-12-31",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Veliko Tarnovo",
+          "Veliko Tŭrnovo",
+          "Велико Търново"
+        ],
+        "cities": [
+          "Lyaskovets",
+          "Лясковец"
         ]
       },
       "source2": "https://www.obspazardzhik.com/p/1900/reshenie-78-aktualizirane-na-minimalnite-i-maksimalni-tseni-za-taksimetrov"
