@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 825,
+  "version": 826,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -176825,7 +176825,8 @@
           "MN"
         ],
         "cities": [
-          "Minneapolis"
+          "Minneapolis",
+          "Lakeland"
         ],
         "regionDefault": true
       }
@@ -176921,7 +176922,10 @@
           "Lenexa",
           "Leawood",
           "Gladstone",
-          "Raytown"
+          "Raytown",
+          "Burlington Junction",
+          "Grant City",
+          "Maryville"
         ],
         "exclude": [
           "Arkansas City",
@@ -176929,7 +176933,9 @@
           "Park City",
           "Overland",
           "Montgomery County",
-          "Newton County"
+          "Newton County",
+          "Junction City",
+          "Grantwood Village"
         ]
       },
       "verified": "2026-12-22"
@@ -176977,11 +176983,43 @@
           "Glendale",
           "Cudahy",
           "St. Francis",
-          "South Milwaukee"
+          "South Milwaukee",
+          "Brookfield",
+          "Brown Deer",
+          "Caledonia",
+          "Franklin",
+          "Germantown",
+          "Greendale",
+          "Hales Corners",
+          "Menomonee Falls",
+          "Muskego",
+          "New Berlin",
+          "Oak Creek",
+          "Waukesha",
+          "Pewaukee",
+          "Sussex",
+          "Elm Grove",
+          "Butler",
+          "River Hills",
+          "Fox Point",
+          "Bayside",
+          "West Milwaukee",
+          "Racine",
+          "Mount Pleasant",
+          "Kenosha",
+          "Somers",
+          "Sturtevant",
+          "Saint Francis",
+          "Hartland",
+          "Delafield",
+          "Oconomowoc",
+          "Mukwonago",
+          "Pleasant Prairie"
         ],
         "exclude": [
           "Dale",
-          "Shorewood Hills"
+          "Shorewood Hills",
+          "Somerset"
         ]
       },
       "effective": "2018-02-06",
@@ -179803,7 +179841,39 @@
           "IL"
         ],
         "cities": [
-          "Rockford"
+          "Rockford",
+          "Lena",
+          "Albany",
+          "Cedarville",
+          "Chadwick",
+          "Davis",
+          "East Dubuque",
+          "Elizabeth",
+          "Freeport",
+          "Fulton",
+          "Galena",
+          "Hanover",
+          "Hebron",
+          "Lake Summerset",
+          "Lanark",
+          "Mount Carroll",
+          "Orangeville",
+          "Pearl City",
+          "Savanna",
+          "Shannon",
+          "Stockton",
+          "Thomson",
+          "Warren",
+          "The Galena Territory",
+          "Apple Canyon Lake"
+        ],
+        "exclude": [
+          "Elizabethtown",
+          "Warrensburg",
+          "Hanover Park",
+          "Warrenville",
+          "Anna",
+          "Albany Park"
         ]
       },
       "includedM": 107
@@ -183131,7 +183201,11 @@
         ]
       },
       "source2": "https://saultstemarie.ca/wp-content/uploads/2025/10/Taxi-By-law.pdf",
-      "includedM": 100
+      "includedM": 100,
+      "review": {
+        "on": "2027-01-20",
+        "why": "시가 2026년 12월에 새 택시 조례를 의회에 올릴 예정이었음(요금을 물가에 맞춰 조정)"
+      }
     },
     {
       "id": "CA-MEDICINEHAT",
@@ -228492,7 +228566,7 @@
       "timeFare": 0.35,
       "slowSpeedKmh": 19.31,
       "surcharges": [],
-      "note": "매디슨 택시 요금입니다(공항이 안내하는 택시 회사 Madison Taxi의 공시, 1~4명): 첫 1/10마일까지 4.50달러, 그 뒤 1/10마일마다 0.35달러(마일당 3.50달러), 멈춰 있으면 30초마다 0.35달러(1분 0.70달러). 큰 차 요금은 기본 5달러, 마일당 4.50달러, 1분 0.90달러입니다. 다른 회사는 요금이 다를 수 있습니다. 기본요금에 든 거리는 160.93m이고, 미국 표준 택시미터(NIST 핸드북 44)는 그 거리를 넘는 순간 다음 구간 요금이 바로 오릅니다. 앱도 같은 때에 오르도록 계산용 거리를 맞춰 두었습니다.",
+      "note": "매디슨 택시 요금입니다(공항이 안내하는 택시 회사 Madison Taxi의 공시, 1~4명): 첫 1/10마일까지 4.50달러, 그 뒤 1/10마일마다 0.35달러(마일당 3.50달러), 멈춰 있으면 30초마다 0.35달러(1분 0.70달러). 큰 차 요금은 기본 5달러, 마일당 4.50달러, 1분 0.90달러입니다. 다른 회사는 요금이 다를 수 있습니다. 기본요금에 든 거리는 160.93m이고, 미국 표준 택시미터(NIST 핸드북 44)는 그 거리를 넘는 순간 다음 구간 요금이 바로 오릅니다. 앱도 같은 때에 오르도록 계산용 거리를 맞춰 두었습니다. 위스콘신주에서 요금표를 따로 찾지 못한 도시(그린베이·애플턴·오클레어 등)에도 이 요금을 참고로 보여 주며, 그곳 택시는 요금이 다를 수 있습니다.",
       "source": "https://www.madtaxi.com/",
       "verified": "2026-12-22",
       "confidence": "medium",
@@ -228506,10 +228580,1674 @@
           "Middleton",
           "Fitchburg",
           "Monona"
-        ]
+        ],
+        "regionDefault": true
       },
       "source2": "https://www.msnairport.com/parking_transportation/ground_transportation",
       "includedM": 160.93
+    },
+    {
+      "id": "US-BARABOO-WI",
+      "country": "US",
+      "region": "배러부(위스콘신)",
+      "regionEn": "BARABOO",
+      "population": 13594,
+      "lat": 43.47109,
+      "lng": -89.74429,
+      "radiusKm": 6,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 6,
+      "baseDistanceM": 5000,
+      "distanceTiers": [
+        {
+          "uptoM": 6609,
+          "unitM": 134.11,
+          "fare": 0.25
+        },
+        {
+          "uptoM": null,
+          "unitM": 201.17,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "위스콘신주 배러부의 시영 합승 택시(shared-ride taxi) 요금입니다: 시내 어디든 어른 1명에 6달러 정액입니다(노인·장애인 5달러, 학생 5달러). 시 밖 첫 1마일은 3달러, 그 뒤 8마일까지 마일당 2달러입니다. 시가 보조금을 대는 택시라 일반 택시보다 싸고, 전화로 부르며 다른 승객과 함께 탈 수 있습니다. 요금은 한 사람마다 냅니다. 앱은 약 5km까지를 시내로 보고 어림합니다.",
+      "source": "https://runninginc.net/RunningIncCity?Name=Baraboo",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Wisconsin",
+          "WI"
+        ],
+        "cities": [
+          "Baraboo",
+          "West Baraboo"
+        ]
+      }
+    },
+    {
+      "id": "US-BEAVERDAM-WI",
+      "country": "US",
+      "region": "비버댐(위스콘신)",
+      "regionEn": "BEAVER DAM",
+      "population": 16564,
+      "lat": 43.45777,
+      "lng": -88.83733,
+      "radiusKm": 6,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 5000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 201.17,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "밤 10시 이후",
+          "startHour": 22,
+          "endHour": 5,
+          "flat": 3
+        }
+      ],
+      "note": "위스콘신주 비버댐의 시영 합승 택시(shared-ride taxi) 요금입니다: 시내 어디든 어른 1명에 4달러 정액입니다(노인·장애인 2.50달러, 학생 3.50달러). 시 밖으로 나가면 마일당 2달러를 더하며, 시 밖 5마일까지만 갑니다. 밤 10시가 넘으면 7달러입니다. 시가 보조금을 대는 택시라 일반 택시보다 싸고, 전화로 부르며 다른 승객과 함께 탈 수 있습니다. 요금은 한 사람마다 냅니다. 앱은 약 5km까지를 시내로 보고 어림합니다.",
+      "source": "https://runninginc.net/RunningIncCity?Name=Beaver%20Dam",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Wisconsin",
+          "WI"
+        ],
+        "cities": [
+          "Beaver Dam"
+        ]
+      }
+    },
+    {
+      "id": "US-CHIPPEWAFALLS-WI",
+      "country": "US",
+      "region": "치페와폴스(위스콘신)",
+      "regionEn": "CHIPPEWA FALLS",
+      "population": 14047,
+      "lat": 44.93691,
+      "lng": -91.39293,
+      "radiusKm": 6,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 5000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 201.17,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "위스콘신주 치페와폴스의 시영 합승 택시(shared-ride taxi) 요금입니다: 시내 어디든 어른 1명에 3달러 정액입니다(노인·장애인 2달러, 학생 2달러). 정해진 구역 안에서만 다닙니다. 시가 보조금을 대는 택시라 일반 택시보다 싸고, 전화로 부르며 다른 승객과 함께 탈 수 있습니다. 요금은 한 사람마다 냅니다. 앱은 약 5km까지를 시내로 보고 그 뒤는 이웃 도시들처럼 마일당 2달러로 어림합니다.",
+      "source": "https://runninginc.net/RunningIncCity?Name=Chippewa%20Falls",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Wisconsin",
+          "WI"
+        ],
+        "cities": [
+          "Chippewa Falls"
+        ]
+      }
+    },
+    {
+      "id": "US-CLINTONVILLE-WI",
+      "country": "US",
+      "region": "클린턴빌(위스콘신)",
+      "regionEn": "CLINTONVILLE",
+      "population": 4455,
+      "lat": 44.62053,
+      "lng": -88.76232,
+      "radiusKm": 6,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 4000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 201.17,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "위스콘신주 클린턴빌의 시영 합승 택시(shared-ride taxi) 요금입니다: 시내 어디든 어른 1명에 3달러 정액입니다(노인·장애인 2달러, 학생 2달러). 시 밖으로 나가면 마일당 2달러를 더하며, 시 밖 8마일까지만 갑니다. 시가 보조금을 대는 택시라 일반 택시보다 싸고, 전화로 부르며 다른 승객과 함께 탈 수 있습니다. 요금은 한 사람마다 냅니다. 앱은 약 4km까지를 시내로 보고 어림합니다.",
+      "source": "https://runninginc.net/RunningIncCity?Name=Clintonville",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Wisconsin",
+          "WI"
+        ],
+        "cities": [
+          "Clintonville"
+        ],
+        "exclude": [
+          "Clinton"
+        ]
+      }
+    },
+    {
+      "id": "US-HUDSON-WI",
+      "country": "US",
+      "region": "허드슨(위스콘신)",
+      "regionEn": "HUDSON",
+      "population": 17388,
+      "lat": 44.97469,
+      "lng": -92.75687,
+      "radiusKm": 6,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 5000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "위스콘신주 허드슨의 시영 합승 택시(shared-ride taxi) 요금입니다: 시내 어디든 어른 1명에 3.50달러 정액입니다(노인·장애인 2.50달러, 학생 2.50달러). 시 밖으로 나가면 마일당 2.50달러를 더하며, 시 밖 5마일까지만 갑니다. 2026년 12월 7일 시의회가 요금을 올리기로 했다는 보도가 있으나 새 금액은 확인하지 못했으니, 더 비쌀 수 있습니다. 시가 보조금을 대는 택시라 일반 택시보다 싸고, 전화로 부르며 다른 승객과 함께 탈 수 있습니다. 요금은 한 사람마다 냅니다. 앱은 약 5km까지를 시내로 보고 어림합니다.",
+      "source": "https://runninginc.net/RunningIncCity?Name=Hudson",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Wisconsin",
+          "WI"
+        ],
+        "cities": [
+          "Hudson",
+          "North Hudson"
+        ]
+      },
+      "review": {
+        "on": "2027-01-05",
+        "why": "2026-12-07 시의회가 인상 결정, 새 금액 확인 필요"
+      }
+    },
+    {
+      "id": "US-MARSHFIELD-WI",
+      "country": "US",
+      "region": "마시필드(위스콘신)",
+      "regionEn": "MARSHFIELD",
+      "population": 18620,
+      "lat": 44.66885,
+      "lng": -90.1718,
+      "radiusKm": 6,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 5000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 201.17,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "위스콘신주 마시필드의 시영 합승 택시(shared-ride taxi) 요금입니다: 시내 어디든 어른 1명에 5달러 정액입니다(노인·장애인 3달러). 정해진 구역 안에서만 다닙니다. 일행이 한 명 늘 때마다 1.25달러입니다. 시가 보조금을 대는 택시라 일반 택시보다 싸고, 전화로 부르며 다른 승객과 함께 탈 수 있습니다. 요금은 한 사람마다 냅니다. 앱은 약 5km까지를 시내로 보고 그 뒤는 이웃 도시들처럼 마일당 2달러로 어림합니다.",
+      "source": "https://runninginc.net/RunningIncCity?Name=Marshfield",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Wisconsin",
+          "WI"
+        ],
+        "cities": [
+          "Marshfield"
+        ]
+      }
+    },
+    {
+      "id": "US-MAUSTON-WI",
+      "country": "US",
+      "region": "모스턴(위스콘신)",
+      "regionEn": "MAUSTON",
+      "population": 4374,
+      "lat": 43.79719,
+      "lng": -90.07735,
+      "radiusKm": 6,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.75,
+      "baseDistanceM": 4000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 268.22,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "위스콘신주 모스턴의 시영 합승 택시(shared-ride taxi) 요금입니다: 시내 어디든 어른 1명에 3.75달러 정액입니다(노인·장애인 2달러, 학생 2달러). 시 밖으로 나가면 마일당 1.50달러를 더하며, 시 밖 5마일까지만 갑니다. 시가 보조금을 대는 택시라 일반 택시보다 싸고, 전화로 부르며 다른 승객과 함께 탈 수 있습니다. 요금은 한 사람마다 냅니다. 앱은 약 4km까지를 시내로 보고 어림합니다.",
+      "source": "https://runninginc.net/RunningIncCity?Name=Mauston",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Wisconsin",
+          "WI"
+        ],
+        "cities": [
+          "Mauston"
+        ]
+      }
+    },
+    {
+      "id": "US-NEWRICHMOND-WI",
+      "country": "US",
+      "region": "뉴리치먼드(위스콘신)",
+      "regionEn": "NEW RICHMOND",
+      "population": 8821,
+      "lat": 45.12302,
+      "lng": -92.53659,
+      "radiusKm": 6,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 4000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 201.17,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "위스콘신주 뉴리치먼드의 시영 합승 택시(shared-ride taxi) 요금입니다: 시내 어디든 어른 1명에 3달러 정액입니다(노인·장애인 2.50달러). 시 밖으로 나가면 마일당 2달러를 더하며, 시 밖 5마일까지만 갑니다. 시가 보조금을 대는 택시라 일반 택시보다 싸고, 전화로 부르며 다른 승객과 함께 탈 수 있습니다. 요금은 한 사람마다 냅니다. 앱은 약 4km까지를 시내로 보고 어림합니다.",
+      "source": "https://runninginc.net/RunningIncCity?Name=New%20Richmond",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Wisconsin",
+          "WI"
+        ],
+        "cities": [
+          "New Richmond"
+        ],
+        "exclude": [
+          "Richmond"
+        ]
+      }
+    },
+    {
+      "id": "US-ONALASKA-WI",
+      "country": "US",
+      "region": "오널래스카·홀멘·웨스트세일럼(위스콘신)",
+      "regionEn": "ONALASKA",
+      "population": 33133,
+      "lat": 43.88441,
+      "lng": -91.23514,
+      "radiusKm": 6,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4.5,
+      "baseDistanceM": 5000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 201.17,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "위스콘신주 오널래스카·홀멘·웨스트세일럼의 시영 합승 택시(shared-ride taxi) 요금입니다: 시내 어디든 어른 1명에 4.50달러 정액입니다(노인·장애인 4달러, 학생 4달러). 정해진 구역 안에서만 다닙니다. 라크로스 시내 택시와는 다른 요금입니다. 시가 보조금을 대는 택시라 일반 택시보다 싸고, 전화로 부르며 다른 승객과 함께 탈 수 있습니다. 요금은 한 사람마다 냅니다. 앱은 약 5km까지를 시내로 보고 그 뒤는 이웃 도시들처럼 마일당 2달러로 어림합니다.",
+      "source": "https://runninginc.net/RunningIncCity?Name=Onalaska%20%2F%20Holmen%20%2F%20West%20Salem",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Wisconsin",
+          "WI"
+        ],
+        "cities": [
+          "Onalaska",
+          "Holmen",
+          "West Salem"
+        ],
+        "exclude": [
+          "Salem"
+        ]
+      }
+    },
+    {
+      "id": "US-VIROQUA-WI",
+      "country": "US",
+      "region": "비로콰·웨스트비(위스콘신)",
+      "regionEn": "VIROQUA",
+      "population": 6625,
+      "lat": 43.55692,
+      "lng": -90.88874,
+      "radiusKm": 6,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 4000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 229.91,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "위스콘신주 비로콰·웨스트비의 시영 합승 택시(shared-ride taxi) 요금입니다: 시내 어디든 어른 1명에 4달러 정액입니다(노인·장애인 3달러, 학생 3달러). 시 밖으로 나가면 마일당 1.75달러를 더하며, 시 밖 1마일까지만 갑니다. 비로콰와 웨스트비 사이를 오가면 4달러를 더 냅니다(반영하지 않음). 시가 보조금을 대는 택시라 일반 택시보다 싸고, 전화로 부르며 다른 승객과 함께 탈 수 있습니다. 요금은 한 사람마다 냅니다. 앱은 약 4km까지를 시내로 보고 어림합니다.",
+      "source": "https://passengertransit.net/PassengerCity?Name=P-Viroqua",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Wisconsin",
+          "WI"
+        ],
+        "cities": [
+          "Viroqua",
+          "Westby"
+        ]
+      }
+    },
+    {
+      "id": "US-PLATTEVILLE-WI",
+      "country": "US",
+      "region": "플랫빌(위스콘신)",
+      "regionEn": "PLATTEVILLE",
+      "population": 12572,
+      "lat": 42.73416,
+      "lng": -90.47846,
+      "radiusKm": 6,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 5000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100.58,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "위스콘신주 플랫빌의 시영 합승 택시(shared-ride taxi) 요금입니다: 시내 어디든 어른 1명에 5달러 정액입니다(노인·장애인 4.50달러, 학생 4.50달러). 시 밖으로 나가면 마일당 4달러를 더하며, 시 밖 9마일까지만 갑니다. 시가 인상을 검토하고 있습니다. 시가 보조금을 대는 택시라 일반 택시보다 싸고, 전화로 부르며 다른 승객과 함께 탈 수 있습니다. 요금은 한 사람마다 냅니다. 앱은 약 5km까지를 시내로 보고 어림합니다.",
+      "source": "https://runninginc.net/RunningIncCity?Name=Platteville",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Wisconsin",
+          "WI"
+        ],
+        "cities": [
+          "Platteville"
+        ]
+      },
+      "review": {
+        "on": "2027-02-01",
+        "why": "2026년 11월부터 택시 요금 인상 검토"
+      }
+    },
+    {
+      "id": "US-PLOVER-WI",
+      "country": "US",
+      "region": "플로버(위스콘신)",
+      "regionEn": "PLOVER",
+      "population": 12319,
+      "lat": 44.45636,
+      "lng": -89.54401,
+      "radiusKm": 6,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 2,
+      "baseDistanceM": 5000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 402.33,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "위스콘신주 플로버의 시영 합승 택시(shared-ride taxi) 요금입니다: 시내 어디든 어른 1명에 2달러 정액입니다(노인·장애인 1달러, 학생 1달러). 시 밖으로 나가면 마일당 1달러를 더하며, 시 밖 5마일까지만 갑니다. 시가 보조금을 대는 택시라 일반 택시보다 싸고, 전화로 부르며 다른 승객과 함께 탈 수 있습니다. 요금은 한 사람마다 냅니다. 앱은 약 5km까지를 시내로 보고 어림합니다.",
+      "source": "https://runninginc.net/RunningIncCity?Name=Plover",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Wisconsin",
+          "WI"
+        ],
+        "cities": [
+          "Plover"
+        ]
+      }
+    },
+    {
+      "id": "US-PRAIRIEDUCHIEN-WI",
+      "country": "US",
+      "region": "프레리두신(위스콘신)",
+      "regionEn": "PRAIRIE DU CHIEN",
+      "population": 5757,
+      "lat": 43.05165,
+      "lng": -91.14124,
+      "radiusKm": 6,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 4000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "위스콘신주 프레리두신의 시영 합승 택시(shared-ride taxi) 요금입니다: 시내 어디든 어른 1명에 4달러 정액입니다(노인·장애인 2.50달러, 학생 2.50달러). 시 밖으로 나가면 마일당 2.50달러를 더하며, 시 밖 2마일까지만 갑니다. 시가 보조금을 대는 택시라 일반 택시보다 싸고, 전화로 부르며 다른 승객과 함께 탈 수 있습니다. 요금은 한 사람마다 냅니다. 앱은 약 4km까지를 시내로 보고 어림합니다.",
+      "source": "https://runninginc.net/RunningIncCity?Name=Prairie%20du%20Chien",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Wisconsin",
+          "WI"
+        ],
+        "cities": [
+          "Prairie du Chien"
+        ]
+      }
+    },
+    {
+      "id": "US-REEDSBURG-WI",
+      "country": "US",
+      "region": "리즈버그(위스콘신)",
+      "regionEn": "REEDSBURG",
+      "population": 9548,
+      "lat": 43.53248,
+      "lng": -90.00263,
+      "radiusKm": 6,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4.5,
+      "baseDistanceM": 5000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 201.17,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "위스콘신주 리즈버그의 시영 합승 택시(shared-ride taxi) 요금입니다: 시내 어디든 어른 1명에 4.50달러 정액입니다(노인·장애인 3.50달러, 학생 3.50달러). 시 밖으로 나가면 마일당 2달러를 더하며, 시 밖 5마일까지만 갑니다. 시가 보조금을 대는 택시라 일반 택시보다 싸고, 전화로 부르며 다른 승객과 함께 탈 수 있습니다. 요금은 한 사람마다 냅니다. 앱은 약 5km까지를 시내로 보고 어림합니다.",
+      "source": "https://runninginc.net/RunningIncCity?Name=Reedsburg",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Wisconsin",
+          "WI"
+        ],
+        "cities": [
+          "Reedsburg"
+        ]
+      }
+    },
+    {
+      "id": "US-RICHLANDCENTER-WI",
+      "country": "US",
+      "region": "리칠랜드센터(위스콘신)",
+      "regionEn": "RICHLAND CENTER",
+      "population": 5013,
+      "lat": 43.33471,
+      "lng": -90.38679,
+      "radiusKm": 6,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 4000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 229.91,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "위스콘신주 리칠랜드센터의 시영 합승 택시(shared-ride taxi) 요금입니다: 시내 어디든 어른 1명에 3.50달러 정액입니다(노인·장애인 2.50달러, 학생 2.50달러). 시 밖으로 나가면 마일당 1.75달러를 더하며, 시 밖 1마일까지만 갑니다. 시가 보조금을 대는 택시라 일반 택시보다 싸고, 전화로 부르며 다른 승객과 함께 탈 수 있습니다. 요금은 한 사람마다 냅니다. 앱은 약 4km까지를 시내로 보고 어림합니다.",
+      "source": "https://runninginc.net/RunningIncCity?Name=Richland%20Center",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Wisconsin",
+          "WI"
+        ],
+        "cities": [
+          "Richland Center"
+        ]
+      }
+    },
+    {
+      "id": "US-RIVERFALLS-WI",
+      "country": "US",
+      "region": "리버폴스(위스콘신)",
+      "regionEn": "RIVER FALLS",
+      "population": 15269,
+      "lat": 44.86136,
+      "lng": -92.62381,
+      "radiusKm": 6,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 2.75,
+      "baseDistanceM": 5000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 268.22,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "위스콘신주 리버폴스의 시영 합승 택시(shared-ride taxi) 요금입니다: 시내 어디든 어른 1명에 2.75달러 정액입니다(노인·장애인 1.50달러, 학생 1.25달러). 시 밖으로 나가면 마일당 1.50달러를 더하며, 시 밖 5마일까지만 갑니다. 시가 보조금을 대는 택시라 일반 택시보다 싸고, 전화로 부르며 다른 승객과 함께 탈 수 있습니다. 요금은 한 사람마다 냅니다. 앱은 약 5km까지를 시내로 보고 어림합니다.",
+      "source": "https://runninginc.net/RunningIncCity?Name=River%20Falls",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Wisconsin",
+          "WI"
+        ],
+        "cities": [
+          "River Falls"
+        ]
+      }
+    },
+    {
+      "id": "US-SHAWANO-WI",
+      "country": "US",
+      "region": "쇼노(위스콘신)",
+      "regionEn": "SHAWANO",
+      "population": 9128,
+      "lat": 44.78221,
+      "lng": -88.60899,
+      "radiusKm": 6,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4.5,
+      "baseDistanceM": 5000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 321.87,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "위스콘신주 쇼노의 시영 합승 택시(shared-ride taxi) 요금입니다: 시내 어디든 어른 1명에 4.50달러 정액입니다(노인·장애인 3.50달러, 학생 3.50달러). 시 밖으로 나가면 마일당 1.25달러를 더하며, 시 밖 8마일까지만 갑니다. 시가 보조금을 대는 택시라 일반 택시보다 싸고, 전화로 부르며 다른 승객과 함께 탈 수 있습니다. 요금은 한 사람마다 냅니다. 앱은 약 5km까지를 시내로 보고 어림합니다.",
+      "source": "https://runninginc.net/RunningIncCity?Name=Shawano",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Wisconsin",
+          "WI"
+        ],
+        "cities": [
+          "Shawano"
+        ]
+      }
+    },
+    {
+      "id": "US-STOUGHTON-WI",
+      "country": "US",
+      "region": "스토턴(위스콘신)",
+      "regionEn": "STOUGHTON",
+      "population": 13067,
+      "lat": 42.91695,
+      "lng": -89.21789,
+      "radiusKm": 6,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 5000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 402.33,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "위스콘신주 스토턴의 시영 합승 택시(shared-ride taxi) 요금입니다: 시내 어디든 어른 1명에 5달러 정액입니다(노인·장애인 4달러). 시 밖으로 나가면 마일당 1달러를 더하며, 시 밖 3마일까지만 갑니다. 시가 보조금을 대는 택시라 일반 택시보다 싸고, 전화로 부르며 다른 승객과 함께 탈 수 있습니다. 요금은 한 사람마다 냅니다. 앱은 약 5km까지를 시내로 보고 어림합니다.",
+      "source": "https://runninginc.net/RunningIncCity?Name=Stoughton",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Wisconsin",
+          "WI"
+        ],
+        "cities": [
+          "Stoughton"
+        ]
+      }
+    },
+    {
+      "id": "US-WESTBEND-WI",
+      "country": "US",
+      "region": "웨스트벤드(위스콘신)",
+      "regionEn": "WEST BEND",
+      "population": 31695,
+      "lat": 43.42528,
+      "lng": -88.18343,
+      "radiusKm": 8,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5.5,
+      "baseDistanceM": 6000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 402.33,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "위스콘신주 웨스트벤드의 시영 합승 택시(shared-ride taxi) 요금입니다: 시내 어디든 어른 1명에 5.50달러 정액입니다(노인·장애인 4.50달러, 학생 4.50달러). 시 밖으로 나가면 마일당 1달러를 더하며, 시 밖 2마일까지만 갑니다. 2027년에 어른 요금이 6달러 안팎으로 오른다는 보도가 있으나 확정된 표는 아직 확인하지 못했습니다. 시가 보조금을 대는 택시라 일반 택시보다 싸고, 전화로 부르며 다른 승객과 함께 탈 수 있습니다. 요금은 한 사람마다 냅니다. 앱은 약 6km까지를 시내로 보고 어림합니다.",
+      "source": "https://runninginc.net/RunningIncCity?Name=West%20Bend",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Wisconsin",
+          "WI"
+        ],
+        "cities": [
+          "West Bend"
+        ]
+      },
+      "review": {
+        "on": "2027-01-05",
+        "why": "2027년 어른 요금 약 6달러 보도, 운영사 누리집 반영 여부 확인"
+      }
+    },
+    {
+      "id": "US-WISCONSINRAPIDS-WI",
+      "country": "US",
+      "region": "위스콘신래피즈",
+      "regionEn": "WISCONSIN RAPIDS",
+      "population": 17897,
+      "lat": 44.38358,
+      "lng": -89.81735,
+      "radiusKm": 6,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 5000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 321.87,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "위스콘신주 위스콘신래피즈의 시영 합승 택시(shared-ride taxi) 요금입니다: 시내 어디든 어른 1명에 3.50달러 정액입니다(노인·장애인 2달러, 학생 2.75달러). 시 밖으로 나가면 마일당 1.25달러를 더하며, 시 밖 5마일까지만 갑니다. 시가 보조금을 대는 택시라 일반 택시보다 싸고, 전화로 부르며 다른 승객과 함께 탈 수 있습니다. 요금은 한 사람마다 냅니다. 앱은 약 5km까지를 시내로 보고 어림합니다.",
+      "source": "https://runninginc.net/RunningIncCity?Name=Wisconsin%20Rapids",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Wisconsin",
+          "WI"
+        ],
+        "cities": [
+          "Wisconsin Rapids"
+        ]
+      }
+    },
+    {
+      "id": "US-EDGERTON-WI",
+      "country": "US",
+      "region": "에저턴(위스콘신)",
+      "regionEn": "EDGERTON",
+      "population": 5532,
+      "lat": 42.83528,
+      "lng": -89.06761,
+      "radiusKm": 6,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.5,
+      "baseDistanceM": 4000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 178.82,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "위스콘신주 에저턴의 시영 합승 택시(shared-ride taxi) 요금입니다: 시내 어디든 어른 1명에 3.50달러 정액입니다(노인·장애인 2.50달러, 학생 2.25달러). 시 밖으로 나가면 마일당 2.25달러를 더하며, 시 밖 5마일까지만 갑니다. 시가 보조금을 대는 택시라 일반 택시보다 싸고, 전화로 부르며 다른 승객과 함께 탈 수 있습니다. 요금은 한 사람마다 냅니다. 앱은 약 4km까지를 시내로 보고 어림합니다.",
+      "source": "https://www.browncab.net/BrownCabCity?Name=Edgerton",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Wisconsin",
+          "WI"
+        ],
+        "cities": [
+          "Edgerton"
+        ]
+      }
+    },
+    {
+      "id": "US-FORTATKINSON-WI",
+      "country": "US",
+      "region": "포트앳킨슨(위스콘신)",
+      "regionEn": "FORT ATKINSON",
+      "population": 12426,
+      "lat": 42.92889,
+      "lng": -88.83705,
+      "radiusKm": 6,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 5000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 134.11,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "밤 10시 이후",
+          "startHour": 22,
+          "endHour": 5,
+          "flat": 1.75
+        }
+      ],
+      "note": "위스콘신주 포트앳킨슨의 시영 합승 택시(shared-ride taxi) 요금입니다: 시내 어디든 어른 1명에 5달러 정액입니다(노인·장애인 3.50달러, 학생 4달러). 시 밖으로 나가면 마일당 3달러를 더하며, 시 밖 5마일까지만 갑니다. 밤 10시가 넘으면 1.75달러를 더 냅니다. 시가 보조금을 대는 택시라 일반 택시보다 싸고, 전화로 부르며 다른 승객과 함께 탈 수 있습니다. 요금은 한 사람마다 냅니다. 앱은 약 5km까지를 시내로 보고 어림합니다.",
+      "source": "https://www.browncab.net/BrownCabCity?Name=Fort%20Atkinson",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Wisconsin",
+          "WI"
+        ],
+        "cities": [
+          "Fort Atkinson"
+        ]
+      }
+    },
+    {
+      "id": "US-JEFFERSON-WI",
+      "country": "US",
+      "region": "제퍼슨(위스콘신)",
+      "regionEn": "JEFFERSON",
+      "population": 7941,
+      "lat": 43.00556,
+      "lng": -88.80733,
+      "radiusKm": 6,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 4000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 178.82,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "위스콘신주 제퍼슨의 시영 합승 택시(shared-ride taxi) 요금입니다(2026년): 시내 어디든 어른 1명에 5달러 정액입니다(노인·장애인 4달러). 시 밖으로 나가면 마일당 2.25달러를 더하며, 시 밖 5마일까지만 갑니다. 2026년 1월에 4달러에서 5달러로 올랐습니다. 시가 보조금을 대는 택시라 일반 택시보다 싸고, 전화로 부르며 다른 승객과 함께 탈 수 있습니다. 요금은 한 사람마다 냅니다. 앱은 약 4km까지를 시내로 보고 어림합니다.",
+      "source": "https://www.browncab.net/BrownCabCity?Name=Jefferson",
+      "effective": "2026-01-01",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Wisconsin",
+          "WI"
+        ],
+        "cities": [
+          "Jefferson"
+        ]
+      }
+    },
+    {
+      "id": "US-LAKEMILLS-WI",
+      "country": "US",
+      "region": "레이크밀스(위스콘신)",
+      "regionEn": "LAKE MILLS",
+      "population": 5798,
+      "lat": 43.08139,
+      "lng": -88.91177,
+      "radiusKm": 6,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 4000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 229.91,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "위스콘신주 레이크밀스의 시영 합승 택시(shared-ride taxi) 요금입니다: 시내 어디든 어른 1명에 3달러 정액입니다(노인·장애인 1.75달러, 학생 2달러). 시 밖으로 나가면 마일당 1.75달러를 더하며, 시 밖 5마일까지만 갑니다. 시가 보조금을 대는 택시라 일반 택시보다 싸고, 전화로 부르며 다른 승객과 함께 탈 수 있습니다. 요금은 한 사람마다 냅니다. 앱은 약 4km까지를 시내로 보고 어림합니다.",
+      "source": "https://www.browncab.net/BrownCabCity?Name=Lake%20Mills",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Wisconsin",
+          "WI"
+        ],
+        "cities": [
+          "Lake Mills"
+        ]
+      }
+    },
+    {
+      "id": "US-MEDFORD-WI",
+      "country": "US",
+      "region": "메드퍼드(위스콘신)",
+      "regionEn": "MEDFORD",
+      "population": 4338,
+      "lat": 45.13858,
+      "lng": -90.34014,
+      "radiusKm": 6,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 2.75,
+      "baseDistanceM": 4000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 229.91,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "위스콘신주 메드퍼드의 시영 합승 택시(shared-ride taxi) 요금입니다: 시내 어디든 어른 1명에 2.75달러 정액입니다(노인·장애인 2.25달러). 시 밖으로 나가면 마일당 1.75달러를 더하며, 시 밖 5마일까지만 갑니다. 시가 보조금을 대는 택시라 일반 택시보다 싸고, 전화로 부르며 다른 승객과 함께 탈 수 있습니다. 요금은 한 사람마다 냅니다. 앱은 약 4km까지를 시내로 보고 어림합니다.",
+      "source": "https://www.browncab.net/BrownCabCity?Name=Medford",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Wisconsin",
+          "WI"
+        ],
+        "cities": [
+          "Medford"
+        ]
+      }
+    },
+    {
+      "id": "US-MONROE-WI",
+      "country": "US",
+      "region": "먼로(위스콘신)",
+      "regionEn": "MONROE",
+      "population": 10796,
+      "lat": 42.60112,
+      "lng": -89.63845,
+      "radiusKm": 6,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4.5,
+      "baseDistanceM": 5000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 229.91,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "위스콘신주 먼로의 시영 합승 택시(shared-ride taxi) 요금입니다: 시내 어디든 어른 1명에 4.50달러 정액입니다(노인·장애인 2.50달러, 학생 2.75달러). 시 밖으로 나가면 마일당 1.75달러를 더하며, 시 밖 5마일까지만 갑니다. 시가 보조금을 대는 택시라 일반 택시보다 싸고, 전화로 부르며 다른 승객과 함께 탈 수 있습니다. 요금은 한 사람마다 냅니다. 앱은 약 5km까지를 시내로 보고 어림합니다.",
+      "source": "https://www.browncab.net/BrownCabCity?Name=Monroe",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Wisconsin",
+          "WI"
+        ],
+        "cities": [
+          "Monroe"
+        ]
+      }
+    },
+    {
+      "id": "US-RIPON-WI",
+      "country": "US",
+      "region": "리펀(위스콘신)",
+      "regionEn": "RIPON",
+      "population": 7700,
+      "lat": 43.8422,
+      "lng": -88.83594,
+      "radiusKm": 6,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4.75,
+      "baseDistanceM": 4000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 114.95,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "밤 10시 이후",
+          "startHour": 22,
+          "endHour": 5,
+          "flat": 1.25
+        }
+      ],
+      "note": "위스콘신주 리펀의 시영 합승 택시(shared-ride taxi) 요금입니다: 시내 어디든 어른 1명에 4.75달러 정액입니다(노인·장애인 3.50달러, 학생 4달러). 시 밖으로 나가면 마일당 3.50달러를 더하며, 시 밖 5마일까지만 갑니다. 밤 10시가 넘으면 1.25달러를 더 냅니다. 시가 보조금을 대는 택시라 일반 택시보다 싸고, 전화로 부르며 다른 승객과 함께 탈 수 있습니다. 요금은 한 사람마다 냅니다. 앱은 약 4km까지를 시내로 보고 어림합니다.",
+      "source": "https://www.browncab.net/BrownCabCity?Name=Ripon",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Wisconsin",
+          "WI"
+        ],
+        "cities": [
+          "Ripon"
+        ]
+      }
+    },
+    {
+      "id": "US-SAUKPRAIRIE-WI",
+      "country": "US",
+      "region": "소크프레리(소크시티·프레리두색, 위스콘신)",
+      "regionEn": "SAUK CITY",
+      "population": 7744,
+      "lat": 43.27082,
+      "lng": -89.72207,
+      "radiusKm": 6,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4.75,
+      "baseDistanceM": 4000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 114.95,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "위스콘신주 소크프레리의 시영 합승 택시(shared-ride taxi) 요금입니다: 시내 어디든 어른 1명에 4.75달러 정액입니다(노인·장애인 3.25달러, 학생 3.25달러). 시 밖으로 나가면 마일당 3.50달러를 더하며, 시 밖 5마일까지만 갑니다. 시가 보조금을 대는 택시라 일반 택시보다 싸고, 전화로 부르며 다른 승객과 함께 탈 수 있습니다. 요금은 한 사람마다 냅니다. 앱은 약 4km까지를 시내로 보고 어림합니다.",
+      "source": "https://www.browncab.net/BrownCabCity?Name=Sauk%20Prairie",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Wisconsin",
+          "WI"
+        ],
+        "cities": [
+          "Sauk City",
+          "Prairie du Sac"
+        ],
+        "exclude": [
+          "Wausaukee"
+        ]
+      }
+    },
+    {
+      "id": "US-WATERTOWN-WI",
+      "country": "US",
+      "region": "워터타운(위스콘신)",
+      "regionEn": "WATERTOWN",
+      "population": 23819,
+      "lat": 43.19472,
+      "lng": -88.72899,
+      "radiusKm": 8,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 6000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "위스콘신주 워터타운의 시영 합승 택시(shared-ride taxi) 요금입니다: 시내 어디든 어른 1명에 5달러 정액입니다(노인·장애인 3달러, 학생 3달러). 시 밖(2마일까지)으로 나가면 모두 합해 10달러 정액입니다. 앱은 시내를 지나 2마일에서 10달러가 되도록 어림합니다. 시가 보조금을 대는 택시라 일반 택시보다 싸고, 전화로 부르며 다른 승객과 함께 탈 수 있습니다. 요금은 한 사람마다 냅니다. 앱은 약 6km까지를 시내로 보고 어림합니다.",
+      "source": "https://passengertransit.net/PassengerCity?Name=Watertown",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Wisconsin",
+          "WI"
+        ],
+        "cities": [
+          "Watertown"
+        ]
+      }
+    },
+    {
+      "id": "US-WAUPUN-WI",
+      "country": "US",
+      "region": "워펀(위스콘신)",
+      "regionEn": "WAUPUN",
+      "population": 11343,
+      "lat": 43.63332,
+      "lng": -88.72955,
+      "radiusKm": 6,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4,
+      "baseDistanceM": 5000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [
+        {
+          "name": "밤 9시 이후",
+          "startHour": 21,
+          "endHour": 3,
+          "flat": 2
+        }
+      ],
+      "note": "위스콘신주 워펀의 시영 합승 택시(shared-ride taxi) 요금입니다: 시내 어디든 어른 1명에 4달러 정액입니다(노인·장애인 3달러, 학생 3달러). 시 밖으로 나가면 마일당 2.50달러를 더하며, 시 밖 5마일까지만 갑니다. 밤 9시가 넘으면 2달러를 더 냅니다. 시가 보조금을 대는 택시라 일반 택시보다 싸고, 전화로 부르며 다른 승객과 함께 탈 수 있습니다. 요금은 한 사람마다 냅니다. 앱은 약 5km까지를 시내로 보고 어림합니다.",
+      "source": "https://www.cityofwaupunwi.gov/1540/Waupun-Taxi",
+      "source2": "https://www.browncab.net/BrownCabCity?Name=Waupun",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Wisconsin",
+          "WI"
+        ],
+        "cities": [
+          "Waupun"
+        ]
+      },
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "baseFare": 5,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 134.11,
+                "fare": 0.25
+              }
+            ],
+            "surcharges": [
+              {
+                "name": "늦은 밤",
+                "startHour": 21,
+                "endHour": 3,
+                "flat": 3
+              }
+            ],
+            "note": "위스콘신주 워펀의 시영 합승 택시(shared-ride taxi) 요금입니다(2027년): 시내 어디든 어른 1명에 5달러 정액입니다(노인·장애인 4달러, 학생 4달러). 시 밖으로 나가면 마일당 3달러를 더하며, 시 밖 5마일까지만 갑니다. 금·토요일 밤 9시~새벽 2시 30분의 늦은 밤 요금은 8달러입니다. 같은 곳으로 가는 일행은 한 명에 3달러입니다. 시가 보조금을 대는 택시라 일반 택시보다 싸고, 전화로 부르며 다른 승객과 함께 탈 수 있습니다. 요금은 한 사람마다 냅니다. 앱은 약 5km까지를 시내로 보고 어림합니다."
+          }
+        }
+      ]
+    },
+    {
+      "id": "US-WHITEWATER-WI",
+      "country": "US",
+      "region": "화이트워터(위스콘신)",
+      "regionEn": "WHITEWATER",
+      "population": 14692,
+      "lat": 42.83362,
+      "lng": -88.73233,
+      "radiusKm": 6,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3.25,
+      "baseDistanceM": 5000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 178.82,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "위스콘신주 화이트워터의 시영 합승 택시(shared-ride taxi) 요금입니다: 시내 어디든 어른 1명에 3.25달러 정액입니다(노인·장애인 2.25달러, 학생 2.50달러). 시 밖으로 나가면 마일당 2.25달러를 더하며, 시 밖 1마일까지만 갑니다. 시가 보조금을 대는 택시라 일반 택시보다 싸고, 전화로 부르며 다른 승객과 함께 탈 수 있습니다. 요금은 한 사람마다 냅니다. 앱은 약 5km까지를 시내로 보고 어림합니다.",
+      "source": "https://www.browncab.net/BrownCabCity?Name=Whitewater",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Wisconsin",
+          "WI"
+        ],
+        "cities": [
+          "Whitewater"
+        ]
+      }
+    },
+    {
+      "id": "US-PORTAGE-WI",
+      "country": "US",
+      "region": "포티지(위스콘신)",
+      "regionEn": "PORTAGE",
+      "population": 10382,
+      "lat": 43.53915,
+      "lng": -89.46262,
+      "radiusKm": 6,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5.5,
+      "baseDistanceM": 5000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100.58,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "위스콘신주 포티지의 시영 합승 택시(shared-ride taxi) 요금입니다(2026년): 시내 어디든 어른 1명에 5.50달러 정액입니다(노인·장애인 4.25달러, 학생 4.25달러). 시 밖으로 나가면 마일당 4달러를 더하며, 시 밖 10마일까지만 갑니다. 2026년 1월부터 Go Riteway가 운영합니다. 시가 보조금을 대는 택시라 일반 택시보다 싸고, 전화로 부르며 다른 승객과 함께 탈 수 있습니다. 요금은 한 사람마다 냅니다. 앱은 약 5km까지를 시내로 보고 어림합니다.",
+      "source": "https://portagewi.gov/taxi-1",
+      "effective": "2026-01-01",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Wisconsin",
+          "WI"
+        ],
+        "cities": [
+          "Portage"
+        ]
+      }
+    },
+    {
+      "id": "US-BLACKRIVERFALLS-WI",
+      "country": "US",
+      "region": "블랙리버폴스(위스콘신)",
+      "regionEn": "BLACK RIVER FALLS",
+      "population": 3564,
+      "lat": 44.29468,
+      "lng": -90.85153,
+      "radiusKm": 8,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 7,
+      "baseDistanceM": 10000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 100.58,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "위스콘신주 블랙리버폴스의 시영 합승 택시(shared-ride taxi) 요금입니다: 시내 어디든 어른 1명에 7달러 정액입니다(노인·장애인 3달러, 학생 5달러). 시내와 둘레 5마일까지 같은 요금이고, 그 밖은 마일당 4달러를 더합니다. 시가 보조금을 대는 택시라 일반 택시보다 싸고, 전화로 부르며 다른 승객과 함께 탈 수 있습니다. 요금은 한 사람마다 냅니다. 앱은 약 10km까지를 같은 요금으로 보고 어림합니다.",
+      "source": "https://blackriverfallswi.gov/taxi-service/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Wisconsin",
+          "WI"
+        ],
+        "cities": [
+          "Black River Falls"
+        ]
+      }
+    },
+    {
+      "id": "US-BERLIN-WI",
+      "country": "US",
+      "region": "벌린(위스콘신)",
+      "regionEn": "BERLIN",
+      "population": 5420,
+      "lat": 43.96804,
+      "lng": -88.94345,
+      "radiusKm": 6,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 3,
+      "baseDistanceM": 4000,
+      "distanceTiers": [
+        {
+          "uptoM": 5609,
+          "unitM": 100.58,
+          "fare": 0.25
+        },
+        {
+          "uptoM": null,
+          "unitM": 201.17,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "위스콘신주 벌린의 시영 합승 택시(shared-ride taxi) 요금입니다: 시내 어디든 어른 1명에 3달러 정액입니다(노인·장애인 2달러, 학생 2달러). 일행이 한 명 늘 때마다 1달러입니다. 시 밖으로 나가면 정액 2달러에 마일당 2달러를 더하고, 그린레이크까지는 15달러를 더합니다. 앱은 정액 2달러를 시 밖 첫 1마일에 넣어 어림합니다. 시가 보조금을 대는 택시라 일반 택시보다 싸고, 전화로 부르며 다른 승객과 함께 탈 수 있습니다. 요금은 한 사람마다 냅니다. 앱은 약 4km까지를 시내로 보고 어림합니다.",
+      "source": "https://cityofberlin.net/taxi-service/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Wisconsin",
+          "WI"
+        ],
+        "cities": [
+          "Berlin"
+        ],
+        "exclude": [
+          "New Berlin"
+        ]
+      }
+    },
+    {
+      "id": "US-MARINETTE-WI",
+      "country": "US",
+      "region": "매리넷(위스콘신)",
+      "regionEn": "MARINETTE",
+      "population": 10799,
+      "lat": 45.09998,
+      "lng": -87.63066,
+      "radiusKm": 6,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 5000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 201.17,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "위스콘신주 매리넷의 시영 합승 택시(shared-ride taxi) 요금입니다: 시내 어디든 어른 1명에 5달러 정액입니다(노인·장애인 4달러). 시 밖 3마일까지 가며, 시 밖 요금은 배차실에서 알려 줍니다. 앱은 이웃 도시들처럼 마일당 2달러로 어림합니다. 첫 아이 한 명은 무료입니다. 시가 보조금을 대는 택시라 일반 택시보다 싸고, 전화로 부르며 다른 승객과 함께 탈 수 있습니다. 요금은 한 사람마다 냅니다. 앱은 약 5km까지를 시내로 보고 어림합니다.",
+      "source": "https://marinette.wi.us/583/Taxi",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Wisconsin",
+          "WI"
+        ],
+        "cities": [
+          "Marinette"
+        ]
+      }
+    },
+    {
+      "id": "US-HARTFORD-WI",
+      "country": "US",
+      "region": "하트퍼드(위스콘신)",
+      "regionEn": "HARTFORD",
+      "population": 14355,
+      "lat": 43.31778,
+      "lng": -88.37899,
+      "radiusKm": 6,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 4.25,
+      "baseDistanceM": 5000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 321.87,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "위스콘신주 하트퍼드의 시영 합승 택시(shared-ride taxi) 요금입니다: 시내 어디든 어른 1명에 4.25달러 정액입니다(노인·장애인 4달러). 시 밖으로 나가면 마일당 1.25달러를 더하며, 시 밖 1마일까지만 갑니다. 노인·장애인 할인은 시가 주는 할인 카드가 있어야 합니다. 기다리는 시간은 1분에 0.25달러입니다(반영하지 않음). 2024년 11월판 안내지 값입니다. 시가 보조금을 대는 택시라 일반 택시보다 싸고, 전화로 부르며 다른 승객과 함께 탈 수 있습니다. 요금은 한 사람마다 냅니다. 앱은 약 5km까지를 시내로 보고 어림합니다.",
+      "source": "https://ci.hartford.wi.us/DocumentCenter/View/1185/City-Taxi-Brochure--Rates-PDF",
+      "effective": "2024-11",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Wisconsin",
+          "WI"
+        ],
+        "cities": [
+          "Hartford"
+        ]
+      },
+      "upcoming": [
+        {
+          "effective": "2027-01-01",
+          "set": {
+            "baseFare": 4.75,
+            "distanceTiers": [
+              {
+                "uptoM": null,
+                "unitM": 321.87,
+                "fare": 0.25
+              }
+            ],
+            "note": "위스콘신주 하트퍼드의 시영 합승 택시(shared-ride taxi) 요금입니다(2027년): 시내 어디든 어른 1명에 4.75달러 정액입니다(노인·장애인 4.50달러). 시 밖으로 나가면 마일당 1.25달러를 더하며, 시 밖 1마일까지만 갑니다. 2026년 10월 시의회가 2027년 시내 요금을 0.50달러 올리기로 했다는 보도에 따라 안내지(2024년 11월판)의 값에 0.50달러를 더한 것이며, 새 안내지는 아직 확인하지 못했습니다. 할인 요금도 같이 오르는지는 확인하지 못했습니다. 기다리는 시간은 1분에 0.25달러입니다(반영하지 않음). 시가 보조금을 대는 택시라 일반 택시보다 싸고, 전화로 부르며 다른 승객과 함께 탈 수 있습니다. 요금은 한 사람마다 냅니다. 앱은 약 5km까지를 시내로 보고 어림합니다."
+          }
+        }
+      ]
+    },
+    {
+      "id": "US-FONDDULAC-WI",
+      "country": "US",
+      "region": "폰듀랙(위스콘신)",
+      "regionEn": "FOND DU LAC",
+      "population": 47937,
+      "lat": 43.775,
+      "lng": -88.43883,
+      "radiusKm": 8,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 6000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 201.17,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "위스콘신주 폰듀랙의 시영 합승 택시(shared-ride taxi) 요금입니다: 시내 어디든 어른 1명에 5달러 정액입니다(노인·장애인 3달러). 정해진 구역 안에서만 다닙니다. 폰듀랙 시와 노스폰듀랙 마을 안에서만, 월~금요일 낮(오전 6시~오후 6시 30분)에 다니고 버스 정류장에서 0.25마일 넘게 떨어진 곳을 오갈 때 탈 수 있습니다. 그 밖의 시간에는 일반 택시를 불러야 하고 요금이 훨씬 비쌀 수 있습니다. 시가 보조금을 대는 택시라 일반 택시보다 싸고, 전화로 부르며 다른 승객과 함께 탈 수 있습니다. 요금은 한 사람마다 냅니다. 앱은 약 6km까지를 시내로 보고 그 뒤는 이웃 도시들처럼 마일당 2달러로 어림합니다.",
+      "source": "https://www.fdl.wi.gov/transit/shared-ride-taxi-service/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Wisconsin",
+          "WI"
+        ],
+        "cities": [
+          "Fond du Lac",
+          "North Fond du Lac"
+        ]
+      }
+    },
+    {
+      "id": "US-OZAUKEE-WI",
+      "country": "US",
+      "region": "오조키 카운티(포트워싱턴·미쿼언·시더버그, 위스콘신)",
+      "regionEn": "OZAUKEE COUNTY",
+      "population": 91503,
+      "lat": 43.29667,
+      "lng": -87.98759,
+      "radiusKm": 12,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 8046.72,
+          "unitM": 8046.72,
+          "fare": 1
+        },
+        {
+          "uptoM": 16093.44,
+          "unitM": 8046.72,
+          "fare": 2
+        },
+        {
+          "uptoM": 32186.88,
+          "unitM": 8046.72,
+          "fare": 1
+        },
+        {
+          "uptoM": null,
+          "unitM": 1000000,
+          "fare": 1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "위스콘신주 오조키 카운티가 운영하는 합승 택시(shared-ride taxi) 요금입니다(어른 1명, 편도): 5마일까지 5달러, 10마일까지 6달러, 15마일까지 8달러, 20마일까지 9달러, 그보다 멀면 10달러입니다. 학생과 노인·장애인은 1~3달러 쌉니다. 워싱턴 카운티로 넘어가면 4달러를 더 냅니다(반영하지 않음). 카운티 안에서만 다니고 하루 전 예약을 권합니다. 보조금이 들어가 일반 택시보다 싸고 다른 승객과 함께 탈 수 있으며, 요금은 한 사람마다 냅니다. 밀워키에서 오는 일반 택시는 밀워키 요금을 받습니다.",
+      "source": "https://ozaukeetransit.com/shared-ride-taxi/",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Wisconsin",
+          "WI"
+        ],
+        "cities": [
+          "Port Washington",
+          "Mequon",
+          "Cedarburg",
+          "Grafton",
+          "Saukville",
+          "Thiensville",
+          "Fredonia",
+          "Belgium"
+        ],
+        "exclude": [
+          "Washington"
+        ]
+      }
+    },
+    {
+      "id": "US-RICELAKE-WI",
+      "country": "US",
+      "region": "라이스레이크·배런(위스콘신)",
+      "regionEn": "RICE LAKE",
+      "population": 8391,
+      "lat": 45.50607,
+      "lng": -91.73823,
+      "radiusKm": 8,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 10,
+      "baseDistanceM": 4000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 229.91,
+          "fare": 0.25
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "위스콘신주 라이스레이크와 배런의 택시 회사 Arrow Taxi가 누리집에 올린 요금입니다: 시내 어디든 10달러(노인 9달러), 시 밖은 마일당 1.75달러를 더합니다. 시가 정한 요금이 아니고 다른 회사는 다를 수 있으니 부를 때 확인하세요. 앱은 약 4km까지를 시내로 보고 어림합니다.",
+      "source": "https://arrowtaxidelivery.com/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Wisconsin",
+          "WI"
+        ],
+        "cities": [
+          "Rice Lake",
+          "Barron"
+        ]
+      }
     },
     {
       "id": "RU-KRASNOYARSK",
@@ -246009,7 +247747,82 @@
           "Johnston",
           "Windsor Heights",
           "Altoona",
-          "Pleasant Hill"
+          "Pleasant Hill",
+          "Adair",
+          "Anita",
+          "Audubon",
+          "Avoca",
+          "Bedford",
+          "Carson",
+          "Clarinda",
+          "Corning",
+          "Creston",
+          "Denison",
+          "Dunlap",
+          "Elk Horn",
+          "Essex",
+          "Exira",
+          "Fontanelle",
+          "Greenfield",
+          "Griswold",
+          "Guthrie Center",
+          "Lenox",
+          "Manilla",
+          "Mount Ayr",
+          "Oakland",
+          "Shelby",
+          "Stanton",
+          "Villisca",
+          "Walnut",
+          "Lake Panorama"
+        ],
+        "exclude": [
+          "Lake City"
+        ]
+      }
+    },
+    {
+      "id": "US-SWITA-IA",
+      "country": "US",
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "region": "애틀랜틱·할런·레드오크·셰넌도어·글렌우드(아이오와 남서부)",
+      "regionEn": "ATLANTIC",
+      "population": 30276,
+      "lat": 41.4036,
+      "lng": -95.01388,
+      "radiusKm": 6,
+      "baseFare": 3,
+      "baseDistanceM": 5000,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 201.17,
+          "fare": 0.25
+        }
+      ],
+      "note": "아이오와주 남서부 계획협의회(SWIPCO)가 운영하는 SWITA 택시의 시내 요금입니다(2025년 8월 1일부터): 애틀랜틱·글렌우드·할런·미주리밸리·레드오크·셰넌도어 시내에서 한 번 타는 데 3달러(60세 이상 2.50달러)입니다. 애틀랜틱만 밤 10시까지 매일 다니고, 다른 곳은 평일 낮에만 다닙니다. 공공 보조가 들어가는 택시라 일반 택시보다 훨씬 쌉니다. 시 밖 요금은 정해진 표에 없어 앱은 5km부터 마일당 2달러로 어림합니다. 멀리 갈 때는 전화로 먼저 확인하세요.",
+      "source": "https://www.swita.com/how-to-ride/rates",
+      "effective": "2025-08-01",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Iowa",
+          "IA"
+        ],
+        "cities": [
+          "Atlantic",
+          "Glenwood",
+          "Harlan",
+          "Missouri Valley",
+          "Red Oak",
+          "Shenandoah"
         ]
       }
     },
@@ -246558,7 +248371,10 @@
           "WI"
         ],
         "cities": [
-          "Janesville"
+          "Janesville",
+          "Beloit",
+          "Milton",
+          "Evansville"
         ]
       }
     },
@@ -246937,7 +248753,22 @@
           "Sioux Falls",
           "Brandon",
           "Tea",
-          "Harrisburg"
+          "Harrisburg",
+          "Aberdeen",
+          "Bowdle",
+          "Britton",
+          "Eureka",
+          "Goodwill",
+          "Groton",
+          "Ipswich",
+          "Leola",
+          "Milbank",
+          "Sisseton",
+          "Veblen",
+          "Waubay",
+          "Webster",
+          "Wilmot",
+          "Selby"
         ]
       }
     },
@@ -253854,9 +255685,27 @@
         "cities": [
           "Cedar Rapids",
           "Marion",
-          "Hiawatha"
+          "Hiawatha",
+          "Asbury",
+          "Bellevue",
+          "Camanche",
+          "Clinton",
+          "Delmar",
+          "Dubuque",
+          "Dyersville",
+          "Edgewood",
+          "Epworth",
+          "Farley",
+          "Garnavillo",
+          "Guttenberg",
+          "Maquoketa",
+          "Peosta",
+          "Preston",
+          "Sabula"
         ],
-        "exclude": []
+        "exclude": [
+          "Elma"
+        ]
       }
     },
     {
@@ -283820,7 +285669,7 @@
       "timeFare": 0,
       "slowSpeedKmh": 0,
       "surcharges": [],
-      "note": "피터버러 경찰위원회가 정한 택시 요금입니다(2019년 1월 1일부터): 처음 55m까지 4.75캐나다달러, 그 뒤 km당 2.80달러(10km에 약 32.75달러). 그 뒤에 바뀐 결정은 찾지 못했고, 기다리는 시간 값은 확인하지 못해 반영하지 않았습니다. 기본요금에 든 거리는 55m이고, 캐나다 도시 조례의 일반 방식(남는 거리도 한 구간)대로 그 거리를 넘는 순간 첫 구간 요금이 바로 오르도록 계산용 거리를 맞춰 두었습니다.",
+      "note": "피터버러 경찰위원회가 정한 택시 요금입니다(2019년 1월 1일부터): 처음 55m까지 4.75캐나다달러, 그 뒤 km당 2.80달러(10km에 약 32.75달러). 2024년 8월 31일부터는 시 조례가 금액을 정하지 않아 회사마다 다를 수 있고, 기다리는 시간 값은 확인하지 못해 반영하지 않았습니다. 기본요금에 든 거리는 55m이고, 캐나다 도시 조례의 일반 방식(남는 거리도 한 구간)대로 그 거리를 넘는 순간 첫 구간 요금이 바로 오르도록 계산용 거리를 맞춰 두었습니다.",
       "source": "https://globalnews.ca/news/4430142/cab-fare-hike-23-planned-peterborough/",
       "effective": "2019-01-01",
       "verified": "2026-12-22",
@@ -284246,11 +286095,11 @@
       "timeFare": 0.1,
       "slowSpeedKmh": 20,
       "surcharges": [],
-      "note": "와와 시 요금표에 실린 택시 요금입니다(2024년, 세금 포함): 출발 4.99캐나다달러, 첫 1km까지 6.99달러, 그 뒤 km당 2달러, 대기 시간당 40달러. 2026년 요금표에서 택시 값은 아직 확인하지 못했습니다. 기본요금에 든 거리는 143m이고, 캐나다 도시 조례의 일반 방식(남는 거리도 한 구간)대로 그 거리를 넘는 순간 첫 구간 요금이 바로 오르도록 계산용 거리를 맞춰 두었습니다.",
-      "source": "https://www.wawa.cc/media/uhohf1cs/2024-schedule-of-fees.pdf",
-      "effective": "2024",
+      "note": "와와 시 요금표에 실린 택시 요금입니다(2026년 3월 17일 조례 3866-26, 2026·2027년 같음, 세금 13% 포함): 출발 4.99캐나다달러, 첫 1km까지 6.99달러, 그 뒤 km당 2달러, 대기 시간당 40달러. 기본요금에 든 거리는 143m이고, 캐나다 도시 조례의 일반 방식(남는 거리도 한 구간)대로 그 거리를 넘는 순간 첫 구간 요금이 바로 오르도록 계산용 거리를 맞춰 두었습니다.",
+      "source": "https://www.wawa.cc/media/50qpepvj/f05-2026-schedule-of-fees.pdf",
+      "effective": "2026-03-17",
       "verified": "2026-12-22",
-      "confidence": "medium",
+      "confidence": "high",
       "match": {
         "regions": [
           "Ontario",
@@ -284261,6 +286110,56 @@
         ]
       },
       "includedM": 143
+    },
+    {
+      "id": "CA-MARATHON-ON",
+      "country": "CA",
+      "region": "마라톤(온타리오)",
+      "regionEn": "MARATHON",
+      "population": 3138,
+      "lat": 48.7178,
+      "lng": -86.3775,
+      "radiusKm": 8,
+      "currency": "CAD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 8,
+      "baseDistanceM": 3000,
+      "distanceTiers": [
+        {
+          "uptoM": 5000,
+          "unitM": 33.33,
+          "fare": 0.1
+        },
+        {
+          "uptoM": 13000,
+          "unitM": 50,
+          "fare": 0.1
+        },
+        {
+          "uptoM": null,
+          "unitM": 90.91,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "note": "온타리오주 마라톤 읍 택시의 참고 요금입니다. 읍 누리집에 올라 있는 2009년 택시 조례(1660호)의 정액표로, 세금이 들어 있습니다: 읍내 어디든 8캐나다달러, 공업단지 9달러, 공항 14달러, 헤론베이 30달러, 푸카스콰 국립공원 45달러, 테라스베이 100달러. 그 뒤 새 조례(2019호)로 바뀌어 요금은 읍의 요금 조례를 따르게 했지만, 2027년 요금 조례에는 택시 금액이 없어 지금은 더 비쌀 수 있습니다. 앱은 3km까지 8달러, 그 뒤는 이 정액표에 가깝게 거리로 어림합니다. 돌아오는 길은 반값, 기다리는 시간은 3분 뒤부터 1분에 1.50달러입니다(반영하지 않음). 타기 전에 값을 확인하세요.",
+      "source": "https://www.marathon.ca/media/3c0lxdxo/1660taxi_.pdf",
+      "effective": "2009",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Ontario",
+          "ON"
+        ],
+        "cities": [
+          "Marathon"
+        ]
+      }
     },
     {
       "id": "CA-REDLAKE",
@@ -286679,9 +288578,15 @@
           "Weston",
           "Rib Mountain",
           "Schofield",
-          "Rothschild"
+          "Rothschild",
+          "Merrill",
+          "Mosinee",
+          "Kronenwetter"
         ],
-        "exclude": []
+        "exclude": [
+          "Merrillan",
+          "Wausaukee"
+        ]
       },
       "beyond": [
         {
@@ -287649,7 +289554,22 @@
         "cities": [
           "Cedar Falls",
           "Waterloo",
-          "Evansdale"
+          "Evansdale",
+          "Calmar",
+          "Clermont",
+          "Cresco",
+          "Decorah",
+          "Elgin",
+          "Elkader",
+          "Fayette",
+          "Lansing",
+          "McGregor",
+          "Monona",
+          "Ossian",
+          "Postville",
+          "Strawberry Point",
+          "Waukon",
+          "West Union"
         ],
         "exclude": []
       }
@@ -288106,6 +290026,55 @@
       }
     },
     {
+      "id": "US-FERGUSFALLS-MN",
+      "country": "US",
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "region": "퍼거스폴스(미네소타)",
+      "regionEn": "FERGUS FALLS",
+      "population": 13281,
+      "lat": 46.28302,
+      "lng": -96.07756,
+      "radiusKm": 10,
+      "baseFare": 10,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": 8046.72,
+          "unitM": 8046.72,
+          "fare": 5
+        },
+        {
+          "uptoM": 16093.44,
+          "unitM": 8046.72,
+          "fare": 7
+        },
+        {
+          "uptoM": null,
+          "unitM": 8046.72,
+          "fare": 6
+        }
+      ],
+      "note": "미네소타주 퍼거스폴스의 택시 회사 Ace Taxi가 누리집에 올린 거리 구간 요금입니다: 5마일까지 10달러, 10마일까지 15달러, 15마일까지 22달러, 20마일까지 28달러, 25마일까지 34달러. 병원·직장 같은 가까운 시내는 8달러 구간도 있습니다(반영하지 않음). 누리집을 검색 발췌로 확인했고 날짜는 적혀 있지 않습니다. 시가 정한 요금이 아니니 부를 때 확인하세요.",
+      "source": "https://www.acetaxi.taxi/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Minnesota",
+          "MN"
+        ],
+        "cities": [
+          "Fergus Falls"
+        ]
+      }
+    },
+    {
       "id": "US-LEAVENWORTH-WA",
       "country": "US",
       "region": "레번워스(워싱턴)",
@@ -288314,9 +290283,136 @@
         ],
         "cities": [
           "Bay City",
-          "Essexville"
+          "Essexville",
+          "Alanson",
+          "Alpena",
+          "Atlanta",
+          "Atlantic Mine",
+          "Baraga",
+          "Bay Shore",
+          "Bellaire",
+          "Bessemer",
+          "Boyne City",
+          "Calumet",
+          "Caspian",
+          "Central Lake",
+          "Charlevoix",
+          "Cheboygan",
+          "Chums Corner",
+          "Crystal Falls",
+          "Dollar Bay",
+          "Eagle River",
+          "East Jordan",
+          "Elk Rapids",
+          "Escanaba",
+          "Gaylord",
+          "Gladstone",
+          "Grawn",
+          "Grayling",
+          "Greilickville",
+          "Gwinn",
+          "Hancock",
+          "Harbor Springs",
+          "Harvey",
+          "Hillman",
+          "Horton Bay",
+          "Houghton",
+          "Hubbell",
+          "Indian River",
+          "Iron Mountain",
+          "Iron River",
+          "Ironwood",
+          "Ishpeming",
+          "Kalkaska",
+          "Kingsford",
+          "Kingsley",
+          "L'Anse",
+          "Lake Linden",
+          "Laurium",
+          "Leland",
+          "Lewiston",
+          "Mackinaw City",
+          "Mancelona",
+          "Manistique",
+          "Marquette",
+          "Munising",
+          "Negaunee",
+          "Newberry",
+          "Northport",
+          "Norway",
+          "Onaway",
+          "Ontonagon",
+          "Ossineke",
+          "Pellston",
+          "Petoskey",
+          "Quinnesec",
+          "Rapid City",
+          "Republic",
+          "Rogers City",
+          "Saint Ignace",
+          "Sault Ste. Marie",
+          "South Boardman",
+          "South Range",
+          "Stephenson",
+          "Suttons Bay",
+          "Traverse City",
+          "Trowbridge Park",
+          "Vanderbilt",
+          "Wakefield",
+          "West Ishpeming",
+          "K. I. Sawyer Air Force Base",
+          "Bay Harbor"
         ],
-        "exclude": []
+        "exclude": [
+          "Linden",
+          "Big Rapids",
+          "Eaton Rapids",
+          "Maple Rapids"
+        ]
+      }
+    },
+    {
+      "id": "US-MACKINACISLAND",
+      "country": "US",
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "surcharges": [],
+      "region": "매키노섬 말 택시(미시간)",
+      "regionEn": "MACKINAC ISLAND",
+      "population": 492,
+      "lat": 45.8492,
+      "lng": -84.6189,
+      "radiusKm": 4,
+      "baseFare": 9,
+      "baseDistanceM": 1500,
+      "distanceTiers": [
+        {
+          "uptoM": 4000,
+          "unitM": 1000,
+          "fare": 1
+        },
+        {
+          "uptoM": null,
+          "unitM": 1000000,
+          "fare": 0.5
+        }
+      ],
+      "note": "자동차가 없는 미시간주 매키노섬의 말 택시 요금입니다(Mackinac Island Carriage Tours 공식 요금표, 어른 1명): 시내·그랜드 호텔 9달러, 미션포인트·포트매키노 10달러, 공항·스톤클리프 11달러, 섬 북쪽 브리티시랜딩 11.50달러입니다. 요금은 한 사람마다 내고, 가까운 곳은 최소 2명분, 먼 곳은 3~4명분을 내야 하니 혼자 타면 앱에 나온 금액의 두 배 이상입니다. 5~12세는 반값, 기다리는 시간은 1분에 1달러입니다(반영하지 않음). 앱은 구역을 거리로 어림합니다. 길에서 잡을 수 없고 전화로 부릅니다.",
+      "source": "https://www.mict.com/taxi-service/",
+      "verified": "2026-12-22",
+      "confidence": "medium",
+      "match": {
+        "regions": [
+          "Michigan",
+          "MI"
+        ],
+        "cities": [
+          "Mackinac Island"
+        ]
       }
     },
     {
@@ -288451,6 +290547,49 @@
           "Sherman Oaks"
         ]
       }
+    },
+    {
+      "id": "US-MCKINNEY-TX",
+      "country": "US",
+      "region": "매키니·프리스코(텍사스)",
+      "regionEn": "MCKINNEY",
+      "population": 162898,
+      "lat": 33.19762,
+      "lng": -96.61527,
+      "radiusKm": 12,
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "baseFare": 5,
+      "baseDistanceM": 1448.41,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 160.93,
+          "fare": 0.3
+        }
+      ],
+      "timeUnitSec": 3600,
+      "timeFare": 0,
+      "slowSpeedKmh": 0,
+      "minFare": 15,
+      "surcharges": [],
+      "note": "텍사스주 매키니에서 다니는 택시 회사 DFW Taxi Express가 매키니 안내 쪽에 올린 시내 요금입니다: 기본 5달러, 그 뒤 마일당 3달러, 최소 15달러(인원·짐 추가 없음, 통행료 별도). 프리스코도 같은 회사가 기본 5달러, 마일당 3달러로 안내합니다(최소요금은 매키니 쪽에만 적혀 있음). 매키니에서 DFW 공항은 약 79달러 정액입니다. 같은 회사의 예약용 공항 택시는 처음 2마일 30달러, 그 뒤 마일당 2.75달러로 더 비싸게 적혀 있습니다. 시가 정한 요금은 찾지 못했고 대기 요금은 적혀 있지 않습니다. 회사마다 다르니 타기 전에 값을 확인하세요. 기본요금에 든 거리는 1마일(1,609m)로 보았습니다.",
+      "source": "https://www.dfwtaxi.org/service-area/mckinney/",
+      "source2": "https://www.dfwtaxi.org/fares/",
+      "verified": "2026-12-22",
+      "confidence": "low",
+      "match": {
+        "regions": [
+          "Texas",
+          "TX"
+        ],
+        "cities": [
+          "McKinney",
+          "Frisco"
+        ]
+      },
+      "includedM": 1609
     },
     {
       "id": "US-BARTLESVILLE",
@@ -288645,7 +290784,10 @@
         ],
         "cities": [
           "Fort Dodge",
-          "Dakota City"
+          "Dakota City",
+          "Carroll",
+          "Coon Rapids",
+          "Manning"
         ]
       }
     },
@@ -288868,7 +291010,14 @@
           "Grand Rapids",
           "Kentwood",
           "Grandville",
-          "Walker"
+          "Walker",
+          "Beulah",
+          "Buckley",
+          "Frankfort",
+          "Interlochen",
+          "Manistee",
+          "Oak Hill",
+          "Parkdale"
         ],
         "exclude": [
           "Rapid City"
@@ -289157,7 +291306,29 @@
           "ND"
         ],
         "cities": [
-          "Grand Forks"
+          "Grand Forks",
+          "Ashley",
+          "Casselton",
+          "Edgeley",
+          "Ellendale",
+          "Enderlin",
+          "Fargo",
+          "Forman",
+          "Gwinner",
+          "Hankinson",
+          "Harwood",
+          "Horace",
+          "Kindred",
+          "LaMoure",
+          "Lidgerwood",
+          "Lisbon",
+          "Mapleton",
+          "Milnor",
+          "Oakes",
+          "Reiles Acres",
+          "Sheldon",
+          "Wahpeton",
+          "West Fargo"
         ]
       },
       "includedM": 201.17
