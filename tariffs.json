@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 830,
+  "version": 831,
   "updated": "2026-12-31",
   "countries": [
     {
@@ -107669,7 +107669,7 @@
           "timePercent": 0
         }
       ],
-      "note": "루체른 택시 요금입니다(2022-02-01 기준). 기본 6.60프랑, km당 4프랑, 대기 시간당 72프랑입니다. 20~6시 km당 4.20프랑 / 일·토요일 6~20시 km당 4.20프랑. 루체른시가 정한 택시 요금 상한입니다(2022년 2월 1일 시행): 기본 6.60프랑, 평일 낮 6~20시 km당 4프랑, 평일 밤 20~6시와 토·일요일·공휴일 km당 4.20프랑, 대기 시간당 72프랑. 5명 이상이 타면 km당 4.50프랑입니다. 상한이므로 더 싸게 받거나 정액으로 합의할 수 있습니다. 그 뒤 바뀐 고시는 찾지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
+      "note": "루체른 택시 요금입니다(2022-02-01 기준). 기본 6.60프랑, km당 4프랑, 대기 시간당 72프랑입니다. 20~6시 km당 4.20프랑 / 일·토요일 6~20시 km당 4.20프랑. 루체른시가 정한 택시 요금 상한입니다(2022년 2월 1일 시행): 기본 6.60프랑, 평일 낮 6~20시 km당 4프랑, 평일 밤 20~6시와 토·일요일·공휴일 km당 4.20프랑, 대기 시간당 72프랑. 5명 이상이 타면 km당 4.50프랑입니다. 상한이므로 더 싸게 받거나 정액으로 합의할 수 있습니다. 시 법령집(6.2.2.1.1)에서 지금도 현행인 것을 확인했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다.",
       "source": "https://www.stadtluzern.ch/_doc/3511573",
       "effective": "2022-02-01",
       "verified": "2026-12-21",
@@ -107693,7 +107693,8 @@
         "exclude": [
           "Nebikon"
         ]
-      }
+      },
+      "source2": "https://luzern.tlex.ch/app/de/texts_of_law/6.2.2.1.1"
     },
     {
       "id": "AT-VIENNA",
@@ -222615,7 +222616,7 @@
           "timePercent": 0
         }
       ],
-      "note": "졸로투른 택시 요금의 참고용 값입니다(택시 회사 공시): 기본 6.50프랑, 6~20시 km당 4.70프랑, 밤 5프랑, 대기 시간당 69프랑, 최저 15프랑. 회사마다 다를 수 있습니다.",
+      "note": "졸로투른 택시 요금의 참고용 값입니다(택시 회사 공시): 기본 6.50프랑, 6~20시 km당 4.70프랑, 밤 5프랑, 대기 시간당 69프랑, 최저 15프랑. 시 택시규정(9.5-2)은 상한을 두지 않고 요금을 차에 써 붙이게만 하므로 회사마다 다를 수 있습니다.",
       "source": "https://barock-taxi.ch/tarife/services/gutscheine/",
       "verified": "2026-12-21",
       "confidence": "low",
@@ -222632,7 +222633,8 @@
           "Langendorf",
           "Bellach"
         ]
-      }
+      },
+      "source2": "https://reglemente.stadt-solothurn.ch/app/de/texts_of_law/9.5-2"
     },
     {
       "id": "CH-AARAU",
@@ -222669,7 +222671,7 @@
       "timeFare": 0.1,
       "slowSpeedKmh": 17.86,
       "surcharges": [],
-      "note": "아라우 택시 요금의 참고용 값입니다(택시 회사 공시): 기본 7프랑, 10km까지 km당 4.20프랑, 20km까지 3.80프랑, 그 뒤 3.50프랑, 대기 시간당 75프랑. 회사마다 기본 6~7프랑, km당 4~4.60프랑으로 조금씩 다릅니다.",
+      "note": "아라우 택시 요금의 참고용 값입니다(택시 회사 공시): 기본 7프랑, 10km까지 km당 4.20프랑, 20km까지 3.80프랑, 그 뒤 3.50프랑, 대기 시간당 75프랑. 시 택시규정(9.6-1)에 따라 요금은 자유라서 회사마다 기본 6~7프랑, km당 4~4.60프랑으로 조금씩 다릅니다.",
       "source": "https://taxiaarau.ch/preise",
       "verified": "2026-12-21",
       "confidence": "low",
@@ -222692,7 +222694,8 @@
           "Buchs ZH",
           "Buchs SG"
         ]
-      }
+      },
+      "source2": "https://aarau.tlex.ch/app/de/texts_of_law/9.6-1"
     },
     {
       "id": "BE-HASSELT",
@@ -325154,6 +325157,74 @@
       }
     },
     {
+      "id": "CH-BASELLAND",
+      "country": "CH",
+      "region": "바젤란트주(알슈빌·라이나흐·무텐츠)",
+      "regionEn": "BASEL-LANDSCHAFT",
+      "population": 290000,
+      "lat": 47.46,
+      "lng": 7.67,
+      "radiusKm": 10,
+      "currency": "CHF",
+      "symbol": "CHF",
+      "decimals": 2,
+      "baseFare": 7,
+      "baseDistanceM": 0,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 23.26,
+          "fare": 0.1
+        }
+      ],
+      "timeUnitSec": 4.5,
+      "timeFare": 0.1,
+      "slowSpeedKmh": 18.6,
+      "surcharges": [
+        {
+          "name": "Taxe 2 (Nacht)",
+          "startHour": 20,
+          "endHour": 6,
+          "percent": 4.65,
+          "baseFare": 7,
+          "timePercent": 0
+        },
+        {
+          "name": "Taxe 2 (Sonntag)",
+          "startHour": 6,
+          "endHour": 20,
+          "days": [
+            0
+          ],
+          "percent": 4.65,
+          "baseFare": 7,
+          "timePercent": 0
+        }
+      ],
+      "note": "바젤란트주 전체에 적용되는 택시 최고 요금입니다(주 법령집 546.112, 2009년 1월 1일 시행, 지금도 현행). 팁 포함 기본 7.00프랑, 낮(06~20시) km당 4.30프랑, 밤(20~06시)과 일요일·공휴일 km당 4.50프랑, 대기 시간당 80프랑. 낮에도 10km가 넘는 운행은 km당 4.50프랑인데, 앱은 4.30프랑으로 계산합니다. 상한이므로 더 쌀 수 있습니다(리슈탈의 회사들은 km당 4.10프랑). 바젤 시 택시를 타면 바젤 시 요금표가 적용될 수 있습니다. 평일 공휴일과 30km가 넘는 장거리 특별 요금은 반영하지 않았습니다.",
+      "source": "https://bl.clex.ch/app/de/texts_of_law/546.112",
+      "effective": "2009-01-01",
+      "verified": "2026-12-22",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "Basel-Landschaft",
+          "Basel-Country",
+          "Canton of Basel-Landschaft",
+          "Kanton Basel-Landschaft"
+        ],
+        "wholeRegion": true,
+        "exclude": [
+          "Basel",
+          "Basel-Stadt",
+          "Basel-City",
+          "Riehen",
+          "Bettingen",
+          "Bâle"
+        ]
+      }
+    },
+    {
       "id": "CH-LIESTAL",
       "country": "CH",
       "region": "리슈탈·프라텔른",
@@ -325178,7 +325249,7 @@
       "timeFare": 0.1,
       "slowSpeedKmh": 14.63,
       "surcharges": [],
-      "note": "리슈탈 지역 AA Taxi의 공시 요금입니다: 기본 7프랑, km당 4.10프랑, 대기 시간당 60프랑. City Cab Taxi도 기본 7프랑, km당 4.10프랑이고 대기는 시간당 70프랑이며, 밤이나 일요일에도 요금이 같습니다.",
+      "note": "리슈탈 지역 AA Taxi의 공시 요금입니다: 기본 7프랑, km당 4.10프랑, 대기 시간당 60프랑. City Cab Taxi도 기본 7프랑, km당 4.10프랑이고 대기는 시간당 70프랑이며, 밤이나 일요일에도 요금이 같습니다. 주가 정한 상한은 기본 7프랑, km당 4.30프랑(밤·일요일·10km 초과 4.50프랑), 대기 시간당 80프랑입니다.",
       "source": "https://taxiliestal.ch/",
       "source2": "http://citycabtaxi.ch/index.html",
       "verified": "2026-12-22",
