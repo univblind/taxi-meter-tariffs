@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 820,
+  "version": 821,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -98884,7 +98884,7 @@
       "timeFare": 0.1,
       "slowSpeedKmh": 19.05,
       "surcharges": [],
-      "note": "라인훈스뤼크 택시 요금입니다(2022-05-01 기준). 기본 4.20유로, km당 2.10유로, 대기 시간당 40유로입니다. 라인훈스뤼크 군(짐메른·보파르트 등, 한 공항 포함) 택시 요금입니다(2022년 5월부터, 택시 업계 자료 두 곳이 같은 값을 싣고 있음): 기본 4.20유로, km당 2.10유로, 대기 시간당 40유로. 밤낮 요금이 같습니다. 대형 택시와 짐·부르는 거리 추가금은 반영하지 않았습니다. 규정 원문은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다. 2026년 6월 1일자 새 요금령이 있는데 금액을 확인하지 못해 그 전 요금을 보여 드립니다. 실제로는 조금 더 비쌀 수 있습니다.",
+      "note": "라인훈스뤼크 택시 요금입니다(2022-05-01 기준). 기본 4.20유로, km당 2.10유로, 대기 시간당 40유로입니다. 라인훈스뤼크 군(짐메른·보파르트 등, 한 공항 포함) 택시 요금입니다(2022년 5월부터, 택시 업계 자료 두 곳이 같은 값을 싣고 있음): 기본 4.20유로, km당 2.10유로, 대기 시간당 40유로. 밤낮 요금이 같습니다. 대형 택시와 짐·부르는 거리 추가금은 반영하지 않았습니다. 규정 원문은 확인하지 못했습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다. 군의회가 2026년 3월 요금을 20% 넘게 올리기로 했고 6월 1일자 새 요금령이 나왔지만, 금액이 공개된 자료를 찾지 못해 그 전 요금을 보여 드립니다. 실제로는 이보다 20% 남짓 더 나올 수 있습니다.",
       "source": "https://www.derinnenspiegel.de/taxitarife/uebersicht/rheinland-pfalz.php",
       "effective": "2022-05-01",
       "verified": "2026-12-22",
@@ -99037,6 +99037,11 @@
           "Berg",
           "Reichenbach"
         ]
+      },
+      "source2": "https://www.kv-rhk.de/aktuelles/veroeffentlichungen/mitteilungen/kraftstoffzuschlag-fuer-taxifahrten-im-rhein-hunsrueck-kreis/",
+      "review": {
+        "on": "2027-01-20",
+        "why": "2026-06-01 새 요금령 금액(20% 넘게 인상)"
       }
     },
     {
@@ -112550,7 +112555,7 @@
           "name": "NOTTURNO",
           "startHour": 22,
           "endHour": 6,
-          "flat": 1.7
+          "flat": 1.9
         },
         {
           "name": "FESTIVO",
@@ -112559,7 +112564,7 @@
           "days": [
             0
           ],
-          "flat": 1.7
+          "flat": 1.9
         }
       ],
       "beyond": [
@@ -112651,11 +112656,11 @@
           "distanceOnly": true
         }
       ],
-      "note": "로비고시 택시의 미터 요금입니다(2023년 요금표). 기본 3.50유로, 시내 순환도로 안쪽 km당 1.20유로, 정차 시간당 25유로, 최저 6유로이며 밤 22~06시나 일요일·공휴일에 1.70유로가 더해집니다(겹쳐도 한 번). 시내 구역을 벗어나면 km당 1.70유로, 고속도로 1.85유로이고, 짐 0.50유로와 병원 8~9유로 같은 정액 요금은 반영하지 않았습니다. 시 밖 구간은 시외 요율로 계산합니다.",
+      "note": "로비고시 택시의 미터 요금입니다. 밤 22~06시와 일요일·공휴일 추가금 1.90유로(겹쳐도 한 번)는 2026년 택시회사 공시 금액입니다. 2026년 1월 시가 다른 요금도 조금씩 올렸다고 발표했지만 새 금액표가 공개되지 않아, 기본 3.50유로, 시내 순환도로 안쪽 km당 1.20유로, 정차 시간당 25유로, 최저 6유로는 2023년 요금표 값입니다. 실제로는 조금 더 나올 수 있습니다. 시내 구역을 벗어나면 km당 1.70유로, 고속도로 1.85유로이고, 짐 0.50유로와 병원 8~9유로 같은 정액 요금은 반영하지 않았습니다. 시 밖 구간은 시외 요율로 계산합니다.",
       "source": "https://www.comune.rovigo.it/myportal/C_H620/api/content/download?id=6458b450f9d32d00a65171d5",
       "effective": "2023",
-      "verified": "2026-12-16",
-      "confidence": "high",
+      "verified": "2026-12-22",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Veneto"
@@ -112672,7 +112677,12 @@
           "Padova"
         ]
       },
-      "minFarePlusFlat": true
+      "minFarePlusFlat": true,
+      "source2": "https://www.taxirovigo.com/",
+      "review": {
+        "on": "2027-03-01",
+        "why": "2026-01 인상 뒤 기본·km 요금"
+      }
     },
     {
       "id": "IT-LECCO",
@@ -292205,20 +292215,20 @@
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 84.7,
+          "unitM": 79.37,
           "fare": 0.1
         }
       ],
-      "timeUnitSec": 11.7,
+      "timeUnitSec": 10.94,
       "timeFare": 0.1,
-      "slowSpeedKmh": 26.06,
+      "slowSpeedKmh": 26.12,
       "minFare": 5.94,
       "surcharges": [
         {
           "name": "Notturno 22-6",
           "startHour": 22,
           "endHour": 6,
-          "flat": 3.93
+          "flat": 4.2
         },
         {
           "name": "Festivo",
@@ -292227,7 +292237,7 @@
           "days": [
             0
           ],
-          "flat": 2.38
+          "flat": 2.54
         }
       ],
       "beyond": [
@@ -292248,15 +292258,15 @@
               "San Martino alla Palma"
             ]
           },
-          "percent": 79.66,
-          "percentWhenSurcharged": 79.66,
+          "percent": 79.37,
+          "percentWhenSurcharged": 79.37,
           "distanceOnly": true
         }
       ],
-      "note": "피렌체를 둘러싼 9개 시(스칸디치·세스토피오렌티노·캄피비센치오·바뇨아리폴리·피에솔레·임프루네타·라스트라아시냐·시냐·칼렌차노)가 함께 쓰는 공식 택시 요금입니다(시냐시 2023년 12월 21일 결정 제802호, 2024년 1월부터). 기본 3.93유로, 시내 km당 1.18유로, 대기 시간당 30.76유로, 최저 5.94유로입니다. 9개 시 밖(피렌체 포함)과 시가지 바깥 구간은 km당 2.12유로입니다. 밤 22~6시에는 3.93유로, 공휴일에는 2.38유로가 더해집니다. 2026년 9월 1일부터 km·시간 요금이 최대 7% 올랐지만(기본·최저 요금은 그대로) 새 금액표를 찾지 못해, 실제 요금은 앱보다 조금 더 나올 수 있습니다. 호출 2.28유로(외곽 4.54유로), 짐 1.26유로, 피렌체 공항 출발 3.10유로와 피렌체 역·공항 정액 요금(17~35유로)은 반영하지 않았습니다.",
-      "source": "https://www.comune.signa.fi.it/s3/6891/allegati/tariffe-taxi.pdf",
+      "note": "피렌체를 둘러싼 9개 시(스칸디치·세스토피오렌티노·캄피비센치오·바뇨아리폴리·피에솔레·임프루네타·라스트라아시냐·시냐·칼렌차노)가 함께 쓰는 공식 택시 요금입니다(2026년 9월 1일부터, 스칸디치시 발표와 지역 신문이 실은 금액). 기본 3.93유로, 시내 km당 1.26유로, 대기 시간당 32.91유로, 최저 5.94유로입니다. 9개 시 밖(피렌체 포함)과 시가지 바깥 구간은 km당 2.26유로입니다. 밤 22~6시에는 4.20유로, 공휴일에는 2.54유로가 더해집니다. 호출 2.43유로(외곽 4.86유로), 짐 1.34유로, 피렌체 공항 출발 3.10유로와 피렌체 역·공항 정액 요금은 반영하지 않았습니다.",
+      "source": "https://www.quiantella.it/taxi-dal-1-settembre-corse-piu-care-aumentano-del-7-le-tariffe-anche-per-bagno-a-ripoli/",
       "source2": "https://www.comune.scandicci.fi.it/novita/notizie/mobilita-accordo-sul-servizio-taxi-scandicci-coordina-unintesa-che-tutela-utenti-e",
-      "effective": "2024-01-01",
+      "effective": "2026-09-01",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -317980,16 +317990,16 @@
       "symbol": "€",
       "symbolAfter": true,
       "decimals": 2,
-      "baseFare": 3.65,
+      "baseFare": 3.75,
       "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 9.09,
+          "unitM": 8.85,
           "fare": 0.01
         }
       ],
-      "timeUnitSec": 2.18,
+      "timeUnitSec": 2.116,
       "timeFare": 0.01,
       "slowSpeedKmh": 15.05,
       "surcharges": [
@@ -317997,7 +318007,7 @@
           "name": "Tarifa nocturna",
           "startHour": 22,
           "endHour": 7,
-          "baseFare": 4.7,
+          "baseFare": 4.85,
           "timePercent": 0
         },
         {
@@ -318008,14 +318018,14 @@
             0,
             6
           ],
-          "baseFare": 4.7,
+          "baseFare": 4.85,
           "timePercent": 0
         }
       ],
       "verified": "2026-12-22",
-      "note": "이괄라다 시청이 지금도 게시하고 있는 시내 택시 요금(2021년 표)입니다. 평일 07~22시는 기본 3.65유로, 평일 밤 22~07시와 토·일요일·공휴일은 기본 4.70유로이고, km당 1.10유로와 대기 시간당 16.55유로는 같습니다. 시의회가 2026-01-27에 새 요금을 의결했지만 금액을 확인하지 못해 실제로는 이보다 더 나올 수 있습니다(참고용). 짐·전화 호출 0.90유로, 반려동물 1.85유로, 4인 초과 3.10유로는 반영하지 않았습니다. 다른 시·읍으로 나가면 경계부터 시외 요금(편도 km당 약 1.64유로)으로 계산합니다. 시외 요금은 출발할 때부터 매기기도 해서 실제로는 더 나올 수 있습니다.",
-      "source": "https://www.igualada.cat/ca/serveis/transports-i-mobilitat/servei-de-taxi",
-      "effective": "2021-01-01",
+      "note": "이괄라다 시의회가 2022년 1월에 정한 시내 택시 요금입니다(의회 문서 원문 확인). 평일 07~22시는 기본 3.75유로, 평일 밤 22~07시와 토·일요일·공휴일은 기본 4.85유로이고, km당 1.13유로와 대기 시간당 17.01유로는 같습니다. 시의회가 2023년, 2025년, 2026년에도 새 요금을 의결했지만 금액을 공개한 문서를 찾지 못해, 실제로는 이보다 더 나올 수 있습니다(참고용). 짐 0.90유로, 전화 호출 0.95유로, 반려동물 1.90유로, 4인 초과 3.15유로는 반영하지 않았습니다. 다른 시·읍으로 나가면 경계부터 시외 요금(편도 km당 약 1.64유로)으로 계산합니다. 시외 요금은 출발할 때부터 매기기도 해서 실제로는 더 나올 수 있습니다.",
+      "source": "https://www.igualada.cat/fitxers/regidories/governacio/pdf/PROPOSTESPLE25.01.2022.pdf",
+      "effective": "2022-01-26",
       "confidence": "low",
       "match": {
         "regions": [
@@ -318206,8 +318216,8 @@
               "Malgrat de Mar"
             ]
           },
-          "percent": 49.07,
-          "percentWhenSurcharged": 61.8,
+          "percent": 45.11,
+          "percentWhenSurcharged": 57.5,
           "distanceOnly": true
         }
       ]
