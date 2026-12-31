@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 834,
+  "version": 835,
   "updated": "2026-12-31",
   "countries": [
     {
@@ -118108,8 +118108,24 @@
       "timeFare": 0.1,
       "slowSpeedKmh": 25.36,
       "minFare": 15,
-      "surcharges": [],
-      "note": "시르미오네시 택시의 참고 요금입니다. 이탈리아 교통규제청이 공개한 2025년 시별 자료(기본·최저요금과 10km 표준 주행 가격)로 거꾸로 계산한 값입니다. 기본 5.00유로, km당 약 1.18유로, 정차 시간당 약 30유로, 최저 15.00유로입니다. 밤·휴일 추가금은 금액을 확인하지 못해 넣지 않았으니 그 시간에는 실제 요금이 더 나올 수 있습니다.",
+      "surcharges": [
+        {
+          "name": "NOTTURNO",
+          "startHour": 22,
+          "endHour": 6,
+          "percent": 30
+        },
+        {
+          "name": "FESTIVO",
+          "startHour": 6,
+          "endHour": 22,
+          "days": [
+            0
+          ],
+          "percent": 10
+        }
+      ],
+      "note": "시르미오네시 택시의 참고 요금입니다. 기본 5.00유로, km당 약 1.18유로, 정차 시간당 약 30유로, 최저 15.00유로는 이탈리아 교통규제청이 공개한 2025년 시별 자료(기본·최저요금과 10km 표준 주행 가격)로 거꾸로 계산한 값입니다. 밤 22~6시 30%, 휴일 10% 가산은 시 집행부 결의 2014년 제47호에서 확인했습니다(공휴일은 자동으로 반영되지 않습니다). 같은 결의에 km 요금이 \"×2\"(돌아오는 길 포함)로 적혀 있어, 시 밖으로 나가면 km당 두 배로 계산합니다. 짐 0.50유로, 동물 3유로, 5~6명 20%, 7~8명 30%는 반영하지 않았습니다.",
       "source": "https://bdt.autorita-trasporti.it/rapporto/servizi-non-di-linea-strada/",
       "effective": "2025",
       "confidence": "low",
@@ -118122,7 +118138,15 @@
           "Sirmione"
         ]
       },
-      "verified": "2026-12-22"
+      "verified": "2026-12-31",
+      "beyond": [
+        {
+          "name": "Tariffa extraurbana (andata e ritorno)",
+          "percent": 100,
+          "distanceOnly": true
+        }
+      ],
+      "source2": "https://comune.sirmione.bs.it/it/documenti_pubblici/36612"
     },
     {
       "id": "IT-CORBETTA",
@@ -119767,31 +119791,31 @@
       "distanceTiers": [
         {
           "uptoM": 5000,
-          "unitM": 66.67,
-          "fare": 0.1
+          "unitM": 100,
+          "fare": 0.15
         },
         {
           "uptoM": null,
-          "unitM": 55.56,
-          "fare": 0.1
+          "unitM": 100,
+          "fare": 0.18
         }
       ],
-      "timeUnitSec": 15,
-      "timeFare": 0.1,
+      "timeUnitSec": 22.5,
+      "timeFare": 0.15,
       "slowSpeedKmh": 16,
       "minFare": 6.6,
       "surcharges": [
         {
-          "name": "NOTTURNO",
+          "name": "SERALE",
           "startHour": 22,
           "endHour": 24,
-          "percent": 16.5
+          "percent": 15
         },
         {
-          "name": "NOTTURNO 0-6",
+          "name": "NOTTURNO",
           "startHour": 0,
           "endHour": 6,
-          "flat": 7.7
+          "percent": 18
         },
         {
           "name": "FESTIVO",
@@ -119800,13 +119824,13 @@
           "days": [
             0
           ],
-          "percent": 22
+          "percent": 20
         }
       ],
-      "note": "로베레토시 택시 요금입니다(2023년 교통규제청 의견서에 실린 시의 조정안이며, 등록된 기본·최저 요금과 일치합니다): 기본 3.90유로, 5km까지 km당 1.50유로, 그 뒤 1.80유로, 정차 시간당 24유로, 최저 6.60유로. 22~24시는 16.5%, 휴일은 22%가 더 붙습니다. 0~06시는 야간 호출 추가금이 5km까지 7.70유로, 그보다 멀면 13.20유로입니다(앱은 7.70유로로 계산합니다). 부르면 택시가 오는 동안에도 km당 0.80유로가 올라갑니다. 짐·동물 0.85유로, 4번째 승객부터 11%, 자전거 1.60유로는 반영하지 않았습니다.",
-      "source": "https://www.autorita-trasporti.it/wp-content/uploads/2023/12/Parere-n.-31_2023_signed.pdf",
-      "effective": "2024",
-      "confidence": "medium",
+      "note": "로베레토시 공식 요금표입니다(시 집행부 결의 2024년 제23호, 2024년 3월 1일 시행): 기본 3.90유로, 5km까지 km당 1.50유로, 그 뒤 1.80유로, 정차 시간당 24유로, 최저 6.60유로. 저녁 22~24시는 15%, 밤 0~6시는 18%, 휴일은 20%가 더 붙고 서로 겹치지 않습니다(공휴일은 자동으로 반영되지 않습니다). 택시를 부르면 손님을 태우러 오는 동안에도 km당 0.80유로(최대 6.60유로)가 올라갑니다. 4명 이상 5%, 큰 짐·동물 0.85유로, 자전거 1.60유로는 반영하지 않았습니다.",
+      "source": "https://www.comune.rovereto.tn.it/Amministrazione/Documenti-e-dati/Documenti-funzionamento-interno/Tariffe-del-servizio-pubblico-non-di-linea-con-autoveicoli-da-piazza-Taxi",
+      "effective": "2024-03-01",
+      "confidence": "high",
       "match": {
         "regions": [
           "Trentino",
@@ -119819,8 +119843,8 @@
           "Rovereto"
         ]
       },
-      "source2": "https://bdt.autorita-trasporti.it/wp-content/uploads/dcat/D34-Prezzo-TAXI-corsa-standard-lunga-breve-2024-v2.csv",
-      "verified": "2026-12-22"
+      "source2": "https://www.autorita-trasporti.it/wp-content/uploads/2023/12/Parere-n.-31_2023_signed.pdf",
+      "verified": "2026-12-31"
     },
     {
       "id": "IT-ASSISI",
@@ -120561,7 +120585,7 @@
           "percent": 20
         }
       ],
-      "note": "페스키에라델가르다 콜택시가 공시한 요금입니다: 기본 4유로, km당 1.15유로, 정차 1시간 33유로, 최저 7유로. 공시에는 \"1.15유로 + 1.15유로\"로 적혀 있어, 시 밖으로 나가면 돌아오는 길까지 km당 2.30유로로 계산합니다(시내 표준 주행 가격은 교통규제청의 2025년 자료와 맞습니다). 밤 22~6시와 일요일·공휴일에는 20%가 더해집니다. 역에서 시르미오네 35유로, 바르돌리노 37유로 같은 정액도 있습니다. 호출 1유로와 짐 0.50유로는 반영하지 않았습니다.",
+      "note": "페스키에라델가르다 콜택시가 공시한 요금입니다: 기본 4유로, km당 1.15유로, 정차 1시간 33유로, 최저 7유로. 공시에는 \"1.15유로 + 1.15유로\"로 적혀 있어, 시 밖으로 나가면 돌아오는 길까지 km당 2.30유로로 계산합니다(시내 표준 주행 가격은 교통규제청의 2025년 자료와 맞습니다). 밤 22~6시와 일요일·공휴일에는 20%가 더해집니다. 역에서 시르미오네 35유로, 바르돌리노 37유로 같은 정액도 있습니다. 호출 1유로와 짐 0.50유로는 반영하지 않았습니다. 시 결의에 따라 65세가 넘은 시 주민(시내)과 장애인은 20%를 깎아 줍니다.",
       "source": "https://www.taxipeschiera.it/wp/listino-prezzi/",
       "effective": "2025",
       "confidence": "medium",
