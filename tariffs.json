@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 832,
+  "version": 833,
   "updated": "2026-12-31",
   "countries": [
     {
@@ -201855,7 +201855,7 @@
       "symbolAfter": false,
       "decimals": 2,
       "baseFare": 5.95,
-      "baseDistanceM": 321.87,
+      "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
@@ -201871,17 +201871,19 @@
           "name": "NIGHT",
           "startHour": 22,
           "endHour": 6,
-          "percent": 25
+          "percent": 25,
+          "timePercent": 0
         }
       ],
-      "note": "버뮤다 전역에 적용되는 정부 법정 택시 미터 요금(1~4인 승차 기준): 기본요금 $5.95(첫 1/5마일 포함), 이후 1/5마일마다 $0.65, 대기 3분마다 $1.60, 밤 10시~오전 6시 25% 할증. 2024년 4월 1일 시행. 5~7인 승차 할증, 공휴일 할증, 짐 요금($1/개), 공항 출발 구역 정액 요금은 반영하지 않았습니다.",
+      "note": "버뮤다 전역에 적용되는 정부 법정 택시 미터 요금(1~4인 승차 기준)입니다: 기본요금 5.95달러(첫 1/5마일, 약 322m), 이후 1/5마일이나 그 일부마다 0.65달러, 대기 3분마다 1.60달러. 밤 10시~오전 6시에는 거리 요금에 25%를 더하고 대기 요금에는 더하지 않습니다. 2024년 4월 1일부터 쓰는 요금이며, 2026년 12월 15일까지 고친 법령에서도 그대로입니다. 5~7인 승차 할증, 공휴일 할증(25%), 짐 요금, 공항 출발 구역 정액 요금은 반영하지 않았습니다.",
       "source": "https://www.bermudalaws.bm/Laws/Consolidated%20Law/1952/Motor%20Taxi%20Regulations%201952",
       "effective": "2024-04-01",
-      "verified": "2026-11-23",
-      "confidence": "medium",
+      "verified": "2026-12-31",
+      "confidence": "high",
       "match": {
         "country": true
-      }
+      },
+      "includedM": 321.87
     },
     {
       "id": "KY-GEORGE-TOWN",
@@ -201901,20 +201903,20 @@
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 321.87,
+          "unitM": 321.86,
           "fare": 0.8
         }
       ],
       "timeUnitSec": 60,
       "timeFare": 0.8,
-      "slowSpeedKmh": 19.31,
+      "slowSpeedKmh": 5,
       "minFare": 5.6,
       "surcharges": [],
-      "note": "케이맨 제도 택시에는 미터기가 없고, 정부가 정한 '전국 택시 요금표'(거리·인원별 상한 요금, 정부 앱 CI:GO로 미리 확인)를 따릅니다. 1~4인 기준 최소 CI$5.60에 0.2마일마다 CI$0.80(1마일 CI$9.60, 이후 마일당 CI$4.00)을 미터처럼 계산했습니다. 2019년 8월 시행. 5인 이상 추가 요금, 세 번째 짐부터 개당 CI$1, 공항 요금은 반영하지 않았습니다.",
-      "source": "https://caymanlawschool.ky/n0c-storage/legislation2/traffic_public_passenger_vehicles_amendment_regulations_2019.pdf",
+      "note": "케이맨 제도 택시에는 미터기가 없고, 정부가 정한 '전국 택시 요금표'의 상한 요금을 거리로 계산해 받습니다. 1~4인 기준으로 1마일 9.60케이맨 달러, 2마일 13.60, 5마일 25.60이고(0.2마일마다 0.80), 가장 적게는 5.60입니다. 막히는 길이라고 더 받지 않고, 손님이 중간에 들르느라 기다릴 때만 처음 2분 뒤 1분에 0.80을 더합니다. 그래서 앱은 차가 거의 멈췄을 때만 대기 요금을 더하며, 무료 2분은 반영하지 못합니다. 2019년 8월부터 쓰는 요금입니다. 5인 이상 추가 요금, 세 번째 짐부터 1개 1.00은 반영하지 않았습니다.",
+      "source": "https://legislation.gov.ky/cms/images/LEGISLATION/AMENDING/2019/2019-0029/2019-0029.pdf",
       "effective": "2019-08-02",
-      "verified": "2026-11-23",
-      "confidence": "medium",
+      "verified": "2026-12-31",
+      "confidence": "high",
       "match": {
         "country": true
       }
@@ -216597,32 +216599,37 @@
       "symbolAfter": false,
       "decimals": 2,
       "baseFare": 4,
-      "baseDistanceM": 164.59,
+      "baseDistanceM": 0,
       "distanceTiers": [
         {
+          "uptoM": 16130.02,
+          "unitM": 164.59,
+          "fare": 0.2
+        },
+        {
           "uptoM": null,
-          "unitM": 160.93,
+          "unitM": 182.88,
           "fare": 0.2
         }
       ],
       "timeUnitSec": 40,
       "timeFare": 0.2,
-      "slowSpeedKmh": 14.48,
+      "slowSpeedKmh": 14.81,
       "surcharges": [
         {
-          "name": "NIGHT 23-06",
+          "name": "TARIFF 2 23-06",
           "startHour": 23,
           "endHour": 6,
           "baseFare": 4.7,
-          "percent": 50,
+          "percent": 58.82,
           "timePercent": 100
         }
       ],
-      "note": "맨섬 도로운송면허위원회(RTLC)가 정한 섬 전체 공통 최고 미터 요금 (2026-04-22 시행): 낮 기본 £4.00, 이후 거리마다 £0.20, 정차·저속 40초마다 £0.20. 밤 11시~오전 6시는 기본 £4.70에 30초마다 £0.30. 추가 승객·트렁크 짐(각 £0.60), 공항 할증, 공휴일 요금은 반영하지 않았습니다.",
-      "source": "https://www.iomtoday.co.im/news/how-taxi-fares-are-changing-in-the-isle-of-man-896558",
+      "note": "맨섬 도로운송면허위원회가 정한 섬 전체 공통 최고 미터 요금입니다(2026년 4월 22일부터). 낮에는 처음 180야드(약 165m)까지 4.00파운드, 1마일 5.80, 3마일 9.80, 5마일 13.60파운드이고 길이 막히면 40초마다 0.20파운드씩 오릅니다. 밤 11시~오전 6시는 기본 4.70파운드, 1마일 7.70, 3마일 14.00, 5마일 20.00파운드이고 막히면 30초마다 0.30파운드입니다. 밤 요금은 공휴일 하루 종일과 12월 24일·31일 오후 6시부터도 쓰지만 이것은 앱에 반영하지 않았습니다. 추가 승객과 트렁크 짐(각 0.60파운드)도 반영하지 않았습니다.",
+      "source": "https://www.gov.im/media/documents/rtlc/corporate-home-page/tariff-card-2026.pdf",
       "effective": "2026-04-22",
-      "verified": "2026-11-22",
-      "confidence": "medium",
+      "verified": "2026-12-31",
+      "confidence": "high",
       "region": "더글러스",
       "regionEn": "DOUGLAS",
       "match": {
@@ -216630,7 +216637,9 @@
       },
       "lat": 54.1523,
       "lng": -4.4861,
-      "radiusKm": 30
+      "radiusKm": 30,
+      "includedM": 164.59,
+      "source2": "https://www.iomtoday.co.im/news/how-taxi-fares-are-changing-in-the-isle-of-man-896558"
     },
     {
       "id": "JE-ST-HELIER",
@@ -216646,7 +216655,7 @@
       "symbolAfter": false,
       "decimals": 2,
       "baseFare": 4.15,
-      "baseDistanceM": 160.93,
+      "baseDistanceM": 0,
       "distanceTiers": [
         {
           "uptoM": null,
@@ -216656,7 +216665,7 @@
       ],
       "timeUnitSec": 51,
       "timeFare": 0.31,
-      "slowSpeedKmh": 11.36,
+      "slowSpeedKmh": 5,
       "surcharges": [
         {
           "name": "TARIFF 2 NIGHT",
@@ -216678,14 +216687,15 @@
           "timePercent": 57.2
         }
       ],
-      "note": "저지 섬 전체 택시·콜택시 최고 요금(Motor Traffic (Cabs – Fares and Charges) Order 2017, 2026년 7월 28일 개정 시행): 요금 1(월~토 07~23시) 첫 176야드(약 0.1마일) £4.15, 이후 176야드마다 £0.31, 정차 51초마다 £0.31. 요금 2(밤 23~07시, 일요일·공휴일) 첫 £4.40, 176야드마다 £0.43. 크리스마스·연말 요금 3, 5인 초과 승객 £2, 현금 외 결제 £0.50은 반영하지 않았습니다.",
-      "source": "https://jerseylaw.je/laws/current/ro_62_2017",
+      "note": "저지 섬 전체 택시 최고 요금입니다(2026년 7월 28일 개정 시행). 요금 1(월~토 오전 7시~밤 11시)은 처음 176야드(약 161m)까지 4.15파운드, 이후 176야드나 그 일부마다 0.31파운드, 차가 멈춰 있으면 51초마다 0.31파운드입니다. 요금 2(밤 11시~오전 7시, 일요일·공휴일)는 처음 4.40파운드, 176야드마다 0.43파운드, 멈춰 있으면 45초마다 0.43파운드입니다. 12월 24일 오후 7시~27일 오전 7시와 12월 31일 오후 7시~1월 2일 오전 7시의 요금 3(처음 7.00파운드, 176야드마다 0.47파운드), 5번째 승객부터 1명 2파운드, 현금이 아닐 때 0.50파운드는 반영하지 않았습니다.",
+      "source": "https://www.jerseylaw.je/laws/current/ro_62_2017",
       "effective": "2026-07-28",
-      "verified": "2026-12-22",
-      "confidence": "medium",
+      "verified": "2026-12-31",
+      "confidence": "high",
       "match": {
         "country": true
-      }
+      },
+      "includedM": 160.93
     },
     {
       "id": "AX-MARIEHAMN",
