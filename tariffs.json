@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 835,
+  "version": 836,
   "updated": "2026-12-31",
   "countries": [
     {
@@ -45036,6 +45036,121 @@
       "includedM": 119.21
     },
     {
+      "id": "GB-SOUTHGLOS",
+      "country": "GB",
+      "region": "사우스글로스터셔(예이트·킹스우드·필턴)",
+      "regionEn": "SOUTH GLOUCESTERSHIRE  YATE  KINGSWOOD  FILTON",
+      "population": 290000,
+      "lat": 51.53,
+      "lng": -2.48,
+      "radiusKm": 9.5,
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "baseFare": 2.4,
+      "baseDistanceM": 7.87,
+      "distanceTiers": [
+        {
+          "uptoM": null,
+          "unitM": 103.14,
+          "fare": 0.2
+        }
+      ],
+      "timeUnitSec": 26.7,
+      "timeFare": 0.2,
+      "slowSpeedKmh": 13.91,
+      "surcharges": [
+        {
+          "name": "Night rate 18:00-06:00 (+1.70)",
+          "startHour": 18,
+          "endHour": 6,
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "flat": 1.7
+        },
+        {
+          "name": "Weekend rate Fri 18:00-24:00 (+1.70)",
+          "startHour": 18,
+          "endHour": 24,
+          "days": [
+            5
+          ],
+          "flat": 1.7
+        },
+        {
+          "name": "Weekend rate Sat-Sun (+1.70)",
+          "startHour": 0,
+          "endHour": 24,
+          "days": [
+            6,
+            0
+          ],
+          "flat": 1.7
+        },
+        {
+          "name": "Weekend rate Mon 00:00-06:00 (+1.70)",
+          "startHour": 0,
+          "endHour": 6,
+          "days": [
+            1
+          ],
+          "flat": 1.7
+        }
+      ],
+      "note": "사우스글로스터셔 의회의 택시 최고 요금표입니다(2026년 4월, 의회 사이트의 현행 표). 예이트, 킹스우드, 필턴, 브래들리스토크, 손버리 등에 적용됩니다: 처음 121야드(약 111m)까지 2.40파운드, 그 뒤 113야드(약 103m)마다 0.20파운드(km당 약 1.94파운드), 대기 26.7초마다 0.20파운드. 저녁 18시~아침 6시와 금요일 18시~월요일 6시에는 1.70파운드가 붙습니다(둘이 겹쳐도 한 번). 공휴일 4.20파운드, 성탄절·새해 6.80파운드 추가와 두 번째 승객부터 한 사람 0.35파운드, 트렁크 짐 0.35파운드, 동물 1.70파운드는 반영하지 않았습니다. 브리스톨 시내 택시는 요금표가 다릅니다. 공식 기본 거리는 111m이고, 그 거리를 넘는 순간 첫 구간 요금이 바로 오릅니다. 앱도 같은 때에 오르도록 계산용 거리를 맞춰 두었습니다.",
+      "source": "https://www.southglos.gov.uk/sites/default/files/Hackney-carriage-table-of-fares.pdf",
+      "source2": "https://www.southglos.gov.uk/transport-streets/taxis",
+      "effective": "2026-04",
+      "verified": "2026-12-31",
+      "confidence": "high",
+      "match": {
+        "regions": [
+          "England"
+        ],
+        "cities": [
+          "Kingswood",
+          "Hanham",
+          "Downend",
+          "Longwell Green",
+          "Warmley",
+          "Oldland Common",
+          "Yate",
+          "Chipping Sodbury",
+          "Thornbury",
+          "Bradley Stoke",
+          "Filton",
+          "Patchway",
+          "Stoke Gifford",
+          "Frampton Cotterell",
+          "Almondsbury",
+          "Mangotsfield",
+          "Emersons Green",
+          "Staple Hill",
+          "Severn Beach",
+          "Pucklechurch"
+        ],
+        "exclude": [
+          "Yateley",
+          "Bristol",
+          "City of Bristol",
+          "Stoke",
+          "Radley",
+          "Ilton",
+          "Hill",
+          "Ford",
+          "Church",
+          "Chipping",
+          "Bradley",
+          "Lower Kingswood"
+        ]
+      },
+      "includedM": 111
+    },
+    {
       "id": "GB-EDINBURGH",
       "country": "GB",
       "region": "에든버러",
@@ -50056,8 +50171,8 @@
       "note": "호셤 지구 택시 요금입니다(2026-11-13 기준). 기본 4.40파운드(710m 포함), km당 1.61파운드, 대기 시간당 24파운드입니다. 23~7시 기본 6.40파운드, km당 2.42파운드. 호셤 지구 의회가 정한 택시 최고 요금입니다(2026년 11월 13일 시행 공고): 처음 710m 4.40파운드, 그 뒤 124m마다 0.20파운드, 대기 30초마다 0.20파운드. 밤 23~7시와 공휴일은 처음 710m 6.40파운드, 그 뒤 124m마다 0.30파운드입니다. 5명 이상이 타는 큰 차는 더 비싸고, 성탄절·새해에는 낮 요금의 두 배입니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다. 공식 기본 거리는 710m이고, 그 거리를 넘는 순간 첫 구간 요금이 바로 오릅니다. 앱도 같은 때에 오르도록 계산용 거리를 맞춰 두었습니다.",
       "source": "https://www.horsham.gov.uk/council-democracy-and-elections/consultations/consultations/fixing-of-fares-for-hackney-carriages-2026",
       "effective": "2026-11-13",
-      "verified": "2026-12-21",
-      "confidence": "medium",
+      "verified": "2026-12-31",
+      "confidence": "high",
       "match": {
         "regions": [
           "England",
@@ -54398,10 +54513,10 @@
           "timePercent": 19.23
         }
       ],
-      "note": "왓퍼드 택시 요금입니다(2026-01-15 기준). 기본 2.90파운드(110m 포함), 0.654km까지 km당 3.13파운드, 그 뒤 km당 1.56파운드, 대기 시간당 23.23파운드입니다. 23~6시 0.654km까지 km당 4.65파운드, 그 뒤 km당 2.08파운드. 왓퍼드 의회가 2026년 1월 15일 공고한 택시 요금표입니다(의회 사이트 공고 확인 — 최종 확정본은 찾지 못해 참고용): 낮(6~23시)에는 처음 약 110m까지 2.90파운드, 요금이 4.60파운드가 될 때까지 64m마다 0.20파운드, 그 뒤 128m마다 0.20파운드(km당 약 1.56파운드). 밤 23~6시와 공휴일에는 요금이 5.60파운드가 될 때까지 43m마다, 그 뒤 96m마다 0.20파운드입니다. 6명 이상은 기본 4파운드에 0.30파운드씩 오릅니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다. 공식 기본 거리는 110m이고, 영국 시 요금표의 일반 방식(남는 거리도 한 구간)대로 그 거리를 넘는 순간 첫 구간 요금이 바로 오르도록 계산용 거리를 맞춰 두었습니다.",
+      "note": "왓퍼드 택시 요금입니다(2026-01-15 기준). 기본 2.90파운드(110m 포함), 0.654km까지 km당 3.13파운드, 그 뒤 km당 1.56파운드, 대기 시간당 23.23파운드입니다. 23~6시 0.654km까지 km당 4.65파운드, 그 뒤 km당 2.08파운드. 왓퍼드 의회가 2026년 1월 15일 공고한 택시 요금표입니다(의회 사이트 공고 확인 — 최종 확정본은 못 봤지만 전국 비교표의 2마일 요금 8.70파운드와 계산이 같음): 낮(6~23시)에는 처음 약 110m까지 2.90파운드, 요금이 4.60파운드가 될 때까지 64m마다 0.20파운드, 그 뒤 128m마다 0.20파운드(km당 약 1.56파운드). 밤 23~6시와 공휴일에는 요금이 5.60파운드가 될 때까지 43m마다, 그 뒤 96m마다 0.20파운드입니다. 6명 이상은 기본 4파운드에 0.30파운드씩 오릅니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다. 공식 기본 거리는 110m이고, 영국 시 요금표의 일반 방식(남는 거리도 한 구간)대로 그 거리를 넘는 순간 첫 구간 요금이 바로 오르도록 계산용 거리를 맞춰 두었습니다.",
       "source": "https://www.watford.gov.uk/news/article/909/taxi-tariff-consultation-2026",
       "effective": "2026-01-15",
-      "verified": "2026-12-22",
+      "verified": "2026-12-31",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -54414,7 +54529,8 @@
           "Ford"
         ]
       },
-      "includedM": 110
+      "includedM": 110,
+      "source2": "https://www.phtm.co.uk/taxi-fares-league-tables"
     },
     {
       "id": "GB-COUNTYDURHAM",
@@ -58177,11 +58293,11 @@
           "baseFare": 4.5
         }
       ],
-      "note": "콘월 펜위스 구역(펜잰스·세인트아이브스·헤일) 택시 요금입니다(2026-12-09 기준). 기본 4파운드(447m 포함), km당 2.24파운드, 대기 시간당 30파운드입니다. 23~3시 기본 5파운드, km당 3.36파운드 / 3~6시 기본 7파운드, km당 4.47파운드 / 6~8시 기본 5파운드, km당 3.36파운드 / 일요일 8~23시 기본 4.50파운드, km당 2.24파운드. 콘월 의회의 펜위스 구역 택시 요금표입니다(2026년 12월 9일 발행 — 파일 이름이 \"수정 요금안\"이라 확정 여부를 확인하지 못해 참고용): 낮(8~23시)에는 처음 5/18마일(약 447m)까지 4파운드, 그 뒤 1/18마일(약 89m)마다 0.20파운드(km당 약 2.24파운드), 대기 1분에 0.50파운드. 밤 23~3시와 6~8시, 공휴일에는 기본 5파운드, 1/18마일마다 0.30파운드. 새벽 3~6시에는 기본 7파운드, 0.40파운드. 일요일 낮에는 기본 4.50파운드. 두 번째 승객부터 한 사람에 0.50파운드가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다. 공식 기본 거리는 447m이고, 영국 시 요금표의 일반 방식(남는 거리도 한 구간)대로 그 거리를 넘는 순간 첫 구간 요금이 바로 오르도록 계산용 거리를 맞춰 두었습니다.",
+      "note": "콘월 펜위스 구역(펜잰스·세인트아이브스·헤일) 택시 요금입니다(2026-12-09 기준). 기본 4파운드(447m 포함), km당 2.24파운드, 대기 시간당 30파운드입니다. 23~3시 기본 5파운드, km당 3.36파운드 / 3~6시 기본 7파운드, km당 4.47파운드 / 6~8시 기본 5파운드, km당 3.36파운드 / 일요일 8~23시 기본 4.50파운드, km당 2.24파운드. 콘월 의회의 펜위스 구역 택시 요금표입니다(2026년 12월 9일 발행, 의회의 구역별 최고 요금 목록에 걸린 현행 표): 낮(8~23시)에는 처음 5/18마일(약 447m)까지 4파운드, 그 뒤 1/18마일(약 89m)마다 0.20파운드(km당 약 2.24파운드), 대기 1분에 0.50파운드. 밤 23~3시와 6~8시, 공휴일에는 기본 5파운드, 1/18마일마다 0.30파운드. 새벽 3~6시에는 기본 7파운드, 0.40파운드. 일요일 낮에는 기본 4.50파운드. 두 번째 승객부터 한 사람에 0.50파운드가 붙습니다. 짐·호출·공항 같은 추가금은 반영하지 않았습니다. 공식 기본 거리는 447m이고, 영국 시 요금표의 일반 방식(남는 거리도 한 구간)대로 그 거리를 넘는 순간 첫 구간 요금이 바로 오르도록 계산용 거리를 맞춰 두었습니다.",
       "source": "https://www.cornwall.gov.uk/media/2i4jcsmh/penwith-amended-proposed-fare-tariff.docx",
       "effective": "2026-12-09",
-      "verified": "2026-12-22",
-      "confidence": "medium",
+      "verified": "2026-12-31",
+      "confidence": "high",
       "match": {
         "regions": [
           "England"
@@ -58195,7 +58311,8 @@
           "Carbis Bay"
         ]
       },
-      "includedM": 447
+      "includedM": 447,
+      "source2": "https://www.cornwall.gov.uk/business-trading-and-licences/licences-and-street-trading/licenses-for-taxis-and-private-hire/hackney-carriage-taxi-and-private-vehicle-licence/"
     },
     {
       "id": "GB-AMBERVALLEY",
@@ -61282,10 +61399,10 @@
           "baseFare": 4.8
         }
       ],
-      "note": "노스서머싯(웨스턴슈퍼메어) 택시 요금입니다(2023-11-08 기준). 기본 4파운드(229m 포함), km당 1.24파운드, 대기 시간당 27파운드입니다. 0~6시 기본 5파운드, km당 1.55파운드 / 20~24시 기본 4.80파운드, km당 1.24파운드. 노스서머싯 의회가 2023년 10월 24일 공고한 택시 최고 요금표입니다(이의가 없으면 11월 초 시행 — 그대로 시행됐는지는 따로 확인하지 못해 참고용). 06~20시: 처음 250야드(약 229m)까지 4파운드, 그 뒤 176야드(약 161m)마다 0.20파운드(마일당 2파운드), 대기 40초마다 0.30파운드. 20~24시는 시작 4.80파운드, 0~6시는 시작 5파운드에 176야드마다 0.25파운드입니다. 두 번째 승객부터 1명에 0.20파운드, 짐 0.40파운드(한 번)가 붙고, 공휴일은 시작 4.50파운드, 성탄절·새해 첫날은 6파운드입니다(반영하지 않음). 짐·호출·공항 같은 추가금은 반영하지 않았습니다. 공식 기본 거리는 229m이고, 그 거리를 넘는 순간 첫 구간 요금이 바로 오릅니다. 앱도 같은 때에 오르도록 계산용 거리를 맞춰 두었습니다.",
+      "note": "노스서머싯(웨스턴슈퍼메어) 택시 요금입니다(2023-11-08 기준). 기본 4파운드(229m 포함), km당 1.24파운드, 대기 시간당 27파운드입니다. 0~6시 기본 5파운드, km당 1.55파운드 / 20~24시 기본 4.80파운드, km당 1.24파운드. 노스서머싯 의회가 2023년 10월 24일 공고한 택시 최고 요금표입니다(이의가 없으면 11월 초 시행 — 의회 확정문은 못 봤지만 전국 비교표의 2마일 요금 7.80파운드와 계산이 같음). 06~20시: 처음 250야드(약 229m)까지 4파운드, 그 뒤 176야드(약 161m)마다 0.20파운드(마일당 2파운드), 대기 40초마다 0.30파운드. 20~24시는 시작 4.80파운드, 0~6시는 시작 5파운드에 176야드마다 0.25파운드입니다. 두 번째 승객부터 1명에 0.20파운드, 짐 0.40파운드(한 번)가 붙고, 공휴일은 시작 4.50파운드, 성탄절·새해 첫날은 6파운드입니다(반영하지 않음). 짐·호출·공항 같은 추가금은 반영하지 않았습니다. 공식 기본 거리는 229m이고, 그 거리를 넘는 순간 첫 구간 요금이 바로 오릅니다. 앱도 같은 때에 오르도록 계산용 거리를 맞춰 두었습니다.",
       "source": "https://n-somerset.gov.uk/sites/default/files/2023-10/public%20notice%20-%20table%20of%20proposed%20fares%20-%20hackney%20carriages.pdf",
       "effective": "2023-11-08",
-      "verified": "2026-12-22",
+      "verified": "2026-12-31",
       "confidence": "medium",
       "match": {
         "regions": [
@@ -61317,7 +61434,8 @@
           "Herefordshire"
         ]
       },
-      "includedM": 229
+      "includedM": 229,
+      "source2": "https://www.phtm.co.uk/taxi-fares-league-tables"
     },
     {
       "id": "GB-CHORLEY",
@@ -202885,14 +203003,13 @@
           "name": "Noapte",
           "startHour": 22,
           "endHour": 6,
-          "percent": 7.14,
-          "baseFare": 4.5
+          "percent": 7.14
         }
       ],
-      "note": "플로이에슈티 택시 요금입니다(시가 정한 최고 요금): 기본 4.20레우, km당 4.20레우, 대기 시간당 42.00레우. 밤(22~6시)에는 km당 4.50레우, 시 밖은 km당 5.40레우입니다(2024년 9월 시 안건에서 바뀌지 않았다고 보도). 루마니아는 회사마다 값이 달라 차 문에 적힌 값을 확인하세요. 실제 회사들은 km당 3.50레우 안팎으로 더 싸게 받는다고 보도됐으니, 앱 금액보다 비싸면 이상한 것입니다.",
-      "source": "https://actualitateaprahoveana.ro/administratie/56640-tarife-mai-mari-pentru-autorizatiile-de-taxi-la-ploiesti-ce-se-intampla-cu-pretul-platit-de-calatori",
-      "effective": "2024-09",
-      "confidence": "low",
+      "note": "플로이에슈티 시의회가 정한 택시 최고 요금입니다(2024년 11월 28일 제595호 결의 부속서 3): 기본 4.20레우(낮·밤 같음), 낮 km당 4.20레우, 밤(22~6시) km당 4.50레우, 대기 시간당 낮 42레우·밤 45레우. 시 밖으로 나가면 km당 낮 4.90레우, 밤 5.40레우입니다. 루마니아는 회사마다 값이 달라 차 문에 적힌 값을 확인하세요. 실제 회사들은 km당 3.50레우 안팎으로 더 싸게 받는다고 보도됐으니, 앱 금액보다 비싸면 이상한 것입니다.",
+      "source": "https://ploiesti.ro/hotarari/hcl-595-2024/",
+      "effective": "2024-11-28",
+      "confidence": "high",
       "match": {
         "regions": [
           "Prahova County",
@@ -202904,15 +203021,16 @@
           "Ploiesti"
         ]
       },
-      "verified": "2026-12-22",
+      "verified": "2026-12-31",
       "beyond": [
         {
           "name": "Tarif extraurban",
-          "percent": 28.57,
+          "percent": 16.67,
           "percentWhenSurcharged": 28.57,
           "distanceOnly": true
         }
-      ]
+      ],
+      "source2": "https://ploiesti.ro/wp-content/uploads/hcl-pdf/HCL-2024-595-A.pdf"
     },
     {
       "id": "RO-BACAU",
@@ -257670,7 +257788,7 @@
       "distanceTiers": [
         {
           "uptoM": null,
-          "unitM": 13.89,
+          "unitM": 10.31,
           "fare": 0.01
         }
       ],
@@ -257682,14 +257800,14 @@
           "name": "Нощна тарифа 22-6",
           "startHour": 22,
           "endHour": 6,
-          "percent": 6.94,
+          "percent": 7.22,
           "baseFare": 1.33
         }
       ],
-      "note": "디미트로브그라드 시의회가 정한 (2026년 4월 기준) 최고 요금입니다: km당 낮 0.72유로, 밤(22~6시) 0.77유로. 최저는 낮 0.49유로라 더 싸게 받는 회사도 있습니다. 2026년 4월에 0.97·1.04유로로 올리는 안이 나왔지만 통과됐는지 확인하지 못했습니다. 기본요금은 현지 언론이 전한 1.33유로를 넣었습니다. 대기 요금은 회사마다 달라 넣지 않았습니다. 시내는 거리와 상관없이 한 번에 3.00유로로 다니는 경우가 많다고 하니 타기 전에 물어보세요.",
+      "note": "디미트로브그라드의 참고 요금입니다. 시의회가 2026년 4월 30일 택시 요금 결의(제763호)를 통과시켰습니다. 결의문 금액은 직접 보지 못해, 그날 올라온 인상안의 최고값(km당 낮 0.97유로, 밤 22~6시 1.04유로)을 넣었습니다. 최저는 낮 0.66유로, 밤 0.73유로라 더 싸게 받는 회사도 있습니다. 4월 전에는 최고 0.72·0.77유로였습니다. 기본요금은 현지 언론이 전한 1.33유로를 넣었습니다. 대기 요금은 회사마다 달라 넣지 않았습니다. 시내는 거리와 상관없이 정해진 금액으로 다니는 경우가 많다고 하니 타기 전에 물어보세요.",
       "source": "https://utroruse.com/article/1256364/",
-      "effective": "2026-04",
-      "verified": "2026-12-22",
+      "effective": "2026-04-30",
+      "verified": "2026-12-31",
       "confidence": "low",
       "match": {
         "regions": [
@@ -257701,7 +257819,7 @@
           "Димитровград"
         ]
       },
-      "source2": "https://www.obspazardzhik.com/p/1900/reshenie-78-aktualizirane-na-minimalnite-i-maksimalni-tseni-za-taksimetrov"
+      "source2": "https://www.dimitrovgrad.bg/bg/resheniya-na-obs/zasedanie-na-obshtinski-savet-dimitrovgrad-ot-3042026-godina"
     },
     {
       "id": "BG-DUPNITSA",
@@ -259360,12 +259478,12 @@
       "timeFare": 0.01,
       "slowSpeedKmh": 10,
       "surcharges": [],
-      "note": "름니쿠서라트 시의회가 정한 택시 최고 요금입니다(2025년 7월 24일 회의에 올라온 안건 165호): 기본 4.50레우, km당 4.50레우(부가세 포함), 대기 시간당 45레우. 밤에는 회사에 따라 최대 50%까지 더 받을 수 있는데, 정해진 비율이 없어 반영하지 않았습니다. 차 문에 적힌 값을 확인하세요.",
+      "note": "름니쿠서라트 시의회가 정한 택시 최고 요금입니다: 기본 4.50레우, km당 4.50레우, 대기 시간당 45레우. 2025년 7월 결의로 정했고, 2026년 6월 30일 통과한 새 택시 규정(제108호)에도 같은 값이 들어 있습니다(규정 안건 원문의 제39·40조 확인). 규정에는 밤 최고 요금이 따로 없습니다. 차 문에 적힌 값을 확인하세요.",
       "source": "https://www.primariermsarat.ro/monitorul-oficial-local/hotarari/hotarare-privind-modificarea-tarifului-de-distanta-maximal-unic-pe-timp-ele-zi-pentru-serviciile-de-transport-public-local-de-persoane-in-regim-de-taxi-in-municipiului-ramnicu-sarat/",
-      "source2": "https://primariermsarat.ro/wp-content/uploads/files/inline-files/P8_32.pdf",
+      "source2": "https://www.primariermsarat.ro/wp-content/uploads/2026/04/11.-Regulament-Taxi-varianta-imbunatatita.pdf",
       "effective": "2025-07-24",
-      "verified": "2026-12-22",
-      "confidence": "medium",
+      "verified": "2026-12-31",
+      "confidence": "high",
       "match": {
         "regions": [
           "Buzău County",
@@ -259695,11 +259813,11 @@
           "timePercent": 10.03
         }
       ],
-      "note": "플로레슈티(클루지나포카 옆)가 2025년 9월부터 쓰려고 만든 택시 요금안입니다: 기본 3.99레우(밤 4.39), 낮 km당 3.99레우, 밤 km당 4.39레우, 대기 시간당 낮 39.90레우·밤 43.90레우. 시의회가 그대로 통과시켰는지는 확인하지 못했습니다. 클루지나포카 택시를 타면 요금이 더 비쌉니다. 밤은 22~6시로 계산합니다. 차 문에 적힌 값을 확인하세요.",
+      "note": "플로레슈티(클루지나포카 옆)의 택시 최고 요금입니다(2025년 9월부터): 기본 3.99레우(밤 4.39), 낮 km당 3.99레우, 밤 km당 4.39레우, 대기 시간당 낮 39.90레우·밤 43.90레우. 2026년 10월 시청이 낸 새 택시 규정안의 요금 부속서에도 같은 값이 최고 요금으로 적혀 있습니다. 클루지나포카 택시를 타면 요금이 더 비쌉니다. 밤은 22~6시로 계산합니다. 차 문에 적힌 값을 확인하세요.",
       "source": "https://floresticluj.ro/wp-content/uploads/bsk-pdf-manager/2025/08/Proiect-de-hotarare-100-2025.pdf",
       "effective": "2025-09-01",
-      "verified": "2026-12-22",
-      "confidence": "low",
+      "verified": "2026-12-31",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Cluj County",
@@ -259711,7 +259829,8 @@
           "Floresti",
           "Szászfenes"
         ]
-      }
+      },
+      "source2": "https://floresticluj.ro/wp-content/uploads/2026/10/Regulament-taxi.pdf"
     },
     {
       "id": "RO-AIUD",
@@ -260272,11 +260391,11 @@
           "timePercent": 50
         }
       ],
-      "note": "심레우실바니에이 시가 2023년에 내놓은 택시 최고 요금안입니다: 기본 5.00레우, 낮 km당 5.00레우, 대기 시간당 50레우이고, 밤에는 낮보다 최대 50% 비싸게 받을 수 있습니다. 앱은 밤에 이 최고값을 씁니다. 시의회가 그대로 통과시켰는지는 확인하지 못했고, 실제로는 이보다 쌀 수 있습니다. 밤은 22~6시로 계산합니다. 차 문에 적힌 값을 확인하세요.",
-      "source": "https://www.simleusilvaniei.ro/wp-content/uploads/2023/05/PH-aprobare-Regulament-TAXI-pus-in-transparenta.pdf",
-      "effective": "2023",
-      "verified": "2026-12-22",
-      "confidence": "low",
+      "note": "심레우실바니에이 시의회가 정한 택시 최고 요금입니다(2023년 5월 30일 제89호 결의): 기본 5.00레우, 낮 km당 5.00레우, 대기 시간당 50레우이고, 밤에는 낮보다 최대 50% 비싸게 받을 수 있습니다. 앱은 밤에 이 최고값을 쓰므로 실제로는 더 쌀 수 있습니다. 밤은 22~6시로 계산합니다. 차 문에 적힌 값을 확인하세요.",
+      "source": "https://www.simleusilvaniei.ro/wp-content/uploads/2023/05/ANEXA-la-HCL-89-din-30.05.2023-aprobare-REGULAMENT-TAXI-.pdf",
+      "effective": "2023-05-30",
+      "verified": "2026-12-31",
+      "confidence": "medium",
       "match": {
         "regions": [
           "Sălaj County",
@@ -260289,7 +260408,8 @@
           "Simleu Silvaniei",
           "Szilágysomlyó"
         ]
-      }
+      },
+      "source2": "https://www.simleusilvaniei.ro/wp-content/uploads/2023/05/HCL-nr.-89-din-30.05.2023-aprobare-regulament-Taxi.pdf"
     },
     {
       "id": "RO-NAVODARI",
@@ -303311,7 +303431,8 @@
           "Banstead",
           "Merstham",
           "Tadworth",
-          "Chipstead"
+          "Chipstead",
+          "Kingswood"
         ],
         "exclude": [
           "Chorley",
