@@ -254,6 +254,7 @@ async function main() {
 
     // 5. 예정 변경
     for (const c of t.upcoming || []) {
+      if (c.holiday) continue; // 공휴일 하루 예약(scripts/holidays.js)은 요금 인상이 아니다
       const left = daysBetween(today, c.effective);
       if (left > 0 && left <= UPCOMING_NOTICE_DAYS) {
         findings.push(['예정된 요금 변경이 곧 시행됨', t.id, `${name}: ${c.effective} 부터 새 요금이 자동 적용됩니다(${left}일 남음). 고시가 바뀌지 않았는지 한 번 더 확인하세요.`, `soon:${t.id}:${c.effective}`]);
