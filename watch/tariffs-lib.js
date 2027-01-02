@@ -53,7 +53,7 @@ function applyUpcoming(t, day) {
 }
 /** 아직 시행되지 않은 예정 변경 중 가장 가까운 것 */
 function nextUpcoming(t, day = localDay()) {
-    const later = (t.upcoming ?? []).filter((c) => c.effective > day).sort((a, b) => a.effective.localeCompare(b.effective));
+    const later = (t.upcoming ?? []).filter((c) => !c.holiday && c.effective > day).sort((a, b) => a.effective.localeCompare(b.effective));
     return later[0] ?? null;
 }
 function rebuildIndex(day = localDay()) {
